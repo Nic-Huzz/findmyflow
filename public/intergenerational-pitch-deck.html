@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find My Flow — The Master Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#09090F;
+    --surface:#111118;
+    --surface-2:#16161F;
+    --text:#F0ECF5;
+    --text-sec:#b0aab8;
+    --text-muted:#7a7488;
+    --border:rgba(30,30,40,1);
+    --border-hover:rgba(217,70,239,0.3);
+    --pink:#D946EF;
+    --gold:#FFB800;
+    --blue:#2CB5F5;
+    --green:#34d399;
+    --red:#ef4444;
+    --white:#ffffff;
+    --gradient:linear-gradient(135deg,#D946EF 0%,#D946EF 65%,#E8A040 90%,#FFB800 100%);
+    --font-hero:'Anton',sans-serif;
+    --font-heading:'DM Serif Display',serif;
+    --font-body:'Outfit',sans-serif;
+    --radius:16px;
+    --ease:cubic-bezier(0.25,0.46,0.45,0.94);
+    --ease-out:cubic-bezier(0.16,1,0.3,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font-body);font-weight:400;overflow:hidden;-webkit-font-smoothing:antialiased;}
+
+  /* ---------- blobs (subtle ambient glow) ---------- */
+  .blobs{position:fixed;inset:0;z-index:0;pointer-events:none;filter:blur(80px);opacity:.5;}
+  .blobs div{position:absolute;border-radius:50%;}
+  .blob-1{width:45vw;height:45vw;top:-10%;left:-15%;background:rgba(217,70,239,.15);}
+  .blob-2{width:35vw;height:35vw;top:30%;right:-10%;background:rgba(255,184,0,.06);}
+
+  /* ---------- deck ---------- */
+  #deck{position:fixed;inset:0;z-index:1;}
+  .slide{
+    position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    padding:6vmin 8vmin;opacity:0;visibility:hidden;transition:opacity .7s var(--ease);
+    text-align:center;background:var(--bg);
+  }
+  .slide.active{opacity:1;visibility:visible;z-index:2;}
+  .slide.active .rv{animation:rise .8s var(--ease-out) both;}
+  .slide.active .rv:nth-child(1){animation-delay:.12s}
+  .slide.active .rv:nth-child(2){animation-delay:.28s}
+  .slide.active .rv:nth-child(3){animation-delay:.44s}
+  .slide.active .rv:nth-child(4){animation-delay:.60s}
+  .slide.active .rv:nth-child(5){animation-delay:.76s}
+  .slide.active .rv:nth-child(6){animation-delay:.92s}
+  .slide.active .rv:nth-child(7){animation-delay:1.08s}
+  .slide.active .rv:nth-child(8){animation-delay:1.24s}
+  @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+
+  /* ---------- type ---------- */
+  .grad{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+  .label{
+    font-family:var(--font-body);font-size:clamp(.62rem,1.1vw,.75rem);font-weight:600;
+    letter-spacing:.15em;text-transform:uppercase;color:var(--pink);
+    border-bottom:3px solid var(--pink);padding-bottom:4px;margin-bottom:20px;display:inline-block;
+  }
+  .label.gold{color:var(--gold);border-color:var(--gold)}
+  .label.green{color:var(--green);border-color:var(--green)}
+  .label.red{color:var(--red);border-color:var(--red)}
+  .label.blue{color:var(--blue);border-color:var(--blue)}
+  .label.muted{color:var(--text-muted);border-color:var(--text-muted)}
+
+  h1.hero{font-family:var(--font-hero);font-size:clamp(4rem,14vw,11rem);line-height:.9;text-transform:uppercase;letter-spacing:2px;}
+  h2.heading{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;color:var(--text);}
+  h2.heading .pink{color:var(--pink)} h2.heading .gold{color:var(--gold)} h2.heading .blue{color:var(--blue)}
+  h2.heading .green{color:var(--green)} h2.heading .red{color:var(--red)} h2.heading .dim{color:var(--text-muted)}
+  h3.sub{font-family:var(--font-heading);font-size:clamp(1.3rem,3vw,2.2rem);line-height:1.2;color:var(--text);}
+
+  .body{font-size:clamp(.9rem,1.4vw,1.1rem);line-height:1.8;color:var(--text-sec);max-width:560px;margin:0 auto;}
+  .body strong{color:var(--text);font-weight:600;}
+  .ital{font-family:var(--font-heading);font-style:italic;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--text);line-height:1.4;}
+  .numeral{font-family:var(--font-hero);font-size:clamp(5rem,16vw,13rem);line-height:.85;text-transform:uppercase;letter-spacing:2px;color:transparent;-webkit-text-stroke:2px var(--pink);}
+  .numeral.green{-webkit-text-stroke-color:var(--green)} .numeral.red{-webkit-text-stroke-color:var(--red)} .numeral.gold{-webkit-text-stroke-color:var(--gold)}
+  .stack>*+*{margin-top:2.4vmin;}
+
+  /* ---------- act ---------- */
+  .act{position:absolute;top:5vmin;left:50%;transform:translateX(-50%);font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);}
+
+  /* ---------- backgrounds ---------- */
+  .bg-s{background:var(--surface)}
+  .bg-s2{background:var(--surface-2)}
+  .bg-pink{background:radial-gradient(circle at 50% 50%,rgba(217,70,239,.07),transparent 60%),var(--bg);}
+  .bg-gold{background:radial-gradient(circle at 50% 50%,rgba(255,184,0,.05),transparent 55%),var(--bg);}
+  .bg-green{background:radial-gradient(circle at 50% 50%,rgba(52,211,153,.05),transparent 55%),var(--bg);}
+  .bg-red{background:radial-gradient(circle at 50% 50%,rgba(239,68,68,.05),transparent 55%),var(--bg);}
+  .bg-deep{background:radial-gradient(ellipse at 50% 70%,rgba(217,70,239,.1),transparent 55%),#07060E;}
+
+  /* ---------- photo bg ---------- */
+  .photo-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.22;z-index:0;}
+  .photo-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,9,15,.3) 0%,rgba(9,9,15,.85) 50%,rgba(9,9,15,.97) 100%);}
+  .slide .stack{position:relative;z-index:1;}
+
+  /* ---------- stats ---------- */
+  .stats{display:flex;justify-content:space-between;gap:0;width:100%;max-width:800px;margin:0 auto;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+  .stats.cols-4 .st{flex:1;}
+  .st{flex:1;text-align:center;padding:28px 16px;position:relative;border-bottom:3px solid transparent;}
+  .st:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;height:60%;width:1px;background:var(--border);}
+  .st h4{font-family:var(--font-heading);font-size:clamp(1.6rem,4vw,2.6rem);line-height:1;}
+  .st h4.pink{color:var(--pink)} .st h4.gold{color:var(--gold)} .st h4.blue{color:var(--blue)}
+  .st h4.green{color:var(--green)} .st h4.red{color:var(--red)}
+  .st p{font-size:.7rem;color:var(--text-muted);margin-top:6px;text-transform:uppercase;letter-spacing:.08em;font-weight:500;line-height:1.4;}
+  .st.bp{border-bottom-color:var(--pink)} .st.bg{border-bottom-color:var(--gold)} .st.br{border-bottom-color:var(--red)} .st.bgr{border-bottom-color:var(--green)}
+
+  /* ---------- cards ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;width:100%;max-width:1000px;margin:0 auto;}
+  .cards.c2{grid-template-columns:repeat(2,1fr);max-width:740px;}
+  .card{
+    background:transparent;border:1px solid var(--border);border-radius:var(--radius);
+    padding:28px 22px;text-align:left;transition:all .35s var(--ease);
+  }
+  .card:hover{border-color:var(--border-hover);transform:translateY(-2px);box-shadow:0 12px 40px rgba(0,0,0,.2);}
+  .card h4{font-family:var(--font-heading);font-size:1.05rem;color:var(--pink);margin-bottom:8px;}
+  .card.green h4{color:var(--green)} .card.red h4{color:var(--red)} .card.gold h4{color:var(--gold)} .card.blue h4{color:var(--blue)}
+  .card p{font-size:.9rem;line-height:1.65;color:var(--text-sec);}
+  .card p strong{color:var(--text);font-weight:600;}
+
+  /* ---------- steps ---------- */
+  .steps{display:flex;flex-direction:column;gap:10px;width:100%;max-width:620px;margin:0 auto;text-align:left;}
+  .step{display:flex;align-items:center;gap:1.2em;padding:14px 20px;border:1px solid var(--border);border-radius:var(--radius);transition:border-color .3s;}
+  .step:hover{border-color:var(--border-hover);}
+  .step .n{font-family:var(--font-body);font-size:.7rem;font-weight:700;color:var(--pink);width:24px;height:24px;border:1px solid var(--pink);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .step .t{font-size:clamp(.82rem,1.1vw,.95rem);color:var(--text);line-height:1.5;}
+  .step .t span{color:var(--text-sec);font-size:.9em;}
+
+  /* ---------- quote ---------- */
+  .quote-block{border-left:3px solid;border-image:linear-gradient(to bottom,var(--pink),var(--gold)) 1;padding:28px 32px;max-width:540px;margin:0 auto;text-align:left;}
+  .quote-block p{font-family:var(--font-heading);font-style:italic;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--text);line-height:1.6;}
+  .quote-block .attr{font-family:var(--font-body);font-size:.85rem;font-weight:600;color:var(--gold);margin-top:12px;}
+
+  .quote-big{font-family:var(--font-heading);font-style:italic;font-size:clamp(1.2rem,2.8vw,1.8rem);line-height:1.5;color:var(--text);max-width:24ch;margin:0 auto;position:relative;padding-left:1.4em;}
+  .quote-big::before{content:"\201C";position:absolute;left:-.1em;top:-.25em;font-size:3em;line-height:1;background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+
+  /* ---------- phase cards (large, readable) ---------- */
+  .phase-cards{gap:20px;}
+  .phase-cards .card{padding:36px 30px;}
+  .phase-cards .card h4{font-size:clamp(1.2rem,2vw,1.5rem);margin-bottom:12px;}
+  .phase-cards .card p{font-size:clamp(1rem,1.5vw,1.15rem);line-height:1.7;}
+
+  /* ---------- slide arrow ---------- */
+  .slide-arrow{font-size:1.4rem;color:var(--pink);opacity:.5;text-align:center;line-height:1;}
+
+  /* ---------- split with photo ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:6vmin;align-items:center;width:100%;max-width:1100px;text-align:left;}
+  .split .colL{display:flex;flex-direction:column;gap:14px;}
+  .split .colR{display:flex;justify-content:center;align-items:center;}
+  .split .body,.split .ital{margin:0;max-width:none;}
+  .slide-photo{
+    width:100%;max-width:340px;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--border);box-shadow:0 8px 40px rgba(0,0,0,.4);
+  }
+  .slide-photo img{width:100%;height:auto;display:block;}
+  @media(max-width:820px){
+    .split{grid-template-columns:1fr;text-align:center;}
+    .split .colL{align-items:center;}
+    .slide-photo{max-width:240px;margin:0 auto;}
+  }
+
+  /* ---------- branch pills ---------- */
+  .branch-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:720px;margin:0 auto;}
+  .bp{
+    font-family:var(--font-body);font-size:clamp(.72rem,1.1vw,.82rem);font-weight:600;
+    letter-spacing:.04em;padding:8px 16px 10px;border-radius:var(--radius);
+    color:var(--c);border:1.5px solid var(--c);
+    background:linear-gradient(135deg,color-mix(in srgb,var(--c) 6%,transparent),transparent);
+    transition:all .3s var(--ease);display:flex;flex-direction:column;align-items:center;gap:2px;
+  }
+  .bp i{
+    font-style:normal;font-size:clamp(.55rem,.8vw,.65rem);font-weight:400;
+    color:var(--text-muted);letter-spacing:.02em;
+  }
+
+  /* ---------- chrome ---------- */
+  #progress{position:fixed;top:0;left:0;height:3px;background:var(--gradient);z-index:100;transition:width .5s var(--ease);box-shadow:0 0 12px rgba(217,70,239,.4);}
+  #counter{position:fixed;bottom:3.4vmin;right:4vmin;z-index:100;font-size:13px;font-weight:500;color:var(--text-muted);}
+  #counter b{color:var(--pink);}
+  #dots{position:fixed;bottom:3.6vmin;left:50%;transform:translateX(-50%);z-index:100;display:flex;gap:7px;}
+  #dots button{width:7px;height:7px;border-radius:50%;border:none;background:rgba(240,236,245,.18);cursor:pointer;padding:0;transition:.3s;}
+  #dots button.on{background:var(--pink);transform:scale(1.35);box-shadow:0 0 10px var(--pink);}
+  #hint{position:fixed;bottom:3.4vmin;left:4vmin;z-index:100;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);opacity:.5;}
+  .navzone{position:fixed;top:0;bottom:0;width:18%;z-index:80;cursor:pointer;}
+  .navzone.left{left:0}.navzone.right{right:0}
+
+  @media(max-width:820px){
+    .cards{grid-template-columns:1fr;} .cards.c2{grid-template-columns:1fr;}
+    .stats{flex-wrap:wrap;} .st{min-width:50%;}
+    #hint{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<div class="blobs"><div class="blob-1"></div><div class="blob-2"></div></div>
+<div id="progress"></div>
+<div class="navzone left" onclick="prev()"></div>
+<div class="navzone right" onclick="next()"></div>
+
+<div id="deck">
+
+  <!-- 1: Title -->
+  <section class="slide">
+    <div class="photo-bg" style="background-image:url('pitch-assets/huzz-studio-portrait-kimono.jpg')"></div>
+    <div class="stack">
+      <div class="label rv">The Master Plan</div>
+      <h1 class="hero grad rv">Find My<br>Flow</h1>
+      <p class="body rv">An alternate education pathway<br>for finding your unique life path.</p>
+    </div>
+  </section>
+
+  <!-- 2: Rule Break Tree (live app) -->
+  <section class="slide" style="padding:0">
+    <iframe class="tree-iframe rv" src="/rule-break-tree?layer=innovation" style="position:absolute;inset:0;width:100%;height:100%;border:none;z-index:1;opacity:0;transition:opacity 1s var(--ease)"></iframe>
+    <div class="stack" style="position:absolute;bottom:5vmin;left:50%;transform:translateX(-50%);z-index:2;pointer-events:none;">
+      <p class="body rv" style="text-shadow:0 2px 12px rgba(0,0,0,.8);font-weight:500;color:var(--text)">The Rule Break Tree. Every innovation that changed human experience.</p>
+    </div>
+  </section>
+
+  <!-- 3: Innovation Map -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv" style="color:var(--gold);border-color:var(--gold)">The Innovation Map</div>
+      <h2 class="heading rv">Every innovation in history</h2>
+      <p class="body rv">can be sorted into <strong>branches</strong> that improve the human experience.</p>
+      <div class="branch-pills rv">
+        <span class="bp" style="--c:#7c3aed">Movement<i>Automobiles, Fitness, Dance</i></span>
+        <span class="bp" style="--c:#22c55e">Nourishment<i>Food, Agriculture</i></span>
+        <span class="bp" style="--c:#0ea5e9">Tools<i>Technology, AI</i></span>
+        <span class="bp" style="--c:#e879f9">Style<i>Fashion, Beauty, Identity</i></span>
+        <span class="bp" style="--c:#f472b6">Bonds<i>Comms, Exchange, Intimacy</i></span>
+        <span class="bp" style="--c:#38bdf8">Shelter<i>Property, Architecture</i></span>
+        <span class="bp" style="--c:#fb923c">Story<i>Media, Film, Creator</i></span>
+        <span class="bp" style="--c:#10b981">Play<i>Sport, Games, Toys</i></span>
+        <span class="bp" style="--c:#f59e0b">Fire<i>Energy, Light, Ritual</i></span>
+        <span class="bp" style="--c:#a78bfa">Healing<i>Medicine, Somatic, Psychedelic</i></span>
+        <span class="bp" style="--c:#6366f1">Sleep<i>Dreams, Circadian, Rest</i></span>
+        <span class="bp" style="--c:#ef4444">Threat<i>Defence, Safety, Cyber</i></span>
+      </div>
+      <p class="body rv">And every one falls into <strong>one of three phases.</strong></p>
+    </div>
+  </section>
+
+  <!-- 4: Three Phases — merged intro -->
+  <section class="slide">
+    <div class="stack">
+      <div class="label rv" style="color:var(--gold);border-color:var(--gold)">Three Phases of Innovation</div>
+      <div class="cards rv phase-cards">
+        <div class="card green">
+          <h4>Phase 1: Nature</h4>
+          <p>Everything nature gave us. For <strong>200,000+ years</strong>, biology and lifestyle were aligned. We moved, ate, slept, and connected <strong>the way our brains were designed for.</strong></p>
+        </div>
+        <div class="card red">
+          <h4>Phase 2: Machines</h4>
+          <p><strong>Faster, cheaper, more efficient.</strong> But built for machines, not biology. Technology advanced. <strong>Our brain software didn't.</strong> Result: the fattest, most anxious, most lonely generation in history.</p>
+        </div>
+        <div class="card">
+          <h4>Phase 3: Aligned</h4>
+          <p>Innovations that solve the same problems but <strong>work with our biology</strong>, not against it. <strong>The flip is happening now.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5: Phase examples — merged -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv">Examples</div>
+      <div class="cards rv phase-cards">
+        <div class="card green">
+          <h4 style="color:var(--green)">Phase 1</h4>
+          <p><strong>Apprenticeship.</strong> Seasonal food. Circadian sleep. <strong>Community rituals.</strong> Elders teaching through lived experience.</p>
+        </div>
+        <div class="card red">
+          <h4>Phase 2</h4>
+          <p><strong>8hrs seated</strong> at a desk. <strong>14,000 hours</strong> memorising in school. Blue light til midnight. Ultra-processed food. <strong>Work ≠ purpose.</strong></p>
+        </div>
+        <div class="card">
+          <h4>Phase 3</h4>
+          <p><strong>CrossFit / Hyrox.</strong> Remote work. <strong>AI replacing computer work</strong> so humans do experience work. Somatic healing. <strong>Guided raves.</strong></p>
+        </div>
+      </div>
+      <p class="body rv" style="margin-top:14px;font-size:clamp(1rem,1.6vw,1.2rem)"><strong>Watch out for Phase 2 masquerading as Phase 3.</strong> Ozempic treats the symptom. It doesn't fix the system.</p>
+    </div>
+  </section>
+
+  <!-- 6: Bridge to education -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <h2 class="heading rv">How does this connect to <span class="pink">education?</span></h2>
+    </div>
+  </section>
+
+  <!-- 7: Education — the unchanged institution -->
+  <section class="slide bg-red">
+    <div class="stack">
+      <div class="label red rv">Ready for Disruption</div>
+      <h2 class="heading rv">The only institution that hasn't <span class="red">fundamentally changed</span></h2>
+      <p class="body rv" style="font-size:clamp(1rem,1.6vw,1.2rem)">The education model is still the same: <strong>sit in rows, memorise content, pass exams, get a piece of paper.</strong> Universities used to be the source of truth, the path to higher pay, and the gateway to jobs.</p>
+      <p class="body rv" style="font-size:clamp(1rem,1.6vw,1.2rem)"><strong>Every one of those promises is broken.</strong> Except law, engineering, and medicine.</p>
+    </div>
+  </section>
+
+  <!-- 8: Midlife crisis is a symptom -->
+  <section class="slide">
+    <div class="stack">
+      <div class="label red rv">The Symptom We Normalised</div>
+      <h2 class="heading rv">We treat midlife crises<br>as if they're <span class="red">normal.</span></h2>
+      <p class="body rv" style="font-size:clamp(1rem,1.6vw,1.2rem)">They're not normal. They're a <strong>symptom of the system we created.</strong> An education system that teaches you to follow a path, not find your own.</p>
+      <div class="stats cols-4 rv" style="margin-top:16px;max-width:600px">
+        <div class="st br"><h4 class="red">77%</h4><p>Not engaged at work (Gallup, 2023)</p></div>
+        <div class="st br"><h4 class="red">50%</h4><p>Of our waking hours</p></div>
+      </div>
+      <p class="body rv" style="font-size:clamp(1rem,1.6vw,1.2rem)"><strong>Half our waking lives, completely disengaged.</strong> That's not a personal problem. That's a design flaw.</p>
+    </div>
+  </section>
+
+  <!-- My Story -->
+  <section class="slide">
+    <div class="photo-bg" style="background-image:url('pitch-assets/collage-nic-dance.jpg')"></div>
+    <div class="stack">
+      <div class="label rv">How I Learnt This</div>
+      <h2 class="heading rv">The <span class="pink">6 stages</span> I went through</h2>
+    </div>
+  </section>
+
+  <!-- 13: Stage 1 -->
+  <section class="slide bg-green">
+    <div class="split rv">
+      <div class="colL">
+        <div class="label green">Stage 1</div>
+        <h2 class="heading"><span class="green">Living from</span> essence</h2>
+        <p class="body">As kids, we expressed freely. No filter. Full of energy. Pure play. This is the natural state before anything happened to it.</p>
+        <p class="ital" style="color:var(--green)">We were born to rave.</p>
+      </div>
+      <div class="colR"><div class="slide-photo"><img src="pitch-assets/rainbow-nic.jpg" alt="Nic expressing freely"></div></div>
+    </div>
+  </section>
+
+  <!-- 14: Stage 2 -->
+  <section class="slide bg-red">
+    <div class="stack">
+      <div class="label red rv">Stage 2</div>
+      <h2 class="heading rv">Essence <span class="red">suppressed</span></h2>
+      <p class="body rv">School, culture, "growing up." 14,000 hours of learning that your natural impulse is wrong. Conform. Sit still. Don't be weird. The guard installs.</p>
+      <p class="ital rv" style="color:var(--red)">They called it growing up. I call it trauma.</p>
+    </div>
+  </section>
+
+  <!-- 15: Stage 3 -->
+  <section class="slide">
+    <div class="split rv">
+      <div class="colL">
+        <div class="label red">Stage 3</div>
+        <h2 class="heading">The <span class="red">consequences</span></h2>
+        <p class="body">Suppressed expression doesn't disappear. It finds a destructive outlet. Party boy, class clown, Jackass videos. Or: corporate treadmill, status chasing, burnout. Same root, different mask.</p>
+        <p class="ital">VC career. Good money. Good ladder. Knew for 3 years it wasn't me.</p>
+      </div>
+      <div class="colR"><div class="slide-photo"><img src="pitch-assets/nic-corporate.jpg" alt="Nic in corporate"></div></div>
+    </div>
+  </section>
+
+  <!-- 16: Stage 4 -->
+  <section class="slide">
+    <div class="split rv">
+      <div class="colL">
+        <div class="label gold">Stage 4</div>
+        <h2 class="heading">The <span class="gold">search</span></h2>
+        <p class="body">Quit my job at 26. $30K on 42 courses. Sobriety. Breathwork. Plant medicine. Body awakening. Nothing worked. I knew what I wanted. My body wouldn't let me go get it.</p>
+        <p class="ital">I tried everything. Nothing worked. Then I found one thing.</p>
+      </div>
+      <div class="colR"><div class="slide-photo"><img src="pitch-assets/the-search.jpg" alt="The search"></div></div>
+    </div>
+  </section>
+
+  <!-- 17: Stage 5 -->
+  <section class="slide bg-pink">
+    <div class="split rv">
+      <div class="colL">
+        <div class="label">Stage 5</div>
+        <h2 class="heading">The <span class="pink">challenge</span></h2>
+        <p class="body">The missing piece: the body IN ACTION. Not understanding. Not journaling. Doing the scary thing and surviving it. One courage challenge at a time. The comfort zone expands through experience, not insight.</p>
+        <p class="ital" style="color:var(--pink)">You don't need to find yourself. You need to express yourself.</p>
+      </div>
+      <div class="colR"><div class="slide-photo"><img src="pitch-assets/huzz-pink-fringe-dancing.jpg" alt="Huzz dancing"></div></div>
+    </div>
+  </section>
+
+  <!-- 18: Stage 6 -->
+  <section class="slide bg-gold">
+    <div class="split rv">
+      <div class="colL">
+        <div class="label gold">Stage 6</div>
+        <h2 class="heading">The <span class="gold">breakthrough</span></h2>
+        <p class="body">Silent disco events in Bali. Headset sales globally. Building tools with AI. Getting paid to be myself. Every day I wake up and my work IS my play. All four fuels online.</p>
+        <p class="ital" style="color:var(--gold)">This is what life looks like when you're living from expression.</p>
+      </div>
+      <div class="colR"><div class="slide-photo"><img src="pitch-assets/huzz-kimono-dancing.jpg" alt="Huzz breakthrough"></div></div>
+    </div>
+  </section>
+
+  <!-- 19: Eva -->
+  <section class="slide bg-pink">
+    <div class="stack">
+      <div class="label rv">Case Study</div>
+      <h2 class="heading rv">Meet <span class="pink">Eva</span></h2>
+      <p class="body rv">Recently a parent said to my dad: "How did Nic do it? My daughter is very similar but she hasn't figured out the money making piece."</p>
+      <p class="body rv">We spent two months with Eva going through this process.</p>
+    </div>
+  </section>
+
+  <!-- 20: Eva Quotes -->
+  <section class="slide bg-pink">
+    <div class="stack" style="gap:12px">
+      <div class="label rv">In Her Words</div>
+      <div class="quote-block rv" style="padding:18px 24px">
+        <p style="font-size:clamp(.9rem,1.6vw,1.1rem)">The permission to kind of go crazy with life. My role models have played it safe. I don't know many people who haven't.</p>
+      </div>
+      <div class="slide-arrow rv">&#8595;</div>
+      <div class="quote-block rv" style="padding:18px 24px">
+        <p style="font-size:clamp(.9rem,1.6vw,1.1rem)">Just meeting you and Spiff and seeing you've chosen to live life differently, and you've made money out of it. It's acted as a case study for me and given me the confidence.</p>
+      </div>
+      <div class="slide-arrow rv">&#8595;</div>
+      <div class="quote-block rv" style="padding:18px 24px">
+        <p style="font-size:clamp(.9rem,1.6vw,1.1rem)">I'm feeling more fearless. Let's create a mind map of all the ways I want to live my life. Let's be as imaginative as possible.</p>
+        <div class="attr">Eva, 2 weeks later</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Two Blockers -->
+  <section class="slide">
+    <div class="stack">
+      <div class="label red rv">The Problem With Me Doing This</div>
+      <h2 class="heading rv">Two <span class="red">blockers</span></h2>
+      <div class="cards c2 rv">
+        <div class="card red"><h4>1. 20 Year Olds Are Broke</h4><p>Horrible customer. No income, no savings, mountains of debt. You can't build a business selling to people who can't pay.</p></div>
+        <div class="card red"><h4>2. Their Parents Don't Trust Me</h4><p>A 50 year old parent isn't going to trust a 29 year old in Bali telling their kid to skip university. Not yet.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 25: Meet Parents -->
+  <section class="slide bg-pink">
+    <div class="stack">
+      <div class="label rv">The Solution</div>
+      <h2 class="heading rv">Meet my <span class="pink">mum and dad</span></h2>
+      <p class="body rv">They've got enough money. They're in their 50s. And they're both stuck in Stage 3: Consequences.</p>
+    </div>
+  </section>
+
+  <!-- 26: Dad & Mum -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="cards c2 rv">
+        <div class="card"><h4>Dad</h4><p>Hasn't worked since Covid. He's bored. Fit, mobile, plenty of money. But no purpose, no project, no reason to get out of bed with fire. Missing: <strong>Meaning + Mastery.</strong></p></div>
+        <div class="card"><h4>Mum</h4><p>Doesn't need to work but still does, even though she doesn't enjoy it. Because she's scared of what's next. Missing: <strong>Choice + Meaning.</strong></p></div>
+      </div>
+      <p class="body rv" style="margin-top:14px">They're in <strong>Consequences.</strong> Life fuels are offline. They've sacrificed them for decades. Now they have time and money but don't know what to do with it.</p>
+    </div>
+  </section>
+
+  <!-- 27: Same Process -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <div class="label rv">The Insight</div>
+      <h2 class="heading rv">The same process works for <span class="pink">50+ year olds</span></h2>
+      <p class="body rv">The 6 stages are universal. 20 year olds are reversing school-era suppression before it compounds. 50 year olds are reversing decades of corporate suppression. Same mechanism. Different timescale.</p>
+    </div>
+  </section>
+
+  <!-- 28: Process -->
+  <section class="slide bg-deep">
+    <div class="act">The Process</div>
+    <div class="stack">
+      <div class="label rv">Everyone Starts Here</div>
+      <div class="steps rv">
+        <div class="step"><div class="n">1</div><div class="t"><strong>Experience Game</strong> <span>Discover what lights you up. Map your dome of experiences.</span></div></div>
+        <div class="step"><div class="n">2</div><div class="t"><strong>Create Life Paths</strong> <span>Turn experiences into directions worth pursuing.</span></div></div>
+        <div class="step"><div class="n">3</div><div class="t"><strong>Start Taking Action</strong> <span>Courage challenges. Do the thing. Expand the comfort zone. Get the 4 fuels back online.</span></div></div>
+      </div>
+      <p class="body rv" style="margin-top:14px">Then something interesting happens. <strong>Two tracks emerge.</strong></p>
+    </div>
+  </section>
+
+  <!-- 29: Two Tracks -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv">Two Tracks (Self-Selected)</div>
+      <div class="cards c2 rv">
+        <div class="card green"><h4>Track A: Play</h4><p>Some adults are happy to grow at this as a hobby. They want to <strong>feel alive again</strong> doing the thing they love. The game, the community, and the courage challenges are the full product.</p></div>
+        <div class="card gold"><h4>Track B: Build</h4><p>Some want to go commercial. Create a category. Build something real. For them, we add: <strong>Category Pirates positioning, a knowledge brain, and the Guru Stack</strong> to create every asset they need.</p></div>
+      </div>
+      <p class="body rv" style="margin-top:14px">We don't force everyone through business modules. But we have the full stack if they want it. <strong>Both tracks fund the 20-30 year olds equally.</strong></p>
+    </div>
+  </section>
+
+  <!-- 30: Accountability -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv">Then They Need to Keep Going</div>
+      <h2 class="heading rv">How do we create <span class="pink">accountability?</span></h2>
+      <div class="cards rv">
+        <div class="card"><h4>1. Bootcamp Model</h4><p>Quarterly retreat in Bali as we onboard new people. Wellness, healing, community formation. The glue.</p></div>
+        <div class="card"><h4>2. Financial Investment</h4><p>This program isn't cheap. Skin in the game creates follow-through. People who pay, pay attention.</p></div>
+        <div class="card"><h4>3. Track B: Fun, Not Grunt</h4><p>The builders want to do the strategy, the creativity, the art. Not the execution. So who does the grunt work?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 31: Bridge -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <div class="label rv" style="color:var(--gold);border-color:var(--gold)">The Bridge</div>
+      <h2 class="heading rv">How does this support <span class="pink">Eva</span> and the kids?</h2>
+    </div>
+  </section>
+
+  <!-- 32: Culture Shift -->
+  <section class="slide bg-pink">
+    <div class="stack">
+      <div class="label rv">The Culture Problem</div>
+      <p class="body rv">If parents see 100 twenty year olds living this way, they think: <strong>"Short-sighted. What do they know."</strong></p>
+      <p class="body rv" style="margin-top:12px">If they see 100 people <strong>of their own vintage</strong> doing this and vouching for it?</p>
+      <h3 class="sub rv" style="color:var(--gold);margin-top:16px">They start listening.</h3>
+    </div>
+  </section>
+
+  <!-- 33: The Model -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv">The Model</div>
+      <div class="cards c2 rv">
+        <div class="card"><h4>1. Funding</h4><p>For every adult in the program, it funds <strong>3-5 places</strong> for Eva's of the world to also be in the program. Free or near-free.</p></div>
+        <div class="card"><h4>2. Work Exchange</h4><p>We train the Eva's on AI tools. They're available <strong>1-3 days a week</strong> to execute for the adults. Enough income to survive. Rest of the week: their own flow.</p></div>
+      </div>
+      <p class="body rv" style="margin-top:14px">Adults get accountability + execution.<br>Eva gets income + structure + free access.<br><strong>Both sides win.</strong></p>
+    </div>
+  </section>
+
+  <!-- 34: Innovillage -->
+  <section class="slide">
+    <div class="photo-bg" style="background-image:url('pitch-assets/collage-bamboo.jpg')"></div>
+    <div class="stack">
+      <div class="label rv" style="color:var(--gold);border-color:var(--gold)">The Big Vision</div>
+      <h2 class="heading rv">The <span class="gold">Innovillage</span></h2>
+      <p class="body rv">$500 a week doesn't go far in Australia. $500 a week is enough to <strong>live like a king in Bali.</strong></p>
+      <p class="body rv">We create a village where all the Eva's can use as a home base while they grow.</p>
+    </div>
+  </section>
+
+  <!-- 35: Phase 1 Again -->
+  <section class="slide bg-green">
+    <div class="stack">
+      <div class="label green rv">Going Deeper</div>
+      <h2 class="heading rv">Back to <span class="green">Phase 1</span></h2>
+      <p class="body rv">The reason Phase 1 became Phase 2: <strong>farming.</strong> We could no longer provide for ourselves. The Innovillage could provide:</p>
+      <div class="cards c2 rv" style="margin-top:14px">
+        <div class="card green"><h4>Organic Farming</h4><p>Food costs removed. Grown on site. Phase 1 diet restored.</p></div>
+        <div class="card green"><h4>Solar Energy</h4><p>Electricity costs removed. Self-sufficient. Even more costs eliminated.</p></div>
+      </div>
+      <p class="body rv" style="margin-top:14px">Remove food. Remove energy. Remove rent. What's left is time, community, and freedom. <strong>Close to Phase 1 again.</strong></p>
+    </div>
+  </section>
+
+  <!-- 36: Reverse Journey Intro -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <div class="label rv">How Our System Works</div>
+      <h2 class="heading rv">Life does it <span class="red">forward.</span><br>We do it in <span class="pink">reverse.</span></h2>
+    </div>
+  </section>
+
+  <!-- 37: Forward -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label red rv">Life's Journey (What Happened To You)</div>
+      <div class="steps rv" style="max-width:560px">
+        <div class="step"><div class="n" style="color:var(--green);border-color:var(--green)">1</div><div class="t"><strong>Kids</strong> <span>Living from essence. Pure expression.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--red);border-color:var(--red)">2</div><div class="t"><strong>Suppression</strong> <span>School, culture, "growing up" kills the expression.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--red);border-color:var(--red)">3</div><div class="t"><strong>Consequences</strong> <span>Burnout, disconnection, fuels go offline.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--gold);border-color:var(--gold)">4</div><div class="t"><strong>Search</strong> <span>Courses, therapy, sobriety. Nothing works.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--pink);border-color:var(--pink)">5</div><div class="t"><strong>Challenge</strong> <span>The body in action. Courage challenges.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--gold);border-color:var(--gold)">6</div><div class="t"><strong>Breakthrough</strong> <span>Living from expression again. All fuels online.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 38: Reverse -->
+  <section class="slide bg-pink">
+    <div class="stack">
+      <div class="label rv">Our System (What We Do About It)</div>
+      <div class="steps rv" style="max-width:620px">
+        <div class="step"><div class="n" style="color:var(--gold);border-color:var(--gold)">1</div><div class="t"><strong>Identify the Breakthrough</strong> <span>Experience Game shows you what your alive life looks like. Start with the destination.</span></div></div>
+        <div class="step"><div class="n">2</div><div class="t"><strong>Challenge you to do the thing</strong> <span>Courage challenges expand the comfort zone toward that vision.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--gold);border-color:var(--gold)">3</div><div class="t"><strong>Through action, search what flows</strong> <span>Ease and resistance (EAR) signals reveal what's aligned through lived experience.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--green);border-color:var(--green)">4</div><div class="t"><strong>The 4 fuels come back online</strong> <span>Choice, Connection, Mastery, Meaning start flowing as you act.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--green);border-color:var(--green)">5</div><div class="t"><strong>Override the suppression</strong> <span>Prediction errors rewrite the nervous system's safety rules.</span></div></div>
+        <div class="step"><div class="n" style="color:var(--green);border-color:var(--green)">6</div><div class="t"><strong>Reconnect with essence</strong> <span>Who you were before the suppression. Full circle.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 39: Why Now -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <div class="label rv" style="color:var(--gold);border-color:var(--gold)">Timing</div>
+      <h2 class="heading rv">Why <span class="pink">now?</span></h2>
+      <p class="body rv">We're on the verge of the Phase 2 to Phase 3 innovation flip.</p>
+    </div>
+  </section>
+
+  <!-- 40: Tech Ready -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label rv">Technology Making It Possible</div>
+      <div class="cards rv">
+        <div class="card"><h4>Remote Work</h4><p>Has never been this accessible. Design your life around energy, not geography. The Innovillage becomes possible.</p></div>
+        <div class="card"><h4>AI Execution</h4><p>Has never made execution this easy. A 20 year old with AI tools can do what a marketing team did 5 years ago.</p></div>
+        <div class="card"><h4>Connected to Phase 3</h4><p>Technology now connects us TO Phase 3 solutions instead of pulling us away from them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 41: Population Ready -->
+  <section class="slide bg-s">
+    <div class="stack">
+      <div class="label gold rv">Population Ready For It</div>
+      <div class="stats cols-4 rv">
+        <div class="st bg"><h4 class="gold">Aging + Wealthy</h4><p>Largest wealthy retiree population in history</p></div>
+        <div class="st br"><h4 class="red">77%</h4><p>Not engaged or actively disengaged at work (Gallup, 2023)</p></div>
+        <div class="st br"><h4 class="red">$322B</h4><p>Annual cost of burnout in lost productivity (WHO)</p></div>
+        <div class="st br"><h4 class="red">17%</h4><p>Of Americans report zero close friends, up from 3% in 1990</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 42: Dinner Parties -->
+  <section class="slide">
+    <div class="photo-bg" style="background-image:url('pitch-assets/collage-nic-spiff-crowd.jpg');opacity:.15"></div>
+    <div class="stack">
+      <p class="quote-big rv">I believe we all have an art in life. And when you're at dinner parties, instead of the usual topics, we talk about your flow, your adventure, and what's lighting you up.</p>
+    </div>
+  </section>
+
+  <!-- 43: Dad Quote -->
+  <section class="slide bg-pink">
+    <div class="stack">
+      <div class="quote-block rv" style="border-image:linear-gradient(to bottom,var(--gold),var(--pink)) 1">
+        <p>You have friends you make memories with, and friends you reminisce with. This is to help you keep making memories.</p>
+        <div class="attr">Nic's Dad</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 44: Close -->
+  <section class="slide bg-deep">
+    <div class="stack">
+      <p class="ital rv">Our spirits are having this human journey to feel alive.</p>
+      <h2 class="heading rv">Not be <span class="red">zombies.</span></h2>
+      <div style="margin-top:3vmin" class="rv">
+        <h3 class="sub grad">Find My Flow</h3>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div id="counter"></div>
+<div id="dots"></div>
+<div id="hint">Arrow keys or click edges</div>
+
+<script>
+const S=document.querySelectorAll('.slide');let c=0;
+function go(n){n=Math.max(0,Math.min(n,S.length-1));S[c].classList.remove('active');S[c].querySelectorAll('.rv').forEach(e=>{e.style.animation='none';e.offsetHeight;e.style.animation='';});c=n;S[c].classList.add('active');document.getElementById('progress').style.width=((c/(S.length-1))*100)+'%';document.getElementById('counter').innerHTML='<b>'+(c+1)+'</b> / '+S.length;document.querySelectorAll('#dots button').forEach((d,i)=>d.classList.toggle('on',i===c));
+// Show tree iframe when on that slide
+const iframe=S[c].querySelector('.tree-iframe');if(iframe)iframe.style.opacity='1';
+}
+function next(){go(c+1)}function prev(){go(c-1)}
+const D=document.getElementById('dots');S.forEach((_,i)=>{const b=document.createElement('button');b.onclick=()=>go(i);D.appendChild(b);});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' ')next();if(e.key==='ArrowLeft')prev();});
+let tx=0;document.addEventListener('touchstart',e=>tx=e.touches[0].clientX);document.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(d<-40)next();if(d>40)prev();});
+go(0);
+</script>
+</body>
+</html>
