@@ -57,7 +57,7 @@ export const CATEGORY_DISPLAY = {
     name: 'Movement',
     icon: '🔥',
     color: '#5e17eb',  // Brand purple
-    description: 'Creator Portal actions and Lightning Strikes'
+    description: 'Creator Portal actions and brand activations'
   }
 }
 

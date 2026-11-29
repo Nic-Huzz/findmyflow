@@ -62,18 +62,26 @@ export default function NodeWorkspace() {
 
   return (
     <div className="nw-page">
-      {/* Back button */}
-      <button className="nw-back" onClick={() => { hapticLight(); navigate(`/create/experience/${id}`) }}>
-        ← {experience?.name || 'Back'}
-      </button>
+      {/* Sticky top bar */}
+      <div className="nw-topbar">
+        <button className="nw-back" onClick={() => { hapticLight(); navigate(`/create?pipeline=${id}`) }}>
+          ← {experience?.name || 'Back'}
+        </button>
+      </div>
 
-      {/* Node header showing metric */}
+      {/* Hero header — purple gradient matching ch2-id-hero */}
       <div className="nw-header">
-        <span className="nw-node-icon">{meta?.icon}</span>
-        <div>
-          <div className="nw-node-label">{meta?.label}</div>
-          <div className="nw-node-value">
-            {node?.value ?? '--'} <span>{meta?.sublabel}</span>
+        <div className="nw-header-inner">
+          <span className="nw-node-icon">{meta?.icon}</span>
+          <div>
+            <div className="nw-node-label">{meta?.label}</div>
+            <div className="nw-node-value">
+              {node?.value ?? '--'} <span>{meta?.sublabel}</span>
+            </div>
+          </div>
+          <div className="nw-readiness">
+            <div className="nw-readiness-pct">{node?.readinessPercent ?? 0}%</div>
+            <div className="nw-readiness-label">Ready</div>
           </div>
         </div>
       </div>

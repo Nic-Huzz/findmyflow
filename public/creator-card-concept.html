@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creator Card — Progressive Reveal Concept</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #5e17eb, #E9A23B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 4px;
+  }
+  .subtitle { color: #555; font-size: 12px; margin-bottom: 32px; }
+
+  /* ── Controls ── */
+  .controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .ctrl-btn {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #12122a;
+    color: #aaa;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .ctrl-btn:hover { border-color: #5e17eb; color: #fff; }
+  .ctrl-btn.active { background: #5e17eb; border-color: #5e17eb; color: #fff; }
+  .ctrl-btn.reset { border-color: #ef4444; color: #ef4444; }
+  .ctrl-btn.reset:hover { background: #ef4444; color: #fff; }
+
+  /* ── Card Container ── */
+  .card-wrap {
+    perspective: 1000px;
+    margin-bottom: 32px;
+  }
+  .card {
+    width: 380px;
+    min-height: 560px;
+    border-radius: 20px;
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    background: #12122a;
+  }
+
+  /* Rarity borders */
+  .card.common {
+    border: 2px solid #333;
+  }
+  .card.uncommon {
+    border: 2px solid transparent;
+    background-image: linear-gradient(#12122a, #12122a), linear-gradient(135deg, #666, #aaa, #666);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+  .card.rare {
+    border: 2px solid transparent;
+    background-image: linear-gradient(#12122a, #12122a), linear-gradient(135deg, #E9A23B, #f5d78e, #E9A23B);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 20px rgba(233,162,59,0.15);
+  }
+  .card.legendary {
+    border: 2px solid transparent;
+    background-image: linear-gradient(#12122a, #12122a), linear-gradient(135deg, #5e17eb, #E9A23B, #22c55e, #5e17eb);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    box-shadow: 0 0 30px rgba(94,23,235,0.2), 0 0 60px rgba(233,162,59,0.1);
+    animation: holographic 3s ease-in-out infinite;
+  }
+  @keyframes holographic {
+    0%, 100% { filter: hue-rotate(0deg); }
+    50% { filter: hue-rotate(15deg); }
+  }
+
+  /* ── Card Header ── */
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .card-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #5e17eb, #E9A23B);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: white;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+  .card-name {
+    font-size: 20px;
+    font-weight: 800;
+    color: #fff;
+  }
+  .card-type {
+    font-size: 11px;
+    color: #E9A23B;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+  .card-rarity {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .card-rarity.common { background: rgba(255,255,255,0.05); color: #555; }
+  .card-rarity.uncommon { background: rgba(170,170,170,0.1); color: #aaa; }
+  .card-rarity.rare { background: rgba(233,162,59,0.15); color: #E9A23B; }
+  .card-rarity.legendary { background: linear-gradient(135deg, rgba(94,23,235,0.2), rgba(233,162,59,0.2)); color: #f5d78e; }
+
+  /* ── Slots ── */
+  .slot {
+    margin-bottom: 12px;
+    border-radius: 12px;
+    padding: 14px 16px;
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Ghost state */
+  .slot.ghost {
+    background: rgba(255,255,255,0.02);
+    border: 1px dashed #2a2a4a;
+  }
+  .slot.ghost .slot-label { color: #444; }
+  .slot.ghost .slot-prompt { color: #333; font-style: italic; }
+  .slot.ghost .slot-value { display: none; }
+  .slot.ghost .slot-icon { opacity: 0.2; }
+
+  /* Stamping state */
+  .slot.stamping {
+    background: rgba(94,23,235,0.08);
+    border: 1px solid rgba(94,23,235,0.3);
+    animation: stampIn 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .slot.stamping .slot-prompt { display: none; }
+  @keyframes stampIn {
+    0% { transform: scale(1.05); opacity: 0; border-color: rgba(233,162,59,0.8); background: rgba(233,162,59,0.15); }
+    50% { transform: scale(1.02); border-color: rgba(233,162,59,0.4); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Filled state */
+  .slot.filled {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid #222;
+  }
+  .slot.filled .slot-prompt { display: none; }
+
+  .slot-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .slot-icon { font-size: 16px; transition: opacity 0.3s; }
+  .slot-label {
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #888;
+    transition: color 0.3s;
+  }
+  .slot-prompt {
+    font-size: 12px;
+    color: #444;
+    margin-top: 2px;
+  }
+  .slot-value {
+    font-size: 13px;
+    color: #ddd;
+    line-height: 1.5;
+    margin-top: 2px;
+  }
+  .slot-value strong { color: #fff; }
+  .slot-value .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    margin: 2px 4px 2px 0;
+  }
+  .slot-value .tag-purple { background: rgba(94,23,235,0.15); color: #a78bfa; }
+  .slot-value .tag-gold { background: rgba(233,162,59,0.15); color: #E9A23B; }
+  .slot-value .tag-green { background: rgba(34,197,94,0.15); color: #22c55e; }
+
+  /* ── Progress Bar ── */
+  .progress-wrap {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #1a1a3e;
+  }
+  .progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #555;
+    margin-bottom: 6px;
+  }
+  .progress-bar {
+    height: 4px;
+    background: #1a1a3e;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.6s cubic-bezier(0.23, 1, 0.32, 1), background 0.6s;
+    background: linear-gradient(90deg, #5e17eb, #E9A23B);
+  }
+
+  /* ── Explanation ── */
+  .explanation {
+    max-width: 480px;
+    margin-top: 32px;
+  }
+  .exp-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #ccc;
+    margin-bottom: 12px;
+  }
+  .exp-section {
+    margin-bottom: 16px;
+  }
+  .exp-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #E9A23B;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .exp-text {
+    font-size: 12px;
+    color: #888;
+    line-height: 1.6;
+  }
+  .exp-text strong { color: #ccc; }
+
+  /* ── Stamp sound indicator ── */
+  .stamp-indicator {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 8px 16px;
+    background: rgba(94,23,235,0.9);
+    color: white;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.3s;
+    pointer-events: none;
+  }
+  .stamp-indicator.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<h1>Creator Card Concept</h1>
+<p class="subtitle">Progressive reveal for silent disco facilitators. Click slots to simulate filling them in.</p>
+
+<div class="controls">
+  <button class="ctrl-btn" onclick="revealNext()">Stamp Next Slot</button>
+  <button class="ctrl-btn" onclick="revealAll()">Fill All</button>
+  <button class="ctrl-btn reset" onclick="resetAll()">Reset Card</button>
+</div>
+
+<div class="stamp-indicator" id="stampIndicator">Stamped!</div>
+
+<div class="card-wrap">
+  <div class="card common" id="creatorCard">
+    <div class="card-rarity common" id="rarityBadge">Common</div>
+
+    <!-- Header -->
+    <div class="card-header">
+      <div class="card-avatar" id="cardAvatar">?</div>
+      <div>
+        <div class="card-name" id="cardName">Your Creator Card</div>
+        <div class="card-type" id="cardType">Silent Disco Facilitator</div>
+      </div>
+    </div>
+
+    <!-- Slot 1: Your Experience -->
+    <div class="slot ghost" id="slot-experience" onclick="toggleSlot('experience')">
+      <div class="slot-header">
+        <span class="slot-icon">🎧</span>
+        <span class="slot-label">Your Experience</span>
+      </div>
+      <div class="slot-prompt">What kind of events do you run?</div>
+      <div class="slot-value">
+        <strong>Silent Disco Yoga + Dance Parties</strong><br>
+        <span class="tag tag-purple">Outdoor</span>
+        <span class="tag tag-purple">30-80 people</span>
+        <span class="tag tag-purple">Weekly</span>
+      </div>
+    </div>
+
+    <!-- Slot 2: Your Edge -->
+    <div class="slot ghost" id="slot-edge" onclick="toggleSlot('edge')">
+      <div class="slot-header">
+        <span class="slot-icon">💎</span>
+        <span class="slot-label">Your Edge</span>
+      </div>
+      <div class="slot-prompt">What makes your events different from every other silent disco?</div>
+      <div class="slot-value">
+        <strong>"We don't just play music. We guide a 90-minute emotional journey through 3 channels, from grounding to euphoria."</strong><br>
+        <div style="margin-top: 6px;">
+          <span class="tag tag-gold">Rule break: Emotional arc, not just a playlist</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slot 3: Your Audience -->
+    <div class="slot ghost" id="slot-audience" onclick="toggleSlot('audience')">
+      <div class="slot-header">
+        <span class="slot-icon">👥</span>
+        <span class="slot-label">Your Audience</span>
+      </div>
+      <div class="slot-prompt">Who comes to your events? Who do you want more of?</div>
+      <div class="slot-value">
+        <span class="tag tag-green">Yoga community</span>
+        <span class="tag tag-green">Wellness seekers</span>
+        <span class="tag tag-green">Hens parties</span>
+        <span class="tag tag-green">Corporate teams</span>
+        <br>
+        <div style="margin-top: 6px; font-size: 11px; color: #888;">Want more of: <strong style="color: #E9A23B;">Corporate bookings</strong> (higher revenue, repeat quarterly)</div>
+      </div>
+    </div>
+
+    <!-- Slot 4: Your Reach -->
+    <div class="slot ghost" id="slot-reach" onclick="toggleSlot('reach')">
+      <div class="slot-header">
+        <span class="slot-icon">📡</span>
+        <span class="slot-label">Your Reach</span>
+      </div>
+      <div class="slot-prompt">How do people find out about your events?</div>
+      <div class="slot-value">
+        <strong>Instagram Reels + Word of Mouth</strong><br>
+        <div style="margin-top: 4px; font-size: 11px; color: #888;">
+          Best content: <strong style="color: #ccc;">Behind-the-scenes setup videos</strong><br>
+          Biggest referrer: <strong style="color: #ccc;">Yoga studios sharing your posts</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slot 5: Your Numbers -->
+    <div class="slot ghost" id="slot-numbers" onclick="toggleSlot('numbers')">
+      <div class="slot-header">
+        <span class="slot-icon">📊</span>
+        <span class="slot-label">Your Numbers</span>
+      </div>
+      <div class="slot-prompt">How many events have you run? How full are they?</div>
+      <div class="slot-value">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+          <div style="text-align: center;">
+            <div style="font-size: 20px; font-weight: 800; color: #E9A23B;">12</div>
+            <div style="font-size: 9px; color: #666;">Events Run</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 20px; font-weight: 800; color: #22c55e;">73%</div>
+            <div style="font-size: 9px; color: #666;">Avg Fill Rate</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 20px; font-weight: 800; color: #a78bfa;">340</div>
+            <div style="font-size: 9px; color: #666;">Total Attendees</div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 20px; font-weight: 800; color: #60a5fa;">28%</div>
+            <div style="font-size: 9px; color: #666;">Come Back</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slot 6: Your Next Level -->
+    <div class="slot ghost" id="slot-nextlevel" onclick="toggleSlot('nextlevel')">
+      <div class="slot-header">
+        <span class="slot-icon">🚀</span>
+        <span class="slot-label">Your Next Level</span>
+      </div>
+      <div class="slot-prompt">What does scaling look like for you?</div>
+      <div class="slot-value">
+        <strong>From weekend side-hustle to full-time events business</strong><br>
+        <div style="margin-top: 6px; font-size: 11px;">
+          <span class="tag tag-gold">Goal: 4 events/month</span>
+          <span class="tag tag-green">Goal: $5K/month revenue</span>
+        </div>
+        <div style="margin-top: 6px; font-size: 11px; color: #888;">
+          Biggest blocker: <strong style="color: #ef4444;">Marketing. I can run great events but nobody knows about them.</strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span id="progressText">0 of 6 discovered</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Explanation -->
+<div class="explanation">
+  <div class="exp-title">How it works</div>
+
+  <div class="exp-section">
+    <div class="exp-label">The Flow</div>
+    <div class="exp-text">
+      Facilitator signs up after ordering headphones. They land on <strong>/try/creator-card</strong> and see a blank card with 6 ghost slots. Each slot has a question that pulls them into a short guided flow. They can do them in order or pick what calls to them. Every time they finish a section and return, the new data <strong>stamps into the card</strong> with a satisfying animation.
+    </div>
+  </div>
+
+  <div class="exp-section">
+    <div class="exp-label">Card Rarity (Completeness)</div>
+    <div class="exp-text">
+      <strong>Common</strong> (0-2 slots): plain border. You're just getting started.<br>
+      <strong>Uncommon</strong> (3-4 slots): silver shimmer. Your card is taking shape.<br>
+      <strong>Rare</strong> (5 slots): gold border. Almost there. One more section.<br>
+      <strong>Legendary</strong> (all 6): holographic rainbow. Your complete creator identity. Shareable.
+    </div>
+  </div>
+
+  <div class="exp-section">
+    <div class="exp-label">The 6 Slots</div>
+    <div class="exp-text">
+      <strong>🎧 Your Experience</strong> — what you run, format, size, frequency. Quick form or voice input.<br>
+      <strong>💎 Your Edge</strong> — the Remarkable Results flow, simplified. What makes yours different?<br>
+      <strong>👥 Your Audience</strong> — who comes now, who you want. Adapted from Life Map problems.<br>
+      <strong>📡 Your Reach</strong> — how people find you. The Narrative Builder, simplified.<br>
+      <strong>📊 Your Numbers</strong> — auto-filled from events they log in the Experiences tab.<br>
+      <strong>🚀 Your Next Level</strong> — what scaling means for them. Scale Diagnostic, simplified.
+    </div>
+  </div>
+
+  <div class="exp-section">
+    <div class="exp-label">Voice vs Click</div>
+    <div class="exp-text">
+      <strong>Your Experience</strong> and <strong>Your Audience</strong> work great as voice ("Tell me about your events"). These are discovery questions with no right answer.<br><br>
+      <strong>Your Edge</strong> needs the structured Remarkable flow (Project → Problem → Assumption → Two Worlds → Different). Click-through with AI suggestions pre-filled from their voice answers.<br><br>
+      <strong>Your Numbers</strong> auto-fills from event data. No input needed once they log events.<br><br>
+      <strong>Your Reach</strong> and <strong>Your Next Level</strong> are hybrid. Start conversational, capture structured.
+    </div>
+  </div>
+
+  <div class="exp-section">
+    <div class="exp-label">Why This Works for Facilitators</div>
+    <div class="exp-text">
+      They already run events. They don't need self-discovery, they need <strong>clarity on their business</strong>. The card gives them a one-pager they can look at and think: "This is what I do, this is why it's different, this is where I'm going." It's a business mirror, not a personality quiz.
+    </div>
+  </div>
+</div>
+
+<script>
+  const SLOTS = ['experience', 'edge', 'audience', 'reach', 'numbers', 'nextlevel'];
+  const RARITY_THRESHOLDS = [
+    { min: 0, label: 'Common', cls: 'common' },
+    { min: 3, label: 'Uncommon', cls: 'uncommon' },
+    { min: 5, label: 'Rare', cls: 'rare' },
+    { min: 6, label: 'Legendary', cls: 'legendary' },
+  ];
+
+  let filledSlots = new Set();
+
+  function getFilledCount() { return filledSlots.size; }
+
+  function updateCard() {
+    const count = getFilledCount();
+    const pct = Math.round((count / SLOTS.length) * 100);
+
+    // Progress
+    document.getElementById('progressText').textContent = `${count} of ${SLOTS.length} discovered`;
+    document.getElementById('progressPct').textContent = `${pct}%`;
+    document.getElementById('progressFill').style.width = `${pct}%`;
+
+    // Rarity
+    let rarity = RARITY_THRESHOLDS[0];
+    for (const r of RARITY_THRESHOLDS) {
+      if (count >= r.min) rarity = r;
+    }
+    const card = document.getElementById('creatorCard');
+    const badge = document.getElementById('rarityBadge');
+    card.className = `card ${rarity.cls}`;
+    badge.className = `card-rarity ${rarity.cls}`;
+    badge.textContent = rarity.label;
+
+    // Avatar update
+    const avatar = document.getElementById('cardAvatar');
+    if (count >= 1) {
+      avatar.textContent = 'SJ';
+      avatar.style.fontSize = '22px';
+    } else {
+      avatar.textContent = '?';
+      avatar.style.fontSize = '28px';
+    }
+
+    // Name update
+    const name = document.getElementById('cardName');
+    if (count >= 1) {
+      name.textContent = 'Sarah J.';
+    } else {
+      name.textContent = 'Your Creator Card';
+    }
+  }
+
+  function showStampIndicator() {
+    const el = document.getElementById('stampIndicator');
+    el.classList.add('show');
+    setTimeout(() => el.classList.remove('show'), 1200);
+  }
+
+  function stampSlot(slotId) {
+    if (filledSlots.has(slotId)) return;
+    filledSlots.add(slotId);
+
+    const el = document.getElementById(`slot-${slotId}`);
+    el.className = 'slot stamping';
+    showStampIndicator();
+
+    setTimeout(() => {
+      el.className = 'slot filled';
+    }, 600);
+
+    updateCard();
+  }
+
+  function unstampSlot(slotId) {
+    filledSlots.delete(slotId);
+    const el = document.getElementById(`slot-${slotId}`);
+    el.className = 'slot ghost';
+    updateCard();
+  }
+
+  function toggleSlot(slotId) {
+    if (filledSlots.has(slotId)) {
+      unstampSlot(slotId);
+    } else {
+      stampSlot(slotId);
+    }
+  }
+
+  function revealNext() {
+    for (const slot of SLOTS) {
+      if (!filledSlots.has(slot)) {
+        stampSlot(slot);
+        return;
+      }
+    }
+  }
+
+  function revealAll() {
+    let delay = 0;
+    for (const slot of SLOTS) {
+      if (!filledSlots.has(slot)) {
+        setTimeout(() => stampSlot(slot), delay);
+        delay += 500;
+      }
+    }
+  }
+
+  function resetAll() {
+    for (const slot of SLOTS) {
+      unstampSlot(slot);
+    }
+  }
+</script>
+
+</body>
+</html>

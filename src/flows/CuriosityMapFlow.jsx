@@ -54,6 +54,8 @@ const CLUSTER_ICONS = {
   fire: '\u{1F525}',
   healing: '\u{1F49C}',
   threat: '\u26A1',
+  play: '\u{1F3AE}',
+  rest: '\u{1F31C}',
   default: '\u2728',
 }
 

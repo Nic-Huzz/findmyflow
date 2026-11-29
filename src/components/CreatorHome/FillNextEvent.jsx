@@ -11,11 +11,11 @@ import { daysUntil } from '../../hooks/useExperienceData'
 import { hapticLight } from '../../lib/haptics'
 
 const NEXT_STEP_COPY = {
-  attract: { strong: 'post your attract content', rest: 'Get the word out so people know it is happening.' },
-  capture: { strong: 'set up your capture step', rest: 'Give interested people a place to leave their details.' },
+  attract: { strong: 'post about your event', rest: 'Get the word out so people know it is happening.' },
+  capture: { strong: 'collect people\'s details', rest: 'Give interested people a place to leave their details.' },
   convert: { strong: 'turn interest into tickets', rest: 'Follow up with everyone who showed interest.' },
   deliver: { strong: 'get ready to deliver', rest: 'Tick off your run sheet so the day runs smooth.' },
-  grow: { strong: 'plan your grow step', rest: 'Set up how people bring their friends next time.' },
+  grow: { strong: 'follow up with attendees', rest: 'Set up how people bring their friends next time.' },
 }
 
 export default function FillNextEvent({ experience, onOpen, isStale }) {

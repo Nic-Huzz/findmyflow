@@ -829,6 +829,19 @@ button.ch2-see-more:hover {
   background: rgba(233, 162, 59, 0.12);
 }
 
+/* North Stars in hero */
+.ch2-hero-stars {
+  display: flex; gap: 8px; flex-wrap: wrap;
+  margin-top: 10px; padding: 0 4px;
+}
+.ch2-hero-stars .ch2-star {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+.ch2-hero-stars .ch2-star-name {
+  color: rgba(255, 255, 255, 0.9);
+}
+
 /* ═══ PHASE 2: CARD HEADERS + BADGES ═══ */
 .ch2-card-header {
   display: flex; align-items: center; justify-content: space-between;

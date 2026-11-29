@@ -9,9 +9,9 @@
 // certification: true = hidden in v1, shown in certification tier
 export const NODE_MODULES = {
   attract: [
-    { key: 'attraction_offer', name: 'Attraction Stack', icon: '🎁', desc: 'Choose your attraction strategies', route: '/create/attraction-stack' },
-    { key: 'leads_strategy', name: 'Leads Strategy', icon: '📢', desc: 'Define where your audience hangs out', route: '/leads-strategy' },
-    { key: 'blow_up_brand', name: 'Blow Up Your Brand', icon: '🔥', desc: 'Find your remarkable angle', route: '/create/remarkable' },
+    { key: 'attraction_offer', name: 'Ways to Attract People', icon: '🎁', desc: 'Choose your attraction strategies', route: '/create/attraction-stack' },
+    { key: 'leads_strategy', name: 'Find Your Attendees', icon: '📢', desc: 'Find where your audience hangs out', route: '/leads-strategy' },
+    { key: 'blow_up_brand', name: 'Amplify Your Brand', icon: '🔥', desc: 'Find your remarkable angle', route: '/create/remarkable' },
     { key: 'validation', name: 'Validation', icon: '🔍', desc: 'Deep audience research', route: '/validation-flows', multi: 'Capture, Convert', certification: true },
   ],
   capture: [
@@ -27,7 +27,7 @@ export const NODE_MODULES = {
     { key: 'testing', name: 'Testing', icon: '🔬', desc: 'Test with real users', route: '/testing-explainer', multi: 'Convert', certification: true },
   ],
   grow: [
-    { key: 'scale_income', name: 'Scale Income', icon: '📈', desc: 'See your 3-layer offer stack', route: '/create/scale-income' },
+    { key: 'scale_income', name: 'Grow Your Earnings', icon: '📈', desc: 'See your three offer layers', route: '/create/scale-income' },
     { key: 'upsell', name: 'Upsell Offer', icon: '⬆️', desc: 'Design your upsell', route: '/upsell-offer', certification: true },
     { key: 'downsell', name: 'Downsell Offer', icon: '⬇️', desc: 'Design your downsell', route: '/downsell-offer', certification: true },
     { key: 'continuity', name: 'Continuity Offer', icon: '🔁', desc: 'Design recurring offer', route: '/continuity-offer', certification: true },
@@ -70,9 +70,9 @@ export const NODE_CHECKLIST = {
 
 // Node labels and icons for display
 export const NODE_META = {
-  attract: { label: 'Attract', icon: '📣', sublabel: 'reach' },
-  capture: { label: 'Capture', icon: '🔗', sublabel: 'signups' },
-  convert: { label: 'Convert', icon: '💰', sublabel: 'revenue' },
-  deliver: { label: 'Deliver', icon: '🎪', sublabel: 'showed up' },
-  grow: { label: 'Grow', icon: '🌱', sublabel: 'follow-up' },
+  attract: { label: 'Tell People', icon: '📣', sublabel: 'reach' },
+  capture: { label: 'Get Details', icon: '🔗', sublabel: 'signups' },
+  convert: { label: 'Fill Spots', icon: '💰', sublabel: 'tickets' },
+  deliver: { label: 'Show Time', icon: '🎪', sublabel: 'until' },
+  grow: { label: 'Keep Connected', icon: '🌱', sublabel: 'after' },
 }

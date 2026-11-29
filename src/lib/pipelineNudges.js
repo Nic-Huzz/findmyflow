@@ -15,13 +15,13 @@ export function getNodeNudge(node, experience, isModuleComplete, wahoos, checkli
   switch (node.key) {
     case 'attract':
       if (!hasMetrics && !isModuleComplete('blow_up_brand'))
-        return { text: 'Find your angle first, then start attracting.', cta: 'Blow Up Your Brand', route: '/create/remarkable' }
+        return { text: 'Find what makes you different first, then start attracting.', cta: 'Amplify Your Brand', route: '/create/remarkable' }
       if (!hasMetrics && days !== null && days < 14)
         return { text: 'Your event is soon and nobody knows. Start with warm outreach.', cta: null }
       if (!hasMetrics)
         return { text: 'Log your first attraction activity to start tracking.', cta: null }
       if (val > 0 && wahoos.length === 0)
-        return { text: 'People are seeing you. A Wahoo will make you stand out.', cta: 'Design a Wahoo', route: '/create/strike' }
+        return { text: 'People are seeing you. A Brand Activation will make you stand out.', cta: 'Design a Brand Activation', route: '/create/strike' }
       return null
     case 'capture':
       if (val === 0)
@@ -29,7 +29,7 @@ export function getNodeNudge(node, experience, isModuleComplete, wahoos, checkli
       return null
     case 'convert':
       if (val === 0 && days !== null && days < 7)
-        return { text: 'Event is soon. Send a direct pitch to your warmest leads.', cta: null }
+        return { text: 'Event is soon. Send a direct pitch to the people most likely to come.', cta: null }
       if (val === 0)
         return { text: 'No tickets sold yet. Log your first sale.', cta: null }
       return null

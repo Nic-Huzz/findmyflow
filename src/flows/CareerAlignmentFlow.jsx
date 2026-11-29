@@ -29,7 +29,7 @@ const NS_STATES = [
 const CLUSTER_ICONS = {
   movement: '\u{1F3C3}', nourishment: '\u{1F33F}', tools: '\u{1F9E0}', status: '\u2728',
   bonds: '\u{1F91D}', shelter: '\u{1F3E1}', story: '\u{1F4D6}', fire: '\u{1F525}',
-  healing: '\u{1F49C}', threat: '\u26A1', default: '\u2728',
+  healing: '\u{1F49C}', threat: '\u26A1', play: '\u{1F3AE}', rest: '\u{1F31C}', default: '\u2728',
 }
 
 export default function CareerAlignmentFlow() {

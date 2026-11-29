@@ -213,7 +213,7 @@ export default function StrikeDesignFlow() {
         description: [strikeDescription, captureMethod ? `Capture: ${captureMethod}` : ''].filter(Boolean).join('\n') || null,
         source_type: 'movement',
         source_value: 'remarkable_angle',
-        source_label: movement?.ruleStatement || 'Lightning Strike',
+        source_label: movement?.ruleStatement || 'Brand Activation',
         source_id: remarkableAngleId || null,
         visibility_layer: 'authority',
         status: 'active',

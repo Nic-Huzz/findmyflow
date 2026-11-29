@@ -37,6 +37,8 @@ const PROBLEM_BRANCH_MAP = {
   world_losing: ['fire', 'threat'],
   people_treated_unfairly: ['healing', 'status', 'bonds'],
   feeling_lost: ['healing', 'story'],
+  voice_taken: ['healing', 'story'],
+  life_not_yours: ['healing', 'story'],
 }
 
 // Career label → branch keyword matching
@@ -51,12 +53,14 @@ const CAREER_BRANCH_KEYWORDS = {
   shelter: ['architect', 'property', 'interior', 'real estate', 'housing', 'building'],
   fire: ['energy', 'sustainability', 'climate', 'solar', 'power'],
   threat: ['security', 'police', 'military', 'safety', 'defense'],
+  play: ['game', 'sport', 'music', 'festival', 'creative', 'improv', 'comedy', 'play', 'fun'],
+  rest: ['sleep', 'rest', 'dream', 'meditation', 'retreat', 'recovery', 'stillness', 'sabbatical'],
 }
 
 // Skill cluster label → branch keyword matching
 const SKILL_BRANCH_KEYWORDS = {
   healing: ['transform', 'healing', 'emotional', 'subconscious', 'alchemist', 'nervous system', 'therapy'],
-  movement: ['movement', 'dance', 'embodied', 'physical', 'play', 'sport', 'presence'],
+  movement: ['movement', 'dance', 'embodied', 'physical', 'presence'],
   bonds: ['community', 'experience', 'facilitat', 'event', 'catalyst', 'joy', 'connect'],
   story: ['storytell', 'teaching', 'writing', 'present', 'speak', 'narrative', 'guide'],
   tools: ['build', 'innovation', 'startup', 'coding', 'visionary', 'architect', 'creator'],
@@ -65,6 +69,8 @@ const SKILL_BRANCH_KEYWORDS = {
   shelter: ['architect', 'space', 'interior'],
   fire: ['energy', 'sustainability'],
   threat: ['security', 'resilience', 'protect'],
+  play: ['play', 'game', 'sport', 'music', 'improv', 'comedy', 'fun', 'festival'],
+  rest: ['rest', 'sleep', 'dream', 'meditat', 'stillness', 'recovery', 'retreat'],
 }
 
 function matchCareerToBranches(label) {
@@ -131,7 +137,7 @@ export function useBranchScoring() {
 
         // ── Score accumulation ──
         const scores = {}
-        const ALL_BRANCHES = ['movement', 'nourishment', 'tools', 'status', 'bonds', 'shelter', 'story', 'fire', 'healing', 'threat']
+        const ALL_BRANCHES = ['movement', 'nourishment', 'tools', 'status', 'bonds', 'shelter', 'story', 'fire', 'healing', 'threat', 'play', 'rest']
         ALL_BRANCHES.forEach(b => { scores[b] = 0 })
 
         const addScore = (branch, weight) => {
@@ -155,7 +161,7 @@ export function useBranchScoring() {
         careers.forEach(career => {
           if (!career?.label) return
           const branches = matchCareerToBranches(career.label)
-          const weight = career.predictedState === 'vibe' ? 2 : 1.5
+          const weight = ['vibe', 'vibe_rise'].includes(career.predictedState) ? 2 : 1.5
           branches.forEach(b => addScore(b, weight))
         })
 
@@ -163,8 +169,8 @@ export function useBranchScoring() {
         // Use quest.branch field (AI-classified) when available, fall back to label keyword matching
         quests.forEach(q => {
           if (q.status !== 'active') return // only score active quests for base signal
-          const branches = q.branch ? [q.branch] : matchCareerToBranches(q.label)
-          const weight = q.predicted_state === 'vibe' ? 3 : 2
+          const branches = q.branch && q.branch.length ? (Array.isArray(q.branch) ? q.branch : [q.branch]) : matchCareerToBranches(q.label)
+          const weight = ['vibe', 'vibe_rise'].includes(q.predicted_state) ? 3 : 2
           branches.forEach(b => addScore(b, weight))
         })
 
@@ -325,7 +331,7 @@ export function useBranchScoring() {
         const topPersona = Object.entries(personaScores).sort(([,a],[,b]) => b - a)[0]?.[0]
 
         // ── Monopoly rarity (exact combination: skill × problem × persona) ──
-        // 10 skills × 12 problems × 12 personas = 1,440 positions vs 299 profiles
+        // 12 branches × 12 problems × 12 personas = 1,728 positions vs 325 profiles
         let rarity = null
         const topSkill = Object.entries(skillCounts).sort(([,a],[,b]) => b - a)[0]?.[0]
         const topProblem = Object.entries(problemCounts).sort(([,a],[,b]) => b - a)[0]?.[0]

@@ -598,7 +598,7 @@ export default function NarrativeBuilderFlow() {
     return (
       <div className="nbf">
         <div className="nbf-container nbf-screen">
-          <div className="nbf-step-badge">Tribal Language</div>
+          <div className="nbf-step-badge">How Your People Talk</div>
           <h2 className="nbf-heading">Give your people <span className="nbf-gold">words</span></h2>
 
           {ruleStatement && (
@@ -678,13 +678,13 @@ export default function NarrativeBuilderFlow() {
     return (
       <div className="nbf">
         <div className="nbf-container nbf-screen">
-          <div className="nbf-step-badge">Cosign</div>
+          <div className="nbf-step-badge">Collaborations</div>
           <h2 className="nbf-heading">Who gives your audience <span className="nbf-gold">permission</span>?</h2>
 
-          <p className="nbf-edu">A cosign isn't a celebrity endorsement. It's someone your specific audience trusts who says "this is real." It could be a local doctor, a respected teacher, a well-known coach in your niche. The status is relative to YOUR people, not the whole world.</p>
+          <p className="nbf-edu">This isn't about celebrity endorsements. It's about finding someone your audience already trusts who says "this is real." It could be a local doctor, a respected teacher, a well-known coach in your niche. The status is relative to YOUR people, not the whole world.</p>
 
           <div className="nbf-insight">
-            Some movements grew without any elite cosign at all. Sourdough revival spread through home bakers. Parkrun spread through communities. But when a cosign lands, it speeds everything up 10x. Joe Rogan doing Wim Hof on camera. Navy SEALs doing CrossFit. That one signal: "if THEY do it, it can't be weird."
+            Some movements grew without any big collaboration at all. Sourdough revival spread through home bakers. Parkrun spread through communities. But when the right collaboration lands, it speeds everything up 10x. Joe Rogan doing Wim Hof on camera. Navy SEALs doing CrossFit. That one signal: "if THEY do it, it can't be weird."
           </div>
 
           <div className="nbf-ref-section">
@@ -799,7 +799,7 @@ export default function NarrativeBuilderFlow() {
 
             {editCosign && (
               <div className="nbf-narrative-section">
-                <div className="nbf-narrative-label">The Cosign</div>
+                <div className="nbf-narrative-label">Collaborations</div>
                 {editing ? (
                   <textarea className="nbf-input" value={editCosign} onChange={e => setEditCosign(e.target.value)} rows={2} />
                 ) : (

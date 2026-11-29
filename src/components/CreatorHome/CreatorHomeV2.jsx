@@ -109,11 +109,12 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
   const { user } = useAuth()
   const userId = user?.id
   const navigate = useNavigate()
-  const [activeTab, setActiveTab] = useState(defaultTab)
+  const _pipelineParam = new URLSearchParams(window.location.search).get('pipeline')
+  const [activeTab, setActiveTab] = useState(_pipelineParam ? 'experiences' : defaultTab)
   const [identitySubTab, setIdentitySubTab] = useState('playbook')
   const [showSkillsExpanded, setShowSkillsExpanded] = useState(false)
   const [loading, setLoading] = useState(true)
-  const [selectedExperienceId, setSelectedExperienceId] = useState(null)
+  const [selectedExperienceId, setSelectedExperienceId] = useState(_pipelineParam || null)
   const [showShareCard, setShowShareCard] = useState(false)
   const [showAllPast, setShowAllPast] = useState(false)
   const [igRefreshKey, setIgRefreshKey] = useState(0)
@@ -207,6 +208,8 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
     .sort((a, b) => new Date(b.experience_date || b.updated_at || 0) - new Date(a.experience_date || a.updated_at || 0))
 
   const [dashboardKPIs, setDashboardKPIs] = useState({ totalAttendees: 0, repeatRate: 0 })
+  const [perExpAttendees, setPerExpAttendees] = useState({})
+  const [reachValue, setReachValue] = useState(null)
   const [checklistCounts, setChecklistCounts] = useState({})
   const [ticketCounts, setTicketCounts] = useState({})
   const [activePlays, setActivePlays] = useState([])
@@ -359,6 +362,26 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
       setDashboardKPIs({ totalAttendees: localTotalAttendees, repeatRate: localRepeatRate })
       setRepeatAttendeeCount(localRepeats)
 
+      // Per-experience attendee counts (for low-attendance reframe)
+      if (attendeeRows?.length) {
+        const expCounts = {}
+        attendeeRows.forEach(a => { if (a.experience_id) expCounts[a.experience_id] = (expCounts[a.experience_id] || 0) + 1 })
+        setPerExpAttendees(expCounts)
+      }
+
+      // Instagram reach for spider chart (7-day avg)
+      const sevenDaysAgo = new Date()
+      sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7)
+      const { data: reachRows } = await supabase
+        .from('instagram_metrics')
+        .select('reach')
+        .eq('user_id', userId)
+        .gte('date', sevenDaysAgo.toISOString().split('T')[0])
+      if (reachRows?.length) {
+        const avg = Math.round(reachRows.reduce((sum, r) => sum + (r.reach || 0), 0) / reachRows.length)
+        setReachValue(avg)
+      }
+
       // creatorXP and maxTicketPrice moved to useEffect — see below
 
       // Instagram connection check
@@ -447,7 +470,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
 
   const threePercentChain = past
     .filter(e => e.three_percent_note)
-    .map((e, i) => ({ num: past.filter(x => x.three_percent_note).length - i, note: e.three_percent_note, name: e.name, date: e.experience_date, attendees: e.attendee_count }))
+    .map((e, i) => ({ num: past.filter(x => x.three_percent_note).length - i, note: e.three_percent_note, name: e.name, date: e.experience_date, attendees: perExpAttendees[e.id] || 0 }))
 
   // Creator Insight Drops (G16) — template-based, 1 per session
   const { insight: creatorInsight, dismissInsight: dismissCreatorInsight } = useCreatorInsightDrops({
@@ -474,7 +497,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
     pipelineReadiness: nearestUpcoming ? (nearestAttractDone > 0 ? Math.min(100, nearestAttractDone * 20) : 0) : 0,
     daysSinceActivity: daysSinceLastActivity,
     threePercentCount: threePercentChain.length,
-    hasSoldOut: false, // TODO: compute from capacity vs attendees
+    hasSoldOut: upcoming.some(e => e.capacity > 0 && (ticketCounts[e.id] ?? 0) >= e.capacity),
     hasScaleScore,
     quarterlyPlansEmpty: getGamificationState().quarterlyPlannerDismissed !== `${new Date().getFullYear()}-Q${Math.floor(new Date().getMonth() / 3) + 1}`,
     hasRemarkableResults: !!remarkableAngle,
@@ -566,6 +589,22 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                 )}
               </div>
             )}
+          {/* North Stars — in hero card */}
+          {selectedCreators.length > 0 && (
+            <div className="ch2-hero-stars">
+              {selectedCreators.slice(0, 5).map(name => {
+                const slug = name.toLowerCase().replace(/[^a-z0-9]/g, '-').replace(/-+/g, '-')
+                return (
+                  <div key={name} className="ch2-star" onClick={() => handleCreatorTap(name)} style={{ cursor: 'pointer' }}>
+                    <div className="ch2-star-img">
+                      <img src={`/images/creators/${slug}.png`} alt="" onError={e => { e.target.style.display = 'none' }} />
+                    </div>
+                    <div className="ch2-star-name">{name}</div>
+                  </div>
+                )
+              })}
+            </div>
+          )}
           </div>
         </div>
       )}
@@ -575,109 +614,13 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
         <div className={`ch2-tab-panel${activeTab === 'identity' ? ' active' : ''}`}>
 
           <SectionLaunchPad title="Your launch pad" items={[
-            { label: 'Discover your essence', done: !!essenceAvatar, route: '/essence-mirror' },
-            { label: 'Find your North Stars', done: !!creatorSelection, route: '/experience-creators' },
-            { label: 'Find your rule break', done: !!remarkableAngle, route: '/create/remarkable' },
+            { label: 'Discover who you are', done: !!essenceAvatar, route: '/essence-mirror' },
+            { label: 'Find creators who inspire you', done: !!creatorSelection, route: '/experience-creators' },
+            { label: 'Find what makes you different', done: !!remarkableAngle, route: '/create/remarkable' },
           ]} />
 
           <div className="ch2-id-card">
             <div className="ch2-id-inner">
-
-              {/* Who You Are */}
-              <div className="ch2-id-section">
-                <div className="ch2-card-header">
-                  <div className="ch2-card-header-left">
-                    <span className="ch2-card-icon">🧬</span>
-                    <span className="ch2-label" style={{ margin: 0 }}>Who You Are</span>
-                  </div>
-                  {userSkills.length === 0 && userProblems.length === 0 && (
-                    <span className="ch2-start-badge">Start here</span>
-                  )}
-                </div>
-
-                {(userSkills.length > 0 || userProblems.length > 0) ? (
-                  <>
-                    <p className="ch2-card-sub">Pulled from your Life Map and Essence Mirror.</p>
-
-                    {userSkills.length > 0 && (
-                      <>
-                        <div className="ch2-section-label">Your Skills</div>
-                        <div className="ch2-skills">
-                          <span className="ch2-skill">{userSkills[0]}</span>
-                          {userSkills.length > 1 && !showSkillsExpanded && (
-                            <span className="ch2-see-more" onClick={() => setShowSkillsExpanded(true)}>+{userSkills.length - 1} more</span>
-                          )}
-                          {showSkillsExpanded && userSkills.slice(1).map(s => <span key={s} className="ch2-skill">{s}</span>)}
-                          {showSkillsExpanded && (
-                            <span className="ch2-see-more" onClick={() => setShowSkillsExpanded(false)}>show less</span>
-                          )}
-                        </div>
-                      </>
-                    )}
-
-                    {userProblems.length > 0 && (
-                      <>
-                        <div className="ch2-section-label" style={{ marginTop: 14 }}>Problems You Solve</div>
-                        <div className="ch2-skills">
-                          <span className="ch2-skill ch2-skill-gold">{userProblems[0]}</span>
-                          {userProblems.length > 1 && !showSkillsExpanded && (
-                            <span className="ch2-see-more" onClick={() => setShowSkillsExpanded(true)}>+{userProblems.length - 1} more</span>
-                          )}
-                          {showSkillsExpanded && userProblems.slice(1).map(p => <span key={p} className="ch2-skill ch2-skill-gold">{p}</span>)}
-                        </div>
-                      </>
-                    )}
-                  </>
-                ) : (
-                  <>
-                    <p className="ch2-card-sub">Three quick flows fill this in. Most people finish in one sitting.</p>
-                    <div className="ch2-biz-row" style={{ cursor: 'pointer' }} onClick={() => { hapticLight(); navigate('/life-map?returnTo=/create') }}>
-                      <div className="ch2-biz-icon">🗺️</div>
-                      <div className="ch2-biz-info">
-                        <div className="ch2-biz-label">Your Skills + Problems</div>
-                        <div className="ch2-biz-val">Complete your Life Map to discover these</div>
-                      </div>
-                      <div className="ch2-row-chevron">›</div>
-                    </div>
-                    <div className="ch2-biz-row" style={{ cursor: 'pointer' }} onClick={() => { hapticLight(); navigate('/curiosity-map') }}>
-                      <div className="ch2-biz-icon">🔍</div>
-                      <div className="ch2-biz-info">
-                        <div className="ch2-biz-label">Your Category</div>
-                        <div className="ch2-biz-val">Define your category to see your frontier</div>
-                      </div>
-                      <div className="ch2-row-chevron">›</div>
-                    </div>
-                  </>
-                )}
-
-                {selectedCreators.length > 0 ? (
-                  <>
-                    <div className="ch2-section-label" style={{ marginTop: 14 }}>North Stars</div>
-                    <div className="ch2-stars">
-                      {selectedCreators.slice(0, 5).map(name => {
-                        const slug = name.toLowerCase().replace(/[^a-z0-9]/g, '-').replace(/-+/g, '-')
-                        return (
-                          <div key={name} className="ch2-star" onClick={() => handleCreatorTap(name)} style={{ cursor: 'pointer' }}>
-                            <div className="ch2-star-img">
-                              <img src={`/images/creators/${slug}.png`} alt="" onError={e => { e.target.style.display = 'none' }} />
-                            </div>
-                            <div className="ch2-star-name">{name}</div>
-                          </div>
-                        )
-                      })}
-                    </div>
-                  </>
-                ) : (
-                  <div className="ch2-biz-row" style={{ cursor: 'pointer' }} onClick={() => { hapticLight(); navigate('/experience-creators') }}>
-                    <div className="ch2-biz-icon">⭐</div>
-                    <div className="ch2-biz-info">
-                      <div className="ch2-biz-label">North Stars</div>
-                      <div className="ch2-biz-val">Meet the creators who work like you</div>
-                    </div>
-                    <div className="ch2-row-chevron">›</div>
-                  </div>
-                )}
-              </div>
 
               {/* Sub-tabs: Playbook only (Inner Game locked for now) */}
               <div className="ch2-subtabs">
@@ -688,7 +631,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
               {/* ═══ PLAYBOOK SUB-TAB ═══ */}
               {identitySubTab === 'playbook' && <>
 
-              {/* Position card — data from /curiosity-map, /life-map, /life-paths, active quests */}
+              {/* Position card hidden — unlock after Remarkable flow adds context
               <CreatorPositionCard
                 userId={userId}
                 essenceName={essenceName}
@@ -697,6 +640,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                 remarkableAngle={remarkableAngle}
                 onCreatorTap={handleCreatorTap}
               />
+              */}
 
               <BlowUpBrandCard
                 remarkableAngle={remarkableAngle}
@@ -720,7 +664,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                     <div className="ch2-biz-row">
                       <div className="ch2-biz-icon">💼</div>
                       <div className="ch2-biz-info">
-                        <div className="ch2-biz-label">Pay Rent</div>
+                        <div className="ch2-biz-label">How You Make Money</div>
                         <div className="ch2-biz-val">{PAY_RENT_LABELS[payRentModel] || payRentModel}</div>
                       </div>
                       <div className="ch2-biz-status ch2-st-done">✓</div>
@@ -748,13 +692,13 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                 <div className="ch2-id-section" style={{ paddingTop: 14 }}>
                   <div className="ch2-locked" onClick={() => navigate('/create/pay-rent')}>
                     <div className="ch2-locked-title">Your Model</div>
-                    <div className="ch2-locked-sub">How do you pay rent? What's your attraction / core / continuity?</div>
-                    <div className="ch2-locked-cta">Build Your Model →</div>
+                    <div className="ch2-locked-sub">How do you make money? What's your free offer, main offer, and membership?</div>
+                    <div className="ch2-locked-cta">Set Up Your Model →</div>
                   </div>
                 </div>
               )}
 
-              {/* ═══ ACTIONS ═══ */}
+              {/* Actions hidden for now
               <div className="ch2-id-section" style={{ paddingTop: 14 }}>
                 <div className="ch2-label">Actions</div>
                 <div className="ch2-actions-grid">
@@ -763,7 +707,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                       <div className="ch2-action-icon">⚡</div>
                       <div className="ch2-action-info">
                         <div className="ch2-action-title">Create</div>
-                        <div className="ch2-action-sub">Design a Lightning Strike that makes your movement impossible to ignore</div>
+                        <div className="ch2-action-sub">Brand activations that make your movement impossible to ignore</div>
                       </div>
                       {activePlays.filter(p => p.challenge_source === 'strike').length > 0 && (
                         <div className="ch2-action-count">{activePlays.filter(p => p.challenge_source === 'strike').length} active</div>
@@ -791,12 +735,13 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                       <div className="ch2-action-icon">⚡</div>
                       <div className="ch2-action-info">
                         <div className="ch2-action-title">Create 🔒</div>
-                        <div className="ch2-action-sub">Unlocks with your rule break</div>
+                        <div className="ch2-action-sub">Unlocks when you find what makes you different</div>
                       </div>
                     </div>
                   )}
                 </div>
               </div>
+              */}
 
               </>}
 
@@ -1024,11 +969,11 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
                     )}
                     {/* Mini pipeline dots */}
                     <div style={{ display: 'flex', gap: 3, marginTop: 8 }}>
-                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: mPct >= 60 ? '#22c55e' : mPct >= 20 ? '#eab308' : '#e9ecef' }} title="Attract" />
-                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Capture" />
-                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Convert" />
-                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: oPct >= 60 ? '#22c55e' : oPct >= 20 ? '#eab308' : '#e9ecef' }} title="Deliver" />
-                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Grow" />
+                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: mPct >= 60 ? '#22c55e' : mPct >= 20 ? '#eab308' : '#e9ecef' }} title="Tell People" />
+                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Get Details" />
+                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Fill Spots" />
+                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: oPct >= 60 ? '#22c55e' : oPct >= 20 ? '#eab308' : '#e9ecef' }} title="Show Time" />
+                      <div style={{ width: 7, height: 7, borderRadius: '50%', background: '#e9ecef' }} title="Keep Connected" />
                     </div>
                   </div>
                 )
@@ -1143,14 +1088,12 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
             )
           })()}
 
-          {/* Low attendance reframe — NOTE: attendee_count is not a column on experiences table.
-              This will not render until attendee_count is computed and attached to past events
-              (e.g., from experience_attendees COUNT). Harmlessly dormant until then. */}
-          {past.length > 0 && past[0].attendee_count != null && past[0].capacity > 0 && past[0].attendee_count < past[0].capacity * 0.5 && (
+          {/* Low attendance reframe — uses per-experience attendee count from contact_experiences */}
+          {past.length > 0 && perExpAttendees[past[0].id] != null && past[0].capacity > 0 && perExpAttendees[past[0].id] < past[0].capacity * 0.5 && (
             <div className="ch2-low-attendance">
-              {past[0].attendee_count <= 5
+              {perExpAttendees[past[0].id] <= 5
                 ? "Every movement starts with a handful. Wim Hof's first ice bath had 3 people."
-                : past[0].attendee_count <= 15
+                : perExpAttendees[past[0].id] <= 15
                 ? "That's a room full of people who chose to be there. That matters."
                 : "More than most creators get in their first year. Keep running events."}
             </div>
@@ -1197,7 +1140,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
             price: maxTicketPrice,
             priceRaw: maxTicketPriceRaw,
             priceCurrency: ticketPriceCurrency,
-            reach: null, // TODO: wire Instagram views when BrandPulse data is lifted
+            reach: reachValue,
           }} />
 
           {/* Play Profile Content Recommendations */}
@@ -1237,7 +1180,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
             { label: 'Your Position', sub: 'Retake Scope Map diagnostic', path: '/scope-map' },
             { label: 'Remarkable Results', sub: 'Redo the rule break flow', path: '/create/remarkable' },
             { label: 'Pay Rent', sub: 'Explore how creators pay rent', path: '/create/pay-rent' },
-            { label: 'Scale Income', sub: 'Redo attraction / core / continuity', path: '/create/scale-income' },
+            { label: 'Grow Your Earnings', sub: 'Redo your offer layers', path: '/create/scale-income' },
           ].map(item => (
             <div key={item.path} className="ch2-biz-row" style={{ cursor: 'pointer', marginBottom: 6 }} onClick={() => navigate(item.path)}>
               <div className="ch2-biz-info">
@@ -1378,7 +1321,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
           hasPositioning: false, // CreatorPositionCard manages its own state
           experienceCount: experiences.length,
           pastEventCount: past.length,
-          hasSoldOut: false, // TODO: compute from capacity vs attendees
+          hasSoldOut: upcoming.some(e => e.capacity > 0 && (ticketCounts[e.id] ?? 0) >= e.capacity),
           totalAttendees: dashboardKPIs.totalAttendees || 0,
           repeatRate: dashboardKPIs.repeatRate || 0,
           repeatAttendeeCount,
@@ -1395,7 +1338,7 @@ export default function CreatorHomeV2({ defaultTab = 'identity' }) {
           price: maxTicketPrice,
           priceRaw: maxTicketPriceRaw,
           priceCurrency: ticketPriceCurrency,
-          reach: null, // TODO: wire Instagram views
+          reach: reachValue,
         }}
       />
 

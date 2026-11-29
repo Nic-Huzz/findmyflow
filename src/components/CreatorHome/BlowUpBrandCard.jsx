@@ -28,7 +28,7 @@ const STAGES = [
     route: '/create/narrative-builder',
     desc: 'How do people hear about you? Find your strongest vehicle, your language, and who gives your audience permission.',
     cta: 'Build your reach →',
-    doneVal: 'Vehicle, language, and cosign mapped',
+    doneVal: 'Event, language and collaborations mapped',
     lockedDesc: 'This is where you learn how your story spreads. Complete Results first.',
   },
   {
@@ -37,7 +37,7 @@ const STAGES = [
     label: 'Growth',
     title: 'Remarkable Growth',
     route: '/create/access-architecture',
-    desc: 'Audit the 5 barriers between someone and your experience. Design a zero-friction on-ramp.',
+    desc: 'What stops people from saying yes to your experience? Find out and fix it.',
     cta: 'Audit my barriers →',
     doneVal: '5 barriers audited, on-ramp designed',
     lockedDesc: 'This is where you remove what stops people saying yes. Complete Reach first.',
@@ -46,12 +46,12 @@ const STAGES = [
     key: 'score',
     icon: '📊',
     label: 'Score',
-    title: 'Scale Score',
+    title: 'Growth Readiness',
     route: '/create/scale-diagnostic',
-    desc: 'Will your experience scale? 3-pillar diagnostic that pulls from your previous work.',
-    cta: 'Score my experience →',
-    doneVal: '3-pillar diagnostic complete',
-    lockedDesc: 'This is where you see exactly how ready your experience is to blow up. Complete Growth first.',
+    desc: 'Is your event ready to grow? A three-part check using your previous work.',
+    cta: 'Check my readiness →',
+    doneVal: 'Three-part check complete',
+    lockedDesc: 'This is where you see if your event is ready to grow. Complete Growth first.',
   },
 ]
 
@@ -86,7 +86,7 @@ export default function BlowUpBrandCard({ remarkableAngle, hasReach, hasGrowth, 
       <div className="ch2-card-header">
         <div className="ch2-card-header-left">
           <span className="ch2-card-icon">📣</span>
-          <span className="ch2-label" style={{ margin: 0 }}>Blow Up Your Brand</span>
+          <span className="ch2-label" style={{ margin: 0 }}>Amplify Your Brand</span>
         </div>
         <span className={`ch2-card-badge ${badge.cls}`}>{badge.text}</span>
       </div>
@@ -151,10 +151,10 @@ export default function BlowUpBrandCard({ remarkableAngle, hasReach, hasGrowth, 
                   <DetailRow icon="✨" label="How You're Different" val={remarkableAngle.different} />
                 )}
                 {remarkableAngle.assumption && (
-                  <DetailRow icon="🔥" label="The Assumption You Break" val={remarkableAngle.assumption} />
+                  <DetailRow icon="🔥" label="The Belief You're Proving Wrong" val={remarkableAngle.assumption} />
                 )}
                 {remarkableAngle.combination_insight && (
-                  <DetailRow icon="🔀" label="Two Worlds" val={remarkableAngle.combination_insight} />
+                  <DetailRow icon="🔀" label="The Contrast" val={remarkableAngle.combination_insight} />
                 )}
                 {remarkableAngle.wound_problem && (
                   <DetailRow icon="🎯" label="The Problem" val={remarkableAngle.wound_problem} />
@@ -215,10 +215,10 @@ export default function BlowUpBrandCard({ remarkableAngle, hasReach, hasGrowth, 
                   <DetailRow icon="🏷️" label="Your People Call Themselves" val={reachDetail.identity_label} />
                 )}
                 {reachDetail.tribal_language && (
-                  <DetailRow icon="🗣️" label="Tribal Language" val={reachDetail.tribal_language} />
+                  <DetailRow icon="🗣️" label="How Your People Talk" val={reachDetail.tribal_language} />
                 )}
                 {reachDetail.cosign_targets?.length > 0 && (
-                  <DetailRow icon="🤝" label="Cosign Targets" val={Array.isArray(reachDetail.cosign_targets) ? reachDetail.cosign_targets.join(', ') : reachDetail.cosign_targets} />
+                  <DetailRow icon="🤝" label="Collaboration Targets" val={Array.isArray(reachDetail.cosign_targets) ? reachDetail.cosign_targets.join(', ') : reachDetail.cosign_targets} />
                 )}
                 <button className="ch2-readiness-retake" onClick={() => navigate('/create/narrative-builder')}>
                   Open Remarkable Reach →
@@ -271,7 +271,7 @@ export default function BlowUpBrandCard({ remarkableAngle, hasReach, hasGrowth, 
                   <DetailRow icon={scaleDetail.gate_passed ? '✅' : '🚫'} label="Scale Gate" val={scaleDetail.gate_passed ? 'Passed' : 'Not yet'} />
                 )}
                 <button className="ch2-readiness-retake" onClick={() => navigate('/create/scale-diagnostic')}>
-                  Open Scale Score →
+                  Open Growth Readiness →
                 </button>
               </div>
             )}
