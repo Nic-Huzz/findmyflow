@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keep or Cut? - Activity Feedback</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: #0a0a1a;
+    color: #e0e0f0;
+    min-height: 100vh;
+    padding: 20px;
+    padding-bottom: 100px;
+  }
+
+  .container {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+    background: linear-gradient(135deg, #5e17eb, #E9A23B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #8888aa;
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+  }
+
+  .instructions {
+    text-align: center;
+    color: #aaaacc;
+    font-size: 0.85rem;
+    margin-bottom: 24px;
+    line-height: 1.5;
+    padding: 12px 16px;
+    background: rgba(94, 23, 235, 0.08);
+    border-radius: 12px;
+    border: 1px solid rgba(94, 23, 235, 0.15);
+  }
+
+  .branch {
+    margin-bottom: 28px;
+  }
+
+  .branch-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(94, 23, 235, 0.2);
+  }
+
+  .branch-emoji {
+    font-size: 1.3rem;
+  }
+
+  .branch-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #c8b8f0;
+    text-transform: capitalize;
+  }
+
+  .branch-count {
+    font-size: 0.75rem;
+    color: #666688;
+    margin-left: auto;
+  }
+
+  .activity-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .activity-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    color: #aaaacc;
+  }
+
+  .activity-chip:active {
+    transform: scale(0.96);
+  }
+
+  .activity-chip.kept {
+    background: rgba(94, 23, 235, 0.2);
+    border-color: #5e17eb;
+    color: #e0d4ff;
+  }
+
+  .activity-chip .check {
+    display: none;
+    font-size: 0.8rem;
+  }
+
+  .activity-chip.kept .check {
+    display: inline;
+    color: #5e17eb;
+  }
+
+  .custom-input-row {
+    display: flex;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .custom-input-row input {
+    flex: 1;
+    padding: 8px 14px;
+    border-radius: 20px;
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: #e0e0f0;
+    font-size: 0.88rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .custom-input-row input::placeholder {
+    color: #555570;
+  }
+
+  .custom-input-row input:focus {
+    border-color: rgba(94, 23, 235, 0.5);
+  }
+
+  .custom-input-row button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    background: rgba(94, 23, 235, 0.3);
+    color: #c8b8f0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+  }
+
+  .custom-input-row button:hover {
+    background: rgba(94, 23, 235, 0.5);
+  }
+
+  .custom-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .custom-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    background: rgba(233, 162, 59, 0.15);
+    border: 1.5px solid rgba(233, 162, 59, 0.4);
+    color: #E9A23B;
+  }
+
+  .custom-chip .remove {
+    cursor: pointer;
+    opacity: 0.6;
+    font-size: 0.8rem;
+  }
+
+  .custom-chip .remove:hover {
+    opacity: 1;
+  }
+
+  .submit-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 16px 20px;
+    padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(to top, #0a0a1a 60%, transparent);
+    display: flex;
+    justify-content: center;
+  }
+
+  .submit-btn {
+    max-width: 480px;
+    width: 100%;
+    padding: 16px;
+    border-radius: 16px;
+    border: none;
+    background: linear-gradient(135deg, #5e17eb, #E9A23B);
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.15s;
+    letter-spacing: 0.3px;
+  }
+
+  .submit-btn:hover { opacity: 0.9; }
+  .submit-btn:active { transform: scale(0.98); }
+  .submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .summary {
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    color: #8888aa;
+  }
+
+  .summary strong {
+    color: #c8b8f0;
+  }
+
+  /* Success state */
+  .success-screen {
+    display: none;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .success-screen.visible {
+    display: block;
+  }
+
+  .success-screen .big-check {
+    font-size: 4rem;
+    margin-bottom: 20px;
+  }
+
+  .success-screen h2 {
+    font-size: 1.5rem;
+    color: #c8b8f0;
+    margin-bottom: 12px;
+  }
+
+  .success-screen p {
+    color: #8888aa;
+    font-size: 1rem;
+  }
+
+  .main-content.hidden {
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="main-content" id="mainContent">
+    <h1>Keep or Cut?</h1>
+    <p class="subtitle">Help us pick the best activities</p>
+    <div class="instructions">
+      Tap to <strong>keep</strong> the activities that belong. Leave the rest untapped. Add your own suggestions at the bottom of each section.
+    </div>
+    <div class="summary" id="summary">0 kept so far</div>
+    <div id="branches"></div>
+  </div>
+
+  <div class="success-screen" id="successScreen">
+    <div class="big-check">&#10024;</div>
+    <h2>Thanks!</h2>
+    <p>Your picks have been saved. We really appreciate the help.</p>
+  </div>
+
+  <div class="submit-bar" id="submitBar">
+    <button class="submit-btn" id="submitBtn" onclick="submitFeedback()" disabled>Submit</button>
+  </div>
+</div>
+
+<script>
+const SUPABASE_URL = 'https://qlwfcfypnoptsocdpxuv.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFsd2ZjZnlwbm9wdHNvY2RweHV2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTcxODY2NzUsImV4cCI6MjA3Mjc2MjY3NX0.fZLwb_VC2o8Sn3kp5H0_eJmhC8Hu8VtSHa2fpuqGNbY';
+
+const BRANCH_META = {
+  movement:    { emoji: '\u{1F3C4}', order: 0 },
+  nourishment: { emoji: '\u{1F331}', order: 1 },
+  status:      { emoji: '\u{2728}',  order: 2 },
+  bonds:       { emoji: '\u{1F91D}', order: 3 },
+  shelter:     { emoji: '\u{1F3E0}', order: 4 },
+  story:       { emoji: '\u{1F3AC}', order: 5 },
+  play:        { emoji: '\u{1F3AE}', order: 6 },
+  fire:        { emoji: '\u{1F525}', order: 7 },
+  healing:     { emoji: '\u{1FA77}', order: 8 },
+  sleep:       { emoji: '\u{1F319}', order: 9 },
+  tools:       { emoji: '\u{1F527}', order: 10 },
+};
+
+const ACTIVITIES = [
+  { id: 'exp-surfing', label: 'Surfing', branch: 'movement' },
+  { id: 'exp-climbing', label: 'Rock climbing / bouldering', branch: 'movement' },
+  { id: 'exp-swimming', label: 'Swimming / ocean', branch: 'movement' },
+  { id: 'exp-cycling', label: 'Cycling', branch: 'movement' },
+  { id: 'exp-skiing', label: 'Skiing / snowboarding', branch: 'movement' },
+  { id: 'exp-fishing', label: 'Fishing', branch: 'movement' },
+  { id: 'exp-horse-riding', label: 'Horse riding', branch: 'movement' },
+  { id: 'exp-club-dancing', label: 'Dancing', branch: 'movement' },
+  { id: 'sub-endurance-1962', label: 'Running / jogging / marathons', branch: 'movement' },
+  { id: 'sub-strength-2000', label: 'CrossFit / HIIT / bootcamp', branch: 'movement' },
+  { id: 'sub-strength-2010', label: 'Day hikes / nature walks', branch: 'movement' },
+  { id: 'sub-flexibility-1893', label: 'Yoga / stretching', branch: 'movement' },
+  { id: 'sub-flexibility-1920', label: 'Pilates / barre / spin class', branch: 'movement' },
+  { id: 'sub-temperature-2018', label: 'Ice baths / cold plunges', branch: 'movement' },
+  { id: 'sub-outdoor-1907', label: 'Camping / hiking / bushcraft', branch: 'movement' },
+  { id: 'sub-martial-1900', label: 'Martial arts / combat sports', branch: 'movement' },
+  { id: 'car-1886', label: 'Road trips / scenic drives', branch: 'movement' },
+  { id: 'exp-gardening', label: 'Gardening / growing food', branch: 'nourishment' },
+  { id: 'exp-farmers-market', label: 'Visiting a farmers market', branch: 'nourishment' },
+  { id: 'exp-new-cuisine', label: 'Food you eat', branch: 'nourishment' },
+  { id: 'exp-baking', label: 'Cooking / baking', branch: 'nourishment' },
+  { id: 'exp-choosing-style', label: 'Dressing in a style you love', branch: 'status' },
+  { id: 'exp-tattoo', label: 'Marking your body with something meaningful', branch: 'status' },
+  { id: 'exp-fashion-design', label: 'Creating something others wear or use', branch: 'status' },
+  { id: 'exp-volunteering', label: 'Volunteering / giving back', branch: 'bonds' },
+  { id: 'exp-pets', label: 'Pet ownership / caring for animals', branch: 'bonds' },
+  { id: 'exp-drinks-friends', label: 'Drinks with friends / hanging out', branch: 'bonds' },
+  { id: 'exp-vulnerable-convo', label: 'Vulnerable conversation', branch: 'bonds' },
+  { id: 'exp-caring-kids', label: 'Caring for kids', branch: 'bonds' },
+  { id: 'intimacy-2012', label: 'Dating / getting to know someone', branch: 'bonds' },
+  { id: 'sub-digital-2015', label: 'Online communities / group chats', branch: 'bonds' },
+  { id: 'sub-coaching-1937', label: 'Peer groups / mastermind sessions', branch: 'bonds' },
+  { id: 'sub-ordeal-2015', label: 'Survival experiences / outdoor challenges', branch: 'bonds' },
+  { id: 'exp-making', label: 'Making something with your hands', branch: 'shelter' },
+  { id: 'exp-hosting-home', label: 'Hosting people in your home', branch: 'shelter' },
+  { id: 'exp-interior-design', label: 'Interior / spatial design', branch: 'shelter' },
+  { id: 'sub-alt-2011', label: 'Van life / nomad culture', branch: 'shelter' },
+  { id: 'sub-proptech-2020', label: 'DIY construction / renovating', branch: 'shelter' },
+  { id: 'sub-communal-2017', label: 'Expat life / living abroad', branch: 'shelter' },
+  { id: 'exp-public-speaking', label: 'Public speaking / presenting', branch: 'story' },
+  { id: 'exp-selling', label: 'Selling / pitching', branch: 'story' },
+  { id: 'exp-coaching', label: 'Coaching / mentoring someone', branch: 'story' },
+  { id: 'exp-cinema', label: 'Going to the cinema / a great film', branch: 'story' },
+  { id: 'exp-research', label: 'Researching / going down rabbit holes', branch: 'story' },
+  { id: 'exp-singing', label: 'Singing', branch: 'story' },
+  { id: 'exp-rapping', label: 'Rapping / freestyle', branch: 'story' },
+  { id: 'exp-teaching', label: 'Teaching / facilitating a workshop', branch: 'story' },
+  { id: 'exp-acting', label: 'Acting / improv / theatre', branch: 'story' },
+  { id: 'exp-creative-writing', label: 'Creative writing', branch: 'story' },
+  { id: 'media-1826', label: 'Photography / visual storytelling', branch: 'story' },
+  { id: 'media-1954', label: 'Playing an instrument / making music', branch: 'story' },
+  { id: 'media-2018', label: 'Making Reels / TikToks / short videos', branch: 'story' },
+  { id: 'sub-craft-1880', label: 'Painting / pottery / art workshops', branch: 'story' },
+  { id: 'sub-oral-1860', label: 'Stand-up comedy / open mic', branch: 'story' },
+  { id: 'sub-oral-2015', label: 'Live music / concerts / festivals', branch: 'story' },
+  { id: 'sub-written-1719', label: 'Reading novels', branch: 'story' },
+  { id: 'sub-written-1999', label: 'Journaling / personal writing', branch: 'story' },
+  { id: 'sub-audio-2005', label: 'Podcasts / audiobooks', branch: 'story' },
+  { id: 'sub-video-2005', label: 'Filming / editing / publishing videos', branch: 'story' },
+  { id: 'exp-thrill', label: 'Adrenaline / thrill ride', branch: 'play' },
+  { id: 'exp-djing-live', label: 'DJing / playing a set for a crowd', branch: 'play' },
+  { id: 'exp-travel', label: 'Travel / exploring a new place', branch: 'play' },
+  { id: 'exp-puzzles', label: 'Puzzles / escape rooms', branch: 'play' },
+  { id: 'play-1972', label: 'Video games / PC gaming', branch: 'play' },
+  { id: 'sub-board-1995', label: 'Board games / game nights', branch: 'play' },
+  { id: 'sub-sport-1871', label: 'Team sports / pickup games', branch: 'play' },
+  { id: 'sub-sport-1936', label: 'Watching live sport', branch: 'play' },
+  { id: 'sub-chance-2003', label: 'Poker / card games', branch: 'play' },
+  { id: 'sub-toy-1932', label: 'LEGO / model kits / building', branch: 'play' },
+  { id: 'car-1952', label: 'Backpacking / gap years / exploring', branch: 'play' },
+  { id: 'sub-combustion-1400', label: 'Fire rituals / gathering', branch: 'fire' },
+  { id: 'exp-spiritual', label: 'Spiritual practice', branch: 'healing' },
+  { id: 'sub-breathwork-2015', label: 'Meditation / breathwork', branch: 'healing' },
+  { id: 'sub-psychedelic-2018', label: 'Plant medicine / ceremony', branch: 'healing' },
+  { id: 'sub-somatic-2010', label: 'Somatic experiencing / body-based healing', branch: 'healing' },
+  { id: 'sub-bodywork-1960', label: 'Massage / acupuncture / bodywork', branch: 'healing' },
+  { id: 'sub-mental-1964', label: 'Talk therapy / counselling', branch: 'healing' },
+  { id: 'sub-energy-2015', label: 'Sound healing / gong baths', branch: 'healing' },
+  { id: 'sub-temperature-2019', label: 'Sauna / steam rooms / hot springs', branch: 'healing' },
+  { id: 'exp-nature-stillness', label: 'Being in nature without an activity', branch: 'sleep' },
+  { id: 'sub-sleep-2017', label: 'Rest / sleep', branch: 'sleep' },
+  { id: 'sub-dream-1975', label: 'Lucid dreaming / dream journaling', branch: 'sleep' },
+  { id: 'sub-states-1954', label: 'Float tanks / sensory deprivation', branch: 'sleep' },
+  { id: 'exp-coding', label: 'Coding / building software', branch: 'tools' },
+  { id: 'exp-graphic-design', label: 'Graphic design', branch: 'tools' },
+  { id: 'exp-investing', label: 'Investing / trading', branch: 'tools' },
+  { id: 'exp-spreadsheets', label: 'Spreadsheets / data', branch: 'tools' },
+];
+
+// State
+const selections = {};
+const customRecs = {};
+
+function escapeHtml(str) {
+  const d = document.createElement('div');
+  d.textContent = str;
+  return d.innerHTML;
+}
+
+function getKeptCount() {
+  return Object.values(selections).filter(Boolean).length;
+}
+
+function getCustomCount() {
+  return Object.values(customRecs).reduce((n, arr) => n + arr.length, 0);
+}
+
+function updateSummary() {
+  const kept = getKeptCount();
+  document.getElementById('summary').innerHTML = `<strong>${kept}</strong> kept so far`;
+  document.getElementById('submitBtn').disabled = kept === 0 && getCustomCount() === 0;
+}
+
+function toggleActivity(id, el) {
+  selections[id] = !selections[id];
+  el.classList.toggle('kept', selections[id]);
+  updateSummary();
+}
+
+function addCustom(branch) {
+  const input = document.getElementById(`custom-input-${branch}`);
+  const val = input.value.trim();
+  if (!val) return;
+  if (!customRecs[branch]) customRecs[branch] = [];
+  customRecs[branch].push(val);
+  input.value = '';
+  renderCustomChips(branch);
+  updateSummary();
+}
+
+function removeCustom(branch, idx) {
+  customRecs[branch].splice(idx, 1);
+  renderCustomChips(branch);
+  updateSummary();
+}
+
+function renderCustomChips(branch) {
+  const container = document.getElementById(`custom-chips-${branch}`);
+  const items = customRecs[branch] || [];
+  container.innerHTML = items.map((item, i) =>
+    `<div class="custom-chip">
+      ${escapeHtml(item)}
+      <span class="remove" onclick="removeCustom('${branch}', ${i})">&times;</span>
+    </div>`
+  ).join('');
+}
+
+function handleInputKeydown(e, branch) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    addCustom(branch);
+  }
+}
+
+// Render
+function render() {
+  const grouped = {};
+  ACTIVITIES.forEach(a => {
+    if (!grouped[a.branch]) grouped[a.branch] = [];
+    grouped[a.branch].push(a);
+  });
+
+  const branches = Object.entries(grouped).sort(
+    ([a], [b]) => (BRANCH_META[a]?.order ?? 99) - (BRANCH_META[b]?.order ?? 99)
+  );
+
+  const html = branches.map(([branch, items]) => {
+    const meta = BRANCH_META[branch] || { emoji: '\u{2728}' };
+    const chips = items.map(a =>
+      `<div class="activity-chip" onclick="toggleActivity('${a.id}', this)">
+        <span class="check">\u2713</span>
+        ${a.label}
+      </div>`
+    ).join('');
+
+    return `
+      <div class="branch">
+        <div class="branch-header">
+          <span class="branch-emoji">${meta.emoji}</span>
+          <span class="branch-name">${branch}</span>
+          <span class="branch-count">${items.length}</span>
+        </div>
+        <div class="activity-list">${chips}</div>
+        <div class="custom-chips" id="custom-chips-${branch}"></div>
+        <div class="custom-input-row">
+          <input
+            type="text"
+            id="custom-input-${branch}"
+            placeholder="Suggest something we missed..."
+            enterkeyhint="done"
+            onkeydown="handleInputKeydown(event, '${branch}')"
+          />
+          <button onclick="addCustom('${branch}')">+ Add</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  document.getElementById('branches').innerHTML = html;
+}
+
+async function submitFeedback() {
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.textContent = 'Saving...';
+
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/activity_feedback`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_KEY,
+        'Authorization': `Bearer ${SUPABASE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal',
+      },
+      body: JSON.stringify({
+        selections: Object.fromEntries(Object.entries(selections).filter(([, v]) => v)),
+        custom_recommendations: customRecs,
+      }),
+    });
+
+    if (!res.ok) throw new Error(`${res.status}`);
+
+    document.getElementById('mainContent').classList.add('hidden');
+    document.getElementById('submitBar').style.display = 'none';
+    document.getElementById('successScreen').classList.add('visible');
+  } catch (err) {
+    btn.disabled = false;
+    btn.textContent = 'Submit';
+    alert('Something went wrong. Please try again.');
+    console.error(err);
+  }
+}
+
+render();
+</script>
+</body>
+</html>
