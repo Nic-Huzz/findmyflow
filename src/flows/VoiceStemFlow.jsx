@@ -1299,6 +1299,10 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [screen, setScreen] = useState('landing')
   const [participantName, setParticipantName] = useState('')
   const [participantEmail, setParticipantEmail] = useState('')
+  const [resumeLoading, setResumeLoading] = useState(() => {
+    const p = new URLSearchParams(window.location.search).get('resume')
+    return !!(p && /^[0-9a-f]{8}-/.test(p))
+  })
 
   // ── Current position in the flow ───────────────────────────────────────
   // Which stage/layer/stemIndex we're on
@@ -1394,6 +1398,9 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     const skipTo = params.get('skip')
     const resumeStage = params.get('resume')
 
+    // ?resume=UUID is handled by the remote resume effect — skip entirely
+    if (resumeStage && /^[0-9a-f]{8}-/.test(resumeStage)) return
+
     const saved = loadSession()
 
     // Always restore saved state if it exists
@@ -1477,6 +1484,12 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           setPathDefIndex(saved.pathDefQuests.length === 1 ? 0 : -1)
         }
         setScreen(isOnboarding ? 'path_definition' : 'final_results')
+      } else if (saved.stage6Results) {
+        // Paid filter done — go to signup
+        setScreen('signup_gate')
+      } else if (saved.stage5Results) {
+        // Experience game done — go to paid filter (onboarding) or category (workshop)
+        setScreen(isOnboarding ? 'paid_intro' : 'category_intro')
       } else if (saved.stage3Results) {
         // All stems done, route to next phase
         setScreen(isOnboarding ? 'experience_intro' : 'category_intro')
@@ -1488,6 +1501,82 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         setScreen('results_1')
       }
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  // ── Remote resume: fetch session from Supabase by UUID ────────────
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const resumeId = params.get('resume')
+    if (!resumeId || !/^[0-9a-f]{8}-/.test(resumeId)) return
+
+    setResumeLoading(true)
+
+    const fetchAndRestore = async () => {
+      try {
+        const url = import.meta.env.VITE_SUPABASE_URL
+        const key = import.meta.env.VITE_SUPABASE_ANON_KEY
+        const res = await fetch(
+          `${url}/rest/v1/public_leads?id=eq.${resumeId}&select=flow_results`,
+          { headers: { 'apikey': key, 'Authorization': `Bearer ${key}` } }
+        )
+        const rows = await res.json()
+        if (!rows?.[0]?.flow_results) {
+          setResumeLoading(false)
+          return
+        }
+
+        const data = rows[0].flow_results
+
+        // Store in localStorage so ongoing saves merge correctly
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data))
+        _sessionId = resumeId
+
+        // Restore all state variables
+        if (data.selectedExpression) setSelectedExpression(data.selectedExpression)
+        if (data.confirmedPrediction) setConfirmedPrediction(data.confirmedPrediction)
+        if (data.stage1Results) setStage1Results(data.stage1Results)
+        if (data.stage2Results) setStage2Results(data.stage2Results)
+        if (data.stage3Results) setStage3Results(data.stage3Results)
+        if (data.stage4Results) setStage4Results(data.stage4Results)
+        if (data.stage5Results) { setStage5Results(data.stage5Results); stage5ResultsRef.current = data.stage5Results }
+        if (data.stage6Results) setStage6Results(data.stage6Results)
+        if (data.blendResult) setBlendResult(data.blendResult)
+        if (data.essenceName) setEssenceName(data.essenceName)
+        if (data.categoryResults) setCategoryResults(data.categoryResults)
+        if (data.selectedQuestLabel) setSelectedQuestLabel(data.selectedQuestLabel)
+        if (data.name) setParticipantName(data.name)
+        if (data.email) setParticipantEmail(data.email)
+
+        // Navigate to the correct resume point
+        if (data.avatar_generated) {
+          setScreen(isOnboarding ? 'download_app' : 'final_results')
+        } else if (data.categoryResults) {
+          if (isOnboarding && data.pathDefQuests?.length > 0) {
+            setPathDefQuests(data.pathDefQuests)
+            setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
+          }
+          setScreen(isOnboarding ? 'path_definition' : 'final_results')
+        } else if (data.stage6Results) {
+          setScreen('signup_gate')
+        } else if (data.stage5Results) {
+          setScreen(isOnboarding ? 'paid_intro' : 'category_intro')
+        } else if (data.stage3Results) {
+          setScreen(isOnboarding ? 'experience_intro' : 'category_intro')
+        } else if (data.stage2Results) {
+          setScreen('results_2')
+        } else if (data.archetype_generated || data.stage1Results) {
+          setScreen('results_1')
+        }
+
+        setResumeLoading(false)
+      } catch (err) {
+        console.error('Failed to load session from server:', err)
+        setResumeLoading(false)
+      }
+    }
+
+    fetchAndRestore()
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
@@ -1963,6 +2052,18 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   }, [stage6Results, isOnboarding]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // ── Render ─────────────────────────────────────────────────────
+
+  // Show loading while fetching remote session
+  if (resumeLoading) {
+    return (
+      <div className="vs">
+        <div className="vs-container">
+          <ProcessingScreen stage={1} />
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="vs">
       <div className="vs-container">
