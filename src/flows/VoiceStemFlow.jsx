@@ -1432,10 +1432,10 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           // Stage 6 already done — go to signup gate
           setTimeout(() => setScreen('signup_gate'), 100)
         } else if (s?.stage5Results) {
-          // Stage 5 done — go to paid filter
+          // Stage 5 done — skip paid filter in onboarding, go to signup
           setStage5Results(s.stage5Results)
           stage5ResultsRef.current = s.stage5Results
-          setTimeout(() => setScreen('paid_intro'), 100)
+          setTimeout(() => setScreen(isOnboarding ? 'signup_gate' : 'paid_intro'), 100)
         } else {
           setTimeout(() => setScreen('experience_intro'), 100)
         }
@@ -1488,8 +1488,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         // Paid filter done — go to signup
         setScreen('signup_gate')
       } else if (saved.stage5Results) {
-        // Experience game done — go to paid filter (onboarding) or category (workshop)
-        setScreen(isOnboarding ? 'paid_intro' : 'category_intro')
+        // Experience game done — skip paid filter in onboarding, go to signup
+        setScreen(isOnboarding ? 'signup_gate' : 'category_intro')
       } else if (saved.stage3Results) {
         // All stems done, route to next phase
         setScreen(isOnboarding ? 'experience_intro' : 'category_intro')
@@ -1560,7 +1560,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         } else if (data.stage6Results) {
           setScreen('signup_gate')
         } else if (data.stage5Results) {
-          setScreen(isOnboarding ? 'paid_intro' : 'category_intro')
+          setScreen(isOnboarding ? 'signup_gate' : 'category_intro')
         } else if (data.stage3Results) {
           setScreen(isOnboarding ? 'experience_intro' : 'category_intro')
         } else if (data.stage2Results) {
@@ -2355,7 +2355,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               </div>
             )}
             <DoubleConfirmButton
-              onConfirm={() => setScreen('paid_intro')}
+              onConfirm={() => setScreen(isOnboarding ? 'signup_gate' : 'paid_intro')}
               label="Continue"
               confirmLabel="Ready? Tap to continue"
             />
