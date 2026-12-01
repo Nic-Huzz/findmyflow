@@ -145,10 +145,10 @@ export default function CommunityFeed() {
       profileData.forEach(p => {
         const userName = p.user_name || null
         const essenceName = p.custom_essence_name || p.essence_archetype || null
-        // Format: "FirstName EssenceName" if both, otherwise just whichever is available
+        // Format: "FirstName: EssenceName" if both, otherwise just whichever is available
         const firstName = userName ? userName.split(/\s+/)[0] : null
         const display = firstName && essenceName
-          ? `${firstName} ${essenceName}`
+          ? `${firstName}: ${essenceName}`
           : firstName || essenceName || null
         names[p.user_id] = {
           display: display,
