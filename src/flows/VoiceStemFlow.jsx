@@ -2586,11 +2586,14 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (pathDefQuests.length === 0 && user?.id) {
                 const { data: quests } = await supabase
                   .from('quests')
-                  .select('id, label')
+                  .select('id, label, is_current_job')
                   .eq('user_id', user.id)
                   .is('precursor_level', null)
-                  .neq('is_current_job', true)
                   .order('created_at', { ascending: true })
+                  .then(({ data, error }) => ({
+                    data: data?.filter(q => q.is_current_job !== true) || [],
+                    error,
+                  }))
                 if (quests?.length > 0) {
                   setPathDefQuests(quests)
                   saveSession({ pathDefQuests: quests })
