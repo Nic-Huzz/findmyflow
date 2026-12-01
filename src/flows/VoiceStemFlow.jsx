@@ -1553,6 +1553,18 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         if (data.name) setParticipantName(data.name)
         if (data.email) setParticipantEmail(data.email)
 
+        // Allow &screen= override to jump to a specific step
+        const screenOverride = params.get('screen')
+        if (screenOverride) {
+          if (data.pathDefQuests?.length > 0) {
+            setPathDefQuests(data.pathDefQuests)
+            setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
+          }
+          setScreen(screenOverride)
+          setResumeLoading(false)
+          return
+        }
+
         // Navigate to the correct resume point
         if (data.avatar_generated) {
           setScreen(isOnboarding ? 'download_app' : 'final_results')
