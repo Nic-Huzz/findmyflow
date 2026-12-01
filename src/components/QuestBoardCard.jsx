@@ -329,13 +329,7 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
         className={`qbc-task-row ${isTaskExpanded ? 'qbc-task-row--expanded' : ''} ${isFocused ? 'qbc-task-row--focused' : ''}`}
         onClick={hasDims ? () => setExpandedTaskId(isTaskExpanded ? null : task.id) : undefined}
       >
-        {canPickFocus ? (
-          <button className={`qbc-focus-radio ${isFocused ? 'qbc-focus-radio--active' : ''}`} onClick={(e) => { e.stopPropagation(); onPickWeeklyFocus(task.id) }}>
-            {isFocused ? '●' : '○'}
-          </button>
-        ) : (
-          <button className="qbc-check" onClick={(e) => { e.stopPropagation(); toggleTask(task) }} />
-        )}
+        <button className="qbc-check" onClick={(e) => { e.stopPropagation(); toggleTask(task) }} />
         <div className="qbc-task-content">
           <div className="qbc-task-text">{task.text}</div>
         </div>

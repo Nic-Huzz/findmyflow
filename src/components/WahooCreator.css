@@ -633,8 +633,9 @@
   background: rgba(0, 0, 0, 0.5);
   z-index: 1100;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
+  padding: 20px;
   animation: wc-fade-in 0.2s ease-out;
 }
 
@@ -645,19 +646,19 @@
 
 .wc-modal {
   background: #ffffff;
-  border-radius: 24px 24px 0 0;
+  border-radius: 24px;
   width: 100%;
   max-width: 480px;
-  max-height: 85vh;
+  max-height: 80vh;
   overflow-y: auto;
-  padding: 24px 20px calc(32px + env(safe-area-inset-bottom, 0));
+  padding: 24px 20px 32px;
   position: relative;
-  animation: wc-slide-up 0.3s ease-out;
+  animation: wc-scale-in 0.25s ease-out;
 }
 
-@keyframes wc-slide-up {
-  from { transform: translateY(100%); }
-  to { transform: translateY(0); }
+@keyframes wc-scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
 }
 
 .wc-modal-close {
@@ -912,7 +913,7 @@
 /* Container + card backgrounds */
 .theme-bioluminescent .wc-container { background: #12101C; }
 .theme-bioluminescent .wc-modal { background: #12101C; }
-.theme-bioluminescent .wc-modal-overlay { background: rgba(0,0,0,0.7); }
+.theme-bioluminescent .wc-modal-overlay { background: rgba(0,0,0,0.75); }
 .theme-bioluminescent .wc-modal-close { color: #8478A0; }
 .theme-bioluminescent .wc-card { background: #12101C; }
 .theme-bioluminescent .wc-progress-bar { background: rgba(255,255,255,0.06); }
