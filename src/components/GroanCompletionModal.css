@@ -432,3 +432,45 @@
 .gcm-saving {
   text-align: center; color: #6b7280; font-size: 14px; margin-top: 12px;
 }
+
+/* ── Bioluminescent dark theme ── */
+.theme-bioluminescent .gcm-overlay { background: rgba(0,0,0,0.75); }
+.theme-bioluminescent .gcm-modal { background: #12101C; box-shadow: 0 8px 40px rgba(0,0,0,0.5); }
+.theme-bioluminescent .gcm-close { color: #8478A0; }
+.theme-bioluminescent .gcm-title { color: #F2EEF8; }
+.theme-bioluminescent .gcm-desc { color: #8478A0; }
+.theme-bioluminescent .gcm-subtitle { color: #8478A0; }
+.theme-bioluminescent .gcm-question { color: #F2EEF8; }
+
+/* Buttons + toggles */
+.theme-bioluminescent .gcm-wahoo-btn { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
+.theme-bioluminescent .gcm-toggle { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
+.theme-bioluminescent .gcm-fuel-btn { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
+.theme-bioluminescent .gcm-cross-quest-btn { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
+.theme-bioluminescent .gcm-cross-quest-btn.selected { border-color: #FF3CAC; background: rgba(255,60,172,0.1); color: #FF3CAC; }
+
+/* Inputs */
+.theme-bioluminescent .gcm-form textarea { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .gcm-form textarea:focus { border-color: #FF3CAC; background: #1A1628; }
+.theme-bioluminescent .gcm-identity-input { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .gcm-identity-select { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .gcm-textarea { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .gcm-textarea:focus { border-color: #FF3CAC; background: #1A1628; }
+
+/* Labels */
+.theme-bioluminescent .gcm-slider-group label,
+.theme-bioluminescent .gcm-three-percent label,
+.theme-bioluminescent .gcm-textarea-group label,
+.theme-bioluminescent .gcm-voice-group label { color: #BAB0D0; }
+.theme-bioluminescent .gcm-identity-label { color: #F2EEF8; }
+
+/* Results + info */
+.theme-bioluminescent .gcm-gap-result { background: #1A1628; color: #8478A0; }
+.theme-bioluminescent .gcm-back-btn { color: #8478A0; }
+.theme-bioluminescent .gcm-error { color: #FF5A6E; }
+.theme-bioluminescent .gcm-saving { color: #8478A0; }
+
+/* Share screen */
+.theme-bioluminescent .gcm-share-card { background: #1A1628; border-color: rgba(255,255,255,0.08); }
+.theme-bioluminescent .gcm-share-title { color: #F2EEF8; }
+.theme-bioluminescent .gcm-share-sub { color: #8478A0; }
