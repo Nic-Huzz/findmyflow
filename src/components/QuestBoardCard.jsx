@@ -371,6 +371,11 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
               </div>
             )
           })}
+          {!task.done && task.is_courage_challenge && (
+            <button className="qbc-did-it-btn" onClick={(e) => { e.stopPropagation(); toggleTask(task) }}>
+              I did it!
+            </button>
+          )}
         </div>
       )}
       {signalTaskId === task.id && (
