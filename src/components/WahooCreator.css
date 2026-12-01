@@ -958,7 +958,7 @@
 
 /* Experience pills (project selector) */
 .theme-bioluminescent .wc-exp-pill { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
-.theme-bioluminescent .wc-exp-pill.selected { background: rgba(255,60,172,0.1); border-color: #FF3CAC; color: #F2EEF8; }
+.theme-bioluminescent .wc-exp-pill.active { background: rgba(255,60,172,0.1); border-color: #FF3CAC; color: #F2EEF8; }
 
 /* Quest selector pills */
 .theme-bioluminescent .wc-quest-pill { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
@@ -969,6 +969,66 @@
 .theme-bioluminescent .wc-submit { background: linear-gradient(135deg, #FF3CAC, #E040FB); color: #0a0a0a; }
 .theme-bioluminescent .wc-close { color: #8478A0; }
 .theme-bioluminescent .wc-close:hover { color: #F2EEF8; }
+
+/* Level drill-in options */
+.theme-bioluminescent .wc-level-option { background: #1A1628; border-color: rgba(255,255,255,0.08); }
+.theme-bioluminescent .wc-level-option:hover { border-color: rgba(255,60,172,0.3); background: rgba(255,60,172,0.06); }
+.theme-bioluminescent .wc-level-option.selected { border-color: #FF3CAC; background: rgba(255,60,172,0.1); }
+.theme-bioluminescent .wc-level-option-label { color: #F2EEF8; }
+.theme-bioluminescent .wc-level-option.selected .wc-level-option-label { color: #FF3CAC; }
+.theme-bioluminescent .wc-level-option-desc { color: #8478A0; }
+.theme-bioluminescent .wc-level-input { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .wc-level-input:focus { border-color: #FF3CAC; background: #1A1628; }
+
+/* Body prediction cards */
+.theme-bioluminescent .wc-body-card { background: #1A1628; border-color: rgba(255,255,255,0.08); }
+.theme-bioluminescent .wc-body-card:hover { border-color: rgba(255,60,172,0.3); }
+.theme-bioluminescent .wc-body-card.selected { border-color: #FF3CAC; background: rgba(255,60,172,0.1); }
+.theme-bioluminescent .wc-body-label { color: #F2EEF8; }
+.theme-bioluminescent .wc-body-card.selected .wc-body-label { color: #FF3CAC; }
+.theme-bioluminescent .wc-body-desc { color: #8478A0; }
+
+/* Voice buttons */
+.theme-bioluminescent .wc-voice-btn { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
+.theme-bioluminescent .wc-voice-btn:hover { border-color: rgba(255,60,172,0.3); }
+.theme-bioluminescent .wc-voice-btn.active { border-color: #FF3CAC; background: rgba(255,60,172,0.1); }
+.theme-bioluminescent .wc-courage-preview { color: #FF3CAC; }
+
+/* Healing prompt */
+.theme-bioluminescent .wc-healing-prompt { background: rgba(255,60,172,0.08); border-color: rgba(255,60,172,0.2); }
+.theme-bioluminescent .wc-healing-label { color: #F2EEF8; }
+.theme-bioluminescent .wc-healing-btn { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .wc-healing-btn.yes { background: linear-gradient(135deg, #FF3CAC, #E040FB); color: #0a0a0a; border-color: transparent; }
+.theme-bioluminescent .wc-healing-btn.no { color: #8478A0; }
+
+/* Text link */
+.theme-bioluminescent .wc-text-link { color: #FF3CAC; }
+
+/* Success state */
+.theme-bioluminescent .wc-success-text { color: #F2EEF8; }
+.theme-bioluminescent .wc-success-sub { color: #8478A0; }
+
+/* Suggestion cards (bucket list) */
+.theme-bioluminescent .wc-suggestion-card { background: #1A1628; border-color: rgba(255,255,255,0.08); }
+.theme-bioluminescent .wc-suggestion-card:hover:not(:disabled) { border-color: #FF3CAC; box-shadow: 0 4px 16px rgba(255,60,172,0.15); }
+.theme-bioluminescent .wc-suggestion-title { color: #F2EEF8; }
+
+/* AI suggest step */
+.theme-bioluminescent .wc-ai-card { background: rgba(255,60,172,0.08); border-color: rgba(255,60,172,0.2); }
+.theme-bioluminescent .wc-ai-challenge { color: #F2EEF8; }
+.theme-bioluminescent .wc-ai-dim { background: rgba(255,60,172,0.15); color: #FF3CAC; }
+.theme-bioluminescent .wc-ai-permission { color: #8478A0; }
+.theme-bioluminescent .wc-ai-closer { color: #F2EEF8; }
+.theme-bioluminescent .wc-ai-loading-text { color: #8478A0; }
+.theme-bioluminescent .wc-ai-spinner { border-color: rgba(255,60,172,0.15); border-top-color: #FF3CAC; }
+
+/* Dim remove button */
+.theme-bioluminescent .wc-dim-remove { color: #8478A0; }
+.theme-bioluminescent .wc-dim-remove:hover { color: #F2EEF8; }
+
+/* Add button (trigger) */
+.theme-bioluminescent .wc-add-btn { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #FF3CAC; }
+.theme-bioluminescent .wc-add-btn:hover { border-color: #FF3CAC; background: rgba(255,60,172,0.06); }
 
 /* Accent colors */
 .theme-bioluminescent .wc-dim-level-badge { color: #FF3CAC; }
