@@ -137,7 +137,7 @@ function buildDimensionCoaching(targetDimensions, gaps) {
       direction = coach.directions[dirKey] || ''
       // Fallback: find nearest lower key by comparing the "from" tier value
       if (!direction) {
-        const keys = Object.keys(coach.directions)
+        const keys = Object.keys(coach.directions).sort((a, b) => Number(a.split('→')[0]) - Number(b.split('→')[0]))
         for (let i = keys.length - 1; i >= 0; i--) {
           const [from] = keys[i].split('→').map(Number)
           if (from <= currentTierVal) { direction = coach.directions[keys[i]]; break }
