@@ -1484,6 +1484,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           setPathDefIndex(saved.pathDefQuests.length === 1 ? 0 : -1)
         }
         setScreen(isOnboarding ? 'path_definition' : 'final_results')
+      } else if (isOnboarding && saved.pathDefQuests?.length > 0) {
+        // Past choose quests, need category stems
+        setPathDefQuests(saved.pathDefQuests)
+        setPathDefIndex(saved.pathDefQuests.length === 1 ? 0 : -1)
+        setScreen('category_intro')
       } else if (saved.stage6Results) {
         // Paid filter done — go to signup
         setScreen('signup_gate')
@@ -1557,6 +1562,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
             setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
           }
           setScreen(isOnboarding ? 'path_definition' : 'final_results')
+        } else if (isOnboarding && data.pathDefQuests?.length > 0) {
+          // Past choose quests, need category stems
+          setPathDefQuests(data.pathDefQuests)
+          setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
+          setScreen('category_intro')
         } else if (data.stage6Results) {
           setScreen('signup_gate')
         } else if (data.stage5Results) {
