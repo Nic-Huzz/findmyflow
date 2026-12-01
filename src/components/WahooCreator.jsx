@@ -10,8 +10,9 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { supabase } from '../lib/supabaseClient'
 import { createGroanChallenge, acceptGroanChallenge } from '../lib/crm/groanChallengeService'
-import { DOME_DIMENSIONS, DIFFICULTY_SCALE, calculateCourageScore } from '../data/domeDimensions'
+import { DOME_DIMENSIONS, DIFFICULTY_SCALE, calculateCourageScore, getDimensionById } from '../data/domeDimensions'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
+import { getCached, generate as generatePassionChallenge, markAccepted as markRecAccepted, markDismissed as markRecDismissed } from '../lib/passionChallengeEngine'
 import QuestSelector from './QuestSelector'
 import HealingFlowModal from './HealingFlowModal'
 import { getVoiceOptions } from '../data/protectiveVoices'
@@ -62,7 +63,8 @@ function getGapPrompt(dimId, nextLevel, nextLabel) {
   return ''
 }
 
-const STEPS = ['freetext', 'dimensions', 'body', 'voice']
+const STEPS_WITH_AI = ['ai_suggest', 'dimensions', 'body', 'voice']
+const STEPS_MANUAL = ['freetext', 'dimensions', 'body', 'voice']
 
 export default function WahooCreator({
   userId,
@@ -74,7 +76,16 @@ export default function WahooCreator({
   onWahooAccepted,
   onClose,
 }) {
-  const [step, setStep] = useState('freetext')
+  // AI suggest state
+  const [aiRec, setAiRec] = useState(null)
+  const [aiLoading, setAiLoading] = useState(false)
+  const [aiFailed, setAiFailed] = useState(false)
+  const [userChoseFreetext, setUserChoseFreetext] = useState(false)
+  const aiGeneratingRef = useRef(false) // synchronous guard against double-tap
+  const hasQuestForAI = !!initialQuestId
+
+  // Start on ai_suggest if quest is linked and no pre-filled text, else freetext
+  const [step, setStep] = useState(hasQuestForAI && !initialText ? 'ai_suggest' : 'freetext')
   const [freeText, setFreeText] = useState(initialText)
   const [linkedQuestId, setLinkedQuestId] = useState(initialQuestId)
   const [generating, setGenerating] = useState(false)
@@ -96,6 +107,25 @@ export default function WahooCreator({
   const [allQuestGaps, setAllQuestGaps] = useState([])
   const successTimerRef = useRef(null)
   const drillTimer = useRef(null)
+
+  // ── Load AI recommendation on mount (if quest-linked) ──
+  useEffect(() => {
+    if (!hasQuestForAI || initialText) return
+    const cached = getCached(initialQuestId)
+    if (cached) {
+      setAiRec(cached)
+      return
+    }
+    // No cache — generate
+    setAiLoading(true)
+    generatePassionChallenge(initialQuestId, userId)
+      .then(rec => {
+        if (rec) setAiRec(rec)
+        else { setAiFailed(true); setStep('freetext') }
+      })
+      .catch(() => { setAiFailed(true); setStep('freetext') })
+      .finally(() => setAiLoading(false))
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Load ALL active quests' dimension gaps on mount (for step 1 inspiration)
   useEffect(() => {
@@ -177,8 +207,9 @@ export default function WahooCreator({
     }
   }, [])
 
-  const stepIndex = STEPS.indexOf(step)
-  const totalSteps = STEPS.length
+  const activeSteps = !userChoseFreetext && (step === 'ai_suggest' || (hasQuestForAI && !aiFailed && !initialText)) ? STEPS_WITH_AI : STEPS_MANUAL
+  const stepIndex = activeSteps.indexOf(step)
+  const totalSteps = activeSteps.length
 
   const goBack = useCallback(() => {
     if (drillTimer.current) { clearTimeout(drillTimer.current); drillTimer.current = null }
@@ -190,8 +221,18 @@ export default function WahooCreator({
       setDrilledDim(null)
     } else if (step === 'voice') setStep('body')
     else if (step === 'body') setStep('dimensions')
-    else if (step === 'dimensions') setStep('freetext')
-  }, [step, drilledDim, dimensionValues])
+    else if (step === 'dimensions') {
+      // Go back to ai_suggest if we came from there, otherwise freetext
+      if (hasQuestForAI && aiRec && !aiFailed && !userChoseFreetext) {
+        setStep('ai_suggest')
+      } else {
+        setStep('freetext')
+      }
+    } else if (step === 'freetext' && hasQuestForAI && aiRec && !aiFailed) {
+      setUserChoseFreetext(false)
+      setStep('ai_suggest')
+    }
+  }, [step, drilledDim, dimensionValues, hasQuestForAI, aiRec, aiFailed, userChoseFreetext])
 
   // The dimension object for the current drill-in
   const drilledDimObj = drilledDim ? DOME_DIMENSIONS.find(d => d.id === drilledDim) : null
@@ -402,8 +443,101 @@ export default function WahooCreator({
       </div>
 
       {/* Back button (close handled by parent modal) */}
-      {(step !== 'freetext' || drilledDim) && (
+      {step !== 'ai_suggest' && ((step !== 'freetext' || (hasQuestForAI && aiRec && !aiFailed)) || drilledDim) && (
         <button className="wc-back" onClick={goBack}>← Back</button>
+      )}
+
+      {/* ═══ STEP 0: AI Suggestion ═══ */}
+      {step === 'ai_suggest' && (
+        <div className="wc-step-screen" key="ai_suggest">
+          <h2 className="wc-headline">Your next move</h2>
+          <p className="wc-sub">Based on your path and comfort zone gaps.</p>
+
+          {aiLoading && (
+            <div className="wc-ai-loading">
+              <div className="wc-ai-spinner" />
+              <p className="wc-ai-loading-text">Thinking about your next edge...</p>
+              <button className="wc-text-link" onClick={() => {
+                hapticLight()
+                setUserChoseFreetext(true)
+                setStep('freetext')
+              }}>
+                or write your own
+              </button>
+            </div>
+          )}
+
+          {aiRec && !aiLoading && (
+            <div className="wc-ai-card">
+              <div className="wc-ai-challenge">"{aiRec.challenge}"</div>
+
+              {aiRec.stretches?.length > 0 && (
+                <div className="wc-ai-dims">
+                  {aiRec.stretches.map(dimId => {
+                    const dim = getDimensionById(dimId)
+                    if (!dim) return null
+                    return <span key={dimId} className="wc-ai-dim">{dim.icon} {dim.label}</span>
+                  })}
+                </div>
+              )}
+
+              {aiRec.permission && (
+                <div className="wc-ai-permission">{aiRec.permission}</div>
+              )}
+              {aiRec.closer && (
+                <div className="wc-ai-closer">{aiRec.closer}</div>
+              )}
+
+              <div className="wc-ai-actions">
+                <button className="wc-next-btn" onClick={() => {
+                  hapticLight()
+                  markRecAccepted(initialQuestId, userId).catch(() => {})
+                  setFreeText(aiRec.challenge)
+                  // Pre-fill expansion dims from AI stretches
+                  if (aiRec.stretches?.length) {
+                    setExpansionDims(aiRec.stretches)
+                  }
+                  // Pre-select experience if AI identified one
+                  if (aiRec.experience_label) {
+                    const match = questExperiences.find(e => e.label === aiRec.experience_label)
+                    if (match) setSelectedExpId(match.id)
+                  }
+                  setStep('dimensions')
+                }}>
+                  Let's do it →
+                </button>
+
+                <button
+                  className="wc-text-link"
+                  disabled={aiLoading}
+                  onClick={async () => {
+                    if (aiGeneratingRef.current) return
+                    aiGeneratingRef.current = true
+                    hapticLight()
+                    setAiLoading(true)
+                    try {
+                      await markRecDismissed(initialQuestId, userId)
+                      const rec = await generatePassionChallenge(initialQuestId, userId)
+                      if (rec) setAiRec(rec)
+                      else { setAiFailed(true); setStep('freetext') }
+                    } catch { setAiFailed(true); setStep('freetext') }
+                    finally { aiGeneratingRef.current = false; setAiLoading(false) }
+                  }}
+                >
+                  {aiLoading ? 'Thinking...' : 'Show me another'}
+                </button>
+
+                <button className="wc-text-link" onClick={() => {
+                  hapticLight()
+                  setUserChoseFreetext(true)
+                  setStep('freetext')
+                }}>
+                  I'll write my own
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
       )}
 
       {/* ═══ STEP 1: What's the brave action? ═══ */}
