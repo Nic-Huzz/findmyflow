@@ -3,7 +3,7 @@
  *
  * Context-aware bottom navigation that changes based on app section.
  *
- * Main App: Home (/me) → Challenge (/7-day-challenge) → League (/league) → Profile (/profile-hub)
+ * Main App: Home (/me) → Challenge (/7-day-challenge) → Community (/community)
  * CRM Section: Sales (/crm/sales) → Marketing (/crm/marketing) → Analytics (/crm/analytics) → Portal (back to challenge)
  */
 
@@ -12,7 +12,7 @@ import { useState, useEffect, useRef } from 'react'
 import {
   HomeIcon,
   BoltIcon,
-  UserIcon,
+  UserGroupIcon,
   SparklesIcon,
   StarIcon,
   ArrowTrendingUpIcon,
@@ -42,10 +42,10 @@ const MAIN_NAV_ITEMS = [
     path: '/7-day-challenge'
   },
   {
-    id: 'profile',
-    label: 'Profile',
-    icon: <UserIcon />,
-    path: '/profile-hub'
+    id: 'community',
+    label: 'Community',
+    icon: <UserGroupIcon />,
+    path: '/community'
   }
 ]
 

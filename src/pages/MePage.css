@@ -1573,3 +1573,47 @@
 body:has(.me-page.theme-bioluminescent) {
   background: #0A0812;
 }
+
+/* === PROFILE LINKS (bottom of /me) === */
+.me-profile-links {
+  padding: 8px 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.me-profile-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 14px 16px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.me-profile-link:active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.me-profile-link-icon {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.me-profile-link-text {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.me-profile-link-arrow {
+  font-size: 16px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}

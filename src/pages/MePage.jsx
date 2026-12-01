@@ -594,7 +594,21 @@ export default function MePage() {
       </section>
       */}
 
-      {/* Hero Profile section removed — avatar on /me navigates to profile */}
+      {/* ============================================================
+         SECTION: PROFILE LINKS
+         ============================================================ */}
+      <section className="me-profile-links">
+        <button className="me-profile-link" onClick={() => navigate('/archetypes/essence')}>
+          <span className="me-profile-link-icon">✨</span>
+          <span className="me-profile-link-text">Essence Deep Dive</span>
+          <span className="me-profile-link-arrow">→</span>
+        </button>
+        <button className="me-profile-link" onClick={() => navigate('/user-settings')}>
+          <span className="me-profile-link-icon">⚙️</span>
+          <span className="me-profile-link-text">Settings</span>
+          <span className="me-profile-link-arrow">→</span>
+        </button>
+      </section>
     </div>
   )
 }
