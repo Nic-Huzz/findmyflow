@@ -119,7 +119,7 @@ export const EXPERIENCE_ACTIVITIES = [
   // ── Bonds (8) ──────────────────────────────────────────────────
   { id: 'exp-volunteering', label: 'Volunteering / giving back', branch: 'bonds' },
   { id: 'exp-pets', label: 'Pet ownership / caring for animals', branch: 'bonds' },
-  { id: 'exp-drinks-friends', label: 'Drinks with friends / hanging out', branch: 'bonds' },
+  { id: 'exp-drinks-friends', label: 'Hanging out with friends', branch: 'bonds' },
   { id: 'exp-vulnerable-convo', label: 'Vulnerable conversation', branch: 'bonds' },
   { id: 'exp-caring-kids', label: 'Caring for kids', branch: 'bonds' },
   { id: 'intimacy-2012', label: 'Dating / getting to know someone', branch: 'bonds' },
