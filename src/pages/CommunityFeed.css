@@ -34,7 +34,7 @@
   -webkit-backdrop-filter: blur(12px);
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   padding: 12px 20px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
   z-index: 100;
@@ -89,11 +89,6 @@
 .cf-page .cf-tab-active {
   color: var(--brand-purple);
   border-bottom-color: var(--brand-purple);
-}
-
-/* === TASKS TAB === */
-.cf-page .cf-tasks-tab {
-  padding: 16px 20px;
 }
 
 /* === COUNTER CARD === */
@@ -444,4 +439,82 @@
 
 .plt-community-more:hover {
   text-decoration: underline;
+}
+
+/* === CHAPTER STEP variant border === */
+.cf-page .cf-item.cf-item--chapter_step::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--brand-purple), #7c3aed);
+  border-radius: 20px 0 0 20px;
+}
+
+/* === QUEST LABEL (above title on courage shares) === */
+.cf-page .cf-item-quest {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--brand-purple);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 2px;
+}
+
+/* === CHAPTER LABEL (above title on chapter events) === */
+.cf-page .cf-item-chapter {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--brand-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 2px;
+}
+
+/* === ENRICHMENT ROW (dims + NS) === */
+.cf-page .cf-item-enrichment {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+/* === DIMENSION CHIPS === */
+.cf-page .cf-dim-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cf-page .cf-dim-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(94, 23, 235, 0.06);
+  padding: 3px 8px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.cf-page .cf-dim-arrow {
+  color: var(--brand-gold);
+  font-weight: 800;
+}
+
+/* === NS STATE CHIP === */
+.cf-page .cf-ns-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(233, 162, 59, 0.08);
+  padding: 3px 8px;
+  border-radius: 100px;
+  white-space: nowrap;
 }
