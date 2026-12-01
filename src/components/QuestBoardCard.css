@@ -969,6 +969,14 @@
 
 .theme-bioluminescent .qbc-dim-name { color: rgba(255, 255, 255, 0.4); }
 .theme-bioluminescent .qbc-dim-value { color: #FFB800; }
+.theme-bioluminescent .qbc-completed-toggle { color: rgba(255,255,255,0.3); border-top-color: rgba(255,255,255,0.06); }
+.theme-bioluminescent .qbc-add-task-btn { background: rgba(255,255,255,0.03); color: rgba(255,255,255,0.35); }
+.theme-bioluminescent .qbc-add-courage-btn { background: rgba(255,60,172,0.1); color: #FF3CAC; }
+.theme-bioluminescent .qbc-add-actions .qbc-add-project-btn { border-color: rgba(255,255,255,0.1); color: rgba(255,255,255,0.35); }
+.theme-bioluminescent .qbc-input { background: #1A1628; border-color: rgba(255,255,255,0.1); color: #F2EEF8; }
+.theme-bioluminescent .qbc-add-btn { background: #FF3CAC; color: white; }
+.theme-bioluminescent .qbc-add-project-save { background: #FF3CAC; color: white; }
+.theme-bioluminescent .qbc-add-project-cancel { color: #8478A0; }
 
 .theme-bioluminescent .qbc-check {
   border-color: #FF3CAC;

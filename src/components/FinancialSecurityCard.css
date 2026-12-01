@@ -52,3 +52,17 @@
 .fsc-acq-btn:disabled { opacity: 0.4; }
 .fsc-acq-recommended { border-color: rgba(233,162,59,0.3); }
 .fsc-acq-badge { display: block; font-size: 10px; font-weight: 700; color: #E9A23B; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+
+/* ── Bioluminescent dark theme ── */
+.theme-bioluminescent .fsc-header-title { color: rgba(255,255,255,0.6); }
+.theme-bioluminescent .fsc-empty { border-color: rgba(255,255,255,0.1); }
+.theme-bioluminescent .fsc-empty-text { color: #8478A0; }
+.theme-bioluminescent .fsc-empty-btn { color: #FF3CAC; }
+.theme-bioluminescent .fsc-card-name { color: #F2EEF8; }
+.theme-bioluminescent .fsc-stage-label { color: #8478A0; }
+.theme-bioluminescent .fsc-dot { background: rgba(255,255,255,0.06); }
+.theme-bioluminescent .fsc-challenge-label { color: rgba(255,255,255,0.35); }
+.theme-bioluminescent .fsc-challenge-text { color: rgba(255,255,255,0.6); }
+.theme-bioluminescent .fsc-pulse-toggle { color: #8478A0; }
+.theme-bioluminescent .fsc-acq-title { color: rgba(255,255,255,0.6); }
+.theme-bioluminescent .fsc-acq-btn { background: #1A1628; border-color: rgba(255,255,255,0.08); color: #F2EEF8; }
