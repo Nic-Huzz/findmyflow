@@ -2537,6 +2537,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               key={pathDefQuests[pathDefIndex]?.id}
               questId={pathDefQuests[pathDefIndex]?.id}
               onComplete={() => setScreen('avatar')}
+              essenceOverride={blendResult ? {
+                name: essenceName || blendResult.blended_name,
+                superpower: blendResult.blended_superpower,
+                vision: blendResult.blended_vision,
+              } : null}
             />
           </div>
         )}

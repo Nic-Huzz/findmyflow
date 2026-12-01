@@ -68,7 +68,7 @@ const IDENTITY_EXAMPLES = [
   '...proves it\'s never too late',
 ]
 
-export default function PathDefinitionFlow({ questId: questIdProp, onComplete: onCompleteProp }) {
+export default function PathDefinitionFlow({ questId: questIdProp, onComplete: onCompleteProp, essenceOverride }) {
   const params = useParams()
   const questId = questIdProp || params.questId
   const { user } = useAuth()
@@ -196,6 +196,14 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
 
   // Load essence data for identity reveal
   useEffect(() => {
+    // Use props override if provided (from VoiceStemFlow onboarding)
+    if (essenceOverride) {
+      setEssenceName(essenceOverride.name || null)
+      setEssenceSuperpower(essenceOverride.superpower || null)
+      setEssenceVision(essenceOverride.vision || null)
+      setEssenceLoaded(true)
+      return
+    }
     if (!user?.id) return
     supabase.from('lead_flow_profiles')
       .select('essence_archetype, custom_essence_name, custom_essence_fields')
@@ -215,7 +223,7 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
         }
         setEssenceLoaded(true)
       })
-  }, [user?.id])
+  }, [user?.id, essenceOverride])
 
   // Pre-fill identity input from essence superpower when arriving at Screen 3
   useEffect(() => {
@@ -424,7 +432,7 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
                     <div style={{ fontSize: 18, fontWeight: 600, marginBottom: 8 }}>
                       Before we define your path, let's take a snapshot.
                     </div>
-                    <div style={{ fontSize: 14, color: '#888', marginBottom: 32 }}>
+                    <div style={{ fontSize: 14, color: 'rgba(240, 236, 245, 0.55)', marginBottom: 32 }}>
                       How alive are you on this path? 5 questions. 60 seconds.
                     </div>
                   </>
@@ -437,7 +445,7 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
                   {VIBE_RISE_DIMENSIONS.map((_, i) => (
                     <div key={i} style={{
                       width: 8, height: 8, borderRadius: '50%',
-                      background: i < alivenessStep ? '#5e17eb' : i === alivenessStep ? '#E9A23B' : '#e0ddd8',
+                      background: i < alivenessStep ? '#D946EF' : i === alivenessStep ? '#FFB800' : 'rgba(255, 255, 255, 0.1)',
                     }} />
                   ))}
                 </div>
@@ -505,7 +513,7 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
 
           {isReveal && !allAnswered && (
             <div className="pdf-section" style={{ textAlign: 'center', paddingTop: 24 }}>
-              <div style={{ fontSize: 16, color: '#888', marginBottom: 16 }}>
+              <div style={{ fontSize: 16, color: 'rgba(240, 236, 245, 0.55)', marginBottom: 16 }}>
                 Looks like a question was skipped. Tap back to fill it in.
               </div>
               <div className="pdf-fixed">
