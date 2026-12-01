@@ -1,0 +1,391 @@
+/**
+ * OnboardingSidebar.css
+ * Slide-out progress sidebar for VoiceStemFlow onboarding.
+ * Uses --vs-* tokens from VoiceStemFlow.css.
+ */
+
+/* ── Floating pill ──────────────────────────────────── */
+
+.onboarding-sidebar .os-pill {
+  position: fixed;
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  right: 24px;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--vs-glass-border, rgba(255, 255, 255, 0.1));
+  background: rgba(17, 17, 24, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: var(--vs-text, #F0ECF5);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  font-family: inherit;
+}
+
+.onboarding-sidebar .os-pill:active {
+  transform: scale(0.95);
+}
+
+.onboarding-sidebar .os-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vs-pink, #D946EF);
+  animation: os-pulse 2s ease-in-out infinite;
+}
+
+@keyframes os-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.onboarding-sidebar .os-pill-icon {
+  width: 16px;
+  height: 16px;
+  opacity: 0.6;
+}
+
+/* ── Backdrop ───────────────────────────────────────── */
+
+.onboarding-sidebar .os-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+  pointer-events: none;
+}
+
+.onboarding-sidebar .os-backdrop.os-backdrop--open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ── Panel ──────────────────────────────────────────── */
+
+.onboarding-sidebar .os-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 51;
+  width: 300px;
+  max-width: calc(100vw - 48px);
+  background: rgba(17, 17, 24, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-left: 1px solid var(--vs-glass-border, rgba(255, 255, 255, 0.1));
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.2s ease-out;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: calc(env(safe-area-inset-top, 0px) + 16px) 0 calc(env(safe-area-inset-bottom, 0px) + 24px);
+}
+
+.onboarding-sidebar .os-panel.os-panel--open {
+  transform: translateX(0);
+}
+
+/* ── Panel header ───────────────────────────────────── */
+
+.onboarding-sidebar .os-header {
+  padding: 8px 20px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--vs-glass-border, rgba(255, 255, 255, 0.1));
+  flex-shrink: 0;
+}
+
+.onboarding-sidebar .os-header-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--vs-text, #F0ECF5);
+  margin: 0;
+}
+
+.onboarding-sidebar .os-close-btn {
+  background: none;
+  border: none;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.onboarding-sidebar .os-close-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ── Stage list ─────────────────────────────────────── */
+
+.onboarding-sidebar .os-stage-list {
+  padding: 12px 0;
+  flex: 1;
+}
+
+/* ── Stage row ──────────────────────────────────────── */
+
+.onboarding-sidebar .os-stage-row {
+  position: relative;
+}
+
+.onboarding-sidebar .os-stage-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 20px;
+  background: none;
+  border: none;
+  cursor: default;
+  text-align: left;
+  color: var(--vs-text, #F0ECF5);
+  font-family: inherit;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.onboarding-sidebar .os-stage-trigger--completed {
+  cursor: pointer;
+}
+
+.onboarding-sidebar .os-stage-trigger--completed:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.onboarding-sidebar .os-stage-trigger--completed:active {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* ── Status indicators ──────────────────────────────── */
+
+.onboarding-sidebar .os-status {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.onboarding-sidebar .os-status--completed {
+  background: var(--vs-pink, #D946EF);
+}
+
+.onboarding-sidebar .os-status--completed svg {
+  width: 14px;
+  height: 14px;
+  color: #fff;
+}
+
+.onboarding-sidebar .os-status--current {
+  border: 2px solid var(--vs-pink, #D946EF);
+  position: relative;
+}
+
+.onboarding-sidebar .os-status--current::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--vs-pink, #D946EF);
+  animation: os-pulse 2s ease-in-out infinite;
+}
+
+.onboarding-sidebar .os-status--future {
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ── Stage label ────────────────────────────────────── */
+
+.onboarding-sidebar .os-stage-label {
+  flex: 1;
+  min-width: 0;
+}
+
+.onboarding-sidebar .os-stage-num {
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  margin-bottom: 1px;
+}
+
+.onboarding-sidebar .os-stage-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.onboarding-sidebar .os-stage-trigger--future .os-stage-num,
+.onboarding-sidebar .os-stage-trigger--future .os-stage-name {
+  opacity: 0.4;
+}
+
+.onboarding-sidebar .os-stage-trigger--current .os-stage-name {
+  color: var(--vs-pink, #D946EF);
+}
+
+/* ── Chevron ────────────────────────────────────────── */
+
+.onboarding-sidebar .os-chevron {
+  width: 16px;
+  height: 16px;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.onboarding-sidebar .os-chevron--expanded {
+  transform: rotate(90deg);
+}
+
+/* ── Expanded actions ───────────────────────────────── */
+
+.onboarding-sidebar .os-actions {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.2s ease-out, padding 0.2s ease-out;
+  padding: 0 20px 0 56px;
+}
+
+.onboarding-sidebar .os-actions--open {
+  max-height: 100px;
+  padding: 6px 20px 10px 56px;
+}
+
+.onboarding-sidebar .os-action-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 0;
+  cursor: pointer;
+  transition: color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.onboarding-sidebar .os-action-btn:hover {
+  color: var(--vs-text, #F0ECF5);
+}
+
+.onboarding-sidebar .os-action-btn--redo {
+  color: var(--vs-gold, #FFB800);
+}
+
+.onboarding-sidebar .os-action-btn--redo:hover {
+  color: #ffc933;
+}
+
+/* ── Confirmation dialog ────────────────────────────── */
+
+.onboarding-sidebar .os-confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.onboarding-sidebar .os-confirm-card {
+  background: rgba(17, 17, 24, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--vs-glass-border, rgba(255, 255, 255, 0.1));
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 320px;
+  width: 100%;
+  text-align: center;
+}
+
+.onboarding-sidebar .os-confirm-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--vs-text, #F0ECF5);
+  margin: 0 0 8px;
+}
+
+.onboarding-sidebar .os-confirm-desc {
+  font-size: 0.85rem;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  line-height: 1.5;
+  margin: 0 0 20px;
+}
+
+.onboarding-sidebar .os-confirm-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.onboarding-sidebar .os-confirm-cancel {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--vs-glass-border, rgba(255, 255, 255, 0.1));
+  background: none;
+  color: var(--vs-muted, rgba(240, 236, 245, 0.55));
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.onboarding-sidebar .os-confirm-go {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--vs-gradient, linear-gradient(135deg, #D946EF 0%, #FFB800 100%));
+  color: #000;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ── Responsive ─────────────────────────────────────── */
+
+@media (min-width: 768px) {
+  .onboarding-sidebar .os-panel {
+    width: 340px;
+  }
+}

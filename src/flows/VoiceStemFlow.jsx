@@ -21,6 +21,7 @@ import { getVoice } from '../data/protectiveVoices'
 import ExperienceGameLive from '../components/ExperienceGameLive'
 import ChooseQuestsFlow from './ChooseQuestsFlow'
 import PathDefinitionFlow from './PathDefinitionFlow'
+import OnboardingSidebar from '../components/OnboardingSidebar'
 import './VoiceStemFlow.css'
 
 const STORAGE_KEY = 'voice_stems_session'
@@ -807,7 +808,7 @@ function NudgeCards({ nudges, categoryName, onContinue }) {
 }
 
 // Avatar generation screen
-function AvatarScreen({ stage4Results, onSkip }) {
+function AvatarScreen({ stage4Results, onSkip, onGenerated }) {
   const [photo, setPhoto] = useState(null)
   const [preview, setPreview] = useState(null)
   const [generating, setGenerating] = useState(false)
@@ -876,6 +877,7 @@ Create a dynamic pose and scene background that embodies this essence. The chara
       }
       setGeneratedUrl(data.url)
       saveSession({ avatar_generated: true, avatar_url: data.url })
+      if (onGenerated) onGenerated()
       setGenerating(false)
     } catch (err) {
       clearInterval(interval)
@@ -1335,6 +1337,10 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
 
+  // ── Sidebar progress flags (derived from transitions) ─────────────
+  const [pathDefDone, setPathDefDone] = useState(false)
+  const [avatarGenerated, setAvatarGenerated] = useState(false)
+
   // ── Stage 5 results ref (used by handleSignupComplete) ─────────────
   const stage5ResultsRef = useRef(null)
 
@@ -1417,6 +1423,9 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
       if (saved.essenceName) setEssenceName(saved.essenceName)
       if (saved.categoryResults) setCategoryResults(saved.categoryResults)
       if (saved.selectedQuestLabel) setSelectedQuestLabel(saved.selectedQuestLabel)
+      if (saved.avatar_generated) setAvatarGenerated(true)
+      // pathDefDone: if avatar_generated or categoryResults exists and pathDefQuests were saved, path def was completed
+      if (saved.avatar_generated && saved.pathDefQuests?.length > 0) setPathDefDone(true)
     }
 
     // ?skip=N jumps directly to that stage's recording
@@ -1552,6 +1561,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         if (data.selectedQuestLabel) setSelectedQuestLabel(data.selectedQuestLabel)
         if (data.name) setParticipantName(data.name)
         if (data.email) setParticipantEmail(data.email)
+        if (data.avatar_generated) setAvatarGenerated(true)
+        if (data.avatar_generated && data.pathDefQuests?.length > 0) setPathDefDone(true)
 
         // Allow &screen= override to jump to a specific step
         const screenOverride = params.get('screen')
@@ -1924,6 +1935,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     setPosition({ stageIndex: 0, layerIndex: null, stemIndex: 0 })
     setFlowError(null)
     stage5ResultsRef.current = null
+    setPathDefDone(false)
+    setAvatarGenerated(false)
     setScreen('landing')
   }
 
@@ -2536,7 +2549,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
             <PathDefinitionFlow
               key={pathDefQuests[pathDefIndex]?.id}
               questId={pathDefQuests[pathDefIndex]?.id}
-              onComplete={() => setScreen('avatar')}
+              onComplete={() => { setPathDefDone(true); setScreen('avatar') }}
               essenceOverride={blendResult ? {
                 name: essenceName || blendResult.blended_name,
                 superpower: blendResult.blended_superpower,
@@ -2638,10 +2651,34 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           <AvatarScreen
             stage4Results={stage4Results}
             onSkip={() => setScreen(isOnboarding ? 'download_app' : 'final_results')}
+            onGenerated={() => setAvatarGenerated(true)}
           />
         )}
 
       </div>
+
+      {/* ONBOARDING SIDEBAR — progress tracker */}
+      {isOnboarding && (
+        <OnboardingSidebar
+          currentScreen={screen}
+          position={position}
+          stageResults={{
+            stage1Results,
+            stage2Results,
+            stage3Results,
+            blendResult,
+            stage5Results,
+            categoryResults,
+            pathDefQuests,
+            avatar_generated: avatarGenerated,
+            pathDefDone,
+          }}
+          user={user}
+          quest={null}
+          onNavigate={(screenName) => setScreen(screenName)}
+          onBeginStage={beginStage}
+        />
+      )}
     </div>
   )
 }
