@@ -2,7 +2,7 @@
 
 import { supabase } from './supabaseClient'
 import { EXPERIENCE_REVENUE_MODELS } from '../data/experienceRevenueModels'
-import { DOME_DIMENSIONS, getNumericTier } from '../data/domeDimensions'
+import { DOME_DIMENSIONS, getNumericTier, DIMENSION_COACHING, DIMENSION_VALUES } from '../data/domeDimensions'
 import { MONEY_MODEL_LADDER } from '../data/moneyModelLadder'
 import { EXPERIENCE_PRICING } from '../data/experiencePricing'
 
@@ -92,6 +92,74 @@ function getMoneyModelPosition(stage, experienceLabels) {
     current_deal_size: domainPricing?.[current?.id] || current?.dealSize || '',
     next_deal_size: domainPricing?.[next?.id] || next?.dealSize || '',
   }
+}
+
+// ── Coaching context for AI prompt ────────────────────────────────
+
+function buildDimensionCoaching(targetDimensions, gaps) {
+  const coaching = {}
+  for (const dimId of targetDimensions) {
+    const g = gaps[dimId]
+    if (!g) continue
+    const dim = DOME_DIMENSIONS.find(d => d.id === dimId)
+    const coach = DIMENSION_COACHING[dimId]
+    const value = DIMENSION_VALUES[dimId]
+    if (!dim || !coach) continue
+
+    // Find the relevant transition direction
+    const actual = g.actual || 0
+    const dream = g.dream || 0
+    // "Not started" (0) treated as level 1 for direction lookup.
+    // Level 1 is the baseline in all dims — first real growth is 1→2.
+    const effectiveActual = Math.max(actual, 1)
+    const nextLevel = Math.min(effectiveActual + 1, dim.maxLevel || 5)
+
+    // Get level labels (level is 1-indexed; 0 = "Not started")
+    const getLevelLabel = (level) => {
+      if (level <= 0) return 'Not started'
+      if (dim.type === 'numeric') {
+        const tier = dim.tiers?.[level - 1]
+        if (tier === undefined) return `Level ${level}`
+        if (dim.id === 'money') return `$${tier.toLocaleString()}`
+        return tier.toLocaleString()
+      }
+      const lv = dim.levels?.find(l => l.level === level)
+      return lv?.label || `Level ${level}`
+    }
+
+    // Find best matching direction key
+    let direction = ''
+    if (dim.type === 'numeric') {
+      // Tiers are 0-indexed, levels are 1-indexed.
+      const currentTierVal = dim.tiers?.[effectiveActual - 1] || 0
+      const nextTierVal = dim.tiers?.[nextLevel - 1] || dim.tiers?.[dim.tiers.length - 1] || 0
+      const dirKey = `${currentTierVal}→${nextTierVal}`
+      direction = coach.directions[dirKey] || ''
+      // Fallback: find nearest lower key by comparing the "from" tier value
+      if (!direction) {
+        const keys = Object.keys(coach.directions)
+        for (let i = keys.length - 1; i >= 0; i--) {
+          const [from] = keys[i].split('→').map(Number)
+          if (from <= currentTierVal) { direction = coach.directions[keys[i]]; break }
+        }
+      }
+    } else {
+      // For qualitative dims, use level numbers (effectiveActual, not raw actual)
+      const dirKey = `${effectiveActual}→${nextLevel}`
+      direction = coach.directions[dirKey] || ''
+    }
+
+    coaching[dimId] = {
+      principle: coach.principle,
+      current_label: getLevelLabel(actual),
+      next_label: getLevelLabel(nextLevel),
+      dream_label: getLevelLabel(dream),
+      direction,
+      value: value?.value || '',
+      value_description: value?.description || '',
+    }
+  }
+  return coaching
 }
 
 // ── Actual progress (duplicated from PerQuestRadar, ~15 lines) ─────
@@ -248,6 +316,7 @@ export async function generate(questId, userId, opts) {
 
     const moneyFilter = (quest.dream_dimensions?.money || 0) > 0
     const moneyModelPosition = moneyFilter ? getMoneyModelPosition(stage, experienceLabels) : null
+    const dimensionCoaching = buildDimensionCoaching(targetDimensions, gaps)
 
     const { count } = await supabase.from('quest_tasks')
       .select('id', { count: 'exact', head: true })
@@ -260,6 +329,7 @@ export async function generate(questId, userId, opts) {
         business_stage: stage, dimension_gaps: gaps,
         completed_count: count || 0, quest_label: quest.label,
         money_filter: moneyFilter, money_model_position: moneyModelPosition,
+        dimension_coaching: dimensionCoaching,
       },
     })
 
