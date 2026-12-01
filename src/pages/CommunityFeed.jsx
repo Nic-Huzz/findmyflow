@@ -9,7 +9,7 @@ import { useState, useEffect, useCallback, useRef } from 'react'
 import { useAuth } from '../auth/AuthProvider'
 
 import { supabase } from '../lib/supabaseClient'
-import { fetchFeed, toggleFeedReaction } from '../lib/communityFeed'
+import { fetchFeed, toggleFeedReaction, updateFeedItemImage } from '../lib/communityFeed'
 import { getDimensionById, getNumericTier } from '../data/domeDimensions'
 import BioluminescentBackground from '../components/BioluminescentBackground'
 import './CommunityFeed.css'
@@ -89,6 +89,10 @@ export default function CommunityFeed() {
   const [myWahoos, setMyWahoos] = useState(0)
   const [displayNames, setDisplayNames] = useState({})
   const pendingReactions = useRef(new Set())
+  const uploadInputRef = useRef(null)
+  const uploadTargetRef = useRef(null)
+  const [uploadTargetId, setUploadTargetId] = useState(null)
+  const [uploadError, setUploadError] = useState(null)
 
   const PAGE_SIZE = 20
 
@@ -243,6 +247,28 @@ export default function CommunityFeed() {
     }
   }, [userId])
 
+  const handleMediaUpload = useCallback(async (e) => {
+    const file = e.target.files?.[0]
+    e.target.value = ''
+    const itemId = uploadTargetRef.current
+    if (!file || !userId || !itemId) return
+    if (!file.type.startsWith('image/')) { setUploadError('Please choose an image'); return }
+    if (file.size > 5 * 1024 * 1024) { setUploadError('Image must be under 5MB'); return }
+    setUploadError(null)
+    try {
+      const { publicUrl } = await updateFeedItemImage(itemId, userId, file)
+      setItems(prev => prev.map(item =>
+        item.id === itemId ? { ...item, image_url: publicUrl } : item
+      ))
+      setUploadTargetId(null)
+      uploadTargetRef.current = null
+    } catch (err) {
+      console.error('Media upload error:', err)
+      setUploadError('Upload failed. Try again.')
+      // Don't clear uploadTargetId on error so the error message stays visible on the correct card
+    }
+  }, [userId])
+
   const getDisplayName = (itemUserId) => {
     const info = displayNames[itemUserId]
     return info?.display || 'Someone'
@@ -385,7 +411,41 @@ export default function CommunityFeed() {
                   </div>
                 )}
                 {item.image_url && (
-                  <img src={item.image_url} alt="" className="cf-item-image" loading="lazy" />
+                  <div className="cf-item-image-wrap">
+                    <img src={item.image_url} alt="" className="cf-item-image" loading="lazy" />
+                    {item.user_id === userId && (
+                      <button
+                        className="cf-replace-media"
+                        onClick={(e) => {
+                          e.stopPropagation()
+                          uploadTargetRef.current = item.id
+                          setUploadTargetId(item.id)
+                          setUploadError(null)
+                          uploadInputRef.current?.click()
+                        }}
+                      >
+                        Replace
+                      </button>
+                    )}
+                  </div>
+                )}
+                {!item.image_url && item.user_id === userId && (
+                  <button
+                    className="cf-add-media"
+                    onClick={(e) => {
+                      e.stopPropagation()
+                      uploadTargetRef.current = item.id
+                      setUploadTargetId(item.id)
+                      setUploadError(null)
+                      uploadInputRef.current?.click()
+                    }}
+                    disabled={uploadTargetId === item.id}
+                  >
+                    {uploadTargetId === item.id ? 'Uploading...' : '📷 Add a photo'}
+                  </button>
+                )}
+                {uploadError && uploadTargetId === item.id && (
+                  <p className="cf-upload-error">{uploadError}</p>
                 )}
                 <div className="cf-reactions">
                   {REACTION_TYPES.map(rt => {
@@ -418,6 +478,14 @@ export default function CommunityFeed() {
           </button>
         </div>
       )}
+
+      <input
+        ref={uploadInputRef}
+        type="file"
+        accept="image/*"
+        style={{ display: 'none' }}
+        onChange={handleMediaUpload}
+      />
     </div>
   )
 }

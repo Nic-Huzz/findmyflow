@@ -71,3 +71,19 @@ export async function toggleFeedReaction(feedItemId, userId, reactionType) {
     return true // added
   }
 }
+
+/**
+ * Upload an image to an existing feed item (retroactive media upload).
+ * Only works for items owned by the current user (RLS enforced).
+ */
+export async function updateFeedItemImage(itemId, userId, file) {
+  const { uploadFeedMedia } = await import('./playlistFeedService')
+  const { publicUrl } = await uploadFeedMedia(userId, file)
+  const { error } = await supabase
+    .from('community_feed')
+    .update({ image_url: publicUrl })
+    .eq('id', itemId)
+    .eq('user_id', userId)
+  if (error) throw error
+  return { publicUrl }
+}

@@ -592,3 +592,81 @@ body:has(.cf-page.theme-bioluminescent) {
   border-color: rgba(255, 255, 255, 0.1);
   border-top-color: var(--brand-purple);
 }
+
+/* === ADD / REPLACE MEDIA === */
+.cf-page .cf-add-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cf-page .cf-add-media:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.25);
+  color: var(--text-secondary);
+}
+
+.cf-page .cf-add-media:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.cf-page .cf-item-image-wrap {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.cf-page .cf-item-image-wrap .cf-item-image {
+  margin-bottom: 0;
+}
+
+.cf-page .cf-replace-media {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: none;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.cf-page .cf-item-image-wrap:hover .cf-replace-media,
+.cf-page .cf-item-image-wrap:active .cf-replace-media {
+  opacity: 1;
+}
+
+/* Always visible on touch devices */
+@media (hover: none) {
+  .cf-page .cf-replace-media {
+    opacity: 1;
+  }
+}
+
+.cf-page .cf-upload-error {
+  font-size: 12px;
+  color: #ef4444;
+  margin: 0 0 8px;
+  text-align: center;
+}
