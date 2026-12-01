@@ -49,7 +49,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
   // Cleanup advance timer on unmount
   useEffect(() => () => clearTimeout(advanceTimer.current), [])
 
-  const [screen, setScreen] = useState(isMoneyMap ? 3 : 1) // 1=wahoo, 2=aftertaste, 3=voice, 4=continue/pivot (money map discovery only)
+  const [screen, setScreen] = useState(isMoneyMap ? 3 : 1) // 1=wahoo, 2=aftertaste, 3=voice, 4=continue/pivot (money map), 5=share
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState(null)
   const [financialStage, setFinancialStage] = useState(null)
@@ -75,9 +75,9 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
     }
   }, [isMoneyMap])
 
-  // Close handler — on screen 4 (continue/pivot), fire onComplete to exit
+  // Close handler — on screen 4 (continue/pivot) or screen 5 (share), fire onComplete to exit
   const handleClose = useCallback(() => {
-    if (isMoneyMap && savedRef.current && !onCompleteCalledRef.current) {
+    if ((isMoneyMap || screen === 5) && savedRef.current && !onCompleteCalledRef.current) {
       // Invalidate + regenerate passion challenge rec for this quest
       if (sourceQuestId) {
         invalidatePassionRec(sourceQuestId)
@@ -90,7 +90,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
       })
     }
     onClose()
-  }, [onClose, onComplete, isMoneyMap, challenge, sourceQuestId, userId])
+  }, [onClose, onComplete, isMoneyMap, screen, challenge, sourceQuestId, userId])
   useEffect(() => {
     if (!userId || !challenge?.id) return
     supabase.from('quest_tasks').select('quest_id, quests!inner(financial_stage, label)')
