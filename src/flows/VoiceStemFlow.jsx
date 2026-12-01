@@ -2500,7 +2500,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 {pathDefQuests.map((q, i) => (
                   <button
                     key={q.id}
-                    onClick={() => { setPathDefIndex(i); setSelectedQuestLabel(q.label); saveSession({ selectedQuestLabel: q.label }); setScreen('category_intro') }}
+                    onClick={() => { setPathDefIndex(i); setSelectedQuestLabel(q.label); saveSession({ selectedQuestLabel: q.label }); setScreen(categoryResults ? 'path_definition' : 'category_intro') }}
                     style={{
                       background: '#fff', border: '2px solid #e0e0e0', borderRadius: 14,
                       padding: '16px 18px', cursor: 'pointer', textAlign: 'left',
