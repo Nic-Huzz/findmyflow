@@ -28,7 +28,7 @@ serve(async (req) => {
     const {
       strike_type, target_dimensions, experience_labels, revenue_pattern,
       business_stage, dimension_gaps, completed_count, quest_label,
-      money_filter, money_model_position,
+      money_filter, money_model_position, dimension_coaching,
     } = body
 
     if (!strike_type || !dimension_gaps) {
@@ -46,9 +46,17 @@ serve(async (req) => {
       .filter((d: string) => dimension_gaps[d])
       .map((dim: string) => {
         const g = dimension_gaps[dim]
-        return `${dim}: currently ${g.actual}, dream ${g.dream} (gap: ${g.gap})`
+        const coach = dimension_coaching?.[dim]
+        let line = `${dim}: currently ${g.actual}, dream ${g.dream} (gap: ${g.gap})`
+        if (coach) {
+          if (coach.current_label) line += `\n  Current: "${coach.current_label}" → Next: "${coach.next_label}" → Dream: "${coach.dream_label}"`
+          if (coach.value) line += `\n  This dimension is about: ${coach.value} (${coach.value_description})`
+          if (coach.principle) line += `\n  Coaching principle: ${coach.principle}`
+          if (coach.direction) line += `\n  Direction for this transition: ${coach.direction}`
+        }
+        return line
       })
-      .join('\n')
+      .join('\n\n')
 
     if (!targetDimLines) {
       return new Response(
@@ -91,6 +99,7 @@ RULES:
 - Start with "What if you..." Never use "You should" or "Try to" or "Consider".
 - Write so a 12-year-old understands. No jargon. No em dashes.
 - The challenge must be specific to their experience AND target the gap dimensions.
+- Use the COACHING PRINCIPLE and DIRECTION for each target dimension. The direction tells you what structural shift unlocks the next level. Apply it to this user's specific experiences.
 - Challenge: under 30 words. One concrete, specific action they could do this week.
 - Permission: under 20 words. Why this matters for their path. Acknowledge what they want, not what they lack.
 - Closer: under 20 words. Reassurance that this is reversible and safe to try.
