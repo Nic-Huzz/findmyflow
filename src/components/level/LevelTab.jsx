@@ -16,6 +16,7 @@ import { supabase } from '../../lib/supabaseClient'
 import { getWeekStartLocal } from '../../lib/dateUtils'
 import { hapticLight } from '../../lib/haptics'
 import { useAuth } from '../../auth/AuthProvider'
+import { DOME_DIMENSIONS, getNumericTier } from '../../data/domeDimensions'
 import confetti from 'canvas-confetti'
 import { getLevelConfig, LEVEL_CONFIG } from './LevelConfig'
 import { STATES, STATE_META } from '../LifePathMap/lifePaths'
@@ -82,41 +83,13 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
   const [hasCurrentJob, setHasCurrentJob] = useState(false)
   const [hasDomeData, setHasDomeData] = useState(false)
 
-  // Quest swipe carousel
-  const questStripRef = useRef(null)
-  const [activeQuestIdx, setActiveQuestIdx] = useState(0)
+  // Radar progress data for quest tiles
+  const [radarProgress, setRadarProgress] = useState({}) // { questId: { dimId: maxLevel } }
+  const [radarAliveness, setRadarAliveness] = useState({}) // { questId: { baseline, latest } }
 
   const activePathQuests = useMemo(() =>
     quests.filter(q => q.status === 'active' && q.label !== 'Healing Work' && !q.is_bridge_job && q.path_type !== 'financial_security'),
   [quests])
-
-  const activeQuestIds = useMemo(() => activePathQuests.map(q => q.id).join(','), [activePathQuests])
-
-  // Intersection observer for quest swipe dots
-  useEffect(() => {
-    const strip = questStripRef.current
-    if (!strip || activePathQuests.length <= 1) return
-    const cards = strip.querySelectorAll('.quest-swipe-card')
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            const idx = Array.from(cards).indexOf(entry.target)
-            if (idx >= 0) setActiveQuestIdx(idx)
-          }
-        })
-      },
-      { root: strip, threshold: 0.6 }
-    )
-    cards.forEach(card => observer.observe(card))
-    return () => observer.disconnect()
-  }, [activeQuestIds])
-
-  const scrollToQuest = useCallback((idx) => {
-    const strip = questStripRef.current
-    if (!strip) return
-    strip.scrollTo({ left: idx * strip.clientWidth, behavior: 'smooth' })
-  }, [])
 
   // Weekly focus state (lifted from WeeklyFocus — shared with QuestBoardCard)
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -232,6 +205,54 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
           })
           setQuestExperiences(grouped)
         }
+
+        // Load radar progress: max dimension levels from completed courage challenges
+        const groanIds = (taskRes.data || []).filter(t => t.groan_challenge_id).map(t => t.groan_challenge_id)
+        const questByGroan = {}
+        ;(taskRes.data || []).forEach(t => { if (t.groan_challenge_id) questByGroan[t.groan_challenge_id] = t.quest_id })
+
+        const progressMap = {}
+        if (groanIds.length > 0) {
+          const { data: groanData } = await supabase
+            .from('groan_challenges')
+            .select('id, dimension_values')
+            .in('id', groanIds)
+            .eq('status', 'completed')
+
+          groanData?.forEach(g => {
+            if (!g.dimension_values) return
+            const qId = questByGroan[g.id]
+            if (!qId) return
+            if (!progressMap[qId]) progressMap[qId] = {}
+            for (const [dimId, rawVal] of Object.entries(g.dimension_values)) {
+              const dim = DOME_DIMENSIONS.find(d => d.id === dimId)
+              const val = dim?.type === 'numeric' && rawVal > dim.maxLevel ? getNumericTier(dimId, rawVal) : rawVal
+              progressMap[qId][dimId] = Math.max(progressMap[qId][dimId] || 0, val)
+            }
+          })
+        }
+        setRadarProgress(progressMap)
+
+        // Load aliveness snapshots for radar
+        const { data: snapRows } = await supabase
+          .from('quest_aliveness_snapshots')
+          .select('quest_id, snapshot_type, scores, created_at')
+          .eq('user_id', userId)
+          .in('quest_id', questIds)
+          .order('created_at', { ascending: false })
+
+        const alivenessMap = {}
+        if (snapRows?.length) {
+          for (const qId of questIds) {
+            const questSnaps = snapRows.filter(r => r.quest_id === qId)
+            const baseline = questSnaps.find(r => r.snapshot_type === 'baseline')?.scores ?? null
+            const latestCheckin = questSnaps.find(r => r.snapshot_type === 'checkin')?.scores ?? null
+            if (baseline || latestCheckin) {
+              alivenessMap[qId] = { baseline, latest: latestCheckin }
+            }
+          }
+        }
+        setRadarAliveness(alivenessMap)
       }
     }
   }, [userId])
@@ -575,20 +596,9 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
       />
 
       <div className="quest-section">
-        {/* Header with dots */}
+        {/* Header */}
         <div className="quest-section-header">
           <span className="quest-section-title">Your Paths</span>
-          {activePathQuests.length > 1 && (
-            <div className="quest-swipe-dots">
-              {activePathQuests.map((_, i) => (
-                <button
-                  key={i}
-                  className={`quest-swipe-dot ${i === activeQuestIdx ? 'active' : ''}`}
-                  onClick={() => scrollToQuest(i)}
-                />
-              ))}
-            </div>
-          )}
         </div>
         {activePathQuests.length === 0 && !hasLifePaths && (
           <div className="quest-empty quest-locked-card">
@@ -600,16 +610,23 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
           <div className="quest-empty">No active paths yet. Add one from your life paths below.</div>
         )}
 
-        {/* Quest swipe carousel */}
+        {/* Quest tiles — vertical stack */}
         {activePathQuests.length > 0 && (
-          <div className="quest-swipe-wrapper">
-            <div className="quest-swipe-strip" ref={questStripRef}>
-              {activePathQuests.map(q => (
-                <div key={q.id} className="quest-swipe-card">
-                  <QuestBoardCard quest={q} tasks={questTasks[q.id] || []} experiences={questExperiences[q.id] || []} userId={userId} onUpdate={() => { loadQuests(); onRefreshPoints?.() }} alwaysExpanded weeklyFocusId={weeklyFocusId} onPickWeeklyFocus={saveWeeklyFocus} />
-                </div>
-              ))}
-            </div>
+          <div className="quest-tile-stack">
+            {activePathQuests.map(q => (
+              <QuestBoardCard
+                key={q.id}
+                quest={q}
+                tasks={questTasks[q.id] || []}
+                experiences={questExperiences[q.id] || []}
+                userId={userId}
+                onUpdate={() => { loadQuests(); onRefreshPoints?.() }}
+                weeklyFocusId={weeklyFocusId}
+                onPickWeeklyFocus={saveWeeklyFocus}
+                radarProgress={radarProgress[q.id] || null}
+                radarAliveness={radarAliveness[q.id] || null}
+              />
+            ))}
           </div>
         )}
         {/* Discovery prompt — opens popup with two options */}

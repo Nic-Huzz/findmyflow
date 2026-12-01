@@ -10,6 +10,8 @@ import { STATE_META } from './LifePathMap/lifePaths'
 import { supabase } from '../lib/supabaseClient'
 import { getDimensionById, DOME_DIMENSIONS } from '../data/domeDimensions'
 import { LIFE_FUEL_CHANNELS, CHANNEL_IDS } from '../data/channelMapping'
+import MiniQuestRadar from './MiniQuestRadar'
+import { QuestRadarCard } from './PerQuestRadar'
 import HealingFlowModal from './HealingFlowModal'
 import GroanCompletionModal from './GroanCompletionModal'
 import DomeGrowthOverlay from './DomeGrowthOverlay'
@@ -43,7 +45,7 @@ const STATE_ICONS = {
   uninterested: <MinusCircleIcon style={{ width: 16, height: 16, color: 'var(--text-muted)' }} />,
 }
 
-export default function QuestBoardCard({ quest, tasks, experiences = [], userId, onUpdate, alwaysExpanded = false, weeklyFocusId = null, onPickWeeklyFocus = null }) {
+export default function QuestBoardCard({ quest, tasks, experiences = [], userId, onUpdate, alwaysExpanded = false, weeklyFocusId = null, onPickWeeklyFocus = null, radarProgress = null, radarAliveness = null }) {
   const navigate = useNavigate()
   const [expanded, setExpanded] = useState(alwaysExpanded)
   const [showAllTasks, setShowAllTasks] = useState(false)
@@ -580,11 +582,20 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
     </div>
   )
 
+  const totalTasks = tasks.length
+  const completedTasks = tasks.filter(t => t.done).length
+  const progressPct = totalTasks > 0 ? Math.round((completedTasks / totalTasks) * 100) : 0
+  const hasRadarData = quest.current_dimensions && Object.keys(quest.current_dimensions).length > 0
+
   return (
-    <div className="qbc">
+    <div className={`qbc ${!alwaysExpanded ? 'qbc--tile' : ''}`}>
       {/* Header */}
       <div className="qbc-header">
         <div className="qbc-header-main" onClick={() => { if (!alwaysExpanded) { setExpanded(!expanded); setShowMenu(false) } }}>
+          {/* Mini radar thumbnail (tile mode only) */}
+          {!alwaysExpanded && hasRadarData && (
+            <MiniQuestRadar quest={quest} actualProgress={radarProgress} />
+          )}
           {renaming === 'quest' ? (
             <input ref={renameRef} className="qbc-rename-input" value={renameText}
               onChange={e => setRenameText(e.target.value)}
@@ -595,10 +606,22 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             <div className="qbc-title-group">
               <div className="qbc-title">{quest.label}</div>
               {quest.flow_statement && <div className="qbc-flow-subtitle">{quest.flow_statement}</div>}
+              <div className="qbc-meta">
+                {totalTasks > 0 && completedTasks === totalTasks ? (
+                  <span className="qbc-badge qbc-badge--done">All done</span>
+                ) : courageCount > 0 ? (
+                  <span className="qbc-badge qbc-badge--courage">{courageDoneCount}/{courageCount} courage</span>
+                ) : totalTasks > 0 ? (
+                  <span className="qbc-badge qbc-badge--tasks">{completedTasks}/{totalTasks}</span>
+                ) : null}
+              </div>
+              {/* Progress bar (tile mode only) */}
+              {!alwaysExpanded && totalTasks > 0 && (
+                <div className="qbc-progress">
+                  <div className="qbc-progress-bar" style={{ width: `${progressPct}%` }} />
+                </div>
+              )}
             </div>
-          )}
-          {courageCount > 0 && (
-            <div className="qbc-badge">{courageDoneCount}/{courageCount}</div>
           )}
           {!alwaysExpanded && <div className="qbc-chevron">{expanded ? '▴' : '▾'}</div>}
         </div>
@@ -636,6 +659,13 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
       {expanded && (
         <div className="qbc-body">
 
+          {/* Full per-quest radar (tile mode only, when path is defined) */}
+          {!alwaysExpanded && hasRadarData && (
+            <div className="qbc-radar-section">
+              <QuestRadarCard quest={{ ...quest, _courageCount: courageCount }} actualProgress={radarProgress} aliveness={radarAliveness} />
+            </div>
+          )}
+
           {/* Path definition banner — shown when quest has no dimensions set */}
           {(!quest.current_dimensions || Object.keys(quest.current_dimensions).length === 0) && !(quest.is_current_job && quest.status === 'reference') && (
             <div className="qbc-define-banner" onClick={() => navigate(`/path-definition/${quest.id}`)}>
@@ -664,18 +694,19 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             </div>
           )}
 
-          {/* Next Move — hidden in swipe mode (weekly focus handles picking) */}
-          {!alwaysExpanded && renderNextMove()}
-
-          {/* Experience sections (collapsible) — no state badges in swipe mode */}
+          {/* Project cards */}
+          {hasExperiences && (
+            <div className="qbc-projects-label">Projects</div>
+          )}
           {hasExperiences && activeExperiences.map(exp => {
             const expTasks = incomplete.filter(t => t.experience_id === exp.id)
+            const expCompleted = completed.filter(t => t.experience_id === exp.id)
+            const expTotal = expTasks.length + expCompleted.length
+            const allExpDone = expTasks.length === 0 && expTotal > 0
             const isCollapsed = collapsedExps.has(exp.id)
-            const isReRating = reRatingExpId === exp.id
             return (
-              <div key={exp.id} className="qbc-exp">
-                <div className="qbc-exp-header" onClick={() => toggleExp(exp.id)}>
-                  <span className="qbc-exp-icon">›</span>
+              <div key={exp.id} className="qbc-project-card">
+                <div className="qbc-project-header" onClick={() => toggleExp(exp.id)}>
                   {renaming === exp.id ? (
                     <input ref={renameRef} className="qbc-rename-input qbc-rename-exp" value={renameText}
                       onChange={e => setRenameText(e.target.value)}
@@ -683,30 +714,15 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
                       onBlur={saveRename}
                       onClick={e => e.stopPropagation()} />
                   ) : (
-                    <span className="qbc-exp-name" onDoubleClick={(e) => { e.stopPropagation(); startRename(exp.id, exp.label) }}>{exp.label}</span>
+                    <span className="qbc-project-name" onDoubleClick={(e) => { e.stopPropagation(); startRename(exp.id, exp.label) }}>{exp.label}</span>
                   )}
-                  {!alwaysExpanded && (isReRating ? (
-                    <div className="qbc-exp-rerate" onClick={e => e.stopPropagation()}>
-                      {['vibe_rise', 'fun', 'pressure', 'uninterested'].map(s => (
-                        <button key={s}
-                          className={`qbc-rerate-btn qbc-rerate-btn--${s} ${exp.capacity_state === s ? 'current' : ''}`}
-                          onClick={() => reRateExperience(exp.id, s)}>
-                          {STATE_ICONS[s]}
-                        </button>
-                      ))}
-                    </div>
-                  ) : (
-                    <button
-                      className={`qbc-exp-state qbc-exp-state--${exp.capacity_state || 'none'}`}
-                      onClick={(e) => { e.stopPropagation(); setReRatingExpId(exp.id) }}
-                      title="Tap to update">
-                      {STATE_LABELS[exp.capacity_state] || 'Rate'}
-                    </button>
-                  ))}
-                  <span className="qbc-exp-chevron">{isCollapsed ? '▸' : '▾'}</span>
+                  <span className={`qbc-project-count ${allExpDone ? 'qbc-project-count--done' : ''}`}>
+                    {allExpDone ? '✓ Done' : `${expCompleted.length}/${expTotal}`}
+                  </span>
+                  <span className="qbc-project-chevron">{isCollapsed ? '▸' : '▾'}</span>
                 </div>
                 {!isCollapsed && (
-                  <div className="qbc-exp-tasks">
+                  <div className="qbc-project-tasks">
                     {expTasks.length > 0
                       ? expTasks.map(renderTaskRow)
                       : <div className="qbc-exp-empty">All tasks done</div>
@@ -717,14 +733,24 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             )
           })}
 
-          {/* Unassigned tasks */}
+          {/* One-off challenges (ungrouped tasks) */}
           {(() => {
             const ungrouped = incomplete.filter(t => !t.experience_id)
             if (ungrouped.length === 0) return null
+            const ungroupedCompleted = completed.filter(t => !t.experience_id)
+            const ungroupedTotal = ungrouped.length + ungroupedCompleted.length
             return (
-              <div className="qbc-ungrouped">
-                {hasExperiences && <div className="qbc-ungrouped-label">Other tasks</div>}
-                {ungrouped.map(renderTaskRow)}
+              <div className="qbc-project-card">
+                <div className="qbc-project-header" onClick={() => toggleExp('__oneoff')}>
+                  <span className="qbc-project-name">One-off Challenges</span>
+                  <span className="qbc-project-count">{ungroupedCompleted.length}/{ungroupedTotal}</span>
+                  <span className="qbc-project-chevron">{collapsedExps.has('__oneoff') ? '▸' : '▾'}</span>
+                </div>
+                {!collapsedExps.has('__oneoff') && (
+                  <div className="qbc-project-tasks">
+                    {ungrouped.map(renderTaskRow)}
+                  </div>
+                )}
               </div>
             )
           })()}
@@ -732,7 +758,8 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
           {/* Completed tasks */}
           {completed.length > 0 && (
             <button className="qbc-completed-toggle" onClick={() => setShowAllTasks(!showAllTasks)}>
-              {showAllTasks ? 'Hide completed' : `${completed.length} completed`}
+              <span className="qbc-completed-count">{completed.length}</span>
+              {showAllTasks ? 'Hide completed' : 'completed'}
             </button>
           )}
           {showAllTasks && (
@@ -772,17 +799,18 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             </div>
           )}
 
-          {/* Add buttons — compact in swipe mode */}
-          <div className={`qbc-add-actions ${alwaysExpanded ? 'qbc-add-actions--compact' : ''}`}>
+          {/* Add buttons */}
+          <div className="qbc-add-actions">
             <button className="qbc-add-courage-btn" onClick={() => {
               setWahooCreatorText('')
               setShowWahooCreator(true)
             }}>
-              <BoltIcon style={{ width: 14, height: 14, marginRight: 4, verticalAlign: 'middle' }} /> {alwaysExpanded ? 'Add challenge' : 'Add courage challenge'}
+              <BoltIcon style={{ width: 14, height: 14, marginRight: 4, verticalAlign: 'middle' }} /> Add challenge
             </button>
-            {/* Add task hidden — courage challenges are the primary action */}
+            <button className="qbc-add-project-btn" onClick={() => { setAddingProject(true); setTimeout(() => addProjectRef.current?.focus(), 50) }}>
+              + Add project
+            </button>
           </div>
-          {/* "Feeling stuck" removed — accessible via ⚡ icon on each task */}
 
           {/* Inline task input */}
           {showTaskInput && (

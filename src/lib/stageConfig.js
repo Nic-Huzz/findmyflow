@@ -456,7 +456,7 @@ export const GROAN_SOURCE_TYPES = {
   SKILL: 'skill',
   PROBLEM: 'problem',
   PERSONA: 'persona',
-  MOVEMENT: 'movement', // Movement-connected challenges (Lightning Strikes)
+  MOVEMENT: 'movement', // Movement-connected challenges (brand activations)
   MANUAL: 'manual' // User-created custom groan
 }
 

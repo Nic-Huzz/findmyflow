@@ -16,15 +16,15 @@ import { supabase } from '../lib/supabaseClient'
 import './PerQuestRadar.css'
 import './DomeOfSafety.css'
 
-const LABEL_OFFSET = 24
-const RING_COUNT = 5
+export const LABEL_OFFSET = 24
+export const RING_COUNT = 5
 
-function polarToXY(cx, cy, angle, radius) {
+export function polarToXY(cx, cy, angle, radius) {
   const rad = (angle - 90) * (Math.PI / 180)
   return { x: cx + radius * Math.cos(rad), y: cy + radius * Math.sin(rad) }
 }
 
-function buildPolygon(cx, cy, maxRadius, values, maxLevels, angleStep) {
+export function buildPolygon(cx, cy, maxRadius, values, maxLevels, angleStep) {
   return DOME_DIMENSIONS.map((dim, i) => {
     const raw = Number(values[dim.id]) || 0
     // Numeric dimensions (people, money) may store raw values — convert to tier
@@ -35,7 +35,7 @@ function buildPolygon(cx, cy, maxRadius, values, maxLevels, angleStep) {
   }).map(p => `${p.x},${p.y}`).join(' ')
 }
 
-function QuestRadarCard({ quest, actualProgress, aliveness }) {
+export function QuestRadarCard({ quest, actualProgress, aliveness }) {
   const navigate = useNavigate()
   const size = 310
   const cx = size / 2

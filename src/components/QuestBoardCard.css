@@ -723,7 +723,231 @@
 .qbc-manual-dim { padding: 6px 10px; border-radius: 8px; border: 1.5px solid rgba(0,0,0,0.08); background: var(--bg-surface); font-size: 12px; font-family: inherit; cursor: pointer; transition: all 0.15s; }
 .qbc-manual-dim--selected { border-color: var(--accent-gold); background: rgba(233,162,59,0.06); color: #B8891E; }
 
+/* ── Project cards (inside expanded tile) ── */
+.qbc-projects-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 10px 0 8px;
+}
+
+.qbc-project-card {
+  background: var(--bg-muted);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  margin-bottom: 8px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.qbc-project-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  gap: 10px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.qbc-project-header:active { opacity: 0.7; }
+
+.qbc-project-name {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.qbc-project-count {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+.qbc-project-count--done {
+  color: var(--color-success);
+}
+
+.qbc-project-chevron {
+  font-size: 10px;
+  color: var(--text-faint, rgba(0,0,0,0.15));
+  flex-shrink: 0;
+}
+
+.qbc-project-tasks {
+  padding: 0 14px 10px;
+}
+
+/* Completed count circle */
+.qbc-completed-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.08);
+  color: var(--color-success);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Add project button (secondary) */
+.qbc-add-project-btn {
+  padding: 10px 14px;
+  border: 1px dashed var(--border-light);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.qbc-add-project-btn:active { background: rgba(0,0,0,0.02); color: var(--text-secondary); }
+
+/* ── Tile mode — collapsed card with mini radar ── */
+.qbc--tile {
+  transition: border-color 0.2s ease;
+}
+
+.qbc--tile .qbc-header-main {
+  gap: 14px;
+}
+
+/* Mini radar thumbnail */
+.qbc-mini-radar {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+.qbc-mini-radar svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Meta badges row */
+.qbc-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.qbc-badge--courage {
+  background: rgba(94, 23, 235, 0.08);
+  color: var(--accent-primary);
+}
+.qbc-badge--tasks {
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--text-muted);
+}
+.qbc-badge--done {
+  background: rgba(16, 185, 129, 0.08);
+  color: var(--color-success);
+}
+
+/* Progress bar */
+.qbc-progress {
+  height: 3px;
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 6px;
+}
+.qbc-progress-bar {
+  height: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-gold));
+  transition: width 0.6s ease;
+}
+
+/* Radar section in expanded body */
+.qbc-radar-section {
+  margin: 0 -16px;
+  padding: 0 8px 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  margin-bottom: 8px;
+}
+.qbc-radar-section .pqr-card-inner {
+  padding: 0;
+}
+.qbc-radar-section .pqr-header {
+  display: none;
+}
+
+/* Quest tile stack container */
+.quest-tile-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 /* ── Bioluminescent dark theme ── */
+.theme-bioluminescent .qbc--tile {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+.theme-bioluminescent .qbc--tile:hover {
+  border-color: rgba(255, 60, 172, 0.2);
+}
+
+.theme-bioluminescent .qbc-badge--courage {
+  background: rgba(255, 60, 172, 0.12);
+  color: #FF3CAC;
+}
+.theme-bioluminescent .qbc-badge--tasks {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.5);
+}
+.theme-bioluminescent .qbc-badge--done {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+}
+
+.theme-bioluminescent .qbc-progress {
+  background: rgba(255, 255, 255, 0.05);
+}
+.theme-bioluminescent .qbc-progress-bar {
+  background: linear-gradient(90deg, #FF3CAC, #FFB800);
+}
+
+.theme-bioluminescent .qbc-radar-section {
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+.theme-bioluminescent .qbc-project-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.05);
+}
+.theme-bioluminescent .qbc-project-card:hover {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.theme-bioluminescent .qbc-project-chevron {
+  color: rgba(255, 255, 255, 0.2);
+}
+.theme-bioluminescent .qbc-project-count--done {
+  color: #34d399;
+}
+.theme-bioluminescent .qbc-projects-label {
+  color: rgba(255, 255, 255, 0.3);
+}
+.theme-bioluminescent .qbc-completed-count {
+  background: rgba(52, 211, 153, 0.1);
+  color: #34d399;
+}
+.theme-bioluminescent .qbc-add-project-btn {
+  border-color: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.3);
+}
+.theme-bioluminescent .qbc-add-project-btn:active {
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.5);
+}
+
 .theme-bioluminescent .qbc-check {
   border-color: #FF3CAC;
   border-width: 2px;
