@@ -289,6 +289,7 @@ export default function PathDefinitionFlow({ questId: questIdProp, onComplete: o
         if (!groanId) {
           const { data: newGroan } = await supabase.from('groan_challenges').insert({
             user_id: user.id,
+            quest_id: questId,
             title: step,
             challenge_text: step,
             status: 'active',
