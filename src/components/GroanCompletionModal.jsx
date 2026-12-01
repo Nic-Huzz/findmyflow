@@ -21,6 +21,7 @@ import {
   ArrowPathIcon,
 } from '@heroicons/react/24/solid'
 import { getAllVoices } from '../data/protectiveVoices'
+import ShareWinStep from './playlist/ShareWinStep'
 import './GroanCompletionModal.css'
 
 const VOICE_ICONS = {
@@ -48,7 +49,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
   // Cleanup advance timer on unmount
   useEffect(() => () => clearTimeout(advanceTimer.current), [])
 
-  const [screen, setScreen] = useState(isMoneyMap ? 3 : 1) // 1=wahoo, 2=aftertaste, 3=voice, 4=continue/pivot (money map discovery only)
+  const [screen, setScreen] = useState(isMoneyMap ? 3 : 1) // 1=wahoo, 2=aftertaste, 3=voice, 4=continue/pivot (money map), 5=share
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState(null)
   const [financialStage, setFinancialStage] = useState(null)
@@ -63,6 +64,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
   // Quest linking (needed by saveChallengeCompletion for behavioral evidence)
   // Also fetches financial_stage for money map stage branching
   const [sourceQuestId, setSourceQuestId] = useState(null)
+  const [sourceQuestLabel, setSourceQuestLabel] = useState(null)
 
   // Default wahoo/aftertaste for money map (screens 1+2 are skipped)
   useEffect(() => {
@@ -73,9 +75,9 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
     }
   }, [isMoneyMap])
 
-  // Close handler — on screen 4 (continue/pivot), fire onComplete to exit
+  // Close handler — on screen 4 (continue/pivot) or screen 5 (share), fire onComplete to exit
   const handleClose = useCallback(() => {
-    if (isMoneyMap && savedRef.current && !onCompleteCalledRef.current) {
+    if ((isMoneyMap || screen === 5) && savedRef.current && !onCompleteCalledRef.current) {
       // Invalidate + regenerate passion challenge rec for this quest
       if (sourceQuestId) {
         invalidatePassionRec(sourceQuestId)
@@ -88,15 +90,16 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
       })
     }
     onClose()
-  }, [onClose, onComplete, isMoneyMap, challenge, sourceQuestId, userId])
+  }, [onClose, onComplete, isMoneyMap, screen, challenge, sourceQuestId, userId])
   useEffect(() => {
     if (!userId || !challenge?.id) return
-    supabase.from('quest_tasks').select('quest_id, quests!inner(financial_stage)')
+    supabase.from('quest_tasks').select('quest_id, quests!inner(financial_stage, label)')
       .eq('groan_challenge_id', challenge.id).eq('user_id', userId)
       .maybeSingle()
       .then(({ data }) => {
         if (data?.quest_id) setSourceQuestId(data.quest_id)
         if (data?.quests?.financial_stage) setFinancialStage(data.quests.financial_stage)
+        if (data?.quests?.label) setSourceQuestLabel(data.quests.label)
       })
   }, [userId, challenge?.id])
 
@@ -200,12 +203,9 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
         return
       }
 
-      onComplete?.({
-        dimensionValues: challenge.dimension_values,
-        wahooClassification,
-        afterState,
-        rpAwarded,
-      })
+      rpAwardedRef.current = rpAwarded
+      // Show share screen instead of immediately completing
+      advanceTo(5)
     } catch (err) {
       console.error('Save error:', err)
       setError('Something went wrong. Try again.')
@@ -369,6 +369,27 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
               </button>
             </div>
           </>
+        )}
+
+        {/* Screen 5: Share to community (non-money-map) */}
+        {screen === 5 && (
+          <ShareWinStep
+            userId={userId}
+            challenge={challenge}
+            beforeState={null}
+            afterState={afterState}
+            questLabel={sourceQuestLabel}
+            onDone={({ shared }) => {
+              // If user shared, the ShareWinStep already posted to community_feed.
+              // If skipped, post a minimal anonymous entry.
+              if (!shared) {
+                import('../lib/communityFeed').then(m =>
+                  m.postSharedWahoo(userId, 'Completed a courage challenge', null, null, null)
+                ).catch(() => {})
+              }
+              fireOnComplete()
+            }}
+          />
         )}
       </div>
     </div>

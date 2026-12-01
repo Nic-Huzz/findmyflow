@@ -708,6 +708,99 @@
   }
 }
 
+/* === AI SUGGESTION STEP === */
+
+.wc-ai-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 40px 20px;
+}
+
+.wc-ai-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(94, 23, 235, 0.15);
+  border-top-color: var(--accent-primary, #5e17eb);
+  border-radius: 50%;
+  animation: wcSpin 0.8s linear infinite;
+}
+
+@keyframes wcSpin {
+  to { transform: rotate(360deg); }
+}
+
+.wc-ai-loading-text {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+  margin: 0;
+}
+
+.wc-ai-card {
+  padding: 20px;
+  background: rgba(94, 23, 235, 0.04);
+  border: 1px solid rgba(94, 23, 235, 0.12);
+  border-radius: 16px;
+  animation: wcFadeIn 0.3s ease;
+}
+
+.wc-ai-challenge {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text-primary, #1a1a2e);
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+.wc-ai-dims {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.wc-ai-dim {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  background: rgba(94, 23, 235, 0.08);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-primary, #5e17eb);
+}
+
+.wc-ai-permission {
+  font-size: 14px;
+  color: var(--text-secondary, #6b7280);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.wc-ai-closer {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary, #1a1a2e);
+  margin-bottom: 16px;
+}
+
+.wc-ai-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wc-ai-actions .wc-next-btn {
+  width: 100%;
+}
+
+.wc-ai-actions .wc-text-link {
+  text-align: center;
+}
+
 /* === HEALING PROMPT === */
 
 .wc-healing-prompt {

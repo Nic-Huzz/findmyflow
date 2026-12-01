@@ -76,7 +76,7 @@ export const DOME_DIMENSIONS = [
     icon: '✦',
     question: 'How much did you stand out?',
     startQuestion: 'How comfortable are you walking this path?',
-    dreamQuestion: 'How much would you need to stand out?',
+    dreamQuestion: 'How different is what you\'re doing from the norm?',
     type: 'qualitative',
     maxLevel: 5,
     levels: [
@@ -101,7 +101,7 @@ export const DOME_DIMENSIONS = [
       { level: 2, label: 'A small shift', description: 'Slightly out of character' },
       { level: 3, label: 'People would be surprised', description: 'My friends would say "that\'s not like you"' },
       { level: 4, label: 'I barely recognize myself', description: 'I surprised even myself' },
-      { level: 5, label: 'Old me wouldn\'t believe this', description: 'Complete reinvention' },
+      { level: 5, label: 'Old me would be terrified of this', description: 'Living a life the old you could only dream of' },
     ],
   },
   {
@@ -128,11 +128,11 @@ export const DOME_DIMENSIONS = [
     label: 'Business',
     icon: '📈',
     question: 'How deep are you in building a business?',
-    dreamQuestion: 'How far would you need to build this?',
+    dreamQuestion: 'How far do you dream of building this?',
     type: 'qualitative',
     maxLevel: 5,
     levels: [
-      { level: 1, label: 'Hobby / side thing', description: 'No real business structure, doing it for fun' },
+      { level: 1, label: 'Not charging yet', description: 'Doing it for fun or for others, but not for money' },
       { level: 2, label: 'First revenue', description: 'You\'ve charged someone, at least once' },
       { level: 3, label: 'Repeatable income', description: 'Regular clients or customers, it works' },
       { level: 4, label: 'Full-time', description: 'This is your livelihood' },
@@ -152,6 +152,90 @@ export const DIMENSION_VALUES = {
   identity: { value: 'Becoming', description: 'Growing into someone new, reinventing yourself' },
   context: { value: 'Adventure', description: 'Expanding your world, leaving the familiar' },
   business_commitment: { value: 'Purpose', description: 'Making it real, building something that matters' },
+}
+
+// ── Per-Dimension Coaching (injected into AI challenge prompt) ──────
+
+export const DIMENSION_COACHING = {
+  people: {
+    principle: 'You can reach more people by promoting harder, but the unlock most people miss is changing the format. A different offer shape naturally attracts more people.',
+    directions: {
+      '1→10': 'Move from solo to group',
+      '10→50': 'Move from private to public',
+      '50→100': 'Borrow an existing audience',
+      '100→250': 'Make it recurring',
+      '250→500': 'Change the container to fit more',
+      '500→1000': 'Decouple yourself from delivery',
+      '1000→10000': 'Let a medium or platform do the scaling',
+    },
+  },
+  money: {
+    principle: 'You can charge more by raising your price, but the unlock most people miss is changing what you offer. A different offer shape unlocks a higher price naturally.',
+    directions: {
+      '0→100': 'Break the free barrier. Charge anything.',
+      '100→250': 'Attach a clear outcome to what you sell',
+      '250→500': 'Bundle multiple touchpoints into one offer',
+      '500→1000': 'Add a premium tier or deeper access',
+      '1000→2500': 'Serve a group at a higher commitment level',
+      '2500→5000': 'Go deeper with fewer people',
+      '5000→10000': 'Sell the result, not the time',
+      '10000→25000': 'Access bigger budgets (B2B, corporate, licensing)',
+      '25000→50000': 'Equity, partnerships, or institutional scale',
+    },
+  },
+  vulnerability: {
+    principle: 'Expand who sees you, starting where it is easiest. Strangers first, then friends, then family, then screen, then in person. The people closest to you are the scariest audience.',
+    directions: {
+      '1→2': 'Share with strangers online or a community you don\'t know',
+      '2→3': 'Tell close friends. Invite them in.',
+      '3→4': 'Show up on a screen. Let people see your face.',
+      '4→5': 'Show up live and in person. No screen to hide behind.',
+    },
+  },
+  stakes: {
+    principle: 'Listen to your body, not your head. Your biggest breakthroughs come with the highest stakes when your body screams "hell yes." The coaching is not "take bigger risks" but "find what your body is already saying yes to and bet on that."',
+    directions: {
+      '1→2': 'Notice what your body says hell yes to, even if your head says no',
+      '2→3': 'Bet on the hell yes. Put something real on the line for it.',
+      '3→4': 'Go all in on what your body has been screaming about',
+    },
+  },
+  rarity: {
+    principle: 'Don\'t try to be different. Take what you already enjoy and change the part that bores you. Rarity is a byproduct of following your own excitement, not a strategy.',
+    directions: {
+      '1→2': 'Take something you already do and change one thing that excites you more',
+      '2→3': 'Combine your interests in a way that feels fun, not strategic',
+      '3→4': 'Keep following what excites you until nobody can compare you to anyone',
+      '4→5': 'Name what you\'ve created. You\'ve defined something new.',
+    },
+  },
+  identity: {
+    principle: 'You don\'t decide to become someone new. You stop overriding who you already are. Keep doing the things that light you up and the identity shift happens as a consequence.',
+    directions: {
+      '1→2': 'Do one thing that lights you up that the old you would have dismissed',
+      '2→3': 'Let the things you love change how you describe yourself',
+      '3→4': 'Stop apologising for who you\'re becoming',
+      '4→5': 'The old you would be terrified and proud of who you are now',
+    },
+  },
+  context: {
+    principle: 'Don\'t change everything at once. Change one variable at a time: location, audience, format, tools. Use collaborations, partnerships, and pop-ups to test unfamiliar conditions without building from scratch.',
+    directions: {
+      '1→2': 'Change one variable. New platform, new room, new tool.',
+      '2→3': 'Stack a second variable. Collaboration or partnership in a new setting.',
+      '3→4': 'Operate somewhere you have no existing network. Pop-up in a new pond.',
+      '4→5': 'Multiple new variables at once with no safety net.',
+    },
+  },
+  business_commitment: {
+    principle: 'Protect what you love by giving away what you don\'t. Each level is about keeping more of the work that lights you up and finding others to handle what drains you but matters.',
+    directions: {
+      '1→2': 'Charge for the part you love doing',
+      '2→3': 'Systematise the parts you don\'t love so they repeat without you',
+      '3→4': 'Delegate enough that the work you love IS the job',
+      '4→5': 'Build a team around your strengths, not around your weaknesses',
+    },
+  },
 }
 
 /**

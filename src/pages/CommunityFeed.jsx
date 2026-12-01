@@ -6,13 +6,11 @@
  * and opt-in shared wahoos all appear in a single timeline.
  */
 import { useState, useEffect, useCallback, useRef } from 'react'
-import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useAuth } from '../auth/AuthProvider'
 
 import { supabase } from '../lib/supabaseClient'
 import { fetchFeed, toggleFeedReaction } from '../lib/communityFeed'
-import { useLeagueData } from '../hooks/useLeagueData'
-import ContentChallenges from '../components/ContentChallenges'
+import { getDimensionById, getNumericTier } from '../data/domeDimensions'
 import './CommunityFeed.css'
 
 const REACTION_TYPES = [
@@ -23,6 +21,8 @@ const REACTION_TYPES = [
 ]
 
 const EVENT_ICONS = {
+  chapter_step: '✅',
+  chapter_graduation: '🎉',
   stage_graduation: '🏔️',
   streak_milestone: '🔥',
   level_up: '⚡',
@@ -35,13 +35,26 @@ const EVENT_ICONS = {
   shared_weekly_review: '📊',
   reach_share: '📣',
   accountability: '📝',
+  courage_share: '⚡',
 }
 
 // Variant CSS class for auto-event accent borders
 const EVENT_VARIANT = {
+  chapter_graduation: 'graduation',
+  chapter_step: 'chapter_step',
   stage_graduation: 'graduation',
   streak_milestone: 'streak_milestone',
   level_up: 'level_up',
+}
+
+const NS_DISPLAY = {
+  vibe_rise: { emoji: '🔥', label: 'Vibe Rise' },
+  ventral: { emoji: '🔥', label: 'Vibe Rise' },
+  fun: { emoji: '😊', label: 'Fun' },
+  pressure: { emoji: '😰', label: 'Stressful' },
+  sympathetic: { emoji: '😰', label: 'Stressful' },
+  bored: { emoji: '😐', label: 'Bored' },
+  dorsal: { emoji: '😐', label: 'Bored' },
 }
 
 function timeAgo(dateStr) {
@@ -64,12 +77,9 @@ function getInitials(name) {
 }
 
 export default function CommunityFeed() {
-  const navigate = useNavigate()
-  const [searchParams] = useSearchParams()
   const { user } = useAuth()
   const userId = user?.id
 
-  const [activeTab, setActiveTab] = useState(searchParams.get('tab') || 'feed')
   const [items, setItems] = useState([])
   const [loading, setLoading] = useState(true)
   const [loadingMore, setLoadingMore] = useState(false)
@@ -78,9 +88,6 @@ export default function CommunityFeed() {
   const [myWahoos, setMyWahoos] = useState(0)
   const [displayNames, setDisplayNames] = useState({})
   const pendingReactions = useRef(new Set())
-
-  // League data for Tasks tab
-  const leagueData = useLeagueData()
 
   const PAGE_SIZE = 20
 
@@ -249,6 +256,36 @@ export default function CommunityFeed() {
     return text.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
   }
 
+  const renderDimensionChips = (metadata) => {
+    if (!metadata?.dimension_values) return null
+    const chips = []
+    Object.entries(metadata.dimension_values).forEach(([dimId, value]) => {
+      const dim = getDimensionById(dimId)
+      if (!dim) return
+      const level = dim.type === 'numeric' ? getNumericTier(dimId, value) : value
+      if (level > 0) {
+        chips.push({ dimId, icon: dim.icon, label: dim.label, level })
+      }
+    })
+    if (chips.length === 0) return null
+    return (
+      <div className="cf-dim-chips">
+        {chips.map(chip => (
+          <span key={chip.dimId} className="cf-dim-chip">
+            {chip.icon} {chip.label} <span className="cf-dim-arrow">&rarr;</span> {chip.level}
+          </span>
+        ))}
+      </div>
+    )
+  }
+
+  const renderNsChip = (metadata) => {
+    if (!metadata?.ns_after_state) return null
+    const ns = NS_DISPLAY[metadata.ns_after_state]
+    if (!ns) return null
+    return <span className="cf-ns-chip">{ns.emoji} {ns.label}</span>
+  }
+
   const getReactionCount = (reactions, type) => {
     if (!reactions) return 0
     return reactions.filter(r => r.reaction_type === type).length
@@ -259,154 +296,123 @@ export default function CommunityFeed() {
     return reactions.some(r => r.reaction_type === type && r.user_id === userId)
   }
 
-  const showTasksTab = leagueData?.league?.status === 'active' && leagueData?.isOnTeam
-
   return (
     <div className="cf-page">
-      {/* Toolbar */}
+      {/* Header */}
       <div className="cf-toolbar">
-        <button className="cf-back-btn" onClick={() => navigate('/7-day-challenge')}>
-          ← Back
-        </button>
         <h1 className="cf-toolbar-title">Community</h1>
-        <div style={{ width: 60 }} />
       </div>
 
-      {/* Tabs */}
-      {showTasksTab && (
-        <div className="cf-tabs">
-          <button
-            className={`cf-tab ${activeTab === 'feed' ? 'cf-tab-active' : ''}`}
-            onClick={() => setActiveTab('feed')}
-          >
-            Feed
-          </button>
-          <button
-            className={`cf-tab ${activeTab === 'tasks' ? 'cf-tab-active' : ''}`}
-            onClick={() => setActiveTab('tasks')}
-          >
-            Tasks
-          </button>
+      {/* Cumulative counter card */}
+      <div className="cf-counter-card">
+        <div className="cf-counter-icon">⚡</div>
+        <div className="cf-counter-content">
+          <div className="cf-counter-total">
+            <span className="cf-counter-number">{totalWahoos}</span> community wahoos this month
+          </div>
+          {myWahoos > 0 && (
+            <div className="cf-counter-you">
+              You contributed <strong>{myWahoos}</strong> of them
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Loading state */}
+      {loading && (
+        <div className="cf-loading">
+          <div className="cf-spinner" />
+          <span>Loading feed...</span>
         </div>
       )}
 
-      {/* ─── Feed Tab ─── */}
-      {activeTab === 'feed' && (
-        <>
-          {/* Cumulative counter card */}
-          <div className="cf-counter-card">
-            <div className="cf-counter-icon">⚡</div>
-            <div className="cf-counter-content">
-              <div className="cf-counter-total">
-                <span className="cf-counter-number">{totalWahoos}</span> community wahoos this month
-              </div>
-              {myWahoos > 0 && (
-                <div className="cf-counter-you">
-                  You contributed <strong>{myWahoos}</strong> of them
-                </div>
-              )}
-            </div>
-          </div>
-
-          {/* Loading state */}
-          {loading && (
-            <div className="cf-loading">
-              <div className="cf-spinner" />
-              <span>Loading feed...</span>
-            </div>
-          )}
-
-          {/* Empty state */}
-          {!loading && items.length === 0 && (
-            <div className="cf-empty">
-              <span className="cf-empty-icon">📣</span>
-              <h2 className="cf-empty-title">No activity yet</h2>
-              <p className="cf-empty-text">
-                Complete a wahoo to be the first on the feed.
-              </p>
-            </div>
-          )}
-
-          {/* Feed items */}
-          {!loading && items.length > 0 && (
-            <div className="cf-feed">
-              {items.map(item => {
-                const variant = EVENT_VARIANT[item.event_type] || ''
-                const icon = EVENT_ICONS[item.event_type] || '💪'
-                const name = getDisplayName(item.user_id)
-                const avatarUrl = getAvatarUrl(item.user_id)
-
-                return (
-                  <div key={item.id} className={`cf-item${variant ? ` cf-item--${variant}` : ''}`}>
-                    <div className="cf-item-header">
-                      {avatarUrl ? (
-                        <img src={avatarUrl} alt="" className="cf-avatar-img" />
-                      ) : (
-                        <div className="cf-avatar">{getInitials(name)}</div>
-                      )}
-                      <span className="cf-item-name">{name}</span>
-                      <span className="cf-item-time">{timeAgo(item.created_at)}</span>
-                    </div>
-                    <div className="cf-item-body">
-                      <p className="cf-item-title">{icon} {item.title}</p>
-                      {item.subtitle && item.event_type !== 'stage_graduation' && (
-                        <p className="cf-item-subtitle">{formatSubtitle(item.subtitle)}</p>
-                      )}
-                    </div>
-                    {item.image_url && (
-                      <img src={item.image_url} alt="" className="cf-item-image" loading="lazy" />
-                    )}
-                    <div className="cf-reactions">
-                      {REACTION_TYPES.map(rt => {
-                        const count = getReactionCount(item.reactions, rt.type)
-                        const active = isReactionActive(item.reactions, rt.type)
-                        return (
-                          <button
-                            key={rt.type}
-                            className={`cf-reaction-btn${active ? ' cf-reaction-active' : ''}`}
-                            onClick={() => handleReaction(item.id, rt.type)}
-                            title={rt.label}
-                          >
-                            <span>{rt.emoji}</span>
-                            {count > 0 && <span className="cf-reaction-count">{count}</span>}
-                          </button>
-                        )
-                      })}
-                    </div>
-                  </div>
-                )
-              })}
-            </div>
-          )}
-
-          {/* Load more */}
-          {!loading && hasMore && items.length > 0 && (
-            <div className="cf-load-more">
-              <button className="cf-load-more-btn" onClick={handleLoadMore} disabled={loadingMore}>
-                {loadingMore ? 'Loading...' : 'Load more'}
-              </button>
-            </div>
-          )}
-        </>
+      {/* Empty state */}
+      {!loading && items.length === 0 && (
+        <div className="cf-empty">
+          <span className="cf-empty-icon">📣</span>
+          <h2 className="cf-empty-title">No activity yet</h2>
+          <p className="cf-empty-text">
+            Complete a wahoo to be the first on the feed.
+          </p>
+        </div>
       )}
 
-      {/* ─── Tasks Tab ─── */}
-      {activeTab === 'tasks' && showTasksTab && (
-        <div className="cf-tasks-tab">
-          <ContentChallenges
-            leagueId={leagueData.league.id}
-            userId={userId}
-            teamId={leagueData.userTeam?.id}
-            weekNumber={leagueData.getCurrentWeek?.()}
-            leagueStatus={leagueData.league.status}
-            isOnTeam={leagueData.isOnTeam}
-            teams={leagueData.teams}
-            contentSubmissions={leagueData.contentSubmissions}
-            onSubmitted={leagueData.reloadContent}
-            standings={leagueData.standings}
-            userTeam={leagueData.userTeam}
-            userData={null}
-          />
+      {/* Feed items */}
+      {!loading && items.length > 0 && (
+        <div className="cf-feed">
+          {items.map(item => {
+            const variant = EVENT_VARIANT[item.event_type] || ''
+            const icon = EVENT_ICONS[item.event_type] || '💪'
+            const name = getDisplayName(item.user_id)
+            const avatarUrl = getAvatarUrl(item.user_id)
+
+            return (
+              <div key={item.id} className={`cf-item${variant ? ` cf-item--${variant}` : ''}`}>
+                <div className="cf-item-header">
+                  {avatarUrl ? (
+                    <img src={avatarUrl} alt="" className="cf-avatar-img" />
+                  ) : (
+                    <div className="cf-avatar">{getInitials(name)}</div>
+                  )}
+                  <span className="cf-item-name">{name}</span>
+                  <span className="cf-item-time">{timeAgo(item.created_at)}</span>
+                </div>
+                <div className="cf-item-body">
+                  {item.metadata?.quest_label && (
+                    <p className="cf-item-quest">{item.metadata.quest_label}</p>
+                  )}
+                  {(item.event_type === 'chapter_step' || item.event_type === 'chapter_graduation') && item.subtitle && (
+                    <p className="cf-item-chapter">{item.subtitle}</p>
+                  )}
+                  <p className="cf-item-title">{icon} {item.title}</p>
+                  {item.metadata?.stepDesc && (
+                    <p className="cf-item-subtitle">{item.metadata.stepDesc}</p>
+                  )}
+                  {item.metadata?.tagline && item.event_type === 'chapter_graduation' && (
+                    <p className="cf-item-subtitle">{item.metadata.tagline}</p>
+                  )}
+                  {item.subtitle && !['stage_graduation', 'chapter_step', 'chapter_graduation'].includes(item.event_type) && (
+                    <p className="cf-item-subtitle">{formatSubtitle(item.subtitle)}</p>
+                  )}
+                </div>
+                {(item.event_type === 'shared_wahoo' || item.event_type === 'courage_share') && item.metadata && (
+                  <div className="cf-item-enrichment">
+                    {renderDimensionChips(item.metadata)}
+                    {renderNsChip(item.metadata)}
+                  </div>
+                )}
+                {item.image_url && (
+                  <img src={item.image_url} alt="" className="cf-item-image" loading="lazy" />
+                )}
+                <div className="cf-reactions">
+                  {REACTION_TYPES.map(rt => {
+                    const count = getReactionCount(item.reactions, rt.type)
+                    const active = isReactionActive(item.reactions, rt.type)
+                    return (
+                      <button
+                        key={rt.type}
+                        className={`cf-reaction-btn${active ? ' cf-reaction-active' : ''}`}
+                        onClick={() => handleReaction(item.id, rt.type)}
+                        title={rt.label}
+                      >
+                        <span>{rt.emoji}</span>
+                        {count > 0 && <span className="cf-reaction-count">{count}</span>}
+                      </button>
+                    )
+                  })}
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      )}
+
+      {/* Load more */}
+      {!loading && hasMore && items.length > 0 && (
+        <div className="cf-load-more">
+          <button className="cf-load-more-btn" onClick={handleLoadMore} disabled={loadingMore}>
+            {loadingMore ? 'Loading...' : 'Load more'}
+          </button>
         </div>
       )}
     </div>

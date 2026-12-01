@@ -19,9 +19,10 @@ export async function postFeedEvent(userId, eventType, title, subtitle = null, m
 }
 
 /**
- * Post a shared wahoo (opt-in, from ShareWinStep).
+ * Post a shared wahoo (from courage challenge completion).
+ * metadata can include dimension_values, quest_label, ns_after_state.
  */
-export async function postSharedWahoo(userId, title, caption, imageUrl = null) {
+export async function postSharedWahoo(userId, title, caption, imageUrl = null, metadata = null) {
   return supabase
     .from('community_feed')
     .insert({
@@ -30,6 +31,7 @@ export async function postSharedWahoo(userId, title, caption, imageUrl = null) {
       title,
       subtitle: caption,
       image_url: imageUrl,
+      metadata,
     })
 }
 

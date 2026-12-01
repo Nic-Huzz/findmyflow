@@ -1,5 +1,6 @@
 import { supabase } from './supabaseClient'
 import { postFeedEvent } from './communityFeed'
+import { JOURNEY_CHAPTERS, isChapterTransition } from '../data/journeyChapters'
 
 /**
  * Checks if a user qualifies for a hero stage graduation.
@@ -159,21 +160,42 @@ export async function checkHeroGraduation(userId) {
       // ignore upsert errors
     }
 
-    // Auto-post stage graduation to community feed
-    const STAGE_NAMES = {
-      2: 'Exploring',
-      3: 'Discovering Yourself',
-      4: 'Choosing a Direction',
-      5: 'Finding Your Way',
-      6: 'Facing Resistance',
-      7: 'Going Deeper',
-      8: 'The Breakthrough',
-      9: 'First Reward',
-      10: 'Building Momentum',
-      11: 'Proving It\'s Real',
+    // Post chapter-aware events to community feed
+    // Find which step this hero stage corresponds to
+    let stepInfo = null
+    for (const chapter of JOURNEY_CHAPTERS) {
+      const step = chapter.steps.find(s => s.heroStage === newStage)
+      if (step) {
+        stepInfo = { chapter, step }
+        break
+      }
     }
-    const stageName = STAGE_NAMES[newStage] || `Stage ${newStage}`
-    postFeedEvent(userId, 'stage_graduation', `Reached Stage ${newStage}: ${stageName}`)
+
+    // Post step completion
+    if (stepInfo) {
+      postFeedEvent(
+        userId,
+        'chapter_step',
+        stepInfo.step.name,
+        `Stage ${stepInfo.chapter.circleStage}: ${stepInfo.chapter.name}`,
+        { circleStage: stepInfo.chapter.circleStage, chapterName: stepInfo.chapter.name, stepName: stepInfo.step.name, stepDesc: stepInfo.step.desc }
+      )
+    }
+
+    // Post chapter graduation if crossing a boundary (Search→Challenge at 6, Challenge→Breakthrough at 8)
+    const chapterTransition = isChapterTransition(currentStage, newStage)
+    if (chapterTransition) {
+      const chapter = JOURNEY_CHAPTERS.find(c => c.id === chapterTransition)
+      if (chapter) {
+        postFeedEvent(
+          userId,
+          'chapter_graduation',
+          `Entered Stage ${chapter.circleStage}: ${chapter.name}`,
+          chapter.tagline,
+          { circleStage: chapter.circleStage, chapterName: chapter.name, tagline: chapter.tagline }
+        )
+      }
+    }
 
     // Mystery box: hero stage milestones
     if (newStage === 4 || newStage === 7 || newStage === 9) {
