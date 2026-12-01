@@ -1,10 +1,10 @@
 /**
- * ShareWinStep — final step in GroanCompletionModal flow.
+ * ShareWinStep — share screen shown after courage challenge completion.
  *
- * Asks the user to optionally attach a photo + caption and share their
- * win to the public Play-List feed. Skipping fires the existing onComplete
- * callback unchanged. Sharing uploads media, creates a feed post, then
- * fires onComplete.
+ * Sharing is the default action. Photo + caption are optional enrichment.
+ * "Keep private" posts a minimal anonymous entry instead.
+ * If a photo is selected, it also creates a playlist_feed post for the
+ * media-rich feed (separate from community_feed).
  */
 import { useEffect, useRef, useState } from 'react'
 import {
@@ -22,7 +22,8 @@ export default function ShareWinStep({
   challenge,
   beforeState,
   afterState,
-  onDone, // called whether shared or skipped
+  questLabel,
+  onDone,
 }) {
   const fileInputRef = useRef(null)
   const [file, setFile] = useState(null)
@@ -32,24 +33,15 @@ export default function ShareWinStep({
   const [sharing, setSharing] = useState(false)
   const [error, setError] = useState(null)
 
-  // Revoke blob URLs on unmount or when replaced
   useEffect(() => {
-    return () => {
-      if (previewUrl) URL.revokeObjectURL(previewUrl)
-    }
+    return () => { if (previewUrl) URL.revokeObjectURL(previewUrl) }
   }, [previewUrl])
 
   const handleFilePick = (e) => {
     const f = e.target.files?.[0]
     if (!f) return
-    if (!f.type.startsWith('image/')) {
-      setError('Please choose an image')
-      return
-    }
-    if (f.size > 5 * 1024 * 1024) {
-      setError('Image must be under 5MB')
-      return
-    }
+    if (!f.type.startsWith('image/')) { setError('Please choose an image'); return }
+    if (f.size > 5 * 1024 * 1024) { setError('Image must be under 5MB'); return }
     setError(null)
     setFile(f)
     if (previewUrl) URL.revokeObjectURL(previewUrl)
@@ -61,37 +53,50 @@ export default function ShareWinStep({
   }
 
   const handleShare = async () => {
-    if (!file) return
     setSharing(true)
     setError(null)
     try {
-      const enrichment = await fetchPostEnrichment(userId)
-      const { publicUrl } = await uploadFeedMedia(userId, file)
-      await createFeedPost({
-        userId,
-        groanChallengeId: challenge?.id,
-        challengeTitle: challenge?.title || challenge?.source_label || null,
-        visibilityLayer: challenge?.visibility_layer || null,
-        beforeState,
-        afterState,
-        mediaUrl: publicUrl,
-        mediaWidth: dimensions.w,
-        mediaHeight: dimensions.h,
-        caption,
-        enrichment,
-      })
-      // Also post to community_feed (new unified feed table)
+      let publicUrl = null
+
+      // If photo selected, upload and create playlist_feed post
+      if (file) {
+        const enrichment = await fetchPostEnrichment(userId)
+        const { publicUrl: url } = await uploadFeedMedia(userId, file)
+        publicUrl = url
+        await createFeedPost({
+          userId,
+          groanChallengeId: challenge?.id,
+          challengeTitle: challenge?.title || challenge?.source_label || null,
+          visibilityLayer: challenge?.visibility_layer || null,
+          beforeState,
+          afterState,
+          mediaUrl: url,
+          mediaWidth: dimensions.w,
+          mediaHeight: dimensions.h,
+          caption,
+          enrichment,
+        })
+      }
+
+      // Build enrichment metadata for community_feed
+      const metadata = {}
+      if (challenge?.dimension_values) metadata.dimension_values = challenge.dimension_values
+      if (questLabel) metadata.quest_label = questLabel
+      if (afterState) metadata.ns_after_state = afterState
+
       await postSharedWahoo(
         userId,
-        challenge?.title || challenge?.source_label || 'Shared a wahoo',
-        caption,
-        publicUrl
+        challenge?.title || challenge?.source_label || 'Completed a courage challenge',
+        caption || null,
+        publicUrl,
+        Object.keys(metadata).length > 0 ? metadata : null
       )
+
       setSharing(false)
       onDone?.({ shared: true })
     } catch (err) {
       console.error('Share error:', err)
-      setError(err.message || 'Something went wrong sharing your win')
+      setError(err.message || 'Something went wrong')
       setSharing(false)
     }
   }
@@ -100,80 +105,38 @@ export default function ShareWinStep({
 
   return (
     <div className="sws-container">
-      <h2 className="sws-title">Share your win?</h2>
+      <h2 className="sws-title">Share with the community?</h2>
       <p className="sws-subtitle">
-        Everyone loves seeing other people's Wahoo's, share what you did!
+        Everyone loves seeing courage challenges.
       </p>
 
       {!previewUrl && (
-        <button
-          type="button"
-          className="sws-picker"
-          onClick={() => fileInputRef.current?.click()}
-        >
+        <button type="button" className="sws-picker" onClick={() => fileInputRef.current?.click()}>
           <span className="sws-picker-icon">📷</span>
           <span className="sws-picker-label">Add a photo</span>
-          <span className="sws-picker-hint">(or skip below)</span>
+          <span className="sws-picker-hint">(optional)</span>
         </button>
       )}
 
       {previewUrl && (
         <div className="sws-preview-wrap">
           <img src={previewUrl} alt="Preview" className="sws-preview" />
-          <button
-            type="button"
-            className="sws-replace-btn"
-            onClick={() => fileInputRef.current?.click()}
-          >
+          <button type="button" className="sws-replace-btn" onClick={() => fileInputRef.current?.click()}>
             Replace
           </button>
         </div>
       )}
 
-      <input
-        ref={fileInputRef}
-        type="file"
-        accept="image/*"
-        onChange={handleFilePick}
-        style={{ display: 'none' }}
-      />
-
-      {previewUrl && (
-        <div className="sws-caption-wrap">
-          <textarea
-            className="sws-caption"
-            placeholder="Say a few words about it..."
-            maxLength={MAX_CAPTION}
-            rows={2}
-            value={caption}
-            onChange={(e) => setCaption(e.target.value)}
-          />
-          <div className="sws-char-count">
-            {caption.length}/{MAX_CAPTION}
-          </div>
-        </div>
-      )}
+      <input ref={fileInputRef} type="file" accept="image/*" onChange={handleFilePick} style={{ display: 'none' }} />
 
       {error && <p className="sws-error">{error}</p>}
 
       <div className="sws-actions">
-        {file && (
-          <button
-            type="button"
-            className="sws-share-btn"
-            onClick={handleShare}
-            disabled={sharing}
-          >
-            {sharing ? 'Sharing...' : 'Share Win'}
-          </button>
-        )}
-        <button
-          type="button"
-          className="sws-done-btn"
-          onClick={handleSkip}
-          disabled={sharing}
-        >
-          {file ? 'Skip sharing' : 'Complete without photo'}
+        <button type="button" className="sws-share-btn" onClick={handleShare} disabled={sharing}>
+          {sharing ? 'Sharing...' : 'Share'}
+        </button>
+        <button type="button" className="sws-done-btn" onClick={handleSkip} disabled={sharing}>
+          Keep private
         </button>
       </div>
     </div>
