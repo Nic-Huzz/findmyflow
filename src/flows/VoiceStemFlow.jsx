@@ -2473,14 +2473,15 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           </div>
         )}
 
-        {/* PATH DEFINITION — fallback if quests not loaded (e.g. session resume) */}
+        {/* PATH DEFINITION — fallback if quests not loaded */}
         {screen === 'path_definition' && pathDefQuests.length === 0 && (
-          <div style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, background: '#f5f5f0', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 10 }}>
-            <button
-              style={{ background: 'none', border: 'none', color: 'var(--accent-primary)', fontSize: '1rem', cursor: 'pointer', fontFamily: 'inherit' }}
-              onClick={() => setScreen('avatar')}
-            >
-              Continue to avatar →
+          <div className="vs-exp-intro">
+            <div className="vs-results-card">
+              <h2 className="vs-results-title">Almost there</h2>
+              <p className="vs-exp-intro-desc">Your paths are loading...</p>
+            </div>
+            <button className="vs-btn-primary" onClick={() => setScreen('avatar')} style={{ marginTop: 16 }}>
+              Skip to avatar
             </button>
           </div>
         )}
@@ -2579,7 +2580,25 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         {screen === 'category_reveal' && categoryResults && (
           <CategoryReveal
             results={categoryResults}
-            onContinue={() => setScreen(isOnboarding ? 'path_definition' : 'nudges')}
+            onContinue={async () => {
+              if (!isOnboarding) { setScreen('nudges'); return }
+              // Load quests for path definition if not already loaded
+              if (pathDefQuests.length === 0 && user?.id) {
+                const { data: quests } = await supabase
+                  .from('quests')
+                  .select('id, label')
+                  .eq('user_id', user.id)
+                  .is('precursor_level', null)
+                  .neq('is_current_job', true)
+                  .order('created_at', { ascending: true })
+                if (quests?.length > 0) {
+                  setPathDefQuests(quests)
+                  saveSession({ pathDefQuests: quests })
+                  setPathDefIndex(quests.length === 1 ? 0 : -1)
+                }
+              }
+              setScreen('path_definition')
+            }}
           />
         )}
 
