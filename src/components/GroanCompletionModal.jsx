@@ -381,10 +381,11 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
             questLabel={sourceQuestLabel}
             onDone={({ shared }) => {
               // If user shared, the ShareWinStep already posted to community_feed.
-              // If skipped, post a minimal anonymous entry.
+              // If skipped, post a minimal entry with dimension focus only (no title or details).
               if (!shared) {
+                const dimMeta = challenge?.dimension_values ? { dimension_values: challenge.dimension_values } : null
                 import('../lib/communityFeed').then(m =>
-                  m.postSharedWahoo(userId, 'Completed a courage challenge', null, null, null)
+                  m.postSharedWahoo(userId, 'Completed a courage challenge', null, null, dimMeta)
                 ).catch(() => {})
               }
               fireOnComplete()

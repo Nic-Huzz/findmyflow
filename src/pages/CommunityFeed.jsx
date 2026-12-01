@@ -11,6 +11,7 @@ import { useAuth } from '../auth/AuthProvider'
 import { supabase } from '../lib/supabaseClient'
 import { fetchFeed, toggleFeedReaction } from '../lib/communityFeed'
 import { getDimensionById, getNumericTier } from '../data/domeDimensions'
+import BioluminescentBackground from '../components/BioluminescentBackground'
 import './CommunityFeed.css'
 
 const REACTION_TYPES = [
@@ -144,10 +145,11 @@ export default function CommunityFeed() {
       profileData.forEach(p => {
         const userName = p.user_name || null
         const essenceName = p.custom_essence_name || p.essence_archetype || null
-        // Format: "UserName: EssenceName" if both, otherwise just whichever is available
-        const display = userName && essenceName
-          ? `${userName}: ${essenceName}`
-          : userName || essenceName || null
+        // Format: "FirstName the EssenceName" if both, otherwise just whichever is available
+        const firstName = userName ? userName.split(/\s+/)[0] : null
+        const display = firstName && essenceName
+          ? `${firstName} the ${essenceName}`
+          : firstName || essenceName || null
         names[p.user_id] = {
           display: display,
           avatarUrl: p.custom_essence_image || avatarMap[p.user_id] || null,
@@ -297,7 +299,8 @@ export default function CommunityFeed() {
   }
 
   return (
-    <div className="cf-page">
+    <div className="cf-page theme-bioluminescent">
+      <BioluminescentBackground />
       {/* Header */}
       <div className="cf-toolbar">
         <h1 className="cf-toolbar-title">Community</h1>

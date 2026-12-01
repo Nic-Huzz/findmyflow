@@ -518,3 +518,77 @@
   border-radius: 100px;
   white-space: nowrap;
 }
+
+/* ── Bioluminescent dark theme ── */
+.cf-page.theme-bioluminescent {
+  --brand-purple: #FF3CAC;
+  --brand-gold: #FFB800;
+  --text-primary: #F2EEF8;
+  --text-secondary: #BAB0D0;
+  --text-muted: #8478A0;
+  --surface: #12101C;
+
+  background: #0A0812 !important;
+}
+
+body:has(.cf-page.theme-bioluminescent) {
+  background: #0A0812;
+}
+
+.cf-page.theme-bioluminescent .cf-toolbar {
+  background: rgba(10, 8, 18, 0.92);
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+.cf-page.theme-bioluminescent .cf-item {
+  background: var(--surface);
+  border-color: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cf-page.theme-bioluminescent .cf-counter-card {
+  background: var(--surface);
+  border-color: rgba(255, 60, 172, 0.12);
+  box-shadow: 0 2px 12px rgba(255, 60, 172, 0.08);
+}
+
+.cf-page.theme-bioluminescent .cf-reaction-btn {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+}
+
+.cf-page.theme-bioluminescent .cf-reaction-btn:hover {
+  background: rgba(255, 60, 172, 0.1);
+}
+
+.cf-page.theme-bioluminescent .cf-reaction-btn.cf-reaction-active {
+  background: rgba(255, 60, 172, 0.15);
+  border-color: rgba(255, 60, 172, 0.3);
+  color: var(--brand-purple);
+}
+
+.cf-page.theme-bioluminescent .cf-load-more-btn {
+  background: rgba(255, 60, 172, 0.1);
+  color: var(--brand-purple);
+}
+
+.cf-page.theme-bioluminescent .cf-load-more-btn:hover {
+  background: rgba(255, 60, 172, 0.18);
+}
+
+.cf-page.theme-bioluminescent .cf-dim-chip {
+  background: rgba(255, 60, 172, 0.1);
+}
+
+.cf-page.theme-bioluminescent .cf-ns-chip {
+  background: rgba(255, 184, 0, 0.1);
+}
+
+.cf-page.theme-bioluminescent .cf-avatar {
+  background: linear-gradient(135deg, var(--brand-purple), var(--brand-gold));
+}
+
+.cf-page.theme-bioluminescent .cf-spinner {
+  border-color: rgba(255, 255, 255, 0.1);
+  border-top-color: var(--brand-purple);
+}

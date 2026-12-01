@@ -1,7 +1,7 @@
 /**
  * ShareWinStep — share screen shown after courage challenge completion.
  *
- * Sharing is the default action. Photo + caption are optional enrichment.
+ * Sharing is the default action. Photo is optional enrichment.
  * "Keep private" posts a minimal anonymous entry instead.
  * If a photo is selected, it also creates a playlist_feed post for the
  * media-rich feed (separate from community_feed).
@@ -15,8 +15,6 @@ import {
 import { postSharedWahoo } from '../../lib/communityFeed'
 import './ShareWinStep.css'
 
-const MAX_CAPTION = 140
-
 export default function ShareWinStep({
   userId,
   challenge,
@@ -26,10 +24,10 @@ export default function ShareWinStep({
   onDone,
 }) {
   const fileInputRef = useRef(null)
+  const sharingRef = useRef(false)
   const [file, setFile] = useState(null)
   const [previewUrl, setPreviewUrl] = useState(null)
   const [dimensions, setDimensions] = useState({ w: null, h: null })
-  const [caption, setCaption] = useState('')
   const [sharing, setSharing] = useState(false)
   const [error, setError] = useState(null)
 
@@ -53,6 +51,8 @@ export default function ShareWinStep({
   }
 
   const handleShare = async () => {
+    if (sharingRef.current) return
+    sharingRef.current = true
     setSharing(true)
     setError(null)
     try {
@@ -73,7 +73,7 @@ export default function ShareWinStep({
           mediaUrl: url,
           mediaWidth: dimensions.w,
           mediaHeight: dimensions.h,
-          caption,
+          caption: null,
           enrichment,
         })
       }
@@ -87,7 +87,7 @@ export default function ShareWinStep({
       await postSharedWahoo(
         userId,
         challenge?.title || challenge?.source_label || 'Completed a courage challenge',
-        caption || null,
+        null,
         publicUrl,
         Object.keys(metadata).length > 0 ? metadata : null
       )
