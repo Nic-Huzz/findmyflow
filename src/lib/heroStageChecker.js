@@ -40,6 +40,7 @@ export async function checkHeroGraduation(userId) {
     { count: healingCount },
     { count: patternCount },
     { count: incomeCount },
+    { data: essenceProfile },
   ] = await Promise.all([
     supabase.from('nervous_system_checkins').select('id', { count: 'exact', head: true }).eq('user_id', userId),
     supabase.from('experience_dome_ratings').select('id', { count: 'exact', head: true }).eq('user_id', userId),
@@ -48,6 +49,7 @@ export async function checkHeroGraduation(userId) {
     supabase.from('healing_intentions').select('id', { count: 'exact', head: true }).eq('user_id', userId).not('outcome', 'is', null),
     supabase.from('pattern_healing_responses').select('id', { count: 'exact', head: true }).eq('user_id', userId).eq('healing_stage', 'recognised'),
     supabase.from('income_self_reports').select('id', { count: 'exact', head: true }).eq('user_id', userId).gt('amount_cents', 0),
+    supabase.from('lead_flow_profiles').select('essence_archetype, custom_essence_name').eq('user_id', userId).maybeSingle(),
   ])
 
   const hasEssence = stageData?.essence_mirror_completed && stageData?.hero_avatar_url
@@ -157,7 +159,10 @@ export async function checkHeroGraduation(userId) {
     return {
       from: currentStage,
       to: newStage,
-      stageData,
+      stageData: {
+        ...stageData,
+        essence_name: essenceProfile?.custom_essence_name || essenceProfile?.essence_archetype || null,
+      },
     }
   }
 

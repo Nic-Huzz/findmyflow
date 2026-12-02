@@ -436,7 +436,6 @@ const [directionComplete, setDirectionComplete] = useState(false)
         if (lastKnown > 0) {
           celebrateStageGraduation(graduation.from, graduation.to, {
             essenceName: graduation.stageData?.essence_name,
-            voiceName: graduation.dominantVoice,
             avatarUrl: graduation.stageData?.hero_avatar_url,
             useFigurineOverlay: graduation.to >= 4,
           })
