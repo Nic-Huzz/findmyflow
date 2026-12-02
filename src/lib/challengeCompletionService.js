@@ -304,7 +304,35 @@ export async function saveChallengeCompletion({
     }
   }
 
-  // 8. Voice pattern detection (silent — surfaces on Progress tab)
+  // 8. Auto-update quest current_dimensions with highest values from completed challenges
+  if (sourceQuestId && challenge.dimension_values && Object.keys(challenge.dimension_values).length > 0) {
+    try {
+      const { data: quest } = await supabase
+        .from('quests')
+        .select('current_dimensions')
+        .eq('id', sourceQuestId)
+        .maybeSingle()
+      if (quest?.current_dimensions) {
+        const updated = { ...quest.current_dimensions }
+        let changed = false
+        for (const [dimId, val] of Object.entries(challenge.dimension_values)) {
+          if (val != null && (updated[dimId] == null || val > updated[dimId])) {
+            updated[dimId] = val
+            changed = true
+          }
+        }
+        if (changed) {
+          await supabase.from('quests')
+            .update({ current_dimensions: updated })
+            .eq('id', sourceQuestId)
+        }
+      }
+    } catch (e) {
+      console.warn('Quest dimension update error:', e)
+    }
+  }
+
+  // 9. Voice pattern detection (silent — surfaces on Progress tab)
   if (voice) {
     import('./voicePatternDetector').then(({ detectNewPattern, markPatternShown }) => {
       detectNewPattern(userId, voice, challenge.dimension_values)
