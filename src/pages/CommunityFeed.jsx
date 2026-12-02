@@ -416,6 +416,7 @@ export default function CommunityFeed() {
                     {item.user_id === userId && (
                       <button
                         className="cf-replace-media"
+                        disabled={!!uploadTargetId}
                         onClick={(e) => {
                           e.stopPropagation()
                           uploadTargetRef.current = item.id
@@ -424,7 +425,7 @@ export default function CommunityFeed() {
                           uploadInputRef.current?.click()
                         }}
                       >
-                        Replace
+                        {uploadTargetId === item.id ? '...' : 'Replace'}
                       </button>
                     )}
                   </div>
@@ -439,7 +440,7 @@ export default function CommunityFeed() {
                       setUploadError(null)
                       uploadInputRef.current?.click()
                     }}
-                    disabled={uploadTargetId === item.id}
+                    disabled={!!uploadTargetId}
                   >
                     {uploadTargetId === item.id ? 'Uploading...' : '📷 Add a photo'}
                   </button>
