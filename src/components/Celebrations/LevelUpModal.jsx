@@ -34,9 +34,11 @@ export default function LevelUpModal({ level, onClose }) {
     ? (LEVELS[level - 1] || LEVELS[LEVELS.length - 1])
     : level
 
-  // Extract stage number from title (e.g. "Stage 5: Finding Your Way")
-  const stageMatch = levelInfo.name?.match(/Stage (\d+)/)
-  const stageNum = stageMatch ? parseInt(stageMatch[1]) : null
+  // Stage number passed explicitly from useCelebrations, fallback to regex for legacy
+  const stageNum = levelInfo.stageNum || (() => {
+    const m = levelInfo.name?.match(/Stage (\d+)/)
+    return m ? parseInt(m[1]) : null
+  })()
 
   if (isGraduation) {
     return (

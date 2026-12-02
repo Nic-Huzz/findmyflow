@@ -6,6 +6,7 @@
  */
 
 import { supabase } from './supabaseClient'
+import { DOME_DIMENSIONS, getNumericTier } from '../data/domeDimensions'
 import { completeGroanChallenge } from './crm/groanChallengeService'
 import { getScoringCategory } from './scoringCategories'
 import { getWeekStartLocal } from './dateUtils'
@@ -316,8 +317,11 @@ export async function saveChallengeCompletion({
         const updated = { ...quest.current_dimensions }
         let changed = false
         for (const [dimId, val] of Object.entries(challenge.dimension_values)) {
-          if (val != null && (updated[dimId] == null || val > updated[dimId])) {
-            updated[dimId] = val
+          if (val == null) continue
+          const dim = DOME_DIMENSIONS.find(d => d.id === dimId)
+          const normalized = dim?.type === 'numeric' ? getNumericTier(dimId, val) : val
+          if (normalized != null && (updated[dimId] == null || normalized > updated[dimId])) {
+            updated[dimId] = normalized
             changed = true
           }
         }

@@ -73,8 +73,8 @@ export async function checkHeroGraduation(userId) {
   // →6: 5+ courage challenges completed
   if (highestQualified < 6 && (courageCount || 0) >= 5) highestQualified = 6
 
-  // →7: 1+ healing intention with outcome
-  if (highestQualified < 7 && totalHealing > 0) highestQualified = 7
+  // →7: 1+ healing with outcome (requires stage 6 already reached)
+  if (highestQualified >= 6 && highestQualified < 7 && totalHealing > 0) highestQualified = 7
 
   // →8: 3+ healing outcomes + 20+ courage
   if (highestQualified < 8 && totalHealing >= 3 && (courageCount || 0) >= 20) highestQualified = 8
@@ -90,7 +90,7 @@ export async function checkHeroGraduation(userId) {
     const { data: latest } = await supabase.from('income_self_reports')
       .select('amount_cents').eq('user_id', userId)
       .order('month_year', { ascending: false }).limit(1).maybeSingle()
-    if (latest?.amount_cents >= stageData.expenses_target_cents) highestQualified = 11
+    if (latest?.amount_cents > 0 && latest.amount_cents >= stageData.expenses_target_cents) highestQualified = 11
   }
 
   // Stage 12: Self-declared (deferred)

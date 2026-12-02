@@ -191,6 +191,7 @@ export function useCelebrations() {
         isGraduation: true,
         isChapterTransition: chapterTransitionId,
         chapterBelief: chapter.belief,
+        stageNum: toStage,
         avatarUrl: context.avatarUrl || null,
         useFigurineOverlay: context.useFigurineOverlay || false,
       })
@@ -215,6 +216,7 @@ export function useCelebrations() {
       emoji: c.emoji,
       description: c.message,
       isGraduation: true,
+      stageNum: toStage,
       avatarUrl: context.avatarUrl || null,
       useFigurineOverlay: context.useFigurineOverlay || false,
     })
