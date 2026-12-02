@@ -112,10 +112,7 @@ export default function OnboardingSidebar({
     pathDefQuests, avatar_generated, pathDefDone,
   } = stageResults || {}
 
-  // ── Hidden screens ────────────────────────────────────────────
-  if (currentScreen === 'landing' || currentScreen === 'download_app') {
-    return null
-  }
+  const isHidden = currentScreen === 'landing' || currentScreen === 'download_app'
 
   // ── Completion checks ─────────────────────────────────────────
   const isComplete = [
@@ -204,6 +201,8 @@ export default function OnboardingSidebar({
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
   }, [open])
+
+  if (isHidden) return null
 
   return (
     <div className="onboarding-sidebar">
