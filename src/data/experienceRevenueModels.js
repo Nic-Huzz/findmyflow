@@ -70,7 +70,7 @@ export const EXPERIENCE_REVENUE_MODELS = {
   'Mastermind group':                         ['membership', 'coaching_packages'],
   'Volunteering / giving back':               ['session_fees', 'coaching_packages'],
   'Pet ownership / caring for animals':       ['session_fees', 'coaching_packages'],
-  'Drinks with friends / hanging out':        ['ticket_sales', 'commission', 'venue_revenue'],
+  'Hanging out with friends':                  ['ticket_sales', 'commission', 'venue_revenue'],
   'Vulnerable conversation':                  ['session_fees', 'membership'],
   'Caring for kids':                          ['session_fees', 'wage'],
 
@@ -190,7 +190,7 @@ export const CONSUMER_PRIMARY_EXPERIENCES = [
   'Reading a novel',
   'Playing video games',
   'Going out dancing / clubbing',
-  'Drinks with friends / hanging out',
+  'Hanging out with friends',
   'Trying a cuisine you\'ve never had',
   'Being in nature without an activity',
   'Intentional napping',

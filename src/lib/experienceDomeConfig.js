@@ -772,7 +772,7 @@ export const VIRTUAL_EXPERIENCE_NODES = [
   { id: 'exp-tattoo', label: 'Marking your body with something meaningful', branch: 'status-fashion', primal: 'status' },
   { id: 'exp-swimming', label: 'Swimming / ocean', branch: 'move-outdoor', primal: 'movement' },
   { id: 'exp-club-dancing', label: 'Going out dancing / clubbing', branch: 'move-dance', primal: 'movement' },
-  { id: 'exp-drinks-friends', label: 'Drinks with friends / hanging out', branch: 'bonds-ritual', primal: 'bonds' },
+  { id: 'exp-drinks-friends', label: 'Hanging out with friends', branch: 'bonds-ritual', primal: 'bonds' },
   { id: 'exp-vulnerable-convo', label: 'Vulnerable conversation', branch: 'bonds-ritual', primal: 'bonds' },
   { id: 'exp-cinema', label: 'Going to the cinema / watching a great film', branch: 'story-video', primal: 'story' },
   { id: 'exp-research', label: 'Researching / going down rabbit holes', branch: 'story-written', primal: 'story' },

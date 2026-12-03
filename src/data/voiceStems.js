@@ -86,7 +86,7 @@ export const STAGES = [
  * ~100 experiences across all 11 primals.
  */
 export const EXPERIENCE_ACTIVITIES = [
-  // ── Movement (17) ──────────────────────────────────────────────
+  // ── Movement (20) ──────────────────────────────────────────────
   { id: 'exp-surfing', label: 'Surfing', branch: 'movement' },
   { id: 'exp-climbing', label: 'Rock climbing / bouldering', branch: 'movement' },
   { id: 'exp-swimming', label: 'Swimming / ocean', branch: 'movement' },
@@ -95,6 +95,8 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'exp-fishing', label: 'Fishing', branch: 'movement' },
   { id: 'exp-horse-riding', label: 'Horse riding', branch: 'movement' },
   { id: 'exp-club-dancing', label: 'Dancing', branch: 'movement' },
+  { id: 'exp-gym', label: 'Gym / weight training / classes', branch: 'movement' },
+  { id: 'exp-walking', label: 'Walking', branch: 'movement' },
   { id: 'sub-endurance-1962', label: 'Running / jogging / marathons', branch: 'movement' },
   { id: 'sub-strength-2000', label: 'CrossFit / HIIT / bootcamp', branch: 'movement' },
   { id: 'sub-strength-2010', label: 'Day hikes / nature walks', branch: 'movement' },
@@ -103,6 +105,7 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'sub-temperature-2018', label: 'Ice baths / cold plunges', branch: 'movement' },
   { id: 'sub-outdoor-1907', label: 'Camping / hiking / bushcraft', branch: 'movement' },
   { id: 'sub-martial-1900', label: 'Martial arts / combat sports', branch: 'movement' },
+  { id: 'sub-taichi-2000', label: 'Tai chi / qigong', branch: 'movement' },
   { id: 'car-1886', label: 'Road trips / scenic drives', branch: 'movement' },
 
   // ── Nourishment (6) ────────────────────────────────────────────
@@ -111,20 +114,23 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'exp-new-cuisine', label: 'Food you eat', branch: 'nourishment' },
   { id: 'exp-baking', label: 'Cooking / baking', branch: 'nourishment' },
 
-  // ── Status (6) ─────────────────────────────────────────────────
+  // ── Status (5) ─────────────────────────────────────────────────
   { id: 'exp-choosing-style', label: 'Dressing in a style you love', branch: 'status' },
   { id: 'exp-tattoo', label: 'Marking your body with something meaningful', branch: 'status' },
   { id: 'exp-fashion-design', label: 'Creating something others wear or use', branch: 'status' },
+  { id: 'exp-sewing', label: 'Sewing / tailoring', branch: 'status' },
+  { id: 'exp-quilting', label: 'Quilting / textile crafts', branch: 'status' },
 
-  // ── Bonds (8) ──────────────────────────────────────────────────
+  // ── Bonds (10) ─────────────────────────────────────────────────
   { id: 'exp-volunteering', label: 'Volunteering / giving back', branch: 'bonds' },
   { id: 'exp-pets', label: 'Pet ownership / caring for animals', branch: 'bonds' },
   { id: 'exp-drinks-friends', label: 'Hanging out with friends', branch: 'bonds' },
   { id: 'exp-vulnerable-convo', label: 'Vulnerable conversation', branch: 'bonds' },
   { id: 'exp-caring-kids', label: 'Caring for kids', branch: 'bonds' },
+  { id: 'exp-family-time', label: 'Family outings / quality time', branch: 'bonds' },
   { id: 'intimacy-2012', label: 'Dating / getting to know someone', branch: 'bonds' },
   { id: 'sub-digital-2015', label: 'Online communities / group chats', branch: 'bonds' },
-  { id: 'sub-coaching-1937', label: 'Peer groups / mastermind sessions', branch: 'bonds' },
+  { id: 'sub-coaching-1937', label: 'Community meetups / social groups', branch: 'bonds' },
   { id: 'sub-ordeal-2015', label: 'Survival experiences / outdoor challenges', branch: 'bonds' },
 
   // ── Shelter (6) ────────────────────────────────────────────────
@@ -135,7 +141,8 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'sub-proptech-2020', label: 'DIY construction / renovating', branch: 'shelter' },
   { id: 'sub-communal-2017', label: 'Expat life / living abroad', branch: 'shelter' },
 
-  // ── Story (21) ─────────────────────────────────────────────────
+  // ── Story (22) ─────────────────────────────────────────────────
+  { id: 'exp-attending-workshop', label: 'Attending a workshop / class', branch: 'story' },
   { id: 'exp-public-speaking', label: 'Public speaking / presenting', branch: 'story' },
   { id: 'exp-selling', label: 'Selling / pitching', branch: 'story' },
   { id: 'exp-coaching', label: 'Coaching / mentoring someone', branch: 'story' },
@@ -175,7 +182,7 @@ export const EXPERIENCE_ACTIVITIES = [
 
   // ── Healing (12) ───────────────────────────────────────────────
   { id: 'exp-spiritual', label: 'Spiritual practice', branch: 'healing' },
-  { id: 'sub-breathwork-2015', label: 'Meditation / breathwork', branch: 'healing' },
+  { id: 'sub-breathwork-2015', label: 'Meditation / breathwork / yoga nidra', branch: 'healing' },
   { id: 'sub-psychedelic-2018', label: 'Plant medicine / ceremony', branch: 'healing' },
   { id: 'sub-somatic-2010', label: 'Somatic experiencing / body-based healing', branch: 'healing' },
   { id: 'sub-bodywork-1960', label: 'Massage / acupuncture / bodywork', branch: 'healing' },
@@ -189,11 +196,12 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'sub-dream-1975', label: 'Lucid dreaming / dream journaling', branch: 'sleep' },
   { id: 'sub-states-1954', label: 'Float tanks / sensory deprivation', branch: 'sleep' },
 
-  // ── Tools (4) ──────────────────────────────────────────────────
+  // ── Tools (5) ──────────────────────────────────────────────────
   { id: 'exp-coding', label: 'Coding / building software', branch: 'tools' },
   { id: 'exp-graphic-design', label: 'Graphic design', branch: 'tools' },
   { id: 'exp-investing', label: 'Investing / trading', branch: 'tools' },
   { id: 'exp-spreadsheets', label: 'Spreadsheets / data', branch: 'tools' },
+  { id: 'exp-learning-tech', label: 'Learning new technologies', branch: 'tools' },
 ]
 
 /**

@@ -21,7 +21,7 @@ const DEB_IDS = new Set([
   'sub-flexibility-1893',  // Yoga / stretching
   'exp-travel',            // Travel / exploring a new place
   'sub-written-1719',      // Reading novels
-  'exp-drinks-friends',    // Drinks with friends / hanging out
+  'exp-drinks-friends',    // Hanging out with friends
   'exp-volunteering',      // Volunteering / giving back
   'sub-craft-1880',        // Painting / pottery / art workshops
   'exp-pets',              // Pet ownership / caring for animals
@@ -73,7 +73,7 @@ const DEV_RESULTS = {
     { id: 'exp-choosing-style', label: 'Dressing in a style you love', branch: 'status' },
     { id: 'exp-volunteering', label: 'Volunteering / giving back', branch: 'bonds' },
     { id: 'exp-pets', label: 'Pet ownership / caring for animals', branch: 'bonds' },
-    { id: 'exp-drinks-friends', label: 'Drinks with friends / hanging out', branch: 'bonds' },
+    { id: 'exp-drinks-friends', label: 'Hanging out with friends', branch: 'bonds' },
     { id: 'exp-caring-kids', label: 'Caring for kids', branch: 'bonds' },
     { id: 'exp-interior-design', label: 'Interior / spatial design', branch: 'shelter' },
     { id: 'exp-coaching', label: 'Coaching / mentoring someone', branch: 'story' },

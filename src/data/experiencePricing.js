@@ -384,7 +384,7 @@ export const EXPERIENCE_PRICING = {
     confidencePct: 75,
     bucket: 'practitioner',
   },
-  'Drinks with friends / hanging out': {
+  'Hanging out with friends': {
     employed: '$15-22/hr',
     per_session: '$10-30/ticket social event',
     group_program: '$100-300 event series',
