@@ -8,12 +8,12 @@
 import { useState, useCallback, useEffect } from 'react'
 import ExperienceGameLive from '../components/ExperienceGameLive'
 import { EXPERIENCE_ACTIVITIES } from '../data/voiceStems'
-import { getSubNodes, CAREER_VECTORS } from '../data/experienceDomeSubNodes'
+import { getSubNodes } from '../data/experienceDomeSubNodes'
 import { supabase } from '../lib/supabaseClient'
 import './VoiceStemFlow.css'
 import './ChooseQuestsFlow.css'
 
-// Curated 22 activities — highest hit-rate for women 50+
+// Curated 29 activities — highest hit-rate for women 50+
 const DEB_IDS = new Set([
   'exp-baking',            // Cooking / baking
   'exp-gardening',         // Gardening / growing food
@@ -37,7 +37,38 @@ const DEB_IDS = new Set([
   'sub-oral-2015',         // Live music / concerts / festivals
   'exp-club-dancing',      // Dancing
   'exp-interior-design',   // Interior / spatial design
+  'exp-gym',               // Gym / weight training / classes
+  'exp-walking',           // Walking
+  'sub-taichi-2000',       // Tai chi / qigong
+  'exp-sewing',            // Sewing / tailoring
+  'exp-quilting',          // Quilting / textile crafts
+  'exp-attending-workshop', // Attending a workshop / class
+  'exp-family-time',       // Family outings / quality time
 ])
+
+// Career vectors with language for 55+ audience
+const CAREER_VECTORS = [
+  {
+    id: 'do_it',
+    label: 'Doing it myself',
+    subtitle: "I want to get out there and do this. It's my thing.",
+  },
+  {
+    id: 'facilitate_it',
+    label: 'Sharing it with others',
+    subtitle: 'I want to bring people together around this. Run a group, teach a class, host an event.',
+  },
+  {
+    id: 'build_around',
+    label: 'Starting something around it',
+    subtitle: 'A little business, a blog, a community page, a creative project.',
+  },
+  {
+    id: 'hobby',
+    label: 'Just for me',
+    subtitle: "I love this but I don't need it to be anything more.",
+  },
+]
 
 const DEB_ACTIVITIES = EXPERIENCE_ACTIVITIES.filter(a => DEB_IDS.has(a.id))
 
@@ -236,7 +267,7 @@ export default function DebFlow() {
                 You'll see activities one at a time. For each one, tap <strong>"fun"</strong> or <strong>"not fun."</strong> Go fast. Trust your gut. No wrong answers.
               </p>
               <p className="vs-landing-desc" style={{ marginTop: 12, opacity: 0.7 }}>
-                {DEB_ACTIVITIES.length} activities. About 1 minute.
+                {DEB_ACTIVITIES.length} activities. About 2 minutes.
               </p>
               <div className="vs-bottom-action">
                 <button className="vs-btn-primary" onClick={() => setScreen('game')}>
