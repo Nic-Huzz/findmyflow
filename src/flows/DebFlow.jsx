@@ -94,6 +94,8 @@ export default function DebFlow() {
 
   // Select step
   const [selectedIds, setSelectedIds] = useState(new Set())
+  const [customActivities, setCustomActivities] = useState([])
+  const [customInput, setCustomInput] = useState('')
 
   // Deep dive step — { [nodeId]: { formats: Set, vectors: Set } }
   const [deepDive, setDeepDive] = useState({})
@@ -143,7 +145,9 @@ export default function DebFlow() {
       })
       .filter(Boolean)
 
-    return { selected, context: DEB_CONTEXT }
+    // Include custom activities as simple labels
+    const customEntries = customActivities.map(label => ({ label, vectors: ['do'] }))
+    return { selected: [...selected, ...customEntries], context: DEB_CONTEXT }
   }
 
   // ── AI call (suggest mode — enriched with formats + vectors) ──
@@ -192,6 +196,7 @@ export default function DebFlow() {
             notFun: results.notFun,
             uncertain: results.uncertain,
             selected: [...selectedIds],
+            customActivities,
             deepDive: Object.fromEntries(
               Object.entries(deepDive).map(([k, v]) => [k, { formats: [...(v.formats || [])], vectors: [...(v.vectors || [])] }])
             ),
@@ -285,13 +290,89 @@ export default function DebFlow() {
             </div>
           ))}
 
+          {/* Custom activity input */}
+          <div style={{ marginTop: 24, padding: '16px 0', borderTop: '1px solid rgba(0,0,0,0.08)' }}>
+            <div style={{ fontSize: '0.95rem', fontWeight: 600, marginBottom: 8, color: 'rgba(0,0,0,0.7)' }}>
+              Anything we missed?
+            </div>
+            <p style={{ fontSize: '0.8rem', color: 'rgba(0,0,0,0.4)', marginBottom: 12 }}>
+              Add up to {10 - customActivities.length} more activities that bring you joy.
+            </p>
+
+            {customActivities.map((item, i) => (
+              <div
+                key={i}
+                className="cqf-exp selected"
+                style={{ marginBottom: 6 }}
+              >
+                <div className="cqf-exp-check">✓</div>
+                <span className="cqf-exp-name">{item}</span>
+                <span
+                  style={{ marginLeft: 'auto', cursor: 'pointer', opacity: 0.4, fontSize: '1.1rem' }}
+                  onClick={() => setCustomActivities(prev => prev.filter((_, j) => j !== i))}
+                >
+                  ×
+                </span>
+              </div>
+            ))}
+
+            {customActivities.length < 10 && (
+              <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
+                <input
+                  type="text"
+                  value={customInput}
+                  onChange={e => setCustomInput(e.target.value)}
+                  onKeyDown={e => {
+                    if (e.key === 'Enter' && customInput.trim()) {
+                      setCustomActivities(prev => [...prev, customInput.trim()])
+                      setCustomInput('')
+                    }
+                  }}
+                  placeholder="e.g. Tai chi, quilting..."
+                  enterKeyHint="done"
+                  style={{
+                    flex: 1,
+                    padding: '10px 14px',
+                    borderRadius: 12,
+                    border: '1.5px solid rgba(0,0,0,0.1)',
+                    fontSize: '0.88rem',
+                    fontFamily: 'inherit',
+                    outline: 'none',
+                  }}
+                />
+                <button
+                  onClick={() => {
+                    if (customInput.trim()) {
+                      setCustomActivities(prev => [...prev, customInput.trim()])
+                      setCustomInput('')
+                    }
+                  }}
+                  style={{
+                    padding: '10px 16px',
+                    borderRadius: 12,
+                    border: 'none',
+                    background: 'rgba(94, 23, 235, 0.1)',
+                    color: '#5e17eb',
+                    fontWeight: 600,
+                    fontSize: '0.85rem',
+                    cursor: 'pointer',
+                    fontFamily: 'inherit',
+                    whiteSpace: 'nowrap',
+                  }}
+                >
+                  + Add
+                </button>
+              </div>
+            )}
+          </div>
+
           <div className="cqf-fixed">
             <button
               className="cqf-cta cqf-cta-gold"
-              disabled={n === 0}
+              disabled={n === 0 && customActivities.length === 0}
               onClick={() => { setDdIndex(0); setScreen('deep_dive') }}
             >
-              {n === 0 ? 'Select at least 1 →' : 'Tell me more →'}
+              {n === 0 && customActivities.length === 0 ? 'Select at least 1 →' : 'Tell me more →'}
             </button>
           </div>
         </div>
