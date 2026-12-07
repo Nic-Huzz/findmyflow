@@ -207,11 +207,31 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
       // Show share screen instead of immediately completing
       advanceTo(5)
     } catch (err) {
-      console.error('Save error:', err)
-      const msg = err?.message || err?.details || 'Unknown error'
-      setError(`Something went wrong (${msg}). Try again.`)
-      savingRef.current = false
-      setSaving(false)
+      console.warn('Save error (attempt 1):', err)
+      // Retry once — transient network/DB errors are common on mobile
+      try {
+        const { rpAwarded } = await saveChallengeCompletion({
+          userId, challenge, wahooClassification, afterState, aftertaste,
+          voice: selectedVoice, sourceQuestId,
+        })
+        console.info('Save succeeded on retry')
+        savedRef.current = true
+        setSaving(false)
+        rpAwardedRef.current = rpAwarded
+        if (isMoneyMap) {
+          const stage = financialStage || 'discovery'
+          if (stage === 'discovery') { advanceTo(4) } else { await handleAutoAdvance() }
+        } else {
+          advanceTo(5)
+        }
+        return
+      } catch (retryErr) {
+        console.error('Save error (attempt 2):', retryErr)
+        const msg = retryErr?.message || retryErr?.details || 'Unknown error'
+        setError(`Something went wrong (${msg}). Try again.`)
+        savingRef.current = false
+        setSaving(false)
+      }
     }
   }
 
