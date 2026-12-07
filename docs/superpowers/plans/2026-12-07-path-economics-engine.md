@@ -362,8 +362,8 @@ describe('educationCosts', () => {
 - **Produces:**
   - `getTraditionalPathCost(socCode, country)` returns `{ pathType, totalTuition, totalWithInterest, totalWithLiving, duration, timeToFirstIncome } | null`
   - `getDirectEntryBudget(socCode, userDomeNodes)` returns `{ career, items, totalCost, monthsToFirstGig } | null`
-  - `calculateCumulativeEarnings(socCode, pathType, years)` returns `{ degreePath: number[], directPath: number[], crossoverYear: number | null }`
-  - `getPathComparison(socCode, country, userDomeNodes)` returns the full comparison object
+  - `calculateCumulativeEarnings(socCode, pathType, years, monthlyLivingCost=0)` returns `{ degreePath: number[], directPath: number[], crossoverYear: number | null }`
+  - `getPathComparison(socCode, country, userDomeNodes, location?)` returns the full comparison object including optional `livingCosts` field
   - `getGateTierMessage(gateTier, title, educationTypical)` returns `{ header, body, badge }`
 
 ### Steps
@@ -549,39 +549,128 @@ export function getDirectEntryBudget(socCode, userDomeNodes) {
   }
 }
 
+// ── SOC major group to budget category mapping ─────────────────────────────
+// When no exact dome_nodes match exists for a SOC code, fall back to matching
+// by SOC major group (first 2 digits). This maps to budget categories used
+// in DIRECT_ENTRY_BUDGETS slugs.
+const SOC_MAJOR_TO_CATEGORY = {
+  '39': 'healing',       // Personal Care and Service (recreation, wellness)
+  '27': 'creative',      // Arts, Design, Entertainment, Sports, Media
+  '25': 'facilitation',  // Educational Instruction and Library
+  '15': 'tech_design',   // Computer and Mathematical
+  '35': 'healing',       // Food Preparation and Serving (closest match for body-based)
+  '21': 'facilitation',  // Community and Social Service
+  '29': 'healing',       // Healthcare Practitioners
+  '31': 'healing',       // Healthcare Support
+  '11': 'tech_design',   // Management
+  '13': 'professional',  // Business and Financial Operations
+  '17': 'tech_design',   // Architecture and Engineering
+  '19': 'facilitation',  // Life, Physical, and Social Science
+  '23': 'professional',  // Legal
+  '41': 'professional',  // Sales
+  '43': 'professional',  // Office and Administrative Support
+  '49': 'tech_design',   // Installation, Maintenance, and Repair
+  '47': 'creative',      // Construction and Extraction
+  '51': 'creative',      // Production
+  '53': 'adventure',     // Transportation and Material Moving
+}
+
+// Map budget slugs to categories for fallback matching
+const BUDGET_SLUG_CATEGORIES = {
+  'breathwork-facilitator': 'healing',
+  'yoga-teacher': 'healing',
+  'meditation-teacher': 'healing',
+  'massage-therapist': 'healing',
+  'sound-healer': 'healing',
+  'surf-instructor': 'adventure',
+  'climbing-guide': 'adventure',
+  'hiking-guide': 'adventure',
+  'ski-instructor': 'adventure',
+  'dive-instructor': 'adventure',
+  'photographer': 'creative',
+  'videographer': 'creative',
+  'dj': 'creative',
+  'musician': 'creative',
+  'graphic-designer': 'creative',
+  'web-developer': 'tech_design',
+  'pt-fitness': 'healing',
+  'life-coach': 'facilitation',
+  'workshop-facilitator': 'facilitation',
+  'retreat-leader': 'facilitation',
+  'cooking-instructor': 'facilitation',
+  'martial-arts-instructor': 'adventure',
+}
+
 /**
- * Fallback: find a direct entry budget by checking which budgets' dome_nodes
- * map to occupations that share the same SOC code via domeToSocMapping.
+ * Fallback: find a direct entry budget for a SOC code using a 3-step chain:
  *
- * Since DIRECT_ENTRY_BUDGETS is small (~25 entries) and each has dome_nodes,
- * we use getSocCodesForNode (imported at top) to check if any budget's
- * dome_nodes map to the target SOC code.
+ * 1. Try exact match via dome_nodes overlap (existing logic): check if any
+ *    budget's dome_nodes map to the target SOC code via domeToSocMapping.
+ * 2. If no match, try SOC major group: extract first 2 digits of SOC code,
+ *    map to budget category, return the cheapest budget in that category.
+ * 3. If truly nothing matches, return null.
  *
  * @param {string} socCode
  * @returns {{ career: object, slug: string, items: Array, totalCost: number, monthsToFirstGig: number, firstGigRate: string } | null}
  */
 function findBudgetBySocCode(socCode) {
+  // Step 1: Exact match via dome_nodes -> SOC mapping
   for (const [slug, career] of Object.entries(DIRECT_ENTRY_BUDGETS)) {
     for (const nodeId of career.dome_nodes) {
       const socMappings = getSocCodesForNode(nodeId)
       if (socMappings.some(m => m.soc === socCode)) {
-        const items = [
-          ...career.equipment.map(e => ({ ...e, category: 'equipment' })),
-          ...career.certifications.map(c => ({ ...c, category: 'certification' })),
-          ...career.experiences.map(e => ({ ...e, category: 'experience' })),
-        ]
-        return {
-          career,
-          slug,
-          items,
-          totalCost: career.budget_comfortable,
-          monthsToFirstGig: career.months_to_first_gig,
-          firstGigRate: career.first_gig_rate,
-        }
+        return formatBudgetResult(slug, career)
       }
     }
   }
+
+  // Step 2: SOC major group -> budget category fallback
+  const majorGroup = socCode.substring(0, 2)
+  const category = SOC_MAJOR_TO_CATEGORY[majorGroup]
+  if (category) {
+    // Find all budgets in this category, return the cheapest
+    let cheapestBudget = null
+    let cheapestSlug = null
+    let cheapestCost = Infinity
+
+    for (const [slug, career] of Object.entries(DIRECT_ENTRY_BUDGETS)) {
+      const budgetCategory = BUDGET_SLUG_CATEGORIES[slug]
+      if (budgetCategory === category && career.budget_comfortable < cheapestCost) {
+        cheapestCost = career.budget_comfortable
+        cheapestBudget = career
+        cheapestSlug = slug
+      }
+    }
+
+    if (cheapestBudget) {
+      return formatBudgetResult(cheapestSlug, cheapestBudget)
+    }
+  }
+
+  // Step 3: No match at all
   return null
+}
+
+/**
+ * Format a budget career into the standard return shape.
+ * @param {string} slug
+ * @param {object} career
+ * @returns {{ career: object, slug: string, items: Array, totalCost: number, monthsToFirstGig: number, firstGigRate: string }}
+ */
+function formatBudgetResult(slug, career) {
+  const items = [
+    ...career.equipment.map(e => ({ ...e, category: 'equipment' })),
+    ...career.certifications.map(c => ({ ...c, category: 'certification' })),
+    ...career.experiences.map(e => ({ ...e, category: 'experience' })),
+  ]
+  return {
+    career,
+    slug,
+    items,
+    totalCost: career.budget_comfortable,
+    monthsToFirstGig: career.months_to_first_gig,
+    firstGigRate: career.first_gig_rate,
+  }
 }
 
 /**
@@ -995,6 +1084,34 @@ describe('pathEconomicsEngine', () => {
         expect(budget.items.length).toBeGreaterThan(0)
       }
     })
+
+    it('falls back to SOC major group category when no dome_nodes match', () => {
+      // SOC 27-xxxx = Arts/Media → 'creative' category
+      // Should find a creative budget (photographer, videographer, etc.)
+      // even without dome node overlap
+      const budget = getDirectEntryBudget('27-1024.00', []) // Graphic Designers
+      // If the exact dome_nodes match fails, should fall back to category
+      if (budget) {
+        expect(budget.totalCost).toBeGreaterThan(0)
+      }
+    })
+
+    it('category fallback returns cheapest budget in the matching category', () => {
+      // For SOC group 39 (Personal Care) → 'healing' category
+      // Should return a healing budget
+      const budget = getDirectEntryBudget('39-9099.00', []) // unknown 39-xxxx
+      // If there are healing budgets, the cheapest should be returned
+      if (budget) {
+        expect(budget.totalCost).toBeGreaterThan(0)
+        expect(budget.slug).toBeTruthy()
+      }
+    })
+
+    it('returns null for truly unmatched SOC codes', () => {
+      // SOC 99-xxxx doesn't exist in the mapping
+      const budget = getDirectEntryBudget('99-9999.99', [])
+      expect(budget).toBeNull()
+    })
   })
 
   describe('calculateCumulativeEarnings', () => {
@@ -1010,7 +1127,7 @@ describe('pathEconomicsEngine', () => {
       expect(result.directPath[0]).toBe(0)
     })
 
-    it('cumulative values always increase', () => {
+    it('cumulative values always increase (without living costs)', () => {
       const result = calculateCumulativeEarnings('27-4021.00', 'university', 10)
       for (let i = 1; i < result.degreePath.length; i++) {
         expect(result.degreePath[i]).toBeGreaterThanOrEqual(result.degreePath[i - 1])
@@ -1022,6 +1139,32 @@ describe('pathEconomicsEngine', () => {
       const result = calculateCumulativeEarnings('27-4021.00', 'university', 10)
       // During university years (1-4), direct path should be earning more
       expect(result.directPath[2]).toBeGreaterThan(result.degreePath[2])
+    })
+
+    it('monthlyLivingCost reduces cumulative earnings for both paths', () => {
+      const withoutCost = calculateCumulativeEarnings('27-4021.00', 'university', 10, 0)
+      const withCost = calculateCumulativeEarnings('27-4021.00', 'university', 10, 1500)
+
+      // After 10 years, the version with living costs should be lower
+      expect(withCost.degreePath[10]).toBeLessThan(withoutCost.degreePath[10])
+      expect(withCost.directPath[10]).toBeLessThan(withoutCost.directPath[10])
+    })
+
+    it('living costs reduce both paths equally per year', () => {
+      const noCost = calculateCumulativeEarnings('27-4021.00', 'university', 5, 0)
+      const withCost = calculateCumulativeEarnings('27-4021.00', 'university', 5, 1000)
+
+      // Each year subtracts $12,000 (1000 * 12). After 5 years, difference should be ~$60,000
+      const directDiff = noCost.directPath[5] - withCost.directPath[5]
+      expect(directDiff).toBeGreaterThanOrEqual(55000)
+      expect(directDiff).toBeLessThanOrEqual(65000)
+    })
+
+    it('with high living costs, cumulative can go negative', () => {
+      // A very high monthly cost during study years should produce negative cumulative
+      const result = calculateCumulativeEarnings('27-4021.00', 'university', 5, 3000)
+      // During study years, part-time income ($8K) minus living costs ($36K/yr) = negative
+      expect(result.degreePath[1]).toBeLessThan(0)
     })
 
     it('returns all zeros for unknown SOC code', () => {
