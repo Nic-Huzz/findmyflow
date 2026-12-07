@@ -208,7 +208,8 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
       advanceTo(5)
     } catch (err) {
       console.error('Save error:', err)
-      setError('Something went wrong. Try again.')
+      const msg = err?.message || err?.details || 'Unknown error'
+      setError(`Something went wrong (${msg}). Try again.`)
       savingRef.current = false
       setSaving(false)
     }
@@ -324,6 +325,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
                 <button
                   key={v.id}
                   className={`gcm-wahoo-btn ${gapVoice === v.id ? 'selected' : ''}`}
+                  disabled={saving}
                   onClick={() => { hapticLight(); setGapVoice(v.id); handleSave(v.id) }}
                   style={gapVoice === v.id ? { borderColor: '#5e17eb', background: 'rgba(94,23,235,0.06)', color: '#5e17eb' } : undefined}
                 >
@@ -333,6 +335,7 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
               ))}
               <button
                 className={`gcm-wahoo-btn ${gapVoice === 'none' ? 'selected' : ''}`}
+                disabled={saving}
                 onClick={() => { hapticLight(); setGapVoice('none'); handleSave(null) }}
                 style={gapVoice === 'none' ? { borderColor: '#16a34a', background: 'rgba(22,163,74,0.06)', color: '#16a34a' } : undefined}
               >
