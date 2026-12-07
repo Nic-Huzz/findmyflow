@@ -226,3 +226,23 @@
   from { opacity: 0.4; }
   to { opacity: 1; }
 }
+
+/* === Gold treatment for maxed dimensions === */
+.pqr-vertex-gold {
+  filter: drop-shadow(0 0 6px rgba(233, 162, 59, 0.6));
+}
+
+.pqr-label-gold {
+  fill: #E9A23B !important;
+  filter: drop-shadow(0 0 4px rgba(233, 162, 59, 0.5));
+}
+
+/* Year label */
+.pqr-year-label {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted, #8478A0);
+  margin-top: 4px;
+  letter-spacing: 0.3px;
+}
