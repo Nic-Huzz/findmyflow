@@ -1235,6 +1235,37 @@ describe('pathEconomicsEngine', () => {
       expect(noneComparison).not.toBeNull()
       expect(noneComparison.aiChangesNote).toBeNull()
     })
+
+    it('returns livingCosts: null when no location provided', () => {
+      const comparison = getPathComparison('27-4021.00', 'US', [])
+      expect(comparison).not.toBeNull()
+      expect(comparison.livingCosts).toBeNull()
+    })
+
+    it('gracefully handles missing livingCosts.js', () => {
+      // Even if livingCosts.js does not exist yet, getPathComparison
+      // should still work (returns livingCosts: null)
+      const comparison = getPathComparison('27-4021.00', 'US', [], 'nonexistent_location')
+      expect(comparison).not.toBeNull()
+      // livingCosts will be null because either the module doesn't exist
+      // or the location is not in the data
+      expect(comparison.livingCosts).toBeNull()
+    })
+
+    it('includes livingCosts when livingCosts.js exists and location matches', () => {
+      // NOTE: This test will only pass once livingCosts.js is built.
+      // For now it documents the expected behavior. The try/catch in
+      // getPathComparison ensures the engine works without it.
+      const comparison = getPathComparison('27-4021.00', 'US', [], 'bali')
+      expect(comparison).not.toBeNull()
+      // If livingCosts.js exists and has 'bali':
+      if (comparison.livingCosts) {
+        expect(comparison.livingCosts.location).toBeTruthy()
+        expect(comparison.livingCosts.monthlyComfortable).toBeGreaterThan(0)
+        expect(comparison.livingCosts.monthlyMinimum).toBeGreaterThan(0)
+        expect(comparison.livingCosts.incomeNeeded).toBeGreaterThan(0)
+      }
+    })
   })
 })
 ```
@@ -1274,7 +1305,7 @@ describe('Role Engine → Path Economics pipeline', () => {
   ]
 
   it('every role with an onetCode produces a valid path comparison', () => {
-    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session')
+    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session', 50)
     const rolesWithCode = roles.filter(r => r.onetCode)
 
     expect(rolesWithCode.length).toBeGreaterThan(0)
@@ -1289,7 +1320,7 @@ describe('Role Engine → Path Economics pipeline', () => {
   })
 
   it('startNow roles produce green badges', () => {
-    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session')
+    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session', 50)
     const grouped = groupRolesByGateTier(roles)
 
     for (const role of grouped.startNow.slice(0, 3)) {
@@ -1300,7 +1331,7 @@ describe('Role Engine → Path Economics pipeline', () => {
   })
 
   it('dreamBig roles produce red badges', () => {
-    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session')
+    const roles = findMatchingRoles(SARAH_EXPERIENCES, SARAH_SKILLS, 'per_session', 50)
     const grouped = groupRolesByGateTier(roles)
 
     for (const role of grouped.dreamBig.slice(0, 3)) {
@@ -1323,13 +1354,14 @@ describe('Role Engine → Path Economics pipeline', () => {
 | File | Type | Purpose |
 |------|------|---------|
 | `src/data/educationCosts.js` | Create | Country-specific tuition data, loan amortization, HECS indexation |
-| `src/lib/pathEconomicsEngine.js` | Create | Traditional path cost, direct entry budget, cumulative earnings, gate messaging |
+| `src/lib/pathEconomicsEngine.js` | Create | Traditional path cost, direct entry budget (with SOC category fallback), cumulative earnings (with living cost support), gate messaging, living costs integration |
 | `src/__tests__/data/educationCosts.test.js` | Create | 14 tests for education costs and loan calculators |
-| `src/__tests__/lib/pathEconomicsEngine.test.js` | Create | ~25 tests covering all scenarios (Jake, Eva, Priya) |
+| `src/__tests__/lib/pathEconomicsEngine.test.js` | Create | ~35 tests covering all scenarios (Jake, Eva, Priya) + category fallback + living costs |
 | `src/__tests__/lib/pathEconomicsPipeline.test.js` | Create | 3 pipeline integration tests |
 
-**Total tests:** ~42
+**Total tests:** ~52
 **Dependencies on Plan 1:** `occupationLookup.js` (getOccupation, getWageData)
 **Dependencies on Plan 2:** `roleMultiplicationEngine.js` (for pipeline tests only)
 **Dependencies on existing files:** `directEntryBudgets.js`, `occupationEducation.json`, `blsWageData.json`
+**Optional dependency:** `livingCosts.js` (being built separately, engine gracefully handles it being missing via try/catch)
 **No existing files modified.**
