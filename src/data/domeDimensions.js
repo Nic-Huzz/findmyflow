@@ -25,6 +25,7 @@ export const DOME_DIMENSIONS = [
     maxLevel: 8,
     inputType: 'number',
     placeholder: 'How many people?',
+    growthType: 'business',
   },
   {
     id: 'money',
@@ -37,6 +38,7 @@ export const DOME_DIMENSIONS = [
     maxLevel: 10,
     inputType: 'money',
     placeholder: 'Amount charged?',
+    growthType: 'business',
   },
   {
     id: 'vulnerability',
@@ -54,6 +56,7 @@ export const DOME_DIMENSIONS = [
       { level: 4, label: 'Face in person', description: 'In person, people can see you' },
       { level: 5, label: 'Nothing to hide behind', description: 'No professional context, just you' },
     ],
+    growthType: 'personal',
   },
   {
     id: 'stakes',
@@ -69,6 +72,7 @@ export const DOME_DIMENSIONS = [
       { level: 3, label: 'Real consequences', description: 'Reputation, meaningful money, relationship strained' },
       { level: 4, label: 'Major bet', description: 'Significant money, career move, hard to undo' },
     ],
+    growthType: 'life',
   },
   {
     id: 'rarity',
@@ -86,6 +90,7 @@ export const DOME_DIMENSIONS = [
       { level: 4, label: 'Very rare', description: 'Almost nobody does this' },
       { level: 5, label: 'I might be the only one', description: 'Nobody\'s done this before' },
     ],
+    growthType: 'personal',
   },
   {
     id: 'identity',
@@ -103,6 +108,7 @@ export const DOME_DIMENSIONS = [
       { level: 4, label: 'I barely recognize myself', description: 'I surprised even myself' },
       { level: 5, label: 'Old me would be terrified of this', description: 'Living a life the old you could only dream of' },
     ],
+    growthType: 'personal',
   },
   {
     id: 'context',
@@ -122,6 +128,7 @@ export const DOME_DIMENSIONS = [
       { level: 4, label: 'Mostly unfamiliar', description: 'Multiple new factors stacking' },
       { level: 5, label: 'Everything was new', description: 'Different place, people, norms, no safety net' },
     ],
+    growthType: 'business',
   },
   {
     id: 'business_commitment',
@@ -138,6 +145,7 @@ export const DOME_DIMENSIONS = [
       { level: 4, label: 'Full-time', description: 'This is your livelihood' },
       { level: 5, label: 'Team / scale', description: 'Other people depend on this business' },
     ],
+    growthType: 'commitment',
   },
 ]
 

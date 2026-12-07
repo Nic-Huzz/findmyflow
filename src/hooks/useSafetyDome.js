@@ -1,23 +1,29 @@
 /**
- * useSafetyDome.js — Compute Dome of Safety edges from completed courage challenges.
+ * useSafetyDome.js — Cumulative comfort zone scoring.
  *
- * For each dimension:
- *   domeEdge = highest level where after_state was vibe_rise or ventral (integrated)
- *   edgeZone = highest level where after_state was sympathetic (growth zone, not integrated)
+ * Scoring model:
+ *   dimScore = SUM(challenge_level) across all completed challenges
+ *   maxScore = 100 × CEIL(daysSinceFirstChallenge / 365)
+ *   ratio = MIN(dimScore / maxScore, 1.0)
  *
- * Also computes aggregate gap metrics (prediction error) and total courage score.
+ * Returns 0-1 ratios per dimension, gold set for maxed dims, year number.
+ * Also computes gap metrics (prediction error) and total courage score.
  */
 
 import { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabaseClient'
 import { DOME_DIMENSIONS, getNumericTier, calculateCourageScore, calculateGap } from '../data/domeDimensions'
 
-const INTEGRATED_STATES = ['vibe_rise', 'ventral']
-const EDGE_STATE = 'sympathetic'
+function calculateCeiling(firstDate) {
+  if (!firstDate) return 100
+  const days = Math.max(0, (Date.now() - new Date(firstDate).getTime()) / 86400000)
+  return 100 * Math.max(1, Math.ceil(days / 365))
+}
 
 export default function useSafetyDome(userId) {
-  const [domeEdges, setDomeEdges] = useState({})
-  const [edgeZone, setEdgeZone] = useState({})
+  const [domeScores, setDomeScores] = useState({})
+  const [goldDims, setGoldDims] = useState(new Set())
+  const [yearNumber, setYearNumber] = useState(1)
   const [gapMetrics, setGapMetrics] = useState({ averageGap: null, totalCourageScore: 0 })
   const [loading, setLoading] = useState(true)
 
@@ -25,16 +31,15 @@ export default function useSafetyDome(userId) {
     if (!userId) { setLoading(false); return }
 
     async function compute() {
-      // 1. Fetch completed challenges with dimension_values
-      const { data: challenges, error: challengeErr } = await supabase
+      const { data: challenges, error } = await supabase
         .from('groan_challenges')
-        .select('id, dimension_values, predicted_difficulty, experienced_difficulty')
+        .select('id, dimension_values, predicted_difficulty, experienced_difficulty, completed_at')
         .eq('user_id', userId)
         .eq('status', 'completed')
         .not('dimension_values', 'is', null)
 
-      if (challengeErr) {
-        console.warn('useSafetyDome: challenges query failed', challengeErr)
+      if (error) {
+        console.warn('useSafetyDome: query failed', error)
         setLoading(false)
         return
       }
@@ -44,64 +49,50 @@ export default function useSafetyDome(userId) {
         return
       }
 
-      // 2. Fetch NS check-ins linked to these challenges
-      const challengeIds = challenges.map(c => c.id)
-      const { data: checkins } = await supabase
-        .from('nervous_system_checkins')
-        .select('source_challenge_id, after_state')
-        .in('source_challenge_id', challengeIds)
-        .not('after_state', 'is', null)
-        .order('created_at', { ascending: false })
+      // Dynamic ceiling from earliest challenge
+      const dates = challenges.map(c => c.completed_at).filter(Boolean)
+      const firstDate = dates.length > 0 ? dates.reduce((min, d) => d < min ? d : min) : null
+      const ceiling = calculateCeiling(firstDate)
+      const year = firstDate
+        ? Math.max(1, Math.ceil((Date.now() - new Date(firstDate).getTime()) / 86400000 / 365))
+        : 1
+      setYearNumber(year)
 
-      // Map challenge_id → after_state (most recent check-in wins)
-      const stateMap = {}
-      ;(checkins || []).forEach(ci => {
-        if (!stateMap[ci.source_challenge_id]) {
-          stateMap[ci.source_challenge_id] = ci.after_state
-        }
-      })
-
-      // 3. Compute dome edges per dimension
-      const edges = {}
-      const zones = {}
-
+      // Cumulative scores per dimension
+      const cumulative = {}
       for (const c of challenges) {
-        const afterState = stateMap[c.id]
-        if (!afterState || !c.dimension_values) continue
-
+        if (!c.dimension_values) continue
         for (const [dimId, rawValue] of Object.entries(c.dimension_values)) {
           const dim = DOME_DIMENSIONS.find(d => d.id === dimId)
           if (!dim) continue
-
           const level = dim.type === 'numeric' ? getNumericTier(dimId, rawValue) : rawValue
           if (!level || level <= 0) continue
-
-          if (INTEGRATED_STATES.includes(afterState)) {
-            edges[dimId] = Math.max(edges[dimId] || 0, level)
-          } else if (afterState === EDGE_STATE) {
-            zones[dimId] = Math.max(zones[dimId] || 0, level)
-          }
+          cumulative[dimId] = (cumulative[dimId] || 0) + level
         }
       }
 
-      setDomeEdges(edges)
-      setEdgeZone(zones)
-
-      // 4. Compute gap metrics
-      let gapSum = 0
-      let gapCount = 0
-      let totalScore = 0
-
-      for (const c of challenges) {
-        if (c.dimension_values) {
-          totalScore += calculateCourageScore(c.dimension_values)
+      // Convert to 0-1 ratios
+      const scores = {}
+      const gold = new Set()
+      for (const dim of DOME_DIMENSIONS) {
+        const pts = cumulative[dim.id] || 0
+        if (pts > 0) {
+          const ratio = Math.min(pts / ceiling, 1.0)
+          scores[dim.id] = ratio
+          if (ratio >= 1.0) gold.add(dim.id)
         }
+      }
+
+      setDomeScores(scores)
+      setGoldDims(gold)
+
+      // Gap metrics (unchanged logic)
+      let gapSum = 0, gapCount = 0, totalScore = 0
+      for (const c of challenges) {
+        if (c.dimension_values) totalScore += calculateCourageScore(c.dimension_values)
         if (c.predicted_difficulty && c.experienced_difficulty) {
           const gap = calculateGap(c.predicted_difficulty, c.experienced_difficulty)
-          if (gap != null) {
-            gapSum += gap
-            gapCount++
-          }
+          if (gap != null) { gapSum += gap; gapCount++ }
         }
       }
 
@@ -119,5 +110,5 @@ export default function useSafetyDome(userId) {
     })
   }, [userId])
 
-  return { domeEdges, edgeZone, gapMetrics, loading }
+  return { domeScores, goldDims, yearNumber, gapMetrics, loading }
 }
