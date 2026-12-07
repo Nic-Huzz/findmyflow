@@ -206,7 +206,7 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
           setQuestExperiences(grouped)
         }
 
-        // Load radar progress: max dimension levels from completed courage challenges
+        // Load radar progress: cumulative dimension levels from completed courage challenges
         const groanIds = (taskRes.data || []).filter(t => t.groan_challenge_id).map(t => t.groan_challenge_id)
         const questByGroan = {}
         ;(taskRes.data || []).forEach(t => { if (t.groan_challenge_id) questByGroan[t.groan_challenge_id] = t.quest_id })
@@ -215,21 +215,40 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
         if (groanIds.length > 0) {
           const { data: groanData } = await supabase
             .from('groan_challenges')
-            .select('id, dimension_values')
+            .select('id, dimension_values, completed_at')
             .in('id', groanIds)
             .eq('status', 'completed')
 
+          // Compute dynamic ceiling from earliest challenge
+          const allDates = (groanData || []).map(g => g.completed_at).filter(Boolean)
+          const firstDate = allDates.length > 0 ? allDates.reduce((min, d) => d < min ? d : min) : null
+          const ceiling = firstDate
+            ? 100 * Math.max(1, Math.ceil((Date.now() - new Date(firstDate).getTime()) / 86400000 / 365))
+            : 100
+
+          // Cumulative SUM per dimension per quest
+          const cumulativeMap = {}
           groanData?.forEach(g => {
             if (!g.dimension_values) return
             const qId = questByGroan[g.id]
             if (!qId) return
-            if (!progressMap[qId]) progressMap[qId] = {}
+            if (!cumulativeMap[qId]) cumulativeMap[qId] = {}
             for (const [dimId, rawVal] of Object.entries(g.dimension_values)) {
               const dim = DOME_DIMENSIONS.find(d => d.id === dimId)
-              const val = dim?.type === 'numeric' && rawVal > dim.maxLevel ? getNumericTier(dimId, rawVal) : rawVal
-              progressMap[qId][dimId] = Math.max(progressMap[qId][dimId] || 0, val)
+              if (!dim) continue
+              const val = dim.type === 'numeric' && rawVal > dim.maxLevel ? getNumericTier(dimId, rawVal) : rawVal
+              if (!val || val <= 0) continue
+              cumulativeMap[qId][dimId] = (cumulativeMap[qId][dimId] || 0) + val
             }
           })
+
+          // Convert to 0-1 ratios
+          for (const qId of Object.keys(cumulativeMap)) {
+            progressMap[qId] = {}
+            for (const [dimId, pts] of Object.entries(cumulativeMap[qId])) {
+              progressMap[qId][dimId] = Math.min(pts / ceiling, 1.0)
+            }
+          }
         }
         setRadarProgress(progressMap)
 

@@ -2,7 +2,7 @@
  * MiniQuestRadar — Tiny 56px radar thumbnail for collapsed quest tiles.
  * Reuses polygon math from PerQuestRadar. Shows current + dream layers only.
  */
-import { DOME_DIMENSIONS } from '../data/domeDimensions'
+import { DOME_DIMENSIONS, getNumericTier } from '../data/domeDimensions'
 import { polarToXY, buildPolygon } from './PerQuestRadar'
 
 export default function MiniQuestRadar({ quest, actualProgress }) {
@@ -12,22 +12,39 @@ export default function MiniQuestRadar({ quest, actualProgress }) {
   const maxRadius = 22
   const angleStep = 360 / DOME_DIMENSIONS.length
 
+  // All values are 0-1 ratios (cumulative scoring)
   const maxLevels = {}
-  DOME_DIMENSIONS.forEach(dim => { maxLevels[dim.id] = dim.maxLevel })
+  DOME_DIMENSIONS.forEach(dim => { maxLevels[dim.id] = 1.0 })
 
   const start = quest.current_dimensions || {}
   const dream = quest.dream_dimensions || {}
   const rawActual = actualProgress || {}
 
-  // "Now" = max of start and challenge progress per dimension
+  // Normalize start/dream from raw levels to 0-1
+  const normalizedStart = {}
+  DOME_DIMENSIONS.forEach(dim => {
+    const val = start[dim.id]
+    if (!val) return
+    const level = dim.type === 'numeric' && val > dim.maxLevel ? getNumericTier(dim.id, val) : val
+    normalizedStart[dim.id] = Math.min(level / dim.maxLevel, 1.0)
+  })
+  const normalizedDream = {}
+  DOME_DIMENSIONS.forEach(dim => {
+    const val = dream[dim.id]
+    if (!val) return
+    const level = dim.type === 'numeric' && val > dim.maxLevel ? getNumericTier(dim.id, val) : val
+    normalizedDream[dim.id] = Math.min(level / dim.maxLevel, 1.0)
+  })
+
+  // "Now" = max of normalized start and cumulative progress (0-1 ratios)
   const actual = {}
   DOME_DIMENSIONS.forEach(dim => {
-    const s = start[dim.id] || 0
+    const s = normalizedStart[dim.id] || 0
     const a = rawActual[dim.id] || 0
     if (s > 0 || a > 0) actual[dim.id] = Math.max(s, a)
   })
 
-  const hasDefinition = Object.keys(start).length > 0 || Object.keys(dream).length > 0
+  const hasDefinition = Object.keys(normalizedStart).length > 0 || Object.keys(normalizedDream).length > 0
   const hasActual = Object.keys(actual).length > 0
 
   if (!hasDefinition) {
@@ -55,12 +72,12 @@ export default function MiniQuestRadar({ quest, actualProgress }) {
     polarToXY(cx, cy, i * angleStep, maxRadius * 0.5)
   ).map(p => `${p.x},${p.y}`).join(' ')
 
-  const dreamPolygon = Object.keys(dream).length > 0
-    ? buildPolygon(cx, cy, maxRadius, dream, maxLevels, angleStep) : null
+  const dreamPolygon = Object.keys(normalizedDream).length > 0
+    ? buildPolygon(cx, cy, maxRadius, normalizedDream, maxLevels, angleStep) : null
   const actualPolygon = hasActual
     ? buildPolygon(cx, cy, maxRadius, actual, maxLevels, angleStep) : null
-  const startPolygon = Object.keys(start).length > 0
-    ? buildPolygon(cx, cy, maxRadius, start, maxLevels, angleStep) : null
+  const startPolygon = Object.keys(normalizedStart).length > 0
+    ? buildPolygon(cx, cy, maxRadius, normalizedStart, maxLevels, angleStep) : null
 
   return (
     <div className="qbc-mini-radar">
