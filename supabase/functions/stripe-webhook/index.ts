@@ -4,6 +4,8 @@ import Stripe from 'https://esm.sh/stripe@14.14.0?target=deno'
 
 // Scale product IDs — payments for either grant plan_type 'creator'
 const SCALE_PRODUCT_IDS = ['prod_UsdZD0VH5q0wwe', 'prod_UsyctdcmpVwlCs']
+// Guru Stack product IDs — $50/mo MCP server subscription
+const GURU_STACK_PRODUCT_IDS = ['prod_REPLACE_WITH_STRIPE_PRODUCT_ID']
 
 const DMG_ARM64 = 'https://github.com/Nic-Huzz/findmyflow/releases/download/v1.0.0/Vibe-Rise-mac-arm64.dmg'
 const DMG_X64 = 'https://github.com/Nic-Huzz/findmyflow/releases/download/v1.0.0/Vibe-Rise-mac-x64.dmg'
@@ -71,6 +73,66 @@ async function sendScaleWelcomeEmail(email: string, resendApiKey: string) {
   })
 }
 
+async function sendGuruStackWelcomeEmail(email: string, token: string, resendApiKey: string) {
+  const setupUrl = `https://guru-stack-mcp.nichuzz.com/setup?token=${encodeURIComponent(token)}&email=${encodeURIComponent(email)}`
+
+  const html = `
+    <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;max-width:600px;margin:0 auto;padding:20px;">
+      <div style="background:linear-gradient(135deg,#5e17eb,#E9A23B);padding:32px 30px;border-radius:16px 16px 0 0;text-align:center;">
+        <h1 style="color:white;margin:0;font-size:24px;font-weight:800;">Welcome to the Guru Stack!</h1>
+        <p style="color:rgba(255,255,255,0.8);margin:8px 0 0;font-size:14px;">Expert-grade AI tools for copy, ads, offers, and positioning</p>
+      </div>
+
+      <div style="background:#f9fafb;padding:30px;border-radius:0 0 16px 16px;">
+        <p style="font-size:16px;line-height:1.6;color:#1a1a1a;margin:0 0 20px;">
+          Your payment is confirmed. Connect the Guru Stack to Claude Desktop or ChatGPT:
+        </p>
+
+        <div style="background:white;border:1px solid #e5e5e5;border-radius:12px;padding:20px;margin-bottom:16px;">
+          <a href="${setupUrl}" style="display:inline-block;background:#5e17eb;color:white;padding:12px 28px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;">
+            Set Up Now
+          </a>
+          <p style="margin:12px 0 0;font-size:13px;color:#666;">Opens the setup page with your token pre-filled</p>
+        </div>
+
+        <div style="background:white;border:1px solid #e5e5e5;border-radius:12px;padding:20px;margin-bottom:16px;">
+          <h3 style="margin:0 0 8px;font-size:14px;color:#333;">Your MCP Token (backup)</h3>
+          <code style="display:block;background:#f0f0f0;padding:10px;border-radius:6px;font-size:13px;word-break:break-all;">${token}</code>
+          <p style="margin:8px 0 0;font-size:12px;color:#999;">Keep this safe. You need it to connect to Claude Desktop or ChatGPT.</p>
+        </div>
+
+        <div style="background:white;border:1px solid #e5e5e5;border-radius:12px;padding:20px;">
+          <h3 style="margin:0 0 8px;font-size:14px;color:#333;">Quick Start</h3>
+          <ol style="margin:0;padding-left:20px;font-size:14px;color:#555;line-height:1.8;">
+            <li>Click "Set Up Now" above</li>
+            <li>Copy the config snippet</li>
+            <li>Paste into Claude Desktop (Settings → Developer → Edit Config)</li>
+            <li>Restart Claude and say: "Load the landing page writer"</li>
+          </ol>
+        </div>
+
+        <p style="font-size:13px;color:#888;margin:16px 0 0;line-height:1.5;">
+          Questions? Reply to this email. I read every one.<br>
+          Huzz
+        </p>
+      </div>
+    </div>`
+
+  await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${resendApiKey}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from: 'Huzz <huzz@nichuzz.com>',
+      to: email,
+      subject: 'Welcome to the Guru Stack — your expert AI tools are ready',
+      html,
+    }),
+  })
+}
+
 async function notifyHuzzNewSale(email: string, planType: string, resendApiKey: string) {
   await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -128,6 +190,38 @@ serve(async (req) => {
             return SCALE_PRODUCT_IDS.includes(productId)
           })
           if (hasScaleProduct) planType = 'creator'
+
+          // --- Guru Stack subscription ---
+          const hasGuruProduct = sub.items.data.some((item: any) => {
+            const product = item.price.product
+            const productId = typeof product === 'string' ? product : product.id
+            return GURU_STACK_PRODUCT_IDS.includes(productId)
+          })
+
+          if (hasGuruProduct) {
+            const guruToken = `fbm_${crypto.randomUUID().replace(/-/g, '')}`
+            const { error: guruError } = await supabase.from('guru_stack_subscriptions').upsert({
+              email: session.customer_details?.email?.toLowerCase(),
+              stripe_customer_id: session.customer as string,
+              stripe_subscription_id: (session.subscription as string) || null,
+              status: 'active',
+              mcp_token: guruToken,
+              current_period_end: null, // Updated by subscription.updated webhook
+            }, { onConflict: 'email' })
+
+            if (guruError) {
+              console.error('guru_stack_subscriptions upsert failed:', guruError.message)
+            }
+
+            // Welcome email + notify (fire-and-forget)
+            const resendKey3 = Deno.env.get('RESEND_API_KEY')
+            if (resendKey3 && session.customer_details?.email) {
+              sendGuruStackWelcomeEmail(session.customer_details.email, guruToken, resendKey3)
+                .catch(e => console.error('Guru Stack welcome email failed:', e))
+              notifyHuzzNewSale(session.customer_details.email, 'guru_stack', resendKey3)
+                .catch(e => console.error('Sale notify failed:', e))
+            }
+          }
         } catch (e) {
           console.error('Failed to check subscription items:', e)
         }
@@ -194,6 +288,13 @@ serve(async (req) => {
         current_period_end: new Date(subscription.current_period_end * 1000).toISOString(),
         updated_at: new Date().toISOString()
       }).eq('stripe_subscription_id', subId)
+
+      // Also update guru_stack_subscriptions if this sub matches
+      await supabase.from('guru_stack_subscriptions').update({
+        status: subscription.status === 'active' ? 'active' : subscription.status,
+        current_period_end: new Date(subscription.current_period_end * 1000).toISOString(),
+        updated_at: new Date().toISOString(),
+      }).eq('stripe_subscription_id', subId)
       break
     }
 
@@ -203,6 +304,12 @@ serve(async (req) => {
       await supabase.from('user_subscriptions').update({
         status: 'expired',
         updated_at: new Date().toISOString()
+      }).eq('stripe_subscription_id', subscription.id)
+
+      // Also expire guru_stack_subscriptions
+      await supabase.from('guru_stack_subscriptions').update({
+        status: 'expired',
+        updated_at: new Date().toISOString(),
       }).eq('stripe_subscription_id', subscription.id)
       break
     }
