@@ -1,0 +1,34 @@
+{
+  "name": "scale-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-03-10",
+  "compatibility_flags": ["nodejs_compat"],
+
+  "durable_objects": {
+    "bindings": [
+      { "name": "MCP_OBJECT", "class_name": "ScaleMCP" }
+    ]
+  },
+
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["ScaleMCP"] }
+  ],
+
+  // Create with: npx wrangler kv namespace create OAUTH_KV
+  "kv_namespaces": [
+    { "binding": "OAUTH_KV", "id": "REPLACE_WITH_KV_ID" }
+  ],
+
+  // Set with:
+  //   npx wrangler secret put SUPABASE_URL
+  //   npx wrangler secret put SUPABASE_ANON_KEY
+  //   npx wrangler secret put COOKIE_ENCRYPTION_KEY
+
+  "observability": {
+    "enabled": true
+  },
+
+  "dev": {
+    "port": 8790
+  }
+}
