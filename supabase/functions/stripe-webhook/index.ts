@@ -5,7 +5,7 @@ import Stripe from 'https://esm.sh/stripe@14.14.0?target=deno'
 // Scale product IDs — payments for either grant plan_type 'creator'
 const SCALE_PRODUCT_IDS = ['prod_UsdZD0VH5q0wwe', 'prod_UsyctdcmpVwlCs']
 // Guru Stack product IDs — $50/mo MCP server subscription
-const GURU_STACK_PRODUCT_IDS = ['prod_REPLACE_WITH_STRIPE_PRODUCT_ID']
+const GURU_STACK_PRODUCT_IDS = ['prod_VnPwJTwwN7zKM1']
 
 const DMG_ARM64 = 'https://github.com/Nic-Huzz/findmyflow/releases/download/v1.0.0/Vibe-Rise-mac-arm64.dmg'
 const DMG_X64 = 'https://github.com/Nic-Huzz/findmyflow/releases/download/v1.0.0/Vibe-Rise-mac-x64.dmg'
