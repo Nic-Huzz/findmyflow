@@ -1953,6 +1953,19 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         })
         setCategoryResults(results)
         saveSession({ categoryResults: results })
+
+        // Persist category data to quest row
+        if (pathDefIndex >= 0 && pathDefQuests[pathDefIndex]?.id) {
+          supabase.from('quests').update({
+            flow_statement: results.categoryStatement || null,
+            category_name: results.categoryName || null,
+            super_profile: results.superProfile || null,
+          }).eq('id', pathDefQuests[pathDefIndex].id)
+            .then(({ error }) => {
+              if (error) console.error('Category persist error:', error)
+            })
+        }
+
         setScreen('category_reveal')
       }
     } catch (err) {
