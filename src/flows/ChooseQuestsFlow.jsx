@@ -225,7 +225,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     } finally {
       setClusterLoading(false)
     }
-  }, [activeProjects, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo])
+  }, [activeProjects, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo, dreamLocation])
 
   // ── Confirm clustered paths → filter to selected non-empty, then save ──
   const confirmPaths = useCallback(() => {
