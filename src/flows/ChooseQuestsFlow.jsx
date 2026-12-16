@@ -263,12 +263,25 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
       const allExps = [...pathActivities, ...passions].filter(e => selectedIds.has(e.id))
       const chosenArr = paths.filter((_, i) => selectedPaths.has(i))
 
-      // Read detected protective voice from onboarding session (if available)
+      // Read detected protective voice from DB (promoted at signup)
       let detectedVoice = null
       try {
-        const session = JSON.parse(localStorage.getItem('voice_stems_session') || '{}')
-        detectedVoice = session?.stage2Results?.protectiveVoice?.id || null
+        const { data: profile } = await supabase
+          .from('lead_flow_profiles')
+          .select('detected_protective_voice')
+          .eq('user_id', user.id)
+          .order('created_at', { ascending: false })
+          .limit(1)
+          .maybeSingle()
+        detectedVoice = profile?.detected_protective_voice || null
       } catch { /* ignore */ }
+      // Fallback to localStorage for users who onboarded before this change
+      if (!detectedVoice) {
+        try {
+          const session = JSON.parse(localStorage.getItem('voice_stems_session') || '{}')
+          detectedVoice = session?.stage2Results?.protectiveVoice?.id || null
+        } catch { /* ignore */ }
+      }
 
       for (let idx = 0; idx < chosenArr.length; idx++) {
         const path = chosenArr[idx]
