@@ -14,6 +14,9 @@ import { getSubNodes, CAREER_VECTORS } from '../data/experienceDomeSubNodes'
 import { supabase } from '../lib/supabaseClient'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
 import DreamLocationPicker from '../components/DreamLocationPicker'
+import EarningPreviewCard from '../components/EarningPreviewCard'
+import { getEarningPreview } from '../lib/earningBandEngine'
+import { LIVING_COSTS } from '../data/livingCosts'
 import './ChooseQuestsFlow.css'
 
 const STEPS = {
@@ -100,6 +103,25 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
   // Get selected path objects
   const chosenPaths = paths.filter((_, i) => selectedPaths.has(i))
 
+  // ── Enrich paths with earning preview ──
+  const enrichPathsWithPreview = (rawPaths) => {
+    const allExps = [...pathActivities, ...passions]
+    return rawPaths.map(path => {
+      // Collect dome IDs from draws_from text matching against selected experiences
+      const drawsText = ((path.draws_from || '') + ' ' + (path.projects || []).map(p => p.draws_from || '').join(' ')).toLowerCase()
+      const pathNameLower = (path.name || '').toLowerCase()
+      const domeIds = allExps
+        .filter(e => selectedIds.has(e.id))
+        .filter(e => drawsText.includes(e.label.toLowerCase()) || pathNameLower.includes(e.label.toLowerCase()))
+        .map(e => e.id)
+      return {
+        ...path,
+        domeNodeIds: domeIds,
+        earningPreview: domeIds.length ? getEarningPreview(domeIds, dreamLocation) : null,
+      }
+    })
+  }
+
   const goTo = useCallback((s) => {
     setStep(s)
     window.scrollTo(0, 0)
@@ -167,7 +189,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     if (activeProjects.length === 1) {
       // Single project becomes its own path — skip clustering
       const directPaths = [{ name: activeProjects[0].name, description: activeProjects[0].description, draws_from: activeProjects[0].draws_from, projects: [activeProjects[0]] }]
-      setPaths(directPaths)
+      setPaths(enrichPathsWithPreview(directPaths))
       setSelectedPaths(new Set([0]))
       goTo(STEPS.PATHS_REVIEW)
       return
@@ -189,7 +211,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
       if (error) throw error
       if (data?.error) throw new Error(data.error)
       if (data?.paths?.length) {
-        setPaths(data.paths)
+        setPaths(enrichPathsWithPreview(data.paths))
         const allSelected = new Set()
         data.paths.forEach((_, i) => allSelected.add(i))
         setSelectedPaths(allSelected)
@@ -290,6 +312,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
           career_vector: questVector,
           format_picks: questFormats.length ? questFormats : null,
           protective_voice: detectedVoice,
+          dome_node_ids: path.domeNodeIds?.length ? path.domeNodeIds : null,
+          dream_location: dreamLocation,
         }).select('id').single()
 
         const questId = newQuest?.id
@@ -770,10 +794,20 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
                       </div>
                     </div>
                   )}
+                  {path.earningPreview && (
+                    <EarningPreviewCard
+                      preview={path.earningPreview}
+                      locationLabel={dreamLocation ? LIVING_COSTS[dreamLocation]?.label : null}
+                    />
+                  )}
                 </div>
               </div>
             </div>
           ))}
+
+          {paths.some(p => p.earningPreview) && (
+            <p className="cqf-refine-note">These are broad ranges. We'll refine them after you define your unique angle.</p>
+          )}
 
           <div className="cqf-fixed">
             <button className="cqf-cta cqf-cta-gold" disabled={activePaths.length === 0} onClick={confirmPaths}>

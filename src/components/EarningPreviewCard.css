@@ -1,0 +1,84 @@
+/* EarningPreviewCard — compact earning range on path cards */
+.epc {
+  padding: 10px 0 4px;
+  border-top: 1px solid var(--border-light);
+  margin-top: 8px;
+}
+
+.epc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 0;
+  font-size: 0.8rem;
+}
+
+.epc-label {
+  color: var(--text-muted);
+}
+
+.epc-value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.epc-row-muted {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  justify-content: flex-start;
+}
+
+.epc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.epc-tag {
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.epc-gate-none {
+  background: rgba(34, 197, 94, 0.1);
+  color: var(--color-success);
+}
+
+.epc-gate-soft {
+  background: rgba(251, 191, 36, 0.1);
+  color: var(--color-warning);
+}
+
+.epc-gate-hard {
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--color-danger);
+}
+
+.epc-covers {
+  font-size: 0.75rem;
+  margin-top: 6px;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.epc-covers-yes {
+  background: rgba(34, 197, 94, 0.06);
+  color: var(--color-success);
+}
+
+.epc-covers-no {
+  background: rgba(251, 191, 36, 0.06);
+  color: var(--color-warning);
+}
+
+.epc-caveat {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  font-style: italic;
+  margin-top: 4px;
+}
