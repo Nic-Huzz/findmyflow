@@ -59,35 +59,75 @@ function getSessionId() {
     if (stored?._sessionId) { _sessionId = stored._sessionId; return _sessionId }
   } catch { /* ignore */ }
   _sessionId = crypto.randomUUID()
+  // Persist immediately so it survives page reloads
+  try {
+    const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
+    existing._sessionId = _sessionId
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(existing))
+  } catch { /* ignore */ }
   return _sessionId
 }
 
 async function saveToSupabase(data) {
   try {
     const sessionId = getSessionId()
-    const placeholderEmail = `anon-${sessionId}@voice-stems.local`
     const url = import.meta.env.VITE_SUPABASE_URL
     const key = import.meta.env.VITE_SUPABASE_ANON_KEY
-    // Public lead capture — always use anon key, never a user session
-    // Upsert on email (unique constraint), not id
+    const headers = {
+      'apikey': key,
+      'Authorization': `Bearer ${key}`,
+      'Content-Type': 'application/json',
+      'Prefer': 'resolution=merge-duplicates',
+    }
+    // Upsert on id (the stable session UUID) so all saves land on one row.
+    // Email can change from anon placeholder to real email during the flow —
+    // upserting on email caused data to split across rows.
+    const placeholderEmail = `anon-${sessionId}@voice-stems.local`
     const email = data.email || placeholderEmail
-    await fetch(`${url}/rest/v1/public_leads?on_conflict=email`, {
-      method: 'POST',
-      headers: {
-        'apikey': key,
-        'Authorization': `Bearer ${key}`,
-        'Content-Type': 'application/json',
-        'Prefer': 'resolution=merge-duplicates',
-      },
-      body: JSON.stringify({
-        id: sessionId,
-        email,
-        source_flow: 'voice_stems',
-        flow_results: { ...data, _sessionId: sessionId },
-      }),
+    const flowResults = { ...data, _sessionId: sessionId }
+    const payload = {
+      id: sessionId,
+      email,
+      source_flow: 'voice_stems',
+      flow_results: flowResults,
+    }
+    const res = await fetch(`${url}/rest/v1/public_leads?on_conflict=id`, {
+      method: 'POST', headers, body: JSON.stringify(payload),
     })
-  } catch {
-    // Supabase save failure is non-fatal
+    // If email unique constraint fails (real email already exists on another row),
+    // merge flow_results INTO the existing email row instead of creating an orphan.
+    // This handles returning workshop users who later do onboarding.
+    if (!res.ok && res.status === 409 && email !== placeholderEmail) {
+      try {
+        // Fetch existing row, merge flow_results, then PATCH
+        const getRes = await fetch(
+          `${url}/rest/v1/public_leads?email=eq.${encodeURIComponent(email)}&select=flow_results`,
+          { headers: { 'apikey': key, 'Authorization': `Bearer ${key}` } },
+        )
+        if (getRes.ok) {
+          const rows = await getRes.json()
+          const existing = rows[0]?.flow_results || {}
+          const merged = { ...existing, ...flowResults }
+          await fetch(`${url}/rest/v1/public_leads?email=eq.${encodeURIComponent(email)}`, {
+            method: 'PATCH', headers,
+            body: JSON.stringify({ flow_results: merged }),
+          })
+        }
+      } catch (mergeErr) {
+        console.warn('Voice stem merge failed:', mergeErr?.message || mergeErr)
+      }
+    } else if (!res.ok && res.status === 409) {
+      // Anon email conflict (shouldn't happen) — retry with fresh anon
+      await fetch(`${url}/rest/v1/public_leads?on_conflict=id`, {
+        method: 'POST', headers,
+        body: JSON.stringify({ ...payload, email: placeholderEmail }),
+      })
+    }
+    if (!res.ok && res.status !== 409) {
+      console.warn('Voice stem save failed:', res.status)
+    }
+  } catch (err) {
+    console.warn('Voice stem save error:', err?.message || err)
   }
 }
 
@@ -988,17 +1028,10 @@ function FinalResults({ stage1, stage2, stage3, stage4, selectedExpression, conf
     if (!email.trim() || emailSubmitting) return
     setEmailSubmitting(true)
     try {
-      // Update existing session row with real email + final results
-      const { supabase } = await import('../lib/supabaseClient')
-      const sessionId = getSessionId()
-      await supabase.from('public_leads').upsert({
-        id: sessionId,
-        email: email.trim(),
-        source_flow: 'voice_stems',
-        flow_results: { stage1, stage2, stage3, stage4, _sessionId: sessionId },
-      }, { onConflict: 'id' })
+      // Save email to localStorage session so all future saves include it
+      saveSession({ email: email.trim() })
     } catch {
-      // Supabase insert failure is non-fatal
+      // Non-fatal
     }
     sessionStorage.setItem('publicFlowEmail', email.trim())
     setEmailSent(true)
@@ -1406,6 +1439,17 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
 
     // ?resume=UUID is handled by the remote resume effect — skip entirely
     if (resumeStage && /^[0-9a-f]{8}-/.test(resumeStage)) return
+
+    // Onboarding mode: if localStorage has a workshop session (no blend/stage5),
+    // start fresh so workshop data doesn't contaminate the onboarding flow.
+    // Keep the session if it already has onboarding-stage data (choose_quests, etc).
+    if (isOnboarding) {
+      const existing = loadSession()
+      if (existing && !existing.stage5Results && !existing.pathDefQuests) {
+        clearSession()
+        _sessionId = null
+      }
+    }
 
     const saved = loadSession()
 
@@ -2043,6 +2087,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
 
   const handleSignupComplete = useCallback(async (authedUser) => {
     if (!authedUser?.id) return
+
+    // Persist email so subsequent saves (category stems etc.) merge into the correct public_leads row
+    if (authedUser.email) {
+      saveSession({ email: authedUser.email })
+    }
 
     // Build dome ratings from stage 5+6 results
     const s5 = stage5ResultsRef.current
