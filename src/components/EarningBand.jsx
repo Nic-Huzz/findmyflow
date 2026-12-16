@@ -1,0 +1,65 @@
+import { useMemo, useState } from 'react'
+import { computePersonalisedEstimate } from '../lib/earningBandEngine'
+import { LIVING_COSTS } from '../data/livingCosts'
+import './EarningBand.css'
+
+export default function EarningBand({ quest }) {
+  const [expanded, setExpanded] = useState(false)
+
+  const hasEconomics = quest.business_model && quest.delivery_frequency
+
+  const estimate = useMemo(() => {
+    if (!hasEconomics) return null
+    return computePersonalisedEstimate({
+      pathType: quest.path_type,
+      businessModel: quest.business_model,
+      frequency: quest.delivery_frequency,
+      locationKey: quest.dream_location,
+      pricingLabel: null,
+      selectedNaics: quest.selected_naics,
+    })
+  }, [quest.business_model, quest.delivery_frequency, quest.dream_location, quest.path_type, quest.selected_naics, hasEconomics])
+
+  if (!hasEconomics) {
+    return (
+      <div className="eb eb-empty">
+        <span className="eb-empty-text">Set up economics to see your earning estimate</span>
+      </div>
+    )
+  }
+
+  if (!estimate) return null
+
+  const location = quest.dream_location ? LIVING_COSTS[quest.dream_location] : null
+
+  return (
+    <div className="eb" onClick={() => setExpanded(!expanded)}>
+      <div className="eb-header">
+        <span className="eb-headline">
+          ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
+        </span>
+        <span className="eb-toggle">{expanded ? '\u25BE' : '\u25B8'}</span>
+      </div>
+
+      {expanded && (
+        <div className="eb-detail">
+          <div className="eb-formula">{estimate.formula}</div>
+
+          {estimate.coversLocation && location && (
+            <div className={`eb-covers ${estimate.coversLocation.covered ? 'eb-yes' : 'eb-no'}`}>
+              {location.label}: ${estimate.coversLocation.threshold.toLocaleString()}/yr
+              {estimate.coversLocation.covered ? ' covered' : ' below threshold'}
+            </div>
+          )}
+
+          {estimate.ladderPosition && (
+            <div className="eb-ladder">
+              {estimate.ladderPosition.label}
+              {estimate.nextRung && <span className="eb-next"> heading to {estimate.nextRung.label}</span>}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  )
+}

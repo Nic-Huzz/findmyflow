@@ -1,0 +1,14 @@
+/* EarningBand — collapsible earning estimate on quest cards */
+.eb { padding: 8px 0; border-top: 1px solid var(--border-light); margin-top: 8px; cursor: pointer; }
+.eb-header { display: flex; justify-content: space-between; align-items: center; }
+.eb-headline { font-size: 0.85rem; font-weight: 700; color: var(--accent-gold); }
+.eb-toggle { color: var(--text-faint); font-size: 0.7rem; }
+.eb-detail { margin-top: 8px; }
+.eb-formula { font-size: 0.75rem; color: var(--text-muted); }
+.eb-covers { font-size: 0.75rem; margin-top: 6px; padding: 4px 8px; border-radius: 6px; }
+.eb-yes { background: rgba(34, 197, 94, 0.06); color: var(--color-success); }
+.eb-no { background: rgba(239, 68, 68, 0.06); color: var(--color-danger); }
+.eb-ladder { font-size: 0.75rem; color: var(--text-secondary); margin-top: 6px; }
+.eb-next { color: var(--text-muted); }
+.eb-empty { padding: 8px 0; }
+.eb-empty-text { font-size: 0.75rem; color: var(--text-faint); font-style: italic; }

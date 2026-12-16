@@ -28,6 +28,7 @@ import {
   FaceSmileIcon,
   ExclamationTriangleIcon,
 } from '@heroicons/react/24/solid'
+import EarningBand from './EarningBand'
 import './QuestBoardCard.css'
 
 const STATE_LABELS = {
@@ -648,6 +649,9 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
               </button>
             </div>
           )}
+
+          {/* Earning Band — personalised estimate */}
+          <EarningBand quest={quest} />
 
         </div>
       )}
