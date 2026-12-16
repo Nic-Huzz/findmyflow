@@ -186,7 +186,7 @@ export default function EconomicsScreen({
             <div className="vs-econ-result-main">
               ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
             </div>
-            {localLow && localHigh && (
+            {localLow && localHigh && localLow.amount > 0 && (
               <div className="vs-econ-result-local">
                 {formatLocalAmount(localLow.amount, localLow.currency)} - {formatLocalAmount(localHigh.amount, localHigh.currency)}/yr
               </div>

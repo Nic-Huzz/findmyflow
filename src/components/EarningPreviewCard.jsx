@@ -50,7 +50,7 @@ export default function EarningPreviewCard({ preview, locationLabel, locationKey
             <span className="epc-label">Self-starter:</span>
             <span className="epc-value">{formatK(soiRange.low)} - {formatK(soiRange.high)} net/yr</span>
           </div>
-          {soiLocalLow && soiLocalHigh && (
+          {soiLocalLow && soiLocalHigh && soiLocalLow.amount > 0 && (
             <div className="epc-local-row">
               {formatLocalK(soiLocalLow.amount, soiLocalLow.currency)} - {formatLocalK(soiLocalHigh.amount, soiLocalHigh.currency)}/yr
             </div>
@@ -63,7 +63,7 @@ export default function EarningPreviewCard({ preview, locationLabel, locationKey
             <span className="epc-label">Or get hired:</span>
             <span className="epc-value">{formatK(employedRange.low)} - {formatK(employedRange.high)}/yr</span>
           </div>
-          {empLocalLow && empLocalHigh && (
+          {empLocalLow && empLocalHigh && empLocalLow.amount > 0 && (
             <div className="epc-local-row">
               {formatLocalK(empLocalLow.amount, empLocalLow.currency)} - {formatLocalK(empLocalHigh.amount, empLocalHigh.currency)}/yr
             </div>

@@ -41,7 +41,7 @@ export default function EarningBand({ quest }) {
           <span className="eb-headline">
             ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
           </span>
-          {localLow && localHigh && (
+          {localLow && localHigh && localLow.amount > 0 && (
             <span className="eb-local">
               {formatLocalAmount(localLow.amount, localLow.currency)} - {formatLocalAmount(localHigh.amount, localHigh.currency)}/yr
             </span>
