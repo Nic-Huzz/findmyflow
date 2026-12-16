@@ -131,6 +131,59 @@ These are the EXISTING steps from WahooCreator. Keep them as-is.
 - This maps to `predicted_difficulty` in the database
 - See `src/components/WahooCreator.jsx` step "body" for exact implementation
 
+## Worked Example: Huzz creating a Monopoly Move
+
+```
+Step 1: "What are you going to do?"
+→ "Speech at my Vibe Rise event"
+
+Step 2: Uniqueness — "How is this YOURS?" → rates 2/5
+   Nudge: "What would make this different from anyone else?"
+→ Updates to: "Stop the music mid-party, get 100 people 
+   to close their eyes, tell them why I quit VC while 
+   they breathe together"
+→ Re-rates: 4/5
+
+Step 3: Shareability — "Would someone film this?" → 5/5
+   "Stopping the music mid-party = phones come out"
+
+Step 4: Simplicity — "Say it in one breath" → 4/5
+   "He stopped the music and made 100 people breathe"
+
+→ AI generates gem name: "Stop the music and make 
+   100 strangers breathe together"
+→ Huzz edits to: "Stop the music and make 100 strangers 
+   breathe with their eyes closed"
+
+Step 5: KPI → picks "Attendance" from dropdown, types "80"
+   (his events usually get 50-60, 80 would be a push)
+
+Step 6: Distribution → picks "Instagram", reach: "500"
+   (his following is ~1,200, expects 40% to see the story)
+
+Step 7: Revenue → picks "Tickets", $30 x 80 = "$2,400"
+
+Step 8: Dimensions → taps: People (level 5: 100 people), 
+   Vulnerability (level 5: nothing to hide behind), 
+   Stakes (level 3: real consequences)
+
+Step 9: Body prediction → 3/5 (butterflies)
+
+→ Gem appears on game board:
+   Name: "Stop the music and make 100 strangers breathe 
+         with their eyes closed"
+   Size: medium-large ($2,400 revenue target)
+   Position: medium distance (pushing People + Stakes)
+   Brightness: high (U:4, S:5, S:4)
+   Legend on tap: KPI 80 attendance | IG 500 reach | $2,400 target
+```
+
+**Total creation time: ~2 minutes.** Steps 2-4 added 30 seconds and transformed "speech at my event" into something people would film and talk about. Steps 5-7 added 20 seconds and attached real business metrics. Steps 8-9 are the existing WahooCreator flow.
+
+**Compare to if they skipped U x S x S:**
+Gem name would be: "Speech at my Vibe Rise event"
+Nobody films that. Nobody talks about it. The gem is generic. The U x S x S sharpening is what makes the difference.
+
 ## What Happens After Creation
 
 The Monopoly Move gem appears on the game board landscape, positioned by:
