@@ -286,7 +286,7 @@ export async function generate(questId, userId, opts) {
   try {
     const [questRes, expRes] = await Promise.all([
       supabase.from('quests')
-        .select('label, current_dimensions, dream_dimensions, is_current_job, is_bridge_job, status')
+        .select('label, current_dimensions, dream_dimensions, is_current_job, is_bridge_job, status, category_name, super_profile, flow_statement')
         .eq('id', questId).single(),
       supabase.from('quest_experiences')
         .select('label').eq('quest_id', questId).eq('status', 'active'),
@@ -330,6 +330,9 @@ export async function generate(questId, userId, opts) {
         completed_count: count || 0, quest_label: quest.label,
         money_filter: moneyFilter, money_model_position: moneyModelPosition,
         dimension_coaching: dimensionCoaching,
+        category_name: quest.category_name || null,
+        category_statement: quest.flow_statement || null,
+        super_profile: quest.super_profile || null,
       },
     })
 
