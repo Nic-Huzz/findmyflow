@@ -2387,6 +2387,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               saveSession({ essenceName: name })
             }}
             onContinue={() => {
+              saveEssenceProfile(essenceName)
               beginStage({ stageIndex: 1, layerIndex: 0 })
             }}
           />
