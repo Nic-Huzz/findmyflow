@@ -3,11 +3,26 @@
 **Date:** 2026-12-15
 **Purpose:** Design and build the 9-step Monopoly Move creation flow for the game board. This replaces the current WahooCreator as the primary way users create courage challenges.
 
+## What's already built (open these in a browser)
+
+| File | What it is | Open with |
+|------|-----------|-----------|
+| `public/career-game-board-landscape.html` | **THE game board prototype.** Mountain landscape, gems sized by revenue, positioned by accessibility, real economic breakdowns on hover. This is the visual target for the phone UI. | `open public/career-game-board-landscape.html` (needs `python3 -m http.server 8080` from `public/` for data loading) |
+| `public/career-systems-map.html` | 831-occupation career map with 3 zoom levels, filters, search. Standalone 1.3MB. | `open public/career-systems-map.html` (works from file://) |
+| `scripts/generate-game-board-gems.py` | Generates experience-gems from dimension gaps + coaching directions + BLS pay data + completed challenges | `python3 scripts/generate-game-board-gems.py` |
+| `scripts/build-career-map-data.py` | Processes raw BLS/Census data into unified JSON | `python3 scripts/build-career-map-data.py` |
+| `public/data/career-map-data.json` | 831 occupations, 7,963 cross-tab rows, 20 industries (1.3MB) | JSON, consumed by HTML files |
+| `public/data/huzz-gems.json` | 49 generated + 20 completed gems for user Huzz | JSON, consumed by game board |
+| `public/data/career-map-manual.json` | 12 RBT branch mappings, 22 families, 20 industries in plain English | JSON |
+
+**5 rejected prototypes** are on branch `worktree-career-systems-map` only (radar, XY scatter, Fun x Brave, Self-Actualisation, branching paths). Don't look at them. See dead ends section in `docs/session-handoff-2026-12-13-career-systems-map.md` for why each was rejected.
+
 ## Context
 
-Read these first:
+Read these for the broader game board context:
+- `docs/session-handoff-2026-12-13-career-systems-map-resume-prompt.md` — the game board design and phone UI decisions
+- `docs/session-handoff-2026-12-13-career-systems-map.md` — full session handoff with all decisions and dead ends
 - Obsidian `Frameworks/Monopoly Move Framework.md` — the full framework
-- `docs/session-handoff-2026-12-13-career-systems-map-resume-prompt.md` — the broader game board context
 - `src/components/WahooCreator.jsx` — the CURRENT creation flow being replaced/extended
 
 ## What is a Monopoly Move?
