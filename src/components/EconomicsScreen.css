@@ -1,0 +1,232 @@
+/* EconomicsScreen — Q1-Q4 personalised earning estimate */
+.vs-econ {
+  min-height: 100dvh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 24px 100px;
+}
+
+.vs-econ-container {
+  max-width: 480px;
+  width: 100%;
+}
+
+.vs-econ-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.vs-econ-title {
+  color: var(--text-primary);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.vs-econ-desc {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0 0 20px;
+}
+
+/* Options */
+.vs-econ-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vs-econ-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 2px solid var(--border-default);
+  background: var(--bg-surface);
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color 0.2s;
+  text-align: left;
+}
+
+.vs-econ-option:active {
+  border-color: var(--accent-primary);
+}
+
+.vs-econ-option strong {
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.vs-econ-option span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.vs-econ-option-muted {
+  border-color: var(--border-light);
+}
+
+.vs-econ-option-muted strong {
+  color: var(--text-muted);
+}
+
+.vs-econ-option-compact {
+  flex-direction: row;
+  justify-content: center;
+  padding: 12px;
+}
+
+.vs-econ-option-compact strong {
+  font-size: 1rem;
+}
+
+/* Ladder */
+.vs-econ-ladder {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0;
+}
+
+.vs-econ-rung {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid var(--border-default);
+  border-bottom: none;
+  background: var(--bg-surface);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition: border-color 0.2s;
+}
+
+.vs-econ-rung:first-child {
+  border-bottom: 2px solid var(--border-default);
+  border-radius: 0 0 12px 12px;
+}
+
+.vs-econ-rung:last-child {
+  border-radius: 12px 12px 0 0;
+}
+
+.vs-econ-rung:active,
+.vs-econ-rung-selected {
+  border-color: var(--accent-primary);
+  background: rgba(94, 23, 235, 0.04);
+}
+
+.vs-econ-rung-num {
+  color: var(--text-faint);
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 16px;
+  padding-top: 2px;
+}
+
+.vs-econ-rung-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.vs-econ-rung-info strong {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.vs-econ-rung-deal {
+  color: var(--accent-gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.vs-econ-rung-desc {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  margin-top: 2px;
+}
+
+/* Result */
+.vs-econ-result {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.vs-econ-result-main {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+  text-align: center;
+}
+
+.vs-econ-result-formula {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 4px;
+}
+
+.vs-econ-covers {
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 12px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.vs-econ-covers-yes {
+  background: rgba(34, 197, 94, 0.06);
+  color: var(--color-success);
+}
+
+.vs-econ-covers-no {
+  background: rgba(239, 68, 68, 0.06);
+  color: var(--color-danger);
+}
+
+.vs-econ-ladder-pos {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: 10px;
+}
+
+.vs-econ-next-rung {
+  color: var(--text-muted);
+}
+
+/* Fixed bottom CTA */
+.vs-econ-bottom-action {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 480px;
+  width: 100%;
+  padding: 16px 24px calc(16px + env(safe-area-inset-bottom));
+  background: var(--bg-page);
+}
+
+.vs-econ-btn-primary {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: var(--gradient-primary);
+  color: var(--text-on-gradient);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
