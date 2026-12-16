@@ -1,0 +1,1349 @@
+{
+  "_meta": {
+    "source": "Aggregated from career-map-data.json (BLS OEWS May 2025 cross-tab + O*NET education data)",
+    "grade": "A \u2014 BLS employment-weighted averages",
+    "description": "Qualification and accessibility profile per NAICS industry sector. Connects to soiSolePropData.json via NAICS code.",
+    "created": "2026-12-14"
+  },
+  "sectors": {
+    "11": {
+      "naics": "11",
+      "total_employment": 408730,
+      "unique_occupations": 138,
+      "avg_pct_no_bachelors": 86.7,
+      "avg_self_employed_pct": 8.4,
+      "avg_ai_exposure": 0.036,
+      "avg_open_door_score": 0.31,
+      "avg_median_wage": 41533,
+      "gate_distribution": {
+        "hard": 0.3,
+        "soft": 5.3,
+        "none": 94.4
+      },
+      "education_distribution": {
+        "No formal educational credential": 67.4,
+        "High school diploma or equivalent": 23.3,
+        "Postsecondary nondegree award": 3.9,
+        "Bachelor's degree": 3.8,
+        "Some college, no degree": 1.1,
+        "Associate's degree": 0.4,
+        "Doctoral or professional degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 91.5,
+        "Less than 5 years": 5.9,
+        "5 years or more": 2.6
+      },
+      "top_occupations": [
+        {
+          "soc": "45-2092",
+          "title": "Farmworkers and laborers, crop, nursery, and greenhouse",
+          "employment": 196100,
+          "wage": 35260,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7064",
+          "title": "Packers and packagers, hand",
+          "employment": 17920,
+          "wage": 35170,
+          "gate": "none"
+        },
+        {
+          "soc": "45-4022",
+          "title": "Logging equipment operators",
+          "employment": 16680,
+          "wage": 50840,
+          "gate": "none"
+        },
+        {
+          "soc": "45-1011",
+          "title": "First-line supervisors of farming, fishing, and forestry workers",
+          "employment": 15210,
+          "wage": 56820,
+          "gate": "none"
+        },
+        {
+          "soc": "53-3032",
+          "title": "Heavy and tractor-trailer truck drivers",
+          "employment": 14930,
+          "wage": 48010,
+          "gate": "none"
+        }
+      ]
+    },
+    "21": {
+      "naics": "21",
+      "total_employment": 566380,
+      "unique_occupations": 225,
+      "avg_pct_no_bachelors": 77.5,
+      "avg_self_employed_pct": 3.8,
+      "avg_ai_exposure": 0.057,
+      "avg_open_door_score": 0.537,
+      "avg_median_wage": 78314,
+      "gate_distribution": {
+        "hard": 3.1,
+        "soft": 16.5,
+        "none": 80.4
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 46.0,
+        "No formal educational credential": 26.6,
+        "Bachelor's degree": 18.3,
+        "Postsecondary nondegree award": 6.4,
+        "Associate's degree": 1.5,
+        "Some college, no degree": 1.2,
+        "Doctoral or professional degree": 0.1,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 64.1,
+        "Less than 5 years": 24.2,
+        "5 years or more": 11.7
+      },
+      "top_occupations": [
+        {
+          "soc": "47-5013",
+          "title": "Service unit operators, oil and gas",
+          "employment": 39110,
+          "wage": 56610,
+          "gate": "none"
+        },
+        {
+          "soc": "47-5071",
+          "title": "Roustabouts, oil and gas",
+          "employment": 38870,
+          "wage": 47340,
+          "gate": "none"
+        },
+        {
+          "soc": "53-3032",
+          "title": "Heavy and tractor-trailer truck drivers",
+          "employment": 31590,
+          "wage": 57130,
+          "gate": "none"
+        },
+        {
+          "soc": "47-1011",
+          "title": "First-line supervisors of construction trades and extraction workers",
+          "employment": 30500,
+          "wage": 95830,
+          "gate": "none"
+        },
+        {
+          "soc": "47-2073",
+          "title": "Operating engineers and other construction equipment operators",
+          "employment": 25110,
+          "wage": 59960,
+          "gate": "none"
+        }
+      ]
+    },
+    "22": {
+      "naics": "22",
+      "total_employment": 595120,
+      "unique_occupations": 248,
+      "avg_pct_no_bachelors": 66.9,
+      "avg_self_employed_pct": 3.0,
+      "avg_ai_exposure": 0.117,
+      "avg_open_door_score": 0.456,
+      "avg_median_wage": 102769,
+      "gate_distribution": {
+        "hard": 5.7,
+        "soft": 26.4,
+        "none": 67.9
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 58.3,
+        "Bachelor's degree": 30.6,
+        "Postsecondary nondegree award": 4.1,
+        "Associate's degree": 3.1,
+        "No formal educational credential": 2.3,
+        "Some college, no degree": 1.3,
+        "Doctoral or professional degree": 0.3,
+        "Master's degree": 0.1
+      },
+      "experience_distribution": {
+        "None": 76.6,
+        "Less than 5 years": 14.6,
+        "5 years or more": 8.8
+      },
+      "top_occupations": [
+        {
+          "soc": "49-9051",
+          "title": "Electrical power-line installers and repairers",
+          "employment": 65310,
+          "wage": 103060,
+          "gate": "none"
+        },
+        {
+          "soc": "43-4051",
+          "title": "Customer service representatives",
+          "employment": 27180,
+          "wage": 58460,
+          "gate": "none"
+        },
+        {
+          "soc": "49-1011",
+          "title": "First-line supervisors of mechanics, installers, and repairers",
+          "employment": 24410,
+          "wage": 126380,
+          "gate": "none"
+        },
+        {
+          "soc": "49-9012",
+          "title": "Control and valve installers and repairers, except mechanical door",
+          "employment": 22280,
+          "wage": 91540,
+          "gate": "none"
+        },
+        {
+          "soc": "17-2071",
+          "title": "Electrical engineers",
+          "employment": 22270,
+          "wage": 124600,
+          "gate": "hard"
+        }
+      ]
+    },
+    "23": {
+      "naics": "23",
+      "total_employment": 8289870,
+      "unique_occupations": 359,
+      "avg_pct_no_bachelors": 81.6,
+      "avg_self_employed_pct": 11.2,
+      "avg_ai_exposure": 0.064,
+      "avg_open_door_score": 0.568,
+      "avg_median_wage": 65895,
+      "gate_distribution": {
+        "hard": 0.9,
+        "soft": 16.1,
+        "none": 83.0
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 52.8,
+        "No formal educational credential": 23.1,
+        "Bachelor's degree": 16.2,
+        "Postsecondary nondegree award": 5.9,
+        "Some college, no degree": 1.5,
+        "Associate's degree": 0.4,
+        "Doctoral or professional degree": 0.0,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 85.0,
+        "5 years or more": 11.7,
+        "Less than 5 years": 3.3
+      },
+      "top_occupations": [
+        {
+          "soc": "47-2061",
+          "title": "Construction laborers",
+          "employment": 929760,
+          "wage": 47430,
+          "gate": "none"
+        },
+        {
+          "soc": "47-1011",
+          "title": "First-line supervisors of construction trades and extraction workers",
+          "employment": 633650,
+          "wage": 79990,
+          "gate": "none"
+        },
+        {
+          "soc": "47-2111",
+          "title": "Electricians",
+          "employment": 599700,
+          "wage": 61790,
+          "gate": "none"
+        },
+        {
+          "soc": "47-2031",
+          "title": "Carpenters",
+          "employment": 570980,
+          "wage": 60950,
+          "gate": "none"
+        },
+        {
+          "soc": "47-2152",
+          "title": "Plumbers, pipefitters, and steamfitters",
+          "employment": 383600,
+          "wage": 63270,
+          "gate": "none"
+        }
+      ]
+    },
+    "31-33": {
+      "naics": "31-33",
+      "total_employment": 12650860,
+      "unique_occupations": 530,
+      "avg_pct_no_bachelors": 75.2,
+      "avg_self_employed_pct": 2.4,
+      "avg_ai_exposure": 0.071,
+      "avg_open_door_score": 0.414,
+      "avg_median_wage": 65509,
+      "gate_distribution": {
+        "hard": 2.5,
+        "soft": 17.2,
+        "none": 80.3
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 60.6,
+        "Bachelor's degree": 20.5,
+        "No formal educational credential": 13.0,
+        "Postsecondary nondegree award": 2.5,
+        "Associate's degree": 2.0,
+        "Some college, no degree": 1.1,
+        "Doctoral or professional degree": 0.2,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 86.4,
+        "Less than 5 years": 7.6,
+        "5 years or more": 6.0
+      },
+      "top_occupations": [
+        {
+          "soc": "51-2090",
+          "title": "Miscellaneous assemblers and fabricators",
+          "employment": 1074240,
+          "wage": 46140,
+          "gate": "none"
+        },
+        {
+          "soc": "51-1011",
+          "title": "First-line supervisors of production and operating workers",
+          "employment": 491210,
+          "wage": 75180,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7062",
+          "title": "Laborers and freight, stock, and material movers, hand",
+          "employment": 400040,
+          "wage": 43180,
+          "gate": "none"
+        },
+        {
+          "soc": "51-9061",
+          "title": "Inspectors, testers, sorters, samplers, and weighers",
+          "employment": 382920,
+          "wage": 49270,
+          "gate": "none"
+        },
+        {
+          "soc": "51-9111",
+          "title": "Packaging and filling machine operators and tenders",
+          "employment": 298640,
+          "wage": 44450,
+          "gate": "none"
+        }
+      ]
+    },
+    "42": {
+      "naics": "42",
+      "total_employment": 5985680,
+      "unique_occupations": 439,
+      "avg_pct_no_bachelors": 67.1,
+      "avg_self_employed_pct": 3.5,
+      "avg_ai_exposure": 0.197,
+      "avg_open_door_score": 0.338,
+      "avg_median_wage": 70117,
+      "gate_distribution": {
+        "hard": 0.9,
+        "soft": 22.1,
+        "none": 77.0
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 46.8,
+        "Bachelor's degree": 24.9,
+        "No formal educational credential": 18.4,
+        "Postsecondary nondegree award": 5.4,
+        "Some college, no degree": 3.1,
+        "Associate's degree": 1.0,
+        "Doctoral or professional degree": 0.3,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 82.1,
+        "Less than 5 years": 10.0,
+        "5 years or more": 7.9
+      },
+      "top_occupations": [
+        {
+          "soc": "41-4012",
+          "title": "Sales representatives, wholesale and manufacturing, except technical and scientific products",
+          "employment": 799760,
+          "wage": 70280,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7062",
+          "title": "Laborers and freight, stock, and material movers, hand",
+          "employment": 397800,
+          "wage": 42590,
+          "gate": "none"
+        },
+        {
+          "soc": "53-3032",
+          "title": "Heavy and tractor-trailer truck drivers",
+          "employment": 269380,
+          "wage": 58550,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7065",
+          "title": "Stockers and order fillers",
+          "employment": 264790,
+          "wage": 42100,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 253660,
+          "wage": 115620,
+          "gate": "soft"
+        }
+      ]
+    },
+    "44-45": {
+      "naics": "44-45",
+      "total_employment": 15490730,
+      "unique_occupations": 397,
+      "avg_pct_no_bachelors": 77.1,
+      "avg_self_employed_pct": 3.8,
+      "avg_ai_exposure": 0.154,
+      "avg_open_door_score": 0.261,
+      "avg_median_wage": 41977,
+      "gate_distribution": {
+        "hard": 3.6,
+        "soft": 6.5,
+        "none": 89.9
+      },
+      "education_distribution": {
+        "No formal educational credential": 64.0,
+        "High school diploma or equivalent": 24.5,
+        "Bachelor's degree": 6.1,
+        "Postsecondary nondegree award": 3.2,
+        "Doctoral or professional degree": 1.1,
+        "Some college, no degree": 1.0,
+        "Associate's degree": 0.1,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 86.2,
+        "Less than 5 years": 10.5,
+        "5 years or more": 3.3
+      },
+      "top_occupations": [
+        {
+          "soc": "41-2031",
+          "title": "Retail salespersons",
+          "employment": 3550380,
+          "wage": 35380,
+          "gate": "none"
+        },
+        {
+          "soc": "41-2011",
+          "title": "Cashiers",
+          "employment": 2552720,
+          "wage": 33070,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7065",
+          "title": "Stockers and order fillers",
+          "employment": 1828300,
+          "wage": 36060,
+          "gate": "none"
+        },
+        {
+          "soc": "41-1011",
+          "title": "First-line supervisors of retail sales workers",
+          "employment": 997650,
+          "wage": 48220,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 443920,
+          "wage": 75860,
+          "gate": "soft"
+        }
+      ]
+    },
+    "48-49": {
+      "naics": "48-49",
+      "total_employment": 7443710,
+      "unique_occupations": 401,
+      "avg_pct_no_bachelors": 81.3,
+      "avg_self_employed_pct": 3.4,
+      "avg_ai_exposure": 0.048,
+      "avg_open_door_score": 0.483,
+      "avg_median_wage": 60922,
+      "gate_distribution": {
+        "hard": 1.8,
+        "soft": 8.7,
+        "none": 89.5
+      },
+      "education_distribution": {
+        "No formal educational credential": 36.5,
+        "High school diploma or equivalent": 36.4,
+        "Postsecondary nondegree award": 18.3,
+        "Bachelor's degree": 7.7,
+        "Some college, no degree": 0.7,
+        "Associate's degree": 0.2,
+        "Doctoral or professional degree": 0.0,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 86.4,
+        "Less than 5 years": 10.4,
+        "5 years or more": 3.2
+      },
+      "top_occupations": [
+        {
+          "soc": "53-3032",
+          "title": "Heavy and tractor-trailer truck drivers",
+          "employment": 1187590,
+          "wage": 60030,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7062",
+          "title": "Laborers and freight, stock, and material movers, hand",
+          "employment": 983490,
+          "wage": 44930,
+          "gate": "none"
+        },
+        {
+          "soc": "53-3033",
+          "title": "Light truck drivers",
+          "employment": 476090,
+          "wage": 47600,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7065",
+          "title": "Stockers and order fillers",
+          "employment": 472970,
+          "wage": 44700,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7051",
+          "title": "Industrial truck and tractor operators",
+          "employment": 356690,
+          "wage": 48080,
+          "gate": "none"
+        }
+      ]
+    },
+    "51": {
+      "naics": "51",
+      "total_employment": 2868040,
+      "unique_occupations": 300,
+      "avg_pct_no_bachelors": 41.4,
+      "avg_self_employed_pct": 6.0,
+      "avg_ai_exposure": 0.229,
+      "avg_open_door_score": 0.2,
+      "avg_median_wage": 104167,
+      "gate_distribution": {
+        "hard": 1.1,
+        "soft": 52.3,
+        "none": 46.6
+      },
+      "education_distribution": {
+        "Bachelor's degree": 59.5,
+        "High school diploma or equivalent": 24.5,
+        "Postsecondary nondegree award": 4.6,
+        "No formal educational credential": 4.4,
+        "Some college, no degree": 4.2,
+        "Associate's degree": 2.0,
+        "Master's degree": 0.5,
+        "Doctoral or professional degree": 0.4
+      },
+      "experience_distribution": {
+        "None": 74.4,
+        "Less than 5 years": 14.2,
+        "5 years or more": 11.4
+      },
+      "top_occupations": [
+        {
+          "soc": "15-1252",
+          "title": "Software developers",
+          "employment": 347380,
+          "wage": 166400,
+          "gate": "soft"
+        },
+        {
+          "soc": "41-3091",
+          "title": "Sales representatives of services, except advertising, insurance, financial services, and travel",
+          "employment": 194880,
+          "wage": 77490,
+          "gate": "none"
+        },
+        {
+          "soc": "43-4051",
+          "title": "Customer service representatives",
+          "employment": 107140,
+          "wage": 47840,
+          "gate": "none"
+        },
+        {
+          "soc": "49-2022",
+          "title": "Telecommunications equipment installers and repairers, except line installers",
+          "employment": 94140,
+          "wage": 67840,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 92580,
+          "wage": 138770,
+          "gate": "soft"
+        }
+      ]
+    },
+    "52": {
+      "naics": "52",
+      "total_employment": 6272100,
+      "unique_occupations": 258,
+      "avg_pct_no_bachelors": 45.8,
+      "avg_self_employed_pct": 4.0,
+      "avg_ai_exposure": 0.288,
+      "avg_open_door_score": 0.174,
+      "avg_median_wage": 87790,
+      "gate_distribution": {
+        "hard": 1.9,
+        "soft": 53.6,
+        "none": 44.6
+      },
+      "education_distribution": {
+        "Bachelor's degree": 53.8,
+        "High school diploma or equivalent": 41.9,
+        "Some college, no degree": 2.0,
+        "Doctoral or professional degree": 0.7,
+        "No formal educational credential": 0.5,
+        "Associate's degree": 0.4,
+        "Postsecondary nondegree award": 0.4,
+        "Master's degree": 0.2
+      },
+      "experience_distribution": {
+        "None": 74.9,
+        "Less than 5 years": 14.5,
+        "5 years or more": 10.6
+      },
+      "top_occupations": [
+        {
+          "soc": "43-4051",
+          "title": "Customer service representatives",
+          "employment": 481180,
+          "wage": 47550,
+          "gate": "none"
+        },
+        {
+          "soc": "41-3021",
+          "title": "Insurance sales agents",
+          "employment": 464330,
+          "wage": 62260,
+          "gate": "none"
+        },
+        {
+          "soc": "41-3031",
+          "title": "Securities, commodities, and financial services sales agents",
+          "employment": 462790,
+          "wage": 78160,
+          "gate": "none"
+        },
+        {
+          "soc": "43-3071",
+          "title": "Tellers",
+          "employment": 321310,
+          "wage": 43060,
+          "gate": "none"
+        },
+        {
+          "soc": "11-3031",
+          "title": "Financial managers",
+          "employment": 267070,
+          "wage": 169980,
+          "gate": "soft"
+        }
+      ]
+    },
+    "53": {
+      "naics": "53",
+      "total_employment": 2394810,
+      "unique_occupations": 281,
+      "avg_pct_no_bachelors": 68.5,
+      "avg_self_employed_pct": 11.1,
+      "avg_ai_exposure": 0.167,
+      "avg_open_door_score": 0.36,
+      "avg_median_wage": 59069,
+      "gate_distribution": {
+        "hard": 0.5,
+        "soft": 28.4,
+        "none": 71.2
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 58.1,
+        "No formal educational credential": 19.3,
+        "Bachelor's degree": 16.9,
+        "Some college, no degree": 2.7,
+        "Postsecondary nondegree award": 2.3,
+        "Associate's degree": 0.5,
+        "Doctoral or professional degree": 0.2,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 72.7,
+        "Less than 5 years": 20.4,
+        "5 years or more": 6.8
+      },
+      "top_occupations": [
+        {
+          "soc": "49-9071",
+          "title": "Maintenance and repair workers, general",
+          "employment": 323560,
+          "wage": 48360,
+          "gate": "none"
+        },
+        {
+          "soc": "11-9141",
+          "title": "Property, real estate, and community association managers",
+          "employment": 253210,
+          "wage": 64290,
+          "gate": "soft"
+        },
+        {
+          "soc": "41-2021",
+          "title": "Counter and rental clerks",
+          "employment": 178860,
+          "wage": 40020,
+          "gate": "none"
+        },
+        {
+          "soc": "41-9022",
+          "title": "Real estate sales agents",
+          "employment": 157840,
+          "wage": 49850,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 105570,
+          "wage": 101210,
+          "gate": "soft"
+        }
+      ]
+    },
+    "54": {
+      "naics": "54",
+      "total_employment": 10781430,
+      "unique_occupations": 505,
+      "avg_pct_no_bachelors": 38.6,
+      "avg_self_employed_pct": 4.8,
+      "avg_ai_exposure": 0.219,
+      "avg_open_door_score": 0.171,
+      "avg_median_wage": 98306,
+      "gate_distribution": {
+        "hard": 11.8,
+        "soft": 59.8,
+        "none": 28.4
+      },
+      "education_distribution": {
+        "Bachelor's degree": 58.0,
+        "High school diploma or equivalent": 21.8,
+        "Associate's degree": 7.1,
+        "Doctoral or professional degree": 6.1,
+        "Some college, no degree": 4.0,
+        "No formal educational credential": 1.6,
+        "Postsecondary nondegree award": 0.8,
+        "Master's degree": 0.6
+      },
+      "experience_distribution": {
+        "None": 78.0,
+        "5 years or more": 12.0,
+        "Less than 5 years": 10.0
+      },
+      "top_occupations": [
+        {
+          "soc": "15-1252",
+          "title": "Software developers",
+          "employment": 698420,
+          "wage": 132810,
+          "gate": "soft"
+        },
+        {
+          "soc": "13-2011",
+          "title": "Accountants and auditors",
+          "employment": 474030,
+          "wage": 84490,
+          "gate": "soft"
+        },
+        {
+          "soc": "23-1011",
+          "title": "Lawyers",
+          "employment": 471640,
+          "wage": 160070,
+          "gate": "hard"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 438720,
+          "wage": 151040,
+          "gate": "soft"
+        },
+        {
+          "soc": "13-1111",
+          "title": "Management analysts",
+          "employment": 360500,
+          "wage": 107330,
+          "gate": "soft"
+        }
+      ]
+    },
+    "55": {
+      "naics": "55",
+      "total_employment": 2799520,
+      "unique_occupations": 461,
+      "avg_pct_no_bachelors": 43.6,
+      "avg_self_employed_pct": 4.3,
+      "avg_ai_exposure": 0.244,
+      "avg_open_door_score": 0.201,
+      "avg_median_wage": 105237,
+      "gate_distribution": {
+        "hard": 4.3,
+        "soft": 63.5,
+        "none": 32.1
+      },
+      "education_distribution": {
+        "Bachelor's degree": 63.6,
+        "High school diploma or equivalent": 24.6,
+        "Some college, no degree": 4.1,
+        "No formal educational credential": 2.3,
+        "Postsecondary nondegree award": 1.8,
+        "Associate's degree": 1.6,
+        "Doctoral or professional degree": 1.3,
+        "Master's degree": 0.7
+      },
+      "experience_distribution": {
+        "None": 67.1,
+        "5 years or more": 17.9,
+        "Less than 5 years": 15.0
+      },
+      "top_occupations": [
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 124740,
+          "wage": 165260,
+          "gate": "soft"
+        },
+        {
+          "soc": "43-4051",
+          "title": "Customer service representatives",
+          "employment": 108330,
+          "wage": 48190,
+          "gate": "none"
+        },
+        {
+          "soc": "13-2011",
+          "title": "Accountants and auditors",
+          "employment": 105120,
+          "wage": 91940,
+          "gate": "soft"
+        },
+        {
+          "soc": "15-1252",
+          "title": "Software developers",
+          "employment": 103450,
+          "wage": 135680,
+          "gate": "soft"
+        },
+        {
+          "soc": "11-3031",
+          "title": "Financial managers",
+          "employment": 94170,
+          "wage": 172340,
+          "gate": "soft"
+        }
+      ]
+    },
+    "56": {
+      "naics": "56",
+      "total_employment": 8996370,
+      "unique_occupations": 580,
+      "avg_pct_no_bachelors": 74.2,
+      "avg_self_employed_pct": 5.3,
+      "avg_ai_exposure": 0.112,
+      "avg_open_door_score": 0.365,
+      "avg_median_wage": 51955,
+      "gate_distribution": {
+        "hard": 2.8,
+        "soft": 19.0,
+        "none": 78.2
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 42.4,
+        "No formal educational credential": 33.1,
+        "Bachelor's degree": 17.6,
+        "Postsecondary nondegree award": 3.5,
+        "Some college, no degree": 1.9,
+        "Associate's degree": 0.8,
+        "Master's degree": 0.4,
+        "Doctoral or professional degree": 0.3
+      },
+      "experience_distribution": {
+        "None": 88.0,
+        "Less than 5 years": 7.3,
+        "5 years or more": 4.6
+      },
+      "top_occupations": [
+        {
+          "soc": "37-2011",
+          "title": "Janitors and cleaners, except maids and housekeeping cleaners",
+          "employment": 938540,
+          "wage": 35890,
+          "gate": "none"
+        },
+        {
+          "soc": "33-9032",
+          "title": "Security guards",
+          "employment": 797460,
+          "wage": 37340,
+          "gate": "none"
+        },
+        {
+          "soc": "37-3011",
+          "title": "Landscaping and groundskeeping workers",
+          "employment": 599270,
+          "wage": 39920,
+          "gate": "none"
+        },
+        {
+          "soc": "53-7062",
+          "title": "Laborers and freight, stock, and material movers, hand",
+          "employment": 506250,
+          "wage": 35970,
+          "gate": "none"
+        },
+        {
+          "soc": "43-4051",
+          "title": "Customer service representatives",
+          "employment": 373980,
+          "wage": 38070,
+          "gate": "none"
+        }
+      ]
+    },
+    "61": {
+      "naics": "61",
+      "total_employment": 13848450,
+      "unique_occupations": 600,
+      "avg_pct_no_bachelors": 34.5,
+      "avg_self_employed_pct": 2.3,
+      "avg_ai_exposure": 0.139,
+      "avg_open_door_score": 0.126,
+      "avg_median_wage": 63360,
+      "gate_distribution": {
+        "hard": 41.6,
+        "soft": 24.9,
+        "none": 33.5
+      },
+      "education_distribution": {
+        "Bachelor's degree": 45.3,
+        "High school diploma or equivalent": 16.3,
+        "Some college, no degree": 11.0,
+        "Master's degree": 10.3,
+        "Doctoral or professional degree": 8.9,
+        "No formal educational credential": 6.2,
+        "Associate's degree": 1.2,
+        "Postsecondary nondegree award": 0.8
+      },
+      "experience_distribution": {
+        "None": 83.8,
+        "Less than 5 years": 10.9,
+        "5 years or more": 5.3
+      },
+      "top_occupations": [
+        {
+          "soc": "25-2021",
+          "title": "Elementary school teachers, except special education",
+          "employment": 1383430,
+          "wage": 63970,
+          "gate": "hard"
+        },
+        {
+          "soc": "25-9045",
+          "title": "Teaching assistants, except postsecondary",
+          "employment": 1210740,
+          "wage": 36980,
+          "gate": "none"
+        },
+        {
+          "soc": "25-2031",
+          "title": "Secondary school teachers, except special and career/technical education",
+          "employment": 1060270,
+          "wage": 72170,
+          "gate": "hard"
+        },
+        {
+          "soc": "25-2022",
+          "title": "Middle school teachers, except special and career/technical education",
+          "employment": 619100,
+          "wage": 64390,
+          "gate": "hard"
+        },
+        {
+          "soc": "25-3031",
+          "title": "Substitute teachers, short-term",
+          "employment": 420230,
+          "wage": 42900,
+          "gate": "soft"
+        }
+      ]
+    },
+    "62": {
+      "naics": "62",
+      "total_employment": 24025630,
+      "unique_occupations": 486,
+      "avg_pct_no_bachelors": 59.0,
+      "avg_self_employed_pct": 2.7,
+      "avg_ai_exposure": 0.077,
+      "avg_open_door_score": 0.241,
+      "avg_median_wage": 68977,
+      "gate_distribution": {
+        "hard": 33.6,
+        "soft": 14.3,
+        "none": 52.1
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 36.0,
+        "Bachelor's degree": 22.3,
+        "Postsecondary nondegree award": 17.1,
+        "Master's degree": 6.8,
+        "Doctoral or professional degree": 6.1,
+        "Associate's degree": 5.8,
+        "No formal educational credential": 4.6,
+        "Some college, no degree": 1.3
+      },
+      "experience_distribution": {
+        "None": 91.9,
+        "Less than 5 years": 6.6,
+        "5 years or more": 1.5
+      },
+      "top_occupations": [
+        {
+          "soc": "31-1120",
+          "title": "Home health and personal care aides",
+          "employment": 4199700,
+          "wage": 35740,
+          "gate": "none"
+        },
+        {
+          "soc": "29-1141",
+          "title": "Registered nurses",
+          "employment": 2895620,
+          "wage": 97660,
+          "gate": "hard"
+        },
+        {
+          "soc": "31-1131",
+          "title": "Nursing assistants",
+          "employment": 1336230,
+          "wage": 41290,
+          "gate": "none"
+        },
+        {
+          "soc": "43-6013",
+          "title": "Medical secretaries and administrative assistants",
+          "employment": 877840,
+          "wage": 45930,
+          "gate": "none"
+        },
+        {
+          "soc": "31-9092",
+          "title": "Medical assistants",
+          "employment": 773550,
+          "wage": 45620,
+          "gate": "none"
+        }
+      ]
+    },
+    "71": {
+      "naics": "71",
+      "total_employment": 2755860,
+      "unique_occupations": 378,
+      "avg_pct_no_bachelors": 65.2,
+      "avg_self_employed_pct": 7.5,
+      "avg_ai_exposure": 0.091,
+      "avg_open_door_score": 0.303,
+      "avg_median_wage": 44137,
+      "gate_distribution": {
+        "hard": 0.5,
+        "soft": 14.8,
+        "none": 84.7
+      },
+      "education_distribution": {
+        "No formal educational credential": 41.3,
+        "High school diploma or equivalent": 39.3,
+        "Bachelor's degree": 15.6,
+        "Some college, no degree": 1.8,
+        "Postsecondary nondegree award": 1.2,
+        "Master's degree": 0.6,
+        "Associate's degree": 0.2,
+        "Doctoral or professional degree": 0.1
+      },
+      "experience_distribution": {
+        "None": 81.5,
+        "Less than 5 years": 13.7,
+        "5 years or more": 4.8
+      },
+      "top_occupations": [
+        {
+          "soc": "39-3091",
+          "title": "Amusement and recreation attendants",
+          "employment": 298210,
+          "wage": 31200,
+          "gate": "none"
+        },
+        {
+          "soc": "39-9031",
+          "title": "Exercise trainers and group fitness instructors",
+          "employment": 219050,
+          "wage": 48020,
+          "gate": "none"
+        },
+        {
+          "soc": "37-3011",
+          "title": "Landscaping and groundskeeping workers",
+          "employment": 102690,
+          "wage": 36360,
+          "gate": "none"
+        },
+        {
+          "soc": "35-3031",
+          "title": "Waiters and waitresses",
+          "employment": 97670,
+          "wage": 35190,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 84980,
+          "wage": 80520,
+          "gate": "soft"
+        }
+      ]
+    },
+    "72": {
+      "naics": "72",
+      "total_employment": 14267390,
+      "unique_occupations": 256,
+      "avg_pct_no_bachelors": 83.4,
+      "avg_self_employed_pct": 1.8,
+      "avg_ai_exposure": 0.025,
+      "avg_open_door_score": 0.373,
+      "avg_median_wage": 36565,
+      "gate_distribution": {
+        "hard": 0.1,
+        "soft": 3.4,
+        "none": 96.5
+      },
+      "education_distribution": {
+        "No formal educational credential": 78.9,
+        "High school diploma or equivalent": 17.8,
+        "Bachelor's degree": 2.8,
+        "Some college, no degree": 0.3,
+        "Postsecondary nondegree award": 0.2,
+        "Associate's degree": 0.0,
+        "Doctoral or professional degree": 0.0,
+        "Master's degree": 0.0
+      },
+      "experience_distribution": {
+        "None": 77.4,
+        "Less than 5 years": 19.8,
+        "5 years or more": 2.8
+      },
+      "top_occupations": [
+        {
+          "soc": "35-3023",
+          "title": "Fast food and counter workers",
+          "employment": 3367270,
+          "wage": 30800,
+          "gate": "none"
+        },
+        {
+          "soc": "35-3031",
+          "title": "Waiters and waitresses",
+          "employment": 2087000,
+          "wage": 35240,
+          "gate": "none"
+        },
+        {
+          "soc": "35-2014",
+          "title": "Cooks, restaurant",
+          "employment": 1312060,
+          "wage": 37300,
+          "gate": "none"
+        },
+        {
+          "soc": "35-1012",
+          "title": "First-line supervisors of food preparation and serving workers",
+          "employment": 1037790,
+          "wage": 42910,
+          "gate": "none"
+        },
+        {
+          "soc": "35-2011",
+          "title": "Cooks, fast food",
+          "employment": 620980,
+          "wage": 30830,
+          "gate": "none"
+        }
+      ]
+    },
+    "81": {
+      "naics": "81",
+      "total_employment": 4474150,
+      "unique_occupations": 501,
+      "avg_pct_no_bachelors": 71.7,
+      "avg_self_employed_pct": 10.3,
+      "avg_ai_exposure": 0.101,
+      "avg_open_door_score": 0.366,
+      "avg_median_wage": 52215,
+      "gate_distribution": {
+        "hard": 1.5,
+        "soft": 22.8,
+        "none": 75.7
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 38.4,
+        "Bachelor's degree": 20.1,
+        "Postsecondary nondegree award": 18.7,
+        "No formal educational credential": 17.8,
+        "Some college, no degree": 2.3,
+        "Associate's degree": 1.9,
+        "Master's degree": 0.6,
+        "Doctoral or professional degree": 0.3
+      },
+      "experience_distribution": {
+        "None": 82.3,
+        "Less than 5 years": 11.0,
+        "5 years or more": 6.8
+      },
+      "top_occupations": [
+        {
+          "soc": "39-5012",
+          "title": "Hairdressers, hairstylists, and cosmetologists",
+          "employment": 266270,
+          "wage": 36160,
+          "gate": "none"
+        },
+        {
+          "soc": "49-3023",
+          "title": "Automotive service technicians and mechanics",
+          "employment": 254570,
+          "wage": 48390,
+          "gate": "none"
+        },
+        {
+          "soc": "11-1021",
+          "title": "General and operations managers",
+          "employment": 218230,
+          "wage": 94360,
+          "gate": "soft"
+        },
+        {
+          "soc": "53-7061",
+          "title": "Cleaners of vehicles and equipment",
+          "employment": 163520,
+          "wage": 33960,
+          "gate": "none"
+        },
+        {
+          "soc": "39-2021",
+          "title": "Animal caretakers",
+          "employment": 156690,
+          "wage": 35160,
+          "gate": "none"
+        }
+      ]
+    },
+    "99": {
+      "naics": "99",
+      "total_employment": 10214100,
+      "unique_occupations": 620,
+      "avg_pct_no_bachelors": 55.5,
+      "avg_self_employed_pct": 3.5,
+      "avg_ai_exposure": 0.107,
+      "avg_open_door_score": 0.31,
+      "avg_median_wage": 76936,
+      "gate_distribution": {
+        "hard": 9.7,
+        "soft": 34.1,
+        "none": 56.2
+      },
+      "education_distribution": {
+        "High school diploma or equivalent": 45.4,
+        "Bachelor's degree": 31.1,
+        "Postsecondary nondegree award": 7.6,
+        "No formal educational credential": 6.0,
+        "Master's degree": 3.0,
+        "Doctoral or professional degree": 2.8,
+        "Associate's degree": 2.5,
+        "Some college, no degree": 1.5
+      },
+      "experience_distribution": {
+        "None": 80.7,
+        "Less than 5 years": 13.9,
+        "5 years or more": 5.4
+      },
+      "top_occupations": [
+        {
+          "soc": "33-3051",
+          "title": "Police and sheriff's patrol officers",
+          "employment": 642460,
+          "wage": 76520,
+          "gate": "none"
+        },
+        {
+          "soc": "33-3012",
+          "title": "Correctional officers and jailers",
+          "employment": 362970,
+          "wage": 59470,
+          "gate": "none"
+        },
+        {
+          "soc": "33-2011",
+          "title": "Firefighters",
+          "employment": 323330,
+          "wage": 60050,
+          "gate": "none"
+        },
+        {
+          "soc": "13-1199",
+          "title": "Business operations specialists, all other",
+          "employment": 287270,
+          "wage": 96320,
+          "gate": "soft"
+        },
+        {
+          "soc": "43-9061",
+          "title": "Office clerks, general",
+          "employment": 238880,
+          "wage": 48400,
+          "gate": "none"
+        }
+      ]
+    }
+  }
+}

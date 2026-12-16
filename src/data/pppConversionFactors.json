@@ -1,0 +1,175 @@
+{
+  "_meta": {
+    "source": "World Bank International Comparison Program, PPP conversion factor (GDP, LCU per international $)",
+    "indicator": "PA.NUS.PPP",
+    "year": 2023,
+    "grade": "A \u2014 World Bank official statistics",
+    "url": "https://data.worldbank.org/indicator/PA.NUS.PPP",
+    "fx_note": "Market exchange rates are approximate Dec 2026 estimates. Update periodically.",
+    "how_to_use": "ppp_ratio = market_fx / ppp_factor. If ratio > 1, the country is cheaper than the US (your dollars go further). Multiply US income by ppp_ratio to get PPP-equivalent purchasing power.",
+    "retrieved": "2026-12-14"
+  },
+  "countries": {
+    "USA": {
+      "ppp": 1.0,
+      "fx": 1.0,
+      "ratio": 1.0,
+      "currency": "USD",
+      "label": "United States"
+    },
+    "AUS": {
+      "ppp": 1.337,
+      "fx": 1.54,
+      "ratio": 1.15,
+      "currency": "AUD",
+      "label": "Australia"
+    },
+    "GBR": {
+      "ppp": 0.661,
+      "fx": 0.79,
+      "ratio": 1.2,
+      "currency": "GBP",
+      "label": "United Kingdom"
+    },
+    "DEU": {
+      "ppp": 0.701,
+      "fx": 0.95,
+      "ratio": 1.36,
+      "currency": "EUR",
+      "label": "Germany"
+    },
+    "FRA": {
+      "ppp": 0.679,
+      "fx": 0.95,
+      "ratio": 1.4,
+      "currency": "EUR",
+      "label": "France"
+    },
+    "NLD": {
+      "ppp": 0.731,
+      "fx": 0.95,
+      "ratio": 1.3,
+      "currency": "EUR",
+      "label": "Netherlands"
+    },
+    "PRT": {
+      "ppp": 0.513,
+      "fx": 0.95,
+      "ratio": 1.85,
+      "currency": "EUR",
+      "label": "Portugal"
+    },
+    "ESP": {
+      "ppp": 0.557,
+      "fx": 0.95,
+      "ratio": 1.71,
+      "currency": "EUR",
+      "label": "Spain"
+    },
+    "CAN": {
+      "ppp": 1.14,
+      "fx": 1.44,
+      "ratio": 1.26,
+      "currency": "CAD",
+      "label": "Canada"
+    },
+    "NZL": {
+      "ppp": 1.461,
+      "fx": 1.78,
+      "ratio": 1.22,
+      "currency": "NZD",
+      "label": "New Zealand"
+    },
+    "JPN": {
+      "ppp": 93.832,
+      "fx": 149,
+      "ratio": 1.59,
+      "currency": "JPY",
+      "label": "Japan"
+    },
+    "KOR": {
+      "ppp": 811.048,
+      "fx": 1420,
+      "ratio": 1.75,
+      "currency": "KRW",
+      "label": "South Korea"
+    },
+    "SGP": {
+      "ppp": 0.801,
+      "fx": 1.35,
+      "ratio": 1.68,
+      "currency": "SGD",
+      "label": "Singapore"
+    },
+    "IDN": {
+      "ppp": 4815.773,
+      "fx": 15800,
+      "ratio": 3.28,
+      "currency": "IDR",
+      "label": "Indonesia"
+    },
+    "THA": {
+      "ppp": 10.634,
+      "fx": 34.5,
+      "ratio": 3.24,
+      "currency": "THB",
+      "label": "Thailand"
+    },
+    "VNM": {
+      "ppp": 6839.771,
+      "fx": 25400,
+      "ratio": 3.71,
+      "currency": "VND",
+      "label": "Vietnam"
+    },
+    "MYS": {
+      "ppp": 1.423,
+      "fx": 4.4,
+      "ratio": 3.09,
+      "currency": "MYR",
+      "label": "Malaysia"
+    },
+    "IND": {
+      "ppp": 20.455,
+      "fx": 84.0,
+      "ratio": 4.11,
+      "currency": "INR",
+      "label": "India"
+    },
+    "MEX": {
+      "ppp": 9.751,
+      "fx": 17.5,
+      "ratio": 1.79,
+      "currency": "MXN",
+      "label": "Mexico"
+    },
+    "BRA": {
+      "ppp": 2.446,
+      "fx": 6.1,
+      "ratio": 2.49,
+      "currency": "BRL",
+      "label": "Brazil"
+    },
+    "CRI": {
+      "ppp": 318.842,
+      "fx": 510,
+      "ratio": 1.6,
+      "currency": "CRC",
+      "label": "Costa Rica"
+    },
+    "COL": {
+      "ppp": 1425.434,
+      "fx": 4100,
+      "ratio": 2.88,
+      "currency": "COP",
+      "label": "Colombia"
+    },
+    "ZAF": {
+      "ppp": 7.319,
+      "fx": 18.5,
+      "ratio": 2.53,
+      "currency": "ZAR",
+      "label": "South Africa"
+    }
+  }
+}

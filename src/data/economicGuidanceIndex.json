@@ -1,0 +1,382 @@
+{
+  "_meta": {
+    "description": "Index connecting dome experience nodes, SOI sole proprietorship subsectors, career map NAICS codes, and domeToSocMapping occupations. Used by the Earning Potential Band to show self-starter business viability alongside employed wages.",
+    "version": "1.0",
+    "created": "2026-12-14",
+    "data_sources": {
+      "soi_us": "src/data/soiSolePropData.json (IRS Tax Year 2023, Grade A, USD, NAICS)",
+      "soi_au": "src/data/atoSolePropData.json (ATO Tax Year 2023-24, Grade A, AUD, ANZSIC)",
+      "career_map": "public/data/career-map-data.json (BLS OEWS May 2025, Grade A)",
+      "career_map_quals": "src/data/careerMapQualByNaics.json (qualification profiles per NAICS, Grade A)",
+      "dome_to_soc": "src/data/domeToSocMapping.js (dome nodes \u2192 SOC occupation codes)",
+      "experience_pricing": "src/data/experiencePricing.js (94 experiences, session/group/retreat rates)",
+      "experience_revenue_models": "src/data/experienceRevenueModels.js (revenue model tags per experience)",
+      "direct_entry_budgets": "src/data/directEntryBudgets.js (startup costs for 24 roles)",
+      "business_model_earnings": "src/data/businessModelEarnings.json (8 models with typical/ceiling)",
+      "living_costs": "src/data/livingCosts.js (20+ locations, 3 tiers)",
+      "ppp": "src/data/pppConversionFactors.json (World Bank 2023, 23 countries, Grade A)"
+    },
+    "data_quality_grades": {
+      "A": "Government/institutional data. Large sample (n>10K). Published methodology. Not self-reported. (IRS, ATO, BLS, World Bank)",
+      "B": "Large industry surveys (n>1K) from reputable orgs. May be self-reported. (ICF/PwC, BarBend, Meta/Google published benchmarks)",
+      "C": "Aggregated platform data or mid-size surveys (n=100-1K). Reputable source but limited sample. (WordStream, HubSpot, Jungle Scout)",
+      "D": "Small surveys (n<100), blog posts citing unnamed sources, single-company data. (Agency case studies, small blog surveys)",
+      "E": "Anecdotal, estimated from adjacent data, or outdated (3+ years). (Pre-2024 data in fast-changing markets)",
+      "F": "Unverifiable, made up, or obvious conflict of interest. (Platform marketing materials, guru income claims)"
+    },
+    "how_to_use": "1. User picks dome experiences. 2. Category stems identify industry. 3. User's location determines which SOI dataset (US=IRS/NAICS, AU=ATO/ANZSIC). 4. Look up SOI subsector for self-starter data. 5. Look up career map cross-tab for employed wages. 6. Look up experiencePricing for independent rates. 7. Combine into Earning Potential Band.",
+    "country_routing": {
+      "US": {"soi_file": "soiSolePropData.json", "currency": "USD", "industry_code": "NAICS"},
+      "AU": {"soi_file": "atoSolePropData.json", "currency": "AUD", "industry_code": "ANZSIC"},
+      "UK": {"soi_file": null, "currency": "GBP", "note": "HMRC Table 3.9 not yet downloaded. Use ratio benchmarks + local session rates."},
+      "EU": {"soi_file": null, "currency": "EUR", "note": "No EU sole prop data. Use ratio benchmarks + local session rates."},
+      "other": {"soi_file": null, "currency": "USD", "note": "Nomad/international default. Use ratio benchmarks + local session rates."}
+    },
+    "earning_estimate_strategy": {
+      "description": "Hybrid approach: universal ratio benchmarks from US+AU for context, user's own business model inputs for the actual estimate.",
+      "layer_1_benchmarks": {
+        "source": "Averaged from US (IRS) + AU (ATO) tax return data",
+        "what": "Profitability rate (%), net margin (%), gross-to-living ratio",
+        "why": "These ratios transfer across borders without currency conversion. They answer 'is this space viable?' not 'how much will I earn?'",
+        "example": "78% of sole props in this space are profitable. Net margin ~51%. These numbers are universal."
+      },
+      "layer_2_estimate": {
+        "source": "Economics Screen Q3 (business model) x Q4 (frequency) x experiencePricing.js (local session rates)",
+        "what": "Personalised annual income estimate in user's local currency",
+        "why": "Session rates naturally scale with local purchasing power (Bali $30/session, London GBP 50). The user's own inputs make the number real, not a blended average of hobbyists and full-timers.",
+        "example": "2 group sessions/week x 10 people x $50 = $52K/yr (Bali). Same model in London: 2x/week x 10 x GBP 40 = GBP 42K/yr."
+      },
+      "layer_3_employed_anchor": {
+        "source": "BLS wage data (US only) or ratio-adjusted for other markets",
+        "what": "What you'd earn if employed in this space instead",
+        "why": "Gives the user a comparison point: 'self-starting earns X, getting hired earns Y'",
+        "note": "BLS is US-only. For international, use the gross-to-living ratio to estimate employed equivalent."
+      },
+      "what_NOT_to_do": "Never show a raw US dollar amount to a non-US user and call it their earning potential. Never average US+AU net income and convert at market exchange rates. The blended SOI averages include part-timers and hobbyists, so they understate full-time potential everywhere."
+    }
+  },
+  "branch_to_soi_sectors": {
+    "movement": {
+      "primary_naics": "71",
+      "primary_soi": "Arts, entertainment, and recreation",
+      "subsectors": [
+        "Performing arts, spectator sports, and related industries",
+        "Amusement, gambling, and recreation industries"
+      ],
+      "also_relevant": [
+        {
+          "naics": "61",
+          "soi": "Educational services",
+          "when": "teaching/instructing (guide vector)"
+        },
+        {
+          "naics": "72",
+          "soi": "Accommodation, food services, and drinking places",
+          "when": "retreat/camp business (build vector)"
+        }
+      ]
+    },
+    "nourishment": {
+      "primary_naics": "72",
+      "primary_soi": "Accommodation, food services, and drinking places",
+      "subsectors": [
+        "Restaurants (full & limited service) and drinking places"
+      ],
+      "also_relevant": [
+        {
+          "naics": "11",
+          "soi": "Agriculture, forestry, hunting, and fishing",
+          "when": "growing/farming"
+        },
+        {
+          "naics": "31-33",
+          "soi": "Manufacturing",
+          "when": "food production (build vector)"
+        }
+      ]
+    },
+    "status": {
+      "primary_naics": "44-45",
+      "primary_soi": "Retail trade",
+      "subsectors": [
+        "Clothing and accessories retailers"
+      ],
+      "also_relevant": [
+        {
+          "naics": "31-33",
+          "soi": "Manufacturing",
+          "when": "making products (apparel, leather)"
+        },
+        {
+          "naics": "54",
+          "soi": "Professional, scientific, and technical services",
+          "when": "styling/consulting"
+        }
+      ]
+    },
+    "bonds": {
+      "primary_naics": "62",
+      "primary_soi": "Health care and social assistance",
+      "subsectors": [
+        "Social assistance"
+      ],
+      "also_relevant": [
+        {
+          "naics": "81",
+          "soi": "Other services",
+          "when": "community organizing, personal services"
+        },
+        {
+          "naics": "71",
+          "soi": "Arts, entertainment, and recreation",
+          "when": "events/gatherings"
+        }
+      ]
+    },
+    "shelter": {
+      "primary_naics": "23",
+      "primary_soi": "Construction",
+      "subsectors": [
+        "Specialty trade contractors"
+      ],
+      "also_relevant": [
+        {
+          "naics": "53",
+          "soi": "Real estate and rental and leasing",
+          "when": "hosting/property"
+        },
+        {
+          "naics": "54",
+          "soi": "Professional, scientific, and technical services",
+          "when": "design/architecture"
+        }
+      ]
+    },
+    "story": {
+      "primary_naics": "51",
+      "primary_soi": "Information",
+      "subsectors": [
+        "Publishing industries",
+        "Broadcasting and content providers and telecommunications",
+        "Motion picture and sound recording"
+      ],
+      "also_relevant": [
+        {
+          "naics": "71",
+          "soi": "Arts, entertainment, and recreation",
+          "when": "performing arts"
+        },
+        {
+          "naics": "61",
+          "soi": "Educational services",
+          "when": "teaching/workshops"
+        },
+        {
+          "naics": "54",
+          "soi": "Professional, scientific, and technical services",
+          "when": "consulting/speaking"
+        }
+      ]
+    },
+    "play": {
+      "primary_naics": "71",
+      "primary_soi": "Arts, entertainment, and recreation",
+      "subsectors": [
+        "Amusement, gambling, and recreation industries",
+        "Performing arts, spectator sports, and related industries"
+      ],
+      "also_relevant": [
+        {
+          "naics": "51",
+          "soi": "Information",
+          "when": "game design, content creation"
+        }
+      ]
+    },
+    "fire": {
+      "primary_naics": "21",
+      "primary_soi": "Mining",
+      "subsectors": [
+        "Oil and gas extraction"
+      ],
+      "also_relevant": [
+        {
+          "naics": "22",
+          "soi": "Utilities",
+          "when": "energy services"
+        }
+      ]
+    },
+    "healing": {
+      "primary_naics": "62",
+      "primary_soi": "Health care and social assistance",
+      "subsectors": [
+        "Offices of mental health practitioners and social therapists",
+        "Other ambulatory health care services"
+      ],
+      "also_relevant": [
+        {
+          "naics": "61",
+          "soi": "Educational services",
+          "when": "teaching wellness/healing"
+        },
+        {
+          "naics": "81",
+          "soi": "Other services",
+          "when": "personal wellness services"
+        }
+      ]
+    },
+    "sleep": {
+      "primary_naics": "62",
+      "primary_soi": "Health care and social assistance",
+      "subsectors": [
+        "Other ambulatory health care services"
+      ],
+      "also_relevant": [
+        {
+          "naics": "72",
+          "soi": "Accommodation",
+          "when": "retreat/rest spaces (asset business)"
+        }
+      ]
+    },
+    "tools": {
+      "primary_naics": "54",
+      "primary_soi": "Professional, scientific, and technical services",
+      "subsectors": [
+        "Computer systems design services",
+        "Specialized design services"
+      ],
+      "also_relevant": [
+        {
+          "naics": "51",
+          "soi": "Information",
+          "when": "software/tech products"
+        },
+        {
+          "naics": "52",
+          "soi": "Finance and insurance",
+          "when": "investing/trading"
+        }
+      ]
+    }
+  },
+  "experience_overrides": {
+    "exp-coding": {
+      "soi_subsector": "Computer systems design services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "exp-graphic-design": {
+      "soi_subsector": "Specialized design services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "exp-investing": {
+      "soi_subsector": "Other financial investment activities (investment advice)",
+      "naics": "52",
+      "business_type": "service"
+    },
+    "exp-interior-design": {
+      "soi_subsector": "Architectural services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "exp-fashion-design": {
+      "soi_subsector": "Apparel",
+      "naics": "31-33",
+      "business_type": "hybrid"
+    },
+    "exp-coaching": {
+      "soi_subsector": "Management, scientific, and technical consulting services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "exp-selling": {
+      "soi_subsector": "Advertising and related services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "exp-teaching": {
+      "soi_subsector": "Educational services",
+      "naics": "61",
+      "business_type": "service"
+    },
+    "exp-hosting-home": {
+      "soi_subsector": "Accommodation",
+      "naics": "72",
+      "business_type": "asset"
+    },
+    "exp-baking": {
+      "soi_subsector": "Restaurants (full & limited service) and drinking places",
+      "naics": "72",
+      "business_type": "asset"
+    },
+    "sub-breathwork-2015": {
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "sub-somatic-2010": {
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "sub-bodywork-1960": {
+      "soi_subsector": "Other ambulatory health care services",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "sub-mental-1964": {
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "sub-energy-2015": {
+      "soi_subsector": "Other ambulatory health care services",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "sub-psychedelic-2018": {
+      "soi_subsector": "Other ambulatory health care services",
+      "naics": "62",
+      "business_type": "service"
+    },
+    "exp-djing-live": {
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "naics": "71",
+      "business_type": "service"
+    },
+    "media-1826": {
+      "soi_subsector": "Specialized design services",
+      "naics": "54",
+      "business_type": "service"
+    },
+    "sub-video-2005": {
+      "soi_subsector": "Motion picture and sound recording",
+      "naics": "51",
+      "business_type": "service"
+    },
+    "sub-audio-2005": {
+      "soi_subsector": "Broadcasting and content providers and telecommunications",
+      "naics": "51",
+      "business_type": "service"
+    },
+    "exp-creative-writing": {
+      "soi_subsector": "Publishing industries",
+      "naics": "51",
+      "business_type": "service"
+    },
+    "sub-proptech-2020": {
+      "soi_subsector": "Specialty trade contractors",
+      "naics": "23",
+      "business_type": "hybrid"
+    },
+    "exp-tattoo": {
+      "soi_subsector": "Personal and laundry services",
+      "naics": "81",
+      "business_type": "hybrid"
+    }
+  }
+}

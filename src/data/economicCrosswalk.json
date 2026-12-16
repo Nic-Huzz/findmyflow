@@ -1,0 +1,3752 @@
+{
+  "_meta": {
+    "description": "Canonical crosswalk connecting all economic data sources via dome node ID. One row per experience node. Nulls where data doesn't exist.",
+    "version": "1.3",
+    "created": "2026-12-14",
+    "purpose": "Bridge between dome node IDs, experience pricing labels, role slugs, SOC occupation codes, NAICS industry codes, and IRS SOI subsectors.",
+    "confidence_key": {
+      "exact": "Labels match exactly (1.0)",
+      "high": "One label contains the other or very close (0.80-0.95)",
+      "medium": "Similar but not identical, may need review (0.65-0.80)",
+      "low": "Weak match, likely needs manual correction (0.55-0.65)",
+      "none": "No match found in the target file"
+    },
+    "files_bridged": {
+      "dome_id": "voiceStems.js EXPERIENCE_ACTIVITIES",
+      "pricing_label": "experiencePricing.js",
+      "revenue_model_label": "experienceRevenueModels.js",
+      "budget_slug": "directEntryBudgets.js",
+      "indie_earnings_slug": "independentEarningsData.json",
+      "soc_codes": "domeToSocMapping.js \u2192 blsWageData.json \u2192 career-map-data.json",
+      "eim_industries": "experienceIndustryMap.json",
+      "primary_naics": "economicGuidanceIndex.json \u2192 soiSolePropData.json + careerMapQualByNaics.json"
+    },
+    "updated": "2026-12-14 \u2014 v1.3: soi_blended caveat on 5 subsectors, easiest_entry/hardest_entry gate per node"
+  },
+  "nodes": [
+    {
+      "dome_id": "exp-caring-kids",
+      "dome_label": "Caring for kids",
+      "dome_branch": "bonds",
+      "pricing_label": "Caring for kids",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Caring for kids",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-9011.00",
+        "25-2011.00",
+        "11-9031.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false,
+      "easiest_entry": {
+        "soc": "39-9011.00",
+        "title": "Childcare Workers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-2011.00",
+        "title": "Preschool Teachers, Except Special Education",
+        "gate": "hard",
+        "license": true,
+        "education": "Some college courses"
+      }
+    },
+    {
+      "dome_id": "sub-coaching-1937",
+      "dome_label": "Community meetups / social groups",
+      "dome_branch": "bonds",
+      "pricing_label": "Being part of an online community",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Being part of an online community",
+      "revenue_model_confidence": "medium",
+      "budget_slug": "community-manager",
+      "budget_title": "Community Manager",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "13-1121.00",
+        "25-3021.00",
+        "11-9151.00"
+      ],
+      "eim_industries": [
+        "education_training",
+        "finance_professional",
+        "community_social"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "hardest_entry": {
+        "soc": "11-9151.00",
+        "title": "Social and Community Service Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "intimacy-2012",
+      "dome_label": "Dating / getting to know someone",
+      "dome_branch": "bonds",
+      "pricing_label": "Going on a date",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Going on a date",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "21-1014.00",
+        "21-1013.00"
+      ],
+      "eim_industries": [
+        "tech_digital",
+        "community_social"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "21-1014.00",
+        "title": "Mental Health Counselors",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "hardest_entry": {
+        "soc": "21-1013.00",
+        "title": "Marriage and Family Therapists",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-family-time",
+      "dome_label": "Family outings / quality time",
+      "dome_branch": "bonds",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Family content creator (vlog, parenting advice, activity reviews). SOI: Broadcasting/content sole props avg net $9K, but top performers in content are outliers.",
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-drinks-friends",
+      "dome_label": "Hanging out with friends",
+      "dome_branch": "bonds",
+      "pricing_label": "Hanging out with friends",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Hanging out with friends",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-digital-2015",
+      "dome_label": "Online communities / group chats",
+      "dome_branch": "bonds",
+      "pricing_label": "Being part of an online community",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Being part of an online community",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1254.00",
+        "11-9151.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "tech_digital",
+        "community_social",
+        "entertainment_media"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "15-1254.00",
+        "title": "Web Developers",
+        "gate": "soft",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-pets",
+      "dome_label": "Pet ownership / caring for animals",
+      "dome_branch": "bonds",
+      "pricing_label": "Pet ownership / caring for animals",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Pet ownership / caring for animals",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-2011.00",
+        "39-2021.00",
+        "29-1131.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-2011.00",
+        "title": "Animal Trainers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "29-1131.00",
+        "title": "Veterinarians",
+        "gate": "hard",
+        "license": true,
+        "education": "Doctoral degree (Ph.D.)"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-ordeal-2015",
+      "dome_label": "Survival experiences / outdoor challenges",
+      "dome_branch": "bonds",
+      "pricing_label": "Scouting / camping",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Scouting / camping",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-7012.00",
+        "39-9032.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "wellness",
+        "sports_fitness"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Survival/adventure content creator. Also viable as guided experiences (use Scouting pricing).",
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-volunteering",
+      "dome_label": "Volunteering / giving back",
+      "dome_branch": "bonds",
+      "pricing_label": "Volunteering / giving back",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Volunteering / giving back",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9151.00",
+        "21-1099.00",
+        "13-1131.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "11-9151.00",
+        "title": "Social and Community Service Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1131.00",
+        "title": "Fundraisers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-vulnerable-convo",
+      "dome_label": "Vulnerable conversation",
+      "dome_branch": "bonds",
+      "pricing_label": "Vulnerable conversation",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Vulnerable conversation",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "21-1014.00",
+        "25-3021.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Social assistance",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "21-1014.00",
+        "title": "Mental Health Counselors",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-combustion-1400",
+      "dome_label": "Fire rituals / gathering",
+      "dome_branch": "fire",
+      "pricing_label": "Fire ceremony",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Fire ceremony",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "community_social"
+      ],
+      "primary_naics": "21",
+      "soi_subsector": "Oil and gas extraction",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-bodywork-1960",
+      "dome_label": "Massage / acupuncture / bodywork",
+      "dome_branch": "healing",
+      "pricing_label": "Therapy / counselling",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Therapy / counselling",
+      "revenue_model_confidence": "medium",
+      "budget_slug": "massage-therapist",
+      "budget_title": "Massage Therapist",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "31-9011.00",
+        "29-1291.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "31-9011.00",
+        "title": "Massage Therapists",
+        "gate": "soft",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "29-1291.00",
+        "title": "Acupuncturists",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "sub-breathwork-2015",
+      "dome_label": "Meditation / breathwork / yoga nidra",
+      "dome_branch": "healing",
+      "pricing_label": "Yoga",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Yoga",
+      "revenue_model_confidence": "high",
+      "budget_slug": "breathwork-facilitator",
+      "budget_title": "Breathwork Facilitator",
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "25-3021.00",
+        "11-9179.01",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "IRS NAICS 6213 includes both licensed therapists (Master's + state license, earning $60-100K) AND unlicensed wellness practitioners (breathwork, life coaching, meditation, sound healing) who self-classify under this code. The $30K avg net is blended across both groups. Licensed professionals pull the average up.",
+      "soi_gate_guidance": "If your path is unlicensed wellness (no hard gate in easiest_entry), the SOI avg is likely an overestimate. If you get licensed, it's likely an underestimate. Check easiest_entry.gate for your specific path's credential requirement."
+    },
+    {
+      "dome_id": "sub-psychedelic-2018",
+      "dome_label": "Plant medicine / ceremony",
+      "dome_branch": "healing",
+      "pricing_label": "Psilocybin therapy",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Psilocybin therapy",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "21-1014.00",
+        "39-9032.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "21-1014.00",
+        "title": "Mental Health Counselors",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "sub-temperature-2019",
+      "dome_label": "Sauna / steam rooms / hot springs",
+      "dome_branch": "healing",
+      "pricing_label": "Sauna / deliberate heat",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Sauna / deliberate heat",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "11-9072.00",
+        "11-9179.01"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9179.01",
+        "title": "Fitness and Wellness Coordinators",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "IRS NAICS 6213 includes both licensed therapists (Master's + state license, earning $60-100K) AND unlicensed wellness practitioners (breathwork, life coaching, meditation, sound healing) who self-classify under this code. The $30K avg net is blended across both groups. Licensed professionals pull the average up.",
+      "soi_gate_guidance": "If your path is unlicensed wellness (no hard gate in easiest_entry), the SOI avg is likely an overestimate. If you get licensed, it's likely an underestimate. Check easiest_entry.gate for your specific path's credential requirement."
+    },
+    {
+      "dome_id": "sub-somatic-2010",
+      "dome_label": "Somatic experiencing / body-based healing",
+      "dome_branch": "healing",
+      "pricing_label": "Therapy / counselling",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Therapy / counselling",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "21-1014.00",
+        "29-1129.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "29-1129.00",
+        "title": "Therapists, All Other",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "IRS NAICS 6213 includes both licensed therapists (Master's + state license, earning $60-100K) AND unlicensed wellness practitioners (breathwork, life coaching, meditation, sound healing) who self-classify under this code. The $30K avg net is blended across both groups. Licensed professionals pull the average up.",
+      "soi_gate_guidance": "If your path is unlicensed wellness (no hard gate in easiest_entry), the SOI avg is likely an overestimate. If you get licensed, it's likely an underestimate. Check easiest_entry.gate for your specific path's credential requirement."
+    },
+    {
+      "dome_id": "sub-energy-2015",
+      "dome_label": "Sound healing / gong baths",
+      "dome_branch": "healing",
+      "pricing_label": "Sound bath (attending)",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Sound bath (attending)",
+      "revenue_model_confidence": "high",
+      "budget_slug": "sound-healer",
+      "budget_title": "Sound Healer",
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "wellness",
+        "entertainment_media",
+        "community_social"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "exp-spiritual",
+      "dome_label": "Spiritual practice",
+      "dome_branch": "healing",
+      "pricing_label": "Spiritual practice",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Spiritual practice",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "21-2011.00",
+        "25-3021.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "IRS NAICS 6213 includes both licensed therapists (Master's + state license, earning $60-100K) AND unlicensed wellness practitioners (breathwork, life coaching, meditation, sound healing) who self-classify under this code. The $30K avg net is blended across both groups. Licensed professionals pull the average up.",
+      "soi_gate_guidance": "If your path is unlicensed wellness (no hard gate in easiest_entry), the SOI avg is likely an overestimate. If you get licensed, it's likely an underestimate. Check easiest_entry.gate for your specific path's credential requirement."
+    },
+    {
+      "dome_id": "sub-mental-1964",
+      "dome_label": "Talk therapy / counselling",
+      "dome_branch": "healing",
+      "pricing_label": "Therapy / counselling",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Therapy / counselling",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "21-1014.00",
+        "19-3033.00",
+        "21-1023.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "wellness",
+        "education_training"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Offices of mental health practitioners and social therapists",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "19-3033.00",
+        "title": "Clinical and Counseling Psychologists",
+        "gate": "soft",
+        "license": false,
+        "education": "Doctoral degree (Ph.D.)"
+      },
+      "hardest_entry": {
+        "soc": "21-1023.00",
+        "title": "Mental Health and Substance Abuse Social Workers",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "IRS NAICS 6213 includes both licensed therapists (Master's + state license, earning $60-100K) AND unlicensed wellness practitioners (breathwork, life coaching, meditation, sound healing) who self-classify under this code. The $30K avg net is blended across both groups. Licensed professionals pull the average up.",
+      "soi_gate_guidance": "If your path is unlicensed wellness (no hard gate in easiest_entry), the SOI avg is likely an overestimate. If you get licensed, it's likely an underestimate. Check easiest_entry.gate for your specific path's credential requirement."
+    },
+    {
+      "dome_id": "sub-outdoor-1907",
+      "dome_label": "Camping / hiking / bushcraft",
+      "dome_branch": "movement",
+      "pricing_label": "Scouting / camping",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Scouting / camping",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-7012.00",
+        "39-9032.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "education_training",
+        "community_social"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-strength-2000",
+      "dome_label": "CrossFit / HIIT / bootcamp",
+      "dome_branch": "movement",
+      "pricing_label": "CrossFit / high-intensity training",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "CrossFit / high-intensity training",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "fitness-coach",
+      "indie_earnings_title": "Fitness Coach / CrossFit Coach",
+      "soc_codes": [
+        "39-9031.00",
+        "11-9072.00",
+        "11-9179.01"
+      ],
+      "eim_industries": [
+        "sports_fitness",
+        "wellness",
+        "education_training"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9031.00",
+        "title": "Exercise Trainers and Group Fitness Instructors",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9179.01",
+        "title": "Fitness and Wellness Coordinators",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-cycling",
+      "dome_label": "Cycling",
+      "dome_branch": "movement",
+      "pricing_label": "Cycling",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Cycling",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2021.00",
+        "27-2022.00",
+        "25-3021.00",
+        "39-7012.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2021.00",
+        "title": "Athletes and Sports Competitors",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-club-dancing",
+      "dome_label": "Dancing",
+      "dome_branch": "movement",
+      "pricing_label": "Going out dancing / clubbing",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Going out dancing / clubbing",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2032.00",
+        "25-3021.00",
+        "13-1121.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2032.00",
+        "title": "Choreographers",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-strength-2010",
+      "dome_label": "Day hikes / nature walks",
+      "dome_branch": "movement",
+      "pricing_label": "Hiking / nature walk",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Hiking / nature walk",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-7012.00",
+        "39-7011.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-fishing",
+      "dome_label": "Fishing",
+      "dome_branch": "movement",
+      "pricing_label": "Fishing",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Fishing",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "45-3031.00",
+        "39-7012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "45-3031.00",
+        "title": "Fishing and Hunting Workers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-gym",
+      "dome_label": "Gym / weight training / classes",
+      "dome_branch": "movement",
+      "pricing_label": "Studio fitness class",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Studio fitness class",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "fitness-coach",
+      "indie_earnings_title": "Fitness Coach / CrossFit Coach",
+      "soc_codes": [
+        "39-9031.00",
+        "11-9179.01",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9031.00",
+        "title": "Exercise Trainers and Group Fitness Instructors",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-horse-riding",
+      "dome_label": "Horse riding",
+      "dome_branch": "movement",
+      "pricing_label": "Horse riding",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Horse riding",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-2011.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-2011.00",
+        "title": "Animal Trainers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-temperature-2018",
+      "dome_label": "Ice baths / cold plunges",
+      "dome_branch": "movement",
+      "pricing_label": "Cold plunge / ice bath",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Cold plunge / ice bath",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "wellness",
+        "sports_fitness"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-martial-1900",
+      "dome_label": "Martial arts / combat sports",
+      "dome_branch": "movement",
+      "pricing_label": "Martial arts",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Martial arts",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "27-2021.00",
+        "11-9072.00",
+        "27-2022.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2021.00",
+        "title": "Athletes and Sports Competitors",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-flexibility-1920",
+      "dome_label": "Pilates / barre / spin class",
+      "dome_branch": "movement",
+      "pricing_label": "Studio fitness class",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Studio fitness class",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "fitness-coach",
+      "indie_earnings_title": "Fitness Coach / CrossFit Coach",
+      "soc_codes": [
+        "39-9031.00",
+        "11-9072.00",
+        "11-9179.01"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9031.00",
+        "title": "Exercise Trainers and Group Fitness Instructors",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9179.01",
+        "title": "Fitness and Wellness Coordinators",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "car-1886",
+      "dome_label": "Road trips / scenic drives",
+      "dome_branch": "movement",
+      "pricing_label": "Driving / Road trips",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Driving / Road trips",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-7012.00",
+        "39-7011.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "entertainment_media"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "39-7011.00",
+        "title": "Tour Guides and Escorts",
+        "gate": "none",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-climbing",
+      "dome_label": "Rock climbing / bouldering",
+      "dome_branch": "movement",
+      "pricing_label": "Rock climbing / bouldering",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Rock climbing / bouldering",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "climbing-instructor",
+      "budget_title": "Climbing Instructor",
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "25-3021.00",
+        "39-9032.00",
+        "11-9072.00",
+        "39-7012.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-endurance-1962",
+      "dome_label": "Running / jogging / marathons",
+      "dome_branch": "movement",
+      "pricing_label": "Jogging / recreational running",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Jogging / recreational running",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "fitness-coach",
+      "indie_earnings_title": "Fitness Coach / CrossFit Coach",
+      "soc_codes": [
+        "27-2022.00",
+        "27-2021.00",
+        "39-9031.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [
+        "sports_fitness",
+        "wellness",
+        "community_social"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2022.00",
+        "title": "Coaches and Scouts",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-skiing",
+      "dome_label": "Skiing / snowboarding",
+      "dome_branch": "movement",
+      "pricing_label": "Skiing / snowboarding",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Skiing / snowboarding",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "ski-instructor",
+      "budget_title": "Ski / Snowboard Instructor",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "33-9092.00",
+        "27-2021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "33-9092.00",
+        "title": "Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-surfing",
+      "dome_label": "Surfing",
+      "dome_branch": "movement",
+      "pricing_label": "Surfing",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Surfing",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "surf-instructor",
+      "budget_title": "Surf Instructor",
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "25-3021.00",
+        "39-9032.00",
+        "27-2021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-swimming",
+      "dome_label": "Swimming / ocean",
+      "dome_branch": "movement",
+      "pricing_label": "Swimming / ocean",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Swimming / ocean",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "33-9092.00",
+        "27-2022.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "33-9092.00",
+        "title": "Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-taichi-2000",
+      "dome_label": "Tai chi / qigong",
+      "dome_branch": "movement",
+      "pricing_label": "Yoga",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Yoga",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "fitness-coach",
+      "indie_earnings_title": "Fitness Coach / CrossFit Coach",
+      "soc_codes": [
+        "25-3021.00",
+        "39-9031.00",
+        "11-9179.01"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Offices of mental health practitioners and social therapists",
+      "content_naics": "62",
+      "content_note": "Tai chi instructor or wellness content creator. Use Yoga pricing as proxy.",
+      "easiest_entry": {
+        "soc": "39-9031.00",
+        "title": "Exercise Trainers and Group Fitness Instructors",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9179.01",
+        "title": "Fitness and Wellness Coordinators",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-walking",
+      "dome_label": "Walking",
+      "dome_branch": "movement",
+      "pricing_label": "Hiking / nature walk",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Hiking / nature walk",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-7011.00",
+        "39-7012.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Walking content creator (urban walking tours, nature walks, mindful walking). Also viable as guided walks (use Hiking pricing).",
+      "easiest_entry": {
+        "soc": "39-7011.00",
+        "title": "Tour Guides and Escorts",
+        "gate": "none",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "hardest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-flexibility-1893",
+      "dome_label": "Yoga / stretching",
+      "dome_branch": "movement",
+      "pricing_label": "Yoga",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Yoga",
+      "revenue_model_confidence": "high",
+      "budget_slug": "yoga-teacher",
+      "budget_title": "Yoga Teacher",
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9031.00",
+        "25-3021.00",
+        "11-9072.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [
+        "wellness",
+        "sports_fitness",
+        "education_training",
+        "travel_adventure"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9031.00",
+        "title": "Exercise Trainers and Group Fitness Instructors",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "exp-baking",
+      "dome_label": "Cooking / baking",
+      "dome_branch": "nourishment",
+      "pricing_label": "Baking",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Baking",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "chef-food-entrepreneur",
+      "indie_earnings_title": "Chef / Food Entrepreneur",
+      "soc_codes": [
+        "35-1011.00",
+        "25-3021.00",
+        "35-2014.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "72",
+      "soi_subsector": "Restaurants (full & limited service) and drinking places",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "35-1011.00",
+        "title": "Chefs and Head Cooks",
+        "gate": "none",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-new-cuisine",
+      "dome_label": "Food you eat",
+      "dome_branch": "nourishment",
+      "pricing_label": "Farm-to-table dining",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Farm-to-table dining",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [],
+      "eim_industries": [],
+      "primary_naics": "72",
+      "soi_subsector": "Restaurants (full & limited service) and drinking places",
+      "business_type": "asset",
+      "content_business": false,
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-gardening",
+      "dome_label": "Gardening / growing food",
+      "dome_branch": "nourishment",
+      "pricing_label": "Gardening / growing food",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Gardening / growing food",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9013.00",
+        "37-3011.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "72",
+      "soi_subsector": "Restaurants (full & limited service) and drinking places",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "37-3011.00",
+        "title": "Landscaping and Groundskeeping Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Less than high school"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-farmers-market",
+      "dome_label": "Visiting a farmers market",
+      "dome_branch": "nourishment",
+      "pricing_label": "Visiting a farmers market",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Visiting a farmers market",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9013.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "72",
+      "soi_subsector": "Restaurants (full & limited service) and drinking places",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "11-9013.00",
+        "title": "Farmers, Ranchers, and Other Agricultural Managers",
+        "gate": "soft",
+        "license": false,
+        "education": null
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-thrill",
+      "dome_label": "Adrenaline / thrill ride",
+      "dome_branch": "play",
+      "pricing_label": "Adrenaline / thrill ride",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Adrenaline / thrill ride",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "25-3021.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "car-1952",
+      "dome_label": "Backpacking / gap years / exploring",
+      "dome_branch": "play",
+      "pricing_label": "Travel / exploring a new place",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Travel / exploring a new place",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-7012.00",
+        "41-3041.00",
+        "27-3043.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-board-1995",
+      "dome_label": "Board games / game nights",
+      "dome_branch": "play",
+      "pricing_label": "Board games / Games night",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Board games / Games night",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1255.01",
+        "11-9072.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "entertainment_media",
+        "creative_arts",
+        "community_social"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "15-1255.01",
+        "title": "Video Game Designers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-djing-live",
+      "dome_label": "DJing / playing a set for a crowd",
+      "dome_branch": "play",
+      "pricing_label": "DJing / playing a set for a crowd",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "DJing / playing a set for a crowd",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "dj-producer",
+      "budget_title": "DJ / Music Producer",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2041.00",
+        "27-4014.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Performing arts, spectator sports, and related industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2041.00",
+        "title": "Music Directors and Composers",
+        "gate": "none",
+        "license": false,
+        "education": "Master's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "1.6M sole props with $8K avg net. Highly bimodal: includes professional performers earning $50K+ and hobbyist side-income filers earning near $0. The average masks extreme distribution. Most earn very little, few earn a lot.",
+      "soi_gate_guidance": "No credential gates, but income is highly bimodal. Treat the avg as optimistic for newcomers."
+    },
+    {
+      "dome_id": "sub-toy-1932",
+      "dome_label": "LEGO / model kits / building",
+      "dome_branch": "play",
+      "pricing_label": "LEGO / construction toys",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "LEGO / construction toys",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1021.00",
+        "27-1012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "creative_arts",
+        "entertainment_media",
+        "education_training"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1021.00",
+        "title": "Commercial and Industrial Designers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-chance-2003",
+      "dome_label": "Poker / card games",
+      "dome_branch": "play",
+      "pricing_label": "Poker",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Poker",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "39-3012.00"
+      ],
+      "eim_industries": [
+        "entertainment_media"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-3012.00",
+        "title": "Gambling and Sports Book Writers and Runners",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-puzzles",
+      "dome_label": "Puzzles / escape rooms",
+      "dome_branch": "play",
+      "pricing_label": "Puzzles / escape rooms",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Puzzles / escape rooms",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9072.00",
+        "15-1255.01",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-sport-1871",
+      "dome_label": "Team sports / pickup games",
+      "dome_branch": "play",
+      "pricing_label": "Playing team sport",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Playing team sport",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "27-2022.00",
+        "27-2021.00",
+        "39-9032.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "sports_fitness",
+        "entertainment_media"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2022.00",
+        "title": "Coaches and Scouts",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-travel",
+      "dome_label": "Travel / exploring a new place",
+      "dome_branch": "play",
+      "pricing_label": "Travel / exploring a new place",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Travel / exploring a new place",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-7012.00",
+        "41-3041.00",
+        "27-3043.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "play-1972",
+      "dome_label": "Video games / PC gaming",
+      "dome_branch": "play",
+      "pricing_label": "Playing video games",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Playing video games",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "videographer",
+      "budget_title": "Videographer / Content Creator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1255.01",
+        "15-1252.00",
+        "27-2021.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "entertainment_media",
+        "tech_digital"
+      ],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2021.00",
+        "title": "Athletes and Sports Competitors",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-sport-1936",
+      "dome_label": "Watching live sport",
+      "dome_branch": "play",
+      "pricing_label": "Watching live sport",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Watching live sport",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-3023.00",
+        "27-2023.00",
+        "13-1011.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "71",
+      "soi_subsector": "Amusement, gambling, and recreation industries",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3023.00",
+        "title": "News Analysts, Reporters, and Journalists",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1011.00",
+        "title": "Agents and Business Managers of Artists, Performers, and Athletes",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-proptech-2020",
+      "dome_label": "DIY construction / renovating",
+      "dome_branch": "shelter",
+      "pricing_label": "Renovating / building",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Renovating / building",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "47-2031.00",
+        "11-9021.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "23",
+      "soi_subsector": "Specialty trade contractors",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "47-2031.00",
+        "title": "Carpenters",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-communal-2017",
+      "dome_label": "Expat life / living abroad",
+      "dome_branch": "shelter",
+      "pricing_label": "Living abroad",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Living abroad",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9141.00",
+        "39-7012.00",
+        "11-9151.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "community_social",
+        "tech_digital"
+      ],
+      "primary_naics": "23",
+      "soi_subsector": "Specialty trade contractors",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "11-9151.00",
+        "title": "Social and Community Service Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-hosting-home",
+      "dome_label": "Hosting people in your home",
+      "dome_branch": "shelter",
+      "pricing_label": "Hosting people in your home",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Hosting people in your home",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "11-9141.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "72",
+      "soi_subsector": "Accommodation",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "11-9141.00",
+        "title": "Property, Real Estate, and Community Association Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes large hotel/motel operators (asset-heavy, high gross) and small Airbnb/retreat hosts. Only 56% profitable. The $115K avg gross reflects asset businesses with high fixed costs. Service-based retreat facilitators should use 'mental health practitioners' or 'educational services' SOI subsector instead.",
+      "soi_gate_guidance": "Asset business. Requires property/lease. Not comparable to service-based wellness businesses. Tagged business_type: asset."
+    },
+    {
+      "dome_id": "exp-interior-design",
+      "dome_label": "Interior / spatial design",
+      "dome_branch": "shelter",
+      "pricing_label": "Interior / spatial design",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Interior / spatial design",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "interior-designer",
+      "budget_title": "Interior Designer",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1025.00",
+        "27-1027.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Architectural services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1025.00",
+        "title": "Interior Designers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-making",
+      "dome_label": "Making something with your hands",
+      "dome_branch": "shelter",
+      "pricing_label": "Making something with your hands",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Making something with your hands",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1012.00",
+        "51-7011.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "23",
+      "soi_subsector": "Specialty trade contractors",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1012.00",
+        "title": "Craft Artists",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-alt-2011",
+      "dome_label": "Van life / nomad culture",
+      "dome_branch": "shelter",
+      "pricing_label": "Van life",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Van life",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "39-7012.00",
+        "47-2031.00",
+        "27-3043.00"
+      ],
+      "eim_industries": [
+        "travel_adventure",
+        "creative_arts",
+        "entertainment_media"
+      ],
+      "primary_naics": "23",
+      "soi_subsector": "Specialty trade contractors",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-nature-stillness",
+      "dome_label": "Being in nature without an activity",
+      "dome_branch": "sleep",
+      "pricing_label": "Being in nature without an activity",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Being in nature without an activity",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-7012.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-7012.00",
+        "title": "Travel Guides",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "sub-states-1954",
+      "dome_label": "Float tanks / sensory deprivation",
+      "dome_branch": "sleep",
+      "pricing_label": "Float tank / sensory deprivation",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Float tank / sensory deprivation",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "39-9032.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [
+        "wellness"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "sub-dream-1975",
+      "dome_label": "Lucid dreaming / dream journaling",
+      "dome_branch": "sleep",
+      "pricing_label": "Lucid dreaming",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Lucid dreaming",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "breathwork-facilitator",
+      "indie_earnings_title": "Breathwork / Retreat Facilitator",
+      "soc_codes": [
+        "25-3021.00",
+        "39-9032.00"
+      ],
+      "eim_industries": [
+        "wellness",
+        "education_training",
+        "entertainment_media"
+      ],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "39-9032.00",
+        "title": "Recreation Workers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "sub-sleep-2017",
+      "dome_label": "Rest / sleep",
+      "dome_branch": "sleep",
+      "pricing_label": "Intentional napping",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Intentional napping",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [],
+      "eim_industries": [],
+      "primary_naics": "62",
+      "soi_subsector": "Other ambulatory health care services",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Sleep/rest content creator or sleep coaching. Intentional napping is priced.",
+      "soi_blended": true,
+      "soi_blended_note": "Includes licensed ambulance/paramedic services alongside unlicensed alternative health practitioners (acupuncture, naturopathy, midwifery). Blended average across different credential levels.",
+      "soi_gate_guidance": "Check easiest_entry.gate for your specific occupation's credential requirement."
+    },
+    {
+      "dome_id": "exp-fashion-design",
+      "dome_label": "Creating something others wear or use",
+      "dome_branch": "status",
+      "pricing_label": "Fashion design",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Fashion design",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1022.00",
+        "27-1024.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "31-33",
+      "soi_subsector": "Apparel",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1022.00",
+        "title": "Fashion Designers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-choosing-style",
+      "dome_label": "Dressing in a style you love",
+      "dome_branch": "status",
+      "pricing_label": "Wearing clothes that express who you are",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Wearing clothes that express who you are",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1022.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "44-45",
+      "soi_subsector": "Clothing and accessories retailers",
+      "business_type": "asset",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1022.00",
+        "title": "Fashion Designers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-tattoo",
+      "dome_label": "Marking your body with something meaningful",
+      "dome_branch": "status",
+      "pricing_label": "Tattoo / body art / piercings",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Tattoo / body art / piercings",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "81",
+      "soi_subsector": "Personal and laundry services",
+      "business_type": "hybrid",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1012.00",
+        "title": "Craft Artists",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-quilting",
+      "dome_label": "Quilting / textile crafts",
+      "dome_branch": "status",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "44-45",
+      "soi_subsector": "Clothing and accessories retailers",
+      "business_type": "asset",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Quilting/craft content creator. Product sales (Etsy) + tutorials + community.",
+      "easiest_entry": {
+        "soc": "27-1012.00",
+        "title": "Craft Artists",
+        "gate": "none",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-sewing",
+      "dome_label": "Sewing / tailoring",
+      "dome_branch": "status",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "51-6052.00",
+        "27-1022.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "44-45",
+      "soi_subsector": "Clothing and accessories retailers",
+      "business_type": "asset",
+      "content_business": true,
+      "content_soi_subsector": "Broadcasting and content providers and telecommunications",
+      "content_naics": "51",
+      "content_note": "Sewing/tailoring content creator. Also viable as custom service but not in pricing file.",
+      "easiest_entry": {
+        "soc": "51-6052.00",
+        "title": "Tailors, Dressmakers, and Custom Sewers",
+        "gate": "none",
+        "license": false,
+        "education": "High school diploma or GED"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-acting",
+      "dome_label": "Acting / improv / theatre",
+      "dome_branch": "story",
+      "pricing_label": "Acting / improv / theatre",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Acting / improv / theatre",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2012.00",
+        "25-3021.00",
+        "25-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2012.00",
+        "title": "Producers and Directors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-1121.00",
+        "title": "Art, Drama, and Music Teachers, Postsecondary",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-attending-workshop",
+      "dome_label": "Attending a workshop / class",
+      "dome_branch": "story",
+      "pricing_label": "Teaching / facilitating a workshop",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Teaching / facilitating a workshop",
+      "revenue_model_confidence": "medium",
+      "budget_slug": "workshop-facilitator",
+      "budget_title": "Workshop Facilitator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Educational services",
+      "content_naics": "61",
+      "content_note": "Workshop reviewer/curator content, or flip to facilitating. Use Teaching pricing for the facilitator path.",
+      "easiest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-coaching",
+      "dome_label": "Coaching / mentoring someone",
+      "dome_branch": "story",
+      "pricing_label": "Coaching / mentoring someone",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Coaching / mentoring someone",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "life-coach",
+      "budget_title": "Life Coach / Wellness Coach",
+      "indie_earnings_slug": "life-career-coach",
+      "indie_earnings_title": "Life / Career Coach",
+      "soc_codes": [
+        "13-1111.00",
+        "21-1012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Management, scientific, and technical consulting services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "13-1111.00",
+        "title": "Management Analysts",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "21-1012.00",
+        "title": "Educational, Guidance, and Career Counselors and Advisors",
+        "gate": "hard",
+        "license": true,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-creative-writing",
+      "dome_label": "Creative writing",
+      "dome_branch": "story",
+      "pricing_label": "Creative writing",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Creative writing",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "writer",
+      "budget_title": "Writer / Journalist",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-3043.00",
+        "27-3043.05",
+        "27-3041.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-video-2005",
+      "dome_label": "Filming / editing / publishing videos",
+      "dome_branch": "story",
+      "pricing_label": "Creating / editing video",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Creating / editing video",
+      "revenue_model_confidence": "high",
+      "budget_slug": "videographer",
+      "budget_title": "Videographer / Content Creator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-4031.00",
+        "27-4032.00",
+        "27-2012.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "entertainment_media",
+        "education_training",
+        "creative_arts"
+      ],
+      "primary_naics": "51",
+      "soi_subsector": "Motion picture and sound recording",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-4031.00",
+        "title": "Camera Operators, Television, Video, and Film",
+        "gate": "none",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-cinema",
+      "dome_label": "Going to the cinema / a great film",
+      "dome_branch": "story",
+      "pricing_label": "Going to the cinema / watching a great film",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Going to the cinema / watching a great film",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-written-1999",
+      "dome_label": "Journaling / personal writing",
+      "dome_branch": "story",
+      "pricing_label": "Journaling / writing",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Journaling / writing",
+      "revenue_model_confidence": "high",
+      "budget_slug": "writer",
+      "budget_title": "Writer / Journalist",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-3043.00",
+        "27-3043.05",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-oral-2015",
+      "dome_label": "Live music / concerts / festivals",
+      "dome_branch": "story",
+      "pricing_label": "Live music / concerts / festivals",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Live music / concerts / festivals",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "13-1121.00",
+        "27-2012.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2012.00",
+        "title": "Producers and Directors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "media-2018",
+      "dome_label": "Making Reels / TikToks / short videos",
+      "dome_branch": "story",
+      "pricing_label": "Creating short-form video (Reels, TikTok)",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Creating short-form video (Reels, TikTok)",
+      "revenue_model_confidence": "high",
+      "budget_slug": "videographer",
+      "budget_title": "Videographer / Content Creator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-4031.00",
+        "27-4032.00",
+        "11-2011.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "entertainment_media",
+        "creative_arts"
+      ],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-4031.00",
+        "title": "Camera Operators, Television, Video, and Film",
+        "gate": "none",
+        "license": false,
+        "education": "Associate's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-craft-1880",
+      "dome_label": "Painting / pottery / art workshops",
+      "dome_branch": "story",
+      "pricing_label": "Art class / painting / pottery",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Art class / painting / pottery",
+      "revenue_model_confidence": "high",
+      "budget_slug": "workshop-facilitator",
+      "budget_title": "Workshop Facilitator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1013.00",
+        "27-1012.00",
+        "25-3021.00",
+        "29-1129.01"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1013.00",
+        "title": "Fine Artists, Including Painters, Sculptors, and Illustrators",
+        "gate": "none",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "hardest_entry": {
+        "soc": "29-1129.01",
+        "title": "Art Therapists",
+        "gate": "hard",
+        "license": true,
+        "education": "Master's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "media-1826",
+      "dome_label": "Photography / visual storytelling",
+      "dome_branch": "story",
+      "pricing_label": "Photography / videography",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Photography / videography",
+      "revenue_model_confidence": "high",
+      "budget_slug": "photographer",
+      "budget_title": "Photographer",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-4021.00",
+        "25-3021.00",
+        "27-4031.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Specialized design services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-4021.00",
+        "title": "Photographers",
+        "gate": "none",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "media-1954",
+      "dome_label": "Playing an instrument / making music",
+      "dome_branch": "story",
+      "pricing_label": "Playing a musical instrument",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Playing a musical instrument",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2041.00",
+        "25-3021.00",
+        "29-1129.02",
+        "27-4014.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2041.00",
+        "title": "Music Directors and Composers",
+        "gate": "none",
+        "license": false,
+        "education": "Master's degree"
+      },
+      "hardest_entry": {
+        "soc": "29-1129.02",
+        "title": "Music Therapists",
+        "gate": "hard",
+        "license": true,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-audio-2005",
+      "dome_label": "Podcasts / audiobooks",
+      "dome_branch": "story",
+      "pricing_label": "Listening to podcasts",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Listening to podcasts",
+      "revenue_model_confidence": "high",
+      "budget_slug": "podcast-host",
+      "budget_title": "Podcast Host",
+      "indie_earnings_slug": "podcast-host",
+      "indie_earnings_title": "Podcast Host",
+      "soc_codes": [
+        "27-3011.00",
+        "27-4014.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "entertainment_media",
+        "education_training"
+      ],
+      "primary_naics": "51",
+      "soi_subsector": "Broadcasting and content providers and telecommunications",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3011.00",
+        "title": "Broadcast Announcers and Radio Disc Jockeys",
+        "gate": "none",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-public-speaking",
+      "dome_label": "Public speaking / presenting",
+      "dome_branch": "story",
+      "pricing_label": "Public speaking / presenting",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Public speaking / presenting",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": "podcast-host",
+      "indie_earnings_title": "Podcast Host",
+      "soc_codes": [
+        "25-3021.00",
+        "27-3011.00",
+        "13-1121.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3011.00",
+        "title": "Broadcast Announcers and Radio Disc Jockeys",
+        "gate": "none",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "hardest_entry": {
+        "soc": "13-1121.00",
+        "title": "Meeting, Convention, and Event Planners",
+        "gate": "soft",
+        "license": false,
+        "education": "Some college courses"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-rapping",
+      "dome_label": "Rapping / freestyle",
+      "dome_branch": "story",
+      "pricing_label": "Rapping / freestyle",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Rapping / freestyle",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2041.00",
+        "27-3043.05",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2041.00",
+        "title": "Music Directors and Composers",
+        "gate": "none",
+        "license": false,
+        "education": "Master's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-written-1719",
+      "dome_label": "Reading novels",
+      "dome_branch": "story",
+      "pricing_label": "Reading a novel",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Reading a novel",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-3043.00",
+        "27-3041.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [
+        "creative_arts",
+        "entertainment_media",
+        "education_training"
+      ],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-research",
+      "dome_label": "Researching / going down rabbit holes",
+      "dome_branch": "story",
+      "pricing_label": "Researching / going down rabbit holes",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Researching / going down rabbit holes",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "13-1161.00",
+        "25-3021.00",
+        "27-3043.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-3043.00",
+        "title": "Writers and Authors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-selling",
+      "dome_label": "Selling / pitching",
+      "dome_branch": "story",
+      "pricing_label": "Selling / pitching",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Selling / pitching",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "41-3091.00",
+        "11-2022.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Advertising and related services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "41-3091.00",
+        "title": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-singing",
+      "dome_label": "Singing",
+      "dome_branch": "story",
+      "pricing_label": "Singing",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Singing",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2041.00",
+        "25-3021.00",
+        "29-1129.02"
+      ],
+      "eim_industries": [],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2041.00",
+        "title": "Music Directors and Composers",
+        "gate": "none",
+        "license": false,
+        "education": "Master's degree"
+      },
+      "hardest_entry": {
+        "soc": "29-1129.02",
+        "title": "Music Therapists",
+        "gate": "hard",
+        "license": true,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "sub-oral-1860",
+      "dome_label": "Stand-up comedy / open mic",
+      "dome_branch": "story",
+      "pricing_label": "Stand-up comedy",
+      "pricing_confidence": "high",
+      "revenue_model_label": "Stand-up comedy",
+      "revenue_model_confidence": "high",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-2012.00",
+        "25-3021.00",
+        "27-3043.05"
+      ],
+      "eim_industries": [
+        "entertainment_media"
+      ],
+      "primary_naics": "51",
+      "soi_subsector": "Publishing industries",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-2012.00",
+        "title": "Producers and Directors",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-teaching",
+      "dome_label": "Teaching / facilitating a workshop",
+      "dome_branch": "story",
+      "pricing_label": "Teaching / facilitating a workshop",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Teaching / facilitating a workshop",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "workshop-facilitator",
+      "budget_title": "Workshop Facilitator",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "25-3021.00",
+        "25-3099.00",
+        "13-1121.00",
+        "11-9072.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "61",
+      "soi_subsector": "Educational services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "11-9072.00",
+        "title": "Entertainment and Recreation Managers, Except Gambling",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": true,
+      "soi_blended_note": "862K sole props with $5.7K avg net. Includes everything from tutors to private school operators. The low average reflects many part-time tutors and side-income teachers. Full-time independent educators likely earn $20-40K.",
+      "soi_gate_guidance": "76% profitable but very low average. The subsector is diluted by part-timers. Full-time educators outperform the average significantly."
+    },
+    {
+      "dome_id": "exp-coding",
+      "dome_label": "Coding / building software",
+      "dome_branch": "tools",
+      "pricing_label": "Coding / building software",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Coding / building software",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1252.00",
+        "15-1254.00",
+        "15-1255.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Computer systems design services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "15-1252.00",
+        "title": "Software Developers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-graphic-design",
+      "dome_label": "Graphic design",
+      "dome_branch": "tools",
+      "pricing_label": "Graphic design",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Graphic design",
+      "revenue_model_confidence": "exact",
+      "budget_slug": "graphic-designer",
+      "budget_title": "Graphic Designer",
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-1024.00",
+        "15-1255.00",
+        "27-1011.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Specialized design services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "27-1024.00",
+        "title": "Graphic Designers",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-investing",
+      "dome_label": "Investing / trading",
+      "dome_branch": "tools",
+      "pricing_label": "Investing / trading",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Investing / trading",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "13-2051.00",
+        "41-3031.00",
+        "11-3031.03",
+        "13-2052.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "52",
+      "soi_subsector": "Other financial investment activities (investment advice)",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "41-3031.00",
+        "title": "Securities, Commodities, and Financial Services Sales Agents",
+        "gate": "none",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "13-2052.00",
+        "title": "Personal Financial Advisors",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-learning-tech",
+      "dome_label": "Learning new technologies",
+      "dome_branch": "tools",
+      "pricing_label": "Coding / building software",
+      "pricing_confidence": "medium",
+      "revenue_model_label": "Coding / building software",
+      "revenue_model_confidence": "medium",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1252.00",
+        "15-1212.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Computer systems design services",
+      "business_type": "service",
+      "content_business": true,
+      "content_soi_subsector": "Computer systems design services",
+      "content_naics": "54",
+      "content_note": "Tech educator/content creator. Tutorials, reviews, courses. Use Coding pricing for freelance tech path.",
+      "easiest_entry": {
+        "soc": "15-1252.00",
+        "title": "Software Developers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    },
+    {
+      "dome_id": "exp-spreadsheets",
+      "dome_label": "Spreadsheets / data",
+      "dome_branch": "tools",
+      "pricing_label": "Spreadsheets / data",
+      "pricing_confidence": "exact",
+      "revenue_model_label": "Spreadsheets / data",
+      "revenue_model_confidence": "exact",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-2051.00",
+        "15-2051.01",
+        "13-2011.00",
+        "25-3021.00"
+      ],
+      "eim_industries": [],
+      "primary_naics": "54",
+      "soi_subsector": "Computer systems design services",
+      "business_type": "service",
+      "content_business": false,
+      "easiest_entry": {
+        "soc": "15-2051.00",
+        "title": "Data Scientists",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "hardest_entry": {
+        "soc": "25-3021.00",
+        "title": "Self-Enrichment Teachers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      },
+      "soi_blended": false
+    }
+  ]
+}

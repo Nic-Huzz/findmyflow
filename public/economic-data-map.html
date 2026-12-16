@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Economic Data Map — FindMyFlow</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: radial-gradient(ellipse at center, #0d0a1a 0%, #07060b 65%);
+      color: #e0e0e0;
+      font-family: 'Inter', -apple-system, system-ui, sans-serif;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #5e17eb, #E9A23B);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.3rem;
+    }
+    .subtitle {
+      text-align: center;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    /* Section headers */
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #E9A23B;
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid rgba(233,162,59,0.2);
+    }
+
+    /* Flow diagram */
+    .flow {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin: 1.5rem 0;
+    }
+    .flow-step {
+      display: flex;
+      align-items: stretch;
+      gap: 0;
+    }
+    .flow-left {
+      width: 220px;
+      min-width: 220px;
+      padding: 0.8rem 1rem;
+      background: rgba(94,23,235,0.08);
+      border: 1px solid rgba(94,23,235,0.25);
+      border-radius: 10px 0 0 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #c4b5fd;
+    }
+    .flow-left .label { color: rgba(255,255,255,0.35); font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.2rem; }
+    .flow-mid {
+      width: 40px;
+      min-width: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(233,162,59,0.5);
+      font-size: 1.2rem;
+    }
+    .flow-right {
+      flex: 1;
+      padding: 0.8rem 1rem;
+      background: rgba(233,162,59,0.05);
+      border: 1px solid rgba(233,162,59,0.15);
+      border-radius: 0 10px 10px 0;
+    }
+    .flow-right .files {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+    .file-tag {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.65rem;
+      font-weight: 600;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+    .file-tag.grade-a { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.3); }
+    .file-tag.grade-b { background: rgba(251,191,36,0.1); color: #fbbf24; border: 1px solid rgba(251,191,36,0.2); }
+    .file-tag.grade-c { background: rgba(239,68,68,0.1); color: #f87171; border: 1px solid rgba(239,68,68,0.2); }
+    .file-tag.bridge { background: rgba(139,92,246,0.15); color: #a78bfa; border: 1px solid rgba(139,92,246,0.3); }
+    .flow-right .output { margin-top: 0.4rem; font-size: 0.7rem; color: rgba(255,255,255,0.5); }
+    .flow-connector {
+      display: flex;
+      justify-content: center;
+      padding: 0.15rem 0;
+    }
+    .flow-connector .arrow { color: rgba(255,255,255,0.15); font-size: 0.8rem; }
+
+    /* Join keys */
+    .keys-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+    .key-card {
+      padding: 0.7rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .key-card .key-name { font-size: 0.7rem; font-weight: 700; color: #c4b5fd; }
+    .key-card .key-example { font-size: 0.6rem; color: rgba(255,255,255,0.3); font-family: monospace; margin-top: 0.2rem; }
+    .key-card .key-files { font-size: 0.55rem; color: rgba(255,255,255,0.25); margin-top: 0.3rem; line-height: 1.4; }
+
+    /* File inventory */
+    .file-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+    .file-card {
+      padding: 0.7rem 0.8rem;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 8px;
+    }
+    .file-card .fc-name { font-size: 0.7rem; font-weight: 700; font-family: monospace; }
+    .file-card .fc-name.ga { color: #4ade80; }
+    .file-card .fc-name.med { color: #fbbf24; }
+    .file-card .fc-name.fw { color: #818cf8; }
+    .file-card .fc-name.br { color: #a78bfa; }
+    .file-card .fc-source { font-size: 0.6rem; color: rgba(255,255,255,0.35); margin-top: 0.15rem; }
+    .file-card .fc-fields { font-size: 0.6rem; color: rgba(255,255,255,0.25); margin-top: 0.3rem; }
+    .file-card .fc-rows { font-size: 0.6rem; color: rgba(255,255,255,0.4); font-weight: 600; }
+
+    /* Country routing */
+    .route-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+    .route-card {
+      padding: 0.6rem;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .route-card .rc-country { font-size: 0.8rem; font-weight: 700; }
+    .route-card .rc-strategy { font-size: 0.6rem; color: rgba(255,255,255,0.4); margin-top: 0.2rem; }
+    .route-card .rc-currency { font-size: 0.75rem; font-weight: 700; color: #E9A23B; margin-top: 0.3rem; }
+    .route-card.single { border-color: rgba(34,197,94,0.3); }
+    .route-card.average { border-color: rgba(251,191,36,0.3); }
+
+    /* Band assembly */
+    .band {
+      margin: 1.5rem 0;
+      border-left: 3px solid rgba(94,23,235,0.4);
+    }
+    .band-layer {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+    }
+    .band-layer:last-child { border-bottom: none; }
+    .bl-label {
+      width: 160px;
+      min-width: 160px;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+    .bl-label.employed { color: #60a5fa; }
+    .bl-label.quals { color: #a78bfa; }
+    .bl-label.selfstart { color: #4ade80; }
+    .bl-label.rates { color: #fbbf24; }
+    .bl-label.model { color: #f472b6; }
+    .bl-label.startup { color: #fb923c; }
+    .bl-label.estimate { color: #E9A23B; }
+    .bl-label.living { color: #22d3ee; }
+    .bl-sources { flex: 1; font-size: 0.6rem; color: rgba(255,255,255,0.35); }
+    .bl-grade { font-size: 0.55rem; padding: 0.1rem 0.4rem; border-radius: 3px; font-weight: 700; }
+    .bl-grade.a { background: rgba(34,197,94,0.15); color: #4ade80; }
+    .bl-grade.b { background: rgba(251,191,36,0.1); color: #fbbf24; }
+    .bl-grade.c { background: rgba(239,68,68,0.1); color: #f87171; }
+
+    /* Blindspots */
+    .blindspots {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+    .bs-card {
+      padding: 0.6rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.65rem;
+    }
+    .bs-card.know { background: rgba(34,197,94,0.06); border: 1px solid rgba(34,197,94,0.15); }
+    .bs-card.know .bs-title { color: #4ade80; }
+    .bs-card.gap { background: rgba(239,68,68,0.04); border: 1px solid rgba(239,68,68,0.12); }
+    .bs-card.gap .bs-title { color: #f87171; }
+    .bs-title { font-weight: 700; font-size: 0.7rem; margin-bottom: 0.3rem; }
+    .bs-item { color: rgba(255,255,255,0.35); padding: 0.1rem 0; }
+
+    /* Legend */
+    .legend {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin: 1rem 0;
+      flex-wrap: wrap;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.6rem;
+      color: rgba(255,255,255,0.4);
+    }
+    .legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
+    }
+    .legend-dot.ga { background: #4ade80; }
+    .legend-dot.med { background: #fbbf24; }
+    .legend-dot.fw { background: #818cf8; }
+    .legend-dot.br { background: #a78bfa; }
+
+    /* Data stacks */
+    .stacks-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.8rem;
+      margin: 1rem 0;
+    }
+    .stack {
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .stack:hover { transform: translateY(-2px); }
+    .stack-layer {
+      padding: 0.5rem 0.6rem;
+      border: 1px solid;
+      position: relative;
+      transition: all 0.3s;
+    }
+    .stack-layer .sl-label {
+      font-size: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      opacity: 0.5;
+      margin-bottom: 0.15rem;
+    }
+    .stack-layer .sl-value {
+      font-size: 0.65rem;
+      font-weight: 600;
+    }
+    .stack-layer .sl-detail {
+      font-size: 0.55rem;
+      opacity: 0.5;
+      margin-top: 0.1rem;
+    }
+    /* Layer 1: Experience (base) */
+    .stack-layer.l-exp {
+      background: rgba(94,23,235,0.12);
+      border-color: rgba(94,23,235,0.35);
+      border-radius: 0 0 8px 8px;
+      z-index: 1;
+    }
+    .stack-layer.l-exp .sl-value { color: #c4b5fd; }
+    /* Layer 2: Careers */
+    .stack-layer.l-career {
+      background: rgba(59,130,246,0.08);
+      border-color: rgba(59,130,246,0.25);
+      z-index: 2;
+    }
+    .stack-layer.l-career .sl-value { color: #93c5fd; }
+    /* Layer 3: Self-starter / sole prop */
+    .stack-layer.l-biz {
+      background: rgba(34,197,94,0.08);
+      border-color: rgba(34,197,94,0.25);
+      z-index: 3;
+    }
+    .stack-layer.l-biz .sl-value { color: #86efac; }
+    /* Layer 4: Independent pricing */
+    .stack-layer.l-price {
+      background: rgba(233,162,59,0.08);
+      border-color: rgba(233,162,59,0.25);
+      border-radius: 8px 8px 0 0;
+      z-index: 4;
+    }
+    .stack-layer.l-price .sl-value { color: #E9A23B; }
+    /* Expanded state */
+    .stack.expanded .sl-detail { display: block; }
+    .stack:not(.expanded) .sl-detail { display: none; }
+    .stack:not(.expanded) .stack-layer.l-career .sl-value { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* Gate badge */
+    .gate-badge {
+      display: inline-block;
+      padding: 0.05rem 0.3rem;
+      border-radius: 3px;
+      font-size: 0.5rem;
+      font-weight: 700;
+      margin-left: 0.3rem;
+    }
+    .gate-badge.none { background: rgba(34,197,94,0.2); color: #4ade80; }
+    .gate-badge.soft { background: rgba(251,191,36,0.2); color: #fbbf24; }
+    .gate-badge.hard { background: rgba(239,68,68,0.2); color: #f87171; }
+    /* Blended warning */
+    .blended-dot {
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #fbbf24;
+      margin-left: 0.3rem;
+      vertical-align: middle;
+    }
+
+    /* Earning strategy */
+    .strategy-box {
+      margin: 1.5rem 0;
+      padding: 1rem;
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 10px;
+    }
+    .strategy-box h3 { font-size: 0.85rem; color: #E9A23B; margin-bottom: 0.6rem; }
+    .strat-layers { display: flex; gap: 0.5rem; margin: 0.5rem 0; }
+    .strat-layer {
+      flex: 1;
+      padding: 0.6rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .strat-layer h4 { font-size: 0.7rem; font-weight: 700; margin-bottom: 0.3rem; }
+    .strat-layer p { font-size: 0.6rem; color: rgba(255,255,255,0.4); line-height: 1.4; }
+    .strat-layer.bench h4 { color: #4ade80; }
+    .strat-layer.bench { background: rgba(34,197,94,0.04); border-color: rgba(34,197,94,0.15); }
+    .strat-layer.est h4 { color: #E9A23B; }
+    .strat-layer.est { background: rgba(233,162,59,0.04); border-color: rgba(233,162,59,0.15); }
+    .strat-layer.anch h4 { color: #60a5fa; }
+    .strat-layer.anch { background: rgba(59,130,246,0.04); border-color: rgba(59,130,246,0.15); }
+    .strat-warn { font-size: 0.6rem; color: rgba(239,68,68,0.6); margin-top: 0.5rem; font-style: italic; }
+
+    @media (max-width: 768px) {
+      .stacks-container { grid-template-columns: repeat(2, 1fr); }
+      .keys-grid { grid-template-columns: repeat(2, 1fr); }
+      .file-grid { grid-template-columns: 1fr; }
+      .route-grid { grid-template-columns: repeat(3, 1fr); }
+      .blindspots { grid-template-columns: 1fr; }
+      .flow-left { width: 150px; min-width: 150px; }
+      .bl-label { width: 120px; min-width: 120px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Economic Data Map</h1>
+    <p class="subtitle">How all data sources connect in the Economic Guidance System</p>
+
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot ga"></div> Grade A (government data)</div>
+      <div class="legend-item"><div class="legend-dot med"></div> Medium confidence (industry research)</div>
+      <div class="legend-item"><div class="legend-dot fw"></div> Framework (static config)</div>
+      <div class="legend-item"><div class="legend-dot br"></div> Bridge / index file</div>
+    </div>
+
+    <!-- DATA STACK VISUALIZATION -->
+    <div class="section-title">How Data Stacks Per Experience</div>
+    <p style="font-size:0.7rem;color:rgba(255,255,255,0.4);margin-bottom:1rem;">Each dome experience sits at the base. Career occupations, sole prop business data, and independent pricing layer on top. Tap any stack to expand.</p>
+
+    <div class="stacks-container" id="stacks"></div>
+
+    <!-- JOIN KEYS -->
+    <div class="section-title">5 Identifier Systems (bridged by economicCrosswalk.json)</div>
+    <div class="keys-grid">
+      <div class="key-card">
+        <div class="key-name">Dome Node ID</div>
+        <div class="key-example">sub-flexibility-1893</div>
+        <div class="key-files">voiceStems.js, domeToSocMapping.js, experienceIndustryMap.json</div>
+      </div>
+      <div class="key-card">
+        <div class="key-name">Experience Label</div>
+        <div class="key-example">'Yoga'</div>
+        <div class="key-files">experiencePricing.js, experienceRevenueModels.js</div>
+      </div>
+      <div class="key-card">
+        <div class="key-name">Role Slug</div>
+        <div class="key-example">'yoga-teacher'</div>
+        <div class="key-files">directEntryBudgets.js, independentEarningsData.json</div>
+      </div>
+      <div class="key-card">
+        <div class="key-name">SOC Code</div>
+        <div class="key-example">25-3021.00</div>
+        <div class="key-files">blsWageData.json, career-map-data.json, domeToSocMapping.js</div>
+      </div>
+      <div class="key-card">
+        <div class="key-name">NAICS Code</div>
+        <div class="key-example">62</div>
+        <div class="key-files">soiSolePropData.json, atoSolePropData.json, careerMapQualByNaics.json</div>
+      </div>
+    </div>
+
+    <!-- USER FLOW -->
+    <div class="section-title">User Journey to Earning Potential Band</div>
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-left"><div class="label">Step 1</div>Dome picks<br><span style="font-size:0.6rem;color:rgba(255,255,255,0.3)">User ticks experiences they love</span></div>
+        <div class="flow-mid">&#8594;</div>
+        <div class="flow-right">
+          <div class="files">
+            <span class="file-tag grade-a">domeToSocMapping.js</span>
+            <span class="file-tag bridge">economicCrosswalk.json</span>
+          </div>
+          <div class="output">Matched occupations (SOC), pricing labels, budget slugs</div>
+        </div>
+      </div>
+      <div class="flow-connector"><span class="arrow">&#8595;</span></div>
+
+      <div class="flow-step">
+        <div class="flow-left"><div class="label">Step 2</div>Category voice stems<br><span style="font-size:0.6rem;color:rgba(255,255,255,0.3)">4 questions about their unique angle</span></div>
+        <div class="flow-mid">&#8594;</div>
+        <div class="flow-right">
+          <div class="files">
+            <span class="file-tag grade-b">AI edge function</span>
+            <span class="file-tag grade-a">career-map-manual.json</span>
+          </div>
+          <div class="output">Top 2-3 NAICS industries recommended</div>
+        </div>
+      </div>
+      <div class="flow-connector"><span class="arrow">&#8595;</span></div>
+
+      <div class="flow-step">
+        <div class="flow-left"><div class="label">Step 3</div>User confirms industry<br><span style="font-size:0.6rem;color:rgba(255,255,255,0.3)">Taps AI recommendation</span></div>
+        <div class="flow-mid">&#8594;</div>
+        <div class="flow-right">
+          <div class="files"><span class="file-tag bridge">selected_naics stored on quest</span></div>
+          <div class="output">Industry locked for earning band calculations</div>
+        </div>
+      </div>
+      <div class="flow-connector"><span class="arrow">&#8595;</span></div>
+
+      <div class="flow-step">
+        <div class="flow-left"><div class="label">Step 4</div>Economics Screen<br><span style="font-size:0.6rem;color:rgba(255,255,255,0.3)">Q1: Path type<br>Q2: Credentials<br>Q3: Business model<br>Q4: Frequency</span></div>
+        <div class="flow-mid">&#8594;</div>
+        <div class="flow-right">
+          <div class="files">
+            <span class="file-tag bridge">economicCrosswalk.json</span>
+            <span class="file-tag grade-b">moneyModelLadder.js</span>
+            <span class="file-tag grade-b">experiencePricing.js</span>
+            <span class="file-tag grade-b">domeBusinessModels.js</span>
+          </div>
+          <div class="output">path_type, credential_status, business_model, frequency</div>
+        </div>
+      </div>
+      <div class="flow-connector"><span class="arrow">&#8595;</span></div>
+
+      <div class="flow-step">
+        <div class="flow-left"><div class="label">Output</div><strong>Earning Potential Band</strong><br><span style="font-size:0.6rem;color:rgba(255,255,255,0.3)">Personalised to their path, industry, model, and location</span></div>
+        <div class="flow-mid">&#8594;</div>
+        <div class="flow-right">
+          <div class="files">
+            <span class="file-tag grade-a">BLS wages</span>
+            <span class="file-tag grade-a">IRS/ATO sole prop</span>
+            <span class="file-tag grade-a">O*NET gates</span>
+            <span class="file-tag grade-b">experiencePricing</span>
+            <span class="file-tag grade-b">directEntryBudgets</span>
+            <span class="file-tag grade-b">livingCosts</span>
+          </div>
+          <div class="output">"2x group sessions/week x 10 people x $50 = $52K/yr. You need $22K in Bali. Covered from month 4."</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAND ASSEMBLY -->
+    <div class="section-title">Earning Potential Band — Layer by Layer</div>
+    <div class="band">
+      <div class="band-layer">
+        <div class="bl-label employed">Employed</div>
+        <div class="bl-sources">
+          blsWageData.json (992 occs) + career-map-data.json crossTab (7,963 rows)
+          <br>SOC x selected_naics = industry-specific wage
+        </div>
+        <span class="bl-grade a">Grade A</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label quals">Qualifications</div>
+        <div class="bl-sources">
+          careerMapQualByNaics.json (20 sectors) + occupationEducation.json (992 occs)
+          <br>economicCrosswalk.json easiest_entry / hardest_entry + soi_blended_note
+        </div>
+        <span class="bl-grade a">Grade A</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label selfstart">Self-Starter</div>
+        <div class="bl-sources">
+          soiSolePropData.json (151 US subsectors) or atoSolePropData.json (527 AU rows)
+          <br>avg gross, avg net, % profitable, business_type (service/asset/hybrid)
+        </div>
+        <span class="bl-grade a">Grade A</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label rates">Independent Rates</div>
+        <div class="bl-sources">
+          experiencePricing.js (94 experiences, 4 tiers) + independentEarningsData.json (5 roles)
+          <br>Session, group, retreat pricing for their specific experience
+        </div>
+        <span class="bl-grade b">Medium</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label model">Business Model</div>
+        <div class="bl-sources">
+          moneyModelLadder.js (7 levels) + businessModelEarnings.json (8 models)
+          <br>domeBusinessModels.js (readiness gates) + businessStages.js (progression)
+        </div>
+        <span class="bl-grade b">Framework</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label startup">Startup Cost</div>
+        <div class="bl-sources">
+          directEntryBudgets.js (24 roles, itemized equipment + certs + timeline)
+        </div>
+        <span class="bl-grade b">Medium</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label estimate">Personalised Estimate</div>
+        <div class="bl-sources">
+          Computed: Q3 deal size x Q4 frequency x assumed group size
+          <br>"2x group sessions/week x 10 people x $50 = $52K/yr"
+        </div>
+        <span class="bl-grade b">Computed</span>
+      </div>
+      <div class="band-layer">
+        <div class="bl-label living">Living Threshold</div>
+        <div class="bl-sources">
+          livingCosts.js (20+ locations, 3 tiers: bare/comfortable/premium)
+          <br>"You need $22K/yr in Bali. You're covered from month 4."
+        </div>
+        <span class="bl-grade b">Medium</span>
+      </div>
+    </div>
+
+    <!-- EARNING STRATEGY -->
+    <div class="section-title">Earning Estimate Strategy — Hybrid Approach</div>
+    <div class="strategy-box">
+      <h3>How we compute earning estimates across borders</h3>
+      <div class="strat-layers">
+        <div class="strat-layer bench">
+          <h4>Layer 1: Universal Benchmarks</h4>
+          <p>From US (IRS) + AU (ATO) tax data, averaged as ratios:</p>
+          <p style="margin-top:0.3rem;color:rgba(255,255,255,0.55);">
+            "78% of sole props in this space are profitable"<br>
+            "Net margin: ~51%"<br>
+            "Session rates: 4-12x hourly living cost"
+          </p>
+          <p style="margin-top:0.3rem;">These transfer across borders without currency conversion.</p>
+        </div>
+        <div class="strat-layer est">
+          <h4>Layer 2: Personalised Estimate</h4>
+          <p>From Economics Screen inputs x local session rates:</p>
+          <p style="margin-top:0.3rem;color:rgba(255,255,255,0.55);">
+            "2x group sessions/week x 10 people x [local rate]"<br>
+            Bali: 2x10x$30 = $31K<br>
+            London: 2x10xGBP40 = GBP42K
+          </p>
+          <p style="margin-top:0.3rem;">Session rates scale naturally with local purchasing power.</p>
+        </div>
+        <div class="strat-layer anch">
+          <h4>Layer 3: Employed Anchor</h4>
+          <p>BLS data (US) or ratio-adjusted for other markets:</p>
+          <p style="margin-top:0.3rem;color:rgba(255,255,255,0.55);">
+            "If employed: $47K (US) | Ratio: ~1.4x living"<br>
+            Applied locally: Melbourne A$64K, Berlin EUR 42K
+          </p>
+          <p style="margin-top:0.3rem;">Gives comparison: self-starting vs getting hired.</p>
+        </div>
+      </div>
+      <div class="strat-warn">Never show raw US dollars to non-US users. Never average absolute incomes across currencies. Use ratios for benchmarks, local session rates for estimates.</div>
+    </div>
+
+    <!-- COUNTRY ROUTING -->
+    <div class="section-title">Country Routing — Which Data Per Market</div>
+    <p style="font-size:0.7rem;color:rgba(255,255,255,0.4);margin-bottom:0.8rem;">Route by earning market (where clients are), not nationality. For markets without local data, use ratio benchmarks + local session rates from Economics Screen.</p>
+    <div class="route-grid">
+      <div class="route-card single">
+        <div class="rc-country">&#127482;&#127480; US</div>
+        <div class="rc-strategy">IRS SOI direct<br>+ BLS wages</div>
+        <div class="rc-currency">USD</div>
+      </div>
+      <div class="route-card single">
+        <div class="rc-country">&#127462;&#127482; Australia</div>
+        <div class="rc-strategy">ATO direct<br>+ ratio benchmarks</div>
+        <div class="rc-currency">AUD</div>
+      </div>
+      <div class="route-card average">
+        <div class="rc-country">&#127468;&#127463; UK</div>
+        <div class="rc-strategy">Ratio benchmarks<br>+ local session rates</div>
+        <div class="rc-currency">GBP</div>
+      </div>
+      <div class="route-card average">
+        <div class="rc-country">&#127466;&#127482; Europe</div>
+        <div class="rc-strategy">Ratio benchmarks<br>+ local session rates</div>
+        <div class="rc-currency">EUR</div>
+      </div>
+      <div class="route-card average">
+        <div class="rc-country">&#127758; Nomad</div>
+        <div class="rc-strategy">Ratio benchmarks<br>+ local session rates</div>
+        <div class="rc-currency">USD</div>
+      </div>
+    </div>
+
+    <!-- PPP PURCHASING POWER -->
+    <div class="section-title">Purchasing Power — What $30K Buys Globally</div>
+    <p style="font-size:0.7rem;color:rgba(255,255,255,0.4);margin-bottom:0.5rem;">US breathwork sole prop avg net: $29,827. PPP ratio shows how far that money goes locally. Source: World Bank 2023.</p>
+    <div style="overflow-x:auto;margin:1rem 0;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.65rem;">
+        <thead>
+          <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+            <th style="text-align:left;padding:0.4rem;color:rgba(255,255,255,0.5);">Country</th>
+            <th style="text-align:right;padding:0.4rem;color:rgba(255,255,255,0.5);">PPP Ratio</th>
+            <th style="text-align:right;padding:0.4rem;color:rgba(255,255,255,0.5);">$30K buys like...</th>
+            <th style="text-align:left;padding:0.4rem;color:rgba(255,255,255,0.5);">Meaning</th>
+          </tr>
+        </thead>
+        <tbody id="ppp-table"></tbody>
+      </table>
+    </div>
+
+    <!-- FILE INVENTORY -->
+    <div class="section-title">File Inventory</div>
+    <div class="file-grid">
+      <div class="file-card">
+        <div class="fc-name ga">soiSolePropData.json</div>
+        <div class="fc-source">IRS Statistics of Income, Tax Year 2023</div>
+        <div class="fc-rows">151 US industry subsectors</div>
+        <div class="fc-fields">returns, avg_gross, avg_net, pct_profitable, business_type, naics_sector</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name ga">atoSolePropData.json</div>
+        <div class="fc-source">ATO Taxation Statistics, Tax Year 2023-24</div>
+        <div class="fc-rows">527 AU industry rows (ANZSIC)</div>
+        <div class="fc-fields">individuals, avg_gross, avg_expenses, avg_net, margin_pct, naics_equivalent</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name ga">blsWageData.json</div>
+        <div class="fc-source">BLS OEWS May 2025</div>
+        <div class="fc-rows">992 US occupations</div>
+        <div class="fc-fields">median_annual, hourly, p10/p25/p75/p90, employment</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name ga">career-map-data.json</div>
+        <div class="fc-source">BLS + O*NET + Census SUSB</div>
+        <div class="fc-rows">831 occs + 7,963 crossTab rows</div>
+        <div class="fc-fields">wages, gates, openDoor, uniTax, paySpread, threeDayIncome</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name ga">careerMapQualByNaics.json</div>
+        <div class="fc-source">Aggregated from career-map-data.json</div>
+        <div class="fc-rows">20 NAICS sectors</div>
+        <div class="fc-fields">avg_pct_no_bachelors, gate_distribution, avg_self_employed_pct</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name ga">occupationEducation.json</div>
+        <div class="fc-source">O*NET 31.0</div>
+        <div class="fc-rows">992 occupations</div>
+        <div class="fc-fields">gate_tier, license_required, education_typical</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name med">experiencePricing.js</div>
+        <div class="fc-source">Industry research Aug-Sep 2026</div>
+        <div class="fc-rows">94 dome experiences</div>
+        <div class="fc-fields">employed, per_session, group_program, retreat (25-90% confidence)</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name med">independentEarningsData.json</div>
+        <div class="fc-source">ZipRecruiter, ICF/PwC, PTDC, BarBend</div>
+        <div class="fc-rows">5 roles only</div>
+        <div class="fc-fields">session rates, 4 earning tiers, data quality notes</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name med">directEntryBudgets.js</div>
+        <div class="fc-source">Industry research 2026</div>
+        <div class="fc-rows">24 experiential roles</div>
+        <div class="fc-fields">equipment, certs, months_to_first_gig, first_gig_rate</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name med">livingCosts.js</div>
+        <div class="fc-source">Nomad List, Expatistan, Numbeo 2026</div>
+        <div class="fc-rows">20+ locations</div>
+        <div class="fc-fields">bare_minimum, comfortable, premium (monthly USD)</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name fw">moneyModelLadder.js</div>
+        <div class="fc-source">Framework — 7 levels</div>
+        <div class="fc-rows">7 progression levels</div>
+        <div class="fc-fields">deal sizes, strategies, courage challenges per level</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name fw">domeToSocMapping.js</div>
+        <div class="fc-source">O*NET mapping</div>
+        <div class="fc-rows">95 dome nodes to 284 SOC codes</div>
+        <div class="fc-fields">soc, title, vector (do/guide/build)</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name br">economicCrosswalk.json v1.3</div>
+        <div class="fc-source">Master bridge file</div>
+        <div class="fc-rows">95 dome nodes mapped</div>
+        <div class="fc-fields">All 5 key systems + blended caveats + entry gates + content flags</div>
+      </div>
+      <div class="file-card">
+        <div class="fc-name br">economicGuidanceIndex.json</div>
+        <div class="fc-source">Branch mapping + country routing</div>
+        <div class="fc-rows">11 branches + 23 overrides</div>
+        <div class="fc-fields">branch to SOI sectors, experience overrides, country routing</div>
+      </div>
+    </div>
+
+    <!-- BLINDSPOTS -->
+    <div class="section-title">What We Know vs What We Don't</div>
+    <div class="blindspots">
+      <div class="bs-card know">
+        <div class="bs-title">What We Know (Grade A)</div>
+        <div class="bs-item">Employed wages per occupation (BLS, 992)</div>
+        <div class="bs-item">Employed wages per occupation per industry (7,963 rows)</div>
+        <div class="bs-item">US sole prop gross + net per industry (IRS, 151)</div>
+        <div class="bs-item">AU sole trader gross + net + margins (ATO, 527)</div>
+        <div class="bs-item">Credential requirements per occupation (O*NET, 992)</div>
+        <div class="bs-item">% who got in without a degree (BLS)</div>
+        <div class="bs-item">AI exposure per occupation (Anthropic data)</div>
+      </div>
+      <div class="bs-card gap">
+        <div class="bs-title">What We Don't Know</div>
+        <div class="bs-item">Independent earnings for most roles (only 5 of 94)</div>
+        <div class="bs-item">Time to sustainable profitability</div>
+        <div class="bs-item">Business failure/survival rates per niche</div>
+        <div class="bs-item">Content creator economics (bimodal, 85% earn $0)</div>
+        <div class="bs-item">UK/EU sole proprietor data (HMRC exists, not downloaded)</div>
+        <div class="bs-item">Non-US employed wage data (BLS is US only)</div>
+        <div class="bs-item">Occupation-level small business data</div>
+      </div>
+    </div>
+
+    <p style="text-align:center;color:rgba(255,255,255,0.15);font-size:0.6rem;margin-top:3rem;">FindMyFlow Economic Guidance System v1.0 — Dec 2026</p>
+  </div>
+
+  <script>
+    // Data stacks — 6 example experiences showing how data layers
+    const STACKS = [
+      {
+        exp: { id: "sub-breathwork-2015", label: "Breathwork / meditation", branch: "healing" },
+        careers: [
+          { title: "Self-Enrichment Teachers", wage: 46800, emp: "418K" },
+          { title: "Recreation Workers", wage: 36560, emp: "328K" },
+          { title: "Fitness & Wellness Coordinators", wage: 69770, emp: "25K" },
+        ],
+        biz: { subsector: "Mental health practitioners", returns: "328K", net: 29827, profitable: 78.8, type: "service" },
+        pricing: { label: "Yoga", rates: "$90-250/hr private, $25-90 group, $500-2K retreat" },
+        gate: "none", blended: true,
+      },
+      {
+        exp: { id: "exp-coding", label: "Coding / building software", branch: "tools" },
+        careers: [
+          { title: "Software Developers", wage: 135980, emp: "1.7M" },
+          { title: "Web Developers", wage: 92650, emp: "86K" },
+          { title: "Web & Digital Interface Designers", wage: 104000, emp: "129K" },
+        ],
+        biz: { subsector: "Computer systems design", returns: "318K", net: 19550, profitable: 70.4, type: "service" },
+        pricing: { label: "Coding", rates: "$50-100/hr freelance, $2-5K bootcamp, $500-1.5K workshop" },
+        gate: "soft", blended: false,
+      },
+      {
+        exp: { id: "exp-djing-live", label: "DJing / playing a set", branch: "play" },
+        careers: [
+          { title: "Music Directors & Composers", wage: 73710, emp: "47K" },
+          { title: "Sound Engineering Techs", wage: 73130, emp: "17K" },
+          { title: "Event Planners", wage: 61160, emp: "—" },
+        ],
+        biz: { subsector: "Performing arts", returns: "1.6M", net: 7865, profitable: 64.4, type: "service" },
+        pricing: { label: "DJing", rates: "$200-1K/gig, $50-100/lesson, $300-600 course" },
+        gate: "none", blended: true,
+      },
+      {
+        exp: { id: "sub-flexibility-1893", label: "Yoga / stretching", branch: "movement" },
+        careers: [
+          { title: "Exercise Trainers & Fitness Instructors", wage: 47160, emp: "370K" },
+          { title: "Self-Enrichment Teachers", wage: 46800, emp: "418K" },
+          { title: "Recreation Managers", wage: 79520, emp: "43K" },
+        ],
+        biz: { subsector: "Performing arts", returns: "1.6M", net: 7865, profitable: 64.4, type: "service" },
+        pricing: { label: "Yoga", rates: "$15-25/person group, $75-150 private, $500-2K retreat" },
+        gate: "none", blended: true,
+      },
+      {
+        exp: { id: "exp-coaching", label: "Coaching / mentoring", branch: "story" },
+        careers: [
+          { title: "Management Analysts", wage: 101860, emp: "1.1M" },
+          { title: "Career Counselors", wage: 64330, emp: "376K" },
+          { title: "Self-Enrichment Teachers", wage: 46800, emp: "418K" },
+        ],
+        biz: { subsector: "Management consulting", returns: "1.1M", net: 30371, profitable: 67.0, type: "service" },
+        pricing: { label: "Coaching", rates: "$50-150/hr new, $150-350 experienced, $300-1K exec" },
+        gate: "soft", blended: false,
+      },
+      {
+        exp: { id: "media-1826", label: "Photography / visual storytelling", branch: "story" },
+        careers: [
+          { title: "Photographers", wage: 44660, emp: "151K" },
+          { title: "Camera Operators", wage: 74990, emp: "36K" },
+          { title: "Self-Enrichment Teachers", wage: 46800, emp: "418K" },
+        ],
+        biz: { subsector: "Specialized design", returns: "307K", net: 14140, profitable: 64.1, type: "service" },
+        pricing: { label: "Photography", rates: "$150-800/shoot, $500-2K course, $2-10K brand day" },
+        gate: "none", blended: false,
+      },
+    ];
+
+    const branchColors = {
+      healing: "#a78bfa", tools: "#0ea5e9", play: "#7c3aed",
+      movement: "#7c3aed", story: "#fb923c", bonds: "#f472b6",
+      status: "#e879f9", nourishment: "#22c55e", shelter: "#38bdf8",
+    };
+
+    function fmt(n) { return n >= 1000 ? "$" + Math.round(n/1000) + "K" : "$" + n; }
+
+    function renderStacks() {
+      const container = document.getElementById("stacks");
+      container.innerHTML = STACKS.map((s, i) => {
+        const bc = branchColors[s.exp.branch] || "#888";
+        const gateClass = s.gate === "none" ? "none" : s.gate === "soft" ? "soft" : "hard";
+        const gateLabel = s.gate === "none" ? "No gate" : s.gate === "soft" ? "Soft gate" : "Hard gate";
+        return `
+          <div class="stack" onclick="this.classList.toggle('expanded')">
+            <!-- Layer 4: Pricing (top) -->
+            <div class="stack-layer l-price">
+              <div class="sl-label">Independent rates</div>
+              <div class="sl-value">${s.pricing.label}</div>
+              <div class="sl-detail">${s.pricing.rates}</div>
+            </div>
+            <!-- Layer 3: Business owners -->
+            <div class="stack-layer l-biz">
+              <div class="sl-label">Sole props (IRS)</div>
+              <div class="sl-value">${s.biz.returns} filers | ${fmt(s.biz.net)} net${s.blended ? '<span class="blended-dot" title="Blended: includes licensed + unlicensed"></span>' : ''}</div>
+              <div class="sl-detail">${s.biz.profitable}% profitable | ${s.biz.type} | ${s.biz.subsector}</div>
+            </div>
+            <!-- Layer 2: Careers -->
+            <div class="stack-layer l-career">
+              <div class="sl-label">Employed careers (BLS)</div>
+              <div class="sl-value">${s.careers[0].title} ${fmt(s.careers[0].wage)}</div>
+              <div class="sl-detail">${s.careers.slice(1).map(c => c.title + " " + fmt(c.wage)).join("<br>")}</div>
+            </div>
+            <!-- Layer 1: Experience (base) -->
+            <div class="stack-layer l-exp" style="border-color:${bc}40;background:${bc}10">
+              <div class="sl-label">${s.exp.branch}</div>
+              <div class="sl-value" style="color:${bc}">${s.exp.label} <span class="gate-badge ${gateClass}">${gateLabel}</span></div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    renderStacks();
+
+    // PPP table
+    const PPP = [
+      { country: "United States", iso: "USA", ratio: 1.00, flag: "\u{1F1FA}\u{1F1F8}" },
+      { country: "United Kingdom", iso: "GBR", ratio: 1.20, flag: "\u{1F1EC}\u{1F1E7}" },
+      { country: "Australia", iso: "AUS", ratio: 1.15, flag: "\u{1F1E6}\u{1F1FA}" },
+      { country: "Canada", iso: "CAN", ratio: 1.26, flag: "\u{1F1E8}\u{1F1E6}" },
+      { country: "New Zealand", iso: "NZL", ratio: 1.22, flag: "\u{1F1F3}\u{1F1FF}" },
+      { country: "Germany", iso: "DEU", ratio: 1.36, flag: "\u{1F1E9}\u{1F1EA}" },
+      { country: "France", iso: "FRA", ratio: 1.40, flag: "\u{1F1EB}\u{1F1F7}" },
+      { country: "Netherlands", iso: "NLD", ratio: 1.30, flag: "\u{1F1F3}\u{1F1F1}" },
+      { country: "Spain", iso: "ESP", ratio: 1.71, flag: "\u{1F1EA}\u{1F1F8}" },
+      { country: "Portugal", iso: "PRT", ratio: 1.85, flag: "\u{1F1F5}\u{1F1F9}" },
+      { country: "Japan", iso: "JPN", ratio: 1.59, flag: "\u{1F1EF}\u{1F1F5}" },
+      { country: "Singapore", iso: "SGP", ratio: 1.68, flag: "\u{1F1F8}\u{1F1EC}" },
+      { country: "Costa Rica", iso: "CRI", ratio: 1.60, flag: "\u{1F1E8}\u{1F1F7}" },
+      { country: "Mexico", iso: "MEX", ratio: 1.79, flag: "\u{1F1F2}\u{1F1FD}" },
+      { country: "South Korea", iso: "KOR", ratio: 1.75, flag: "\u{1F1F0}\u{1F1F7}" },
+      { country: "Brazil", iso: "BRA", ratio: 2.49, flag: "\u{1F1E7}\u{1F1F7}" },
+      { country: "South Africa", iso: "ZAF", ratio: 2.53, flag: "\u{1F1FF}\u{1F1E6}" },
+      { country: "Colombia", iso: "COL", ratio: 2.88, flag: "\u{1F1E8}\u{1F1F4}" },
+      { country: "Malaysia", iso: "MYS", ratio: 3.09, flag: "\u{1F1F2}\u{1F1FE}" },
+      { country: "Thailand", iso: "THA", ratio: 3.24, flag: "\u{1F1F9}\u{1F1ED}" },
+      { country: "Indonesia (Bali)", iso: "IDN", ratio: 3.28, flag: "\u{1F1EE}\u{1F1E9}" },
+      { country: "Vietnam", iso: "VNM", ratio: 3.71, flag: "\u{1F1FB}\u{1F1F3}" },
+      { country: "India", iso: "IND", ratio: 4.11, flag: "\u{1F1EE}\u{1F1F3}" },
+    ];
+
+    const usNet = 29827;
+    const tbody = document.getElementById("ppp-table");
+    tbody.innerHTML = PPP.map(p => {
+      const pppVal = Math.round(usNet * p.ratio);
+      const barWidth = Math.min(100, Math.round(p.ratio / 4.5 * 100));
+      const color = p.ratio > 2.5 ? "#4ade80" : p.ratio > 1.5 ? "#fbbf24" : p.ratio > 1.0 ? "#93c5fd" : "#e0e0e0";
+      const meaning = p.ratio > 2.5 ? `${Math.round((p.ratio-1)*100)}% more purchasing power`
+                     : p.ratio > 1.3 ? `${Math.round((p.ratio-1)*100)}% more purchasing power`
+                     : p.ratio > 1.05 ? `${Math.round((p.ratio-1)*100)}% more purchasing power`
+                     : "Baseline";
+      return `<tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+        <td style="padding:0.35rem 0.4rem;">${p.flag} ${p.country}</td>
+        <td style="padding:0.35rem 0.4rem;text-align:right;font-weight:700;color:${color}">${p.ratio.toFixed(2)}x</td>
+        <td style="padding:0.35rem 0.4rem;text-align:right;">
+          <span style="color:#E9A23B;font-weight:700;">$${pppVal.toLocaleString()}</span>
+          <div style="background:rgba(255,255,255,0.05);border-radius:2px;height:4px;margin-top:2px;">
+            <div style="background:${color};border-radius:2px;height:4px;width:${barWidth}%"></div>
+          </div>
+        </td>
+        <td style="padding:0.35rem 0.4rem;color:rgba(255,255,255,0.4);">${meaning}</td>
+      </tr>`;
+    }).join("");
+  </script>
+</body>
+</html>
