@@ -81,14 +81,36 @@ Key tables: `quests` (life paths), `groan_challenges` (courage challenges / Mono
 - New fields needed: `gem_name` (AI generated), `kpi_target`, `distribution_plan`, `revenue_target`, `uniqueness_score`, `shareability_score`, `simplicity_score`
 - Existing fields used: `dimension_values`, `predicted_difficulty`, `quest_id`, `status`, `completed_at`
 
+### Open design decision: Business question nudges (steps 5-7)
+
+Steps 5-7 need nudges for users who don't know their number. NOT flows. One-question nudges that get to a number in under 10 seconds.
+
+**Step 5 — KPI ("What number will prove this worked?")**
+- Quick input: text field + dropdown suggestions (attendance, signups, shares, repeat rate, NPS, revenue)
+- Nudge if blank: "Pick the one thing that would make you say 'that worked': How many people showed up? How many signed up for next time? How many shared it? How much money came in?"
+- Could anchor to customer acquisition benchmarks (`docs/superpowers/specs/2026-12-16-customer-acquisition-economics-spec.md`)
+
+**Step 6 — Distribution ("Where will you share this?")**
+- Quick input: platform picker (Instagram, YouTube, LinkedIn, TikTok, Email, Word of mouth) + expected reach number
+- Nudge if blank: "Where do the people you want to reach hang out? Pick ONE platform. How many will see this?"
+- NarrativeBuilderFlow (`src/flows/NarrativeBuilderFlow.jsx`) has 3 vehicle types but is too long for per-gem. Extract the core question only.
+
+**Step 7 — Revenue ("What will you sell?")**
+- Quick input: dollar amount + "free" button
+- Nudge if blank: "What's the offer at the end? Ticket to next event? A product? A service? Nothing yet?" → If something: "Price x expected buyers = ?"
+- Could anchor to `experiencePricing.js` (94 experiences, 4 pricing tiers) and IRS/ATO data for realistic ranges
+- AccessArchitectureFlow (`src/flows/AccessArchitectureFlow.jsx`) has 5-barrier audit but that's separate from setting a target
+
+**Principle:** Each nudge = ONE question → a number. Not a flow. If they need deeper help, they go to the full flow (NarrativeBuilder, AccessArchitecture) separately from the game board.
+
 ### Two boards:
 1. **Financial Security Board** — one per user, uses Career Map data (BLS occupations, three-day income). Gems are employed roles.
 2. **Passion Path Board** — one per quest, uses experiencePricing + IRS/ATO data. Gems are offerings/experiences. This is the primary build.
 
 ### Branch state:
-- Working on branch `worktree-career-systems-map` at `/Users/nichuzz/creations/Findmyflow/.claude/worktrees/career-systems-map`
-- 21 commits ahead of main
-- Career map data files need to be cherry-picked to main before the React component can reference them
+- Key files (landscape HTML, data JSONs, build scripts) are now on **main** — committed as `61e79bbe`
+- Full prototype history (all 6 rejected prototypes, iteration commits) remains on `worktree-career-systems-map` branch
+- You can start building the React component directly on main or a new feature branch
 
 ### The vision in one paragraph:
 Every life path gets a visual landscape of Monopoly Moves. The user sees all possibilities at once, from beach discos for 20 friends (close, small, accessible) to headlining a 500-person event (far, large, dream). They pick the gem that pulls them, sharpen it with the U x S x S questions until it's remarkable, attach business metrics, and do it. The completed gems trace a green path showing the journey in hindsight. The game doesn't tell you what career to choose. It lets you play until your career finds you.
