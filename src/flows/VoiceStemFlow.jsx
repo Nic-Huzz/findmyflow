@@ -2,8 +2,8 @@
  * VoiceStemFlow.jsx
  * Voice Stem Engine — /try/voice-stems (workshop) + /try/onboarding
  *
- * Onboarding: landing → Stage 1 stems → Archetype Reveal → Stage 2 → Stage 3 → Experience Game → Signup → Choose Quests → [Quest Picker] → Category (4 quest-specific stems) → Category Reveal → Path Definition → Avatar → Download
- * Workshop:   landing → Stage 1 stems → Archetype Reveal → Stage 2 → Stage 3 → Category (4 stems) → Category Reveal → Nudges → Avatar → Final Results
+ * Onboarding: landing → Stage 1 stems → Archetype Reveal → Stage 2 → Stage 3 → Experience Game → Signup → Choose Quests → [Quest Picker] → Category (5 quest-specific stems) → Category Reveal → Path Definition → Avatar → Download
+ * Workshop:   landing → Stage 1 stems → Archetype Reveal → Stage 2 → Stage 3 → Category (5 stems) → Category Reveal → Nudges → Avatar → Final Results
  *
  * Archetype is generated from Stage 1 transcripts (childhood memories).
  */
@@ -1671,6 +1671,17 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     }
   }, [])
 
+  // ── Auto-save essence profile when user authenticates ─────────────
+  // Handles onboarding (user appears after signup), workshop (user already exists),
+  // and returning users (user exists on mount). Fires once via ref guard.
+  const essenceProfileSavedRef = useRef(false)
+  useEffect(() => {
+    if (user?.id && stage4Results?.primaryArchetype?.id && essenceName && !essenceProfileSavedRef.current) {
+      essenceProfileSavedRef.current = true
+      saveEssenceProfile(essenceName)
+    }
+  }, [user, stage4Results, essenceName, saveEssenceProfile])
+
   // ── Watch for audioBlob from recorder ────────────────────────────
   // When recording stops, kick off transcription immediately
   const currentStemIdRef = useRef(null)
@@ -2063,7 +2074,10 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     })
 
     // lead_flow_profiles insert (latest row wins on read side)
+    // Includes onboarding promotion data: protective voice, wound, dimensions
     const displayName = user.user_metadata?.display_name || user.user_metadata?.name || null
+    const s2 = stage2Results
+    const s3 = stage3Results
     supabase.from('lead_flow_profiles').insert({
       user_id: user.id,
       email: user.email,
@@ -2084,10 +2098,27 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         characters: primaryData?.characters?.join(', '),
         secondary_archetype: secondaryData?.name || null,
       },
+      detected_protective_voice: s2?.protectiveVoice?.id || null,
+      wound_data: s2 ? {
+        woundStage: s2.woundStage,
+        woundScene: s2.woundScene,
+        rule: s2.rule,
+        protectivePattern: s2.protectivePattern,
+        nsLabel: s2.nsLabel,
+        nsArchetype: s2.nsArchetype,
+      } : null,
+      onboarding_dimensions: s3?.dimensions || null,
+      onboarding_snapshot: (stage1Results || s2 || s3) ? {
+        stage1: stage1Results || null,
+        stage2: s2 || null,
+        stage3: s3 || null,
+        captured_at: new Date().toISOString(),
+      } : null,
+      promoted_at: new Date().toISOString(),
     }).then(({ error }) => {
       if (error) console.error('lead_flow_profiles insert error:', error)
     })
-  }, [user, stage4Results, blendResult, stage1Results, stage2Results, selectedExpression, confirmedPrediction])
+  }, [user, stage4Results, blendResult, stage1Results, stage2Results, stage3Results, selectedExpression, confirmedPrediction])
 
   // ── Signup + Dome Ratings Bridge ──────────────────────────────
 
@@ -2181,7 +2212,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 { n: 1, label: 'Living from Essence', desc: '6 questions — who you were as a kid' },
                 { n: 2, label: 'Essence Suppressed', desc: '13 questions — what shut it down and why' },
                 { n: 3, label: 'Consequences', desc: '10 questions — the cost of suppression now' },
-                { n: 4, label: 'What Makes You Different', desc: '4 questions — your unique angle' },
+                { n: 4, label: 'What Makes You Different', desc: '5 questions — your unique angle' },
                 { n: 5, label: 'Essence Challenge', desc: 'test your prediction this week' },
                 ...(isOnboarding ? [
                   { n: 6, label: 'The Experience Game', desc: '87 activities — what lights you up' },
@@ -2343,7 +2374,6 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               saveSession({ essenceName: name })
             }}
             onContinue={() => {
-              saveEssenceProfile(essenceName)
               beginStage({ stageIndex: 1, layerIndex: 0 })
             }}
           />
@@ -2636,7 +2666,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 }
               </p>
               <p className="vs-exp-intro-desc" style={{ marginTop: 12 }}>
-                4 questions. Take your time on these. There&apos;s no wrong answer.
+                5 questions. Take your time on these. There&apos;s no wrong answer.
               </p>
             </div>
             <div className="vs-bottom-action">
