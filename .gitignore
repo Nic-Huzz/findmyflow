@@ -71,3 +71,4 @@ xcuserdata/
 electron/dist/
 docs/content-drafts/
 docs/assets-archive/
+.claude/worktrees/
