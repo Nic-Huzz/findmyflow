@@ -235,6 +235,51 @@ const TOOL_DEFINITIONS = [
       required: ['entries'],
     },
   },
+  {
+    name: 'log_acquisition_event',
+    description: 'Log a client acquisition event. Call when the user tells you about a new client, attendee, or lead and how they found them. Example: "I got 2 new clients this week, both from referrals."',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {
+        event_type: { type: 'string', enum: ['client_acquired', 'event_attended', 'lead_captured'], description: 'Type of acquisition event. Default: client_acquired' },
+        channel: { type: 'string', enum: ['referral', 'instagram', 'google', 'facebook', 'tiktok', 'email', 'event', 'marketplace', 'meta_ads', 'google_ads', 'cold_outreach', 'partnership', 'podcast', 'youtube', 'linkedin', 'other'], description: 'How they found you' },
+        referrer_name: { type: 'string', description: 'Name of the person who referred them (only if channel=referral)' },
+        quest_id: { type: 'string', description: 'Quest UUID this acquisition relates to (optional)' },
+        revenue_cents: { type: 'number', description: 'Revenue from this client in cents (optional)' },
+        source_detail: { type: 'string', description: 'Specific detail like "Instagram DM" or "Breathwork workshop March 5"' },
+      },
+      required: ['channel'],
+    },
+  },
+  {
+    name: 'get_acquisition_summary',
+    description: 'Get the user acquisition dashboard: referral rate, channel mix, monthly trends, and benchmark comparisons. Call when the user asks "how is my business doing?", "where do my clients come from?", or when updating the acquisition dashboard.',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {},
+      required: [],
+    },
+  },
+  {
+    name: 'get_referral_tree',
+    description: 'Get the referral tree: who referred who, super-referrers, and referral chain insights. Call when the user asks about referrals, who their best referrers are, or when building the referral section of the dashboard.',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {},
+      required: [],
+    },
+  },
+  {
+    name: 'set_user_referred_by',
+    description: 'Record who referred this user to the app. Call when the user says "Sarah told me about this" or "I found this through [name]". Used for the compounding referral nudge.',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {
+        referred_by: { type: 'string', description: 'Name of the person who referred the user' },
+      },
+      required: ['referred_by'],
+    },
+  },
 ]
 
 // --- Existing tool handlers ---
@@ -1706,6 +1751,131 @@ async function processEntry(
   }
 }
 
+// ── Acquisition tool handlers ──
+
+async function handleLogAcquisitionEvent(args: any, auth: AuthResult): Promise<any> {
+  const { event_type, channel, referrer_name, quest_id, revenue_cents, source_detail } = args
+  if (!channel) return errorResult('channel is required')
+
+  const { data, error } = await auth.supabase
+    .from('acquisition_events')
+    .insert({
+      user_id: auth.userId,
+      event_type: event_type || 'client_acquired',
+      channel,
+      referrer_name: channel === 'referral' ? referrer_name : null,
+      quest_id: quest_id || null,
+      revenue_cents: revenue_cents != null ? revenue_cents : null,
+      source_detail: source_detail || null,
+    })
+    .select('id')
+    .single()
+
+  if (error) return errorResult(error.message)
+  return textResult({ success: true, event_id: data.id, channel, referrer_name: channel === 'referral' ? referrer_name : undefined })
+}
+
+async function handleGetAcquisitionSummary(auth: AuthResult): Promise<any> {
+  const { data: events } = await auth.supabase
+    .from('acquisition_events')
+    .select('channel, created_at, revenue_cents, referrer_name')
+    .eq('user_id', auth.userId)
+    .eq('event_type', 'client_acquired')
+    .order('created_at', { ascending: false })
+
+  const total = events?.length || 0
+  const referrals = events?.filter((e: any) => e.channel === 'referral').length || 0
+  const referralRate = total > 0 ? Math.round((referrals / total) * 100) : 0
+
+  const channelCounts: Record<string, number> = {}
+  for (const e of (events || [])) {
+    channelCounts[e.channel] = (channelCounts[e.channel] || 0) + 1
+  }
+
+  // Monthly trend (last 6 months)
+  const monthlyTrend = []
+  for (let i = 5; i >= 0; i--) {
+    const date = new Date()
+    date.setMonth(date.getMonth() - i)
+    const monthKey = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`
+    const monthEvents = (events || []).filter((e: any) => e.created_at?.startsWith(monthKey))
+    monthlyTrend.push({
+      month: monthKey,
+      total: monthEvents.length,
+      referrals: monthEvents.filter((e: any) => e.channel === 'referral').length,
+    })
+  }
+
+  const { data: stageData } = await auth.supabase
+    .from('user_stage_progress')
+    .select('referred_by')
+    .eq('user_id', auth.userId)
+    .maybeSingle()
+
+  return textResult({
+    totalClients: total,
+    referralCount: referrals,
+    referralRate: `${referralRate}%`,
+    channelMix: channelCounts,
+    monthlyTrend,
+    referredBy: stageData?.referred_by || null,
+    benchmarks: {
+      wellnessAvg: '46% cite WOM as most effective (Mindbody 2025, n=1,421)',
+      coachingShare: '41% of coaching clients from referrals (ICF)',
+      compounding: 'Referred clients make 31-57% more referrals (Gershon & Jiang 2024, n=41.2M)',
+    },
+  })
+}
+
+async function handleGetReferralTree(auth: AuthResult): Promise<any> {
+  const { data: referrals } = await auth.supabase
+    .from('acquisition_events')
+    .select('id, referrer_name, source_detail, created_at, revenue_cents')
+    .eq('user_id', auth.userId)
+    .eq('channel', 'referral')
+    .order('created_at', { ascending: true })
+
+  const tree: Record<string, { count: number; first: string; totalRevenue: number }> = {}
+  for (const r of (referrals || [])) {
+    const name = r.referrer_name || 'Unknown'
+    if (!tree[name]) tree[name] = { count: 0, first: r.created_at, totalRevenue: 0 }
+    tree[name].count++
+    tree[name].totalRevenue += r.revenue_cents || 0
+  }
+
+  const superReferrers = Object.entries(tree)
+    .filter(([_, v]) => v.count >= 3)
+    .sort((a, b) => b[1].count - a[1].count)
+    .map(([name, data]) => ({ name, ...data }))
+
+  return textResult({
+    totalReferrals: referrals?.length || 0,
+    uniqueReferrers: Object.keys(tree).length,
+    referralTree: tree,
+    superReferrers,
+    insight: superReferrers.length > 0
+      ? `${superReferrers[0].name} has referred ${superReferrers[0].count} people. Have you thanked them recently?`
+      : (referrals?.length || 0) === 0
+        ? 'No referral data yet. Tell me about your recent clients and how they found you.'
+        : 'No super-referrers yet. Referral patterns emerge after 10+ clients.',
+  })
+}
+
+async function handleSetUserReferredBy(args: any, auth: AuthResult): Promise<any> {
+  const { referred_by } = args
+  if (!referred_by) return errorResult('referred_by is required')
+
+  const { data, error } = await auth.supabase
+    .from('user_stage_progress')
+    .update({ referred_by })
+    .eq('user_id', auth.userId)
+    .select('id')
+
+  if (error) return errorResult(error.message)
+  if (!data || data.length === 0) return errorResult('No profile found for this user')
+  return textResult({ success: true, referred_by })
+}
+
 // --- MCP protocol router ---
 
 async function handleMcpRequest(body: any, auth: AuthResult): Promise<Response> {
@@ -1767,6 +1937,18 @@ async function handleMcpRequest(body: any, auth: AuthResult): Promise<Response> 
           break
         case 'commit_progress':
           result = await handleCommitProgress(toolArgs, auth)
+          break
+        case 'log_acquisition_event':
+          result = await handleLogAcquisitionEvent(toolArgs, auth)
+          break
+        case 'get_acquisition_summary':
+          result = await handleGetAcquisitionSummary(auth)
+          break
+        case 'get_referral_tree':
+          result = await handleGetReferralTree(auth)
+          break
+        case 'set_user_referred_by':
+          result = await handleSetUserReferredBy(toolArgs, auth)
           break
         default:
           return jsonRpcError(id, INVALID_PARAMS, `Unknown tool: ${toolName}`)

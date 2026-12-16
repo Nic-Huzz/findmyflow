@@ -253,6 +253,11 @@ Gemini 3.1 Flash. Include in ALL prompts: "Pixar 3D cinematic animation style" w
 ### Direction Bridge
 `direction_reveals` (user_id, reveal_type UNIQUE, reveal_data JSONB) | `income_self_reports` (user_id, month_year UNIQUE, amount_cents, currency, source)
 
+### Acquisition + Referrals
+`acquisition_events` (user_id, event_type, channel, referrer_name, referrer_acquisition_event_id, quest_id, revenue_cents, currency, source_detail, was_reminded_they_were_referred) | `user_stage_progress.referred_by` (text, who referred this user to the app)
+
+MCP tools: `log_acquisition_event`, `get_acquisition_summary`, `get_referral_tree`, `set_user_referred_by`
+
 ### Other
 `nervous_system_checkins` (before_state, after_state, source_challenge_id) | `experience_checkins` | `weekly_reviews` | `founder_dna_results` | `scope_map_results` | `remarkable_angles` | `narrative_builders` | `access_architectures` | `scale_diagnostics` | `lead_captures` | `user_subscriptions` | `pending_subscriptions` | `push_subscriptions` | `zarlo_conversations`
 
