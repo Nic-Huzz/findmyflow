@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react'
-import { getLadderForExperience, computePersonalisedEstimate } from '../lib/earningBandEngine'
+import { getLadderForExperience, computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
 import './EconomicsScreen.css'
 
 const FREQUENCY_OPTIONS = {
@@ -170,6 +170,12 @@ export default function EconomicsScreen({
   }
 
   if (step === 4 && estimate) {
+    const localLow = convertToLocal(estimate.annualLow, locationKey)
+    const localHigh = convertToLocal(estimate.annualHigh, locationKey)
+    const localThreshold = estimate.coversLocation
+      ? convertToLocal(estimate.coversLocation.threshold, locationKey)
+      : null
+
     return (
       <div className="vs-econ">
         <div className="vs-econ-container">
@@ -180,11 +186,17 @@ export default function EconomicsScreen({
             <div className="vs-econ-result-main">
               ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
             </div>
+            {localLow && localHigh && (
+              <div className="vs-econ-result-local">
+                {formatLocalAmount(localLow.amount, localLow.currency)} - {formatLocalAmount(localHigh.amount, localHigh.currency)}/yr
+              </div>
+            )}
             <div className="vs-econ-result-formula">{estimate.formula}</div>
 
             {estimate.coversLocation && (
               <div className={`vs-econ-covers ${estimate.coversLocation.covered ? 'vs-econ-covers-yes' : 'vs-econ-covers-no'}`}>
                 {locationLabel}: ${estimate.coversLocation.threshold.toLocaleString()}/yr
+                {localThreshold && ` (${formatLocalAmount(localThreshold.amount, localThreshold.currency)})`}
                 {estimate.coversLocation.covered ? ' covered' : ' below threshold'}
               </div>
             )}

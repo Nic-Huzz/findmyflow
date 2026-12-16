@@ -798,6 +798,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
                     <EarningPreviewCard
                       preview={path.earningPreview}
                       locationLabel={dreamLocation ? LIVING_COSTS[dreamLocation]?.label : null}
+                      locationKey={dreamLocation}
                     />
                   )}
                 </div>

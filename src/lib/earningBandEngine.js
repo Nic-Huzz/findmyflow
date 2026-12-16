@@ -9,6 +9,7 @@
 
 import lookupData from '../data/earningLookup.json'
 import blsData from '../data/blsWageData.json'
+import pppData from '../data/pppConversionFactors.json'
 import { DIRECT_ENTRY_BUDGETS } from '../data/directEntryBudgets'
 import { LIVING_COSTS } from '../data/livingCosts'
 import { MONEY_MODEL_LADDER } from '../data/moneyModelLadder'
@@ -281,6 +282,65 @@ export function getLadderForExperience(domeId, currentRungId = null) {
       description: rung.description,
     }
   })
+}
+
+// ── Currency Conversion ──────────────────────────────────────────────────────
+
+/**
+ * Convert a USD amount to the local currency of a dream location.
+ * Returns null if location is USD or unknown.
+ *
+ * @param {number} usdAmount
+ * @param {string} locationKey - key from LIVING_COSTS (e.g. 'bali', 'australia')
+ * @returns {{ amount: number, currency: string, label: string } | null}
+ */
+export function convertToLocal(usdAmount, locationKey) {
+  const location = LIVING_COSTS[locationKey]
+  if (!location?.country) return null
+  const entry = pppData.countries[location.country]
+  if (!entry || entry.currency === 'USD') return null
+  return {
+    amount: usdAmount * entry.fx,
+    currency: entry.currency,
+    label: entry.label,
+  }
+}
+
+/**
+ * Format a local currency amount for display.
+ * Handles high-denomination currencies (IDR, VND, KRW, COP, etc.) gracefully.
+ *
+ * @param {number} amount - in local currency units
+ * @param {string} currencyCode - e.g. 'AUD', 'IDR', 'THB'
+ * @returns {string} e.g. 'AUD 46,200' or 'IDR 474M' or 'VND 762M'
+ */
+export function formatLocalAmount(amount, currencyCode) {
+  if (amount >= 1_000_000_000) return `${currencyCode} ${(amount / 1_000_000_000).toFixed(1)}B`
+  if (amount >= 1_000_000) return `${currencyCode} ${(amount / 1_000_000).toFixed(1)}M`
+  return `${currencyCode} ${Math.round(amount).toLocaleString()}`
+}
+
+/**
+ * Format a USD amount with optional local currency equivalent.
+ * Returns { usd: '$30,000', local: 'AUD 46,200' | null }
+ */
+export function formatWithLocal(usdAmount, locationKey) {
+  const usd = `$${usdAmount.toLocaleString()}`
+  const local = convertToLocal(usdAmount, locationKey)
+  return {
+    usd,
+    local: local ? formatLocalAmount(local.amount, local.currency) : null,
+  }
+}
+
+/**
+ * Get the local currency code for a location, or 'USD' as fallback.
+ */
+export function getLocationCurrency(locationKey) {
+  const location = LIVING_COSTS[locationKey]
+  if (!location?.country) return 'USD'
+  const entry = pppData.countries[location.country]
+  return entry?.currency || 'USD'
 }
 
 // ── Helpers ───────────────────────────────────────────────────────────────────

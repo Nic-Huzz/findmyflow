@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { computePersonalisedEstimate } from '../lib/earningBandEngine'
+import { computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
 import { LIVING_COSTS } from '../data/livingCosts'
 import './EarningBand.css'
 
@@ -31,13 +31,22 @@ export default function EarningBand({ quest }) {
   if (!estimate) return null
 
   const location = quest.dream_location ? LIVING_COSTS[quest.dream_location] : null
+  const localLow = quest.dream_location ? convertToLocal(estimate.annualLow, quest.dream_location) : null
+  const localHigh = quest.dream_location ? convertToLocal(estimate.annualHigh, quest.dream_location) : null
 
   return (
     <div className="eb" onClick={() => setExpanded(!expanded)}>
       <div className="eb-header">
-        <span className="eb-headline">
-          ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
-        </span>
+        <div className="eb-headline-wrap">
+          <span className="eb-headline">
+            ${estimate.annualLow.toLocaleString()} - ${estimate.annualHigh.toLocaleString()}/yr
+          </span>
+          {localLow && localHigh && (
+            <span className="eb-local">
+              {formatLocalAmount(localLow.amount, localLow.currency)} - {formatLocalAmount(localHigh.amount, localHigh.currency)}/yr
+            </span>
+          )}
+        </div>
         <span className="eb-toggle">{expanded ? '\u25BE' : '\u25B8'}</span>
       </div>
 

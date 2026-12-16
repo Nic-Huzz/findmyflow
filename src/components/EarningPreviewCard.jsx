@@ -1,10 +1,11 @@
+import { convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
 import './EarningPreviewCard.css'
 
 /**
  * Compact earning preview shown on each AI-suggested path in Choose Quests.
  * Shows ranges (not point estimates) because industry hasn't been refined yet.
  */
-export default function EarningPreviewCard({ preview, locationLabel }) {
+export default function EarningPreviewCard({ preview, locationLabel, locationKey }) {
   if (!preview) return null
 
   const { soiRange, employedRange, profitablePctRange, gate, startup, businessType, coversLocation, hasBlended } = preview
@@ -26,19 +27,48 @@ export default function EarningPreviewCard({ preview, locationLabel }) {
     return n >= 1000 ? `$${Math.round(n / 1000)}K` : `$${n}`
   }
 
+  const formatLocalK = (n, currency) => {
+    if (n == null) return '?'
+    if (n >= 1_000_000_000) return `${currency} ${(n / 1_000_000_000).toFixed(1)}B`
+    if (n >= 1_000_000) return `${currency} ${(n / 1_000_000).toFixed(1)}M`
+    if (n >= 1_000) return `${currency} ${Math.round(n / 1000)}K`
+    return `${currency} ${Math.round(n)}`
+  }
+
+  // Convert ranges to local currency
+  const soiLocalLow = soiRange ? convertToLocal(soiRange.low, locationKey) : null
+  const soiLocalHigh = soiRange ? convertToLocal(soiRange.high, locationKey) : null
+  const empLocalLow = employedRange ? convertToLocal(employedRange.low, locationKey) : null
+  const empLocalHigh = employedRange ? convertToLocal(employedRange.high, locationKey) : null
+  const startupLocal = startup ? convertToLocal(startup.cost, locationKey) : null
+
   return (
     <div className="epc">
       {soiRange && (
-        <div className="epc-row">
-          <span className="epc-label">Self-starter:</span>
-          <span className="epc-value">{formatK(soiRange.low)} - {formatK(soiRange.high)} net/yr</span>
-        </div>
+        <>
+          <div className="epc-row">
+            <span className="epc-label">Self-starter:</span>
+            <span className="epc-value">{formatK(soiRange.low)} - {formatK(soiRange.high)} net/yr</span>
+          </div>
+          {soiLocalLow && soiLocalHigh && (
+            <div className="epc-local-row">
+              {formatLocalK(soiLocalLow.amount, soiLocalLow.currency)} - {formatLocalK(soiLocalHigh.amount, soiLocalHigh.currency)}/yr
+            </div>
+          )}
+        </>
       )}
       {employedRange && (
-        <div className="epc-row">
-          <span className="epc-label">Or get hired:</span>
-          <span className="epc-value">{formatK(employedRange.low)} - {formatK(employedRange.high)}/yr</span>
-        </div>
+        <>
+          <div className="epc-row">
+            <span className="epc-label">Or get hired:</span>
+            <span className="epc-value">{formatK(employedRange.low)} - {formatK(employedRange.high)}/yr</span>
+          </div>
+          {empLocalLow && empLocalHigh && (
+            <div className="epc-local-row">
+              {formatLocalK(empLocalLow.amount, empLocalLow.currency)} - {formatLocalK(empLocalHigh.amount, empLocalHigh.currency)}/yr
+            </div>
+          )}
+        </>
       )}
       {profitablePctRange && (
         <div className="epc-row epc-row-muted">
@@ -51,7 +81,12 @@ export default function EarningPreviewCard({ preview, locationLabel }) {
       <div className="epc-tags">
         <span className="epc-tag">{typeLabel}</span>
         <span className={`epc-tag epc-gate-${gate}`}>{gateLabel}</span>
-        {startup && <span className="epc-tag">${startup.cost.toLocaleString()} startup</span>}
+        {startup && (
+          <span className="epc-tag">
+            ${startup.cost.toLocaleString()} startup
+            {startupLocal && ` (${formatLocalAmount(startupLocal.amount, startupLocal.currency)})`}
+          </span>
+        )}
       </div>
       {coversLocation && locationLabel && (
         <div className={`epc-covers ${coversLocation.coveredBySoiHigh ? 'epc-covers-yes' : 'epc-covers-no'}`}>

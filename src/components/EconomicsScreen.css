@@ -170,6 +170,13 @@
   text-align: center;
 }
 
+.vs-econ-result-local {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: 2px;
+}
+
 .vs-econ-result-formula {
   font-size: 0.8rem;
   color: var(--text-muted);
