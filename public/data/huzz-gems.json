@@ -1,0 +1,1567 @@
+{
+  "generated": "2026-12-14",
+  "user": "huzz",
+  "quests": [
+    {
+      "id": "speaking",
+      "label": "Speaking Your Truth",
+      "color": "#fb923c",
+      "funLevel": "high",
+      "current": {
+        "people": 4,
+        "money": 1,
+        "vulnerability": 5,
+        "stakes": 2,
+        "rarity": 3,
+        "identity": 4,
+        "context": 3,
+        "business_commitment": 2
+      },
+      "dream": {
+        "people": 8,
+        "money": 10,
+        "vulnerability": 5,
+        "stakes": 3,
+        "rarity": 5,
+        "identity": 5,
+        "context": 3,
+        "business_commitment": 3
+      },
+      "gems": [
+        {
+          "title": "Post your honest take on burnout recovery where strangers can see it",
+          "dims": {
+            "people": 4,
+            "money": 2,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "First $100. Breaking the free barrier matters most. Public speaking / presenting: $100-300/session coaching",
+          "strikeType": "fight",
+          "coaching": "Attach a clear outcome to what you sell",
+          "pushes": [
+            "money"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Drop into a friend's dinner party unannounced and share a personal story with the room",
+          "dims": {
+            "people": 6,
+            "money": 6,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$2,500 deals. Package your value. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "stunt",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build and deliver workshop curriculum for 250+ paying attendees",
+          "dims": {
+            "people": 5,
+            "money": 10,
+            "vulnerability": 5,
+            "stakes": 3,
+            "rarity": 4,
+            "identity": 5,
+            "context": 3,
+            "business_commitment": 3
+          },
+          "reward": 375,
+          "payContext": "$50,000+ contracts. Corporate or licensing scale. Public speaking / presenting: $500-2,000/day intensive",
+          "strikeType": "functional",
+          "coaching": "Equity, partnerships, or institutional scale",
+          "pushes": [
+            "people",
+            "money",
+            "stakes",
+            "rarity",
+            "identity",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Create an open mic set series and commit to weekly for a month",
+          "dims": {
+            "people": 5,
+            "money": 1,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "Free, but builds your muscle for what comes next. Public speaking / presenting: $100-300/session coaching",
+          "strikeType": "culture_creating",
+          "coaching": "Make it recurring",
+          "pushes": [
+            "people"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Write a LinkedIn post dismantling the biggest myth about aliveness",
+          "dims": {
+            "people": 6,
+            "money": 1,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "Free, but builds your muscle for what comes next. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "fight",
+          "coaching": "Change the container to fit more",
+          "pushes": [
+            "people"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Surprise 10,000+ people with a 5-minute pitch",
+          "dims": {
+            "people": 8,
+            "money": 1,
+            "vulnerability": 5,
+            "stakes": 3,
+            "rarity": 4,
+            "identity": 5,
+            "context": 3,
+            "business_commitment": 3
+          },
+          "reward": 300,
+          "payContext": "Free, but builds your muscle for what comes next. Public speaking / presenting: $500-2,000/day intensive",
+          "strikeType": "stunt",
+          "coaching": "Let a medium or platform do the scaling",
+          "pushes": [
+            "people",
+            "stakes",
+            "rarity",
+            "identity",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Complete a workshop curriculum for a real brand this week",
+          "dims": {
+            "people": 4,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 4,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$1,000 deals. Package your value. Public speaking / presenting: $100-300/session coaching",
+          "strikeType": "functional",
+          "coaching": "Keep following what excites you until nobody can compare you to anyone",
+          "pushes": [
+            "money",
+            "rarity"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Bring together 10,000+ people around aliveness every week for a month",
+          "dims": {
+            "people": 8,
+            "money": 1,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 5,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 175,
+          "payContext": "Free, but builds your muscle for what comes next. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "culture_creating",
+          "coaching": "Name what you've created. You've defined something new.",
+          "pushes": [
+            "people",
+            "rarity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Challenge the common advice about your personal story in an Instagram Live",
+          "dims": {
+            "people": 4,
+            "money": 1,
+            "vulnerability": 5,
+            "stakes": 3,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "Free, but builds your muscle for what comes next. Public speaking / presenting: $100-300/session coaching",
+          "strikeType": "fight",
+          "coaching": "Bet on the hell yes. Put something real on the line for it.",
+          "pushes": [
+            "stakes"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Pull off a hot take monologue that nobody expects at a community event",
+          "dims": {
+            "people": 6,
+            "money": 6,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$2,500 deals. Package your value. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "stunt",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Deliver a speaking workshop to 100 viewers and charge $500",
+          "dims": {
+            "people": 4,
+            "money": 6,
+            "vulnerability": 5,
+            "stakes": 2,
+            "rarity": 4,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$2,500 deals. Package your value. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "functional",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "money",
+            "rarity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Launch a recurring podcast episode that becomes a gathering place for a live crowd",
+          "dims": {
+            "people": 6,
+            "money": 6,
+            "vulnerability": 5,
+            "stakes": 3,
+            "rarity": 3,
+            "identity": 4,
+            "context": 3,
+            "business_commitment": 2
+          },
+          "reward": 225,
+          "payContext": "$2,500 deals. Package your value. Public speaking / presenting: $500-2,000 8-week program",
+          "strikeType": "culture_creating",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money",
+            "stakes"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Instagram Reel about aliveness over achievement",
+          "dims": {
+            "context": 4,
+            "identity": 3,
+            "people": 2,
+            "rarity": 2,
+            "stakes": 1,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "LinkedIn post about quitting VC",
+          "dims": {
+            "context": 4,
+            "identity": 4,
+            "people": 3,
+            "rarity": 3,
+            "stakes": 2,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "MC at a Vibe Rise event",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "identity": 4,
+            "money": 1,
+            "people": 3,
+            "rarity": 4,
+            "stakes": 3,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Ran a free workshop for 15 people",
+          "dims": {
+            "business_commitment": 1,
+            "context": 2,
+            "identity": 3,
+            "money": 1,
+            "people": 2,
+            "rarity": 2,
+            "stakes": 1,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Public journal entry on Instagram",
+          "dims": {
+            "context": 4,
+            "identity": 3,
+            "people": 2,
+            "rarity": 2,
+            "stakes": 1,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Freestyle rap at a party",
+          "dims": {
+            "context": 2,
+            "identity": 4,
+            "people": 2,
+            "rarity": 4,
+            "stakes": 2,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Reddit post about burnout recovery that got 200+ upvotes",
+          "dims": {
+            "context": 5,
+            "identity": 3,
+            "people": 4,
+            "rarity": 2,
+            "stakes": 1,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "label": "Vibe Rise Events",
+      "color": "#f472b6",
+      "funLevel": "high",
+      "current": {
+        "people": 4,
+        "money": 5,
+        "vulnerability": 5,
+        "stakes": 4,
+        "rarity": 5,
+        "identity": 4,
+        "context": 5,
+        "business_commitment": 4
+      },
+      "dream": {
+        "people": 8,
+        "money": 10,
+        "vulnerability": 5,
+        "stakes": 4,
+        "rarity": 5,
+        "identity": 5,
+        "context": 5,
+        "business_commitment": 4
+      },
+      "gems": [
+        {
+          "title": "Post your honest take on breathwork where your community can see it",
+          "dims": {
+            "people": 4,
+            "money": 6,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 75,
+          "payContext": "$2,500 deals. Package your value. Ecstatic dance: $15-28/person (30-80 attendees)",
+          "strikeType": "fight",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "money"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Drop into a new city unannounced and start a dance circle",
+          "dims": {
+            "people": 6,
+            "money": 8,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 125,
+          "payContext": "$10,000+ projects. Premium positioning. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "stunt",
+          "coaching": "Access bigger budgets (B2B, corporate, licensing)",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build and deliver event series for 250+ paying ticket holders",
+          "dims": {
+            "people": 5,
+            "money": 10,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 200,
+          "payContext": "$50,000+ contracts. Corporate or licensing scale. Ecstatic dance: $500-2,500/person 5-day retreat",
+          "strikeType": "functional",
+          "coaching": "Equity, partnerships, or institutional scale",
+          "pushes": [
+            "people",
+            "money",
+            "identity"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Create a Vibe Rise night series and commit to weekly for a month",
+          "dims": {
+            "people": 5,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 75,
+          "payContext": "$1,000 deals. Package your value. Ecstatic dance: $15-28/person (30-80 attendees)",
+          "strikeType": "culture_creating",
+          "coaching": "Make it recurring",
+          "pushes": [
+            "people"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Write a themed experience night dismantling the biggest myth about transformational experiences",
+          "dims": {
+            "people": 6,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 75,
+          "payContext": "$1,000 deals. Package your value. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "fight",
+          "coaching": "Change the container to fit more",
+          "pushes": [
+            "people"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Surprise 10,000+ people with a spontaneous movement session",
+          "dims": {
+            "people": 8,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 150,
+          "payContext": "$1,000 deals. Package your value. Ecstatic dance: $500-2,500/person 5-day retreat",
+          "strikeType": "stunt",
+          "coaching": "Let a medium or platform do the scaling",
+          "pushes": [
+            "people",
+            "identity"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Complete a facilitation format for a real corporate wellness team this week",
+          "dims": {
+            "people": 4,
+            "money": 10,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 150,
+          "payContext": "$50,000+ contracts. Corporate or licensing scale. Ecstatic dance: $15-28/person (30-80 attendees)",
+          "strikeType": "functional",
+          "coaching": "The old you would be terrified and proud of who you are now",
+          "pushes": [
+            "money",
+            "identity"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Build a community around ecstatic dance and invite 500+ people",
+          "dims": {
+            "people": 6,
+            "money": 8,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 125,
+          "payContext": "$10,000+ projects. Premium positioning. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "culture_creating",
+          "coaching": "Access bigger budgets (B2B, corporate, licensing)",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Call out what nobody says about community connection on Instagram",
+          "dims": {
+            "people": 4,
+            "money": 8,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 125,
+          "payContext": "$10,000+ projects. Premium positioning. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "fight",
+          "coaching": "Access bigger budgets (B2B, corporate, licensing)",
+          "pushes": [
+            "money",
+            "identity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Show up at a warehouse and hand out headphones and start a silent disco",
+          "dims": {
+            "people": 6,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 125,
+          "payContext": "$1,000 deals. Package your value. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "stunt",
+          "coaching": "Change the container to fit more",
+          "pushes": [
+            "people",
+            "identity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Run a connection event for 100 people on ecstatic dance",
+          "dims": {
+            "people": 4,
+            "money": 7,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 4,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 75,
+          "payContext": "$5,000+ projects. Premium positioning. Ecstatic dance: $80-200/person 4-session series",
+          "strikeType": "functional",
+          "coaching": "Sell the result, not the time",
+          "pushes": [
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build a community around ecstatic dance and invite 1000+ people",
+          "dims": {
+            "people": 7,
+            "money": 5,
+            "vulnerability": 5,
+            "stakes": 4,
+            "rarity": 5,
+            "identity": 5,
+            "context": 5,
+            "business_commitment": 4
+          },
+          "reward": 125,
+          "payContext": "$1,000 deals. Package your value. Ecstatic dance: $500-2,500/person 5-day retreat",
+          "strikeType": "culture_creating",
+          "coaching": "Decouple yourself from delivery",
+          "pushes": [
+            "people",
+            "identity"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "New Suppression to Essence workshop",
+          "dims": {
+            "business_commitment": 3,
+            "context": 2,
+            "money": 3,
+            "rarity": 2,
+            "stakes": 2,
+            "vulnerability": 3
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Rip my shirt off in front of 200+ people",
+          "dims": {
+            "business_commitment": 3,
+            "context": 4,
+            "identity": 4,
+            "people": 4,
+            "rarity": 5,
+            "stakes": 2,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "End presentation",
+          "dims": {
+            "context": 2,
+            "people": 4,
+            "stakes": 2,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Midparty speech",
+          "dims": {
+            "context": 2,
+            "identity": 2,
+            "people": 4,
+            "rarity": 3,
+            "stakes": 2,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Vibe Rise launch night at Tropical Nomad",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "identity": 4,
+            "money": 3,
+            "people": 3,
+            "rarity": 4,
+            "stakes": 3,
+            "vulnerability": 5
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "First paid silent disco in Bali",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "money": 4,
+            "people": 2,
+            "rarity": 4,
+            "stakes": 3,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Breathwork session for 30 people",
+          "dims": {
+            "business_commitment": 2,
+            "context": 2,
+            "identity": 3,
+            "people": 2,
+            "rarity": 3,
+            "stakes": 2,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Pitched Vibe Rise to a venue owner",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "identity": 4,
+            "money": 1,
+            "people": 1,
+            "rarity": 3,
+            "stakes": 3,
+            "vulnerability": 4
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        }
+      ]
+    },
+    {
+      "id": "coding",
+      "label": "AI Coding",
+      "color": "#0ea5e9",
+      "funLevel": "medium",
+      "current": {
+        "people": 1,
+        "money": 1,
+        "vulnerability": 1,
+        "stakes": 1,
+        "rarity": 1,
+        "identity": 1,
+        "context": 1,
+        "business_commitment": 1
+      },
+      "dream": {
+        "people": 8,
+        "money": 10,
+        "vulnerability": 3,
+        "stakes": 3,
+        "rarity": 3,
+        "identity": 5,
+        "context": 4,
+        "business_commitment": 3
+      },
+      "gems": [
+        {
+          "title": "Post your honest take on Claude MCP servers where founders can see it",
+          "dims": {
+            "people": 1,
+            "money": 2,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 75,
+          "payContext": "First $100. Breaking the free barrier matters most. Coding / building software: $50-100/session tutoring",
+          "strikeType": "fight",
+          "coaching": "Attach a clear outcome to what you sell",
+          "pushes": [
+            "money"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Drop into a tech meetup unannounced and show your app to a potential customer",
+          "dims": {
+            "people": 5,
+            "money": 6,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 200,
+          "payContext": "$2,500 deals. Package your value. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "stunt",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build and deliver working prototype for 10 paying users",
+          "dims": {
+            "people": 2,
+            "money": 10,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 2,
+            "identity": 2,
+            "context": 2,
+            "business_commitment": 2
+          },
+          "reward": 450,
+          "payContext": "$50,000+ contracts. Corporate or licensing scale. Coding / building software: $500-1,500/weekend workshop",
+          "strikeType": "functional",
+          "coaching": "Equity, partnerships, or institutional scale",
+          "pushes": [
+            "people",
+            "money",
+            "vulnerability",
+            "stakes",
+            "rarity",
+            "identity",
+            "context",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Create a coding workshop series and commit to weekly for a month",
+          "dims": {
+            "people": 2,
+            "money": 1,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 75,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $50-100/session tutoring",
+          "strikeType": "culture_creating",
+          "coaching": "Move from solo to group",
+          "pushes": [
+            "people"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Write a GitHub project dismantling the biggest myth about AI tools",
+          "dims": {
+            "people": 5,
+            "money": 1,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 125,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "fight",
+          "coaching": "Make it recurring",
+          "pushes": [
+            "people"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Surprise 10,000+ people with a tool demo for a stranger",
+          "dims": {
+            "people": 8,
+            "money": 1,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 2,
+            "identity": 2,
+            "context": 2,
+            "business_commitment": 2
+          },
+          "reward": 425,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $500-1,500/weekend workshop",
+          "strikeType": "stunt",
+          "coaching": "Let a medium or platform do the scaling",
+          "pushes": [
+            "people",
+            "vulnerability",
+            "stakes",
+            "rarity",
+            "identity",
+            "context",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Complete a client project for a real agency this week",
+          "dims": {
+            "people": 1,
+            "money": 3,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 2,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 100,
+          "payContext": "$250 per session or project. Coding / building software: $50-100/session tutoring",
+          "strikeType": "functional",
+          "coaching": "Do one thing that lights you up that the old you would have dismissed",
+          "pushes": [
+            "money",
+            "identity"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Bring together 250+ people around AI tools every week for a month",
+          "dims": {
+            "people": 5,
+            "money": 1,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 3,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 175,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "culture_creating",
+          "coaching": "Let the things you love change how you describe yourself",
+          "pushes": [
+            "people",
+            "identity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Challenge the common advice about building in public in a live build session",
+          "dims": {
+            "people": 2,
+            "money": 1,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 2,
+            "identity": 5,
+            "context": 2,
+            "business_commitment": 2
+          },
+          "reward": 400,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $500-1,500/weekend workshop",
+          "strikeType": "fight",
+          "coaching": "The old you would be terrified and proud of who you are now",
+          "pushes": [
+            "people",
+            "vulnerability",
+            "stakes",
+            "rarity",
+            "identity",
+            "context",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Drop into a hackathon unannounced and demo your product to the room",
+          "dims": {
+            "people": 3,
+            "money": 1,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 2,
+            "business_commitment": 1
+          },
+          "reward": 125,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $50-100/session tutoring",
+          "strikeType": "stunt",
+          "coaching": "Change one variable. New platform, new room, new tool.",
+          "pushes": [
+            "people",
+            "context"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Run a tutorial for a friend on SaaS products",
+          "dims": {
+            "people": 1,
+            "money": 7,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 3,
+            "business_commitment": 1
+          },
+          "reward": 200,
+          "payContext": "$5,000+ projects. Premium positioning. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "functional",
+          "coaching": "Stack a second variable. Collaboration or partnership in a new setting.",
+          "pushes": [
+            "money",
+            "context"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build a community around building in public and invite 10,000+ people",
+          "dims": {
+            "people": 8,
+            "money": 1,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 2,
+            "identity": 2,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 500,
+          "payContext": "Free, but builds your muscle for what comes next. Coding / building software: $500-1,500/weekend workshop",
+          "strikeType": "culture_creating",
+          "coaching": "Operate somewhere you have no existing network. Pop-up in a new pond.",
+          "pushes": [
+            "people",
+            "vulnerability",
+            "stakes",
+            "rarity",
+            "identity",
+            "context",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Publicly declare your stance on personal development tech to 250+ people",
+          "dims": {
+            "people": 5,
+            "money": 6,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 200,
+          "payContext": "$2,500 deals. Package your value. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "fight",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Pull off a build-in-public stream that nobody expects at a hackathon",
+          "dims": {
+            "people": 5,
+            "money": 6,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 3,
+            "context": 1,
+            "business_commitment": 1
+          },
+          "reward": 300,
+          "payContext": "$2,500 deals. Package your value. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "stunt",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "people",
+            "money",
+            "identity"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Deliver a SaaS prototype to a first user and charge $500",
+          "dims": {
+            "people": 1,
+            "money": 6,
+            "vulnerability": 1,
+            "stakes": 1,
+            "rarity": 1,
+            "identity": 1,
+            "context": 3,
+            "business_commitment": 1
+          },
+          "reward": 175,
+          "payContext": "$2,500 deals. Package your value. Coding / building software: $2,000-5,000 12-week bootcamp",
+          "strikeType": "functional",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "money",
+            "context"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build the Find My Flow app",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "identity": 3,
+            "money": 1,
+            "people": 1,
+            "rarity": 4,
+            "stakes": 3
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Deployed the Scale MCP server",
+          "dims": {
+            "business_commitment": 3,
+            "context": 3,
+            "identity": 3,
+            "money": 1,
+            "people": 1,
+            "rarity": 4,
+            "stakes": 2
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        }
+      ]
+    },
+    {
+      "id": "headsets",
+      "label": "Headset Ecommerce",
+      "color": "#f97316",
+      "funLevel": "low",
+      "current": {
+        "people": 2,
+        "money": 5,
+        "vulnerability": 1,
+        "stakes": 2,
+        "rarity": 1,
+        "identity": 4,
+        "context": 4,
+        "business_commitment": 2
+      },
+      "dream": {
+        "people": 3,
+        "money": 8,
+        "vulnerability": 3,
+        "stakes": 3,
+        "rarity": 1,
+        "identity": 2,
+        "context": 2,
+        "business_commitment": 3
+      },
+      "gems": [
+        {
+          "title": "Post your honest take on silent disco events where event organisers can see it",
+          "dims": {
+            "people": 2,
+            "money": 6,
+            "vulnerability": 1,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "$2,500 deals. Package your value. DJing / playing a set for a crowd: $50-100 lesson, $200-1,000 gig",
+          "strikeType": "fight",
+          "coaching": "Go deeper with fewer people",
+          "pushes": [
+            "money"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Drop into a festival unannounced and hand out headsets and start a silent disco",
+          "dims": {
+            "people": 3,
+            "money": 7,
+            "vulnerability": 1,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 100,
+          "payContext": "$5,000+ projects. Premium positioning. DJing / playing a set for a crowd: $300-600 8-week DJ course",
+          "strikeType": "stunt",
+          "coaching": "Sell the result, not the time",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Build and deliver customer case study for 50 paying customers",
+          "dims": {
+            "people": 3,
+            "money": 8,
+            "vulnerability": 2,
+            "stakes": 3,
+            "rarity": 1,
+            "identity": 2,
+            "context": 2,
+            "business_commitment": 3
+          },
+          "reward": 250,
+          "payContext": "$10,000+ projects. Premium positioning. DJing / playing a set for a crowd: $300-800/weekend workshop",
+          "strikeType": "functional",
+          "coaching": "Access bigger budgets (B2B, corporate, licensing)",
+          "pushes": [
+            "people",
+            "money",
+            "vulnerability",
+            "stakes",
+            "business_commitment"
+          ],
+          "level": "dream"
+        },
+        {
+          "title": "Create a product demo series and commit to weekly for a month",
+          "dims": {
+            "people": 3,
+            "money": 5,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 100,
+          "payContext": "$1,000 deals. Package your value. DJing / playing a set for a crowd: $50-100 lesson, $200-1,000 gig",
+          "strikeType": "culture_creating",
+          "coaching": "Share with strangers online or a community you don't know",
+          "pushes": [
+            "people",
+            "vulnerability"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Write a B2B pitch dismantling the biggest myth about silent disco events",
+          "dims": {
+            "people": 2,
+            "money": 5,
+            "vulnerability": 3,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 100,
+          "payContext": "$1,000 deals. Package your value. DJing / playing a set for a crowd: $300-600 8-week DJ course",
+          "strikeType": "fight",
+          "coaching": "Tell close friends. Invite them in.",
+          "pushes": [
+            "vulnerability"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Surprise 50 people with a headset demo at an event",
+          "dims": {
+            "people": 3,
+            "money": 5,
+            "vulnerability": 1,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 75,
+          "payContext": "$1,000 deals. Package your value. DJing / playing a set for a crowd: $50-100 lesson, $200-1,000 gig",
+          "strikeType": "stunt",
+          "coaching": "Move from private to public",
+          "pushes": [
+            "people"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Complete a partnership proposal for a real corporate client this week",
+          "dims": {
+            "people": 2,
+            "money": 8,
+            "vulnerability": 1,
+            "stakes": 3,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 125,
+          "payContext": "$10,000+ projects. Premium positioning. DJing / playing a set for a crowd: $50-100 lesson, $200-1,000 gig",
+          "strikeType": "functional",
+          "coaching": "Bet on the hell yes. Put something real on the line for it.",
+          "pushes": [
+            "money",
+            "stakes"
+          ],
+          "level": "next_step"
+        },
+        {
+          "title": "Build a community around event technology and invite 50 people",
+          "dims": {
+            "people": 3,
+            "money": 7,
+            "vulnerability": 2,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$5,000+ projects. Premium positioning. DJing / playing a set for a crowd: $300-600 8-week DJ course",
+          "strikeType": "culture_creating",
+          "coaching": "Sell the result, not the time",
+          "pushes": [
+            "people",
+            "money",
+            "vulnerability"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Call out what nobody says about party innovation on Facebook",
+          "dims": {
+            "people": 3,
+            "money": 7,
+            "vulnerability": 1,
+            "stakes": 2,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 100,
+          "payContext": "$5,000+ projects. Premium positioning. DJing / playing a set for a crowd: $300-600 8-week DJ course",
+          "strikeType": "fight",
+          "coaching": "Sell the result, not the time",
+          "pushes": [
+            "people",
+            "money"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "Show up at a wedding expo and demo your headsets for the crowd",
+          "dims": {
+            "people": 3,
+            "money": 7,
+            "vulnerability": 1,
+            "stakes": 3,
+            "rarity": 1,
+            "identity": 4,
+            "context": 4,
+            "business_commitment": 2
+          },
+          "reward": 150,
+          "payContext": "$5,000+ projects. Premium positioning. DJing / playing a set for a crowd: $300-600 8-week DJ course",
+          "strikeType": "stunt",
+          "coaching": "Sell the result, not the time",
+          "pushes": [
+            "people",
+            "money",
+            "stakes"
+          ],
+          "level": "midpoint"
+        },
+        {
+          "title": "First headset sale on the website",
+          "dims": {
+            "business_commitment": 2,
+            "context": 4,
+            "money": 2,
+            "people": 1,
+            "stakes": 2
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Google Ads campaign for headsets",
+          "dims": {
+            "business_commitment": 2,
+            "context": 4,
+            "money": 2,
+            "people": 1,
+            "stakes": 2
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        },
+        {
+          "title": "Sold headsets to an event company in bulk",
+          "dims": {
+            "business_commitment": 2,
+            "context": 3,
+            "money": 5,
+            "people": 1,
+            "stakes": 2,
+            "vulnerability": 2
+          },
+          "reward": 0,
+          "payContext": "Completed",
+          "strikeType": "completed",
+          "coaching": "",
+          "pushes": [],
+          "level": "completed"
+        }
+      ]
+    }
+  ]
+}

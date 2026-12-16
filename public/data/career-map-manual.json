@@ -1,0 +1,146 @@
+{
+  "branches": [
+    {
+      "id": "healing",
+      "label": "Healing",
+      "color": "#a78bfa",
+      "desc": "Keeping people healthy, fixing what hurts, and helping minds recover.",
+      "primary": ["62"],
+      "secondary": ["61"]
+    },
+    {
+      "id": "nourishment",
+      "label": "Nourishment",
+      "color": "#22c55e",
+      "desc": "Growing food, cooking it, and getting it to people who are hungry.",
+      "primary": ["11", "72"],
+      "secondary": ["31-33"]
+    },
+    {
+      "id": "shelter",
+      "label": "Shelter",
+      "color": "#38bdf8",
+      "desc": "Building homes, offices, and everything that keeps people safe from the weather.",
+      "primary": ["23"],
+      "secondary": ["53", "22"]
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "color": "#0ea5e9",
+      "desc": "Making software, machines, and gadgets that help people do things faster or better.",
+      "primary": ["51", "31-33"],
+      "secondary": ["54"]
+    },
+    {
+      "id": "movement",
+      "label": "Movement",
+      "color": "#7c3aed",
+      "desc": "Moving people and things from place to place, by road, rail, sea, or air.",
+      "primary": ["48-49"],
+      "secondary": ["71"]
+    },
+    {
+      "id": "threat",
+      "label": "Threat",
+      "color": "#ef4444",
+      "desc": "Protecting people from danger: police, firefighters, military, lawyers, security.",
+      "primary": ["99"],
+      "secondary": ["56"]
+    },
+    {
+      "id": "story",
+      "label": "Story",
+      "color": "#fb923c",
+      "desc": "Telling stories, teaching, making art, music, news, and entertainment.",
+      "primary": ["51"],
+      "secondary": ["61", "71"]
+    },
+    {
+      "id": "fire",
+      "label": "Fire",
+      "color": "#f59e0b",
+      "desc": "Pulling energy out of the earth: mining, oil, gas, electricity, and power.",
+      "primary": ["21", "22"],
+      "secondary": ["23"]
+    },
+    {
+      "id": "bonds",
+      "label": "Bonds",
+      "color": "#f472b6",
+      "desc": "Connecting people: social work, community services, hospitality, and care.",
+      "primary": ["62"],
+      "secondary": ["72", "81"]
+    },
+    {
+      "id": "status",
+      "label": "Status",
+      "color": "#e879f9",
+      "desc": "How people look and what they own: fashion, shopping, beauty, and personal style.",
+      "primary": ["44-45"],
+      "secondary": ["81"]
+    },
+    {
+      "id": "play",
+      "label": "Play",
+      "color": "#06b6d4",
+      "desc": "Fun and games: sports, amusement parks, concerts, video games, and recreation.",
+      "primary": ["71"],
+      "secondary": ["51"]
+    },
+    {
+      "id": "sleep",
+      "label": "Sleep",
+      "color": "#818cf8",
+      "desc": "Rest and recovery: hotels, mattresses, wellness retreats, and places to recharge.",
+      "primary": ["72"],
+      "secondary": []
+    }
+  ],
+  "families": [
+    {"code": "11", "label": "Management", "plain": "The bosses and leaders", "desc": "People who run teams, departments, or whole companies.", "transferable": true},
+    {"code": "13", "label": "Business and Finance", "plain": "The money and planning people", "desc": "Accountants, analysts, and people who keep the money flowing and the plans on track.", "transferable": true},
+    {"code": "15", "label": "Computing and Math", "plain": "The tech builders", "desc": "People who build software, crunch data, and keep computer systems running.", "transferable": true},
+    {"code": "17", "label": "Architecture and Engineering", "plain": "The designers and builders", "desc": "People who design bridges, buildings, circuits, and machines before they get built.", "transferable": false},
+    {"code": "19", "label": "Science", "plain": "The researchers", "desc": "Scientists who study everything from cells to the climate to figure out how things work.", "transferable": false},
+    {"code": "21", "label": "Community and Social Service", "plain": "The helpers", "desc": "Counselors, social workers, and people who help others through tough times.", "transferable": false},
+    {"code": "23", "label": "Legal", "plain": "The lawyers", "desc": "Lawyers, paralegals, and judges who handle rules, rights, and disputes.", "transferable": false},
+    {"code": "25", "label": "Education and Training", "plain": "The teachers", "desc": "Teachers, tutors, and trainers who help people learn new things.", "transferable": false},
+    {"code": "27", "label": "Arts, Design, and Media", "plain": "The creatives", "desc": "Artists, designers, writers, musicians, and people who make things you watch, read, or listen to.", "transferable": false},
+    {"code": "29", "label": "Health Practitioners", "plain": "The healers", "desc": "Doctors, nurses, therapists, and dentists who diagnose and treat health problems.", "transferable": false},
+    {"code": "31", "label": "Healthcare Support", "plain": "The care team", "desc": "Assistants and aides who support doctors and nurses with patient care.", "transferable": false},
+    {"code": "33", "label": "Protective Service", "plain": "The protectors", "desc": "Police officers, firefighters, security guards, and people who keep others safe.", "transferable": false},
+    {"code": "35", "label": "Food Prep and Serving", "plain": "The food crew", "desc": "Cooks, servers, bartenders, and everyone who gets food from the kitchen to your table.", "transferable": false},
+    {"code": "37", "label": "Cleaning and Grounds", "plain": "The keepers", "desc": "Janitors, landscapers, and cleaners who keep buildings and outdoor spaces looking good.", "transferable": false},
+    {"code": "39", "label": "Personal Care and Service", "plain": "The personal touch", "desc": "Hairstylists, fitness trainers, childcare workers, and people who help you look and feel your best.", "transferable": false},
+    {"code": "41", "label": "Sales", "plain": "The sellers", "desc": "People who sell things, from shop assistants to real estate agents to car salespeople.", "transferable": true},
+    {"code": "43", "label": "Office and Admin Support", "plain": "The organizers", "desc": "Receptionists, data entry, customer service, and the people who keep offices running smoothly.", "transferable": true},
+    {"code": "45", "label": "Farming, Fishing, and Forestry", "plain": "The growers", "desc": "Farmers, fishers, and loggers who work the land and sea.", "transferable": false},
+    {"code": "47", "label": "Construction and Extraction", "plain": "The builders", "desc": "Carpenters, electricians, plumbers, roofers, and miners who build and extract with their hands.", "transferable": false},
+    {"code": "49", "label": "Installation, Maintenance, and Repair", "plain": "The fixers", "desc": "Mechanics, technicians, and repair workers who keep machines, vehicles, and systems running.", "transferable": false},
+    {"code": "51", "label": "Production", "plain": "The makers", "desc": "Factory workers, assemblers, machinists, and people who manufacture things.", "transferable": false},
+    {"code": "53", "label": "Transportation and Moving", "plain": "The movers", "desc": "Truck drivers, pilots, delivery workers, and people who move things from A to B.", "transferable": false}
+  ],
+  "industryMeta": [
+    {"naics": "11", "plain": "Farming and Fishing", "desc": "Growing crops, raising animals, fishing, and forestry. The people who feed everyone."},
+    {"naics": "21", "plain": "Mining and Energy Extraction", "desc": "Digging up metals, drilling for oil and gas, and quarrying stone. Getting raw materials out of the ground."},
+    {"naics": "22", "plain": "Power and Utilities", "desc": "Generating electricity, treating water, and piping gas to homes and businesses. Keeping the lights on."},
+    {"naics": "23", "plain": "Construction", "desc": "Building houses, roads, bridges, and skyscrapers. The people who build the physical world around you."},
+    {"naics": "31-33", "plain": "Manufacturing", "desc": "Factories that make everything from cars to food to electronics. Turning raw materials into finished products."},
+    {"naics": "42", "plain": "Wholesale Trade", "desc": "Businesses that buy products in bulk from makers and sell them to shops. The middlemen who keep stores stocked."},
+    {"naics": "44-45", "plain": "Shops and Retail", "desc": "Stores where you buy things, from supermarkets to car dealerships to online shops. Where products meet customers."},
+    {"naics": "48-49", "plain": "Transport and Shipping", "desc": "Moving people and packages by truck, train, plane, and ship. Getting things where they need to go."},
+    {"naics": "51", "plain": "Tech, Media, and Information", "desc": "Software companies, news outlets, movie studios, and telecom. The people who build and share information."},
+    {"naics": "52", "plain": "Banks and Insurance", "desc": "Banks, investment firms, and insurance companies. The people who manage, lend, and protect money."},
+    {"naics": "53", "plain": "Property and Real Estate", "desc": "Buying, selling, and renting homes, offices, and land. The people who manage where everyone lives and works."},
+    {"naics": "54", "plain": "Professional Services", "desc": "Consultants, accountants, lawyers, engineers, and designers hired for their expertise. Brains for hire."},
+    {"naics": "55", "plain": "Company Headquarters", "desc": "The head offices that manage other businesses. Where big decisions get made across multiple locations."},
+    {"naics": "56", "plain": "Support Services", "desc": "Cleaning crews, security guards, temp agencies, and waste collectors. The people who keep businesses running behind the scenes."},
+    {"naics": "61", "plain": "Education", "desc": "Schools, colleges, training centers, and tutors. The people who teach everyone else how to do things."},
+    {"naics": "62", "plain": "Healthcare", "desc": "Hospitals, clinics, nursing homes, and social services. The biggest employer in America, helping people stay healthy."},
+    {"naics": "71", "plain": "Entertainment and Sports", "desc": "Theme parks, sports teams, theaters, museums, and gyms. The people who help everyone have fun."},
+    {"naics": "72", "plain": "Hotels and Restaurants", "desc": "Hotels, restaurants, cafes, and bars. The people who feed and house travelers and locals."},
+    {"naics": "81", "plain": "Other Services", "desc": "Mechanics, hairdressers, dry cleaners, and repair shops. Small businesses that fix things and help people directly."},
+    {"naics": "99", "plain": "Government", "desc": "Federal, state, and local government workers. Police, fire departments, parks, and public administration."}
+  ]
+}

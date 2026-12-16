@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibe Rise Events: Your Landscape</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #07060b; color: #fff; font-family: 'Inter', -apple-system, system-ui, sans-serif; height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+.header { text-align: center; padding: 1rem 1rem 0.4rem; flex-shrink: 0; pointer-events: none; }
+.header h1 { font-size: 1.4rem; font-weight: 800; background: linear-gradient(135deg, #f472b6 0%, #E9A23B 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.header p { font-size: 0.7rem; color: rgba(255,255,255,0.35); margin-top: 4px; line-height: 1.5; }
+.canvas-wrap { flex: 1; position: relative; min-height: 0; }
+svg { width: 100%; height: 100%; display: block; }
+.tooltip { position: absolute; background: rgba(10,8,20,0.97); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 14px 16px; pointer-events: none; opacity: 0; transition: opacity 0.15s; min-width: 230px; max-width: 280px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); z-index: 10; }
+.tooltip.visible { opacity: 1; }
+.tt-title { font-weight: 700; font-size: 0.85rem; color: #fff; margin-bottom: 2px; }
+.tt-type { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: rgba(255,255,255,0.4); margin-bottom: 10px; }
+.tt-row { display: flex; justify-content: space-between; font-size: 0.72rem; color: rgba(255,255,255,0.7); margin-bottom: 3px; }
+.tt-row span:last-child { color: #fff; font-weight: 600; }
+.tt-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 8px 0; }
+.tt-legend { font-size: 0.68rem; color: rgba(255,255,255,0.5); line-height: 1.5; margin-bottom: 8px; }
+.tt-bar-row { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; font-size: 0.65rem; color: rgba(255,255,255,0.5); }
+.tt-bar-label { width: 36px; flex-shrink: 0; }
+.tt-dots { display: flex; gap: 2px; }
+.tt-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.15); }
+.tt-dot.fun { background: #f472b6; }
+.tt-dot.brave { background: #a78bfa; }
+.tt-date { font-size: 0.65rem; color: rgba(255,255,255,0.3); margin-top: 6px; }
+.bottom-bar { flex-shrink: 0; display: flex; justify-content: center; gap: 2rem; padding: 0.5rem 1rem 0.7rem; pointer-events: none; }
+.stat-pill { font-size: 0.65rem; color: rgba(255,255,255,0.4); display: flex; align-items: center; gap: 5px; }
+.stat-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.hint { position: absolute; bottom: 44px; right: 14px; font-size: 0.6rem; color: rgba(255,255,255,0.2); pointer-events: none; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Vibe Rise Events: Your Landscape</h1>
+  <p>Every gem is something you could do. Bigger = more money. Closer = more accessible. The path you have walked glows green.</p>
+</div>
+<div class="canvas-wrap" id="cw">
+  <div class="tooltip" id="tt"></div>
+  <div class="hint">scroll to zoom &nbsp; drag to pan</div>
+</div>
+<div class="bottom-bar">
+  <div class="stat-pill"><div class="stat-dot" style="background:#22c55e"></div>Path so far: 5 experiences completed</div>
+  <div class="stat-pill"><div class="stat-dot" style="background:#22c55e;opacity:0.7"></div>Next accessible: 3 gems within reach</div>
+  <div class="stat-pill"><div class="stat-dot" style="background:#a78bfa"></div>Dream gems: 4 possibilities at the summit</div>
+</div>
+<script>
+const COMPLETED = [
+  { title: 'Breathwork for 30 friends', people: 30, revenue: 0, cost: 0, x: 15, y: 85, date: 'Mar 2026' },
+  { title: 'First paid silent disco in Bali', people: 40, revenue: 600, cost: 200, x: 25, y: 80, date: 'May 2026' },
+  { title: 'Vibe Rise launch at Tropical Nomad', people: 60, revenue: 900, cost: 400, x: 35, y: 75, date: 'Jul 2026' },
+  { title: 'Pitched to 3 venue owners', people: 3, revenue: 0, cost: 0, x: 30, y: 78, date: 'Aug 2026' },
+  { title: 'Suppression to Essence workshop', people: 25, revenue: 300, cost: 100, x: 40, y: 72, date: 'Dec 2026' },
+];
+const GEMS = [
+  { title: 'Weekly beach silent disco', type: 'recurring', people: 30, revenue: 750, cost: 100, frequency: 'weekly', legend: '30 people x $25/ticket = $750/event. Cost: $100 (speaker hire). Profit: $650/week.', fun: 9, brave: 3, x: 45, y: 65 },
+  { title: 'Monthly breathwork + dance fusion night', type: 'recurring', people: 50, revenue: 1500, cost: 300, frequency: 'monthly', legend: '50 people x $30/ticket = $1,500. Venue: $300. Profit: $1,200/month.', fun: 9, brave: 4, x: 50, y: 60 },
+  { title: 'Corporate wellness half-day', type: 'one-off', people: 20, revenue: 2000, cost: 200, frequency: 'per gig', legend: 'Package: $2,000 for a 4-hour session. 20 participants. Cost: $200 materials. Need: 1 corporate contact.', fun: 6, brave: 5, x: 35, y: 55 },
+  { title: 'Venue partnership: weekly residency', type: 'partnership', people: 80, revenue: 3200, cost: 0, frequency: 'weekly', legend: '80 people x $40/ticket = $3,200. Venue takes 30% = you keep $2,240/week. Need: venue relationship + consistent audience.', fun: 8, brave: 6, x: 55, y: 45 },
+  { title: 'Sell 100 tickets to a themed night', type: 'one-off', people: 100, revenue: 3000, cost: 500, frequency: 'per event', legend: '100 x $30 = $3,000. Production: $500. Profit: $2,500. Need: email list of 500+ or social following of 2,000+.', fun: 9, brave: 6, x: 60, y: 42 },
+  { title: 'Pop-up in a new city (Jakarta, KL)', type: 'one-off', people: 60, revenue: 1800, cost: 800, frequency: 'per trip', legend: '60 x $30 = $1,800. Travel + venue: $800. Profit: $1,000. Need: local collaborator or coworking space contact.', fun: 8, brave: 7, x: 40, y: 38 },
+  { title: 'Festival stage slot (Envision, BaliSpirit)', type: 'festival', people: 500, revenue: 3000, cost: 500, frequency: 'per festival', legend: 'Audience: 500 at your stage. Fee: $1,000-5,000. Exposure: 10,000+ festival attendees see your brand. Need: application + demo reel + 1,000+ social proof.', fun: 10, brave: 8, x: 65, y: 25 },
+  { title: 'Monthly subscription community ($50/mo)', type: 'recurring', people: 100, revenue: 5000, cost: 500, frequency: 'monthly', legend: '100 members x $50/mo = $5,000/mo. Platform: $500/mo. Profit: $4,500/mo recurring. Need: 1,000+ email list, proven event format, online component.', fun: 7, brave: 7, x: 50, y: 28 },
+  { title: 'Corporate wellness contract (monthly)', type: 'contract', people: 30, revenue: 8000, cost: 1000, frequency: 'monthly', legend: '4 sessions/month x $2,000 = $8,000/mo. Materials: $1,000. Profit: $7,000/mo. Need: 1 corporate contact, case study, professional proposal.', fun: 5, brave: 8, x: 30, y: 20 },
+  { title: '3-day retreat (30 people, $500/head)', type: 'retreat', people: 30, revenue: 15000, cost: 5000, frequency: 'quarterly', legend: '30 x $500 = $15,000. Venue + food + team: $5,000. Profit: $10,000 per retreat. Need: proven format, venue partnership, email list of 500+.', fun: 10, brave: 9, x: 70, y: 18 },
+  { title: 'License your format to other cities', type: 'franchise', people: 1000, revenue: 20000, cost: 3000, frequency: 'monthly', legend: '10 cities x $2,000/mo license = $20,000/mo. Support cost: $3,000. Profit: $17,000/mo. Need: proven format in 3+ cities, training system, brand assets.', fun: 8, brave: 10, x: 55, y: 8 },
+  { title: 'Headline your own 500-person event', type: 'flagship', people: 500, revenue: 25000, cost: 8000, frequency: 'quarterly', legend: '500 x $50 = $25,000. Production: $8,000. Profit: $17,000. Need: 5,000+ social following, venue, production team, sponsor.', fun: 10, brave: 10, x: 65, y: 5 },
+];
+
+const wrap = document.getElementById('cw');
+const ttEl = document.getElementById('tt');
+let w = wrap.clientWidth, h = wrap.clientHeight;
+
+const svg = d3.select('#cw').append('svg').attr('width', w).attr('height', h);
+const g = svg.append('g');
+svg.call(d3.zoom().scaleExtent([0.4, 3.5]).on('zoom', e => g.attr('transform', e.transform)));
+
+const px = (xPct, yPct) => ({ x: (xPct / 100) * w, y: (yPct / 100) * h });
+const dist = (xPct, yPct) => { const dx = xPct - 50, dy = yPct - 92; return Math.sqrt(dx*dx + dy*dy); };
+const gemR = rev => rev < 1000 ? 10 : rev < 3000 ? 15 : rev < 8000 ? 20 : rev < 15000 ? 25 : 30;
+const gemCol = (xPct, yPct) => { const p = dist(xPct, yPct) / 85; return p < 0.3 ? '#22c55e' : p < 0.6 ? '#f59e0b' : '#a78bfa'; };
+const gemOp = (xPct, yPct) => { const p = dist(xPct, yPct) / 85; return p < 0.3 ? 0.9 : p < 0.6 ? 0.65 : 0.4; };
+const $m = n => n >= 1000 ? '$' + (n/1000).toFixed(n % 1000 === 0 ? 0 : 1) + 'K' : '$' + n;
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
+const defs = svg.append('defs');
+
+// Background
+const bg = defs.append('radialGradient').attr('id','bg').attr('cx','50%').attr('cy','100%').attr('r','100%');
+bg.append('stop').attr('offset','0%').attr('stop-color','#0d0520');
+bg.append('stop').attr('offset','55%').attr('stop-color','#0a0818');
+bg.append('stop').attr('offset','100%').attr('stop-color','#1a0a2e');
+g.append('rect').attr('width',w).attr('height',h).attr('fill','url(#bg)');
+
+// Summit warm glow
+const sg = defs.append('radialGradient').attr('id','sg').attr('cx','55%').attr('cy','5%').attr('r','45%');
+sg.append('stop').attr('offset','0%').attr('stop-color','#E9A23B').attr('stop-opacity',0.08);
+sg.append('stop').attr('offset','100%').attr('stop-color','#E9A23B').attr('stop-opacity',0);
+g.append('rect').attr('width',w).attr('height',h).attr('fill','url(#sg)');
+
+// Mountain silhouette
+const mtn = [[0,h*0.55],[w*0.08,h*0.35],[w*0.2,h*0.25],[w*0.35,h*0.15],[w*0.5,h*0.1],[w*0.65,h*0.12],[w*0.78,h*0.22],[w*0.9,h*0.3],[w,h*0.45],[w,h],[0,h]];
+g.append('polygon').attr('points', mtn.map(p=>p.join(',')).join(' ')).attr('fill','rgba(255,255,255,0.012)');
+
+// Stars
+g.selectAll('.st').data(Array.from({length:60},()=>({x:Math.random()*w,y:Math.random()*h*0.7,r:Math.random()*1.2+0.3,o:Math.random()*0.3+0.05}))).enter()
+  .append('circle').attr('cx',d=>d.x).attr('cy',d=>d.y).attr('r',d=>d.r).attr('fill','#fff').attr('opacity',d=>d.o);
+
+// User position
+const up = px(50, 92);
+const czg = defs.append('radialGradient').attr('id','czg');
+czg.append('stop').attr('offset','0%').attr('stop-color','#f472b6').attr('stop-opacity',0.06);
+czg.append('stop').attr('offset','100%').attr('stop-color','#f472b6').attr('stop-opacity',0);
+g.append('circle').attr('cx',up.x).attr('cy',up.y).attr('r',w*0.13).attr('fill','url(#czg)').attr('stroke','#f472b6').attr('stroke-width',1).attr('stroke-dasharray','4 5').attr('opacity',0.25);
+g.append('circle').attr('cx',up.x).attr('cy',up.y).attr('r',18).attr('fill','none').attr('stroke','#f472b6').attr('stroke-width',1.5).attr('opacity',0.2);
+g.append('circle').attr('cx',up.x).attr('cy',up.y).attr('r',7).attr('fill','#f472b6').attr('opacity',0.95);
+const ulg = g.append('g').attr('transform',`translate(${up.x},${up.y-28})`);
+ulg.append('text').attr('text-anchor','middle').attr('font-size','10px').attr('font-weight','700').attr('fill','#f472b6').text('You are here');
+ulg.append('text').attr('text-anchor','middle').attr('font-size','9px').attr('fill','rgba(255,255,255,0.4)').attr('dy','13px').text('200 people know you. $1K/month.');
+
+// Completed path line
+g.append('path').datum(COMPLETED)
+  .attr('d', d3.line().x(d=>px(d.x,d.y).x).y(d=>px(d.x,d.y).y).curve(d3.curveCatmullRom.alpha(0.5)))
+  .attr('fill','none').attr('stroke','#22c55e').attr('stroke-width',1.5).attr('stroke-dasharray','4 3').attr('opacity',0.5);
+const lc = COMPLETED[COMPLETED.length-1], lp = px(lc.x, lc.y);
+g.append('line').attr('x1',lp.x).attr('y1',lp.y).attr('x2',up.x).attr('y2',up.y).attr('stroke','#22c55e').attr('stroke-width',1.5).attr('stroke-dasharray','4 3').attr('opacity',0.35);
+
+// Completed gems
+const compG = g.selectAll('.cg').data(COMPLETED).enter().append('g').attr('class','cg')
+  .attr('transform',d=>`translate(${px(d.x,d.y).x},${px(d.x,d.y).y})`).style('cursor','pointer');
+compG.append('circle').attr('r',10).attr('fill','rgba(34,197,94,0.15)').attr('stroke','#22c55e').attr('stroke-width',1.5);
+compG.append('text').attr('text-anchor','middle').attr('dominant-baseline','central').attr('font-size','9px').attr('fill','#22c55e').text('✓');
+compG.on('mouseover',function(e,d){showTT(e,`<div class="tt-title">${d.title}</div><div class="tt-type">Completed</div><div class="tt-row"><span>Audience</span><span>${d.people} people</span></div><div class="tt-row"><span>Revenue</span><span>${$m(d.revenue)}</span></div><div class="tt-row"><span>Cost</span><span>${$m(d.cost)}</span></div><div class="tt-date">${d.date}</div>`)})
+  .on('mousemove',e=>posT(e)).on('mouseout',()=>hideT());
+
+// Gem gradients
+GEMS.forEach((gem,i)=>{
+  const ig = defs.append('radialGradient').attr('id',`gg${i}`).attr('cx','35%').attr('cy','30%').attr('r','65%');
+  ig.append('stop').attr('offset','0%').attr('stop-color','#fff').attr('stop-opacity',0.25);
+  ig.append('stop').attr('offset','100%').attr('stop-color',gemCol(gem.x,gem.y)).attr('stop-opacity',0);
+});
+
+// Gem nodes
+let sel = null;
+const gemG = g.selectAll('.gem').data(GEMS).enter().append('g').attr('class','gem')
+  .attr('transform',d=>`translate(${px(d.x,d.y).x},${px(d.x,d.y).y})`).style('cursor','pointer');
+
+gemG.filter(d=>d.brave>=8).append('circle').attr('r',d=>gemR(d.revenue)+7).attr('fill','none').attr('stroke','#fff').attr('stroke-width',1).attr('opacity',0.12);
+gemG.filter(d=>d.revenue>=5000).append('circle').attr('r',d=>gemR(d.revenue)+4).attr('fill','none').attr('stroke','#E9A23B').attr('stroke-width',1.5).attr('opacity',0.5);
+
+gemG.append('circle').attr('r',d=>gemR(d.revenue))
+  .attr('fill',d=>gemCol(d.x,d.y)).attr('opacity',d=>gemOp(d.x,d.y)*(d.fun>=8?1.15:1))
+  .attr('stroke',d=>gemCol(d.x,d.y)).attr('stroke-width',1.5);
+gemG.append('circle').attr('r',d=>gemR(d.revenue)*0.55).attr('fill',(_,i)=>`url(#gg${i})`).attr('opacity',0.6);
+gemG.filter(d=>d.fun>=8).append('circle').attr('r',d=>gemR(d.revenue)).attr('fill','#f472b6').attr('opacity',0.12);
+gemG.filter(d=>gemR(d.revenue)>=20).append('text').attr('text-anchor','middle').attr('dy',d=>gemR(d.revenue)+11)
+  .attr('font-size','8px').attr('fill','rgba(255,255,255,0.55)').attr('pointer-events','none')
+  .text(d=>d.title.length>24?d.title.slice(0,22)+'...':d.title);
+
+function dots(val, max, cls) {
+  return '<div class="tt-dots">' + Array.from({length:max},(_,i)=>`<div class="tt-dot ${i<val?cls:''}"></div>`).join('') + '</div>';
+}
+function gemHTML(d) {
+  const p = d.revenue - d.cost;
+  return `<div class="tt-title">${d.title}</div><div class="tt-type">${cap(d.type)} &bull; ${d.frequency}</div>
+    <div class="tt-row"><span>Revenue</span><span>${$m(d.revenue)}/${d.frequency.split(' ')[0]}</span></div>
+    <div class="tt-row"><span>Cost</span><span>${$m(d.cost)}</span></div>
+    <div class="tt-row"><span>Profit</span><span style="color:#22c55e">${$m(p)}</span></div>
+    <div class="tt-row"><span>Audience</span><span>${d.people} people</span></div>
+    <hr class="tt-divider"><div class="tt-legend">${d.legend}</div>
+    <div class="tt-bar-row"><div class="tt-bar-label">Fun</div>${dots(d.fun,10,'fun')}<span style="color:rgba(255,255,255,0.4);margin-left:4px;font-size:0.6rem">${d.fun}/10</span></div>
+    <div class="tt-bar-row"><div class="tt-bar-label">Brave</div>${dots(d.brave,10,'brave')}<span style="color:rgba(255,255,255,0.4);margin-left:4px;font-size:0.6rem">${d.brave}/10</span></div>`;
+}
+
+gemG.on('mouseover',function(e,d){if(sel!==d)showTT(e,gemHTML(d));d3.select(this).select('circle').attr('stroke-width',3);})
+  .on('mousemove',function(e,d){if(sel!==d)posT(e);})
+  .on('mouseout',function(e,d){if(sel!==d)hideT();d3.select(this).select('circle').attr('stroke-width',1.5);})
+  .on('click',function(e,d){
+    e.stopPropagation();
+    if(sel===d){sel=null;hideT();d3.select(this).select('circle').attr('stroke-width',1.5).attr('stroke',gemCol(d.x,d.y));}
+    else{sel=d;showTT(e,gemHTML(d));posT(e);gemG.select('circle').attr('stroke-width',1.5);d3.select(this).select('circle').attr('stroke-width',3).attr('stroke','#fff');}
+  });
+
+svg.on('click',()=>{sel=null;hideT();gemG.select('circle').attr('stroke-width',1.5).each(function(d){d3.select(this).attr('stroke',gemCol(d.x,d.y));});});
+
+function showTT(e,html){ttEl.innerHTML=html;ttEl.classList.add('visible');posT(e);}
+function posT(e){
+  const r=wrap.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  const tw=280,th=ttEl.offsetHeight||200;
+  let l=x+16,t=y-th/2;
+  if(l+tw>r.width-10)l=x-tw-16;
+  if(t<8)t=8;
+  if(t+th>r.height-8)t=r.height-th-8;
+  ttEl.style.left=l+'px';ttEl.style.top=t+'px';
+}
+function hideT(){ttEl.classList.remove('visible');}
+
+window.addEventListener('resize',()=>{
+  w=wrap.clientWidth;h=wrap.clientHeight;
+  svg.attr('width',w).attr('height',h);
+});
+</script>
+</body>
+</html>
