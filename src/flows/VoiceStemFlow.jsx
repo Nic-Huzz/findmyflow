@@ -22,6 +22,9 @@ import ExperienceGameLive from '../components/ExperienceGameLive'
 import ChooseQuestsFlow from './ChooseQuestsFlow'
 import PathDefinitionFlow from './PathDefinitionFlow'
 import OnboardingSidebar from '../components/OnboardingSidebar'
+import EconomicsScreen from '../components/EconomicsScreen'
+import lookupData from '../data/earningLookup.json'
+import { LIVING_COSTS } from '../data/livingCosts'
 import './VoiceStemFlow.css'
 
 const STORAGE_KEY = 'voice_stems_session'
@@ -1369,6 +1372,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   // ── Path definition (onboarding) ──────────────────────────────
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
+  const [economicsData, setEconomicsData] = useState(null)
 
   // ── Sidebar progress flags (derived from transitions) ─────────────
   const [pathDefDone, setPathDefDone] = useState(false)
@@ -2509,7 +2513,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (user?.id) {
                 const { data: quests } = await supabase
                   .from('quests')
-                  .select('id, label')
+                  .select('id, label, dome_node_ids, branch')
                   .eq('user_id', user.id)
                   .is('precursor_level', null)
                   .order('created_at', { ascending: true })
@@ -2653,7 +2657,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (pathDefQuests.length === 0 && user?.id) {
                 const { data: quests } = await supabase
                   .from('quests')
-                  .select('id, label, is_current_job')
+                  .select('id, label, is_current_job, dome_node_ids, branch')
                   .eq('user_id', user.id)
                   .is('precursor_level', null)
                   .order('created_at', { ascending: true })
@@ -2666,6 +2670,43 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                   saveSession({ pathDefQuests: quests })
                   setPathDefIndex(quests.length === 1 ? 0 : -1)
                 }
+              }
+              setScreen('economics')
+            }}
+          />
+        )}
+
+        {/* ECONOMICS SCREEN (onboarding only, between category reveal and path definition) */}
+        {screen === 'economics' && (
+          <EconomicsScreen
+            questLabel={pathDefQuests[pathDefIndex]?.label || 'this path'}
+            domeId={(() => {
+              const quest = pathDefQuests[pathDefIndex]
+              const domeIds = quest?.dome_node_ids || []
+              return domeIds[0] || null
+            })()}
+            locationKey={(() => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY))?.dreamLocation || 'bali' } catch { return 'bali' } })()}
+            locationLabel={(() => { try { const k = JSON.parse(localStorage.getItem(STORAGE_KEY))?.dreamLocation; return k ? LIVING_COSTS[k]?.label : 'Bali' } catch { return 'Bali' } })()}
+            crosswalkNode={(() => {
+              const quest = pathDefQuests[pathDefIndex]
+              const domeIds = quest?.dome_node_ids || []
+              if (domeIds.length) return lookupData.crosswalk?.[domeIds[0]] || null
+              const branch = quest?.branch?.[0]
+              if (!branch) return null
+              return Object.values(lookupData.crosswalk || {}).find(n => n.dome_branch === branch) || null
+            })()}
+            onComplete={async (data) => {
+              setEconomicsData(data)
+              saveSession({ economicsData: data })
+              if (pathDefQuests[pathDefIndex]?.id) {
+                await supabase.from('quests').update({
+                  path_type: data.pathType,
+                  credential_status: data.credentialStatus,
+                  business_model: data.businessModel,
+                  delivery_frequency: data.deliveryFrequency,
+                  earning_estimate_low: data.earningEstimateLow,
+                  earning_estimate_high: data.earningEstimateHigh,
+                }).eq('id', pathDefQuests[pathDefIndex].id)
               }
               setScreen('path_definition')
             }}
