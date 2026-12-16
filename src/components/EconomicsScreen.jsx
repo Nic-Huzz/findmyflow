@@ -79,6 +79,7 @@ export default function EconomicsScreen({
 
   // Q2: Credential Check (conditional)
   if (step === 1) {
+    if (!crosswalkNode?.easiest_entry) { setStep(2); return null }
     const entry = crosswalkNode.easiest_entry
     return (
       <div className="vs-econ">
@@ -162,7 +163,12 @@ export default function EconomicsScreen({
     )
   }
 
-  // Result
+  // Result — fallback to skip if estimate fails
+  if (step === 4 && !estimate) {
+    onComplete({ pathType, credentialStatus, businessModel, deliveryFrequency: frequency, earningEstimateLow: 0, earningEstimateHigh: 0 })
+    return null
+  }
+
   if (step === 4 && estimate) {
     return (
       <div className="vs-econ">

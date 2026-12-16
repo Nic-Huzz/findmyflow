@@ -1540,7 +1540,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           setPathDefQuests(saved.pathDefQuests)
           setPathDefIndex(saved.pathDefQuests.length === 1 ? 0 : -1)
         }
-        setScreen(isOnboarding ? 'path_definition' : 'final_results')
+        // Resume to economics if category done but economics not yet answered
+        setScreen(isOnboarding ? (saved.economicsData ? 'path_definition' : 'economics') : 'final_results')
       } else if (isOnboarding && saved.pathDefQuests?.length > 0) {
         // Past choose quests, need category stems
         setPathDefQuests(saved.pathDefQuests)
@@ -1632,7 +1633,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
             setPathDefQuests(data.pathDefQuests)
             setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
           }
-          setScreen(isOnboarding ? 'path_definition' : 'final_results')
+          // Resume to economics if category done but economics not yet answered
+          setScreen(isOnboarding ? (data.economicsData ? 'path_definition' : 'economics') : 'final_results')
         } else if (isOnboarding && data.pathDefQuests?.length > 0) {
           // Past choose quests, need category stems
           setPathDefQuests(data.pathDefQuests)
