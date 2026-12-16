@@ -89,7 +89,7 @@ export function getEarningPreview(domeNodeIds, locationKey) {
         .filter(e => e.essential)
         .reduce((sum, e) => sum + e.cost, 0)
       const certCost = (budget.certifications || [])
-        .filter(c => !c.required)
+        .filter(c => c.required)
         .reduce((sum, c) => sum + c.cost, 0)
       startup = {
         cost: totalEssential + certCost,

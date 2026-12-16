@@ -1,10 +1,10 @@
-import { useState } from 'react'
+import { useState, useMemo } from 'react'
 import { getLocationOptions } from '../lib/earningBandEngine'
 import './DreamLocationPicker.css'
 
 export default function DreamLocationPicker({ onSelect }) {
   const [showFallback, setShowFallback] = useState(false)
-  const { nomadHubs, homeCountries } = getLocationOptions()
+  const { nomadHubs, homeCountries } = useMemo(() => getLocationOptions(), [])
 
   return (
     <div className="dlp">
@@ -59,7 +59,7 @@ export default function DreamLocationPicker({ onSelect }) {
 
         {showFallback && (
           <div className="dlp-fallback">
-            <p>No worries. Where are you living now?</p>
+            <p className="dlp-fallback-text">No worries. Where are you living now?</p>
             <div className="dlp-grid">
               {[...nomadHubs, ...homeCountries].map(loc => (
                 <button
