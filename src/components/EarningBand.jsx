@@ -3,7 +3,7 @@ import { computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '
 import { LIVING_COSTS } from '../data/livingCosts'
 import './EarningBand.css'
 
-export default function EarningBand({ quest }) {
+export default function EarningBand({ quest, onEditEconomics }) {
   const [expanded, setExpanded] = useState(false)
 
   const hasEconomics = quest.business_model && quest.delivery_frequency
@@ -22,8 +22,10 @@ export default function EarningBand({ quest }) {
 
   if (!hasEconomics) {
     return (
-      <div className="eb eb-empty">
-        <span className="eb-empty-text">Set up economics to see your earning estimate</span>
+      <div className="eb eb-empty" onClick={onEditEconomics} style={onEditEconomics ? { cursor: 'pointer' } : undefined}>
+        <span className="eb-empty-text">
+          {onEditEconomics ? 'Tap to set up economics' : 'Set up economics to see your earning estimate'}
+        </span>
       </div>
     )
   }
@@ -66,6 +68,12 @@ export default function EarningBand({ quest }) {
               {estimate.ladderPosition.label}
               {estimate.nextRung && <span className="eb-next"> heading to {estimate.nextRung.label}</span>}
             </div>
+          )}
+
+          {onEditEconomics && (
+            <button className="eb-edit" onClick={(e) => { e.stopPropagation(); onEditEconomics() }}>
+              Recalculate
+            </button>
           )}
         </div>
       )}

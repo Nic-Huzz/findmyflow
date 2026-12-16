@@ -708,6 +708,37 @@
 }
 .wc-modal-close:active { color: var(--text-muted); }
 
+/* ── Economics Modal ── */
+.qbc-econ-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bg-page);
+  z-index: 1000;
+  overflow-y: auto;
+}
+.qbc-econ-modal {
+  position: relative;
+  min-height: 100dvh;
+}
+.qbc-econ-close {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
 /* ── Next Move section ── */
 .qbc-next-move { margin: 8px 0 12px; padding: 14px 16px; background: rgba(94, 23, 235, 0.03); border: 1px solid rgba(94, 23, 235, 0.1); border-radius: 14px; cursor: pointer; transition: background 0.15s; }
 .qbc-next-move:hover { background: rgba(94, 23, 235, 0.06); }

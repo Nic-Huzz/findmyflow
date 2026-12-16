@@ -284,6 +284,14 @@ export function getLadderForExperience(domeId, currentRungId = null) {
   })
 }
 
+/**
+ * Get the crosswalk node for a dome ID.
+ * Used by EconomicsScreen when opened from a quest card.
+ */
+export function getCrosswalkNode(domeId) {
+  return crosswalkByDomeId[domeId] || null
+}
+
 // ── Currency Conversion ──────────────────────────────────────────────────────
 
 /**

@@ -29,6 +29,9 @@ import {
   ExclamationTriangleIcon,
 } from '@heroicons/react/24/solid'
 import EarningBand from './EarningBand'
+import EconomicsScreen from './EconomicsScreen'
+import { getCrosswalkNode } from '../lib/earningBandEngine'
+import { LIVING_COSTS } from '../data/livingCosts'
 import './QuestBoardCard.css'
 
 const STATE_LABELS = {
@@ -75,6 +78,7 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
   const [newProjectName, setNewProjectName] = useState('')
   const addProjectRef = useRef(null)
   const [challengeDims, setChallengeDims] = useState({})
+  const [showEconomicsModal, setShowEconomicsModal] = useState(false)
   const [challengeDimValues, setChallengeDimValues] = useState({})
   const [reRatingExpId, setReRatingExpId] = useState(null)
   const inputRef = useRef(null)
@@ -651,7 +655,7 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
           )}
 
           {/* Earning Band — personalised estimate */}
-          <EarningBand quest={quest} />
+          <EarningBand quest={quest} onEditEconomics={() => setShowEconomicsModal(true)} />
 
         </div>
       )}
@@ -697,6 +701,34 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
                 onUpdate?.()
               }}
               onClose={() => { setShowWahooCreator(false); setTaskInput('') }}
+            />
+          </div>
+        </div>
+      )}
+
+      {/* Economics Modal */}
+      {showEconomicsModal && (
+        <div className="qbc-econ-overlay" onClick={() => setShowEconomicsModal(false)}>
+          <div className="qbc-econ-modal" onClick={e => e.stopPropagation()}>
+            <button className="qbc-econ-close" onClick={() => setShowEconomicsModal(false)}>&times;</button>
+            <EconomicsScreen
+              questLabel={quest.label || 'this path'}
+              domeId={quest.dome_node_ids?.[0] || null}
+              locationKey={quest.dream_location || 'bali'}
+              locationLabel={quest.dream_location ? LIVING_COSTS[quest.dream_location]?.label : 'Bali'}
+              crosswalkNode={quest.dome_node_ids?.[0] ? getCrosswalkNode(quest.dome_node_ids[0]) : null}
+              onComplete={async (data) => {
+                setShowEconomicsModal(false)
+                await supabase.from('quests').update({
+                  path_type: data.pathType,
+                  credential_status: data.credentialStatus,
+                  business_model: data.businessModel,
+                  delivery_frequency: data.deliveryFrequency,
+                  earning_estimate_low: data.earningEstimateLow,
+                  earning_estimate_high: data.earningEstimateHigh,
+                }).eq('id', quest.id)
+                onUpdate?.()
+              }}
             />
           </div>
         </div>
