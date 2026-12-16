@@ -13,9 +13,11 @@ import { getDomeExperiencesForBridge, groupByPrimal, formatDomeForPrompt } from 
 import { getSubNodes, CAREER_VECTORS } from '../data/experienceDomeSubNodes'
 import { supabase } from '../lib/supabaseClient'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
+import DreamLocationPicker from '../components/DreamLocationPicker'
 import './ChooseQuestsFlow.css'
 
 const STEPS = {
+  DREAM_LOCATION: 'dream_location',
   INTRO: 'intro',
   SELECT: 'select',
   DEEP_DIVE: 'deep_dive',
@@ -37,8 +39,9 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     return () => document.body.classList.remove('hide-toolbar')
   }, [])
 
-  const [step, setStep] = useState(STEPS.INTRO)
+  const [step, setStep] = useState(STEPS.DREAM_LOCATION)
   const [essenceArchetype, setEssenceArchetype] = useState(null)
+  const [dreamLocation, setDreamLocation] = useState(null)
 
   // Select step
   const [selectedIds, setSelectedIds] = useState(new Set())
@@ -336,6 +339,25 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
   // ── Loading ──
   if (domeLoading) {
     return <div className="cqf"><div className="cqf-container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '60dvh' }}><div className="cqf-spinner" /></div></div>
+  }
+
+  // ── DREAM LOCATION ──
+  if (step === STEPS.DREAM_LOCATION) {
+    return (
+      <div className="cqf">
+        <DreamLocationPicker onSelect={(key) => {
+          setDreamLocation(key)
+          // Persist to localStorage so VoiceStemFlow can read it later
+          try {
+            const STORAGE_KEY = 'voice_stems_session'
+            const existing = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')
+            existing.dreamLocation = key
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(existing))
+          } catch { /* non-fatal */ }
+          goTo(STEPS.INTRO)
+        }} />
+      </div>
+    )
   }
 
   // ── INTRO ──
