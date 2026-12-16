@@ -321,7 +321,7 @@ They discovered:
 - Their essence blend: ${context.essenceBlend || ''}
 - Their lowest dimension: ${context.lowestDimension || 'unknown'}
 
-They then answered 4 category stems (spoken, raw, unfiltered):
+They then answered 5 category stems (spoken, raw, unfiltered):
 
 ${stemLines}
 
@@ -333,6 +333,7 @@ Return ONLY valid JSON:
   "categoryName": "2-4 words. The name of their category. Not a job title. A movement. E.g. 'Courage as Medicine', 'Play as Therapy', 'Movement as Freedom'. Something they would put on a flag.",
   "categoryStatement": "3-4 sentences in second person. First: connect their wound to the problem they see. Second: name the wrong assumption and why they see through it. Third: how their archetype essence solves it differently. Fourth: one sentence that makes them feel like they were MADE for this. Max 80 words total.",
   "connectionThread": "One sentence connecting their childhood essence to their category. E.g. 'The kid who could not stop moving became the person who teaches others that the body knows before the mind does.' Max 30 words.",
+  "superProfile": "1-2 sentences describing who already spends time and money on this, based on the 5th stem response. Describe a vivid person, not a market segment. Use the user's own words. If they did not answer the 5th stem or gave no useful response, return null.",
   "nudgeSuggestions": [
     "A specific action they could take this week based on their category and essence. Concrete, doable, slightly scary. Max 20 words.",
     "A second nudge from a different angle. Max 20 words.",
@@ -346,6 +347,7 @@ Rules:
 - Use their actual words from ALL stages wherever possible.
 - The nudgeSuggestions should feel like dares, not homework. Slightly scary, deeply meaningful.
 - The connectionThread should read like a movie tagline about their life.
+- The superProfile should describe a vivid person, not a market segment. Use the user's own words from stem 5. If they said nothing useful for stem 5, return null.
 - NEVER use em dashes. Use periods, commas, or restructure the sentence instead.`
 }
 
