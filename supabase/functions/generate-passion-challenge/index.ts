@@ -29,6 +29,7 @@ serve(async (req) => {
       strike_type, target_dimensions, experience_labels, revenue_pattern,
       business_stage, dimension_gaps, completed_count, quest_label,
       money_filter, money_model_position, dimension_coaching,
+      category_name, category_statement, super_profile,
     } = body
 
     if (!strike_type || !dimension_gaps) {
@@ -86,8 +87,16 @@ MONEY RULES: Do NOT mention pricing, charging, selling, or money. This user has 
 MONEY RULES: This user wants to push their money comfort zone. The word "charge", "sell", "price", or "pay" MUST appear in the challenge.`
     }
 
-    const systemPrompt = `You write courage challenge recommendations for a personal development app.
+    const categoryContext = (category_name || super_profile) ? `
+CATEGORY CONTEXT:
+${category_name ? `This user's category: "${category_name}"` : ''}
+${category_statement ? `What makes them different: ${category_statement}` : ''}
+${super_profile ? `Their Superconsumer (the person already obsessed with this outcome): ${super_profile}` : ''}
+Design the challenge to create a result that would impress their Superconsumer. The courage challenge should advance their unique category position, not be generic.
+` : ''
 
+    const systemPrompt = `You write courage challenge recommendations for a personal development app.
+${categoryContext}
 Write ONE courage challenge that matches the STRIKE TYPE and stretches the user's comfort zone on the TARGET DIMENSIONS.
 
 STRIKE TYPE:
