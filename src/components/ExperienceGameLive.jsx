@@ -15,6 +15,7 @@ import { transcribeAudio } from '../lib/deepgramClient'
 const CLIP_MS = 1500
 const MAX_LISTEN_MS = 12000
 const FLASH_MS = 200
+const TAP_FLASH_MS = 600
 
 function classifyResponse(transcript) {
   const t = (transcript || '').toLowerCase().trim()
@@ -58,7 +59,7 @@ function sleep(ms) { return new Promise(r => setTimeout(r, ms)) }
 /**
  * @param {string} mode - 'fun' (default) or 'paid'
  */
-export default function ExperienceGameLive({ activities, onComplete, mode = 'fun' }) {
+export default function ExperienceGameLive({ activities, onComplete, mode = 'fun', tapOnly = false }) {
   const [currentIndex, setCurrentIndex] = useState(-1)
   const [flash, setFlash] = useState(null)
   const [phase, setPhase] = useState('init')
@@ -87,14 +88,19 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
 
     async function run() {
       let stream
-      try {
-        stream = await navigator.mediaDevices.getUserMedia({ audio: true })
-      } catch {
-        setMicError('Microphone access denied. Please allow microphone access and refresh.')
-        return
+
+      // tapOnly mode: no microphone, just wait for button taps
+      if (!tapOnly) {
+        try {
+          stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+        } catch {
+          setMicError('Microphone access denied. Please allow microphone access and refresh.')
+          return
+        }
+        if (token.cancelled) { stream.getTracks().forEach(t => t.stop()); return }
       }
 
-      if (token.cancelled) { stream.getTracks().forEach(t => t.stop()); return }
+      if (token.cancelled) return
 
       const results = []
       const maxAttempts = Math.ceil(MAX_LISTEN_MS / CLIP_MS)
@@ -117,8 +123,16 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
         else if (queued === 'skip') { /* result stays uncertain */ }
         else if (queued?.tap) { result = queued.tap }
 
-        // Only record if no queued action resolved it
-        if (!goBack && result === 'uncertain' && queued !== 'skip') {
+        // tapOnly: just wait for a button tap
+        if (tapOnly && !goBack && result === 'uncertain' && queued !== 'skip') {
+          const action = await new Promise(resolve => { actionRef.current = resolve })
+          if (action === 'back') { goBack = true }
+          else if (action === 'skip') { result = 'uncertain' }
+          else if (action?.tap) { result = action.tap }
+        }
+
+        // Voice mode: record and transcribe
+        if (!tapOnly && !goBack && result === 'uncertain' && queued !== 'skip') {
           let clipResult = await Promise.race([
             recordClip(stream, CLIP_MS).then(blob => ({ blob })),
             new Promise(resolve => { actionRef.current = resolve }),
@@ -185,10 +199,12 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
         setPhase('flash')
         results.push({ id: activities[i].id, label: activities[i].label, response: result, branch: activities[i].branch })
 
-        await sleep(FLASH_MS)
+        // Longer flash in tapOnly so user sees confirmation; drain any accidental double-tap
+        await sleep(tapOnly ? TAP_FLASH_MS : FLASH_MS)
+        if (tapOnly) queuedActionRef.current = null
       }
 
-      stream.getTracks().forEach(t => t.stop())
+      if (stream) stream.getTracks().forEach(t => t.stop())
       if (token.cancelled) return
 
       setPhase('done')
@@ -203,11 +219,11 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
       token.cancelled = true
       if (actionRef.current) { actionRef.current('skip'); actionRef.current = null }
     }
-  }, [activities])
+  }, [activities, tapOnly])
 
   // ── Render ──────────────────────────────────────────────────────
 
-  if (micError) {
+  if (micError && !tapOnly) {
     return (
       <div className="vs-exp-live">
         <div className="vs-error-msg">{micError}</div>
@@ -218,7 +234,7 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
   if (phase === 'init') {
     return (
       <div className="vs-exp-live">
-        <p style={{ color: 'var(--vs-muted)' }}>Starting microphone...</p>
+        <p style={{ color: 'var(--vs-muted)' }}>{tapOnly ? 'Loading...' : 'Starting microphone...'}</p>
       </div>
     )
   }
@@ -256,29 +272,41 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
       <div className="vs-exp-live-mic">
         {phase === 'listening' && (
           <>
-            <div className="vs-exp-live-dot" />
-            {retrying ? (
+            {!tapOnly && <div className="vs-exp-live-dot" />}
+            {!tapOnly && retrying ? (
               <div className="vs-exp-live-status" style={{ opacity: 0.7 }}>
                 Didn&apos;t catch that. Tap or say it louder.
               </div>
             ) : (
               <div className="vs-exp-live-status">
-                {mode === 'paid' ? 'Would you want to get paid for this?' : 'Say or tap'}
+                {mode === 'paid' ? 'Would you want to get paid for this?' : tapOnly ? 'Tap one' : 'Say or tap'}
               </div>
             )}
 
-            {/* Tap buttons — always visible */}
-            <div style={{ display: 'flex', gap: 10, marginTop: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
+            {/* Tap buttons */}
+            <div style={{
+              display: 'flex',
+              flexDirection: tapOnly ? 'column' : 'row',
+              gap: tapOnly ? 14 : 10,
+              marginTop: tapOnly ? 24 : 14,
+              justifyContent: 'center',
+              alignItems: tapOnly ? 'stretch' : 'center',
+              flexWrap: tapOnly ? undefined : 'wrap',
+              width: tapOnly ? '100%' : undefined,
+              maxWidth: tapOnly ? 320 : undefined,
+              marginLeft: tapOnly ? 'auto' : undefined,
+              marginRight: tapOnly ? 'auto' : undefined,
+            }}>
               <button
                 onClick={() => emitAction({ tap: 'fun' })}
                 style={{
-                  padding: '10px 24px',
-                  borderRadius: 10,
-                  border: '1px solid rgba(16, 185, 129, 0.4)',
+                  padding: tapOnly ? '22px 24px' : '10px 24px',
+                  borderRadius: tapOnly ? 16 : 10,
+                  border: tapOnly ? '2px solid rgba(16, 185, 129, 0.5)' : '1px solid rgba(16, 185, 129, 0.4)',
                   background: 'rgba(16, 185, 129, 0.12)',
                   color: '#10b981',
-                  fontSize: '0.95rem',
-                  fontWeight: 600,
+                  fontSize: tapOnly ? '1.35rem' : '0.95rem',
+                  fontWeight: 700,
                   cursor: 'pointer',
                 }}
               >
@@ -288,12 +316,12 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
                 <button
                   onClick={() => emitAction('skip')}
                   style={{
-                    padding: '10px 16px',
-                    borderRadius: 10,
+                    padding: tapOnly ? '18px 24px' : '10px 16px',
+                    borderRadius: tapOnly ? 16 : 10,
                     border: '1px solid rgba(255, 255, 255, 0.15)',
                     background: 'rgba(255, 255, 255, 0.05)',
                     color: 'rgba(255, 255, 255, 0.4)',
-                    fontSize: '0.85rem',
+                    fontSize: tapOnly ? '1.1rem' : '0.85rem',
                     fontWeight: 500,
                     cursor: 'pointer',
                   }}
@@ -304,13 +332,13 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
               <button
                 onClick={() => emitAction({ tap: 'not_fun' })}
                 style={{
-                  padding: '10px 24px',
-                  borderRadius: 10,
-                  border: '1px solid rgba(239, 68, 68, 0.4)',
+                  padding: tapOnly ? '22px 24px' : '10px 24px',
+                  borderRadius: tapOnly ? 16 : 10,
+                  border: tapOnly ? '2px solid rgba(239, 68, 68, 0.5)' : '1px solid rgba(239, 68, 68, 0.4)',
                   background: 'rgba(239, 68, 68, 0.12)',
                   color: '#ef4444',
-                  fontSize: '0.95rem',
-                  fontWeight: 600,
+                  fontSize: tapOnly ? '1.35rem' : '0.95rem',
+                  fontWeight: 700,
                   cursor: 'pointer',
                 }}
               >
@@ -318,22 +346,43 @@ export default function ExperienceGameLive({ activities, onComplete, mode = 'fun
               </button>
             </div>
 
-            {/* Back button */}
+            {/* Undo / Back button */}
             {currentIndex > 0 && (
-              <button
-                onClick={() => emitAction('back')}
-                style={{
-                  marginTop: 16,
-                  background: 'none',
-                  border: 'none',
-                  color: 'rgba(255,255,255,0.35)',
-                  fontSize: '0.8rem',
-                  cursor: 'pointer',
-                  padding: '4px 12px',
-                }}
-              >
-                ← Back
-              </button>
+              tapOnly ? (
+                <button
+                  onClick={() => emitAction('back')}
+                  style={{
+                    marginTop: 20,
+                    padding: '14px 24px',
+                    borderRadius: 12,
+                    border: '1px solid rgba(255, 255, 255, 0.2)',
+                    background: 'rgba(255, 255, 255, 0.06)',
+                    color: 'rgba(255, 255, 255, 0.5)',
+                    fontSize: '1.05rem',
+                    fontWeight: 500,
+                    cursor: 'pointer',
+                    width: '100%',
+                    maxWidth: 320,
+                  }}
+                >
+                  Undo
+                </button>
+              ) : (
+                <button
+                  onClick={() => emitAction('back')}
+                  style={{
+                    marginTop: 16,
+                    background: 'none',
+                    border: 'none',
+                    color: 'rgba(255,255,255,0.35)',
+                    fontSize: '0.8rem',
+                    cursor: 'pointer',
+                    padding: '4px 12px',
+                  }}
+                >
+                  ← Back
+                </button>
+              )
             )}
           </>
         )}

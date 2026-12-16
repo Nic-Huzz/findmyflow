@@ -240,10 +240,45 @@ export default function DebFlow() {
     }
   }
 
+  // ── Review state: { [activityId]: 'fun' | 'not_fun' | 'uncertain' } ──
+  const [reviewMap, setReviewMap] = useState({})
+
   // ── Handle game completion ──
   const handleGameComplete = (results) => {
     setGameResults(results)
-    if ((results.fun || []).length > 0) {
+    // Build review map from game results
+    const map = {}
+    ;(results.fun || []).forEach(a => { map[a.id] = 'fun' })
+    ;(results.notFun || []).forEach(a => { map[a.id] = 'not_fun' })
+    ;(results.uncertain || []).forEach(a => { map[a.id] = 'uncertain' })
+    setReviewMap(map)
+    setScreen('review')
+  }
+
+  // ── Cycle an activity's answer in review ──
+  const cycleReview = (id) => {
+    setReviewMap(prev => {
+      const current = prev[id] || 'uncertain'
+      const next = current === 'fun' ? 'not_fun' : current === 'not_fun' ? 'uncertain' : 'fun'
+      return { ...prev, [id]: next }
+    })
+  }
+
+  // ── Finalise review and move to select ──
+  const finishReview = () => {
+    // Rebuild gameResults from reviewMap
+    const fun = []
+    const notFun = []
+    const uncertain = []
+    DEB_ACTIVITIES.forEach(a => {
+      const status = reviewMap[a.id] || 'uncertain'
+      const entry = { id: a.id, label: a.label, branch: a.branch }
+      if (status === 'fun') fun.push(entry)
+      else if (status === 'not_fun') notFun.push(entry)
+      else uncertain.push(entry)
+    })
+    setGameResults({ fun, notFun, uncertain })
+    if (fun.length > 0) {
       setScreen('select')
     } else {
       setScreen('cta')
@@ -264,7 +299,7 @@ export default function DebFlow() {
                 Deb sent you here because she believes every woman deserves to know what makes her come alive. This quick game maps the experiences that light you up and shows you where they could take you.
               </p>
               <p className="vs-landing-desc" style={{ marginTop: 12 }}>
-                You'll see activities one at a time. For each one, tap <strong>"fun"</strong> or <strong>"not fun."</strong> Go fast. Trust your gut. No wrong answers.
+                You'll see activities one at a time. For each one, tap <strong>"Fun,"</strong> <strong>"Not fun,"</strong> or <strong>"Not tried."</strong> Go fast. Trust your gut. No wrong answers.
               </p>
               <p className="vs-landing-desc" style={{ marginTop: 12, opacity: 0.7 }}>
                 {DEB_ACTIVITIES.length} activities. About 2 minutes.
@@ -281,8 +316,87 @@ export default function DebFlow() {
             <ExperienceGameLive
               activities={DEB_ACTIVITIES}
               onComplete={handleGameComplete}
+              tapOnly
             />
           )}
+        </div>
+      </div>
+    )
+  }
+
+  // ── REVIEW ──
+  if (screen === 'review') {
+    const reviewGroups = groupByBranch(DEB_ACTIVITIES)
+    const funCount = Object.values(reviewMap).filter(v => v === 'fun').length
+    const notFunCount = Object.values(reviewMap).filter(v => v === 'not_fun').length
+    const skippedCount = Object.values(reviewMap).filter(v => v === 'uncertain').length
+
+    const statusLabel = (s) => s === 'fun' ? 'Fun' : s === 'not_fun' ? 'Not fun' : 'Not tried'
+    const statusColor = (s) => s === 'fun' ? '#10b981' : s === 'not_fun' ? '#ef4444' : 'rgba(0,0,0,0.3)'
+    const statusBg = (s) => s === 'fun' ? 'rgba(16, 185, 129, 0.1)' : s === 'not_fun' ? 'rgba(239, 68, 68, 0.08)' : 'rgba(0,0,0,0.03)'
+    const statusBorder = (s) => s === 'fun' ? 'rgba(16, 185, 129, 0.3)' : s === 'not_fun' ? 'rgba(239, 68, 68, 0.25)' : 'rgba(0,0,0,0.08)'
+
+    return (
+      <div className="cqf">
+        <div className="cqf-container">
+          <div className="cqf-select-header">
+            <h2>Review your answers</h2>
+            <p>Tap any activity to change your answer.</p>
+          </div>
+
+          <div style={{ display: 'flex', gap: 16, justifyContent: 'center', marginBottom: 20, fontSize: '0.9rem' }}>
+            <span style={{ color: '#10b981', fontWeight: 600 }}>{funCount} fun</span>
+            <span style={{ color: '#ef4444', fontWeight: 600 }}>{notFunCount} not fun</span>
+            <span style={{ color: 'rgba(0,0,0,0.4)' }}>{skippedCount} not tried</span>
+          </div>
+
+          {reviewGroups.map(group => (
+            <div key={group.branch}>
+              <div className="cqf-primal">{group.label}</div>
+              {group.items.map(exp => {
+                const status = reviewMap[exp.id] || 'uncertain'
+                return (
+                  <div
+                    key={exp.id}
+                    onClick={() => cycleReview(exp.id)}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      padding: '14px 16px',
+                      marginBottom: 6,
+                      borderRadius: 12,
+                      background: statusBg(status),
+                      border: `1.5px solid ${statusBorder(status)}`,
+                      cursor: 'pointer',
+                      transition: 'all 0.15s ease',
+                    }}
+                  >
+                    <span style={{ fontSize: '1rem', color: 'rgba(0,0,0,0.8)', lineHeight: 1.3 }}>{exp.label}</span>
+                    <span style={{
+                      fontSize: '0.85rem',
+                      fontWeight: 600,
+                      color: statusColor(status),
+                      whiteSpace: 'nowrap',
+                      marginLeft: 12,
+                    }}>
+                      {statusLabel(status)}
+                    </span>
+                  </div>
+                )
+              })}
+            </div>
+          ))}
+
+          <div className="cqf-fixed">
+            <button
+              className="cqf-cta cqf-cta-gold"
+              disabled={funCount === 0}
+              onClick={finishReview}
+            >
+              {funCount === 0 ? 'Mark at least 1 as Fun' : `Looks good (${funCount} fun) →`}
+            </button>
+          </div>
         </div>
       </div>
     )
