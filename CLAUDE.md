@@ -8,6 +8,16 @@ Primary context for every conversation. Keep accurate, concise, under 400 lines.
 **Does NOT belong:** Changelogs, implementation details derivable from code, debugging notes, duplicated docs. Point to docs instead.
 **When updating:** Edit in-place. Remove replaced features. Keep under 400 lines.
 
+## Vision
+
+**Allow people to live their essence / create their art while living in a capitalistic, money-based society.** Maximise how much time people spend on their creation and minimise how much they need to do on the "business" side. Everything is a game because games sustain behaviour that tools don't.
+
+**Two products, one purpose:**
+- **FindMyFlow (this repo):** Self-knowledge + progress tracking + economics. Discover what you love, choose life paths, understand what they pay, build courage to pursue them.
+- **Guru Stack (MCP tools):** Business automation. When a user needs to do business things (write copy, run ads, build offers, position themselves), they invoke a skill powered by expert frameworks. The business brain they don't have to become. Repo at `/creations/guru-stack`.
+
+**The connection:** FindMyFlow's category stems and quest data feed into Guru Stack skills. The user's unique angle (from onboarding) becomes the positioning input for ad copy, landing pages, and offers. No re-answering the same questions.
+
 ## Overview
 
 Personal development app helping burnt-out professionals discover their ideal career path. Built on **Nikigai** framework (Nic + Ikigai). Users complete AI-guided "flows" to identify skills, problems, and ideal customers.
@@ -148,6 +158,24 @@ Sequential: Remarkable Results → Reach → Growth → Scale Score. Creator Pos
 - **CRM**: Three towers (Attract/Nurture/Tools). 20+ services in `src/lib/crm/`.
 - **Stripe**: Consumer stages 1-7 locked. Creator: `CreateGate.jsx`. Webhook: `stripe-webhook/index.ts`.
 - **PlaySkill Taxonomies**: 10 skills, 12 problems. Lookup via `wheelTaxonomy.js`.
+
+### 10. Economic Guidance System (data layer built, UI pending)
+
+**Two path types** determine which data the user sees:
+- **Financial Security Path** ("I need this to pay rent") — 3+ day/week employed path. Leads with BLS employed wages, three-day income, Open Door Score, education gates. The safety net. "Here's what the world pays for this, and here's how to get in."
+- **Passion Path** ("I want to build my own thing") — self-employed/creator path. Leads with IRS/ATO sole prop data, independent session rates, startup costs, business model progression. The trampoline. "Here's what self-starters in this space actually earn, and here's your personalised estimate."
+
+**4 North Star Questions** every life path must answer:
+1. "Can this path pay for the life I want?" — Earning Potential Band
+2. "What business models are available to me?" — Revenue models + dome readiness gates
+3. "What does it take to get in?" — Education gates + startup costs
+4. "How do I earn more from this path?" — Money model ladder progression
+
+**Category voice stems (4 questions in onboarding) double as the industry selector.** AI infers which NAICS industry the user's unique angle operates in. User confirms. Earning band pulls industry-specific wages instead of national medians.
+
+**Economics Screen** (4 questions after category stems): path type, credential check, business model, delivery frequency. Computes personalised earning estimate.
+
+Key data files: `economicCrosswalk.json` (master bridge, 95 dome nodes across 5 identifier systems), `soiSolePropData.json` (IRS, 151 US subsectors), `atoSolePropData.json` (ATO, 527 AU rows), `careerMapQualByNaics.json` (qualification profiles), `pppConversionFactors.json` (23 countries). Full spec at `docs/superpowers/specs/2026-12-14-economic-guidance-system-brief.md`. Visual data map at `public/economic-data-map.html`.
 
 ## Architecture Patterns
 
