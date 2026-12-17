@@ -200,6 +200,7 @@ const TryEssenceMirror = lazyRetry(() => import('./flows/TryEssenceMirror'))
 const ShiftScorecard = lazyRetry(() => import('./flows/ShiftScorecard'))
 const OldLandingPage = lazyRetry(() => import('./pages/OldLandingPage'))
 const OAuthConsent = lazyRetry(() => import('./pages/OAuthConsent'))
+const ScaleConnectPage = lazyRetry(() => import('./pages/ScaleConnectPage'))
 import { OAuthAuthorize, OAuthToken } from './pages/OAuthRedirect'
 const FantasyLeagueLanding = lazyRetry(() => import('./pages/FantasyLeagueLanding'))
 const HealingCompassLanding = lazyRetry(() => import('./pages/HealingCompassLanding'))
@@ -616,6 +617,7 @@ function AppRouter() {
               <Route path="/dome-onboarding" element={<Suspense fallback={<LoadingSpinner />}><ExperienceDomeOnboarding /></Suspense>} />
               <Route path="/experience-game" element={<Suspense fallback={<LoadingSpinner />}><ExperienceGameFlow /></Suspense>} />
               <Route path="/try/experience-game" element={<Suspense fallback={<LoadingSpinner />}><ExperienceGameFlow /></Suspense>} />
+              <Route path="/create/scale" element={<Suspense fallback={<LoadingSpinner />}><ScaleConnectPage /></Suspense>} />
               <Route path="/create/scale-diagnostic" element={<Suspense fallback={<LoadingSpinner />}><FacilitatorScore /></Suspense>} />
               <Route path="/scale-diagnostic" element={<Navigate to="/create/scale-diagnostic" replace />} />
 
