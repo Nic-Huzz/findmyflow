@@ -2,7 +2,7 @@
  * DebFlow.jsx — /try/deb
  *
  * Streamlined experience discovery for Deb's 50+ audience.
- * Flow: Landing → Experience Game → Select → Deep Dive → AI Paths → CTA
+ * Flow: Landing → Experience Game → Review → Select → AI Paths v1 → Pick Paths → Format Refinement → AI Paths v2 → CTA
  * No auth required. All state in-memory.
  */
 import { useState, useCallback, useEffect } from 'react'
@@ -13,8 +13,9 @@ import { supabase } from '../lib/supabaseClient'
 import './VoiceStemFlow.css'
 import './ChooseQuestsFlow.css'
 
-// Curated 29 activities — highest hit-rate for women 50+
+// All 88 activities Deb marked as fun + her 7 custom suggestions
 const DEB_IDS = new Set([
+  // Original 22 curated
   'exp-baking',            // Cooking / baking
   'exp-gardening',         // Gardening / growing food
   'sub-strength-2010',     // Day hikes / nature walks
@@ -37,6 +38,7 @@ const DEB_IDS = new Set([
   'sub-oral-2015',         // Live music / concerts / festivals
   'exp-club-dancing',      // Dancing
   'exp-interior-design',   // Interior / spatial design
+  // 7 custom suggestions from Deb's feedback
   'exp-gym',               // Gym / weight training / classes
   'exp-walking',           // Walking
   'sub-taichi-2000',       // Tai chi / qigong
@@ -44,31 +46,67 @@ const DEB_IDS = new Set([
   'exp-quilting',          // Quilting / textile crafts
   'exp-attending-workshop', // Attending a workshop / class
   'exp-family-time',       // Family outings / quality time
+  // 59 additional activities Deb marked as fun
+  'car-1952',              // Backpacking / gap years / exploring
+  'exp-acting',            // Acting / theatre / improv
+  'exp-cinema',            // Going to the cinema / a great film
+  'exp-climbing',          // Rock climbing / bouldering
+  'exp-creative-writing',  // Creative writing
+  'exp-cycling',           // Cycling
+  'exp-farmers-market',    // Farmers market / local food
+  'exp-fashion-design',    // Fashion design
+  'exp-fishing',           // Fishing
+  'exp-graphic-design',    // Graphic design
+  'exp-horse-riding',      // Horse riding
+  'exp-investing',         // Investing / trading
+  'exp-making',            // Making something with your hands
+  'exp-new-cuisine',       // Trying new cuisines / food adventures
+  'exp-public-speaking',   // Public speaking
+  'exp-puzzles',           // Puzzles / escape rooms
+  'exp-research',          // Researching / going down rabbit holes
+  'exp-selling',           // Selling / negotiating
+  'exp-singing',           // Singing
+  'exp-skiing',            // Skiing / snowboarding
+  'exp-spiritual',         // Spiritual practice
+  'exp-spreadsheets',      // Spreadsheets / data
+  'exp-tattoo',            // Tattoo / body art
+  'exp-teaching',          // Teaching / tutoring
+  'exp-thrill',            // Adrenaline / thrill ride
+  'exp-vulnerable-convo',  // Having a vulnerable conversation
+  'intimacy-2012',         // Dating / getting to know someone
+  'media-1954',            // Playing an instrument / making music
+  'media-2018',            // Making Reels / TikToks / short videos
+  'sub-alt-2011',          // Survival experiences / outdoor challenges
+  'sub-audio-2005',        // Podcasts / audiobooks
+  'sub-board-1995',        // Board games / game nights
+  'sub-bodywork-1960',     // Massage / acupuncture / bodywork
+  'sub-breathwork-2015',   // Meditation / breathwork / yoga nidra
+  'sub-chance-2003',       // Poker / card games
+  'sub-coaching-1937',     // Community meetups / social groups
+  'sub-combustion-1400',   // Fire rituals / gathering
+  'sub-communal-2017',     // Community meetups / social groups
+  'sub-digital-2015',      // Digital art / design tools
+  'sub-dream-1975',        // Lucid dreaming / dream journaling
+  'sub-endurance-1962',    // Running / marathon training
+  'sub-energy-2015',       // Sound healing / gong baths
+  'sub-flexibility-1920',  // Pilates / barre
+  'sub-martial-1900',      // Martial arts / self-defence
+  'sub-mental-1964',       // Talk therapy / counselling
+  'sub-oral-1860',         // Stand-up comedy / open mic
+  'sub-ordeal-2015',       // Cold exposure / ice baths
+  'sub-outdoor-1907',      // Camping / bushcraft
+  'sub-proptech-2020',     // Smart home / property tech
+  'sub-psychedelic-2018',  // Plant medicine / ceremony
+  'sub-sleep-2017',        // Rest / sleep
+  'sub-somatic-2010',      // Somatic experiencing / body-based healing
+  'sub-sport-1871',        // Team sports / pickup games
+  'sub-sport-1936',        // Watching live sport
+  'sub-states-1954',       // Float tanks / sensory deprivation
+  'sub-strength-2000',     // Strength training / CrossFit
+  'sub-temperature-2018',  // Sauna / steam rooms / hot springs
+  'sub-temperature-2019',  // Cold plunge / contrast therapy
+  'sub-video-2005',        // Filming / editing / publishing videos
 ])
-
-// Career vectors with language for 55+ audience
-const CAREER_VECTORS = [
-  {
-    id: 'do_it',
-    label: 'Doing it myself',
-    subtitle: "I want to get out there and do this. It's my thing.",
-  },
-  {
-    id: 'facilitate_it',
-    label: 'Sharing it with others',
-    subtitle: 'I want to bring people together around this. Run a group, teach a class, host an event.',
-  },
-  {
-    id: 'build_around',
-    label: 'Starting something around it',
-    subtitle: 'A little business, a blog, a community page, a creative project.',
-  },
-  {
-    id: 'hobby',
-    label: 'Just for me',
-    subtitle: "I love this but I don't need it to be anything more.",
-  },
-]
 
 const DEB_ACTIVITIES = EXPERIENCE_ACTIVITIES.filter(a => DEB_IDS.has(a.id))
 
@@ -128,15 +166,15 @@ export default function DebFlow() {
   const [customActivities, setCustomActivities] = useState([])
   const [customInput, setCustomInput] = useState('')
 
-  // Deep dive step — { [nodeId]: { formats: Set, vectors: Set } }
-  const [deepDive, setDeepDive] = useState({})
-  const [ddIndex, setDdIndex] = useState(0)
-
   // AI results
   const [aiProjects, setAiProjects] = useState(null)
   const [aiLoading, setAiLoading] = useState(false)
   const [aiError, setAiError] = useState(null)
   const [chosenProjects, setChosenProjects] = useState(new Set())
+
+  // Refine pipeline state
+  const [formatSelections, setFormatSelections] = useState({}) // { [activityId]: Set<formatId> }
+  const [refinedProjects, setRefinedProjects] = useState(null) // AI v2 results
 
   // ── Toggle experience selection ──
   const toggleExp = useCallback((id) => {
@@ -148,37 +186,38 @@ export default function DebFlow() {
     })
   }, [])
 
-  // ── Build enriched payload for suggest mode ──
+  // ── Build payload for suggest mode ──
   const buildDomeProfile = () => {
     const funActivities = gameResults?.fun || []
     const selected = funActivities
       .filter(a => selectedIds.has(a.id))
-      .map(a => {
-        const dd = deepDive[a.id]
-        if (!dd) return { label: a.label }
+      .map(a => ({ label: a.label }))
 
-        const vectors = dd.vectors?.size ? [...dd.vectors] : null
-        const nonHobbyVectors = vectors?.filter(v => v !== 'hobby')
-
-        // Hobby-only: exclude from AI payload
-        if (!nonHobbyVectors?.length) return null
-
-        const subNodes = getSubNodes(a.id)
-        const formatLabels = dd.formats?.size
-          ? subNodes.filter(s => dd.formats.has(s.id)).map(s => s.label)
-          : null
-
-        return {
-          label: a.label,
-          formats: formatLabels?.length ? formatLabels : null,
-          vectors: nonHobbyVectors,
-        }
-      })
-      .filter(Boolean)
-
-    // Include custom activities as simple labels
-    const customEntries = customActivities.map(label => ({ label, vectors: ['do'] }))
+    const customEntries = customActivities.map(label => ({ label }))
     return { selected: [...selected, ...customEntries], context: DEB_CONTEXT }
+  }
+
+  // ── Match a path's experiences array to actual activity objects ──
+  // Uses the exact `experiences` labels array from the AI response (Task 1).
+  // Falls back to token matching on `draws_from` if `experiences` is missing
+  // (e.g. if edge function hasn't been redeployed yet).
+  const getPathActivities = (project) => {
+    const funActivities = gameResults?.fun || []
+    const selected = funActivities.filter(a => selectedIds.has(a.id))
+
+    // Preferred: exact label match via experiences array
+    if (project.experiences?.length) {
+      const expSet = new Set(project.experiences.map(e => e.toLowerCase()))
+      return selected.filter(a => expSet.has(a.label.toLowerCase()))
+    }
+
+    // Fallback: token overlap on draws_from
+    const drawsFrom = (project.draws_from || '').toLowerCase()
+    const drawsTokens = drawsFrom.split(/[\s,/()]+/).filter(t => t.length >= 3)
+    return selected.filter(a => {
+      const labelTokens = a.label.toLowerCase().split(/[\s,/()]+/).filter(t => t.length >= 3)
+      return labelTokens.some(tok => drawsTokens.includes(tok))
+    })
   }
 
   // ── AI call (suggest mode — enriched with formats + vectors) ──
@@ -209,6 +248,66 @@ export default function DebFlow() {
     }
   }
 
+  // ── AI call v2 (refine with format data) ──
+  const fetchRefinedPaths = async () => {
+    setAiLoading(true)
+    setAiError(null)
+    setScreen('processing_v2')
+
+    const chosenList = aiProjects.filter((_, i) => chosenProjects.has(i))
+
+    try {
+      // Build per-path format data
+      const projectsWithFormats = chosenList.map(project => {
+        const pathActivities = getPathActivities(project)
+        const perPathFormats = pathActivities.map(a => {
+          const fmts = formatSelections[a.id]
+          if (!fmts?.size) return { label: a.label }
+          const subNodes = getSubNodes(a.id)
+          const formatLabels = subNodes
+            .filter(s => fmts.has(s.id))
+            .map(s => s.label)
+          return formatLabels.length
+            ? { label: a.label, formats: formatLabels }
+            : { label: a.label }
+        })
+        return { ...project, perPathFormats }
+      })
+
+      const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
+        body: {
+          mode: 'refine',
+          domeProfile: { context: DEB_CONTEXT },
+          selectedProjects: projectsWithFormats,
+        },
+      })
+      if (error) throw error
+      if (data?.projects?.length) {
+        setRefinedProjects(data.projects)
+        saveToLeads(gameResults, data.projects)
+        setScreen('refined_paths')
+      } else {
+        throw new Error('No refined projects returned')
+      }
+    } catch (err) {
+      console.error('Path refinement failed:', err)
+      // Fallback: use original v1 paths the user already chose
+      setRefinedProjects(chosenList)
+      setScreen('refined_paths')
+    } finally {
+      setAiLoading(false)
+    }
+  }
+
+  // ── Check if chosen paths have any format sub-nodes to show ──
+  const chosenPathsHaveFormats = () => {
+    const chosenList = aiProjects?.filter((_, i) => chosenProjects.has(i)) || []
+    return chosenList.some(project => {
+      const pathActivities = getPathActivities(project)
+      return pathActivities.some(a => getSubNodes(a.id).length > 0)
+    })
+  }
+
   // ── Save to deb_leads (fire and forget) ──
   const saveToLeads = (results, projects) => {
     try {
@@ -228,10 +327,10 @@ export default function DebFlow() {
             uncertain: results.uncertain,
             selected: [...selectedIds],
             customActivities,
-            deepDive: Object.fromEntries(
-              Object.entries(deepDive).map(([k, v]) => [k, { formats: [...(v.formats || [])], vectors: [...(v.vectors || [])] }])
-            ),
             aiProjects: projects,
+            formatSelections: Object.fromEntries(
+              Object.entries(formatSelections).map(([k, v]) => [k, [...(v || [])]])
+            ),
           },
         }),
       })
@@ -302,7 +401,7 @@ export default function DebFlow() {
                 You'll see activities one at a time. For each one, tap <strong>"Fun,"</strong> <strong>"Not fun,"</strong> or <strong>"Not tried."</strong> Go fast. Trust your gut. No wrong answers.
               </p>
               <p className="vs-landing-desc" style={{ marginTop: 12, opacity: 0.7 }}>
-                {DEB_ACTIVITIES.length} activities. About 2 minutes.
+                {DEB_ACTIVITIES.length} activities. About 5 minutes.
               </p>
               <div className="vs-bottom-action">
                 <button className="vs-btn-primary" onClick={() => setScreen('game')}>
@@ -515,128 +614,9 @@ export default function DebFlow() {
             <button
               className="cqf-cta cqf-cta-gold"
               disabled={n === 0 && customActivities.length === 0}
-              onClick={() => { setDdIndex(0); setScreen('deep_dive') }}
+              onClick={fetchPaths}
             >
-              {n === 0 && customActivities.length === 0 ? 'Select at least 1 →' : 'Tell me more →'}
-            </button>
-          </div>
-        </div>
-      </div>
-    )
-  }
-
-  // ── DEEP DIVE ──
-  if (screen === 'deep_dive') {
-    const selectedExps = funActivities.filter(a => selectedIds.has(a.id))
-    const currentExp = selectedExps[ddIndex]
-
-    if (!currentExp) {
-      // Safety fallback — goNext should have already triggered fetchPaths
-      return (
-        <div className="cqf">
-          <div className="cqf-container">
-            <div className="cqf-processing"><div className="cqf-spinner" /></div>
-          </div>
-        </div>
-      )
-    }
-
-    const subNodes = getSubNodes(currentExp.id)
-    const hasFormats = subNodes.length > 0
-    const dd = deepDive[currentExp.id] || { formats: new Set(), vectors: new Set() }
-
-    const toggleFormat = (fmtId) => {
-      setDeepDive(prev => {
-        const existing = prev[currentExp.id] || { formats: new Set(), vectors: new Set() }
-        const next = new Set(existing.formats)
-        if (next.has(fmtId)) next.delete(fmtId)
-        else next.add(fmtId)
-        return { ...prev, [currentExp.id]: { ...existing, formats: next } }
-      })
-    }
-
-    const toggleVector = (vecId) => {
-      setDeepDive(prev => {
-        const existing = prev[currentExp.id] || { formats: new Set(), vectors: new Set() }
-        const next = new Set(existing.vectors)
-        if (next.has(vecId)) next.delete(vecId)
-        else next.add(vecId)
-        return { ...prev, [currentExp.id]: { ...existing, vectors: next } }
-      })
-    }
-
-    const canProceed = dd.vectors.size > 0 && (!hasFormats || dd.formats.size > 0)
-    const isLast = ddIndex === selectedExps.length - 1
-
-    const goNext = () => {
-      if (isLast) {
-        fetchPaths()
-      } else {
-        setDdIndex(ddIndex + 1)
-        window.scrollTo(0, 0)
-      }
-    }
-
-    return (
-      <div className="cqf">
-        <div className="cqf-container">
-          <div className="cqf-dd-progress">
-            {ddIndex + 1} of {selectedExps.length}
-          </div>
-
-          <div className="cqf-dd-header">
-            <h2>{currentExp.label}</h2>
-          </div>
-
-          {hasFormats && (
-            <div className="cqf-dd-section">
-              <div className="cqf-dd-q">Which formats specifically?</div>
-              <div className="cqf-dd-options">
-                {subNodes.map(sub => (
-                  <div
-                    key={sub.id}
-                    className={`cqf-dd-chip ${dd.formats.has(sub.id) ? 'selected' : ''}`}
-                    onClick={() => toggleFormat(sub.id)}
-                  >
-                    <div className="cqf-dd-chip-check">✓</div>
-                    <span>{sub.label}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <div className="cqf-dd-section">
-            <div className="cqf-dd-q">When you imagine doing more of this, what excites you?</div>
-            <div className="cqf-dd-vectors">
-              {CAREER_VECTORS.map(vec => (
-                <div
-                  key={vec.id}
-                  className={`cqf-dd-vector ${dd.vectors.has(vec.id) ? 'selected' : ''}`}
-                  onClick={() => toggleVector(vec.id)}
-                >
-                  <div className="cqf-dd-vector-check">✓</div>
-                  <div>
-                    <div className="cqf-dd-vector-label">{vec.label}</div>
-                    <div className="cqf-dd-vector-sub">{vec.subtitle}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="cqf-fixed">
-            <button className="cqf-cta cqf-cta-gold" disabled={!canProceed} onClick={goNext}>
-              {hasFormats && dd.formats.size === 0 ? 'Pick at least one format' : dd.vectors.size === 0 ? 'Pick at least one option' : isLast ? 'Show me my paths →' : 'Next →'}
-            </button>
-            <button
-              className="cqf-cta cqf-cta-secondary"
-              onClick={() => {
-                if (ddIndex > 0) { setDdIndex(ddIndex - 1); window.scrollTo(0, 0) }
-                else setScreen('select')
-              }}
-            >
-              ← Back
+              {n === 0 && customActivities.length === 0 ? 'Select at least 1 →' : 'Show me my paths →'}
             </button>
           </div>
         </div>
@@ -720,9 +700,172 @@ export default function DebFlow() {
                 <button
                   className="cqf-cta cqf-cta-gold"
                   disabled={chosenProjects.size === 0}
+                  onClick={() => {
+                    if (chosenPathsHaveFormats()) {
+                      setScreen('refine_formats')
+                    } else {
+                      fetchRefinedPaths()
+                    }
+                  }}
+                >
+                  {chosenProjects.size === 0 ? 'Pick at least 1 →' : `Sharpen these paths (${chosenProjects.size}) →`}
+                </button>
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+    )
+  }
+
+  // ── FORMAT REFINEMENT (single screen, all chosen paths) ──
+  if (screen === 'refine_formats') {
+    const chosenList = aiProjects.filter((_, i) => chosenProjects.has(i))
+
+    // Build data: for each path, find activities with sub-nodes
+    const pathSections = chosenList.map(project => {
+      const pathActivities = getPathActivities(project)
+      const activitiesWithFormats = pathActivities.filter(a => getSubNodes(a.id).length > 0)
+      return { project, activitiesWithFormats }
+    }).filter(s => s.activitiesWithFormats.length > 0)
+
+    // Note: if pathSections is empty, the onClick handler (Step 7)
+    // already called fetchRefinedPaths() directly instead of navigating
+    // here, so this screen never renders with zero sections.
+
+    const toggleFormat = (activityId, fmtId) => {
+      setFormatSelections(prev => {
+        const existing = prev[activityId] || new Set()
+        const next = new Set(existing)
+        if (next.has(fmtId)) next.delete(fmtId)
+        else next.add(fmtId)
+        return { ...prev, [activityId]: next }
+      })
+    }
+
+    const totalFormatsSelected = Object.values(formatSelections)
+      .reduce((sum, s) => sum + (s?.size || 0), 0)
+
+    return (
+      <div className="cqf">
+        <div className="cqf-container">
+          <div className="cqf-select-header">
+            <h2>Which formats specifically?</h2>
+            <p>This helps us sharpen your paths. Tap the ones you love most.</p>
+          </div>
+
+          {pathSections.map(({ project, activitiesWithFormats }) => (
+            <div key={project.name} style={{ marginBottom: 28 }}>
+              <div style={{
+                fontSize: '0.8rem',
+                fontWeight: 700,
+                textTransform: 'uppercase',
+                letterSpacing: '0.05em',
+                color: 'rgba(0,0,0,0.35)',
+                marginBottom: 12,
+                paddingBottom: 6,
+                borderBottom: '1px solid rgba(0,0,0,0.06)',
+              }}>
+                {project.name}
+              </div>
+
+              {activitiesWithFormats.map(activity => {
+                const subNodes = getSubNodes(activity.id)
+                const selected = formatSelections[activity.id] || new Set()
+                return (
+                  <div key={activity.id} className="cqf-dd-section">
+                    <div className="cqf-dd-q">{activity.label}</div>
+                    <div className="cqf-dd-options">
+                      {subNodes.map(sub => (
+                        <div
+                          key={sub.id}
+                          className={`cqf-dd-chip ${selected.has(sub.id) ? 'selected' : ''}`}
+                          onClick={() => toggleFormat(activity.id, sub.id)}
+                        >
+                          <div className="cqf-dd-chip-check">✓</div>
+                          <span>{sub.label}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          ))}
+
+          <div className="cqf-fixed">
+            <button className="cqf-cta cqf-cta-gold" onClick={fetchRefinedPaths}>
+              {totalFormatsSelected === 0 ? 'Skip, show my paths →' : 'Sharpen my paths →'}
+            </button>
+            <button
+              className="cqf-cta cqf-cta-secondary"
+              onClick={() => setScreen('paths')}
+            >
+              ← Back
+            </button>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  // ── PROCESSING V2 ──
+  if (screen === 'processing_v2') {
+    return (
+      <div className="cqf">
+        <div className="cqf-container">
+          <div className="cqf-processing">
+            <div className="cqf-spinner" />
+            <h2>Sharpening your paths...</h2>
+            <p>Using your format preferences to make these more personal.</p>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  // ── REFINED PATHS ──
+  if (screen === 'refined_paths') {
+    return (
+      <div className="cqf">
+        <div className="cqf-container">
+          {refinedProjects && (
+            <>
+              <div className="cqf-select-header" style={{ marginTop: 20 }}>
+                <h2>Your Life Paths</h2>
+                <p>Refined based on exactly what you love.</p>
+              </div>
+
+              {refinedProjects.map((project, i) => (
+                <div
+                  key={i}
+                  className="cqf-exp selected"
+                  style={{ flexDirection: 'column', alignItems: 'flex-start', gap: 6, cursor: 'default' }}
+                >
+                  <span className="cqf-exp-name" style={{ fontWeight: 700 }}>{project.name}</span>
+                  <span style={{ fontSize: '0.85rem', color: 'rgba(0,0,0,0.5)', lineHeight: 1.4 }}>
+                    {project.description}
+                  </span>
+                  {project.draws_from && (
+                    <span style={{ fontSize: '0.75rem', color: 'rgba(0,0,0,0.3)', marginTop: 2 }}>
+                      Draws from: {project.draws_from}
+                    </span>
+                  )}
+                </div>
+              ))}
+
+              <div className="cqf-fixed">
+                <button
+                  className="cqf-cta cqf-cta-gold"
                   onClick={() => setScreen('cta')}
                 >
-                  {chosenProjects.size === 0 ? 'Pick at least 1 →' : `These are my paths (${chosenProjects.size}) →`}
+                  Get started with these →
+                </button>
+                <button
+                  className="cqf-cta cqf-cta-secondary"
+                  onClick={() => setScreen('refine_formats')}
+                >
+                  ← Change formats
                 </button>
               </div>
             </>
@@ -763,10 +906,11 @@ export default function DebFlow() {
                   setScreen('landing')
                   setGameResults(null)
                   setSelectedIds(new Set())
-                  setDeepDive({})
-                  setDdIndex(0)
                   setAiProjects(null)
                   setAiError(null)
+                  setChosenProjects(new Set())
+                  setFormatSelections({})
+                  setRefinedProjects(null)
                 }}
               >
                 Start over
