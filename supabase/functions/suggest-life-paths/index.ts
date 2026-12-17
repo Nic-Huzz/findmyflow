@@ -127,6 +127,58 @@ Respond ONLY as JSON:
       })
     }
 
+    // ── MODE: REFINE (chosen paths + format enrichment → sharper paths) ──
+    if (mode === 'refine') {
+      if (!selectedProjects?.length) {
+        throw new Error('Refine requires selected projects')
+      }
+
+      const contextLine = domeProfile?.context
+        ? `\nContext: ${domeProfile.context}\n`
+        : ''
+
+      // Build per-path data with format details
+      const pathBlocks = selectedProjects.map((p: any, i: number) => {
+        let block = `PATH ${i + 1}: "${p.name}"\nDescription: ${p.description}`
+        if (p.perPathFormats?.length) {
+          const fmtLines = p.perPathFormats.map((f: any) =>
+            f.formats?.length
+              ? `  - ${f.label} (specifically: ${f.formats.join(', ')})`
+              : `  - ${f.label}`
+          ).join('\n')
+          block += `\nActivities and format preferences:\n${fmtLines}`
+        } else {
+          block += `\nActivities: ${p.draws_from || 'unknown'}`
+        }
+        return block
+      }).join('\n\n')
+
+      const refinePrompt = `A person picked life path ideas they want to pursue. For each path, they told us WHICH SPECIFIC FORMATS of each activity they prefer. Your job is to rewrite each path to be more specific and personal based on their format choices.
+${contextLine}
+${pathBlocks}
+
+YOUR TASK: Rewrite each path. Make it more specific based on the format data shown under each path. If they said they love "sourdough" specifically (not just "cooking"), the path name and description should reference sourdough. If they picked "Latin night" dancing, say "Latin dance" not just "dance."
+
+RULES:
+1. Keep the same number of paths. One output path per input path.
+2. Use the FORMAT PREFERENCES to sharpen names and descriptions. This is the whole point. Generic names when format data exists = failure.
+3. If a path's activities have no format data, keep it as-is but tighten the description.
+4. Keep descriptions to 1-2 sentences.
+5. Plain language a 12-year-old would understand.
+6. NEVER use em dashes. Use commas, full stops, or rephrase.
+7. BANNED phrases: "nervous system journey", "curated experience", "transformational space", "holding space", "intentional community".
+8. Write like a friend, not a wellness brochure.
+
+Respond ONLY as JSON:
+{"projects": [{"name": "...", "description": "...", "draws_from": "which experiences and formats this combines"}]}`
+
+      const parsed = await callAI(refinePrompt)
+
+      return new Response(JSON.stringify(parsed), {
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      })
+    }
+
     // ── MODE: MINI_ANALYSIS (Experience Game end screen — 2-4 path directions) ──
     if (mode === 'mini_analysis') {
       if (!domeProfile?.selected?.length) {
@@ -212,9 +264,10 @@ RULES:
 10. Write like a friend explaining the project, not a wellness brochure.
 11. NEVER use em dashes. Use commas, full stops, or rephrase.
 12. BANNED phrases: "nervous system journey", "curated experience", "transformational space", "holding space", "intentional community".
+13. The "experiences" array MUST contain the exact label strings from the SELECTED EXPERIENCES list above. Copy them character-for-character. This is used for machine matching.
 
 Respond ONLY as JSON:
-{"projects": [{"name": "...", "description": "...", "draws_from": "which selected experiences this combines"}]}`
+{"projects": [{"name": "...", "description": "...", "draws_from": "human-readable summary of which experiences this combines", "experiences": ["exact label 1 from the list above", "exact label 2"]}]}`
 
     const parsed = await callAI(prompt)
 
