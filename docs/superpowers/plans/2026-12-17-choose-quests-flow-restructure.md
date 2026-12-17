@@ -2,9 +2,9 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Restructure ChooseQuestsFlow to remove per-experience career vectors, move format selection after path picking, and add a second enriched AI call for sharper path suggestions.
+**Goal:** Restructure ChooseQuestsFlow to remove per-experience career vectors, move format selection after path picking, and use format-enriched clustering for multi-project paths.
 
-**Architecture:** The current flow asks users to pick formats AND career vectors for each experience individually, then makes one AI call. The new flow removes career vectors entirely (hobbies filter naturally when users skip paths that don't excite them), moves format selection to after the user picks paths from AI v1, then makes a second AI call enriched with format data for sharper results. Also adds "Organising events / experiences" as a new experience node.
+**Architecture:** Remove career vectors entirely (hobbies filter naturally when users don't pick them as life paths). Move format selection to after the user picks projects. For 1 project: format selection feeds directly into quest save. For 2+ projects: format-enriched clustering produces sharper path names. Also adds "Organising events / experiences" as a new experience node.
 
 **Tech Stack:** React 18, Supabase Edge Functions (Deno), Claude Haiku 4.5
 
@@ -24,10 +24,10 @@
 |------|--------|----------------|
 | `src/data/voiceStems.js` | Modify | Add event organising experience node |
 | `src/data/experienceDomeSubNodes.js` | Modify | Add sub-nodes for event organising, delete `CAREER_VECTORS` export |
-| `src/flows/ChooseQuestsFlow.jsx` | Modify | Restructure step flow, remove deep dive vectors, add PATH_FORMATS + ENRICHING steps |
+| `src/flows/ChooseQuestsFlow.jsx` | Modify | Restructure step flow, remove deep dive vectors, add PATH_FORMATS step |
 | `src/flows/ChooseQuestsFlow.css` | Modify | Add styles for path-grouped format selection |
 | `src/lib/domeSummary.js` | Modify | Update `formatDomeForPrompt` — two modes: v1 (labels only) and v2 (with formats) |
-| `supabase/functions/suggest-life-paths/index.ts` | Modify | Strip vector logic from `buildExperienceLines`, handle both v1 and v2 payloads |
+| `supabase/functions/suggest-life-paths/index.ts` | Modify | Strip vector logic from `buildExperienceLines` |
 
 ## Current vs New Flow
 
@@ -36,7 +36,9 @@ CURRENT:
   Select → Deep Dive (formats + vectors per exp) → AI call → Projects → Clustering → Paths Review → Save
 
 NEW:
-  Select → AI v1 (labels only) → Projects (pick/remove) → Path Formats (format sub-nodes grouped by path) → AI v2 (enriched) → Paths Review → Save
+  Select → AI (labels only) → Projects (pick/remove) → Path Formats → branch:
+    1 project  → Paths Review → Save
+    2+ projects → Clustering (format-enriched) → Paths Review → Save
 ```
 
 ## New STEPS enum
@@ -46,17 +48,17 @@ const STEPS = {
   DREAM_LOCATION: 'dream_location',
   INTRO: 'intro',
   SELECT: 'select',
-  PROCESSING: 'processing',        // AI v1 loading
+  PROCESSING: 'processing',        // AI suggest loading
   PROJECTS: 'projects',            // pick/remove projects (unchanged)
-  PATH_FORMATS: 'path_formats',    // NEW: format sub-nodes grouped by path
-  ENRICHING: 'enriching',          // NEW: AI v2 loading
-  PATHS_REVIEW: 'paths_review',    // enriched paths (unchanged UI)
+  PATH_FORMATS: 'path_formats',    // NEW: format sub-nodes grouped by project
+  CLUSTERING: 'clustering',        // loading state for 2+ project clustering
+  PATHS_REVIEW: 'paths_review',    // confirm paths (unchanged UI)
   SAVING: 'saving',
   DONE: 'done',
 }
 ```
 
-Removed: `DEEP_DIVE`, `CLUSTERING`
+Removed: `DEEP_DIVE`. Kept: `CLUSTERING` (still needed for 2+ projects, now after formats).
 
 ---
 
@@ -128,7 +130,7 @@ export const CAREER_VECTORS = [
 
 Run: `grep -r "CAREER_VECTORS" src/ --include="*.jsx" --include="*.js" -l`
 
-Expected: Only `src/flows/ChooseQuestsFlow.jsx` and `src/data/experienceDomeSubNodes.js`. The ChooseQuestsFlow import will be cleaned up in Task 3.
+Expected: Only `src/flows/ChooseQuestsFlow.jsx` and `src/data/experienceDomeSubNodes.js`. The ChooseQuestsFlow import will be cleaned up in Task 4.
 
 - [ ] **Step 5: Commit**
 
@@ -139,14 +141,14 @@ git commit -m "feat: add event organising experience node, remove CAREER_VECTORS
 
 ---
 
-### Task 2: Update Edge Function — Remove Vector Logic, Support v1/v2
+### Task 2: Update Edge Function — Remove Vector Logic
 
 **Files:**
 - Modify: `supabase/functions/suggest-life-paths/index.ts`
 
 **Interfaces:**
-- Consumes: `domeProfile` payload from frontend — either v1 (labels only, `selected` is string[]) or v2 (enriched, `selected` is `{ label, formats }[]`)
-- Produces: Same output shapes as before — `{ projects: [...] }` for suggest mode, `{ paths: [...] }` for cluster mode
+- Consumes: `domeProfile` payload from frontend — either string[] (labels only) or object[] (enriched with formats, no vectors)
+- Produces: Same output shapes as before — `{ projects: [...] }` for suggest, `{ paths: [...] }` for cluster
 
 - [ ] **Step 1: Simplify buildExperienceLines — remove vector expansion**
 
@@ -160,10 +162,10 @@ function buildExperienceLines(domeProfile: any): string {
 
   const first = domeProfile.selected[0]
   if (typeof first === 'string') {
-    // v1 call: labels only
+    // Labels only (no format data yet)
     lines.push(`SELECTED EXPERIENCES (what makes this person come alive):\n${domeProfile.selected.map((s: string) => `- ${s}`).join('\n')}`)
   } else {
-    // v2 call: enriched with formats
+    // Enriched with formats
     const enrichedLines: string[] = []
     for (const item of domeProfile.selected) {
       let line = `- ${item.label}`
@@ -185,12 +187,12 @@ function buildExperienceLines(domeProfile: any): string {
 
 - [ ] **Step 2: Update the suggest prompt — remove vector rules**
 
-In the main suggest prompt (lines 188-217), replace the prompt string. The key changes are:
+In the main suggest prompt (lines 188-217), the key changes:
 - Remove "whether they want to DO it, FACILITATE it, or BUILD around it" from the intro paragraph
 - Remove rules 2-3 about respecting career vectors
 - Renumber remaining rules
 
-Replace the full prompt (the string assigned starting at line 188) with:
+Replace the full prompt string (starting at line 188) with:
 
 ```typescript
     const prompt = `A person has completed an experience mapping exercise. They ticked real-world experiences they've done, rated each with their nervous system response, then selected the ones that make them come ALIVE.${domeProfile.selected[0] && typeof domeProfile.selected[0] !== 'string' ? ' For each selected experience, they chose specific formats they love.' : ''}
@@ -224,7 +226,7 @@ Respond ONLY as JSON:
 
 Run: `supabase functions deploy suggest-life-paths`
 
-Test: The function should still work with both string[] payloads (v1) and enriched object[] payloads (v2). The cluster and mini_analysis modes are unchanged.
+Test: The function still works with both string[] payloads and enriched object[] payloads. The cluster and mini_analysis modes are unchanged.
 
 - [ ] **Step 4: Commit**
 
@@ -238,22 +240,17 @@ git commit -m "feat: remove career vector logic from suggest-life-paths edge fun
 ### Task 3: Update domeSummary.js — Two Formatting Modes
 
 **Files:**
-- Modify: `src/lib/domeSummary.js` (the `formatDomeForPrompt` function)
+- Modify: `src/lib/domeSummary.js` (the `formatDomeForPrompt` function, lines 136-175)
 
 **Interfaces:**
-- Consumes: Same inputs as before, but `deepDive` param is now optional (null for v1 calls)
-- Produces: `{ selected: string[], essence: string|null }` for v1 (labels only) OR `{ selected: { label, formats }[], essence }` for v2 (enriched with formats)
+- Consumes: Same inputs as before, but `deepDive` param is now optional (null for labels-only)
+- Produces: `{ selected: string[], essence }` when deepDive is null, OR `{ selected: { label, formats }[], essence }` when deepDive has format data
 
 - [ ] **Step 1: Read the current formatDomeForPrompt function**
 
 Read `src/lib/domeSummary.js` lines 136-175 to confirm current implementation.
 
-- [ ] **Step 2: Update formatDomeForPrompt to support v1 and v2 modes**
-
-The function signature stays the same but behaviour changes:
-- When `deepDive` is null/empty → v1 mode: return `{ selected: string[], essence }` (just labels)
-- When `deepDive` has format data → v2 mode: return `{ selected: { label, formats }[], essence }` (enriched)
-- **Remove all vector logic** (no more filtering out hobby-only, no vector fields)
+- [ ] **Step 2: Update formatDomeForPrompt to support both modes**
 
 The file already imports `getSubNodes as getSubNodesFromConfig` on line 9. Replace the function body (lines 136-175) with:
 
@@ -264,14 +261,14 @@ export function formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype
   const hasDeepDive = deepDive && Object.keys(deepDive).length > 0
 
   if (!hasDeepDive) {
-    // v1: labels only (no format data yet)
+    // Labels only (no format data yet)
     return {
       selected: selectedLabels,
       essence: essenceArchetype || null,
     }
   }
 
-  // v2: enriched with formats (no vectors — career vectors removed)
+  // Enriched with formats (no vectors — career vectors removed)
   const selected = allExps
     .filter(e => selectedLabels.includes(e.label))
     .map(e => {
@@ -305,24 +302,24 @@ Note: `getSubNodesFromConfig` is already imported at line 9 of this file. No new
 
 ```bash
 git add src/lib/domeSummary.js
-git commit -m "feat: formatDomeForPrompt supports v1 (labels) and v2 (formats) modes"
+git commit -m "feat: formatDomeForPrompt supports labels-only and format-enriched modes"
 ```
 
 ---
 
 ### Task 4: Restructure ChooseQuestsFlow — New Step Sequence
 
-This is the main task. It modifies the flow's step sequence, removes DEEP_DIVE, adds PATH_FORMATS and ENRICHING, and rewires the AI calls.
+This is the main task. It modifies the flow's step sequence, removes DEEP_DIVE, adds PATH_FORMATS, and rewires the flow logic.
 
 **Files:**
 - Modify: `src/flows/ChooseQuestsFlow.jsx`
 - Modify: `src/flows/ChooseQuestsFlow.css`
 
 **Interfaces:**
-- Consumes: `getSubNodes` from experienceDomeSubNodes (no more `CAREER_VECTORS`), `formatDomeForPrompt` from domeSummary (v1 and v2 modes), `suggest-life-paths` edge function
+- Consumes: `getSubNodes` from experienceDomeSubNodes (no more `CAREER_VECTORS`), `formatDomeForPrompt` from domeSummary, `suggest-life-paths` edge function
 - Produces: Same quest data saved to Supabase — `career_vector` defaults to `'do_it'` for all kept paths
 
-#### Sub-task 4a: Update STEPS enum + state + imports
+#### Sub-task 4a: Update STEPS enum, state, and imports
 
 - [ ] **Step 1: Update STEPS enum**
 
@@ -336,7 +333,7 @@ const STEPS = {
   PROCESSING: 'processing',
   PROJECTS: 'projects',
   PATH_FORMATS: 'path_formats',
-  ENRICHING: 'enriching',
+  CLUSTERING: 'clustering',
   PATHS_REVIEW: 'paths_review',
   SAVING: 'saving',
   DONE: 'done',
@@ -354,38 +351,26 @@ to:
 import { getSubNodes } from '../data/experienceDomeSubNodes'
 ```
 
-- [ ] **Step 3: Remove deep dive state**
+- [ ] **Step 3: Replace deep dive state with path format state**
 
-Remove these state declarations (around lines 54-57):
+Remove these lines (around lines 54-57):
 ```javascript
 const [deepDive, setDeepDive] = useState({})
-// ...
+const [ddIndex, setDdIndex] = useState(0) // current node index in deep dive
 const deepDiveRef = useRef(deepDive)
 useEffect(() => { deepDiveRef.current = deepDive }, [deepDive])
 ```
 
-Add new state for path-level format selections:
+Replace with:
 ```javascript
-const [pathFormats, setPathFormats] = useState({}) // { pathIdx: { nodeId: Set<formatId> } }
+const [pathFormats, setPathFormats] = useState({}) // { projectIdx: { nodeId: Set<formatId> } }
 const pathFormatsRef = useRef(pathFormats)
 useEffect(() => { pathFormatsRef.current = pathFormats }, [pathFormats])
 ```
 
-Also add state for v2 error tracking:
-```javascript
-const [enrichError, setEnrichError] = useState(null)
-```
+- [ ] **Step 4: Remove ddAutoAdvance logic**
 
-Remove `clusterLoading`/`clusterError` state (lines 69-70) — these are only used in the CLUSTERING step which is being deleted. The ENRICHING step uses its own step enum for loading state, and `enrichError` replaces `clusterError`.
-
-- [ ] **Step 4: Remove ddIndex state and ddAutoAdvance logic**
-
-Remove:
-```javascript
-const [ddIndex, setDdIndex] = useState(0)
-```
-
-And remove the auto-advance effect (around lines 241-246):
+Delete the block around lines 241-246:
 ```javascript
 const allExpsForDD = [...pathActivities, ...passions].filter(e => selectedIds.has(e.id))
 const ddAutoAdvance = step === STEPS.DEEP_DIVE && allExpsForDD.length > 0 && ddIndex >= allExpsForDD.length
@@ -398,14 +383,14 @@ useEffect(() => {
 
 ```bash
 git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "refactor: update STEPS enum, remove deep dive state and CAREER_VECTORS import"
+git commit -m "refactor: update STEPS enum, replace deep dive state with path format state"
 ```
 
-#### Sub-task 4b: Rewire AI calls — v1 (labels only) and v2 (enriched)
+#### Sub-task 4b: Rewire AI call and project flow
 
-- [ ] **Step 1: Rewrite callAI for v1 (labels only)**
+- [ ] **Step 1: Update callAI to pass null for deepDive (labels only)**
 
-Replace the existing `callAI` function (around lines 143-169) with:
+Replace the `callAI` function (around lines 143-169). The only change is passing `null` as the 4th argument to `formatDomeForPrompt`:
 
 ```javascript
 const callAI = useCallback(async () => {
@@ -414,7 +399,6 @@ const callAI = useCallback(async () => {
 
   const allExps = [...pathActivities, ...passions]
   const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
-  // v1: no deep dive data, just labels
   const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, null, allExps)
 
   try {
@@ -438,143 +422,139 @@ const callAI = useCallback(async () => {
 }, [selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo])
 ```
 
-The key change: passing `null` as the 4th arg (deepDive) to `formatDomeForPrompt` → triggers v1 mode.
+- [ ] **Step 2: Update proceedFromProjects — go to PATH_FORMATS**
 
-- [ ] **Step 2: Add callAIv2 for enriched paths**
-
-Add a new function after `callAI`:
+Replace the existing `proceedFromProjects` function (around lines 186-228) with:
 
 ```javascript
-const callAIv2 = useCallback(async () => {
-  goTo(STEPS.ENRICHING)
-  setEnrichError(null)
+const proceedFromProjects = useCallback(() => {
+  const active = projects.filter((_, i) => !removedProjects.has(i))
+  if (active.length === 0) return
+  setPathFormats({})
+  goTo(STEPS.PATH_FORMATS)
+}, [projects, removedProjects, goTo])
+```
 
-  const allExps = [...pathActivities, ...passions]
-  const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
+- [ ] **Step 3: Add proceedFromFormats — the branching logic**
 
-  // Build deep dive data from pathFormats (convert path-grouped formats back to per-experience format)
-  const deepDiveFromPaths = {}
+Add after `proceedFromProjects`. This is the key decision point — single project goes straight to PATHS_REVIEW, 2+ projects go through clustering:
+
+```javascript
+const proceedFromFormats = useCallback(async () => {
+  const active = projects.filter((_, i) => !removedProjects.has(i))
+  if (active.length === 0) return
+
+  if (active.length === 1) {
+    // Single project — no clustering needed, go straight to review
+    const directPaths = enrichPathsWithPreview([{
+      name: active[0].name,
+      description: active[0].description,
+      draws_from: active[0].draws_from,
+      projects: [active[0]],
+    }])
+    setPaths(directPaths)
+    setSelectedPaths(new Set([0]))
+    goTo(STEPS.PATHS_REVIEW)
+    return
+  }
+
+  // 2+ projects — cluster with format-enriched data
+  setClusterLoading(true)
+  setClusterError(null)
+  goTo(STEPS.CLUSTERING)
+
+  // Build deep dive object from pathFormats for formatDomeForPrompt
+  const deepDiveFromFormats = {}
   const pf = pathFormatsRef.current || {}
-  for (const pathIdx of Object.keys(pf)) {
-    const pathNodeFormats = pf[pathIdx] || {}
+  for (const projectIdx of Object.keys(pf)) {
+    const pathNodeFormats = pf[projectIdx] || {}
     for (const [nodeId, formatSet] of Object.entries(pathNodeFormats)) {
-      if (!deepDiveFromPaths[nodeId]) {
-        deepDiveFromPaths[nodeId] = { formats: new Set() }
+      if (!deepDiveFromFormats[nodeId]) {
+        deepDiveFromFormats[nodeId] = { formats: new Set() }
       }
       const fmts = formatSet instanceof Set ? formatSet : new Set(formatSet || [])
       for (const fmtId of fmts) {
-        deepDiveFromPaths[nodeId].formats.add(fmtId)
+        deepDiveFromFormats[nodeId].formats.add(fmtId)
       }
     }
   }
 
-  // v2: enriched with format data
-  const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, deepDiveFromPaths, allExps)
-
-  // Get active projects for clustering
-  const active = projects.filter((_, i) => !removedProjects.has(i))
+  const allExps = [...pathActivities, ...passions]
+  const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
+  const hasFormats = Object.keys(deepDiveFromFormats).length > 0
+  const domeProfile = formatDomeForPrompt(
+    selectedLabels, domeStates, essenceArchetype,
+    hasFormats ? deepDiveFromFormats : null,
+    allExps
+  )
 
   try {
-    if (active.length === 1) {
-      // Single project — re-suggest with enriched data for sharper result
-      const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
-        body: { domeProfile },
-      })
-      if (error) throw error
-      if (data?.error) throw new Error(data.error)
-      // Use enriched description but keep original project structure
-      const resultPaths = enrichPathsWithPreview([{
-        name: active[0].name,
-        description: data?.projects?.[0]?.description || active[0].description,
-        draws_from: active[0].draws_from,
-        projects: [active[0]],
-      }])
-      setPaths(resultPaths)
-      setSelectedPaths(new Set([0]))
-    } else {
-      // 2+ projects: cluster with enriched data
-      const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
-        body: { mode: 'cluster', selectedProjects: active, domeProfile },
-      })
-      if (error) throw error
-      if (data?.error) throw new Error(data.error)
-      if (!data?.paths?.length) throw new Error('No paths returned from enrichment')
-      const resultPaths = enrichPathsWithPreview(data.paths)
-      setPaths(resultPaths)
+    const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
+      body: { mode: 'cluster', selectedProjects: active, domeProfile },
+    })
+    if (error) throw error
+    if (data?.error) throw new Error(data.error)
+    if (data?.paths?.length) {
+      setPaths(enrichPathsWithPreview(data.paths))
       const allSel = new Set()
       data.paths.forEach((_, i) => allSel.add(i))
       setSelectedPaths(allSel)
+      goTo(STEPS.PATHS_REVIEW)
+    } else {
+      throw new Error('No paths returned from clustering')
     }
-
-    goTo(STEPS.PATHS_REVIEW)
   } catch (err) {
-    console.error('Life path enrichment failed:', err)
-    setEnrichError(err.message)
-    // Fallback: use v1 projects as-is
+    console.error('Clustering with formats failed:', err)
+    setClusterError(err.message)
+    // Fallback: each project becomes its own path
     const fallbackPaths = enrichPathsWithPreview(active.map(p => ({
       name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
     })))
     setPaths(fallbackPaths)
     setSelectedPaths(new Set(fallbackPaths.map((_, i) => i)))
     goTo(STEPS.PATHS_REVIEW)
+  } finally {
+    setClusterLoading(false)
   }
-}, [selectedIds, pathActivities, passions, domeStates, essenceArchetype, projects, removedProjects, goTo])
+}, [projects, removedProjects, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo])
 ```
 
-Note: `enrichPathsWithPreview` is defined as a plain function (line 107), not wrapped in `useCallback`. It captures `selectedIds`, `pathActivities`, `passions`, and `dreamLocation` from closure. This is fine — it's called synchronously within the async function, so the closure values are current at call time. Do NOT add it to the deps array (it's not a stable ref).
-
-- [ ] **Step 3: Update proceedFromProjects — go to PATH_FORMATS instead of clustering**
-
-Replace the existing `proceedFromProjects` function (around lines 186-228) with:
-
-```javascript
-const proceedFromProjects = useCallback(async () => {
-  const active = projects.filter((_, i) => !removedProjects.has(i))
-  if (active.length === 0) return
-
-  // Initialize pathFormats for the active projects
-  // Group experiences by which projects they feed
-  setPathFormats({})
-  goTo(STEPS.PATH_FORMATS)
-}, [projects, removedProjects, goTo])
-```
+Note: `enrichPathsWithPreview` is defined as a plain function (line 107), not `useCallback`. It captures `selectedIds`, `pathActivities`, `passions`, and `dreamLocation` from closure. Do NOT add it to the deps array — it's not a stable ref, but it's called synchronously within the async function so closure values are current.
 
 - [ ] **Step 4: Commit**
 
 ```bash
 git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: add v1/v2 AI call pattern, wire proceedFromProjects to PATH_FORMATS"
+git commit -m "feat: rewire AI call and project flow with format-enriched clustering"
 ```
 
 #### Sub-task 4c: Remove DEEP_DIVE step, add PATH_FORMATS step
 
 - [ ] **Step 1: Delete the entire DEEP_DIVE render block**
 
-Remove the full `if (step === STEPS.DEEP_DIVE) { ... }` block (approximately lines 488-595). This includes:
-- The per-experience format chip selection
-- The career vector selection
-- The toggleFormat and toggleVector handlers
-- The canProceed logic based on vectors
+Remove the full `if (step === STEPS.DEEP_DIVE) { ... }` block (approximately lines 488-595). This includes the per-experience format chip selection, career vector selection, toggleFormat, toggleVector, canProceed logic, and all JSX.
 
-- [ ] **Step 2: Update SELECT step CTA — go straight to AI v1**
+- [ ] **Step 2: Update SELECT step CTA — go straight to AI**
 
-In the SELECT step (around line 479), change the button onClick from:
+In the SELECT step (around line 479), change the button from:
 ```javascript
-onClick={() => { setDdIndex(0); goTo(STEPS.DEEP_DIVE) }}
+<button className="cqf-cta cqf-cta-gold" disabled={n === 0} onClick={() => { setDdIndex(0); goTo(STEPS.DEEP_DIVE) }}>
+  {n === 0 ? 'Select at least 1 →' : 'Tell us more →'}
+</button>
 ```
 to:
 ```javascript
-onClick={callAI}
+<button className="cqf-cta cqf-cta-gold" disabled={n === 0} onClick={callAI}>
+  {n === 0 ? 'Select at least 1 →' : 'Show me paths →'}
+</button>
 ```
-
-And change the button text from `'Tell us more →'` to `'Show me paths →'`.
 
 - [ ] **Step 3: Add PATH_FORMATS step render block**
 
-Add this new step block after the PROJECTS block (after the closing `}` of `if (step === STEPS.PROJECTS)`). This shows format sub-nodes grouped by path:
+Add this after the PROJECTS block (after `if (step === STEPS.PROJECTS) { ... }`). This shows format sub-nodes grouped by project, with experience subheadings:
 
 ```javascript
-// ── PATH FORMATS (format sub-nodes per active project, grouped by which experiences feed it) ──
+// ── PATH FORMATS (format sub-nodes per kept project, grouped by experience) ──
 if (step === STEPS.PATH_FORMATS) {
   const active = projects.filter((_, i) => !removedProjects.has(i))
   const allExps = [...pathActivities, ...passions]
@@ -588,25 +568,25 @@ if (step === STEPS.PATH_FORMATS) {
       const expLabel = exp.label.toLowerCase()
       return drawsText.includes(expLabel) || projectName.includes(expLabel)
     })
-    return { project, pIdx, experiences: matchingExps }
+    // Only include experiences that actually have sub-nodes
+    const expsWithSubNodes = matchingExps.filter(exp => getSubNodes(exp.id).length > 0)
+    return { project, pIdx, experiences: expsWithSubNodes }
   })
 
-  const togglePathFormat = (pathIdx, nodeId, fmtId) => {
+  // Filter to only projects that have at least one experience with sub-nodes
+  const projectsWithFormats = projectExperiences.filter(pe => pe.experiences.length > 0)
+
+  const togglePathFormat = (pIdx, nodeId, fmtId) => {
     hapticLight()
     setPathFormats(prev => {
-      const pathData = { ...(prev[pathIdx] || {}) }
+      const pathData = { ...(prev[pIdx] || {}) }
       const nodeFormats = new Set(pathData[nodeId] || [])
       if (nodeFormats.has(fmtId)) nodeFormats.delete(fmtId)
       else nodeFormats.add(fmtId)
       pathData[nodeId] = nodeFormats
-      return { ...prev, [pathIdx]: pathData }
+      return { ...prev, [pIdx]: pathData }
     })
   }
-
-  // Check if at least one format is selected across all paths
-  const hasAnyFormat = Object.values(pathFormats).some(pathData =>
-    Object.values(pathData || {}).some(fmts => fmts.size > 0)
-  )
 
   return (
     <div className="cqf">
@@ -616,17 +596,18 @@ if (step === STEPS.PATH_FORMATS) {
           <p>Pick the specific types within each path that excite you most.</p>
         </div>
 
-        {projectExperiences.map(({ project, pIdx, experiences }) => (
+        {projectsWithFormats.length === 0 && (
+          <div className="cqf-pf-no-match">
+            No specific formats to choose for these projects. Tap continue to keep going.
+          </div>
+        )}
+
+        {projectsWithFormats.map(({ project, pIdx, experiences }) => (
           <div key={pIdx} className="cqf-pf-path">
             <div className="cqf-pf-path-name">{project.name}</div>
 
-            {experiences.length === 0 && (
-              <div className="cqf-pf-no-match">No specific formats for this one. That's fine.</div>
-            )}
-
             {experiences.map(exp => {
               const subNodes = getSubNodes(exp.id)
-              if (subNodes.length === 0) return null
               const pathData = pathFormats[pIdx] || {}
               const nodeFormats = pathData[exp.id] || new Set()
 
@@ -636,7 +617,7 @@ if (step === STEPS.PATH_FORMATS) {
                   <div className="cqf-dd-options">
                     {subNodes.map(sub => (
                       <div key={sub.id}
-                        className={`cqf-dd-chip ${nodeFormats.has(sub.id) ? 'selected' : ''}`}
+                        className={`cqf-dd-chip ${(nodeFormats instanceof Set ? nodeFormats.has(sub.id) : false) ? 'selected' : ''}`}
                         onClick={() => togglePathFormat(pIdx, exp.id, sub.id)}>
                         <div className="cqf-dd-chip-check">✓</div>
                         <span>{sub.label}</span>
@@ -650,8 +631,8 @@ if (step === STEPS.PATH_FORMATS) {
         ))}
 
         <div className="cqf-fixed">
-          <button className="cqf-cta cqf-cta-gold" onClick={callAIv2}>
-            {hasAnyFormat ? 'Sharpen my paths →' : 'Skip formats, keep paths →'}
+          <button className="cqf-cta cqf-cta-gold" onClick={proceedFromFormats}>
+            Continue →
           </button>
           <button className="cqf-cta cqf-cta-secondary" onClick={() => goTo(STEPS.PROJECTS)}>
             ← Back to projects
@@ -663,20 +644,19 @@ if (step === STEPS.PATH_FORMATS) {
 }
 ```
 
-- [ ] **Step 4: Add ENRICHING loading step**
+- [ ] **Step 4: Update CLUSTERING step copy**
 
-Add after the PATH_FORMATS block:
+The existing CLUSTERING block (around lines 700-713) stays but update the loading text:
 
 ```javascript
-// ── ENRICHING (AI v2 loading) ──
-if (step === STEPS.ENRICHING) {
+if (step === STEPS.CLUSTERING) {
   return (
     <div className="cqf">
       <div className="cqf-container">
         <div className="cqf-processing">
           <div className="cqf-spinner" />
-          <h2>Sharpening your paths...</h2>
-          <p>Using your format preferences to give you more specific suggestions.</p>
+          <h2>Grouping your projects into life paths...</h2>
+          <p>Using your format preferences to find the best groupings.</p>
         </div>
       </div>
     </div>
@@ -684,15 +664,11 @@ if (step === STEPS.ENRICHING) {
 }
 ```
 
-- [ ] **Step 5: Remove CLUSTERING step**
-
-Delete the `if (step === STEPS.CLUSTERING)` block (around lines 700-713).
-
-- [ ] **Step 6: Commit**
+- [ ] **Step 5: Commit**
 
 ```bash
 git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: replace DEEP_DIVE with PATH_FORMATS step, add ENRICHING loading state"
+git commit -m "feat: replace DEEP_DIVE with PATH_FORMATS step, update CLUSTERING copy"
 ```
 
 #### Sub-task 4d: Add CSS for PATH_FORMATS
@@ -737,10 +713,12 @@ Append to `src/flows/ChooseQuestsFlow.css`:
   font-size: 0.85rem;
   color: var(--text-muted);
   font-style: italic;
+  text-align: center;
+  padding: 24px 16px;
 }
 ```
 
-Note: The `.cqf-dd-options` and `.cqf-dd-chip` classes are already defined from the old DEEP_DIVE step and should be reused as-is for the format chips.
+Note: The `.cqf-dd-options` and `.cqf-dd-chip` classes already exist from the old DEEP_DIVE step and are reused for format chips.
 
 - [ ] **Step 2: Commit**
 
@@ -749,32 +727,25 @@ git add src/flows/ChooseQuestsFlow.css
 git commit -m "feat: add PATH_FORMATS step styles"
 ```
 
-#### Sub-task 4e: Update saveQuests — remove vector logic
+#### Sub-task 4e: Update saveQuests and navigation
 
-- [ ] **Step 1: Simplify saveQuests to use pathFormats instead of deepDive**
+- [ ] **Step 1: Simplify saveQuests — use pathFormats, default career_vector**
 
-In the `saveQuests` function (around lines 257-374), make these changes:
-
-Replace the entire vector counting + format collection block (lines 290-316, from `const vectorCounts = {}` through `const questVector = ...`) with:
+In the `saveQuests` function (around lines 257-374), replace the vector counting + format collection block (lines 290-316, from `const vectorCounts = {}` through `const questVector = ...`) with:
 
 ```javascript
         // Collect formats from pathFormats (the path-grouped format selection)
-        // pathFormats is keyed by the project index in the active (non-removed) projects array
-        // which was set during PATH_FORMATS step. Each path contains projects —
-        // we match by project name to find the corresponding pathFormats index.
         const questFormats = []
         const pf = pathFormatsRef.current || {}
         const allExpsLocal = [...pathActivities, ...passions].filter(e => selectedIds.has(e.id))
 
-        // Collect all format selections from pathFormats that belong to experiences
-        // feeding this path (match via draws_from text, same as enrichPathsWithPreview)
+        // Match format selections to experiences feeding this path
         const drawsText = ((path.draws_from || '') + ' ' + (path.projects || []).map(p => (p.draws_from || '')).join(' ')).toLowerCase()
         const pathNameLower = (path.name || '').toLowerCase()
 
         for (const [, pathData] of Object.entries(pf)) {
           if (!pathData) continue
           for (const [nodeId, formatSet] of Object.entries(pathData)) {
-            // Check this nodeId's experience feeds this path
             const exp = allExpsLocal.find(e => e.id === nodeId)
             if (!exp) continue
             const expLabel = exp.label.toLowerCase()
@@ -807,48 +778,11 @@ And change the quest insert to default `career_vector` to `'do_it'`:
         }).select('id').single()
 ```
 
-- [ ] **Step 2: Remove the old deepDiveRef.current references**
+- [ ] **Step 2: Remove all remaining deepDiveRef references in saveQuests**
 
-Search for any remaining references to `deepDiveRef` or `deepDive` in the file and remove them. The `dd` variable (line 262) is no longer needed.
+Delete the line `const dd = deepDiveRef.current || {}` (line 262) and the `allExps` line that follows it (line 263) — `allExpsLocal` replaces it in the new format collection logic above.
 
-- [ ] **Step 3: Update confirmPaths to work with enriched paths**
-
-The `confirmPaths` function (line 231) stays the same — it already works with whatever `paths` state contains, which by PATHS_REVIEW will be the v2 enriched paths (or v1 fallback). No changes needed:
-
-```javascript
-const confirmPaths = useCallback(() => {
-  const kept = paths.filter((_, i) => selectedPaths.has(i) && paths[i].projects?.length > 0)
-  setPaths(kept)
-  const newSelected = new Set()
-  kept.forEach((_, i) => newSelected.add(i))
-  setSelectedPaths(newSelected)
-  setShouldSave(true)
-}, [paths, selectedPaths])
-```
-
-- [ ] **Step 4: Update the file header comment**
-
-Change line 5 from:
-```
- * Flow: Intro → Select → Deep Dive → Processing → Projects → (Clustering) → Paths Review → Save → Done
-```
-to:
-```
- * Flow: Intro → Select → AI v1 → Projects → Path Formats → AI v2 → Paths Review → Save → Done
-```
-
-- [ ] **Step 5: Commit**
-
-```bash
-git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: wire saveQuests to pathFormats, default career_vector to do_it"
-```
-
----
-
-### Task 5: Update PATHS_REVIEW Back Button + Skip Path
-
-- [ ] **Step 1: Update PATHS_REVIEW back button**
+- [ ] **Step 3: Update PATHS_REVIEW back button**
 
 In the PATHS_REVIEW step (around line 830), change the back button from:
 ```javascript
@@ -863,80 +797,37 @@ to:
 </button>
 ```
 
-- [ ] **Step 2: Handle skip-formats path**
+- [ ] **Step 4: Update the file header comment**
 
-If the user clicks "Skip formats, keep paths →" in PATH_FORMATS, `callAIv2` still runs but with no format data. The v2 call with no formats should still cluster/review the paths.
-
-Add a fallback in `callAIv2`: if `pathFormats` is empty, skip the v2 AI call entirely and go straight to PATHS_REVIEW using the v1 projects as single-project paths:
-
-At the top of `callAIv2` (before the existing `goTo(STEPS.ENRICHING)` line), add an early-return branch:
-
-```javascript
-const pf = pathFormatsRef.current || {}
-const hasFormats = Object.values(pf).some(pathData =>
-  Object.values(pathData || {}).some(fmts => fmts instanceof Set ? fmts.size > 0 : false)
-)
-
-if (!hasFormats) {
-  // No formats selected — skip v2 AI call, cluster with v1 data only
-  const active = projects.filter((_, i) => !removedProjects.has(i))
-  if (active.length === 1) {
-    // Single project — wrap as a path directly
-    const directPaths = enrichPathsWithPreview([{
-      name: active[0].name,
-      description: active[0].description,
-      draws_from: active[0].draws_from,
-      projects: [active[0]],
-    }])
-    setPaths(directPaths)
-    setSelectedPaths(new Set([0]))
-    goTo(STEPS.PATHS_REVIEW)
-    return
-  }
-
-  // Multiple projects — still need clustering
-  goTo(STEPS.ENRICHING)
-  const allExps = [...pathActivities, ...passions]
-  const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
-  const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, null, allExps)
-  try {
-    const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
-      body: { mode: 'cluster', selectedProjects: active, domeProfile },
-    })
-    if (error) throw error
-    if (data?.paths?.length) {
-      setPaths(enrichPathsWithPreview(data.paths))
-      const allSel = new Set()
-      data.paths.forEach((_, i) => allSel.add(i))
-      setSelectedPaths(allSel)
-    }
-  } catch (err) {
-    console.error('Clustering failed:', err)
-    // Fallback: each project becomes its own path
-    const fallbackPaths = enrichPathsWithPreview(active.map(p => ({
-      name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
-    })))
-    setPaths(fallbackPaths)
-    setSelectedPaths(new Set(fallbackPaths.map((_, i) => i)))
-  }
-  goTo(STEPS.PATHS_REVIEW)
-  return
-}
-// --- end skip-formats early return ---
+Change line 5 from:
+```
+ * Flow: Intro → Select → Deep Dive → Processing → Projects → (Clustering) → Paths Review → Save → Done
+```
+to:
+```
+ * Flow: Intro → Select → AI → Projects → Path Formats → (Clustering) → Paths Review → Save → Done
 ```
 
-- [ ] **Step 3: Commit**
+- [ ] **Step 5: Commit**
 
 ```bash
 git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: wire PATHS_REVIEW back button, handle skip-formats fallback"
+git commit -m "feat: wire saveQuests to pathFormats, default career_vector to do_it"
 ```
 
 ---
 
-### Task 6: Smoke Test + Cleanup
+### Task 5: Dead Code Cleanup + Smoke Test
 
-- [ ] **Step 1: Run build**
+- [ ] **Step 1: Grep for all dead references**
+
+```bash
+grep -rn "CAREER_VECTORS\|deepDive\|deepDiveRef\|setDeepDive\|ddIndex\|setDdIndex\|DEEP_DIVE\|allExpsForDD\|ddAutoAdvance" src/flows/ChooseQuestsFlow.jsx
+```
+
+Every match must be removed. Zero matches = clean. Fix any remaining references.
+
+- [ ] **Step 2: Run build**
 
 ```bash
 npm run build
@@ -944,40 +835,26 @@ npm run build
 
 Fix any import errors, unused variables, or missing references.
 
-- [ ] **Step 2: Manual smoke test the full flow**
+- [ ] **Step 3: Manual smoke test the full flow**
 
-Open `http://localhost:5173/try/onboarding` (or `/choose-quests` directly if testing in isolation).
+Open `http://localhost:5173/choose-quests` (or via `/try/onboarding`).
 
 Verify:
-1. SELECT step shows experiences, clicking "Show me paths" triggers AI v1
-2. PROJECTS step shows project cards, pick/remove works
-3. PATH_FORMATS step shows format sub-nodes grouped under each project, with experience subheadings
-4. "Sharpen my paths" triggers AI v2, loading state shows
-5. PATHS_REVIEW shows enriched paths
-6. "Skip formats" path works (goes to PATHS_REVIEW without v2 call or with clustering)
-7. Save creates quests with `career_vector: 'do_it'` and `format_picks` from path-level selections
-8. The new "Organising events / experiences" node appears in the experience game and has format sub-nodes
+1. SELECT step shows experiences, clicking "Show me paths" triggers AI call
+2. PROJECTS step shows project cards, pick/remove works, "Add your own" works
+3. PATH_FORMATS step shows format sub-nodes grouped under each project with experience subheadings
+4. Projects with no matching sub-nodes show correctly (no empty sections)
+5. **1 project kept**: Continue from PATH_FORMATS goes straight to PATHS_REVIEW (no clustering spinner)
+6. **2+ projects kept**: Continue from PATH_FORMATS shows clustering spinner, then PATHS_REVIEW with grouped paths
+7. PATHS_REVIEW "Change format details" goes back to PATH_FORMATS
+8. Save creates quests with `career_vector: 'do_it'` and `format_picks` from path-level selections
+9. The new "Organising events / experiences" node appears in the experience game under Bonds
 
-- [ ] **Step 3: Verify event organising node appears in experience game**
+- [ ] **Step 4: Test skip-formats path**
 
-The experience game (`ExperienceGameLive`) reads from `EXPERIENCE_ACTIVITIES` in `voiceStems.js`. Confirm the new node renders in the bonds section during the game.
-
-- [ ] **Step 4: Clean up any dead code**
-
-Search for and remove:
-- Any remaining `CAREER_VECTORS` references
-- Any remaining `deepDive` / `deepDiveRef` / `setDeepDive` references
-- The `ddIndex` / `setDdIndex` state if not already removed
-- The `allExpsForDD` derived variable and `ddAutoAdvance` logic
-- The old `DEEP_DIVE` and `CLUSTERING` step constants
-- `clusterLoading` / `setClusterLoading` / `clusterError` / `setClusterError` state — replace `clusterError` in PATHS_REVIEW (line 758) with `enrichError`
-- The `showFun` toggle in SELECT may reference deep dive — verify it still works
-
-```bash
-grep -rn "CAREER_VECTORS\|deepDive\|deepDiveRef\|setDeepDive\|ddIndex\|setDdIndex\|DEEP_DIVE\|CLUSTERING\|clusterLoading\|clusterError\|allExpsForDD\|ddAutoAdvance" src/flows/ChooseQuestsFlow.jsx
-```
-
-Each match must be removed or replaced. Zero matches = clean.
+Verify: If the user selects NO formats in PATH_FORMATS and taps Continue:
+- 1 project: goes straight to PATHS_REVIEW (works, no formats is fine)
+- 2+ projects: clustering call runs with labels-only domeProfile (no format enrichment), path names are generic but functional
 
 - [ ] **Step 5: Final commit**
 
