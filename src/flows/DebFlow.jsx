@@ -220,7 +220,7 @@ export default function DebFlow() {
     })
   }
 
-  // ── AI call (suggest mode — enriched with formats + vectors) ──
+  // ── AI call v1 (suggest mode — labels only) ──
   const fetchPaths = async () => {
     setAiLoading(true)
     setAiError(null)
@@ -863,7 +863,7 @@ export default function DebFlow() {
                 </button>
                 <button
                   className="cqf-cta cqf-cta-secondary"
-                  onClick={() => setScreen('refine_formats')}
+                  onClick={() => setScreen(chosenPathsHaveFormats() ? 'refine_formats' : 'paths')}
                 >
                   ← Change formats
                 </button>
