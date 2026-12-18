@@ -661,8 +661,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
             <p>This helps us sharpen your paths. Tap the ones you love most.</p>
           </div>
 
-          {pathSections.map(({ project, activitiesWithFormats }) => (
-            <div key={project.name} className="cqf-pf-path">
+          {pathSections.map(({ project, activitiesWithFormats }, i) => (
+            <div key={i} className="cqf-pf-path">
               <div className="cqf-pf-path-name">{project.name}</div>
 
               {activitiesWithFormats.map(activity => {
