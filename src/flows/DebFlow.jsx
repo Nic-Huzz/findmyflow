@@ -5,7 +5,7 @@
  * Flow: Landing → Experience Game → Review → Select → AI Paths v1 → Pick Paths → Format Refinement → AI Paths v2 → CTA
  * No auth required. All state in-memory.
  */
-import { useState, useCallback, useEffect } from 'react'
+import { useState, useCallback, useEffect, useRef } from 'react'
 import ExperienceGameLive from '../components/ExperienceGameLive'
 import { EXPERIENCE_ACTIVITIES } from '../data/voiceStems'
 import { getSubNodes } from '../data/experienceDomeSubNodes'
@@ -156,25 +156,87 @@ const DEV_RESULTS = {
   uncertain: [],
 }
 
+const DEB_STORAGE_KEY = 'deb_flow_progress'
+
+// Screens that are safe to resume on (not transient processing screens)
+const RESUMABLE_SCREENS = new Set(['review', 'select', 'paths', 'refine_formats', 'refined_paths', 'cta'])
+
+function loadSavedProgress() {
+  try {
+    const raw = localStorage.getItem(DEB_STORAGE_KEY)
+    if (!raw) return null
+    const data = JSON.parse(raw)
+    // Rehydrate Sets from arrays
+    if (data.selectedIds) data.selectedIds = new Set(data.selectedIds)
+    if (data.chosenProjects) data.chosenProjects = new Set(data.chosenProjects)
+    if (data.formatSelections) {
+      for (const key of Object.keys(data.formatSelections)) {
+        data.formatSelections[key] = new Set(data.formatSelections[key])
+      }
+    }
+    return data
+  } catch { return null }
+}
+
+function saveProgress(state) {
+  try {
+    // Serialize Sets to arrays for JSON
+    const data = {
+      ...state,
+      selectedIds: [...(state.selectedIds || [])],
+      chosenProjects: [...(state.chosenProjects || [])],
+      formatSelections: Object.fromEntries(
+        Object.entries(state.formatSelections || {}).map(([k, v]) => [k, [...(v || [])]])
+      ),
+    }
+    localStorage.setItem(DEB_STORAGE_KEY, JSON.stringify(data))
+  } catch { /* quota exceeded etc */ }
+}
+
+function clearProgress() {
+  try { localStorage.removeItem(DEB_STORAGE_KEY) } catch {}
+}
+
 export default function DebFlow() {
   const isDevMode = new URLSearchParams(window.location.search).has('dev')
-  const [screen, setScreen] = useState(isDevMode ? 'select' : 'landing')
-  const [gameResults, setGameResults] = useState(isDevMode ? DEV_RESULTS : null)
+  const saved = isDevMode ? null : loadSavedProgress()
+
+  const [screen, setScreen] = useState(() => {
+    if (isDevMode) return 'select'
+    if (saved?.screen && RESUMABLE_SCREENS.has(saved.screen)) return saved.screen
+    return 'landing'
+  })
+  const [gameResults, setGameResults] = useState(isDevMode ? DEV_RESULTS : saved?.gameResults || null)
 
   // Select step
-  const [selectedIds, setSelectedIds] = useState(new Set())
-  const [customActivities, setCustomActivities] = useState([])
+  const [selectedIds, setSelectedIds] = useState(saved?.selectedIds || new Set())
+  const [customActivities, setCustomActivities] = useState(saved?.customActivities || [])
   const [customInput, setCustomInput] = useState('')
 
   // AI results
-  const [aiProjects, setAiProjects] = useState(null)
+  const [aiProjects, setAiProjects] = useState(saved?.aiProjects || null)
   const [aiLoading, setAiLoading] = useState(false)
   const [aiError, setAiError] = useState(null)
-  const [chosenProjects, setChosenProjects] = useState(new Set())
+  const [chosenProjects, setChosenProjects] = useState(saved?.chosenProjects || new Set())
 
   // Refine pipeline state
-  const [formatSelections, setFormatSelections] = useState({}) // { [activityId]: Set<formatId> }
-  const [refinedProjects, setRefinedProjects] = useState(null) // AI v2 results
+  const [formatSelections, setFormatSelections] = useState(saved?.formatSelections || {})
+  const [refinedProjects, setRefinedProjects] = useState(saved?.refinedProjects || null)
+
+  // ── Persist progress on every screen change ──
+  const prevScreenRef = useRef(screen)
+  useEffect(() => {
+    if (prevScreenRef.current !== screen) {
+      prevScreenRef.current = screen
+      if (RESUMABLE_SCREENS.has(screen)) {
+        saveProgress({
+          screen, gameResults, selectedIds, customActivities,
+          aiProjects, chosenProjects, formatSelections, refinedProjects,
+          reviewMap,
+        })
+      }
+    }
+  })
 
   // ── Toggle experience selection ──
   const toggleExp = useCallback((id) => {
@@ -340,7 +402,7 @@ export default function DebFlow() {
   }
 
   // ── Review state: { [activityId]: 'fun' | 'not_fun' | 'uncertain' } ──
-  const [reviewMap, setReviewMap] = useState({})
+  const [reviewMap, setReviewMap] = useState(saved?.reviewMap || {})
 
   // ── Handle game completion ──
   const handleGameComplete = (results) => {
@@ -932,6 +994,7 @@ export default function DebFlow() {
                   fontFamily: 'inherit',
                 }}
                 onClick={() => {
+                  clearProgress()
                   setScreen('landing')
                   setGameResults(null)
                   setSelectedIds(new Set())
@@ -940,6 +1003,7 @@ export default function DebFlow() {
                   setChosenProjects(new Set())
                   setFormatSelections({})
                   setRefinedProjects(null)
+                  setReviewMap({})
                 }}
               >
                 Start over
