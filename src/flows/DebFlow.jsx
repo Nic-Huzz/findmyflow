@@ -84,7 +84,7 @@ const DEB_IDS = new Set([
   'sub-chance-2003',       // Poker / card games
   'sub-coaching-1937',     // Community meetups / social groups
   'sub-combustion-1400',   // Fire rituals / gathering
-  'sub-communal-2017',     // Community meetups / social groups
+  'sub-communal-2017',     // Expat life / living abroad
   'sub-digital-2015',      // Digital art / design tools
   'sub-dream-1975',        // Lucid dreaming / dream journaling
   'sub-endurance-1962',    // Running / marathon training
@@ -103,8 +103,8 @@ const DEB_IDS = new Set([
   'sub-sport-1936',        // Watching live sport
   'sub-states-1954',       // Float tanks / sensory deprivation
   'sub-strength-2000',     // Strength training / CrossFit
-  'sub-temperature-2018',  // Sauna / steam rooms / hot springs
-  'sub-temperature-2019',  // Cold plunge / contrast therapy
+  'sub-temperature-2018',  // Ice baths / cold plunges
+  'sub-temperature-2019',  // Sauna / steam rooms / hot springs
   'sub-video-2005',        // Filming / editing / publishing videos
 ])
 
@@ -397,9 +397,38 @@ export default function DebFlow() {
               <p className="vs-landing-desc">
                 Deb sent you here because she believes every woman deserves to know what makes her come alive. This quick game maps the experiences that light you up and shows you where they could take you.
               </p>
-              <p className="vs-landing-desc" style={{ marginTop: 12 }}>
-                You'll see activities one at a time. For each one, tap <strong>"Fun,"</strong> <strong>"Not fun,"</strong> or <strong>"Not tried."</strong> Go fast. Trust your gut. No wrong answers.
-              </p>
+              <div style={{
+                marginTop: 24,
+                padding: '20px 16px',
+                borderRadius: 16,
+                background: 'rgba(255,255,255,0.06)',
+                border: '1px solid rgba(255,255,255,0.08)',
+                textAlign: 'center',
+              }}>
+                <p style={{ fontSize: '1.1rem', lineHeight: 1.6, color: 'rgba(255,255,255,0.9)', margin: 0 }}>
+                  You'll see activities one at a time.
+                </p>
+                <p style={{ fontSize: '1.1rem', lineHeight: 1.6, color: 'rgba(255,255,255,0.9)', margin: '8px 0 0' }}>
+                  For each one, tap:
+                </p>
+                <div style={{
+                  display: 'flex',
+                  justifyContent: 'center',
+                  gap: 12,
+                  marginTop: 14,
+                  fontSize: '1.15rem',
+                  fontWeight: 700,
+                }}>
+                  <span style={{ color: '#10b981' }}>Fun</span>
+                  <span style={{ color: 'rgba(255,255,255,0.3)' }}>/</span>
+                  <span style={{ color: '#ef4444' }}>Not fun</span>
+                  <span style={{ color: 'rgba(255,255,255,0.3)' }}>/</span>
+                  <span style={{ color: 'rgba(255,255,255,0.5)' }}>Not tried</span>
+                </div>
+                <p style={{ fontSize: '1rem', color: 'rgba(255,255,255,0.5)', marginTop: 14, margin: '14px 0 0' }}>
+                  Go fast. Trust your gut. No wrong answers.
+                </p>
+              </div>
               <p className="vs-landing-desc" style={{ marginTop: 12, opacity: 0.7 }}>
                 {DEB_ACTIVITIES.length} activities. About 5 minutes.
               </p>
