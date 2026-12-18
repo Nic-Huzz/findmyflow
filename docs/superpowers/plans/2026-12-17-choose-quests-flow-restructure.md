@@ -481,24 +481,15 @@ const fetchRefinedPaths = useCallback(async () => {
 }, [projects, removedProjects, formatSelections, getPathActivities, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo])
 ```
 
-- [ ] **Step 4: Commit**
-
-```bash
-git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: wire callAI (labels only) and fetchRefinedPaths (mode: refine)"
-```
-
-#### Sub-task 3d: Remove old steps, add new steps
-
-- [ ] **Step 1: Delete the entire DEEP_DIVE render block**
+- [ ] **Step 4: Delete the entire DEEP_DIVE render block**
 
 Remove the full `if (step === STEPS.DEEP_DIVE) { ... }` block (approximately lines 488-595).
 
-- [ ] **Step 2: Delete the CLUSTERING render block**
+- [ ] **Step 5: Delete the CLUSTERING render block**
 
 Remove the full `if (step === STEPS.CLUSTERING) { ... }` block (approximately lines 700-713).
 
-- [ ] **Step 3: Update SELECT step CTA**
+- [ ] **Step 6: Update SELECT step CTA**
 
 Change the button (around line 479) from:
 ```javascript
@@ -513,7 +504,7 @@ to:
 </button>
 ```
 
-- [ ] **Step 4: Add PATH_FORMATS step**
+- [ ] **Step 7: Add PATH_FORMATS step**
 
 Add after the PROJECTS block. Adapted from DebFlow lines 812-901, with inline styles extracted to CSS classes:
 
@@ -592,7 +583,7 @@ if (step === STEPS.PATH_FORMATS) {
 }
 ```
 
-- [ ] **Step 5: Add REFINING loading step**
+- [ ] **Step 8: Add REFINING loading step**
 
 Add after PATH_FORMATS:
 
@@ -613,14 +604,16 @@ if (step === STEPS.REFINING) {
 }
 ```
 
-- [ ] **Step 6: Commit**
+- [ ] **Step 9: Commit**
 
 ```bash
 git add src/flows/ChooseQuestsFlow.jsx
-git commit -m "feat: replace DEEP_DIVE + CLUSTERING with PATH_FORMATS + REFINING steps"
+git commit -m "feat: restructure flow — remove DEEP_DIVE, add PATH_FORMATS + refine pipeline"
 ```
 
-#### Sub-task 3e: Add CSS for PATH_FORMATS
+**Important:** This commit replaces all function definitions AND render blocks in one go. Intermediate commits between sub-steps would not build (removed state vars referenced in not-yet-deleted render blocks). Do all steps 1-9 before committing.
+
+#### Sub-task 3d: Add CSS for PATH_FORMATS
 
 - [ ] **Step 1: Add styles to ChooseQuestsFlow.css**
 
@@ -668,7 +661,7 @@ git add src/flows/ChooseQuestsFlow.css
 git commit -m "feat: add PATH_FORMATS step styles"
 ```
 
-#### Sub-task 3f: Update saveQuests, confirmPaths, and navigation
+#### Sub-task 3e: Update saveQuests, confirmPaths, and navigation
 
 - [ ] **Step 1: Simplify saveQuests — use formatSelections, default career_vector**
 
@@ -704,9 +697,17 @@ And change the quest insert to default `career_vector` to `'do_it'`:
         }).select('id').single()
 ```
 
-- [ ] **Step 2: Remove all remaining deepDiveRef references in saveQuests**
+- [ ] **Step 2: Remove deepDiveRef references and update saveQuests deps**
 
 Delete `const dd = deepDiveRef.current || {}` (line 262). The new format collection logic replaces it.
+
+Also update the `saveQuests` useCallback deps array (around line 374) — add `formatSelections` and `getPathActivities`:
+
+```javascript
+}, [user, paths, selectedPaths, goTo, pathActivities, passions, selectedIds, formatSelections, getPathActivities])
+```
+
+Without this, `formatSelections` reads stale closure data.
 
 - [ ] **Step 3: Update PATHS_REVIEW back button**
 
