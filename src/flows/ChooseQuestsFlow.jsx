@@ -2,39 +2,15 @@
  * ChooseQuestsFlow.jsx — /choose-quests
  *
  * Phase 1→2 bridge: Dome experiences → AI project ideas → path creation.
- * Flow: Intro → Select → Deep Dive → Processing → Projects → (Clustering) → Paths Review → Save → Done
+ * Flow: Intro → Select → AI → Projects → (Path Formats → Refine) → Paths Review → Save → Done
  * Path definition (dimensions, fuels, commitment) happens separately at /path-definition/:questId.
  */
-import { useState, useEffect, useCallback, useRef } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthProvider'
 import { useDomeData } from '../hooks/useDomeData'
 import { getDomeExperiencesForBridge, groupByPrimal, formatDomeForPrompt } from '../lib/domeSummary'
 import { getSubNodes } from '../data/experienceDomeSubNodes'
-
-// Career vector options for the deep-dive step (Layer 2)
-const CAREER_VECTORS = [
-  {
-    id: 'do_it',
-    label: 'Doing it myself',
-    subtitle: "I'm the one doing it. Living it, leading it, making it.",
-  },
-  {
-    id: 'facilitate_it',
-    label: 'Organising the experience',
-    subtitle: 'I put it on. I manage the event, others deliver or participate.',
-  },
-  {
-    id: 'build_around',
-    label: 'Building around it',
-    subtitle: 'Platform, brand, space, content',
-  },
-  {
-    id: 'hobby',
-    label: 'Keeping this as a hobby',
-    subtitle: "Love it, don't want it as work",
-  },
-]
 import { supabase } from '../lib/supabaseClient'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
 import DreamLocationPicker from '../components/DreamLocationPicker'
@@ -47,10 +23,10 @@ const STEPS = {
   DREAM_LOCATION: 'dream_location',
   INTRO: 'intro',
   SELECT: 'select',
-  DEEP_DIVE: 'deep_dive',
   PROCESSING: 'processing',
   PROJECTS: 'projects',
-  CLUSTERING: 'clustering',
+  PATH_FORMATS: 'path_formats',
+  REFINING: 'refining',
   PATHS_REVIEW: 'paths_review',
   SAVING: 'saving',
   DONE: 'done',
@@ -74,11 +50,9 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
   const [selectedIds, setSelectedIds] = useState(new Set())
   const [showFun, setShowFun] = useState(false)
 
-  // Deep dive step — { [nodeId]: { formats: Set, vectors: Set } }
-  const [deepDive, setDeepDive] = useState({})
-  const [ddIndex, setDdIndex] = useState(0) // current node index in deep dive
-  const deepDiveRef = useRef(deepDive)
-  useEffect(() => { deepDiveRef.current = deepDive }, [deepDive])
+  // Format selections — { activityId: Set<formatId> }
+  const [formatSelections, setFormatSelections] = useState({})
+  const [refinedProjects, setRefinedProjects] = useState(null)
 
   // Projects step (AI-generated project ideas)
   const [projects, setProjects] = useState([])
@@ -87,11 +61,9 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
   const [customProjectInput, setCustomProjectInput] = useState('')
   const [showCustomProject, setShowCustomProject] = useState(false)
 
-  // Paths (either from clustering or 1:1 from projects)
+  // Paths (from projects, optionally refined with format data)
   const [paths, setPaths] = useState([])
   const [selectedPaths, setSelectedPaths] = useState(new Set())
-  const [clusterLoading, setClusterLoading] = useState(false)
-  const [clusterError, setClusterError] = useState(null)
   const [movePopover, setMovePopover] = useState(null) // { fromPath, projectIdx }
   const [shouldSave, setShouldSave] = useState(false)
 
@@ -162,7 +134,35 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     })
   }, [])
 
-  // ── AI call ──
+  // ── Match experiences to a project (by label or token overlap) ──
+  const getPathActivities = useCallback((project) => {
+    const allExps = [...pathActivities, ...passions]
+    const selected = allExps.filter(e => selectedIds.has(e.id))
+
+    // Preferred: exact label match via experiences array (if AI returned it)
+    if (project.experiences?.length) {
+      const expSet = new Set(project.experiences.map(e => e.toLowerCase()))
+      return selected.filter(a => expSet.has(a.label.toLowerCase()))
+    }
+
+    // Fallback: token overlap on draws_from
+    const drawsFrom = (project.draws_from || '').toLowerCase()
+    const drawsTokens = drawsFrom.split(/[\s,/()]+/).filter(t => t.length >= 3)
+    return selected.filter(a => {
+      const labelTokens = a.label.toLowerCase().split(/[\s,/()]+/).filter(t => t.length >= 3)
+      return labelTokens.some(tok => drawsTokens.includes(tok))
+    })
+  }, [pathActivities, passions, selectedIds])
+
+  // ── Check if any kept project has format sub-nodes to show ──
+  const chosenPathsHaveFormats = useCallback(() => {
+    const active = projects.filter((_, i) => !removedProjects.has(i))
+    return active.some(project => {
+      const acts = getPathActivities(project)
+      return acts.some(a => getSubNodes(a.id).length > 0)
+    })
+  }, [projects, removedProjects, getPathActivities])
+
   // ── AI call: generate project ideas ──
   const callAI = useCallback(async () => {
     goTo(STEPS.PROCESSING)
@@ -170,7 +170,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
 
     const allExps = [...pathActivities, ...passions]
     const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
-    const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, deepDiveRef.current, allExps)
+    const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, null, allExps)
 
     try {
       const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
@@ -206,52 +206,95 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
   // ── Get active (non-removed) projects ──
   const activeProjects = projects.filter((_, i) => !removedProjects.has(i))
 
-  // ── Proceed from projects: 1 → direct path, 2+ → cluster via AI ──
-  const proceedFromProjects = useCallback(async () => {
-    if (activeProjects.length === 0) return
+  // ── Proceed from projects: branch on formats ──
+  const proceedFromProjects = useCallback(() => {
+    const active = projects.filter((_, i) => !removedProjects.has(i))
+    if (active.length === 0) return
 
-    if (activeProjects.length === 1) {
-      // Single project becomes its own path — skip clustering
-      const directPaths = [{ name: activeProjects[0].name, description: activeProjects[0].description, draws_from: activeProjects[0].draws_from, projects: [activeProjects[0]] }]
-      setPaths(enrichPathsWithPreview(directPaths))
-      setSelectedPaths(new Set([0]))
+    setFormatSelections({})
+    setRefinedProjects(null)
+
+    if (chosenPathsHaveFormats()) {
+      goTo(STEPS.PATH_FORMATS)
+    } else {
+      // No sub-nodes to show — skip formats, go straight to review
+      const directPaths = enrichPathsWithPreview(active.map(p => ({
+        name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
+      })))
+      setPaths(directPaths)
+      const allSel = new Set()
+      directPaths.forEach((_, i) => allSel.add(i))
+      setSelectedPaths(allSel)
       goTo(STEPS.PATHS_REVIEW)
-      return
     }
+  }, [projects, removedProjects, chosenPathsHaveFormats, goTo])
 
-    // 2+ projects: cluster into paths via AI
-    setClusterLoading(true)
-    setClusterError(null)
-    goTo(STEPS.CLUSTERING)
+  // ── AI call v2: refine paths with format data ──
+  const fetchRefinedPaths = useCallback(async () => {
+    goTo(STEPS.REFINING)
+    setAiError(null)
 
-    const allExps = [...pathActivities, ...passions]
-    const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
-    const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, deepDiveRef.current, allExps)
+    const active = projects.filter((_, i) => !removedProjects.has(i))
 
     try {
+      // Build per-path format data (same pattern as DebFlow)
+      const projectsWithFormats = active.map(project => {
+        const acts = getPathActivities(project)
+        const perPathFormats = acts.map(a => {
+          const fmts = formatSelections[a.id]
+          if (!fmts?.size) return { label: a.label }
+          const subNodes = getSubNodes(a.id)
+          const formatLabels = subNodes
+            .filter(s => fmts.has(s.id))
+            .map(s => s.label)
+          return formatLabels.length
+            ? { label: a.label, formats: formatLabels }
+            : { label: a.label }
+        })
+        return { ...project, perPathFormats }
+      })
+
+      const allExps = [...pathActivities, ...passions]
+      const selectedLabels = allExps.filter(e => selectedIds.has(e.id)).map(e => e.label)
+      const domeProfile = formatDomeForPrompt(selectedLabels, domeStates, essenceArchetype, null, allExps)
+
       const { data, error } = await supabase.functions.invoke('suggest-life-paths', {
-        body: { mode: 'cluster', selectedProjects: activeProjects, domeProfile },
+        body: {
+          mode: 'refine',
+          domeProfile,
+          selectedProjects: projectsWithFormats,
+        },
       })
       if (error) throw error
-      if (data?.error) throw new Error(data.error)
-      if (data?.paths?.length) {
-        setPaths(enrichPathsWithPreview(data.paths))
-        const allSelected = new Set()
-        data.paths.forEach((_, i) => allSelected.add(i))
-        setSelectedPaths(allSelected)
+      if (data?.projects?.length) {
+        setRefinedProjects(data.projects)
+        const refined = enrichPathsWithPreview(data.projects.map(p => ({
+          name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
+        })))
+        setPaths(refined)
+        const allSel = new Set()
+        refined.forEach((_, i) => allSel.add(i))
+        setSelectedPaths(allSel)
         goTo(STEPS.PATHS_REVIEW)
       } else {
-        throw new Error('No paths returned from clustering')
+        throw new Error('No refined projects returned')
       }
     } catch (err) {
-      console.error('Life path clustering failed:', err)
-      setClusterError(err.message)
-    } finally {
-      setClusterLoading(false)
+      console.error('Path refinement failed:', err)
+      // Fallback: use original v1 projects as-is (same as DebFlow)
+      setRefinedProjects(active)
+      const fallback = enrichPathsWithPreview(active.map(p => ({
+        name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
+      })))
+      setPaths(fallback)
+      const allSel = new Set()
+      fallback.forEach((_, i) => allSel.add(i))
+      setSelectedPaths(allSel)
+      goTo(STEPS.PATHS_REVIEW)
     }
-  }, [activeProjects, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo, dreamLocation])
+  }, [projects, removedProjects, formatSelections, getPathActivities, selectedIds, pathActivities, passions, domeStates, essenceArchetype, goTo])
 
-  // ── Confirm clustered paths → filter to selected non-empty, then save ──
+  // ── Confirm paths → filter to selected non-empty, then save ──
   const confirmPaths = useCallback(() => {
     const kept = paths.filter((_, i) => selectedPaths.has(i) && paths[i].projects?.length > 0)
     setPaths(kept)
@@ -261,13 +304,6 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     // saveQuests will be called on next render via effect
     setShouldSave(true)
   }, [paths, selectedPaths])
-
-  // Auto-advance past deep dive if ddIndex exceeds selected count
-  const allExpsForDD = [...pathActivities, ...passions].filter(e => selectedIds.has(e.id))
-  const ddAutoAdvance = step === STEPS.DEEP_DIVE && allExpsForDD.length > 0 && ddIndex >= allExpsForDD.length
-  useEffect(() => {
-    if (ddAutoAdvance) callAI()
-  }, [ddAutoAdvance]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Save trigger — fires after confirmPaths updates state
   useEffect(() => {
@@ -283,8 +319,6 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     goTo(STEPS.SAVING)
 
     try {
-      const dd = deepDiveRef.current || {}
-      const allExps = [...pathActivities, ...passions].filter(e => selectedIds.has(e.id))
       const chosenArr = paths.filter((_, i) => selectedPaths.has(i))
 
       // Read detected protective voice from DB (promoted at signup)
@@ -311,33 +345,16 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
         const path = chosenArr[idx]
         if (!path) continue
 
-        // Resolve career vector via majority rule from path's projects
-        const vectorCounts = {}
+        // Collect format labels from formatSelections using getPathActivities
         const questFormats = []
-
-        // Check projects for vectors, fall back to draws_from text matching
-        const projectDraws = (path.projects || []).map(p => (p.draws_from || '').toLowerCase()).join(' ')
-        const drawsFrom = ((path.draws_from || '') + ' ' + projectDraws).toLowerCase()
-        const pathName = (path.name || '').toLowerCase()
-
-        for (const exp of allExps) {
-          const expDd = dd[exp.id]
-          if (!expDd) continue
-          const expLabel = exp.label.toLowerCase()
-          if (!drawsFrom.includes(expLabel) && !pathName.includes(expLabel)) continue
-          const vecs = expDd.vectors instanceof Set ? [...expDd.vectors] : (expDd.vectors || [])
-          const nonHobby = vecs.filter(v => v !== 'hobby')
-          nonHobby.forEach(v => { vectorCounts[v] = (vectorCounts[v] || 0) + 1 })
-          const fmts = expDd.formats instanceof Set ? expDd.formats : new Set(expDd.formats || [])
-          if (fmts.size) {
-            getSubNodes(exp.id).filter(s => fmts.has(s.id)).forEach(s => {
-              if (!questFormats.includes(s.label)) questFormats.push(s.label)
-            })
-          }
+        const acts = getPathActivities(path.projects?.[0] || path)
+        for (const act of acts) {
+          const fmts = formatSelections[act.id]
+          if (!fmts?.size) continue
+          getSubNodes(act.id).filter(s => fmts.has(s.id)).forEach(s => {
+            if (!questFormats.includes(s.label)) questFormats.push(s.label)
+          })
         }
-
-        // Majority vector
-        const questVector = Object.entries(vectorCounts).sort((a, b) => b[1] - a[1])[0]?.[0] || null
 
         // Create quest (discovery data only, no path definition)
         const { data: newQuest } = await supabase.from('quests').insert({
@@ -346,7 +363,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
           career_id: `dome-bridge-${Date.now()}-${idx}`,
           predicted_state: 'vibe_rise',
           status: 'active',
-          career_vector: questVector,
+          career_vector: 'do_it',
           format_picks: questFormats.length ? questFormats : null,
           protective_voice: detectedVoice,
           dome_node_ids: path.domeNodeIds?.length ? path.domeNodeIds : null,
@@ -395,7 +412,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
       console.error('Quest creation failed:', err)
       goTo(STEPS.PROJECTS)
     }
-  }, [user, paths, selectedPaths, goTo, pathActivities, passions, selectedIds])
+  }, [user, paths, selectedPaths, goTo, pathActivities, passions, selectedIds, formatSelections, getPathActivities])
 
   // ── Loading ──
   if (domeLoading) {
@@ -500,117 +517,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
           )}
 
           <div className="cqf-fixed">
-            <button className="cqf-cta cqf-cta-gold" disabled={n === 0} onClick={() => { setDdIndex(0); goTo(STEPS.DEEP_DIVE) }}>
-              {n === 0 ? 'Select at least 1 →' : 'Tell us more →'}
-            </button>
-          </div>
-        </div>
-      </div>
-    )
-  }
-
-  // ── DEEP DIVE ──
-  if (step === STEPS.DEEP_DIVE) {
-    const selectedExps = allExpsForDD
-    const currentExp = selectedExps[ddIndex]
-
-    if (!currentExp) {
-      // Waiting for useEffect to fire callAI
-      return <div className="cqf"><div className="cqf-container"><div className="cqf-processing"><div className="cqf-spinner" /></div></div></div>
-    }
-
-    const nodeId = currentExp.id
-    const subNodes = getSubNodes(nodeId)
-    const hasFormats = subNodes.length > 0
-    const dd = deepDive[nodeId] || { formats: new Set(), vectors: new Set() }
-
-    const toggleFormat = (fmtId) => {
-      hapticLight()
-      setDeepDive(prev => {
-        const existing = prev[nodeId] || { formats: new Set(), vectors: new Set() }
-        const next = new Set(existing.formats)
-        if (next.has(fmtId)) next.delete(fmtId)
-        else next.add(fmtId)
-        return { ...prev, [nodeId]: { ...existing, formats: next } }
-      })
-    }
-
-    const toggleVector = (vecId) => {
-      hapticLight()
-      setDeepDive(prev => {
-        const existing = prev[nodeId] || { formats: new Set(), vectors: new Set() }
-        const next = new Set(existing.vectors)
-        if (next.has(vecId)) next.delete(vecId)
-        else next.add(vecId)
-        return { ...prev, [nodeId]: { ...existing, vectors: next } }
-      })
-    }
-
-    const canProceed = dd.vectors.size > 0 && (!hasFormats || dd.formats.size > 0)
-    const isLast = ddIndex === selectedExps.length - 1
-
-    const goNext = () => {
-      if (isLast) {
-        callAI()
-      } else {
-        setDdIndex(ddIndex + 1)
-        window.scrollTo(0, 0)
-      }
-    }
-
-    return (
-      <div className="cqf">
-        <div className="cqf-container">
-          <div className="cqf-dd-progress">
-            {ddIndex + 1} of {selectedExps.length}
-          </div>
-
-          <div className="cqf-dd-header">
-            <h2>{currentExp.label}</h2>
-          </div>
-
-          {hasFormats && (
-            <div className="cqf-dd-section">
-              <div className="cqf-dd-q">Which formats specifically?</div>
-              <div className="cqf-dd-options">
-                {subNodes.map(sub => (
-                  <div key={sub.id}
-                    className={`cqf-dd-chip ${dd.formats.has(sub.id) ? 'selected' : ''}`}
-                    onClick={() => toggleFormat(sub.id)}>
-                    <div className="cqf-dd-chip-check">✓</div>
-                    <span>{sub.label}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-
-          <div className="cqf-dd-section">
-            <div className="cqf-dd-q">When you imagine doing more of this, what excites you?</div>
-            <div className="cqf-dd-vectors">
-              {CAREER_VECTORS.map(vec => (
-                <div key={vec.id}
-                  className={`cqf-dd-vector ${dd.vectors.has(vec.id) ? 'selected' : ''}`}
-                  onClick={() => toggleVector(vec.id)}>
-                  <div className="cqf-dd-vector-check">✓</div>
-                  <div>
-                    <div className="cqf-dd-vector-label">{vec.label}</div>
-                    <div className="cqf-dd-vector-sub">{vec.subtitle}</div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="cqf-fixed">
-            <button className="cqf-cta cqf-cta-gold" disabled={!canProceed} onClick={goNext}>
-              {hasFormats && dd.formats.size === 0 ? 'Pick at least one format' : dd.vectors.size === 0 ? 'Pick at least one role' : isLast ? 'Show me life paths →' : 'Next →'}
-            </button>
-            <button className="cqf-cta cqf-cta-secondary" onClick={() => {
-              if (ddIndex > 0) { setDdIndex(ddIndex - 1); window.scrollTo(0, 0) }
-              else goTo(STEPS.SELECT)
-            }}>
-              ← Back
+            <button className="cqf-cta cqf-cta-gold" disabled={n === 0} onClick={callAI}>
+              {n === 0 ? 'Select at least 1 →' : 'Show me paths →'}
             </button>
           </div>
         </div>
@@ -712,7 +620,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
 
           <div className="cqf-fixed">
             <button className="cqf-cta cqf-cta-gold" disabled={activeCount === 0} onClick={proceedFromProjects}>
-              {activeCount === 0 ? 'Keep at least 1 →' : activeCount === 1 ? 'Continue →' : `Group ${activeCount} into paths →`}
+              {activeCount === 0 ? 'Keep at least 1 →' : 'Continue →'}
             </button>
             <button className="cqf-cta cqf-cta-secondary" onClick={() => { setProjects([]); setRemovedProjects(new Set()); goTo(STEPS.SELECT) }}>← Change experiences</button>
           </div>
@@ -721,22 +629,95 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     )
   }
 
-  // ── CLUSTERING (loading state while AI groups projects into paths) ──
-  if (step === STEPS.CLUSTERING) {
+  // ── PATH FORMATS (format sub-nodes per kept project, grouped by experience) ──
+  if (step === STEPS.PATH_FORMATS) {
+    const active = projects.filter((_, i) => !removedProjects.has(i))
+
+    const pathSections = active.map(project => {
+      const acts = getPathActivities(project)
+      const activitiesWithFormats = acts.filter(a => getSubNodes(a.id).length > 0)
+      return { project, activitiesWithFormats }
+    }).filter(s => s.activitiesWithFormats.length > 0)
+
+    const toggleFormat = (activityId, fmtId) => {
+      hapticLight()
+      setFormatSelections(prev => {
+        const existing = prev[activityId] || new Set()
+        const next = new Set(existing)
+        if (next.has(fmtId)) next.delete(fmtId)
+        else next.add(fmtId)
+        return { ...prev, [activityId]: next }
+      })
+    }
+
+    const totalFormatsSelected = Object.values(formatSelections)
+      .reduce((sum, s) => sum + (s?.size || 0), 0)
+
     return (
       <div className="cqf">
         <div className="cqf-container">
-          <div className="cqf-processing">
-            <div className="cqf-spinner" />
-            <h2>Grouping your projects into life paths...</h2>
-            <p>Finding the distinct directions in what you've chosen.</p>
+          <div className="cqf-paths-header">
+            <h2>What formats specifically?</h2>
+            <p>This helps us sharpen your paths. Tap the ones you love most.</p>
+          </div>
+
+          {pathSections.map(({ project, activitiesWithFormats }) => (
+            <div key={project.name} className="cqf-pf-path">
+              <div className="cqf-pf-path-name">{project.name}</div>
+
+              {activitiesWithFormats.map(activity => {
+                const subNodes = getSubNodes(activity.id)
+                const selected = formatSelections[activity.id] || new Set()
+                return (
+                  <div key={activity.id} className="cqf-pf-exp">
+                    <div className="cqf-pf-exp-name">{activity.label}</div>
+                    <div className="cqf-dd-options">
+                      {subNodes.map(sub => (
+                        <div
+                          key={sub.id}
+                          className={`cqf-dd-chip ${selected.has(sub.id) ? 'selected' : ''}`}
+                          onClick={() => toggleFormat(activity.id, sub.id)}
+                        >
+                          <div className="cqf-dd-chip-check">✓</div>
+                          <span>{sub.label}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )
+              })}
+            </div>
+          ))}
+
+          <div className="cqf-fixed">
+            <button className="cqf-cta cqf-cta-gold" onClick={fetchRefinedPaths}>
+              {totalFormatsSelected === 0 ? 'Skip, show my paths →' : 'Sharpen my paths →'}
+            </button>
+            <button className="cqf-cta cqf-cta-secondary" onClick={() => goTo(STEPS.PROJECTS)}>
+              ← Back to projects
+            </button>
           </div>
         </div>
       </div>
     )
   }
 
-  // ── PATHS REVIEW (after clustering — user confirms/edits) ──
+  // ── REFINING (AI refine loading) ──
+  if (step === STEPS.REFINING) {
+    return (
+      <div className="cqf">
+        <div className="cqf-container">
+          <div className="cqf-processing">
+            <div className="cqf-spinner" />
+            <h2>Sharpening your paths...</h2>
+            <p>Using your format preferences to make these more personal.</p>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  // ── PATHS REVIEW ──
   if (step === STEPS.PATHS_REVIEW) {
     const updatePathName = (idx, newName) => {
       setPaths(prev => prev.map((p, i) => i === idx ? { ...p, name: newName } : p))
@@ -778,13 +759,6 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
             <h2>Your life paths</h2>
             <p>{canMove ? 'Rename paths, move projects between them, or remove a path.' : 'All your projects are under one path.'}</p>
           </div>
-
-          {clusterError && (
-            <div className="cqf-error">
-              Something went wrong grouping projects.
-              <button onClick={proceedFromProjects}>Try again</button>
-            </div>
-          )}
 
           {paths.map((path, i) => (
             <div key={i} className={`cqf-path ${selectedPaths.has(i) ? 'selected' : 'cqf-path-removed'}`}>
@@ -851,8 +825,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
             <button className="cqf-cta cqf-cta-gold" disabled={activePaths.length === 0} onClick={confirmPaths}>
               {activePaths.length === 0 ? 'Select at least 1 →' : 'These look right →'}
             </button>
-            <button className="cqf-cta cqf-cta-secondary" onClick={() => goTo(STEPS.PROJECTS)}>
-              ← Go back and change projects
+            <button className="cqf-cta cqf-cta-secondary" onClick={() => goTo(chosenPathsHaveFormats() ? STEPS.PATH_FORMATS : STEPS.PROJECTS)}>
+              {chosenPathsHaveFormats() ? '← Change formats' : '← Change projects'}
             </button>
           </div>
         </div>

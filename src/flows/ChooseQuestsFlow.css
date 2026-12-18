@@ -133,6 +133,37 @@
 /* ── Refine note ── */
 .cqf-refine-note { color: var(--text-muted); font-size: 0.8rem; text-align: center; margin: 12px 0; font-style: italic; }
 
+/* ── Path Formats step ── */
+.cqf-pf-path {
+  margin-bottom: 28px;
+}
+
+.cqf-pf-path-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cqf-pf-exp {
+  margin-bottom: 12px;
+}
+
+.cqf-pf-exp:last-child {
+  margin-bottom: 0;
+}
+
+.cqf-pf-exp-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
 /* ── Error ── */
 .cqf-error { text-align: center; padding: 16px; color: #ef4444; font-size: 14px; }
 .cqf-error button { margin-top: 8px; background: none; border: 1px solid #ef4444; color: #ef4444; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-family: inherit; font-size: 13px; }
