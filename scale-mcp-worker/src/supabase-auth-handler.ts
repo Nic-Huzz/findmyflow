@@ -60,7 +60,7 @@ app.get("/authorize", async (c) => {
       <div class="container">
         <div style="font-size: 3rem; margin-bottom: 1rem;">📈</div>
         <h2>Scale</h2>
-        <p>Business tools for experience creators</p>
+        <p>AI-powered personal monopoly builder</p>
         <div class="info">Your AI assistant wants to connect to your Scale account.</div>
 
         <!-- Step 1: Email -->

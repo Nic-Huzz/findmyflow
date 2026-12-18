@@ -111,7 +111,7 @@ export default function ScaleConnectPage() {
         <div style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>🧠</div>
         <h1 style={{ fontSize: '1.75rem', fontWeight: 700, marginBottom: '0.5rem', color: 'var(--text-primary)' }}>Scale</h1>
         <p style={{ color: 'var(--text-secondary)', fontSize: '1rem', lineHeight: 1.5 }}>
-          Your AI business partner for building identity, running events, and growing your creator business.
+          Discover what makes you a category of one. AI-powered personal monopoly builder for experience creators.
         </p>
       </div>
 
