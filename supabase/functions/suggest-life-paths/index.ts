@@ -14,7 +14,7 @@ function buildExperienceLines(domeProfile: any): string {
 
   const first = domeProfile.selected[0]
   if (typeof first === 'string') {
-    lines.push(`SELECTED EXPERIENCES:\n${domeProfile.selected.map((s: string) => `- ${s}`).join('\n')}`)
+    lines.push(`SELECTED EXPERIENCES (what makes this person come alive):\n${domeProfile.selected.map((s: string) => `- ${s}`).join('\n')}`)
   } else {
     const enrichedLines: string[] = []
     for (const item of domeProfile.selected) {
@@ -22,20 +22,9 @@ function buildExperienceLines(domeProfile: any): string {
       if (item.formats?.length) {
         line += ` (specifically: ${item.formats.join(', ')})`
       }
-      if (item.vectors?.length) {
-        const vectorLabels: Record<string, string> = {
-          do_it: 'wants to DO this personally (they are the performer, practitioner, or creator)',
-          facilitate_it: 'wants to ORGANISE this (they put on the event, hire practitioners, manage it)',
-          build_around: 'wants to BUILD around it (platform, brand, space, content)',
-        }
-        const nonHobby = item.vectors.filter((v: string) => v !== 'hobby')
-        if (nonHobby.length) {
-          line += ` → ${nonHobby.map((v: string) => vectorLabels[v] || v).join(' + ')}`
-        }
-      }
       enrichedLines.push(line)
     }
-    lines.push(`SELECTED EXPERIENCES (what makes this person come alive, with their preferred career role):\n${enrichedLines.join('\n')}`)
+    lines.push(`SELECTED EXPERIENCES (what makes this person come alive, with their preferred formats):\n${enrichedLines.join('\n')}`)
   }
 
   if (domeProfile.essence) {
@@ -237,7 +226,7 @@ Respond ONLY as JSON:
       ? `\nContext: ${domeProfile.context}\n`
       : ''
 
-    const prompt = `A person has completed an experience mapping exercise. They ticked real-world experiences they've done, rated each with their nervous system response, then selected the ones that make them come ALIVE. For each selected experience, they chose specific formats they love and whether they want to DO it, FACILITATE it, or BUILD around it.
+    const prompt = `A person has completed an experience mapping exercise. They ticked real-world experiences they've done, rated each with their nervous system response, then selected the ones that make them come ALIVE.
 
 This is the ONLY data you have. Do not invent experiences, modalities, or interests not listed below.
 
@@ -247,27 +236,20 @@ YOUR TASK: Suggest 5-7 exciting project ideas this person could start pursuing. 
 
 RULES:
 1. ONLY use the selected experiences listed above. Never reference activities not in the data.
-2. RESPECT THE CAREER VECTOR. This is non-negotiable:
-   - DO = they ARE the practitioner, performer, or creator. They do the thing with their own hands/voice/body.
-   - ORGANISE = they put on the event, manage logistics, hire practitioners. They don't perform, they produce.
-   - BUILD = they create platforms, brands, spaces, or content around it.
-   - NEVER cross vectors. A DO person doesn't want to organise. An ORGANISE person doesn't want to perform.
-3. If specific formats are listed (e.g. "specifically: silent disco, morning dance"), reference those formats in the project name, not the generic experience.
-4. Each project should combine 1-3 selected experiences. Some projects can draw from just one experience if that experience is specific enough.
-5. The essence archetype shapes HOW they'd approach it (their energy/style), not WHAT they do.
-6. Name projects in plain language a 12-year-old would understand. Say what the project IS.
+2. Each project should combine 1-3 selected experiences. Some projects can draw from just one experience if that experience is specific enough.
+3. The essence archetype shapes HOW they'd approach it (their energy/style), not WHAT they do.
+4. Name projects in plain language a 12-year-old would understand. Say what the project IS.
    GOOD: "Silent Disco Events", "Breathwork Retreat Series", "Public Speaking Workshops"
    BAD: "The Possibility Lab", "Consciousness Architecture Studio"
-7. Focus on DOING things, not owning things. "Run retreats" not "Own a retreat center."
-8. Keep descriptions to 1-2 sentences: what this project looks like in practice.
-9. Include a mix: some obvious, some stretchy, one wild card (label it). The wild card must still draw from selected experiences, just combined in an unexpected way.
-10. Write like a friend explaining the project, not a wellness brochure.
-11. NEVER use em dashes. Use commas, full stops, or rephrase.
-12. BANNED phrases: "nervous system journey", "curated experience", "transformational space", "holding space", "intentional community".
-13. The "experiences" array MUST contain the exact label strings from the SELECTED EXPERIENCES list above. Copy them character-for-character. This is used for machine matching.
+5. Focus on DOING things, not owning things. "Run retreats" not "Own a retreat center."
+6. Keep descriptions to 1-2 sentences: what this project looks like in practice.
+7. Include a mix: some obvious, some stretchy, one wild card (label it). The wild card must still draw from selected experiences, just combined in an unexpected way.
+8. Write like a friend explaining the project, not a wellness brochure.
+9. NEVER use em dashes. Use commas, full stops, or rephrase.
+10. BANNED phrases: "nervous system journey", "curated experience", "transformational space", "holding space", "intentional community".
 
 Respond ONLY as JSON:
-{"projects": [{"name": "...", "description": "...", "draws_from": "human-readable summary of which experiences this combines", "experiences": ["exact label 1 from the list above", "exact label 2"]}]}`
+{"projects": [{"name": "...", "description": "...", "draws_from": "which selected experiences this combines"}]}`
 
     const parsed = await callAI(prompt)
 
