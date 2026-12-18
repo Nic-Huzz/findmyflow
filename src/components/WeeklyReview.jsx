@@ -55,6 +55,22 @@ export default function WeeklyReview({ userId, weekStart, heroStage = 0, onCompl
   // Per-path fuel reviews: { questId: { choice: bool, connection: bool, mastery: bool, meaning: bool } | 'skip' }
   const [pathFuels, setPathFuels] = useState({})
 
+  // Client acquisition tracking
+  const [clientEntries, setClientEntries] = useState([]) // [{ name, channel }]
+  const [referredBy, setReferredBy] = useState(null)
+
+  // Load referred_by for Gershon & Jiang nudge
+  useEffect(() => {
+    if (!userId || heroStage < 8) return
+    supabase.from('user_stage_progress')
+      .select('referred_by')
+      .eq('user_id', userId)
+      .maybeSingle()
+      .then(({ data }) => {
+        if (data?.referred_by) setReferredBy(data.referred_by)
+      })
+  }, [userId, heroStage])
+
   // Load active quests for income tagging
   useEffect(() => {
     if (!userId) return
@@ -348,6 +364,20 @@ export default function WeeklyReview({ userId, weekStart, heroStage = 0, onCompl
           currency: validEntries[0].currency,
           source: sourceData,
         }, { onConflict: 'user_id,month_year' }).catch(() => {})
+      }
+
+      // Save client acquisition entries
+      const validClients = clientEntries.filter(e => e.name.trim())
+      if (validClients.length > 0) {
+        await supabase.from('acquisition_events').insert(
+          validClients.map(e => ({
+            user_id: userId,
+            event_type: 'client_acquired',
+            channel: e.channel,
+            referrer_name: e.channel === 'referral' ? e.name.trim() : null,
+            source_detail: e.channel !== 'referral' ? e.name.trim() : null,
+          }))
+        ).catch(() => {})
       }
 
       // Save per-path fuel reviews
@@ -820,6 +850,68 @@ export default function WeeklyReview({ userId, weekStart, heroStage = 0, onCompl
                 }}
               >
                 + Add income from a path
+              </button>
+            </div>
+          )}
+
+          {/* Q5: Client acquisition (stage 8+) */}
+          {heroStage >= 8 && (
+            <div className="wr-question">
+              <div className="wr-question-top">
+                <span className="wr-question-icon">🤝</span>
+                <span className="wr-question-label">New clients</span>
+              </div>
+              <p className="wr-question-text">
+                Any new clients or attendees this week? How did they find you?
+              </p>
+              {referredBy && (
+                <p className="wr-income-hint">
+                  Remember, {referredBy} referred you here. Referred clients refer 31-57% more people.
+                </p>
+              )}
+
+              {clientEntries.map((entry, i) => (
+                <div key={i} className="wr-income-entry">
+                  <div className="wr-income-row">
+                    <input
+                      className="wr-income-input"
+                      type="text"
+                      placeholder={entry.channel === 'referral' ? 'Who referred them?' : 'Their name'}
+                      value={entry.name}
+                      onChange={e => setClientEntries(prev => prev.map((en, j) => j === i ? { ...en, name: e.target.value } : en))}
+                      style={{ fontSize: 14, fontWeight: 500 }}
+                    />
+                    <button
+                      className="wr-income-remove"
+                      onClick={() => setClientEntries(prev => prev.filter((_, j) => j !== i))}
+                    >
+                      ×
+                    </button>
+                  </div>
+                  <select
+                    className="wr-income-quest"
+                    value={entry.channel}
+                    onChange={e => setClientEntries(prev => prev.map((en, j) => j === i ? { ...en, channel: e.target.value } : en))}
+                  >
+                    <option value="referral">Someone referred them</option>
+                    <option value="instagram">Instagram</option>
+                    <option value="google">Google search</option>
+                    <option value="event">Came to an event</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="email">Email list</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+              ))}
+
+              <button
+                className="wr-income-add"
+                onClick={() => {
+                  hapticLight()
+                  setClientEntries(prev => [...prev, { name: '', channel: 'referral' }])
+                }}
+              >
+                + Add a new client
               </button>
             </div>
           )}

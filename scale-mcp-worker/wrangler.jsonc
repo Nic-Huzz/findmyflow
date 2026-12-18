@@ -4,19 +4,15 @@
   "compatibility_date": "2025-03-10",
   "compatibility_flags": ["nodejs_compat"],
 
-  "durable_objects": {
-    "bindings": [
-      { "name": "MCP_OBJECT", "class_name": "ScaleMCP" }
-    ]
-  },
-
+  // Migration: remove Durable Object from previous McpAgent-based version
   "migrations": [
-    { "tag": "v1", "new_sqlite_classes": ["ScaleMCP"] }
+    { "tag": "v1", "new_sqlite_classes": ["ScaleMCP"] },
+    { "tag": "v2", "deleted_classes": ["ScaleMCP"] }
   ],
 
-  // Create with: npx wrangler kv namespace create OAUTH_KV
+  // KV for OAuth state storage
   "kv_namespaces": [
-    { "binding": "OAUTH_KV", "id": "REPLACE_WITH_KV_ID" }
+    { "binding": "OAUTH_KV", "id": "76c849a5d64b46da93ba75dcf47e9de3" }
   ],
 
   // Set with:

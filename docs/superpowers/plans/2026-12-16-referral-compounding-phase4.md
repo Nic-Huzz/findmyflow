@@ -2,602 +2,438 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Build a science-backed referral loop where referred clients are tagged, prompted to refer at peak moments, and the user sees their referral tree growing. Based on Gershon & Jiang 2024 (n=41.2M, peer-reviewed): referred clients make 31-57% more referrals, and a simple "you were referred" reminder increases referral output by 21%.
+**Goal:** Build the data infrastructure and MCP tools for a science-backed referral compounding system. Claude captures client acquisition data conversationally, computes referral rates, detects super-referrers, and nudges with "you were referred" reminders. Zero phone app changes.
 
-**Architecture:** New `acquisition_events` table in Supabase captures all client acquisition data (channel, referrer, revenue). Post-courage-challenge completion flow gets a referral prompt when `wahooClassification === 'vibe'` (the peak positive moment). MCP tool exposes referral data for Claude Doc dashboard. No new React pages — the referral prompt is a new screen (screen 6) in the existing `GroanCompletionModal.jsx` 5-screen flow.
+**Architecture:** New `acquisition_events` table in Supabase. New MCP tools (via Supabase edge function) for Claude to read/write acquisition data. Claude Doc dashboard (cron-updated) shows referral tree and channel mix. The phone app is untouched — all interaction happens through Claude conversation.
+
+**Key science:** Gershon & Jiang 2024 (n=41.2M, peer-reviewed): referred clients make 31-57% more referrals. A "you were referred" reminder increases referral output by 21%. 72% of service clients are never asked for a referral (Hinge, n=523).
+
+**Tech Stack:** Supabase (PostgreSQL, RLS, Edge Functions), Deno (edge function runtime), MCP tool schema
+
+**Spec:** `docs/superpowers/specs/2026-12-16-customer-acquisition-economics-spec.md`
+**Research:** `docs/research/customer-acquisition-benchmarks.md` (Section 13.7: Referral Science)
 
 **Verified codebase facts (Dec 16):**
-- `GroanCompletionModal.jsx` exists with screens 1-5 (`screen` state). Screen 1=wahoo classification, 2=aftertaste, 3=voice, 4=continue/pivot, 5=share.
-- `wahooClassification === 'vibe'` is the check for peak positive state (NOT `vibe_rise` — that's the after_state label).
-- `challengeCompletionService.js` handles the save. Line 167: `if (wahooClassification === 'vibe')` triggers confetti.
-- Edge functions follow pattern: corsHeaders, OPTIONS handler, jsonResponse helper. See `supabase/functions/admin-data/index.ts`.
-- Migrations go in `supabase/migrations/` with format `YYYYMMDDHHMMSS_name.sql`.
-
-**Tech Stack:** React 18, Supabase (new table + RLS), existing `challengeCompletionService.js` hook point, MCP (read-only tool for Claude)
-
-**Spec:** `docs/superpowers/specs/2026-12-16-customer-acquisition-economics-spec.md` (Section: Referral Science, Section: Dome Integration, Section: Channel 4: Referrals)
-**Research:** `docs/research/customer-acquisition-benchmarks.md` (Section 13.7: Referral Science)
+- Existing edge functions follow pattern: corsHeaders, OPTIONS handler, jsonResponse helper, `createClient` with service role key. See `supabase/functions/admin-data/index.ts`.
+- Migrations in `supabase/migrations/` with format `YYYYMMDDHHMMSS_name.sql`.
+- Scale MCP exists at `supabase/functions/` with multiple tools already deployed.
+- `user_stage_progress` table has `current_journey_level` (integer 0-12) and `user_id`.
+- No `referred_by` or `acquisition` fields exist on any current table.
 
 ## Global Constraints
 
-- Never hardcode CSS colors — use `var()` from `theme-tokens.css`
-- CSS scoped to parent class
-- No em dashes in user-facing copy
-- Write so a 12-year-old would understand
-- Bioluminescent dark theme on `/7-day-challenge` route
 - DB changes require migration SQL documented in the plan
-- RLS policies required on new tables
+- RLS policies required on new tables (users see only their own data)
+- Edge functions must include CORS headers and OPTIONS handler
+- Edge function pattern: `import { serve }` from deno std, `createClient` from supabase-js@2.7.1
+- No phone app files modified in this plan
 
 ---
 
-### Task 1: Create `acquisition_events` table in Supabase
+### Task 1: Create `acquisition_events` table
 
 **Files:**
-- Create: SQL migration (run via Supabase dashboard or CLI)
-- Document: Migration SQL in this task
+- Create: `supabase/migrations/20261216000001_acquisition_events.sql`
 
 **Interfaces:**
-- Produces: `acquisition_events` table with RLS. Consumed by Task 2 (write), Task 3 (read via MCP), Task 4 (referral tree query).
+- Produces: `acquisition_events` table with RLS. Consumed by Task 2 (edge function reads/writes).
 
 - [ ] **Step 1: Write the migration SQL**
 
 ```sql
--- acquisition_events: tracks how each client/attendee found the user
--- Feeds referral compounding, channel mix analytics, and Claude Doc dashboard
+-- supabase/migrations/20261216000001_acquisition_events.sql
+--
+-- Tracks how each client/attendee found the user.
+-- Written by Claude MCP (conversational), read by Claude for dashboards.
+-- Phone app does NOT interact with this table.
 
 CREATE TABLE IF NOT EXISTS acquisition_events (
   id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
   user_id UUID NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
   
   -- What happened
-  event_type TEXT NOT NULL CHECK (event_type IN ('client_acquired', 'event_attended', 'lead_captured')),
+  event_type TEXT NOT NULL CHECK (event_type IN (
+    'client_acquired', 'event_attended', 'lead_captured'
+  )),
   
-  -- How they found you
+  -- How they found you (matches CHANNEL_DISPLAY_ORDER in acquisitionConfig.js)
   channel TEXT NOT NULL CHECK (channel IN (
     'referral', 'instagram', 'google', 'facebook', 'tiktok', 'email',
     'event', 'marketplace', 'meta_ads', 'google_ads', 'cold_outreach',
-    'partnership', 'podcast', 'youtube', 'other'
+    'partnership', 'podcast', 'youtube', 'linkedin', 'other'
   )),
   
-  -- Referral-specific fields (null for non-referral channels)
-  referrer_name TEXT,                    -- "Sarah" (who referred them)
-  referrer_acquisition_event_id UUID,    -- links to the referrer's own acquisition event (referral chain)
-  was_reminded_they_were_referred BOOLEAN DEFAULT false,  -- Gershon & Jiang: +21% referral output
+  -- Referral-specific fields
+  referrer_name TEXT,
   
-  -- Event-specific fields
-  quest_id UUID REFERENCES quests(id),   -- which life path this relates to
-  revenue_cents INTEGER,                  -- revenue from this acquisition (nullable)
+  -- Event/session details
+  quest_id UUID REFERENCES quests(id),
+  revenue_cents INTEGER,
   currency TEXT DEFAULT 'USD',
   
   -- Context
-  notes TEXT,                             -- free-text context
-  source_detail TEXT,                     -- e.g., "Instagram DM", "Workshop: Breathwork Basics", "Google Maps"
+  source_detail TEXT,  -- e.g. "Instagram DM", "Breathwork workshop March 5"
+  notes TEXT,
   
   created_at TIMESTAMPTZ DEFAULT NOW(),
   updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
--- RLS: users can only see/create their own events
+-- RLS: users see only their own data
 ALTER TABLE acquisition_events ENABLE ROW LEVEL SECURITY;
 
-CREATE POLICY "Users can read own acquisition events"
+CREATE POLICY "Users read own acquisition events"
   ON acquisition_events FOR SELECT
   USING (auth.uid() = user_id);
 
-CREATE POLICY "Users can insert own acquisition events"
+CREATE POLICY "Users insert own acquisition events"
   ON acquisition_events FOR INSERT
   WITH CHECK (auth.uid() = user_id);
 
-CREATE POLICY "Users can update own acquisition events"
+CREATE POLICY "Users update own acquisition events"
   ON acquisition_events FOR UPDATE
   USING (auth.uid() = user_id);
 
--- Index for dashboard queries
-CREATE INDEX idx_acquisition_events_user_created 
+-- Indexes for dashboard queries
+CREATE INDEX idx_acq_events_user_created
   ON acquisition_events (user_id, created_at DESC);
 
-CREATE INDEX idx_acquisition_events_channel 
+CREATE INDEX idx_acq_events_channel
   ON acquisition_events (user_id, channel);
 
--- Referral chain index
-CREATE INDEX idx_acquisition_events_referrer 
-  ON acquisition_events (referrer_acquisition_event_id) 
-  WHERE referrer_acquisition_event_id IS NOT NULL;
+CREATE INDEX idx_acq_events_referrer
+  ON acquisition_events (user_id, referrer_name)
+  WHERE channel = 'referral';
 ```
 
-- [ ] **Step 2: Run migration in Supabase dashboard**
+- [ ] **Step 2: Add `referred_by` column to user_stage_progress**
 
-Go to Supabase SQL editor → paste and run. Verify table exists with:
 ```sql
-SELECT column_name, data_type FROM information_schema.columns 
-WHERE table_name = 'acquisition_events' ORDER BY ordinal_position;
+-- Add to same migration file or separate:
+-- Stores who referred THIS user to the app (persistent, not localStorage)
+-- Used for the Gershon & Jiang "you were referred" nudge (+21% output)
+
+ALTER TABLE user_stage_progress
+  ADD COLUMN IF NOT EXISTS referred_by TEXT;
 ```
 
-- [ ] **Step 3: Commit migration doc**
+- [ ] **Step 3: Run migration in Supabase**
 
-Save the SQL as `supabase/migrations/20261216000001_acquisition_events.sql` for version control (matches existing naming pattern).
-
-```bash
-git add supabase/migrations/20261216000001_acquisition_events.sql
-git commit -m "feat: add acquisition_events table with RLS for referral tracking"
+Run via Supabase SQL editor. Verify:
+```sql
+SELECT column_name, data_type 
+FROM information_schema.columns 
+WHERE table_name = 'acquisition_events' 
+ORDER BY ordinal_position;
 ```
-
----
-
-### Task 2: Add referral prompt to post-courage-challenge flow
-
-**Files:**
-- Create: `src/components/ReferralPrompt.jsx`
-- Create: `src/styles/referral-prompt.css`
-- Modify: `src/components/GroanCompletionModal.jsx` (or wherever the post-completion flow renders)
-
-**Interfaces:**
-- Consumes: `saveChallengeCompletion()` result (wahooClassification, afterState), `acquisition_events` table from Task 1
-- Produces: `<ReferralPrompt userId={id} questId={id} onClose={fn} />` — small modal/card shown after vibe_rise completion
-
-**Design (from spec):**
-
-The referral prompt appears ONLY when:
-1. The courage challenge completion has `after_state = vibe_rise` (peak positive moment)
-2. The user is at hero stage 7+ (has quests, is working toward income)
-3. The prompt hasn't been shown in the last 7 days (don't nag)
-
-The prompt is screen 6 in `GroanCompletionModal.jsx` (after the existing screen 5=share). It only shows when `wahooClassification === 'vibe'`:
-
-```
-Great session! Who else would love this?
-
-[Name field] found me through [dropdown: referral/instagram/event/other]
-
-[Save]  [Skip]
-```
-
-If the user came from a referral themselves (check `acquisition_events` where channel='referral' AND user_id matches), show the Gershon & Jiang nudge:
-> "You were introduced by [referrer]. Who else in your life would benefit?"
-
-- [ ] **Step 1: Create the CSS**
-
-```css
-/* src/styles/referral-prompt.css */
-
-.referral-prompt {
-  margin-top: 16px;
-  padding: 16px;
-  border-radius: 12px;
-  background: var(--bg-muted);
-  border: 1px solid var(--border-light);
-}
-
-.referral-prompt__title {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text-primary);
-  margin-bottom: 8px;
-}
-
-.referral-prompt__subtitle {
-  font-size: 13px;
-  color: var(--text-secondary);
-  margin-bottom: 12px;
-  line-height: 1.4;
-}
-
-.referral-prompt__form {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.referral-prompt__input {
-  padding: 10px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--border-input);
-  background: var(--bg-input);
-  color: var(--text-primary);
-  font-size: 14px;
-}
-
-.referral-prompt__select {
-  padding: 10px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--border-input);
-  background: var(--bg-input);
-  color: var(--text-primary);
-  font-size: 14px;
-}
-
-.referral-prompt__actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 8px;
-}
-
-.referral-prompt__save {
-  flex: 1;
-  padding: 10px;
-  border-radius: 8px;
-  background: var(--gradient-primary);
-  color: var(--text-on-gradient);
-  font-weight: 600;
-  font-size: 14px;
-  border: none;
-  cursor: pointer;
-}
-
-.referral-prompt__skip {
-  padding: 10px 16px;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--text-muted);
-  font-size: 13px;
-  border: none;
-  cursor: pointer;
-}
-```
-
-- [ ] **Step 2: Create ReferralPrompt component**
-
-```jsx
-// src/components/ReferralPrompt.jsx
-import { useState } from 'react'
-import { supabase } from '../lib/supabaseClient'
-import '../styles/referral-prompt.css'
-
-const CHANNEL_OPTIONS = [
-  { value: 'referral', label: 'Someone referred them' },
-  { value: 'instagram', label: 'Instagram' },
-  { value: 'google', label: 'Google search' },
-  { value: 'event', label: 'Came to an event' },
-  { value: 'facebook', label: 'Facebook' },
-  { value: 'email', label: 'Email list' },
-  { value: 'other', label: 'Other' },
-]
-
-export default function ReferralPrompt({ userId, questId, referrerName, onSaved, onSkip }) {
-  const [name, setName] = useState('')
-  const [channel, setChannel] = useState('referral')
-  const [saving, setSaving] = useState(false)
-
-  const handleSave = async () => {
-    if (!name.trim()) return
-    setSaving(true)
-    
-    await supabase.from('acquisition_events').insert({
-      user_id: userId,
-      event_type: 'client_acquired',
-      channel,
-      referrer_name: channel === 'referral' ? name.trim() : null,
-      source_detail: channel !== 'referral' ? name.trim() : null,
-      quest_id: questId,
-    })
-    
-    setSaving(false)
-    onSaved?.()
-  }
-
-  return (
-    <div className="referral-prompt">
-      <div className="referral-prompt__title">
-        {referrerName
-          ? `You were introduced by ${referrerName}. Who else would benefit?`
-          : 'Great session! Who else would love this?'
-        }
-      </div>
-      <div className="referral-prompt__subtitle">
-        Got a new client or attendee recently? Track how they found you.
-      </div>
-      <div className="referral-prompt__form">
-        <input
-          className="referral-prompt__input"
-          placeholder="Their name"
-          value={name}
-          onChange={e => setName(e.target.value)}
-        />
-        <select
-          className="referral-prompt__select"
-          value={channel}
-          onChange={e => setChannel(e.target.value)}
-        >
-          {CHANNEL_OPTIONS.map(o => (
-            <option key={o.value} value={o.value}>{o.label}</option>
-          ))}
-        </select>
-        <div className="referral-prompt__actions">
-          <button className="referral-prompt__save" onClick={handleSave} disabled={saving || !name.trim()}>
-            {saving ? 'Saving...' : 'Save'}
-          </button>
-          <button className="referral-prompt__skip" onClick={onSkip}>
-            Skip
-          </button>
-        </div>
-      </div>
-    </div>
-  )
-}
-```
-
-- [ ] **Step 3: Wire into GroanCompletionModal as screen 6**
-
-Read `src/components/GroanCompletionModal.jsx`. It has `const [screen, setScreen] = useState(...)` with screens 1-5. Add screen 6 for the referral prompt.
-
-At the top, add import:
-```jsx
-import ReferralPrompt from './ReferralPrompt'
-```
-
-Add state for 7-day cooldown check:
-```jsx
-const [showReferral, setShowReferral] = useState(false)
-
-// Check cooldown on mount
-useEffect(() => {
-  const lastPrompt = localStorage.getItem('fmf_last_referral_prompt')
-  const daysSince = lastPrompt ? (Date.now() - Number(lastPrompt)) / 86400000 : 999
-  setShowReferral(daysSince >= 7)
-}, [])
-```
-
-In the screen transition logic (after screen 5 finishes or where the modal would normally close for vibe classification), add:
-```jsx
-// After share screen (5), if vibe and cooldown passed, show referral (6)
-if (wahooClassification === 'vibe' && showReferral) {
-  setScreen(6)
-} else {
-  // normal close
-}
-```
-
-Add screen 6 render block after screen 5:
-```jsx
-{screen === 6 && (
-  <ReferralPrompt
-    userId={userId}
-    questId={sourceQuestId}
-    referrerName={localStorage.getItem('fmf_referrer_name')}
-    onSaved={() => {
-      localStorage.setItem('fmf_last_referral_prompt', String(Date.now()))
-      onClose()
-    }}
-    onSkip={() => {
-      localStorage.setItem('fmf_last_referral_prompt', String(Date.now()))
-      onClose()
-    }}
-  />
-)}
-```
-
-**Key:** The referral screen shows ONLY when `wahooClassification === 'vibe'` AND the last prompt was 7+ days ago. For all other classifications (peace, anxious, shutdown), the modal skips screen 6 entirely.
 
 - [ ] **Step 4: Commit**
 
 ```bash
-git add src/components/ReferralPrompt.jsx src/styles/referral-prompt.css src/components/GroanCompletionModal.jsx
-git commit -m "feat: referral prompt after vibe_rise courage challenges — Gershon & Jiang nudge"
+git add supabase/migrations/20261216000001_acquisition_events.sql
+git commit -m "feat: add acquisition_events table + referred_by field for referral tracking"
 ```
 
 ---
 
-### Task 3: Create MCP tool for referral data
+### Task 2: Add acquisition tools to existing MCP server
 
 **Files:**
-- Create: `supabase/functions/get-acquisition-data/index.ts` (or add to existing Scale MCP)
+- Modify: `supabase/functions/mcp-server/index.ts`
 
 **Interfaces:**
-- Consumes: `acquisition_events` table from Task 1
-- Produces: MCP tool `get_acquisition_data` returning: referral rate, channel mix, referral tree, monthly trend
+- Consumes: `acquisition_events` table from Task 1, `user_stage_progress.referred_by`
+- Produces: 4 new MCP tools added to the existing `viberise` MCP server: `log_acquisition_event`, `get_acquisition_summary`, `get_referral_tree`, `set_user_referred_by`
 
-**Note:** This task creates the Supabase edge function that Claude MCP calls. The actual MCP tool registration depends on the Scale MCP architecture (see `supabase/functions/` for existing pattern).
+The MCP server is already deployed at `supabase/functions/mcp-server/index.ts`. It uses JSON-RPC 2.0 with a `TOOL_DEFINITIONS` array and a `switch(toolName)` dispatcher at line ~1741. We add our tools to both.
 
-- [ ] **Step 1: Create the edge function**
+- [ ] **Step 1: Add tool definitions to TOOL_DEFINITIONS array**
+
+In `supabase/functions/mcp-server/index.ts`, find the `TOOL_DEFINITIONS` array (starts ~line 74). Add these 4 tool definitions after the existing entries (before the closing `]`):
 
 ```typescript
-// supabase/functions/get-acquisition-data/index.ts
-import { serve } from 'https://deno.land/std@0.168.0/http/server.ts'
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.7.1'
+  // ── Acquisition tracking tools ──
+  {
+    name: 'log_acquisition_event',
+    description: 'Log a client acquisition event. Call when the user tells you about a new client, attendee, or lead and how they found them. Example: "I got 2 new clients this week, both from referrals."',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {
+        event_type: { type: 'string', enum: ['client_acquired', 'event_attended', 'lead_captured'], description: 'Type of acquisition event' },
+        channel: { type: 'string', enum: ['referral', 'instagram', 'google', 'facebook', 'tiktok', 'email', 'event', 'marketplace', 'meta_ads', 'google_ads', 'cold_outreach', 'partnership', 'podcast', 'youtube', 'linkedin', 'other'], description: 'How they found you' },
+        referrer_name: { type: 'string', description: 'Name of the person who referred them (only if channel=referral)' },
+        revenue_cents: { type: 'number', description: 'Revenue from this client in cents (optional)' },
+        source_detail: { type: 'string', description: 'Specific detail like "Instagram DM" or "Breathwork workshop March 5"' },
+        quest_id: { type: 'string', description: 'Quest ID this relates to (optional)' },
+      },
+      required: ['channel'],
+    },
+  },
+  {
+    name: 'get_acquisition_summary',
+    description: 'Get the user acquisition dashboard: referral rate, channel mix, monthly trends, and benchmark comparisons. Call when the user asks "how is my business doing?", "where do my clients come from?", or when updating the acquisition dashboard.',
+    inputSchema: { type: 'object' as const, properties: {} },
+  },
+  {
+    name: 'get_referral_tree',
+    description: 'Get the referral tree: who referred who, super-referrers, and referral chain insights. Call when the user asks about referrals, who their best referrers are, or when building the referral section of the dashboard.',
+    inputSchema: { type: 'object' as const, properties: {} },
+  },
+  {
+    name: 'set_user_referred_by',
+    description: 'Record who referred this user to the app. Call when the user says "Sarah told me about this" or "I found this through [name]". Used for the compounding referral nudge.',
+    inputSchema: {
+      type: 'object' as const,
+      properties: {
+        referred_by: { type: 'string', description: 'Name of the person who referred the user' },
+      },
+      required: ['referred_by'],
+    },
+  },
+```
 
-const corsHeaders = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
+- [ ] **Step 2: Add handler functions**
+
+Add these handler functions above the `tools/call` switch statement (near the other `handle*` functions):
+
+```typescript
+// ── Acquisition tool handlers ──
+
+async function handleLogAcquisitionEvent(args: any, auth: AuthResult) {
+  const { event_type, channel, referrer_name, quest_id, revenue_cents, source_detail } = args
+  if (!channel) return errorResult('channel is required')
+
+  const { data, error } = await auth.supabase
+    .from('acquisition_events')
+    .insert({
+      user_id: auth.userId,
+      event_type: event_type || 'client_acquired',
+      channel,
+      referrer_name: channel === 'referral' ? referrer_name : null,
+      quest_id: quest_id || null,
+      revenue_cents: revenue_cents || null,
+      source_detail: source_detail || null,
+    })
+    .select('id')
+    .single()
+
+  if (error) return errorResult(error.message)
+  return textResult({ success: true, event_id: data.id, channel, referrer_name })
 }
 
-function jsonResponse(data: unknown, status = 200) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+async function handleGetAcquisitionSummary(auth: AuthResult) {
+  const { data: events } = await auth.supabase
+    .from('acquisition_events')
+    .select('channel, created_at, revenue_cents, referrer_name')
+    .eq('user_id', auth.userId)
+    .eq('event_type', 'client_acquired')
+    .order('created_at', { ascending: false })
+
+  const total = events?.length || 0
+  const referrals = events?.filter((e: any) => e.channel === 'referral').length || 0
+  const referralRate = total > 0 ? Math.round((referrals / total) * 100) : 0
+
+  const channelCounts: Record<string, number> = {}
+  for (const e of (events || [])) {
+    channelCounts[e.channel] = (channelCounts[e.channel] || 0) + 1
+  }
+
+  // Monthly trend (last 6 months)
+  const monthlyTrend = []
+  for (let i = 5; i >= 0; i--) {
+    const date = new Date()
+    date.setMonth(date.getMonth() - i)
+    const monthKey = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`
+    const monthEvents = (events || []).filter((e: any) => e.created_at?.startsWith(monthKey))
+    monthlyTrend.push({
+      month: monthKey,
+      total: monthEvents.length,
+      referrals: monthEvents.filter((e: any) => e.channel === 'referral').length,
+    })
+  }
+
+  const { data: stageData } = await auth.supabase
+    .from('user_stage_progress')
+    .select('referred_by')
+    .eq('user_id', auth.userId)
+    .maybeSingle()
+
+  return textResult({
+    totalClients: total,
+    referralCount: referrals,
+    referralRate: `${referralRate}%`,
+    channelMix: channelCounts,
+    monthlyTrend,
+    referredBy: stageData?.referred_by || null,
+    benchmarks: {
+      wellnessAvg: '46% cite WOM as most effective (Mindbody 2025, n=1,421)',
+      coachingShare: '41% of coaching clients from referrals (ICF)',
+      compounding: 'Referred clients make 31-57% more referrals (Gershon & Jiang 2024, n=41.2M)',
+    },
   })
 }
 
-serve(async (req) => {
-  if (req.method === 'OPTIONS') {
-    return new Response('ok', { headers: corsHeaders })
+async function handleGetReferralTree(auth: AuthResult) {
+  const { data: referrals } = await auth.supabase
+    .from('acquisition_events')
+    .select('id, referrer_name, source_detail, created_at, revenue_cents')
+    .eq('user_id', auth.userId)
+    .eq('channel', 'referral')
+    .order('created_at', { ascending: true })
+
+  const tree: Record<string, { count: number; first: string; totalRevenue: number }> = {}
+  for (const r of (referrals || [])) {
+    const name = r.referrer_name || 'Unknown'
+    if (!tree[name]) tree[name] = { count: 0, first: r.created_at, totalRevenue: 0 }
+    tree[name].count++
+    tree[name].totalRevenue += r.revenue_cents || 0
   }
 
-  const { user_id, query_type } = await req.json()
-  
-  const supabase = createClient(
-    Deno.env.get('SUPABASE_URL')!,
-    Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!
-  )
+  const superReferrers = Object.entries(tree)
+    .filter(([_, v]) => v.count >= 3)
+    .sort((a, b) => b[1].count - a[1].count)
+    .map(([name, data]) => ({ name, ...data }))
 
-  if (query_type === 'summary') {
-    // Channel mix + referral rate
-    const { data: events } = await supabase
-      .from('acquisition_events')
-      .select('channel, created_at, revenue_cents, referrer_name')
-      .eq('user_id', user_id)
-      .eq('event_type', 'client_acquired')
-      .order('created_at', { ascending: false })
+  return textResult({
+    totalReferrals: referrals?.length || 0,
+    uniqueReferrers: Object.keys(tree).length,
+    referralTree: tree,
+    superReferrers,
+    insight: superReferrers.length > 0
+      ? `${superReferrers[0].name} has referred ${superReferrers[0].count} people. Have you thanked them recently?`
+      : (referrals?.length || 0) === 0
+        ? 'No referral data yet. Tell me about your recent clients and how they found you.'
+        : 'No super-referrers yet. Referral patterns emerge after 10+ clients.',
+  })
+}
 
-    const total = events?.length || 0
-    const referrals = events?.filter(e => e.channel === 'referral').length || 0
-    const referralRate = total > 0 ? Math.round((referrals / total) * 100) : 0
+async function handleSetUserReferredBy(args: any, auth: AuthResult) {
+  const { referred_by } = args
+  if (!referred_by) return errorResult('referred_by is required')
 
-    // Channel breakdown
-    const channelCounts = {}
-    for (const e of (events || [])) {
-      channelCounts[e.channel] = (channelCounts[e.channel] || 0) + 1
-    }
+  const { error } = await auth.supabase
+    .from('user_stage_progress')
+    .update({ referred_by })
+    .eq('user_id', auth.userId)
 
-    // Monthly trend (last 6 months)
-    const monthlyTrend = []
-    for (let i = 5; i >= 0; i--) {
-      const date = new Date()
-      date.setMonth(date.getMonth() - i)
-      const monthKey = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`
-      const monthEvents = (events || []).filter(e => e.created_at?.startsWith(monthKey))
-      monthlyTrend.push({
-        month: monthKey,
-        total: monthEvents.length,
-        referrals: monthEvents.filter(e => e.channel === 'referral').length,
-      })
-    }
-
-    return jsonResponse({
-      totalClients: total,
-      referralCount: referrals,
-      referralRate: `${referralRate}%`,
-      channelMix: channelCounts,
-      monthlyTrend,
-      benchmarkComparison: referralRate >= 46
-        ? 'Above wellness average (46% cite WOM as most effective, Mindbody n=1,421)'
-        : `Below wellness average. ${46 - referralRate}% gap to close.`,
-    }))
-  }
-
-  if (query_type === 'referral_tree') {
-    // Who referred who (chain visualization)
-    const { data: referrals } = await supabase
-      .from('acquisition_events')
-      .select('id, referrer_name, referrer_acquisition_event_id, source_detail, created_at')
-      .eq('user_id', user_id)
-      .eq('channel', 'referral')
-      .order('created_at', { ascending: true })
-
-    // Build tree: group by referrer
-    const tree = {}
-    for (const r of (referrals || [])) {
-      const name = r.referrer_name || 'Unknown'
-      if (!tree[name]) tree[name] = { referrals: 0, first: r.created_at }
-      tree[name].referrals++
-    }
-
-    // Find super-referrers (Hormozi: 1 in 10 refers 10)
-    const superReferrers = Object.entries(tree)
-      .filter(([_, v]) => v.referrals >= 3)
-      .sort((a, b) => b[1].referrals - a[1].referrals)
-
-    return jsonResponse({
-      totalReferrals: referrals?.length || 0,
-      uniqueReferrers: Object.keys(tree).length,
-      referralTree: tree,
-      superReferrers: superReferrers.map(([name, data]) => ({
-        name,
-        referrals: data.referrals,
-        since: data.first,
-      })),
-      insight: superReferrers.length > 0
-        ? `${superReferrers[0][0]} has referred ${superReferrers[0][1].referrals} people. Have you thanked them recently?`
-        : 'No super-referrers yet. It takes 10+ clients before referral patterns emerge.',
-    }))
-  }
-
-  return jsonResponse({ error: 'Unknown query_type' }, 400)
-})
-```
-
-- [ ] **Step 2: Deploy edge function**
-
-```bash
-supabase functions deploy get-acquisition-data
-```
-
-- [ ] **Step 3: Commit**
-
-```bash
-git add supabase/functions/get-acquisition-data/
-git commit -m "feat: acquisition data edge function for Claude MCP — referral tree + channel mix"
-```
-
----
-
-### Task 4: "You were referred" reminder system
-
-**Files:**
-- Modify: `src/components/ReferralPrompt.jsx` (add reminder logic)
-- Modify: Post-completion flow to check if user was referred
-
-**Interfaces:**
-- Consumes: `acquisition_events` table (check if current user was themselves referred)
-- Produces: Enhanced referral prompt that shows "You were referred by [name]" nudge
-
-**The science:** Gershon & Jiang (2024) found that reminding someone "you were referred" increases their own referral output by 21%. This is a one-time lookup per user.
-
-- [ ] **Step 1: Add helper to check if user was referred**
-
-```javascript
-// In ReferralPrompt.jsx or a utility file
-async function getUserReferrerName(userId) {
-  // Check if any acquisition_event shows this user was referred
-  // This requires the user to have logged their OWN acquisition
-  // For now, check localStorage for a stored referrer name
-  return localStorage.getItem('fmf_referrer_name') || null
+  if (error) return errorResult(error.message)
+  return textResult({ success: true, referred_by })
 }
 ```
 
-**Note:** In the full implementation, this would query the user's own acquisition record. For V1, we store the referrer name in localStorage when the user first indicates they were referred (e.g., during onboarding or when they first use the referral prompt).
+- [ ] **Step 3: Add cases to the tools/call switch**
 
-- [ ] **Step 2: Store referrer on first referral prompt interaction**
+In the `switch (toolName)` block (~line 1746), add after the existing cases:
 
-When a user SAVES a referral with channel='referral', also store their own referrer awareness. If they indicate "someone referred ME to this app," store that name:
-
-```javascript
-// Add to onboarding or first referral interaction
-localStorage.setItem('fmf_referrer_name', referrerName)
+```typescript
+        case 'log_acquisition_event':
+          result = await handleLogAcquisitionEvent(toolArgs, auth)
+          break
+        case 'get_acquisition_summary':
+          result = await handleGetAcquisitionSummary(auth)
+          break
+        case 'get_referral_tree':
+          result = await handleGetReferralTree(auth)
+          break
+        case 'set_user_referred_by':
+          result = await handleSetUserReferredBy(toolArgs, auth)
+          break
+```
 ```
 
-- [ ] **Step 3: Commit**
+- [ ] **Step 4: Deploy MCP server**
 
 ```bash
-git add src/components/ReferralPrompt.jsx
-git commit -m "feat: 'you were referred' reminder — Gershon & Jiang +21% referral output nudge"
+supabase functions deploy mcp-server
+```
+
+- [ ] **Step 5: Commit**
+
+```bash
+git add supabase/functions/mcp-server/index.ts
+git commit -m "feat: add 4 acquisition MCP tools — log events, summary, referral tree, referred-by"
 ```
 
 ---
 
-### Task 5: Build pass + verify
+### Task 3: Build pass + verify
 
 **Files:**
-- All files from Tasks 1-4
+- All files from Tasks 1-2
 
-- [ ] **Step 1: Run production build**
+- [ ] **Step 1: Verify no phone app files were modified**
+
+```bash
+git diff --stat main..HEAD -- src/
+```
+
+Expected: NO files in `src/` modified. Only `supabase/` files.
+
+- [ ] **Step 2: Run app build to confirm nothing broke**
 
 ```bash
 npm run build
 ```
 
-- [ ] **Step 2: Verify edge cases**
+Expected: Clean build, identical to before this branch.
 
-- Stage 6 user: no referral prompt shown (below stage 7)
-- Stage 9 user, peace classification: no referral prompt (not vibe_rise)
-- Stage 9 user, vibe classification: referral prompt shown
-- Same user, next day: prompt NOT shown (7-day cooldown)
-- Save with no name: button disabled
-- Save with name + channel: writes to acquisition_events
+- [ ] **Step 3: Test edge function end-to-end**
 
-- [ ] **Step 3: Commit**
+```bash
+# Log an event
+curl -X POST <supabase-url>/functions/v1/acquisition-data \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <service_role_key>" \
+  -d '{"action": "log_event", "user_id": "<test-user-id>", "channel": "referral", "referrer_name": "Sarah", "source_detail": "Workshop attendee"}'
+
+# Get summary
+curl -X POST <supabase-url>/functions/v1/acquisition-data \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <service_role_key>" \
+  -d '{"action": "get_summary", "user_id": "<test-user-id>"}'
+
+# Get referral tree
+curl -X POST <supabase-url>/functions/v1/acquisition-data \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer <service_role_key>" \
+  -d '{"action": "get_referral_tree", "user_id": "<test-user-id>"}'
+```
+
+- [ ] **Step 4: Commit**
 
 ```bash
 git add -A
-git commit -m "fix: referral system edge cases and build verification"
+git commit -m "chore: verify acquisition data system — build clean, edge function tested"
 ```
 
 ---
 
+## What Claude Does With This (not built, just documented)
+
+Once these MCP tools exist, Claude can:
+
+**Capture data conversationally:**
+> User: "I ran a workshop last Tuesday. 15 people came, 3 signed up for my program."
+> Claude: *calls `log_acquisition_event` 3x with channel='event'*
+> "Nice. 3 out of 15 is a 20% conversion, right on the benchmark. How did those 15 find out about the workshop?"
+
+**Compute and nudge:**
+> User: "How's my business doing?"
+> Claude: *calls `get_acquisition_summary`*
+> "You've acquired 12 clients this quarter. 7 from referrals (58%), 3 from Instagram, 2 from events. Your referral rate is above the wellness average of 46%."
+
+**Referral compounding:**
+> Claude: *reads `referred_by` from summary*
+> "You were introduced to this app by Sarah. She's also referred 4 other people to your workshops. Have you thanked her recently? People who are reminded they were referred make 31-57% more referrals themselves."
+
+**Super-referrer detection:**
+> Claude: *calls `get_referral_tree`*
+> "Sarah has referred 4 people. That's your super-referrer. Research shows 20% of advocates drive 80% of referrals. Want to send her something?"
+
 ## Deferred (not in this plan)
 
-- **Dome-aware referral nudge variants** (Phase 3 prerequisite — needs dome-check logic)
-- **Referral tree visualization** (Claude Doc renders this, not in-app)
-- **Super-referrer celebration** ("Sarah just referred her 5th person!")
-- **Referral rewards system** (structured incentives — needs product decision)
-- **Weekly review referral check** (integrate into existing weekly review flow)
-- **MCP tool registration** (depends on Scale MCP architecture — the edge function is ready, wiring into MCP schema is separate)
+- **Claude Doc dashboard template** — Claude creates/updates this doc using the MCP tools above. The doc format is a product decision, not an engineering task.
+- **Cron-updated dashboard** — requires Claude scheduling infrastructure (separate plan)
+- **Dome-aware referral nudges** — Phase 3 prerequisite (dome check logic)
+- **Referral rewards system** — product decision needed
+- **Weekly review integration** — if business questions move back into the phone app later

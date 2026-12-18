@@ -9,12 +9,14 @@
 import { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthProvider'
+import { supabase } from '../lib/supabaseClient'
 import useExperiencePipeline from '../hooks/useExperiencePipeline'
-import { NODE_MODULES, NODE_META } from '../lib/pipelineConfig'
+import { NODE_MODULES, NODE_META, NODE_CHECKLIST } from '../lib/pipelineConfig'
 import { getNodeNudge } from '../lib/pipelineNudges'
 import MetricInputSheet from '../components/pipeline/MetricInputSheet'
 import InstagramPostSelector from '../components/pipeline/InstagramPostSelector'
 import { hapticLight } from '../lib/haptics'
+import { awardMovementXP } from '../lib/movementXP'
 import '../components/pipeline/pipeline.css'
 import './NodeWorkspace.css'
 
@@ -204,6 +206,9 @@ function NodeContent({ node, experience, userId, experienceId, isModuleComplete,
         </>
       )}
 
+      {/* Checklist */}
+      <ChecklistItems experienceId={experienceId} nodeKey={nodeKey} userId={userId} />
+
       {/* Modules section */}
       {modules.length > 0 && (
         <>
@@ -234,6 +239,65 @@ function NodeContent({ node, experience, userId, experienceId, isModuleComplete,
           })}
         </>
       )}
+    </>
+  )
+}
+
+function ChecklistItems({ experienceId, nodeKey, userId }) {
+  const section = NODE_CHECKLIST[nodeKey]
+  const [items, setItems] = useState([])
+
+  useEffect(() => {
+    if (!section || !experienceId || !userId) return
+    let cancelled = false
+    supabase.from('experience_checklist_items')
+      .select('id, label, completed')
+      .eq('experience_id', experienceId)
+      .eq('section', section)
+      .eq('user_id', userId)
+      .eq('is_hidden', false)
+      .order('sort_order')
+      .then(({ data }) => { if (!cancelled && data) setItems(data) })
+    return () => { cancelled = true }
+  }, [experienceId, section, userId])
+
+  const toggle = async (itemId) => {
+    const item = items.find(i => i.id === itemId)
+    if (!item) return
+    hapticLight()
+    const nextCompleted = !item.completed
+    setItems(prev => prev.map(i =>
+      i.id === itemId
+        ? { ...i, completed: nextCompleted, completed_at: nextCompleted ? new Date().toISOString() : null }
+        : i
+    ))
+    const { error: err } = await supabase.from('experience_checklist_items')
+      .update({ completed: nextCompleted, completed_at: nextCompleted ? new Date().toISOString() : null })
+      .eq('id', itemId)
+    if (err) {
+      setItems(prev => prev.map(i =>
+        i.id === itemId ? { ...i, completed: item.completed } : i
+      ))
+    } else if (nextCompleted && userId) {
+      awardMovementXP(userId, 'checklist_item', item.label)
+    }
+  }
+
+  if (!section || items.length === 0) return null
+
+  const done = items.filter(i => i.completed).length
+
+  return (
+    <>
+      <div className="nw-section-title">Checklist · {done}/{items.length}</div>
+      {items.map(item => (
+        <div key={item.id} className={`pl-ck${item.completed ? ' done' : ''}`} onClick={() => toggle(item.id)} style={{ cursor: 'pointer' }}>
+          <div className={`pl-ck-box${item.completed ? ' checked' : ''}`}>
+            {item.completed ? '✓' : ''}
+          </div>
+          <div className={`pl-ck-text${item.completed ? ' struck' : ''}`}>{item.label}</div>
+        </div>
+      ))}
     </>
   )
 }
