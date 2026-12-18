@@ -268,8 +268,10 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
       if (error) throw error
       if (data?.projects?.length) {
         setRefinedProjects(data.projects)
-        const refined = enrichPathsWithPreview(data.projects.map(p => ({
-          name: p.name, description: p.description, draws_from: p.draws_from, projects: [p],
+        const refined = enrichPathsWithPreview(data.projects.map((p, i) => ({
+          name: p.name, description: p.description,
+          draws_from: active[i]?.draws_from || p.draws_from, // Keep original v1 draws_from for activity matching
+          projects: [p],
         })))
         setPaths(refined)
         const allSel = new Set()
