@@ -10,7 +10,31 @@ import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth/AuthProvider'
 import { useDomeData } from '../hooks/useDomeData'
 import { getDomeExperiencesForBridge, groupByPrimal, formatDomeForPrompt } from '../lib/domeSummary'
-import { getSubNodes, CAREER_VECTORS } from '../data/experienceDomeSubNodes'
+import { getSubNodes } from '../data/experienceDomeSubNodes'
+
+// Career vector options for the deep-dive step (Layer 2)
+const CAREER_VECTORS = [
+  {
+    id: 'do_it',
+    label: 'Doing it myself',
+    subtitle: "I'm the one doing it. Living it, leading it, making it.",
+  },
+  {
+    id: 'facilitate_it',
+    label: 'Organising the experience',
+    subtitle: 'I put it on. I manage the event, others deliver or participate.',
+  },
+  {
+    id: 'build_around',
+    label: 'Building around it',
+    subtitle: 'Platform, brand, space, content',
+  },
+  {
+    id: 'hobby',
+    label: 'Keeping this as a hobby',
+    subtitle: "Love it, don't want it as work",
+  },
+]
 import { supabase } from '../lib/supabaseClient'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
 import DreamLocationPicker from '../components/DreamLocationPicker'

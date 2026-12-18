@@ -359,6 +359,15 @@ export const DOME_SUB_NODES = {
     { id: 'fmt-mm-retreat', label: 'Mastermind retreat (in-person intensive)' },
   ],
 
+  'exp-event-organising': [
+    { id: 'fmt-event-workshops', label: 'Workshops / classes' },
+    { id: 'fmt-event-retreats', label: 'Retreats / immersives' },
+    { id: 'fmt-event-festivals', label: 'Festivals / multi-day events' },
+    { id: 'fmt-event-popups', label: 'Pop-ups / one-night events' },
+    { id: 'fmt-event-corporate', label: 'Corporate events / team days' },
+    { id: 'fmt-event-online', label: 'Online events / virtual summits' },
+  ],
+
   'exp-volunteering': [
     // Volunteering — what kind of giving
     { id: 'fmt-vol-local', label: 'Local charity / community' },
@@ -1051,34 +1060,6 @@ export const DOME_SUB_NODES = {
     { id: 'fmt-nature-beach', label: 'Beach listening (waves)' },
   ],
 }
-
-/**
- * Career vector options (Layer 2)
- * Multi-select — user can pick multiple vectors per experience node.
- * "hobby" selections are excluded from AI quest-path generation.
- */
-export const CAREER_VECTORS = [
-  {
-    id: 'do_it',
-    label: 'Doing it myself',
-    subtitle: "I'm the one doing it. Living it, leading it, making it.",
-  },
-  {
-    id: 'facilitate_it',
-    label: 'Organising the experience',
-    subtitle: 'I put it on. I manage the event, others deliver or participate.',
-  },
-  {
-    id: 'build_around',
-    label: 'Building around it',
-    subtitle: 'Platform, brand, space, content',
-  },
-  {
-    id: 'hobby',
-    label: 'Keeping this as a hobby',
-    subtitle: "Love it, don't want it as work",
-  },
-]
 
 /**
  * Check if a dome node has Layer 1 sub-nodes

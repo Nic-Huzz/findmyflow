@@ -1,6 +1,6 @@
 /**
- * voiceStems.js — All 29 sentence completion stems for the Essence Journey.
- * 3 stages + category, with Stage 2 split into Layer 2 (7 stems) and Layer 3 (6 stems).
+ * voiceStems.js — All 30 sentence completion stems for the Essence Journey.
+ * 3 stages + category (5 stems), with Stage 2 split into Layer 2 (7 stems) and Layer 3 (6 stems).
  * Archetype is generated from Stage 1 transcripts (not separate stems).
  */
 
@@ -76,6 +76,7 @@ export const STAGES = [
       { id: 'sc_2', text: 'Everyone assumes the answer is... but I think that\'s wrong because...', questText: 'Everyone assumes the right way to do {questLabel} is... but I think that\'s wrong because...', dynamic: true },
       { id: 'sc_3', text: 'The experience that showed me a different way was...', questText: 'The experience that showed me a different approach to {questLabel} was...', dynamic: true },
       { id: 'sc_4', text: 'If I could solve it my way, I would...', questText: 'If I could do {questLabel} my way, I would...', dynamic: true },
+      { id: 'sc_5', text: 'The person who already spends time and money on this is...', questText: 'When it comes to {questLabel}, the person who already spends time and money on this is...', dynamic: true },
     ],
   },
 ]
@@ -121,7 +122,7 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'exp-sewing', label: 'Sewing / tailoring', branch: 'status' },
   { id: 'exp-quilting', label: 'Quilting / textile crafts', branch: 'status' },
 
-  // ── Bonds (10) ─────────────────────────────────────────────────
+  // ── Bonds (11) ─────────────────────────────────────────────────
   { id: 'exp-volunteering', label: 'Volunteering / giving back', branch: 'bonds' },
   { id: 'exp-pets', label: 'Pet ownership / caring for animals', branch: 'bonds' },
   { id: 'exp-drinks-friends', label: 'Hanging out with friends', branch: 'bonds' },
@@ -132,6 +133,7 @@ export const EXPERIENCE_ACTIVITIES = [
   { id: 'sub-digital-2015', label: 'Online communities / group chats', branch: 'bonds' },
   { id: 'sub-coaching-1937', label: 'Community meetups / social groups', branch: 'bonds' },
   { id: 'sub-ordeal-2015', label: 'Survival experiences / outdoor challenges', branch: 'bonds' },
+  { id: 'exp-event-organising', label: 'Organising events / experiences', branch: 'bonds' },
 
   // ── Shelter (6) ────────────────────────────────────────────────
   { id: 'exp-making', label: 'Making something with your hands', branch: 'shelter' },
