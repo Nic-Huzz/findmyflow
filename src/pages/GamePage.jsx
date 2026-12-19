@@ -7,7 +7,7 @@ import './GamePage.css'
 // Tab components
 import GameHome from '../components/game/GameHome'
 import GameQuests from '../components/game/GameQuests'
-// import GameMap from '../components/game/GameMap'
+import GameMap from '../components/game/GameMap'
 
 export default function GamePage({ initialTab = 'home' }) {
   const { user } = useAuth()
@@ -46,9 +46,11 @@ export default function GamePage({ initialTab = 'home' }) {
       <div className="game-content">
         {activeTab === 'home' && <GameHome ambition={ambition} userId={user.id} />}
         {activeTab === 'map' && (
-          <div style={{ padding: '24px 16px', color: 'var(--text-secondary)' }}>
-            Map tab — Task 6 builds this
-          </div>
+          <GameMap
+            questId={ambition.selectedQuestId}
+            bigAmbition={ambition.quests.find(q => q.id === ambition.selectedQuestId)?.big_ambition}
+            userId={user.id}
+          />
         )}
         {activeTab === 'quests' && <GameQuests ambition={ambition} />}
         {activeTab === 'community' && (
