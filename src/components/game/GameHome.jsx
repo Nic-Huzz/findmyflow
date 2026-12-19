@@ -321,7 +321,7 @@ export default function GameHome({ ambition, userId }) {
         const uncleared = locks.filter(l => !l.cleared).length
         const clearedAll = locks.length > 0 && uncleared === 0
         const coreTasks = milestone
-          ? ambition.getTasksForMilestone(milestone.id).filter(t => t.task_category === 'core' || t.task_type === 'tier')
+          ? ambition.getTasksForMilestone(milestone.id).filter(t => t.trunk_type === 'core' || t.task_type === 'tier')
           : []
 
         return (

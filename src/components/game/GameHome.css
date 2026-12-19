@@ -1,6 +1,14 @@
 /* GameHome.css — Ambition Game Home tab */
 /* All classes scoped to .game-home- prefix */
 
+/* Glow color tokens (component-level, overridable by theme) */
+.game-home {
+  --glow-pink: rgba(255, 60, 172, 0.25);
+  --glow-magenta: rgba(224, 64, 251, 0.25);
+  --glow-gold: rgba(255, 184, 0, 0.25);
+  --glow-teal: rgba(0, 212, 170, 0.25);
+}
+
 /* ——— Header ——— */
 .game-home-header {
   display: flex;
@@ -298,19 +306,19 @@
 
 /* Active column glow per color */
 .game-home-eq-column.active[data-col="be-it"] .game-home-eq-bar-container {
-  box-shadow: 0 0 20px rgba(255, 60, 172, 0.25);
+  box-shadow: 0 0 20px var(--glow-pink);
 }
 
 .game-home-eq-column.active[data-col="master-it"] .game-home-eq-bar-container {
-  box-shadow: 0 0 20px rgba(224, 64, 251, 0.25);
+  box-shadow: 0 0 20px var(--glow-magenta);
 }
 
 .game-home-eq-column.active[data-col="get-paid"] .game-home-eq-bar-container {
-  box-shadow: 0 0 20px rgba(255, 184, 0, 0.25);
+  box-shadow: 0 0 20px var(--glow-gold);
 }
 
 .game-home-eq-column.active[data-col="live-there"] .game-home-eq-bar-container {
-  box-shadow: 0 0 20px rgba(0, 212, 170, 0.25);
+  box-shadow: 0 0 20px var(--glow-teal);
 }
 
 /* Segments */

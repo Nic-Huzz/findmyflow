@@ -17,7 +17,7 @@ export default function useAmbitionMilestones(userId) {
     if (!userId) return
     const { data } = await supabase
       .from('quests')
-      .select('id, label, skill_tags, big_ambition')
+      .select('id, label, skill_tags, big_ambition, big_ambition_unlocked')
       .eq('user_id', userId)
       .eq('status', 'active')
       .eq('is_current_job', false)
