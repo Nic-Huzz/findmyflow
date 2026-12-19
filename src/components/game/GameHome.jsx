@@ -137,7 +137,20 @@ export default function GameHome({ ambition, userId }) {
   }
 
   if (ambition.loading) {
-    return <div className="game-home-loading">Loading...</div>
+    return (
+      <div className="game-home-skeleton">
+        <div className="game-home-skeleton-circle" />
+        <div className="game-home-skeleton-bar" style={{ width: '40%', margin: '0 auto 8px' }} />
+        <div className="game-home-skeleton-bar" style={{ width: '60%', margin: '0 auto 24px' }} />
+        <div className="game-home-skeleton-bar" style={{ width: '100%', height: 56, borderRadius: 14 }} />
+        <div className="game-home-skeleton-eq">
+          <div className="game-home-skeleton-col" />
+          <div className="game-home-skeleton-col" />
+          <div className="game-home-skeleton-col" />
+          <div className="game-home-skeleton-col" />
+        </div>
+      </div>
+    )
   }
 
   return (
@@ -168,6 +181,29 @@ export default function GameHome({ ambition, userId }) {
             </div>
           )}
         </div>
+      </div>
+
+      {/* ——— Character Card ——— */}
+      <div className="game-home-character-card">
+        {stageData?.hero_avatar_url ? (
+          <img
+            className="game-home-character-avatar"
+            src={stageData.hero_avatar_url}
+            alt="Your hero"
+          />
+        ) : (
+          <div className="game-home-character-avatar game-home-character-avatar-placeholder">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor" style={{ opacity: 0.5 }}>
+              <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v2h20v-2c0-3.33-6.67-5-10-5z"/>
+            </svg>
+          </div>
+        )}
+        {(profile?.custom_essence_name || profile?.essence_archetype) && (
+          <div className="game-home-character-name">
+            {profile.custom_essence_name || profile.essence_archetype}
+          </div>
+        )}
+        <div className="game-home-character-chapter">Chapter 4: The Search</div>
       </div>
 
       {/* ——— Global Health Strip ——— */}
@@ -204,7 +240,9 @@ export default function GameHome({ ambition, userId }) {
         {/* Streak */}
         <div className="game-home-health-section">
           <div className="game-home-streak-badge">
-            <span className="game-home-streak-flame">&#128293;</span>
+            <span className="game-home-streak-flame">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent-gold)"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg>
+            </span>
             <span className="game-home-streak-val">12 days</span>
           </div>
           <div className="game-home-health-label">Streak</div>
@@ -218,7 +256,9 @@ export default function GameHome({ ambition, userId }) {
           <>
             <p>&ldquo;{selectedQuest.big_ambition}&rdquo;</p>
             {!selectedQuest.big_ambition_unlocked && (
-              <span className="game-home-lock-icon">&#128274;</span>
+              <span className="game-home-lock-icon">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+              </span>
             )}
           </>
         ) : (
@@ -252,7 +292,7 @@ export default function GameHome({ ambition, userId }) {
                 onClick={() => togglePanel(type)}
               >
                 <div className="game-home-eq-bar-container">
-                  <div className="game-home-eq-pct">{progress}%</div>
+                  <div className="game-home-eq-pct" style={progress === 0 ? { opacity: 0.4 } : undefined}>{progress}%</div>
                   {segments.map((color, i) => {
                     // Stack segments from bottom: each segment is segmentHeightPct tall
                     const heightPct = animated ? segmentHeightPct : 0
@@ -299,7 +339,11 @@ export default function GameHome({ ambition, userId }) {
                   className="game-home-eq-label-lock"
                   style={clearedAll ? { color: 'var(--accent-gold)' } : {}}
                 >
-                  {clearedAll ? '✓' : '🔒'}
+                  {clearedAll ? (
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                  ) : (
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                  )}
                 </span>
               </div>
             )
@@ -339,9 +383,15 @@ export default function GameHome({ ambition, userId }) {
 
               <div className={`game-home-detail-locks${clearedAll ? ' cleared' : ''}`}>
                 {clearedAll ? (
-                  <>&#10003; All locks cleared</>
+                  <>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    {' '}All locks cleared
+                  </>
                 ) : (
-                  <>&#128274; {uncleared} lock{uncleared !== 1 ? 's' : ''} remaining</>
+                  <>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                    {' '}{uncleared} lock{uncleared !== 1 ? 's' : ''} remaining
+                  </>
                 )}
               </div>
 
@@ -356,7 +406,7 @@ export default function GameHome({ ambition, userId }) {
                       <div className="game-home-tier-label-row">
                         <span className="game-home-tier-name">
                           {task.label}
-                          {hasLock && <span className="game-home-lock-sm">&#128274;</span>}
+                          {hasLock && <span className="game-home-lock-sm"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg></span>}
                         </span>
                         <span className="game-home-tier-value">
                           {getTierValueLabel(task)}

@@ -177,7 +177,13 @@ export default function GameQuests({ ambition }) {
   }
 
   if (ambition.loading) {
-    return <div className="game-quests-empty-state">Loading...</div>
+    return (
+      <div className="game-quests-skeleton">
+        {[0, 1, 2, 3].map(i => (
+          <div key={i} className="game-quests-skeleton-card" />
+        ))}
+      </div>
+    )
   }
 
   // Get milestones for the selected quest
@@ -259,9 +265,13 @@ export default function GameQuests({ ambition }) {
                   </div>
                   <div className="game-quests-card-badges">
                     {clearedAll ? (
-                      <span className="game-quests-cleared-badge">&#10003;</span>
+                      <span className="game-quests-cleared-badge">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                      </span>
                     ) : uncleared > 0 ? (
-                      <span className="game-quests-lock-badge">&#x1F512; {uncleared}</span>
+                      <span className="game-quests-lock-badge">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg> {uncleared}
+                      </span>
                     ) : null}
                   </div>
                 </div>
@@ -446,14 +456,18 @@ export default function GameQuests({ ambition }) {
                     <div key={lock.id} className="game-quests-lock-item">
                       {lock.cleared ? (
                         <>
-                          <span className="game-quests-lock-icon game-quests-cleared-mark">&#10003;</span>
+                          <span className="game-quests-lock-icon game-quests-cleared-mark">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                          </span>
                           <span className="game-quests-lock-cleared-text game-quests-cleared-mark">
                             Cleared
                           </span>
                         </>
                       ) : (
                         <>
-                          <span className="game-quests-lock-icon">&#x1F512;</span>
+                          <span className="game-quests-lock-icon">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                          </span>
                           <span className="game-quests-lock-belief">
                             {lock.belief_text || '"Limiting belief"'}
                           </span>

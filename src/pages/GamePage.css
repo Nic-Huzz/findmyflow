@@ -56,6 +56,15 @@
   color: var(--accent-primary);
 }
 
+.game-tab.active::after {
+  content: '';
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  margin-top: 2px;
+}
+
 .game-tab svg {
   width: 22px;
   height: 22px;
@@ -67,28 +76,14 @@
 
 /* ── Community placeholder ── */
 .game-community-placeholder {
-  padding: 24px 16px;
-  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 60px 24px;
+  color: var(--text-faint);
   font-size: 14px;
   text-align: center;
-  margin-top: 32px;
 }
 
-/* ── Path Picker ── */
-.game-path-picker {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-default);
-  border-radius: 20px;
-  padding: 6px 14px 6px 10px;
-  font-size: 13px;
-  color: var(--text-secondary);
-  cursor: pointer;
-  font-family: inherit;
-}
-
-.game-path-picker:hover {
-  background: var(--bg-surface-hover, #1A1628);
-}
