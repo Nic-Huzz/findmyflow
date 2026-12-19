@@ -1,0 +1,122 @@
+import { useState, useEffect, useCallback } from 'react'
+import { supabase } from '../lib/supabaseClient'
+import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask } from '../lib/ambitionService'
+import { hapticLight } from '../lib/haptics'
+
+export default function useAmbitionMilestones(userId) {
+  const [milestones, setMilestones] = useState([])
+  const [tasks, setTasks] = useState([])
+  const [locks, setLocks] = useState([])
+  const [quests, setQuests] = useState([])
+  const [selectedQuestId, setSelectedQuestId] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [seeded, setSeeded] = useState(false)
+
+  // Fetch all quests for path picker
+  const fetchQuests = useCallback(async () => {
+    if (!userId) return
+    const { data } = await supabase
+      .from('quests')
+      .select('id, label, skill_tags, big_ambition')
+      .eq('user_id', userId)
+      .eq('status', 'active')
+      .eq('is_current_job', false)
+      .order('created_at', { ascending: true })
+    setQuests(data || [])
+    // Auto-select first quest if none selected
+    if (!selectedQuestId && data?.length > 0) {
+      setSelectedQuestId(data[0].id)
+    }
+  }, [userId, selectedQuestId])
+
+  // Fetch milestones, tasks, locks (sequential: milestones first, then tasks/locks using IDs)
+  const fetchAll = useCallback(async () => {
+    if (!userId) return
+    setLoading(true)
+
+    // Step 1: fetch milestones
+    const { data: ms } = await supabase
+      .from('ambition_milestones').select('*').eq('user_id', userId)
+
+    const milestoneIds = (ms || []).map(m => m.id)
+
+    // Step 2: fetch tasks + locks in parallel using milestone IDs
+    if (milestoneIds.length > 0) {
+      const [{ data: ts }, { data: ls }] = await Promise.all([
+        supabase.from('milestone_tasks').select('*').in('milestone_id', milestoneIds),
+        supabase.from('milestone_locks').select('*').in('milestone_id', milestoneIds),
+      ])
+      setTasks(ts || [])
+      setLocks(ls || [])
+    } else {
+      setTasks([])
+      setLocks([])
+    }
+
+    setMilestones(ms || [])
+    setLoading(false)
+  }, [userId])
+
+  // Initial load: fetch quests, then milestones
+  useEffect(() => {
+    if (!userId) return
+    fetchQuests().then(() => fetchAll())
+  }, [userId, fetchQuests, fetchAll])
+
+  // Seed milestones for quests that don't have them yet (on first load)
+  useEffect(() => {
+    if (!userId || seeded || loading || quests.length === 0) return
+    const questIds = new Set(milestones.filter(m => m.quest_id).map(m => m.quest_id))
+    const unseeded = quests.filter(q => !questIds.has(q.id))
+
+    if (unseeded.length > 0 || milestones.filter(m => !m.quest_id).length === 0) {
+      (async () => {
+        for (const q of unseeded) {
+          await seedMilestonesForQuest(userId, q.id)
+        }
+        // Ensure globals exist
+        if (milestones.filter(m => !m.quest_id).length === 0) {
+          await seedGlobalMilestones(userId)
+        }
+        setSeeded(true)
+        await fetchAll()
+      })()
+    } else {
+      setSeeded(true)
+    }
+  }, [userId, quests, milestones, loading, seeded, fetchAll])
+
+  // Toggle a setup task
+  const handleToggleTask = useCallback(async (taskId) => {
+    hapticLight()
+    await toggleSetupTask(taskId)
+    await fetchAll()
+  }, [fetchAll])
+
+  // Helper: get milestones for the selected quest (per-path + global)
+  const getActiveMilestones = useCallback(() => {
+    if (!selectedQuestId) return milestones.filter(m => !m.quest_id) // globals only
+    return [
+      ...milestones.filter(m => m.quest_id === selectedQuestId),
+      ...milestones.filter(m => !m.quest_id),
+    ]
+  }, [milestones, selectedQuestId])
+
+  // Helper: get tasks for a specific milestone
+  const getTasksForMilestone = useCallback((milestoneId) => {
+    return tasks.filter(t => t.milestone_id === milestoneId).sort((a, b) => a.sort_order - b.sort_order)
+  }, [tasks])
+
+  // Helper: get locks for a specific milestone
+  const getLocksForMilestone = useCallback((milestoneId) => {
+    return locks.filter(l => l.milestone_id === milestoneId)
+  }, [locks])
+
+  return {
+    milestones, tasks, locks, quests, loading,
+    selectedQuestId, setSelectedQuestId,
+    getActiveMilestones, getTasksForMilestone, getLocksForMilestone,
+    toggleTask: handleToggleTask,
+    refresh: fetchAll,
+  }
+}
