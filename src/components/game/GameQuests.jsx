@@ -14,6 +14,8 @@ const TYPE_TO_ATTR = {
   master_it:  'master-it',
   get_paid:   'get-paid',
   live_there: 'live-there',
+  live_well:  'live-well',
+  regulate:   'regulate',
 }
 
 // Map milestone_type → swim card color class
@@ -22,6 +24,8 @@ const TYPE_TO_COLOR_CLASS = {
   master_it:  'magenta',
   get_paid:   'gold',
   live_there: 'teal',
+  live_well:  'cyan',
+  regulate:   'purple',
 }
 
 // Circumference for gem ring (r=23 in a 54x54 SVG)
@@ -189,10 +193,16 @@ export default function GameQuests({ ambition }) {
   // Get milestones for the selected quest
   const milestones = ambition.getActiveMilestones()
 
-  // Only show the 4 primary milestone types
+  // Per-path milestones (4)
   const PRIMARY_TYPES = ['be_it', 'master_it', 'get_paid', 'live_there']
   const cards = PRIMARY_TYPES.map(type => {
     return milestones.find(m => m.milestone_type === type) || null
+  }).filter(Boolean)
+
+  // Global milestones (Live Well + Regulate)
+  const GLOBAL_TYPES = ['live_well', 'regulate']
+  const globalCards = GLOBAL_TYPES.map(type => {
+    return milestones.find(m => m.milestone_type === type && !m.quest_id) || null
   }).filter(Boolean)
 
   // Find the expanded milestone record
@@ -224,6 +234,75 @@ export default function GameQuests({ ambition }) {
           <div className="game-quests-header-title">Quests</div>
         </div>
 
+        {/* Global milestones (Live Well + Regulate) */}
+        {globalCards.length > 0 && (
+          <div className="game-quests-global-section">
+            <div className="game-quests-global-label">Global</div>
+            <div className="game-quests-card-list">
+              {globalCards.map(milestone => {
+                const type = milestone.milestone_type
+                const cfg = MILESTONE_CONFIG[type]
+                if (!cfg) return null
+
+                const attrVal = TYPE_TO_ATTR[type] || type
+                const allTasks = ambition.getTasksForMilestone(milestone.id)
+                const coreTasks = allTasks.filter(t => t.trunk_type === 'core' || t.task_type === 'tier')
+                const setupTasks = allTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
+                const earned = getGemCount(allTasks)
+                const maxGems = getMaxGems(allTasks)
+                const pct = maxGems > 0 ? Math.round((earned / maxGems) * 100) : 0
+
+                return (
+                  <div
+                    key={milestone.id}
+                    className="game-quests-card"
+                    data-milestone={attrVal}
+                    onClick={() => setExpandedMilestoneId(milestone.id)}
+                  >
+                    <div className="game-quests-card-header-area">
+                      <GemCircle earned={earned} total={maxGems} pct={pct} animated={animated} />
+                      <div className="game-quests-card-header-info">
+                        <div className="game-quests-card-title">{cfg.label}</div>
+                        <div className="game-quests-card-subtitle">{cfg.description}</div>
+                      </div>
+                    </div>
+                    {coreTasks.length > 0 && (
+                      <div className="game-quests-track-list">
+                        {coreTasks.map(task => {
+                          const fillPct = getTierProgressPct(task)
+                          const valueLabel = getTierValueLabel(task)
+                          return (
+                            <div key={task.id} className="game-quests-track-item">
+                              <div className="game-quests-track-top-line">
+                                <div className="game-quests-track-name-group">
+                                  <TrackIcon label={task.label} color={cfg.colorVar} size={18} />
+                                  <span className="game-quests-track-name">{task.label}</span>
+                                </div>
+                                <span className="game-quests-track-value">{valueLabel}</span>
+                              </div>
+                              <div className="game-quests-track-bar">
+                                <div className="game-quests-track-bar-fill" style={{ width: animated ? `${fillPct}%` : '0%' }} />
+                              </div>
+                            </div>
+                          )
+                        })}
+                      </div>
+                    )}
+                    {getNextSetupLabel(setupTasks) && (
+                      <div className="game-quests-next-cta">
+                        <span className="game-quests-next-cta-label">Next:</span>
+                        {getNextSetupLabel(setupTasks)}
+                        <span style={{ marginLeft: 2 }}>&#8594;</span>
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* Per-path milestones */}
         <div className="game-quests-card-list">
           {cards.map(milestone => {
             const type   = milestone.milestone_type

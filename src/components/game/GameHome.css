@@ -542,8 +542,8 @@
 }
 
 .game-home-character-avatar {
-  width: 80px;
-  height: 80px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   border: 2px solid transparent;
   background: var(--gradient-primary);
@@ -601,8 +601,8 @@
 }
 
 .game-home-skeleton-circle {
-  width: 80px;
-  height: 80px;
+  width: 120px;
+  height: 120px;
   border-radius: 50%;
   background: var(--bg-muted);
   margin: 0 auto 16px;

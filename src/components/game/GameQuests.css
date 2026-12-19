@@ -24,6 +24,12 @@
   --game-gold-glow: rgba(255, 184, 0, 0.05);
   --game-teal-border: rgba(0, 212, 170, 0.15);
   --game-teal-glow: rgba(0, 212, 170, 0.05);
+  --game-cyan: #00BCD4;
+  --game-cyan-border: rgba(0, 188, 212, 0.15);
+  --game-cyan-glow: rgba(0, 188, 212, 0.05);
+  --game-purple: #7C4DFF;
+  --game-purple-border: rgba(124, 77, 255, 0.15);
+  --game-purple-glow: rgba(124, 77, 255, 0.05);
 }
 
 /* ——— Skeleton loading ——— */
@@ -194,6 +200,53 @@
 .game-quests-card[data-milestone="live-there"] .game-quests-lock-badge {
   background: var(--game-pink-lock-bg);
   color: var(--color-danger);
+}
+
+/* Live Well (cyan) */
+.game-quests-card[data-milestone="live-well"] {
+  border-color: var(--game-cyan-border);
+  box-shadow: 0 0 20px var(--game-cyan-glow);
+}
+.game-quests-card[data-milestone="live-well"]::before { background: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-card-title { color: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-track-bar-fill { background: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-track-value { color: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-gem-ring { stroke: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-gem-ring-text { fill: var(--game-cyan); }
+.game-quests-card[data-milestone="live-well"] .game-quests-next-cta { color: var(--game-cyan); }
+
+/* Regulate (purple) */
+.game-quests-card[data-milestone="regulate"] {
+  border-color: var(--game-purple-border);
+  box-shadow: 0 0 20px var(--game-purple-glow);
+}
+.game-quests-card[data-milestone="regulate"]::before { background: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-card-title { color: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-track-bar-fill { background: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-track-value { color: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-gem-ring { stroke: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-gem-ring-text { fill: var(--game-purple); }
+.game-quests-card[data-milestone="regulate"] .game-quests-next-cta { color: var(--game-purple); }
+
+/* Swim card color variants for global milestones */
+.game-quests-swim-card.cyan::before { background: var(--game-cyan); }
+.game-quests-swim-card.purple::before { background: var(--game-purple); }
+.game-quests-book-btn.cyan { background: rgba(0, 188, 212, 0.2); color: var(--game-cyan); }
+.game-quests-book-btn.purple { background: rgba(124, 77, 255, 0.2); color: var(--game-purple); }
+
+/* ——— Global section ——— */
+
+.game-quests-global-section {
+  margin-bottom: 20px;
+}
+
+.game-quests-global-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--text-faint);
+  margin-bottom: 10px;
 }
 
 /* ——— Card header area ——— */
