@@ -134,7 +134,6 @@ const FeedbackAnalysisFlow = lazyRetry(() => import('./flows/FeedbackAnalysisFlo
 const OfferChecklist = lazyRetry(() => import('./pages/OfferChecklist'))
 const GrandSlamOfferFlow = lazyRetry(() => import('./flows/GrandSlamOfferFlow'))
 const OfferStackBuilderFlow = lazyRetry(() => import('./flows/OfferStackBuilderFlow'))
-const GamePage = lazyRetry(() => import('./pages/GamePage'))
 const GrandSlamMatrix = lazyRetry(() => import('./flows/GrandSlamMatrix'))
 const ProductSuiteMapFlow = lazyRetry(() => import('./flows/ProductSuiteMapFlow'))
 const PersonaSelectionFlow = lazyRetry(() => import('./flows/PersonaSelectionFlow'))
@@ -320,6 +319,7 @@ const FacilitateLifePaths = lazyRetry(() => import('./pages/FacilitateLifePaths'
 const TryLifePaths = lazyRetry(() => import('./flows/TryLifePaths'))
 const LifePathWidgetTest = lazyRetry(() => import('./pages/LifePathWidgetTest'))
 const ChooseQuestsFlow = lazyRetry(() => import('./flows/ChooseQuestsFlow'))
+const GamePage = lazyRetry(() => import('./pages/GamePage'))
 const DiscoveryPage = lazyRetry(() => import('./pages/DiscoveryPage'))
 const DirectionPage = lazyRetry(() => import('./pages/DirectionPage'))
 
