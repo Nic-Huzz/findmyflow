@@ -134,6 +134,7 @@ const FeedbackAnalysisFlow = lazyRetry(() => import('./flows/FeedbackAnalysisFlo
 const OfferChecklist = lazyRetry(() => import('./pages/OfferChecklist'))
 const GrandSlamOfferFlow = lazyRetry(() => import('./flows/GrandSlamOfferFlow'))
 const OfferStackBuilderFlow = lazyRetry(() => import('./flows/OfferStackBuilderFlow'))
+const GamePage = lazyRetry(() => import('./pages/GamePage'))
 const GrandSlamMatrix = lazyRetry(() => import('./flows/GrandSlamMatrix'))
 const ProductSuiteMapFlow = lazyRetry(() => import('./flows/ProductSuiteMapFlow'))
 const PersonaSelectionFlow = lazyRetry(() => import('./flows/PersonaSelectionFlow'))
@@ -433,7 +434,8 @@ function ConditionalZarlo() {
   const isLifePaths = location.pathname === '/life-paths'
   const isRuleBreakTree = location.pathname === '/rule-break-tree'
   const isDomeOnboarding = location.pathname === '/dome-onboarding'
-  if (isTryRoute || isLandingPage || isCareerClarity || isFantasyLP || isHealingWorkshopLP || isBreathworkLP || isWhyPage || isShiftScorecard || isEssenceIdentify || isProtectiveIdentify || isMatrixCodeDeepDive || isExperienceCreators || isScopeMap || isPreLaunch || isRemarkableFlow || isCreateFlow || isFacilitate || isLifePaths || isRuleBreakTree || isDomeOnboarding) return null
+  const isGame = location.pathname.startsWith('/game')
+  if (isTryRoute || isLandingPage || isCareerClarity || isFantasyLP || isHealingWorkshopLP || isBreathworkLP || isWhyPage || isShiftScorecard || isEssenceIdentify || isProtectiveIdentify || isMatrixCodeDeepDive || isExperienceCreators || isScopeMap || isPreLaunch || isRemarkableFlow || isCreateFlow || isFacilitate || isLifePaths || isRuleBreakTree || isDomeOnboarding || isGame) return null
   return <ZarloWidget />
 }
 
@@ -775,6 +777,7 @@ function AppRouter() {
             <Route path="/try/life-paths" element={<TryLifePaths />} />
             <Route path="/life-paths" element={<AuthGate><LifePathWidgetTest /></AuthGate>} />
             <Route path="/choose-quests" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><ChooseQuestsFlow /></Suspense></AuthGate>} />
+            <Route path="/game" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><GamePage /></Suspense></AuthGate>} />
             <Route path="/discovery" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><DiscoveryPage /></Suspense></AuthGate>} />
             <Route path="/direction" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><DirectionPage /></Suspense></AuthGate>} />
             <Route path="/path-definition/:questId" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><PathDefinitionFlow /></Suspense></AuthGate>} />

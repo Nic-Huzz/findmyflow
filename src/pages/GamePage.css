@@ -1,0 +1,82 @@
+/* src/pages/GamePage.css */
+
+.game-container {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.game-content {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 72px; /* space for tab bar */
+}
+
+/* ── Tab Bar ── */
+.game-tab-bar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 8px 0;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-default);
+  z-index: 100;
+}
+
+.game-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  font-size: 10px;
+  font-family: inherit;
+  transition: color 0.2s;
+}
+
+.game-tab.active {
+  color: var(--accent-primary);
+}
+
+.game-tab svg {
+  width: 22px;
+  height: 22px;
+}
+
+.game-tab-label {
+  font-weight: 500;
+}
+
+/* ── Path Picker ── */
+.game-path-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  padding: 6px 14px 6px 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.game-path-picker:hover {
+  background: var(--bg-surface-hover, #1A1628);
+}
