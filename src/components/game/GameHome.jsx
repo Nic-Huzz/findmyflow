@@ -331,7 +331,7 @@ export default function GameHome({ ambition, userId }) {
           >
             <div className="game-home-detail-inner">
               <div className="game-home-detail-header">
-                <span className="game-home-detail-title" style={{ color: cfg.color }}>
+                <span className="game-home-detail-title" style={{ color: cfg.colorVar }}>
                   {cfg.label}
                 </span>
                 <span className="game-home-detail-overall">{progress}% overall</span>

@@ -95,8 +95,10 @@ function computeGemCoords(move) {
   if (hasScores) {
     y = Math.round(((u + s + sim) / 3) * 20) // 1-5 avg * 20 → 20-100
   } else {
-    // Scatter with mild structure if no score data
-    y = Math.round(10 + Math.random() * 60)
+    // Scatter with mild structure if no score data — deterministic so gems don't jump on re-render
+    const hash = parseInt(move.id.replace(/-/g, '').slice(-8), 16)
+    const pseudoRandom = (hash % 60) / 60  // 0–1 range
+    y = Math.round(10 + pseudoRandom * 60)  // 10–70 range
   }
 
   return { x: Math.round(x), y: Math.max(2, Math.min(98, y)) }

@@ -198,7 +198,7 @@ export default function GameQuests({ ambition }) {
   const expandedLocks   = expandedMilestone ? ambition.getLocksForMilestone(expandedMilestone.id) : []
   const expandedType    = expandedMilestone?.milestone_type
   const expandedCfg     = expandedType ? MILESTONE_CONFIG[expandedType] : null
-  const expandedColor   = expandedCfg?.color || 'var(--text-primary)'
+  const expandedColor   = expandedCfg?.colorVar || 'var(--text-primary)'
   const expandedColorCls = TYPE_TO_COLOR_CLASS[expandedType] || 'pink'
   const expandedEarned  = getGemCount(expandedTasks)
   const expandedMax     = getMaxGems(expandedTasks)
@@ -206,8 +206,6 @@ export default function GameQuests({ ambition }) {
 
   const expandedSetupTasks    = expandedTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
   const expandedLearningTasks = expandedTasks.filter(t => t.trunk_type === 'learning')
-  const expandedInsideLocks   = expandedLocks.filter(l => l.lock_type === 'inside_lock' || !l.lock_type)
-  const expandedOutsideLocks  = expandedLocks.filter(l => l.lock_type === 'outside_lock')
   const allDisplayedLocks     = expandedLocks // show all locks together
 
   return (
@@ -280,7 +278,7 @@ export default function GameQuests({ ambition }) {
                             <div className="game-quests-track-name-group">
                               <TrackIcon
                                 label={task.label}
-                                color={cfg.color}
+                                color={cfg.colorVar}
                                 size={18}
                               />
                               <span className="game-quests-track-name">{task.label}</span>
