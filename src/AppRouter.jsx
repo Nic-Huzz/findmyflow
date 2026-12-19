@@ -779,6 +779,7 @@ function AppRouter() {
             <Route path="/life-paths" element={<AuthGate><LifePathWidgetTest /></AuthGate>} />
             <Route path="/choose-quests" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><ChooseQuestsFlow /></Suspense></AuthGate>} />
             <Route path="/game" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><GamePage /></Suspense></AuthGate>} />
+            <Route path="/game/:tab" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><GamePage /></Suspense></AuthGate>} />
             <Route path="/discovery" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><DiscoveryPage /></Suspense></AuthGate>} />
             <Route path="/direction" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><DirectionPage /></Suspense></AuthGate>} />
             <Route path="/path-definition/:questId" element={<AuthGate><Suspense fallback={<LoadingSpinner />}><PathDefinitionFlow /></Suspense></AuthGate>} />
