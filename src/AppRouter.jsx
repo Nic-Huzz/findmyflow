@@ -493,6 +493,7 @@ function ConditionalBottomToolbar() {
                         location.pathname === '/life-paths' ||
                         location.pathname === '/experience-game' ||
                         location.pathname === '/dome-onboarding' ||
+                        location.pathname.startsWith('/game') ||
                         (location.pathname.startsWith('/create/') &&
                          location.pathname !== '/create/' &&
                          location.pathname !== '/create/experiences' &&

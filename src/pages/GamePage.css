@@ -1,8 +1,8 @@
 /* src/pages/GamePage.css */
 
 .game-container {
-  min-height: 100vh;
-  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
   display: flex;
   flex-direction: column;
   max-width: 480px;
@@ -14,6 +14,9 @@
   flex: 1;
   overflow-y: auto;
   padding-bottom: 72px; /* space for tab bar */
+  /* Needed so .game-quests can fill height for absolute L2 positioning */
+  display: flex;
+  flex-direction: column;
 }
 
 /* ── Tab Bar ── */
@@ -60,6 +63,15 @@
 
 .game-tab-label {
   font-weight: 500;
+}
+
+/* ── Community placeholder ── */
+.game-community-placeholder {
+  padding: 24px 16px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-align: center;
+  margin-top: 32px;
 }
 
 /* ── Path Picker ── */
