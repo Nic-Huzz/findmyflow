@@ -6,7 +6,7 @@ import './GamePage.css'
 
 // Tab components
 import GameHome from '../components/game/GameHome'
-// import GameQuests from '../components/game/GameQuests'
+import GameQuests from '../components/game/GameQuests'
 // import GameMap from '../components/game/GameMap'
 
 export default function GamePage({ initialTab = 'home' }) {
@@ -50,11 +50,7 @@ export default function GamePage({ initialTab = 'home' }) {
             Map tab — Task 6 builds this
           </div>
         )}
-        {activeTab === 'quests' && (
-          <div style={{ padding: '24px 16px', color: 'var(--text-secondary)' }}>
-            Quests tab — Task 5 builds this
-          </div>
-        )}
+        {activeTab === 'quests' && <GameQuests ambition={ambition} />}
         {activeTab === 'community' && (
           <div style={{ padding: '24px 16px', color: 'var(--text-secondary)' }}>
             Community tab — coming soon

@@ -1,0 +1,645 @@
+/* GameQuests.css — Ambition Game Quests tab */
+/* All classes scoped to .game-quests- prefix */
+/* Colors use CSS custom properties from the bioluminescent theme.
+   Pink/magenta/teal are game-specific and defined here as local tokens. */
+
+.game-quests {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ——— Local color tokens ——— */
+.game-quests {
+  --game-pink: #FF3CAC;
+  --game-magenta: #E040FB;
+  --game-teal: #00D4AA;
+  --game-pink-border: rgba(255, 60, 172, 0.15);
+  --game-pink-glow: rgba(255, 60, 172, 0.05);
+  --game-pink-lock-bg: rgba(255, 90, 110, 0.2);
+  --game-magenta-border: rgba(224, 64, 251, 0.15);
+  --game-magenta-glow: rgba(224, 64, 251, 0.05);
+  --game-gold-border: rgba(255, 184, 0, 0.15);
+  --game-gold-glow: rgba(255, 184, 0, 0.05);
+  --game-teal-border: rgba(0, 212, 170, 0.15);
+  --game-teal-glow: rgba(0, 212, 170, 0.05);
+}
+
+/* ===== LEVEL 1 ===== */
+
+.game-quests-level-1 {
+  padding: 24px 16px 32px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+}
+
+.game-quests-level-1.slide-out {
+  transform: translateX(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ——— Section header ——— */
+
+.game-quests-header {
+  margin-bottom: 24px;
+}
+
+.game-quests-header-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.game-quests-path-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 20px;
+  padding: 7px 14px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* ——— Card list ——— */
+
+.game-quests-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ——— Milestone card ——— */
+
+.game-quests-card {
+  background: var(--bg-surface);
+  border-radius: 14px;
+  padding: 18px 18px 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+}
+
+.game-quests-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 14px 14px 0 0;
+  background: var(--border-default);
+}
+
+.game-quests-card:active {
+  transform: scale(0.98);
+  background: var(--bg-surface-hover);
+}
+
+/* Color variants */
+.game-quests-card[data-milestone="be-it"] {
+  border-color: var(--game-pink-border);
+  box-shadow: 0 0 20px var(--game-pink-glow);
+}
+.game-quests-card[data-milestone="be-it"]::before { background: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-card-title { color: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-track-bar-fill { background: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-track-value { color: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-gem-ring { stroke: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-gem-ring-text { fill: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-next-cta { color: var(--game-pink); }
+.game-quests-card[data-milestone="be-it"] .game-quests-lock-badge {
+  background: var(--game-pink-lock-bg);
+  color: var(--color-danger);
+}
+
+.game-quests-card[data-milestone="master-it"] {
+  border-color: var(--game-magenta-border);
+  box-shadow: 0 0 20px var(--game-magenta-glow);
+}
+.game-quests-card[data-milestone="master-it"]::before { background: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-card-title { color: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-track-bar-fill { background: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-track-value { color: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-gem-ring { stroke: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-gem-ring-text { fill: var(--game-magenta); }
+.game-quests-card[data-milestone="master-it"] .game-quests-next-cta { color: var(--game-magenta); }
+
+.game-quests-card[data-milestone="get-paid"] {
+  border-color: var(--game-gold-border);
+  box-shadow: 0 0 20px var(--game-gold-glow);
+}
+.game-quests-card[data-milestone="get-paid"]::before { background: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-card-title { color: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-track-bar-fill { background: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-track-value { color: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-gem-ring { stroke: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-gem-ring-text { fill: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-next-cta { color: var(--accent-gold); }
+.game-quests-card[data-milestone="get-paid"] .game-quests-lock-badge {
+  background: var(--game-pink-lock-bg);
+  color: var(--color-danger);
+}
+
+.game-quests-card[data-milestone="live-there"] {
+  border-color: var(--game-teal-border);
+  box-shadow: 0 0 20px var(--game-teal-glow);
+}
+.game-quests-card[data-milestone="live-there"]::before { background: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-card-title { color: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-track-bar-fill { background: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-track-value { color: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-gem-ring { stroke: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-gem-ring-text { fill: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-next-cta { color: var(--game-teal); }
+.game-quests-card[data-milestone="live-there"] .game-quests-lock-badge {
+  background: var(--game-pink-lock-bg);
+  color: var(--color-danger);
+}
+
+/* ——— Card header area ——— */
+
+.game-quests-card-header-area {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+/* ——— Gem circle (54px) ——— */
+
+.game-quests-gem-circle {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  display: block;
+}
+
+.game-quests-gem-ring-bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.06);
+  stroke-width: 4;
+}
+
+.game-quests-gem-ring {
+  fill: none;
+  stroke-width: 4;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+  transition: stroke-dashoffset 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.game-quests-gem-ring-text {
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-variant-numeric: tabular-nums;
+}
+
+.game-quests-gem-ring-text-sub {
+  font-size: 9px;
+  font-weight: 500;
+  fill: var(--text-muted);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+/* ——— Card header info ——— */
+
+.game-quests-card-header-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.game-quests-card-title {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1.2;
+}
+
+.game-quests-card-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* ——— Badges ——— */
+
+.game-quests-card-badges {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.game-quests-lock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.game-quests-cleared-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 10px;
+  background: rgba(255, 184, 0, 0.15);
+  color: var(--accent-gold);
+}
+
+/* ——— Track list ——— */
+
+.game-quests-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.game-quests-track-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.game-quests-track-top-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-quests-track-name-group {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.game-quests-track-name {
+  font-size: 15px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.game-quests-track-value {
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.game-quests-track-bar {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.game-quests-track-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ——— Next CTA ——— */
+
+.game-quests-next-cta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-default);
+}
+
+.game-quests-next-cta-label {
+  color: var(--text-muted);
+  margin-right: 2px;
+}
+
+/* ===== LEVEL 2 ===== */
+
+.game-quests-level-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0 16px 32px;
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.35s ease;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  pointer-events: none;
+}
+
+.game-quests-level-2.slide-in {
+  transform: translateX(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Spacer at bottom of scroll */
+.game-quests-level-2::after {
+  content: '';
+  display: block;
+  height: 40px;
+}
+
+/* ——— Drill header ——— */
+
+.game-quests-drill-header {
+  position: sticky;
+  top: 0;
+  background: var(--bg-page);
+  padding: 20px 0 16px;
+  z-index: 10;
+}
+
+.game-quests-drill-top-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+/* ——— Back button ——— */
+
+.game-quests-back-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  flex-shrink: 0;
+}
+
+.game-quests-back-btn:hover {
+  background: var(--bg-surface-hover);
+}
+
+.game-quests-back-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: var(--text-secondary);
+}
+
+/* ——— Drill title + gem circle ——— */
+
+.game-quests-drill-title {
+  font-size: 22px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.game-quests-drill-gem-circle {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.game-quests-drill-gem-circle svg {
+  display: block;
+}
+
+.game-quests-drill-gem-ring-bg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.06);
+  stroke-width: 3.5;
+}
+
+.game-quests-drill-gem-ring {
+  fill: none;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+.game-quests-drill-gem-text {
+  font-size: 9px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== SWIM LANE SECTIONS ===== */
+
+.game-quests-swim-section {
+  margin-bottom: 22px;
+}
+
+.game-quests-swim-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  padding-left: 2px;
+}
+
+.game-quests-swim-header svg {
+  width: 14px;
+  height: 14px;
+  fill: var(--text-faint);
+  flex-shrink: 0;
+}
+
+.game-quests-swim-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-faint);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+/* ——— Swim card ——— */
+
+.game-quests-swim-card {
+  background: var(--bg-surface);
+  border-radius: 12px;
+  padding: 14px 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.game-quests-swim-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+}
+
+.game-quests-swim-card.pink::before   { background: var(--game-pink); }
+.game-quests-swim-card.magenta::before { background: var(--game-magenta); }
+.game-quests-swim-card.gold::before   { background: var(--accent-gold); }
+.game-quests-swim-card.teal::before   { background: var(--game-teal); }
+
+/* ——— Checkbox items ——— */
+
+.game-quests-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 0;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.game-quests-check-item + .game-quests-check-item {
+  border-top: 1px solid var(--border-default);
+}
+
+.game-quests-check-box {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--text-faint);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.game-quests-check-box.checked {
+  border-color: var(--accent-gold);
+  background: var(--accent-gold);
+  animation: game-quests-check-pop 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes game-quests-check-pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.game-quests-check-box svg {
+  width: 12px;
+  height: 12px;
+  fill: var(--bg-page, #0A0812);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.game-quests-check-box.checked svg {
+  opacity: 1;
+}
+
+.game-quests-check-text {
+  font-size: 15px;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+}
+
+.game-quests-check-text.done {
+  text-decoration: line-through;
+  color: var(--text-faint);
+}
+
+/* ——— Lock items ——— */
+
+.game-quests-lock-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.game-quests-lock-item + .game-quests-lock-item {
+  border-top: 1px solid var(--border-default);
+}
+
+.game-quests-lock-icon {
+  font-size: 15px;
+  flex-shrink: 0;
+  width: 22px;
+  text-align: center;
+}
+
+.game-quests-lock-belief {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.game-quests-lock-cleared-text {
+  flex: 1;
+  font-size: 14px;
+  color: var(--text-faint);
+}
+
+.game-quests-cleared-mark {
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+/* ——— Book Session button ——— */
+
+.game-quests-book-btn {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.game-quests-book-btn:hover {
+  filter: brightness(1.2);
+}
+
+.game-quests-book-btn.pink    { background: rgba(255, 60, 172, 0.2);  color: var(--game-pink); }
+.game-quests-book-btn.magenta { background: rgba(224, 64, 251, 0.2);  color: var(--game-magenta); }
+.game-quests-book-btn.gold    { background: rgba(255, 184, 0, 0.2);   color: var(--accent-gold); }
+.game-quests-book-btn.teal    { background: rgba(0, 212, 170, 0.2);   color: var(--game-teal); }
+
+/* ——— Placeholder / empty ——— */
+
+.game-quests-placeholder-card {
+  border: 1px dashed var(--text-faint);
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-faint);
+}
+
+.game-quests-empty-state {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-faint);
+  font-size: 14px;
+}

@@ -1,0 +1,482 @@
+// src/components/game/GameQuests.jsx
+// Quests tab for the Ambition Game.
+// L1: 4 milestone cards with gem circle, track list, lock badge, Next CTA.
+// L2: Slide-in drill-down with Tools (checkboxes), Learning (placeholder), Locks (belief + Book Session).
+
+import { useState, useEffect, useRef } from 'react'
+import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
+import TrackIcon from './trackIcons'
+import './GameQuests.css'
+
+// Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
+const TYPE_TO_ATTR = {
+  be_it:      'be-it',
+  master_it:  'master-it',
+  get_paid:   'get-paid',
+  live_there: 'live-there',
+}
+
+// Map milestone_type → swim card color class
+const TYPE_TO_COLOR_CLASS = {
+  be_it:      'pink',
+  master_it:  'magenta',
+  get_paid:   'gold',
+  live_there: 'teal',
+}
+
+// Circumference for gem ring (r=23 in a 54x54 SVG)
+const GEM_RING_CIRCUMFERENCE = 2 * Math.PI * 23 // ≈ 144.51
+
+// Circumference for drill gem ring (r=16 in a 40x40 SVG)
+const DRILL_RING_CIRCUMFERENCE = 2 * Math.PI * 16 // ≈ 100.53
+
+// Compute overall task progress for a milestone (0–100)
+function computeProgress(milestoneId, getTasksForMilestone) {
+  const all = getTasksForMilestone(milestoneId)
+  if (all.length === 0) return 0
+  const done = all.filter(t => {
+    if (t.task_type === 'setup') return !!t.completed_at
+    if (t.task_type === 'tier') return (t.current_tier || 0) > 0
+    return false
+  }).length
+  return Math.round((done / all.length) * 100)
+}
+
+// Compute tier progress percent for a single tier task
+function getTierProgressPct(task) {
+  if (!task || task.task_type !== 'tier') return 0
+  const thresholds = task.tier_thresholds || []
+  if (thresholds.length === 0) return 0
+  return Math.round(((task.current_tier || 0) / thresholds.length) * 100)
+}
+
+// Get the display value for a tier track
+function getTierValueLabel(task) {
+  if (!task) return ''
+  if (task.task_type === 'tier') {
+    const thresholds = task.tier_thresholds || []
+    const tier = task.current_tier || 0
+    const val = thresholds[tier - 1]
+    if (val === undefined && tier === 0) {
+      return `0/${thresholds.length}`
+    }
+    return val !== undefined ? String(val) : `${tier}/${thresholds.length}`
+  }
+  if (task.task_type === 'setup') return task.completed_at ? 'Done' : ''
+  return ''
+}
+
+// Get the total gem count for a milestone from tasks
+function getGemCount(tasks) {
+  return tasks.reduce((sum, t) => {
+    if (t.task_type === 'setup' && t.completed_at) return sum + (t.gem_value || 5)
+    if (t.task_type === 'tier') {
+      const tier = t.current_tier || 0
+      return sum + tier * (t.gem_value || 10)
+    }
+    return sum
+  }, 0)
+}
+
+// Get max gem count for a milestone from tasks
+function getMaxGems(tasks) {
+  return tasks.reduce((sum, t) => {
+    if (t.task_type === 'setup') return sum + (t.gem_value || 5)
+    if (t.task_type === 'tier') {
+      const thresholds = t.tier_thresholds || []
+      return sum + thresholds.length * (t.gem_value || 10)
+    }
+    return sum
+  }, 0)
+}
+
+// Find the first incomplete setup task label for Next CTA
+function getNextSetupLabel(setupTasks) {
+  const next = setupTasks.find(t => !t.completed_at)
+  return next ? next.label : null
+}
+
+// ——— Gem Circle SVG (L1 card, 54x54) ———
+function GemCircle({ earned, total, pct, animated }) {
+  const circumference = GEM_RING_CIRCUMFERENCE
+  const offset = circumference * (1 - (animated ? pct / 100 : 0))
+  return (
+    <svg
+      className="game-quests-gem-circle"
+      width="54"
+      height="54"
+      viewBox="0 0 54 54"
+    >
+      <circle className="game-quests-gem-ring-bg" cx="27" cy="27" r="23" />
+      <circle
+        className="game-quests-gem-ring"
+        cx="27"
+        cy="27"
+        r="23"
+        style={{
+          strokeDasharray: circumference,
+          strokeDashoffset: offset,
+        }}
+      />
+      <text className="game-quests-gem-ring-text" x="27" y="24">{earned}</text>
+      <text className="game-quests-gem-ring-text-sub" x="27" y="35">/{total}</text>
+    </svg>
+  )
+}
+
+// ——— Drill Gem Circle (L2 header, 40x40) ———
+function DrillGemCircle({ earned, pct, color, animated }) {
+  const circumference = DRILL_RING_CIRCUMFERENCE
+  const offset = circumference * (1 - (animated ? pct / 100 : 0))
+  return (
+    <div className="game-quests-drill-gem-circle">
+      <svg width="40" height="40" viewBox="0 0 40 40">
+        <circle className="game-quests-drill-gem-ring-bg" cx="20" cy="20" r="16" />
+        <circle
+          className="game-quests-drill-gem-ring"
+          cx="20"
+          cy="20"
+          r="16"
+          style={{
+            stroke: color,
+            strokeDasharray: circumference,
+            strokeDashoffset: offset,
+          }}
+        />
+        <text
+          className="game-quests-drill-gem-text"
+          x="20"
+          y="20"
+          style={{ fill: color }}
+        >
+          {earned}
+        </text>
+      </svg>
+    </div>
+  )
+}
+
+// ——— Main component ———
+export default function GameQuests({ ambition }) {
+  const [expandedMilestoneId, setExpandedMilestoneId] = useState(null)
+  const [animated, setAnimated] = useState(false)
+  const level2Ref = useRef(null)
+
+  // Animate rings after mount
+  useEffect(() => {
+    const timer = setTimeout(() => setAnimated(true), 100)
+    return () => clearTimeout(timer)
+  }, [])
+
+  // Scroll L2 to top when collapsing
+  function collapse() {
+    if (level2Ref.current) {
+      level2Ref.current.scrollTop = 0
+    }
+    setExpandedMilestoneId(null)
+  }
+
+  if (ambition.loading) {
+    return <div className="game-quests-empty-state">Loading...</div>
+  }
+
+  // Get milestones for the selected quest
+  const milestones = ambition.getActiveMilestones()
+
+  // Only show the 4 primary milestone types
+  const PRIMARY_TYPES = ['be_it', 'master_it', 'get_paid', 'live_there']
+  const cards = PRIMARY_TYPES.map(type => {
+    return milestones.find(m => m.milestone_type === type) || null
+  }).filter(Boolean)
+
+  // Find the expanded milestone record
+  const expandedMilestone = expandedMilestoneId
+    ? milestones.find(m => m.id === expandedMilestoneId)
+    : null
+
+  const expandedTasks   = expandedMilestone ? ambition.getTasksForMilestone(expandedMilestone.id) : []
+  const expandedLocks   = expandedMilestone ? ambition.getLocksForMilestone(expandedMilestone.id) : []
+  const expandedType    = expandedMilestone?.milestone_type
+  const expandedCfg     = expandedType ? MILESTONE_CONFIG[expandedType] : null
+  const expandedColor   = expandedCfg?.color || 'var(--text-primary)'
+  const expandedColorCls = TYPE_TO_COLOR_CLASS[expandedType] || 'pink'
+  const expandedEarned  = getGemCount(expandedTasks)
+  const expandedMax     = getMaxGems(expandedTasks)
+  const expandedPct     = expandedMax > 0 ? Math.round((expandedEarned / expandedMax) * 100) : 0
+
+  const expandedSetupTasks    = expandedTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
+  const expandedLearningTasks = expandedTasks.filter(t => t.trunk_type === 'learning')
+  const expandedInsideLocks   = expandedLocks.filter(l => l.lock_type === 'inside_lock' || !l.lock_type)
+  const expandedOutsideLocks  = expandedLocks.filter(l => l.lock_type === 'outside_lock')
+  const allDisplayedLocks     = expandedLocks // show all locks together
+
+  return (
+    <div className="game-quests">
+
+      {/* ===== LEVEL 1 ===== */}
+      <div className={`game-quests-level-1${expandedMilestoneId ? ' slide-out' : ''}`}>
+
+        <div className="game-quests-header">
+          <div className="game-quests-header-title">Quests</div>
+        </div>
+
+        <div className="game-quests-card-list">
+          {cards.map(milestone => {
+            const type   = milestone.milestone_type
+            const cfg    = MILESTONE_CONFIG[type]
+            if (!cfg) return null
+
+            const attrVal   = TYPE_TO_ATTR[type] || type
+            const allTasks  = ambition.getTasksForMilestone(milestone.id)
+            const coreTasks = allTasks.filter(t => t.trunk_type === 'core' || t.task_type === 'tier')
+            const setupTasks = allTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
+            const locks     = ambition.getLocksForMilestone(milestone.id)
+            const uncleared = locks.filter(l => !l.cleared).length
+            const clearedAll = locks.length > 0 && uncleared === 0
+
+            const earned = getGemCount(allTasks)
+            const maxGems = getMaxGems(allTasks)
+            const pct = maxGems > 0 ? Math.round((earned / maxGems) * 100) : 0
+
+            const nextLabel = getNextSetupLabel(setupTasks)
+
+            return (
+              <div
+                key={milestone.id}
+                className="game-quests-card"
+                data-milestone={attrVal}
+                onClick={() => setExpandedMilestoneId(milestone.id)}
+              >
+                {/* Header area */}
+                <div className="game-quests-card-header-area">
+                  <GemCircle
+                    earned={earned}
+                    total={maxGems}
+                    pct={pct}
+                    animated={animated}
+                  />
+                  <div className="game-quests-card-header-info">
+                    <div className="game-quests-card-title">{cfg.label}</div>
+                    <div className="game-quests-card-subtitle">{cfg.description}</div>
+                  </div>
+                  <div className="game-quests-card-badges">
+                    {clearedAll ? (
+                      <span className="game-quests-cleared-badge">&#10003;</span>
+                    ) : uncleared > 0 ? (
+                      <span className="game-quests-lock-badge">&#x1F512; {uncleared}</span>
+                    ) : null}
+                  </div>
+                </div>
+
+                {/* Track list */}
+                {coreTasks.length > 0 && (
+                  <div className="game-quests-track-list">
+                    {coreTasks.map(task => {
+                      const fillPct = getTierProgressPct(task)
+                      const valueLabel = getTierValueLabel(task)
+                      return (
+                        <div key={task.id} className="game-quests-track-item">
+                          <div className="game-quests-track-top-line">
+                            <div className="game-quests-track-name-group">
+                              <TrackIcon
+                                label={task.label}
+                                color={cfg.color}
+                                size={18}
+                              />
+                              <span className="game-quests-track-name">{task.label}</span>
+                            </div>
+                            <span className="game-quests-track-value">{valueLabel}</span>
+                          </div>
+                          <div className="game-quests-track-bar">
+                            <div
+                              className="game-quests-track-bar-fill"
+                              style={{ width: animated ? `${fillPct}%` : '0%' }}
+                            />
+                          </div>
+                        </div>
+                      )
+                    })}
+                  </div>
+                )}
+
+                {/* Next CTA */}
+                {nextLabel && (
+                  <div className="game-quests-next-cta">
+                    <span className="game-quests-next-cta-label">Next:</span>
+                    {nextLabel}
+                    <span style={{ marginLeft: 2 }}>&#8594;</span>
+                  </div>
+                )}
+              </div>
+            )
+          })}
+
+          {cards.length === 0 && (
+            <div className="game-quests-empty-state">
+              No milestones yet. Complete onboarding to unlock your quests.
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* ===== LEVEL 2 ===== */}
+      <div
+        className={`game-quests-level-2${expandedMilestoneId ? ' slide-in' : ''}`}
+        ref={level2Ref}
+      >
+        {expandedMilestone && expandedCfg && (
+          <>
+            {/* Sticky drill header */}
+            <div className="game-quests-drill-header">
+              <div className="game-quests-drill-top-row">
+                <button
+                  className="game-quests-back-btn"
+                  onClick={e => { e.stopPropagation(); collapse() }}
+                  aria-label="Back"
+                >
+                  <svg viewBox="0 0 24 24">
+                    <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                  </svg>
+                </button>
+                <div
+                  className="game-quests-drill-title"
+                  style={{ color: expandedColor }}
+                >
+                  {expandedCfg.label}
+                </div>
+                <DrillGemCircle
+                  earned={expandedEarned}
+                  pct={expandedPct}
+                  color={expandedColor}
+                  animated={animated}
+                />
+              </div>
+            </div>
+
+            {/* TOOLS section */}
+            <div className="game-quests-swim-section">
+              <div className="game-quests-swim-header">
+                {/* wrench icon */}
+                <svg viewBox="0 0 24 24">
+                  <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
+                </svg>
+                <span className="game-quests-swim-label">Tools</span>
+              </div>
+              {expandedSetupTasks.length > 0 ? (
+                <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                  {expandedSetupTasks.map(task => {
+                    const isChecked = !!task.completed_at
+                    return (
+                      <div
+                        key={task.id}
+                        className="game-quests-check-item"
+                        onClick={e => {
+                          e.stopPropagation()
+                          ambition.toggleTask(task.id)
+                        }}
+                      >
+                        <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
+                          <svg viewBox="0 0 24 24">
+                            <path d="M20 6L9 17l-5-5"/>
+                          </svg>
+                        </div>
+                        <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
+                          {task.label}
+                        </span>
+                      </div>
+                    )
+                  })}
+                </div>
+              ) : (
+                <div className="game-quests-placeholder-card">No tools yet</div>
+              )}
+            </div>
+
+            {/* LEARNING section */}
+            <div className="game-quests-swim-section">
+              <div className="game-quests-swim-header">
+                {/* book icon */}
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
+                </svg>
+                <span className="game-quests-swim-label">Learning</span>
+              </div>
+              {expandedLearningTasks.length > 0 ? (
+                <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                  {expandedLearningTasks.map(task => {
+                    const isChecked = !!task.completed_at
+                    return (
+                      <div
+                        key={task.id}
+                        className="game-quests-check-item"
+                        onClick={e => {
+                          e.stopPropagation()
+                          ambition.toggleTask(task.id)
+                        }}
+                      >
+                        <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
+                          <svg viewBox="0 0 24 24">
+                            <path d="M20 6L9 17l-5-5"/>
+                          </svg>
+                        </div>
+                        <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
+                          {task.label}
+                        </span>
+                      </div>
+                    )
+                  })}
+                </div>
+              ) : (
+                <div className="game-quests-placeholder-card">
+                  Personalised from your session
+                </div>
+              )}
+            </div>
+
+            {/* LOCKS section */}
+            <div className="game-quests-swim-section">
+              <div className="game-quests-swim-header">
+                {/* lock icon */}
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+                </svg>
+                <span className="game-quests-swim-label">Locks</span>
+              </div>
+              {allDisplayedLocks.length > 0 ? (
+                <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                  {allDisplayedLocks.map(lock => (
+                    <div key={lock.id} className="game-quests-lock-item">
+                      {lock.cleared ? (
+                        <>
+                          <span className="game-quests-lock-icon game-quests-cleared-mark">&#10003;</span>
+                          <span className="game-quests-lock-cleared-text game-quests-cleared-mark">
+                            Cleared
+                          </span>
+                        </>
+                      ) : (
+                        <>
+                          <span className="game-quests-lock-icon">&#x1F512;</span>
+                          <span className="game-quests-lock-belief">
+                            {lock.belief_text || '"Limiting belief"'}
+                          </span>
+                          <button className={`game-quests-book-btn ${expandedColorCls}`}>
+                            Book Session
+                          </button>
+                        </>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="game-quests-placeholder-card">
+                  No limiting beliefs identified yet
+                </div>
+              )}
+            </div>
+          </>
+        )}
+      </div>
+
+    </div>
+  )
+}
