@@ -270,7 +270,7 @@ function GemSheet({ gem, onClose }) {
 
   const peopleStr = (gem.people_actual || 0) > 0
     ? (gem.people_actual).toLocaleString()
-    : '—'
+    : '0'
 
   return (
     <>

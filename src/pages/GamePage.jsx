@@ -55,7 +55,7 @@ export default function GamePage({ initialTab = 'home' }) {
         {activeTab === 'quests' && <GameQuests ambition={ambition} />}
         {activeTab === 'community' && (
           <div className="game-community-placeholder">
-            Community — coming soon
+            Community coming soon
           </div>
         )}
       </div>

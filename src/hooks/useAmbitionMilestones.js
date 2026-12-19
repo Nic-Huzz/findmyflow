@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '../lib/supabaseClient'
 import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask } from '../lib/ambitionService'
 import { hapticLight } from '../lib/haptics'
@@ -11,6 +11,8 @@ export default function useAmbitionMilestones(userId) {
   const [selectedQuestId, setSelectedQuestId] = useState(null)
   const [loading, setLoading] = useState(true)
   const [seeded, setSeeded] = useState(false)
+  const hasAutoSelected = useRef(false)
+  const togglingRef = useRef(new Set())
 
   // Fetch all quests for path picker
   const fetchQuests = useCallback(async () => {
@@ -23,11 +25,12 @@ export default function useAmbitionMilestones(userId) {
       .eq('is_current_job', false)
       .order('created_at', { ascending: true })
     setQuests(data || [])
-    // Auto-select first quest if none selected
-    if (!selectedQuestId && data?.length > 0) {
+    // Auto-select first quest on initial load only
+    if (!hasAutoSelected.current && data?.length > 0) {
       setSelectedQuestId(data[0].id)
+      hasAutoSelected.current = true
     }
-  }, [userId, selectedQuestId])
+  }, [userId])
 
   // Fetch milestones, tasks, locks (sequential: milestones first, then tasks/locks using IDs)
   const fetchAll = useCallback(async () => {
@@ -86,11 +89,14 @@ export default function useAmbitionMilestones(userId) {
     }
   }, [userId, quests, milestones, loading, seeded, fetchAll])
 
-  // Toggle a setup task
+  // Toggle a setup task (guarded against rapid double-tap)
   const handleToggleTask = useCallback(async (taskId) => {
+    if (togglingRef.current.has(taskId)) return
+    togglingRef.current.add(taskId)
     hapticLight()
     await toggleSetupTask(taskId)
     await fetchAll()
+    togglingRef.current.delete(taskId)
   }, [fetchAll])
 
   // Helper: get milestones for the selected quest (per-path + global)

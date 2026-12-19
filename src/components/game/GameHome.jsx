@@ -61,7 +61,7 @@ function getTierValueLabel(task) {
     const thresholds = task.tier_thresholds || []
     const tier = task.current_tier || 0
     const val = thresholds[tier - 1]
-    return `Level ${tier}/${thresholds.length}${val !== undefined ? ' — ' + val : ''}`
+    return `Level ${tier}/${thresholds.length}${val !== undefined ? ', ' + val : ''}`
   }
   return ''
 }
