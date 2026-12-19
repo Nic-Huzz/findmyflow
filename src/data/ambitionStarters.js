@@ -123,7 +123,7 @@ export const MILESTONE_CONFIG = {
   master_it: {
     label: 'Master It',
     color: '#E040FB',    // magenta
-    colorVar: 'var(--accent-primary)',
+    colorVar: 'var(--accent-primary-light)',
     description: 'Delivered experiences',
     matrixCode: 'Emotions = Unsafe',
   },

@@ -371,8 +371,16 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   // Build gem list: moves → mapped gems + virtual BHAA gem
   const allGems = moves.map((move) => {
     const coords = computeGemCoords(move)
+    // Derive state from is_ghost + actuals (DB has no state column)
+    let state = 'active'
+    if (move.is_ghost) {
+      state = 'ghost'
+    } else if (move.revenue_actual > 0 || move.people_actual > 0 || move.kpi_actual > 0) {
+      state = 'completed'
+    }
     return {
       ...move,
+      state,
       x: coords.x,
       y: coords.y,
       // Ensure trunk_tags is an array
