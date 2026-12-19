@@ -1,0 +1,535 @@
+/* GameHome.css — Ambition Game Home tab */
+/* All classes scoped to .game-home- prefix */
+
+/* ——— Header ——— */
+.game-home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.game-home-title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--text-primary);
+}
+
+.game-home-path-picker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.2s;
+  position: relative;
+}
+
+.game-home-path-picker:hover {
+  background: var(--bg-surface-hover);
+}
+
+.game-home-path-picker .game-home-chevron {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.game-home-path-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  min-width: 180px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  box-shadow: var(--shadow-card);
+  z-index: 100;
+  overflow: hidden;
+}
+
+.game-home-path-option {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.game-home-path-option:hover {
+  background: var(--bg-surface-hover);
+  color: var(--text-primary);
+}
+
+.game-home-path-option.selected {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+/* ——— Global Health Strip ——— */
+.game-home-health-strip {
+  display: flex;
+  align-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 14px;
+  padding: 12px 16px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.game-home-health-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.game-home-health-section:not(:last-child) {
+  border-right: 1px solid var(--border-default);
+}
+
+.game-home-health-label {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+}
+
+/* Live Well bars */
+.game-home-live-well-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 28px;
+}
+
+.game-home-lw-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.game-home-lw-bar {
+  width: 8px;
+  border-radius: 3px;
+  transition: height 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.game-home-lw-bar.good {
+  background: var(--accent-gold);
+}
+
+.game-home-lw-bar.bad {
+  background: var(--color-danger);
+}
+
+.game-home-lw-bar-label {
+  font-size: 8px;
+  font-weight: 600;
+  color: var(--text-faint);
+  letter-spacing: 0.5px;
+}
+
+/* Regulate */
+.game-home-regulate-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.game-home-pulse-icon {
+  width: 22px;
+  height: 22px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.game-home-pulse-icon .game-home-pulse-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--color-teal, #00D4AA);
+  animation: game-home-pulse-ring 2s ease-out infinite;
+}
+
+.game-home-pulse-icon .game-home-pulse-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: var(--color-teal, #00D4AA);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes game-home-pulse-ring {
+  0% {
+    opacity: 1;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+.game-home-regulate-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-teal, #00D4AA);
+}
+
+/* Streak */
+.game-home-streak-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--accent-gold-bg);
+  border-radius: 8px;
+  padding: 4px 10px;
+}
+
+.game-home-streak-flame {
+  font-size: 16px;
+}
+
+.game-home-streak-val {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-gold);
+}
+
+/* ——— Ambition text ——— */
+.game-home-ambition {
+  text-align: center;
+  margin-bottom: 20px;
+  padding: 0 12px;
+}
+
+.game-home-ambition p {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  display: inline;
+}
+
+.game-home-ambition .game-home-lock-icon {
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-left: 6px;
+  opacity: 0.6;
+}
+
+.game-home-ambition-empty {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--text-faint);
+  display: inline;
+}
+
+/* ——— Equalizer ——— */
+.game-home-equalizer-wrapper {
+  margin-bottom: 8px;
+}
+
+.game-home-equalizer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 12px;
+  height: 220px;
+  padding: 0 8px;
+}
+
+.game-home-eq-column {
+  flex: 1;
+  max-width: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.game-home-eq-bar-container {
+  width: 100%;
+  height: 200px;
+  background: var(--bg-muted);
+  border-radius: 10px 10px 6px 6px;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+
+/* Shimmer animation */
+.game-home-eq-bar-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.03), transparent);
+  animation: game-home-shimmer 3s infinite;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@keyframes game-home-shimmer {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Active column glow per color */
+.game-home-eq-column.active[data-col="be-it"] .game-home-eq-bar-container {
+  box-shadow: 0 0 20px rgba(255, 60, 172, 0.25);
+}
+
+.game-home-eq-column.active[data-col="master-it"] .game-home-eq-bar-container {
+  box-shadow: 0 0 20px rgba(224, 64, 251, 0.25);
+}
+
+.game-home-eq-column.active[data-col="get-paid"] .game-home-eq-bar-container {
+  box-shadow: 0 0 20px rgba(255, 184, 0, 0.25);
+}
+
+.game-home-eq-column.active[data-col="live-there"] .game-home-eq-bar-container {
+  box-shadow: 0 0 20px rgba(0, 212, 170, 0.25);
+}
+
+/* Segments */
+.game-home-eq-segment {
+  width: 100%;
+  position: absolute;
+  left: 0;
+  right: 0;
+  transition: height 1.2s cubic-bezier(0.22, 1, 0.36, 1), bottom 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.game-home-eq-segment::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Percentage overlay */
+.game-home-eq-pct {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 18px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.4s;
+  white-space: nowrap;
+}
+
+.game-home-eq-column:hover .game-home-eq-pct,
+.game-home-eq-column.active .game-home-eq-pct {
+  opacity: 1;
+}
+
+/* Labels under columns */
+.game-home-eq-labels {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 10px 8px 0;
+}
+
+.game-home-eq-label {
+  flex: 1;
+  max-width: 90px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.game-home-eq-label-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+.game-home-eq-label.active .game-home-eq-label-name {
+  color: var(--text-primary);
+}
+
+.game-home-eq-label-lock {
+  font-size: 10px;
+}
+
+/* ——— Detail Panel ——— */
+.game-home-detail-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s;
+  opacity: 0;
+  margin-top: 4px;
+}
+
+.game-home-detail-panel.open {
+  max-height: 600px;
+  opacity: 1;
+}
+
+.game-home-detail-inner {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.game-home-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.game-home-detail-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.game-home-detail-overall {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.game-home-detail-locks {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.game-home-detail-locks.cleared {
+  color: var(--accent-gold);
+}
+
+/* Tier track rows */
+.game-home-tier-track {
+  margin-bottom: 12px;
+}
+
+.game-home-tier-track:last-child {
+  margin-bottom: 0;
+}
+
+.game-home-tier-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.game-home-tier-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.game-home-tier-name .game-home-lock-sm {
+  font-size: 10px;
+  opacity: 0.5;
+}
+
+.game-home-tier-value {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.game-home-tier-bar-bg {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-muted);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.game-home-tier-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Fill colors for tier bars */
+.game-home-fill-pink {
+  background: var(--color-pink, #FF3CAC);
+}
+
+.game-home-fill-pink-dim {
+  background: rgba(255, 60, 172, 0.5);
+}
+
+.game-home-fill-magenta {
+  background: var(--accent-primary-light, #E040FB);
+}
+
+.game-home-fill-magenta-dim {
+  background: rgba(224, 64, 251, 0.5);
+}
+
+.game-home-fill-gold {
+  background: var(--accent-gold);
+}
+
+.game-home-fill-gold-dim {
+  background: rgba(255, 184, 0, 0.5);
+}
+
+.game-home-fill-teal {
+  background: var(--color-teal, #00D4AA);
+}
+
+.game-home-fill-teal-dim {
+  background: rgba(0, 212, 170, 0.5);
+}
+
+/* Loading state */
+.game-home-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: var(--text-muted);
+  font-size: 14px;
+}

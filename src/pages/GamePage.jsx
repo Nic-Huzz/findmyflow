@@ -4,8 +4,8 @@ import { useAuth } from '../auth/AuthProvider'
 import useAmbitionMilestones from '../hooks/useAmbitionMilestones'
 import './GamePage.css'
 
-// Tab components — imported inline for now, will be separate files
-// import GameHome from '../components/game/GameHome'
+// Tab components
+import GameHome from '../components/game/GameHome'
 // import GameQuests from '../components/game/GameQuests'
 // import GameMap from '../components/game/GameMap'
 
@@ -44,11 +44,7 @@ export default function GamePage({ initialTab = 'home' }) {
   return (
     <div className="game-container theme-bioluminescent">
       <div className="game-content">
-        {activeTab === 'home' && (
-          <div style={{ padding: '24px 16px', color: 'var(--text-secondary)' }}>
-            Home tab — Task 4 builds this
-          </div>
-        )}
+        {activeTab === 'home' && <GameHome ambition={ambition} userId={user.id} />}
         {activeTab === 'map' && (
           <div style={{ padding: '24px 16px', color: 'var(--text-secondary)' }}>
             Map tab — Task 6 builds this
