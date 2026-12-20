@@ -22,6 +22,13 @@ const FAREWELL_7D = {
   tag: 'inactivity-7d',
 }
 
+const CHECKIN_REMINDER = {
+  title: 'How was today?',
+  body: 'Quick check-in on your branches',
+  url: '/game/quests?open=live_well',
+  tag: 'checkin-reminder',
+}
+
 serve(async (req) => {
   if (req.method === 'OPTIONS') {
     return new Response('ok', { headers: corsHeaders })
@@ -76,7 +83,40 @@ serve(async (req) => {
       }
     }
 
-    const allTargetUserIds = [...nudge24hUserIds, ...farewell7dUserIds]
+    // Check-in reminders: only in the evening (20:00-22:00 UTC+8 = 12:00-14:00 UTC)
+    const checkinReminderUserIds: string[] = []
+    const utcHour = new Date().getUTCHours()
+    if (utcHour >= 12 && utcHour <= 14) {
+      // Find all users with push subscriptions
+      const { data: allSubs } = await supabaseClient
+        .from('push_subscriptions')
+        .select('user_id')
+      const allSubUserIds = [...new Set((allSubs || []).map(s => s.user_id))]
+
+      if (allSubUserIds.length > 0) {
+        // Count today's check-ins per user
+        const today = new Date().toISOString().split('T')[0]
+        const { data: checkins } = await supabaseClient
+          .from('branch_checkins')
+          .select('user_id, branch')
+          .eq('checkin_date', today)
+          .in('user_id', allSubUserIds)
+
+        const checkinCounts = new Map<string, number>()
+        for (const c of (checkins || [])) {
+          checkinCounts.set(c.user_id, (checkinCounts.get(c.user_id) || 0) + 1)
+        }
+
+        // Users with < 4 branches checked in today
+        for (const uid of allSubUserIds) {
+          if ((checkinCounts.get(uid) || 0) < 4) {
+            checkinReminderUserIds.push(uid)
+          }
+        }
+      }
+    }
+
+    const allTargetUserIds = [...new Set([...nudge24hUserIds, ...farewell7dUserIds, ...checkinReminderUserIds])]
 
     if (allTargetUserIds.length === 0) {
       return new Response(
@@ -109,6 +149,7 @@ serve(async (req) => {
     // Build notifications list
     const nudge24hSet = new Set(nudge24hUserIds)
     const farewell7dSet = new Set(farewell7dUserIds)
+    const checkinReminderSet = new Set(checkinReminderUserIds)
 
     const notificationsToSend: Array<{ subscription: any; notification: typeof NUDGE_24H }> = []
 
@@ -118,9 +159,13 @@ serve(async (req) => {
       } else if (nudge24hSet.has(sub.user_id)) {
         notificationsToSend.push({ subscription: sub, notification: NUDGE_24H })
       }
+      // Check-in reminder (lowest priority, don't send if already getting nudge/farewell)
+      if (checkinReminderSet.has(sub.user_id) && !farewell7dSet.has(sub.user_id) && !nudge24hSet.has(sub.user_id)) {
+        notificationsToSend.push({ subscription: sub, notification: CHECKIN_REMINDER })
+      }
     }
 
-    console.log(`Sending ${notificationsToSend.length} notifications (24h: ${nudge24hUserIds.length} users, 7d: ${farewell7dUserIds.length} users)`)
+    console.log(`Sending ${notificationsToSend.length} notifications (24h: ${nudge24hUserIds.length}, 7d: ${farewell7dUserIds.length}, checkin: ${checkinReminderUserIds.length})`)
 
     // --- APNs JWT helper ---
     let cachedApnsToken: { token: string; expires: number } | null = null

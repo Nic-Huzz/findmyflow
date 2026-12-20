@@ -4,6 +4,7 @@
 // L2: Slide-in drill-down with Tools (checkboxes), Learning (placeholder), Locks (belief + Book Session).
 
 import { useState, useEffect, useRef } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
 import TrackIcon from './trackIcons'
 import LiveWellCheckin from './LiveWellCheckin'
@@ -166,12 +167,29 @@ export default function GameQuests({ ambition }) {
   const [expandedMilestoneId, setExpandedMilestoneId] = useState(null)
   const [animated, setAnimated] = useState(false)
   const level2Ref = useRef(null)
+  const [searchParams, setSearchParams] = useSearchParams()
 
   // Animate rings after mount
   useEffect(() => {
     const timer = setTimeout(() => setAnimated(true), 100)
     return () => clearTimeout(timer)
   }, [])
+
+  // Auto-expand from ?open= deep link (runs after loading completes)
+  useEffect(() => {
+    if (ambition.loading) return
+    const openParam = searchParams.get('open')
+    if (openParam === 'live_well' && !expandedMilestoneId) {
+      // Find the Live Well global milestone
+      const ms = ambition.getActiveMilestones()
+      const liveWellMs = ms.find(m => m.milestone_type === 'live_well' && !m.quest_id)
+      if (liveWellMs) {
+        setExpandedMilestoneId(liveWellMs.id)
+        searchParams.delete('open')
+        setSearchParams(searchParams, { replace: true })
+      }
+    }
+  }, [searchParams, ambition.loading, expandedMilestoneId, setSearchParams])
 
   // Scroll L2 to top when collapsing
   function collapse() {
