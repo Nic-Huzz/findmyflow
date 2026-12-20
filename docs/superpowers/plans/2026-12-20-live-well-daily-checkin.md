@@ -6,7 +6,7 @@
 
 **Architecture:** New `branch_checkins` table stores one row per branch per day. `LiveWellCheckin` component renders inside GameQuests L2 when the expanded milestone is `live_well` (replacing the standard Tools/Learning/Locks layout). Service layer handles CRUD with debounced auto-save. Home tab bars query today's check-ins instead of using hardcoded placeholders.
 
-**Tech Stack:** React 18, Supabase (PostgreSQL + RLS), CSS custom properties, existing push notification infrastructure (`send-push-notification` edge function + `push_subscriptions` table).
+**Tech Stack:** React 18, Supabase (PostgreSQL + RLS), CSS custom properties, existing push notification infrastructure (`scheduled-notifications` edge function + `push_subscriptions` table).
 
 **Spec:** `docs/superpowers/specs/2026-12-20-live-well-daily-checkin-design.md`
 
@@ -15,11 +15,17 @@
 - **Branch:** `feat/ambition-game`. Never commit to `main`.
 - **Theme:** All game components use `theme-bioluminescent` class (inherited from GamePage wrapper).
 - **CSS scoping:** All new classes prefixed `.game-checkin-`. Never use unprefixed generic classes.
-- **Colors:** Use CSS custom properties only. Never hardcode hex in CSS rules. Live Well accent: `var(--game-cyan)` (defined on `.game-quests` as `#00BCD4`).
+- **Colors:** Use CSS custom properties only. Never hardcode hex in CSS rules. Define component-level tokens on `.game-checkin` for any colors not in theme-tokens (e.g., `--checkin-play-bg: rgba(0, 188, 212, 0.15)`). Live Well accent: `var(--game-cyan)` (defined on `.game-quests` as `#00BCD4`).
 - **Copy:** No em dashes. Write so a 12-year-old would understand.
 - **Haptics:** `import { hapticLight } from '../../lib/haptics'`
 - **Supabase project ID:** `qlwfcfypnoptsocdpxuv`
 - **No test framework** in this project. Verify via build + visual inspection.
+
+## NOT in scope
+
+- Nourishment input (Receipt Score, separate spec)
+- Regulate check-in (separate build)
+- Wearable integrations for Movement/Sleep
 
 ---
 
@@ -38,7 +44,7 @@ Create `supabase/migrations/20261220000003_branch_checkins.sql`:
 
 ```sql
 -- =============================================================================
--- Branch Check-ins — daily readings for the 5 Live Well branches
+-- Branch Check-ins: daily readings for the 5 Live Well branches
 -- One row per user per branch per day. Value range depends on branch.
 -- =============================================================================
 
@@ -96,7 +102,7 @@ git commit -m "feat: add branch_checkins table for Live Well daily check-in"
 
 **Interfaces:**
 - Consumes: `supabase` client from `'./supabaseClient'`, `branch_checkins` table from Task 1
-- Produces: `saveBranchCheckin(userId, branch, value, rawData)`, `fetchTodayCheckins(userId)`, `fetchWeekCheckins(userId)`, `fetchYesterdayCheckins(userId)`
+- Produces: `saveBranchCheckin(userId, branch, value, rawData)` returns `{ data, error }`, `batchSaveBranchCheckins(userId, entries)` returns `{ saved, errors }`, `fetchTodayCheckins(userId)` returns `CheckinRow[]`, `fetchYesterdayCheckins(userId)` returns `CheckinRow[]`, `fetchWeekCheckins(userId)` returns `CheckinRow[]`, `fetchMonthCheckins(userId)` returns `CheckinRow[]`
 
 - [ ] **Step 1: Create the service file**
 
@@ -106,21 +112,13 @@ Create `src/lib/branchCheckinService.js`:
 // src/lib/branchCheckinService.js
 import { supabase } from './supabaseClient'
 
-function todayStr() {
-  return new Date().toISOString().split('T')[0]
-}
-
-function yesterdayStr() {
+function daysAgoStr(n) {
   const d = new Date()
-  d.setDate(d.getDate() - 1)
+  d.setDate(d.getDate() - n)
   return d.toISOString().split('T')[0]
 }
 
-function weekAgoStr() {
-  const d = new Date()
-  d.setDate(d.getDate() - 6)
-  return d.toISOString().split('T')[0]
-}
+function todayStr() { return daysAgoStr(0) }
 
 /**
  * Upsert a single branch check-in for today.
@@ -139,6 +137,19 @@ export async function saveBranchCheckin(userId, branch, value, rawData = null) {
     .select()
     .single()
   return { data, error }
+}
+
+/**
+ * Batch-save multiple branch check-ins at once (for "Same as yesterday").
+ * Saves sequentially to avoid race conditions, fires one round-trip per branch.
+ */
+export async function batchSaveBranchCheckins(userId, entries) {
+  const results = []
+  for (const { branch, value, rawData } of entries) {
+    const result = await saveBranchCheckin(userId, branch, value, rawData)
+    results.push(result)
+  }
+  return { saved: results.filter(r => !r.error).length, errors: results.filter(r => r.error) }
 }
 
 /**
@@ -161,7 +172,7 @@ export async function fetchYesterdayCheckins(userId) {
     .from('branch_checkins')
     .select('*')
     .eq('user_id', userId)
-    .eq('checkin_date', yesterdayStr())
+    .eq('checkin_date', daysAgoStr(1))
   return data || []
 }
 
@@ -173,7 +184,21 @@ export async function fetchWeekCheckins(userId) {
     .from('branch_checkins')
     .select('*')
     .eq('user_id', userId)
-    .gte('checkin_date', weekAgoStr())
+    .gte('checkin_date', daysAgoStr(6))
+    .lte('checkin_date', todayStr())
+    .order('checkin_date', { ascending: true })
+  return data || []
+}
+
+/**
+ * Fetch last 30 days of check-ins for correlation analysis.
+ */
+export async function fetchMonthCheckins(userId) {
+  const { data } = await supabase
+    .from('branch_checkins')
+    .select('*')
+    .eq('user_id', userId)
+    .gte('checkin_date', daysAgoStr(29))
     .lte('checkin_date', todayStr())
     .order('checkin_date', { ascending: true })
   return data || []
@@ -182,41 +207,47 @@ export async function fetchWeekCheckins(userId) {
 
 - [ ] **Step 2: Verify import resolves**
 
-Run `npm run build` — should pass with no errors about the new file.
+Run `npm run build`.
 
 - [ ] **Step 3: Commit**
 
 ```bash
 git add src/lib/branchCheckinService.js
-git commit -m "feat: add branchCheckinService — CRUD for daily check-ins"
+git commit -m "feat: add branchCheckinService with single + batch save, day/week/month fetch"
 ```
 
 ---
 
-### Task 3: LiveWellCheckin Component
+### Task 3a: LiveWellCheckin CSS + Slider Sections (Movement, Sleep, Bonds)
 
 **Files:**
-- Create: `src/components/game/LiveWellCheckin.jsx`
 - Create: `src/components/game/LiveWellCheckin.css`
+- Create: `src/components/game/LiveWellCheckin.jsx` (partial: sliders only, no Leisure or history yet)
 
 **Interfaces:**
-- Consumes: `saveBranchCheckin`, `fetchTodayCheckins`, `fetchYesterdayCheckins`, `fetchWeekCheckins` from Task 2. `hapticLight` from `'../../lib/haptics'`.
-- Produces: `<LiveWellCheckin userId={string} />` component
-
-This is the largest task. The component renders 4 input sections + nourishment placeholder + 7-day history strip. Each input auto-saves with 500ms debounce.
+- Consumes: `saveBranchCheckin`, `fetchTodayCheckins`, `fetchYesterdayCheckins` from Task 2. `hapticLight` from `'../../lib/haptics'`.
+- Produces: `<LiveWellCheckin userId={string} />` component (renders Movement, Sleep, Bonds sliders + Nourishment placeholder)
 
 - [ ] **Step 1: Create LiveWellCheckin.css**
 
-All classes prefixed `.game-checkin-`. Key sections:
+All classes prefixed `.game-checkin-`. Define component-level color tokens on `.game-checkin` for any rgba values:
 
 ```css
 /* LiveWellCheckin.css */
 
+/* Component-level color tokens */
 .game-checkin {
+  --checkin-cyan: var(--game-cyan, #00BCD4);
+  --checkin-cyan-bg: rgba(0, 188, 212, 0.12);
+  --checkin-cyan-glow: rgba(0, 188, 212, 0.8);
+  --checkin-cyan-glow-soft: rgba(0, 188, 212, 0.6);
+  --checkin-cyan-band: rgba(0, 188, 212, 0.3);
+  --checkin-play-bg: rgba(0, 188, 212, 0.15);
+  --checkin-consumption-bg: rgba(255, 184, 0, 0.15);
   padding: 0 0 32px;
 }
 
-/* ── Section cards ── */
+/* Section cards */
 .game-checkin-section {
   background: var(--bg-surface);
   border: 1px solid var(--border-default);
@@ -231,15 +262,10 @@ All classes prefixed `.game-checkin-`. Key sections:
   font-weight: 600;
   color: var(--text-primary);
   margin-bottom: 2px;
-  transition: text-shadow 0.6s ease;
-}
-
-.game-checkin-section-header.saved {
-  text-shadow: 0 0 8px rgba(0, 188, 212, 0.6);
 }
 
 @keyframes game-checkin-save-glow {
-  0% { text-shadow: 0 0 12px rgba(0, 188, 212, 0.8); }
+  0% { text-shadow: 0 0 12px var(--checkin-cyan-glow); }
   100% { text-shadow: none; }
 }
 
@@ -253,10 +279,10 @@ All classes prefixed `.game-checkin-`. Key sections:
   margin-bottom: 12px;
 }
 
-/* ── Sliders ── */
+/* Sliders */
 .game-checkin-slider {
   width: 100%;
-  accent-color: var(--game-cyan, #00BCD4);
+  accent-color: var(--checkin-cyan);
   margin: 4px 0;
 }
 
@@ -274,7 +300,7 @@ All classes prefixed `.game-checkin-`. Key sections:
   margin-top: 6px;
 }
 
-/* ── Sleep toggle buttons ── */
+/* Sleep toggle buttons */
 .game-checkin-toggle-row {
   display: flex;
   gap: 8px;
@@ -296,14 +322,21 @@ All classes prefixed `.game-checkin-`. Key sections:
 }
 
 .game-checkin-toggle-btn.active {
-  border-color: var(--game-cyan, #00BCD4);
-  background: rgba(0, 188, 212, 0.12);
-  color: var(--game-cyan, #00BCD4);
+  border-color: var(--checkin-cyan);
+  background: var(--checkin-cyan-bg);
+  color: var(--checkin-cyan);
 }
 
-/* Sleep hours green band — rendered via linear-gradient on the slider track */
-.game-checkin-sleep-slider {
-  accent-color: var(--game-cyan, #00BCD4);
+/* Sleep green band overlay */
+.game-checkin-sleep-green {
+  position: absolute;
+  left: 54.5%;
+  width: 18.2%;
+  height: 4px;
+  background: var(--checkin-cyan-band);
+  border-radius: 2px;
+  top: -20px;
+  pointer-events: none;
 }
 
 .game-checkin-sleep-band {
@@ -315,18 +348,39 @@ All classes prefixed `.game-checkin-`. Key sections:
   position: relative;
 }
 
-.game-checkin-sleep-green {
-  position: absolute;
-  left: 54.5%;  /* 6/11 */
-  width: 18.2%; /* 2/11 */
-  height: 4px;
-  background: rgba(0, 188, 212, 0.3);
-  border-radius: 2px;
-  top: -20px;
-  pointer-events: none;
+/* Nourishment placeholder */
+.game-checkin-placeholder {
+  border: 1px dashed var(--text-faint);
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-faint);
+  margin-bottom: 12px;
 }
 
-/* ── Leisure chips ── */
+/* "Same as yesterday" button */
+.game-checkin-same-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: all 0.2s;
+}
+
+.game-checkin-same-btn:active {
+  background: var(--bg-surface-hover);
+  border-color: var(--checkin-cyan);
+}
+
+/* Leisure chips */
 .game-checkin-chip-label {
   font-size: 12px;
   color: var(--text-faint);
@@ -358,50 +412,18 @@ All classes prefixed `.game-checkin-`. Key sections:
 }
 
 .game-checkin-chip.play-active {
-  border-color: var(--game-cyan, #00BCD4);
-  background: rgba(0, 188, 212, 0.15);
-  color: var(--game-cyan, #00BCD4);
+  border-color: var(--checkin-cyan);
+  background: var(--checkin-play-bg);
+  color: var(--checkin-cyan);
 }
 
 .game-checkin-chip.consumption-active {
   border-color: var(--accent-gold);
-  background: rgba(255, 184, 0, 0.15);
+  background: var(--checkin-consumption-bg);
   color: var(--accent-gold);
 }
 
-/* ── Nourishment placeholder ── */
-.game-checkin-placeholder {
-  border: 1px dashed var(--text-faint);
-  border-radius: 12px;
-  padding: 20px 16px;
-  text-align: center;
-  font-size: 13px;
-  color: var(--text-faint);
-  margin-bottom: 12px;
-}
-
-/* ── "Same as yesterday" button ── */
-.game-checkin-same-btn {
-  width: 100%;
-  padding: 12px;
-  border-radius: 10px;
-  border: 1.5px solid var(--border-default);
-  background: var(--bg-surface);
-  color: var(--text-secondary);
-  font: inherit;
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  margin-bottom: 16px;
-  transition: all 0.2s;
-}
-
-.game-checkin-same-btn:active {
-  background: var(--bg-surface-hover);
-  border-color: var(--game-cyan, #00BCD4);
-}
-
-/* ── History strip ── */
+/* History strip */
 .game-checkin-history {
   background: var(--bg-surface);
   border: 1px solid var(--border-default);
@@ -446,7 +468,7 @@ All classes prefixed `.game-checkin-`. Key sections:
 }
 
 .game-checkin-dot.filled-good {
-  background: var(--game-cyan, #00BCD4);
+  background: var(--checkin-cyan);
 }
 
 .game-checkin-dot.filled-bad {
@@ -459,396 +481,90 @@ All classes prefixed `.game-checkin-`. Key sections:
 }
 ```
 
-- [ ] **Step 2: Create LiveWellCheckin.jsx**
+- [ ] **Step 2: Create LiveWellCheckin.jsx (Movement, Sleep, Bonds only)**
 
-The component structure:
+Create the component with the 3 slider sections + nourishment placeholder. No Leisure or history yet (Task 3b adds those).
 
-```jsx
-// src/components/game/LiveWellCheckin.jsx
-import { useState, useEffect, useRef, useCallback } from 'react'
-import { saveBranchCheckin, fetchTodayCheckins, fetchYesterdayCheckins, fetchWeekCheckins } from '../../lib/branchCheckinService'
-import { hapticLight } from '../../lib/haptics'
-import './LiveWellCheckin.css'
+Key implementation details:
 
-// Leisure activity definitions
-const PLAY_ACTIVITIES = ['Sport or dance', 'Games with people', 'Made something', 'Long conversation', 'Nap']
-const CONSUMPTION_ACTIVITIES = ['Streaming', 'Scrolling', 'Gaming alone', 'Drinking']
+1. **State:** `movement` (number 0-100), `sleepRested` (null | boolean), `sleepHours` (number 0-11), `bonds` (number 0-8), `hasCheckedInToday` (boolean), `yesterdayData` (array), `loading` (boolean), `glowBranch` (string | null)
+2. **Debounce refs:** `saveTimers = useRef({})` for per-branch debounce
+3. **Cleanup effect:** Return `() => Object.values(saveTimers.current).forEach(clearTimeout)` from a useEffect to cancel pending saves on unmount
+4. **debouncedSave callback:** `clearTimeout(saveTimers.current[branch])` then `setTimeout(async () => { await saveBranchCheckin(...); hapticLight(); setGlowBranch(branch); setTimeout(() => setGlowBranch(null), 600); setHasCheckedInToday(true) }, 500)`
+5. **Mount effect:** Fetch today + yesterday via `Promise.all([fetchTodayCheckins, fetchYesterdayCheckins])`. Restore today's values into state. Set `hasCheckedInToday` based on today.length.
+6. **"Same as yesterday" button:** Only show when `!hasCheckedInToday && yesterdayData?.length > 0`. On click, build an entries array from yesterdayData and call `batchSaveBranchCheckins(userId, entries)` (one batch call, one `hapticLight()` after it resolves, no per-branch glow animation). Set all state values from yesterday's data. Set `hasCheckedInToday = true`.
+7. **Time-of-day ordering:** `new Date().getHours() < 12` = Sleep first, then Movement, Bonds. Otherwise Movement, Bonds, Sleep.
+8. **Sleep bar height for Home tab:** Sleep value includes hours info. Save `value` as: `sleepRested ? Math.round((sleepHours / 11) * 100) : 0`. This makes it proportional like the other bars, not binary. `raw_data` still stores `{ rested, hours }` for the full picture.
 
-// Branch display config
-const BRANCHES = [
-  { key: 'movement', label: 'M', name: 'Movement' },
-  { key: 'sleep', label: 'S', name: 'Sleep' },
-  { key: 'bonds', label: 'B', name: 'Bonds' },
-  { key: 'leisure', label: 'L', name: 'Leisure' },
-]
+Render: Movement slider, Sleep (yes/no + hours slider with green band), Bonds slider, Nourishment placeholder.
 
-// Determine if a check-in value is "in range" for history dots
-function isInRange(branch, value, rawData) {
-  if (value === null || value === undefined) return null
-  if (branch === 'sleep') return value > 0 // rested = yes
-  if (branch === 'leisure') return value > 50 // play > consumption
-  return null // movement, bonds: no threshold yet, show neutral
-}
+- [ ] **Step 3: Verify**
 
-export default function LiveWellCheckin({ userId }) {
-  // State for each branch's current value
-  const [movement, setMovement] = useState(50)
-  const [sleepRested, setSleepRested] = useState(null) // null = not answered, true/false
-  const [sleepHours, setSleepHours] = useState(7)
-  const [bonds, setBonds] = useState(2)
-  const [leisureActivities, setLeisureActivities] = useState({}) // { activityName: 0|1|2 }
-
-  // State for "same as yesterday" and history
-  const [yesterdayData, setYesterdayData] = useState(null) // null = loading, [] = no data
-  const [hasCheckedInToday, setHasCheckedInToday] = useState(false)
-  const [weekData, setWeekData] = useState([])
-  const [loading, setLoading] = useState(true)
-
-  // Save glow state per branch
-  const [glowBranch, setGlowBranch] = useState(null)
-
-  // Debounce refs
-  const saveTimers = useRef({})
-
-  // ── Load existing data on mount ──
-  useEffect(() => {
-    if (!userId) return
-    async function load() {
-      const [today, yesterday, week] = await Promise.all([
-        fetchTodayCheckins(userId),
-        fetchYesterdayCheckins(userId),
-        fetchWeekCheckins(userId),
-      ])
-      setWeekData(week)
-      setYesterdayData(yesterday)
-      setHasCheckedInToday(today.length > 0)
-
-      // Restore today's values
-      for (const c of today) {
-        if (c.branch === 'movement') setMovement(c.value ?? 50)
-        if (c.branch === 'sleep') {
-          setSleepRested(c.raw_data?.rested ?? null)
-          setSleepHours(c.raw_data?.hours ?? 7)
-        }
-        if (c.branch === 'bonds') setBonds(c.value ?? 2)
-        if (c.branch === 'leisure' && c.raw_data?.activities) {
-          setLeisureActivities(c.raw_data.activities)
-        }
-      }
-      setLoading(false)
-    }
-    load()
-  }, [userId])
-
-  // ── Debounced save ──
-  const debouncedSave = useCallback((branch, value, rawData) => {
-    clearTimeout(saveTimers.current[branch])
-    saveTimers.current[branch] = setTimeout(async () => {
-      await saveBranchCheckin(userId, branch, value, rawData)
-      hapticLight()
-      setGlowBranch(branch)
-      setTimeout(() => setGlowBranch(null), 600)
-      setHasCheckedInToday(true)
-    }, 500)
-  }, [userId])
-
-  // ── "Same as yesterday" ──
-  async function copyYesterday() {
-    if (!yesterdayData?.length) return
-    for (const c of yesterdayData) {
-      if (c.branch === 'movement') { setMovement(c.value); debouncedSave('movement', c.value, null) }
-      if (c.branch === 'sleep') {
-        setSleepRested(c.raw_data?.rested ?? null)
-        setSleepHours(c.raw_data?.hours ?? 7)
-        debouncedSave('sleep', c.raw_data?.rested ? 100 : 0, c.raw_data)
-      }
-      if (c.branch === 'bonds') { setBonds(c.value); debouncedSave('bonds', c.value, null) }
-      if (c.branch === 'leisure') {
-        if (c.raw_data?.activities) setLeisureActivities(c.raw_data.activities)
-        debouncedSave('leisure', c.value, c.raw_data)
-      }
-    }
-    hapticLight()
-  }
-
-  // ── Leisure helpers ──
-  function toggleActivity(name) {
-    setLeisureActivities(prev => {
-      const current = prev[name] || 0
-      const next = (current + 1) % 3
-      const updated = { ...prev, [name]: next }
-
-      // Compute score
-      let play = 0, consumption = 0
-      for (const a of PLAY_ACTIVITIES) play += (updated[a] || 0)
-      for (const a of CONSUMPTION_ACTIVITIES) consumption += (updated[a] || 0)
-      const total = play + consumption
-      const score = total > 0 ? Math.round((play / total) * 100) : null
-
-      debouncedSave('leisure', score, { play, consumption, activities: updated })
-      return updated
-    })
-  }
-
-  function getLeisureScore() {
-    let play = 0, consumption = 0
-    for (const a of PLAY_ACTIVITIES) play += (leisureActivities[a] || 0)
-    for (const a of CONSUMPTION_ACTIVITIES) consumption += (leisureActivities[a] || 0)
-    return { play, consumption, total: play + consumption }
-  }
-
-  // ── Time-of-day ordering (spec 10.2) ──
-  const isMorning = new Date().getHours() < 12
-
-  // Section render functions (defined below, called in time-of-day order)
-  function renderMovement() {
-    return (
-      <div className="game-checkin-section" key="movement">
-        <div className={`game-checkin-section-header${glowBranch === 'movement' ? ' glow' : ''}`}>
-          Movement
-        </div>
-        <div className="game-checkin-question">Was your body moving, or held in one position?</div>
-        <input
-          type="range"
-          className="game-checkin-slider"
-          min="0" max="100" step="1"
-          value={movement}
-          onChange={e => {
-            const v = Number(e.target.value)
-            setMovement(v)
-            debouncedSave('movement', v, null)
-          }}
-        />
-        <div className="game-checkin-slider-ends">
-          <span>Mostly one position</span>
-          <span>Mostly moving</span>
-        </div>
-        <div className="game-checkin-reading">
-          Reading: {Math.round(movement)}
-          {movement < 40 ? ' (mostly held still)' : movement < 70 ? ' (mixed)' : ' (mostly moving)'}
-        </div>
-      </div>
-    )
-  }
-
-  function renderSleep() {
-    return (
-      <div className="game-checkin-section" key="sleep">
-        <div className={`game-checkin-section-header${glowBranch === 'sleep' ? ' glow' : ''}`}>
-          Sleep
-        </div>
-        <div className="game-checkin-question">Did you wake rested, without an alarm?</div>
-        <div className="game-checkin-toggle-row">
-          <button
-            className={`game-checkin-toggle-btn${sleepRested === true ? ' active' : ''}`}
-            onClick={() => {
-              setSleepRested(true)
-              debouncedSave('sleep', 100, { rested: true, hours: sleepHours })
-            }}
-          >Yes</button>
-          <button
-            className={`game-checkin-toggle-btn${sleepRested === false ? ' active' : ''}`}
-            onClick={() => {
-              setSleepRested(false)
-              debouncedSave('sleep', 0, { rested: false, hours: sleepHours })
-            }}
-          >No</button>
-        </div>
-        <div className="game-checkin-question">Hours slept</div>
-        <div style={{ position: 'relative' }}>
-          <input
-            type="range"
-            className="game-checkin-slider game-checkin-sleep-slider"
-            min="0" max="11" step="0.5"
-            value={sleepHours}
-            onChange={e => {
-              const v = Number(e.target.value)
-              setSleepHours(v)
-              if (sleepRested !== null) {
-                debouncedSave('sleep', sleepRested ? 100 : 0, { rested: sleepRested, hours: v })
-              }
-            }}
-          />
-          <div className="game-checkin-sleep-green" />
-        </div>
-        <div className="game-checkin-sleep-band">
-          <span>0</span>
-          <span>6 to 8</span>
-          <span>11</span>
-        </div>
-        <div className="game-checkin-reading">{sleepHours} hours</div>
-      </div>
-    )
-  }
-
-  function renderBonds() {
-    return (
-      <div className="game-checkin-section" key="bonds">
-        <div className={`game-checkin-section-header${glowBranch === 'bonds' ? ' glow' : ''}`}>
-          Bonds
-        </div>
-        <div className="game-checkin-question">Hours of real time, in person, with people you know</div>
-        <input
-          type="range"
-          className="game-checkin-slider"
-          min="0" max="8" step="0.5"
-          value={bonds}
-          onChange={e => {
-            const v = Number(e.target.value)
-            setBonds(v)
-            debouncedSave('bonds', v, null)
-          }}
-        />
-        <div className="game-checkin-slider-ends">
-          <span>0</span>
-          <span>8 or more</span>
-        </div>
-        <div className="game-checkin-reading">
-          {bonds >= 8 ? '8 or more' : String(bonds)} hours today
-        </div>
-      </div>
-    )
-  }
-
-  function renderLeisure() {
-    const { play, consumption, total } = getLeisureScore()
-    const score = total > 0 ? Math.round((play / total) * 100) : null
-
-    return (
-      <div className="game-checkin-section" key="leisure">
-        <div className={`game-checkin-section-header${glowBranch === 'leisure' ? ' glow' : ''}`}>
-          Leisure
-        </div>
-        <div className="game-checkin-question">Tap once for a bit, twice for a lot, third to clear</div>
-
-        <div className="game-checkin-chip-label">Play and rest</div>
-        <div className="game-checkin-chips">
-          {PLAY_ACTIVITIES.map(name => {
-            const count = leisureActivities[name] || 0
-            return (
-              <button
-                key={name}
-                className={`game-checkin-chip${count > 0 ? ' play-active' : ''}`}
-                onClick={() => toggleActivity(name)}
-              >
-                {name}{count === 2 ? ' ×2' : ''}
-              </button>
-            )
-          })}
-        </div>
-
-        <div className="game-checkin-chip-label">Consumption</div>
-        <div className="game-checkin-chips">
-          {CONSUMPTION_ACTIVITIES.map(name => {
-            const count = leisureActivities[name] || 0
-            return (
-              <button
-                key={name}
-                className={`game-checkin-chip${count > 0 ? ' consumption-active' : ''}`}
-                onClick={() => toggleActivity(name)}
-              >
-                {name}{count === 2 ? ' ×2' : ''}
-              </button>
-            )
-          })}
-        </div>
-
-        {total > 0 && (
-          <div className="game-checkin-reading">
-            Play {play}, Consumption {consumption}
-            {score !== null && ` (Score: ${score})`}
-          </div>
-        )}
-      </div>
-    )
-  }
-
-  // ── History strip (spec section 7) ──
-  function renderHistory() {
-    // Build 7-day grid: for each branch, for each of the last 7 days, is there a check-in?
-    const today = new Date()
-    const days = Array.from({ length: 7 }, (_, i) => {
-      const d = new Date(today)
-      d.setDate(d.getDate() - (6 - i))
-      return d.toISOString().split('T')[0]
-    })
-
-    const displayBranches = [
-      { key: 'movement', label: 'M' },
-      { key: 'sleep', label: 'S' },
-      { key: 'bonds', label: 'B' },
-      { key: 'leisure', label: 'L' },
-    ]
-
-    return (
-      <div className="game-checkin-history">
-        <div className="game-checkin-history-title">This week</div>
-        {displayBranches.map(b => (
-          <div key={b.key} className="game-checkin-history-row">
-            <span className="game-checkin-history-label">{b.label}</span>
-            {days.map(day => {
-              const checkin = weekData.find(c => c.branch === b.key && c.checkin_date === day)
-              let dotClass = 'game-checkin-dot empty'
-              if (checkin) {
-                const inRange = isInRange(b.key, checkin.value, checkin.raw_data)
-                if (inRange === null) dotClass = 'game-checkin-dot filled-good' // neutral = cyan
-                else if (inRange) dotClass = 'game-checkin-dot filled-good'
-                else dotClass = 'game-checkin-dot filled-bad'
-              }
-              return <span key={day} className={dotClass} />
-            })}
-          </div>
-        ))}
-      </div>
-    )
-  }
-
-  if (loading) {
-    return (
-      <div className="game-checkin">
-        <div style={{ padding: 24, textAlign: 'center', color: 'var(--text-muted)' }}>Loading...</div>
-      </div>
-    )
-  }
-
-  // Time-of-day section ordering (spec 10.2)
-  const sections = isMorning
-    ? [renderSleep, renderMovement, renderBonds, renderLeisure]
-    : [renderMovement, renderBonds, renderSleep, renderLeisure]
-
-  return (
-    <div className="game-checkin">
-      {/* "Same as yesterday" button (spec 10.1) */}
-      {!hasCheckedInToday && yesterdayData && yesterdayData.length > 0 && (
-        <button className="game-checkin-same-btn" onClick={copyYesterday}>
-          Same as yesterday
-        </button>
-      )}
-
-      {/* Branch inputs in time-of-day order */}
-      {sections.map(fn => fn())}
-
-      {/* Nourishment placeholder */}
-      <div className="game-checkin-placeholder">
-        Scan a receipt to score your food (coming soon)
-      </div>
-
-      {/* 7-day history strip */}
-      {renderHistory()}
-    </div>
-  )
-}
-```
-
-- [ ] **Step 3: Verify component compiles**
-
-Run `npm run build` — no import errors.
+Run `npm run build`.
 
 - [ ] **Step 4: Commit**
 
 ```bash
 git add src/components/game/LiveWellCheckin.jsx src/components/game/LiveWellCheckin.css
-git commit -m "feat: build LiveWellCheckin — 4 branch inputs, auto-save, history strip"
+git commit -m "feat: build LiveWellCheckin — Movement, Sleep, Bonds sliders with auto-save"
+```
+
+---
+
+### Task 3b: Leisure Tap-Toggle + History Strip
+
+**Files:**
+- Modify: `src/components/game/LiveWellCheckin.jsx` (add Leisure section + history strip)
+
+**Interfaces:**
+- Consumes: `fetchWeekCheckins` from Task 2 (add to existing mount fetch)
+- Produces: Leisure tap-toggle chips + 7-day history strip rendered below the sliders
+
+- [ ] **Step 1: Add Leisure state + logic**
+
+Add to component:
+- State: `leisureActivities` (`{}`, maps activity name to 0/1/2 count)
+- Constants (outside component): `PLAY_ACTIVITIES = ['Sport or dance', 'Games with people', 'Made something', 'Long conversation', 'Nap']`, `CONSUMPTION_ACTIVITIES = ['Streaming', 'Scrolling', 'Gaming alone', 'Drinking']`
+- `toggleActivity(name)`: cycles count 0→1→2→0, computes `play/consumption/score`, calls `debouncedSave('leisure', score, { play, consumption, activities })`
+- `getLeisureScore()`: sums play + consumption from state, returns `{ play, consumption, total }`
+- Restore from today's check-in: if `c.branch === 'leisure' && c.raw_data?.activities`, set `leisureActivities`
+
+Render two chip groups:
+- "Play and rest" label + chip buttons (class `play-active` when count > 0)
+- "Consumption" label + chip buttons (class `consumption-active` when count > 0)
+- Show `×2` suffix when count === 2
+- Reading line: `Play {play}, Consumption {consumption} (Score: {score})`
+
+- [ ] **Step 2: Add history strip**
+
+Add `weekData` state. Fetch in mount effect: add `fetchWeekCheckins(userId)` to the `Promise.all`.
+
+Pure function (outside component). Note: takes 3 args because sleep needs `rawData.rested`:
+```javascript
+function isInRange(branch, value, rawData) {
+  if (value === null || value === undefined) return null
+  if (branch === 'sleep') return rawData?.rested === true // rested is the signal, not hours
+  if (branch === 'leisure') return value > 50 // play > consumption
+  return null // movement, bonds: no threshold yet, show neutral
+}
+```
+
+Render after the nourishment placeholder:
+- Card with "This week" title
+- 4 rows (M, S, B, L), each with 7 dots for the last 7 days
+- Each dot: `filled-good` (cyan), `filled-bad` (danger), or `empty` (hollow)
+- Build days array: `Array.from({ length: 7 }, (_, i) => daysAgoStr(6 - i))`
+- Match each dot to `weekData.find(c => c.branch === key && c.checkin_date === day)`
+
+- [ ] **Step 3: Verify**
+
+Run `npm run build`. Component should render all 4 inputs + placeholder + history strip.
+
+- [ ] **Step 4: Commit**
+
+```bash
+git add src/components/game/LiveWellCheckin.jsx
+git commit -m "feat: add Leisure tap-toggle chips + 7-day history strip to LiveWellCheckin"
 ```
 
 ---
@@ -859,7 +575,7 @@ git commit -m "feat: build LiveWellCheckin — 4 branch inputs, auto-save, histo
 - Modify: `src/components/game/GameQuests.jsx`
 
 **Interfaces:**
-- Consumes: `LiveWellCheckin` from Task 3, `expandedType` and `expandedMilestone.user_id` already computed in GameQuests
+- Consumes: `LiveWellCheckin` from Tasks 3a/3b, `expandedType` already computed in GameQuests (line 215: `const expandedType = expandedMilestone?.milestone_type`)
 - Produces: When Live Well is expanded, renders `LiveWellCheckin` instead of Tools/Learning/Locks
 
 - [ ] **Step 1: Add import**
@@ -871,27 +587,25 @@ import LiveWellCheckin from './LiveWellCheckin'
 
 - [ ] **Step 2: Add conditional L2 rendering**
 
-In the L2 section (after the drill header, around line 441), wrap the existing Tools/Learning/Locks sections in a conditional:
+Find the L2 section: search for `{expandedMilestone && expandedCfg && (` in GameQuests.jsx. Inside that block, after the drill header's closing `</div>`, wrap the existing TOOLS/LEARNING/LOCKS swim sections in a conditional:
 
 ```jsx
-{/* After the drill header closing div */}
-
 {expandedType === 'live_well' ? (
   <LiveWellCheckin userId={expandedMilestone.user_id} />
 ) : (
   <>
-    {/* existing TOOLS section */}
-    {/* existing LEARNING section */}
-    {/* existing LOCKS section */}
+    {/* existing TOOLS swim-section */}
+    {/* existing LEARNING swim-section */}
+    {/* existing LOCKS swim-section */}
   </>
 )}
 ```
 
-The drill header (back button + title + gem circle) stays for all milestone types. Only the body changes.
+The drill header (back button + "Live Well" title in cyan + gem circle) stays for all milestone types. Only the body content changes.
 
 - [ ] **Step 3: Verify**
 
-Run `npm run build`. Navigate to `/game/quests`, tap the Live Well card — should see the check-in inputs instead of Tools/Learning/Locks. Other milestone cards should still show the standard layout.
+Run `npm run build`. Navigate to `/game/quests`, tap the Live Well card. Should see the check-in inputs. Tap a per-path card (Be It, etc.) and confirm the standard Tools/Learning/Locks layout still renders.
 
 - [ ] **Step 4: Commit**
 
@@ -909,7 +623,7 @@ git commit -m "feat: wire LiveWellCheckin into GameQuests L2 for live_well miles
 
 **Interfaces:**
 - Consumes: `fetchTodayCheckins` from Task 2
-- Produces: Home tab Live Well bars show today's real check-in data
+- Produces: Home tab Live Well bars show today's real check-in data instead of hardcoded placeholders
 
 - [ ] **Step 1: Add import**
 
@@ -919,7 +633,9 @@ import { fetchTodayCheckins } from '../../lib/branchCheckinService'
 
 - [ ] **Step 2: Replace hardcoded bars with fetched data**
 
-Remove the `LIVE_WELL_BARS` constant. Add state and effect:
+Remove the `LIVE_WELL_BARS` constant (line 28, the array with hardcoded M/E/S/B/L objects).
+
+Add state with the same shape as fallback defaults:
 
 ```javascript
 const [liveWellBars, setLiveWellBars] = useState([
@@ -929,7 +645,11 @@ const [liveWellBars, setLiveWellBars] = useState([
   { label: 'B', height: 4, good: false },
   { label: 'L', height: 4, good: false },
 ])
+```
 
+Add a useEffect that fetches on mount:
+
+```javascript
 useEffect(() => {
   if (!userId) return
   fetchTodayCheckins(userId).then(checkins => {
@@ -946,16 +666,17 @@ useEffect(() => {
       let height, good
       if (b.key === 'movement') {
         height = Math.max(4, Math.round((c.value / 100) * 28))
-        good = false // no threshold
+        good = false // no researched threshold
       } else if (b.key === 'sleep') {
-        height = c.value > 0 ? 26 : 8
-        good = c.value > 0
+        // Sleep value is proportional (hours-based), not binary
+        height = Math.max(4, Math.round((c.value / 100) * 28))
+        good = c.raw_data?.rested === true
       } else if (b.key === 'bonds') {
         height = Math.max(4, Math.round((c.value / 8) * 28))
-        good = false // no threshold
+        good = false // no researched threshold
       } else if (b.key === 'leisure') {
         height = Math.max(4, Math.round((c.value / 100) * 28))
-        good = c.value > 50
+        good = c.value > 50 // play > consumption
       } else {
         height = 4 // nourishment placeholder
         good = false
@@ -967,13 +688,13 @@ useEffect(() => {
 }, [userId])
 ```
 
-- [ ] **Step 3: Update the JSX to use `liveWellBars` state**
+- [ ] **Step 3: Update the JSX**
 
-Replace `LIVE_WELL_BARS.map(` with `liveWellBars.map(` in the render.
+Find `LIVE_WELL_BARS.map(` (line 215) and replace with `liveWellBars.map(`. The `.map()` callback stays the same since the object shape is identical.
 
 - [ ] **Step 4: Verify**
 
-Run `npm run build`. Check Home tab — bars should start at minimum height (no check-in data yet). After entering a check-in in the Live Well drill-down and switching back to Home, bars should update on next mount.
+Run `npm run build`. Home tab bars should render at minimum height with no check-in data. After a check-in, switching back to Home re-mounts the component and fetches fresh data.
 
 - [ ] **Step 5: Commit**
 
@@ -984,113 +705,53 @@ git commit -m "feat: wire Home tab Live Well bars to real check-in data"
 
 ---
 
-### Task 6: Evening Push Notification
+### Task 6: Evening Push Notification + Deep Link
 
 **Files:**
-- Create: `supabase/functions/checkin-reminder/index.ts`
-- Modify: `src/components/game/GameQuests.jsx` — read `open` query param to auto-expand Live Well
+- Modify: `supabase/functions/scheduled-notifications/index.ts` (add check-in reminder block)
+- Modify: `src/components/game/GameQuests.jsx` (read `open` query param to auto-expand)
 
 **Interfaces:**
-- Consumes: `branch_checkins` table, `push_subscriptions` table, existing `send-push-notification` edge function pattern
-- Produces: 9pm daily push notification that deep-links to `/game/quests?open=live_well`
+- Consumes: `branch_checkins` table, `push_subscriptions` table, existing `send-push-notification` function (expects `{ userId, title, body, url, tag }`)
+- Produces: 9pm daily push notification that deep-links to `/game/quests?open=live_well`. GameQuests auto-expands Live Well card from the query param.
 
-- [ ] **Step 1: Create the edge function**
+- [ ] **Step 1: Add check-in reminder to scheduled-notifications**
 
-Create `supabase/functions/checkin-reminder/index.ts`. Follow the pattern from `supabase/functions/send-push-notification/index.ts` for web push + APNs sending.
+Read `supabase/functions/scheduled-notifications/index.ts` to understand its structure. Add a new block (similar to existing notification types) that:
 
-```typescript
-import { serve } from 'https://deno.land/std@0.168.0/http/server.ts'
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.7.1'
-
-const corsHeaders = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
+1. Queries `push_subscriptions` for all user IDs with subscriptions
+2. Queries `branch_checkins` for today's date, filtered to those user IDs
+3. Counts check-ins per user. Users with < 4 branches checked in get a notification
+4. Calls `send-push-notification` for each user with:
+```javascript
+{
+  userId: userId,
+  title: 'How was today?',
+  body: 'Quick check-in on your branches',
+  url: '/game/quests?open=live_well',
+  tag: 'checkin-reminder',
 }
-
-serve(async (req) => {
-  if (req.method === 'OPTIONS') return new Response('ok', { headers: corsHeaders })
-
-  const supabase = createClient(
-    Deno.env.get('SUPABASE_URL')!,
-    Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!
-  )
-
-  const today = new Date().toISOString().split('T')[0]
-
-  // Find users with push subscriptions
-  const { data: subs } = await supabase
-    .from('push_subscriptions')
-    .select('user_id')
-
-  if (!subs?.length) {
-    return new Response(JSON.stringify({ sent: 0 }), { headers: { ...corsHeaders, 'Content-Type': 'application/json' } })
-  }
-
-  // Get today's check-ins for all subscribed users
-  const userIds = [...new Set(subs.map(s => s.user_id))]
-  const { data: checkins } = await supabase
-    .from('branch_checkins')
-    .select('user_id, branch')
-    .eq('checkin_date', today)
-    .in('user_id', userIds)
-
-  // Find users missing check-ins (less than 4 branches)
-  const checkinCounts = new Map()
-  for (const c of (checkins || [])) {
-    checkinCounts.set(c.user_id, (checkinCounts.get(c.user_id) || 0) + 1)
-  }
-
-  const usersToNotify = userIds.filter(uid => (checkinCounts.get(uid) || 0) < 4)
-
-  // Send push to each user via the existing send-push-notification function.
-  // That function expects { userId, title, body, url, tag } and handles
-  // looking up push_subscriptions + sending via web-push and APNs internally.
-  let sent = 0
-  for (const userId of usersToNotify) {
-    try {
-      await supabase.functions.invoke('send-push-notification', {
-        body: {
-          userId,
-          title: 'How was today?',
-          body: 'Quick check-in on your branches',
-          url: '/game/quests?open=live_well',
-          tag: 'checkin-reminder',
-        },
-      })
-      sent++
-    } catch (e) {
-      console.error('Push failed for', userId, e)
-    }
-  }
-
-  return new Response(
-    JSON.stringify({ sent, skipped: userIds.length - usersToNotify.length }),
-    { headers: { ...corsHeaders, 'Content-Type': 'application/json' } }
-  )
-})
 ```
 
-- [ ] **Step 2: Deploy the edge function**
+Gate this block so it only runs in the evening (after 20:00 UTC+8 or the user's timezone if stored).
 
-Use `mcp__supabase__deploy_edge_function` with project_id `qlwfcfypnoptsocdpxuv`, function name `checkin-reminder`.
+- [ ] **Step 2: Add query param handling to GameQuests**
 
-- [ ] **Step 3: Add query param handling to GameQuests**
-
-In `GameQuests.jsx`, read the `open` query param on mount to auto-expand:
+In `GameQuests.jsx`, add `useSearchParams` import from `react-router-dom`. Add a useEffect that reads the `open` param and auto-expands the matching milestone:
 
 ```javascript
 import { useSearchParams } from 'react-router-dom'
 
-// Inside the component:
+// Inside the component, after milestones is computed:
 const [searchParams, setSearchParams] = useSearchParams()
 
 useEffect(() => {
   const openParam = searchParams.get('open')
   if (openParam === 'live_well' && !expandedMilestoneId) {
+    // Find the Live Well global milestone
     const liveWellMs = milestones.find(m => m.milestone_type === 'live_well' && !m.quest_id)
     if (liveWellMs) {
       setExpandedMilestoneId(liveWellMs.id)
-      // Clear the param so it doesn't re-trigger
       searchParams.delete('open')
       setSearchParams(searchParams, { replace: true })
     }
@@ -1098,15 +759,15 @@ useEffect(() => {
 }, [searchParams, milestones, expandedMilestoneId, setSearchParams])
 ```
 
-- [ ] **Step 4: Verify**
+- [ ] **Step 3: Verify**
 
-Run `npm run build`. Test by navigating to `/game/quests?open=live_well` — should auto-expand the Live Well card.
+Run `npm run build`. Navigate to `/game/quests?open=live_well`. The Live Well card should auto-expand to the check-in view.
 
-- [ ] **Step 5: Commit**
+- [ ] **Step 4: Commit**
 
 ```bash
-git add supabase/functions/checkin-reminder/index.ts src/components/game/GameQuests.jsx
-git commit -m "feat: add evening push notification for check-in reminder + auto-expand from deep link"
+git add supabase/functions/scheduled-notifications/index.ts src/components/game/GameQuests.jsx
+git commit -m "feat: add evening check-in reminder to scheduled notifications + deep link auto-expand"
 ```
 
 ---
@@ -1115,45 +776,16 @@ git commit -m "feat: add evening push notification for check-in reminder + auto-
 
 **Files:**
 - Modify: `src/components/game/LiveWellCheckin.jsx`
-- Modify: `src/lib/branchCheckinService.js`
 
 **Interfaces:**
-- Consumes: `fetchMonthCheckins(userId)` (new service function), 30 days of `branch_checkins` data
+- Consumes: `fetchMonthCheckins(userId)` from Task 2 (already created in service layer)
 - Produces: 1-2 insight sentences displayed below the history strip when 14+ days of data exist
 
-- [ ] **Step 1: Add `fetchMonthCheckins` to service**
+- [ ] **Step 1: Add pure functions outside the component**
 
-Add to `src/lib/branchCheckinService.js`:
-
-```javascript
-/**
- * Fetch last 30 days of check-ins for correlation analysis.
- */
-export async function fetchMonthCheckins(userId) {
-  const today = new Date()
-  const monthAgo = new Date(today)
-  monthAgo.setDate(monthAgo.getDate() - 29)
-  const { data } = await supabase
-    .from('branch_checkins')
-    .select('*')
-    .eq('user_id', userId)
-    .gte('checkin_date', monthAgo.toISOString().split('T')[0])
-    .lte('checkin_date', today.toISOString().split('T')[0])
-    .order('checkin_date', { ascending: true })
-  return data || []
-}
-```
-
-- [ ] **Step 2: Add correlation computation to LiveWellCheckin**
-
-Add `computeInsights` and `pearson` as top-level functions OUTSIDE the component (they're pure, no state dependency). Add state and a fetch call inside the existing `load()` function in the mount effect.
+Add these two functions ABOVE the `export default function LiveWellCheckin` line:
 
 ```javascript
-// Add this import at the top of LiveWellCheckin.jsx:
-import { fetchMonthCheckins } from '../../lib/branchCheckinService'
-
-// Add these TWO functions OUTSIDE the component (above the export default):
-
 function pearson(pairs) {
   const n = pairs.length
   let sumX = 0, sumY = 0, sumXY = 0, sumX2 = 0, sumY2 = 0
@@ -1166,21 +798,19 @@ function pearson(pairs) {
 }
 
 function computeInsights(data) {
-  // Need at least 14 unique days
   const days = [...new Set(data.map(d => d.checkin_date))]
   if (days.length < 14) return []
 
   const insights = []
   const branches = ['movement', 'sleep', 'bonds', 'leisure']
 
-  // Build day → branch → value map
   const dayMap = {}
   for (const d of data) {
     if (!dayMap[d.checkin_date]) dayMap[d.checkin_date] = {}
     dayMap[d.checkin_date][d.branch] = d.value
   }
 
-  // Pairwise Pearson correlation
+  // Pairwise correlation
   for (let i = 0; i < branches.length; i++) {
     for (let j = i + 1; j < branches.length; j++) {
       const a = branches[i], b = branches[j]
@@ -1227,23 +857,29 @@ function computeInsights(data) {
     }
   }
 
-  // Return top 2 insights
   return insights.slice(0, 2)
 }
-
-// Inside the component, add state:
-// const [insights, setInsights] = useState([])
-
-// Inside the existing mount useEffect's load() function, add after the
-// fetchWeekCheckins call:
-//   const monthData = await fetchMonthCheckins(userId)
-//   setInsights(computeInsights(monthData))
 ```
 
-- [ ] **Step 3: Render insights below history**
+- [ ] **Step 2: Wire into the component**
 
+Add import at top:
+```javascript
+import { fetchMonthCheckins } from '../../lib/branchCheckinService'
+```
+
+Add state: `const [insights, setInsights] = useState([])`
+
+Inside the existing mount `useEffect`'s `load()` function, add after the week data fetch:
+```javascript
+const monthData = await fetchMonthCheckins(userId)
+setInsights(computeInsights(monthData))
+```
+
+- [ ] **Step 3: Render insights below history strip**
+
+After the history strip `</div>`, add:
 ```jsx
-{/* After the history strip */}
 {insights.length > 0 && (
   <div className="game-checkin-section" style={{ marginTop: 12 }}>
     <div className="game-checkin-section-header">Patterns</div>
@@ -1256,12 +892,12 @@ function computeInsights(data) {
 
 - [ ] **Step 4: Verify**
 
-Run `npm run build`. Insights won't show until a user has 14+ days of data, but the component should render without errors.
+Run `npm run build`. Insights won't render until a user has 14+ days of data, but the component should compile and render without errors with zero data.
 
 - [ ] **Step 5: Commit**
 
 ```bash
-git add src/lib/branchCheckinService.js src/components/game/LiveWellCheckin.jsx
+git add src/components/game/LiveWellCheckin.jsx
 git commit -m "feat: add branch correlation insights after 14+ days of check-in data"
 ```
 
