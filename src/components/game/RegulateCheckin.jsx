@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import { getWeekStartLocal } from '../../lib/dateUtils'
+import RegulateNSOverview from './RegulateNSOverview'
 import './RegulateCheckin.css'
 
 export default function RegulateCheckin({ userId }) {
@@ -32,11 +33,7 @@ export default function RegulateCheckin({ userId }) {
 
   return (
     <div className="game-regulate">
-      {/* Sub-components added in Tasks 3-6 */}
-      <div className="game-regulate-section">
-        <div className="game-regulate-section-header">Regulate</div>
-        <p style={{ color: 'var(--text-muted)', fontSize: 13 }}>Components loading in next tasks...</p>
-      </div>
+      <RegulateNSOverview userId={userId} refreshKey={refreshKey} completions={completions} />
     </div>
   )
 }
