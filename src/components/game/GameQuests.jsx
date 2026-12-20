@@ -5,11 +5,15 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
+import { MILESTONE_CONFIG, MILESTONE_STARTERS } from '../../data/ambitionStarters'
 import TrackIcon from './trackIcons'
 import LiveWellCheckin from './LiveWellCheckin'
 import RegulateCheckin from './RegulateCheckin'
+import MoveCreator from './MoveCreator'
+import { supabase } from '../../lib/supabaseClient'
+import { reinforceFromMove } from '../../lib/ambitionService'
 import './GameQuests.css'
+import './MoveCreator.css'
 
 // Tracks the user picks manually (all others are auto-reinforced from move data)
 const MANUAL_TRACKS = new Set([
@@ -31,6 +35,12 @@ const MANUAL_TIER_LABELS = {
   'Code leverage': ['No product', 'Exists', 'Paying users', 'Growing without you'],
   'Inbound ratio': ['You chase', '50/50', 'Opportunities find you'],
   'Time there': ['Trial week', '3 months', 'Based there'],
+}
+
+// Look up learning item metadata from MILESTONE_STARTERS (not DB)
+function getLearningMeta(milestoneType, taskLabel) {
+  const starters = MILESTONE_STARTERS[milestoneType]?.learning || []
+  return starters.find(s => s.label === taskLabel) || null
 }
 
 // Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
@@ -190,6 +200,16 @@ export default function GameQuests({ ambition }) {
   const [expandedMilestoneId, setExpandedMilestoneId] = useState(null)
   const [expandedTrackId, setExpandedTrackId] = useState(null)
   const [animated, setAnimated] = useState(false)
+
+  // Learning item interaction state
+  const [learningChoice, setLearningChoice] = useState(null)       // { task, meta } when choice modal is open
+  const [learningMoveOpen, setLearningMoveOpen] = useState(null)   // { task, meta } when MoveCreator is open
+  const [quickComplete, setQuickComplete] = useState(null)          // { task, meta } when "I already have this" is open
+  const [quickCompleteText, setQuickCompleteText] = useState('')
+  const [quickCompleteScore, setQuickCompleteScore] = useState(null)
+  const [quickCompleteRevenue, setQuickCompleteRevenue] = useState('')
+  const [quickCompletePeople, setQuickCompletePeople] = useState('')
+  const [quickSaving, setQuickSaving] = useState(false)
   const level2Ref = useRef(null)
   const [searchParams, setSearchParams] = useSearchParams()
 
@@ -213,6 +233,48 @@ export default function GameQuests({ ambition }) {
       }
     }
   }, [openParam, ambition.loading, expandedMilestoneId, setSearchParams])
+
+  async function handleQuickComplete() {
+    if (!quickComplete || quickSaving) return
+    setQuickSaving(true)
+
+    const { task } = quickComplete
+    const questId = expandedMilestone?.quest_id
+
+    // Create a minimal monopoly_move (no groan_challenge — this is a backdated acknowledgment)
+    const revNum = quickCompleteRevenue ? parseInt(quickCompleteRevenue) : null
+    const pplNum = quickCompletePeople ? parseInt(quickCompletePeople) : null
+
+    const { data: move } = await supabase
+      .from('monopoly_moves')
+      .insert({
+        user_id: expandedMilestone?.user_id,
+        quest_id: questId,
+        description: quickCompleteText || task.label,
+        gem_name: task.label,
+        experience_pre_score: quickCompleteScore,
+        revenue_actual: revNum,
+        people_actual: pplNum,
+        source: 'user_created',
+        is_ghost: false,
+        trunk_tags: [],
+      })
+      .select()
+      .single()
+
+    // Fire reinforcement (feeds Get Paid, Master It tracks from revenue/people)
+    if (move) await reinforceFromMove(move, expandedMilestone?.user_id)
+
+    // Mark learning task as completed
+    await ambition.toggleTask(task.id)
+
+    setQuickComplete(null)
+    setQuickCompleteText('')
+    setQuickCompleteScore(null)
+    setQuickCompleteRevenue('')
+    setQuickCompletePeople('')
+    setQuickSaving(false)
+  }
 
   // Scroll L2 to top when collapsing
   function collapse() {
@@ -608,7 +670,6 @@ export default function GameQuests({ ambition }) {
                 {/* LEARNING section */}
                 <div className="game-quests-swim-section">
                   <div className="game-quests-swim-header">
-                    {/* book icon */}
                     <svg viewBox="0 0 24 24">
                       <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
                     </svg>
@@ -618,23 +679,43 @@ export default function GameQuests({ ambition }) {
                     <div className={`game-quests-swim-card ${expandedColorCls}`}>
                       {expandedLearningTasks.map(task => {
                         const isChecked = !!task.completed_at
+                        const meta = getLearningMeta(expandedType, task.label)
+                        const isMove = meta?.creates_move === true
+
                         return (
                           <div
                             key={task.id}
-                            className="game-quests-check-item"
+                            className={`game-quests-learning-item${isChecked ? ' done' : ''}${isMove ? ' move-type' : ''}`}
                             onClick={e => {
                               e.stopPropagation()
-                              ambition.toggleTask(task.id)
+                              if (isChecked) return
+                              if (isMove) {
+                                setLearningChoice({ task, meta })
+                              } else {
+                                ambition.toggleTask(task.id)
+                              }
                             }}
                           >
-                            <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
-                              <svg viewBox="0 0 24 24">
-                                <path d="M20 6L9 17l-5-5"/>
-                              </svg>
+                            <div className="game-quests-learning-icon">
+                              {isChecked ? (
+                                <svg viewBox="0 0 24 24" className="game-quests-learning-check"><path d="M20 6L9 17l-5-5"/></svg>
+                              ) : isMove ? (
+                                <svg viewBox="0 0 24 24" className="game-quests-learning-gem"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                              ) : (
+                                <div className="game-quests-check-box">
+                                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+                                </div>
+                              )}
                             </div>
-                            <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
-                              {task.label}
-                            </span>
+                            <div className="game-quests-learning-text">
+                              <span className="game-quests-learning-label">{task.label}</span>
+                              {meta?.subtitle && (
+                                <span className="game-quests-learning-subtitle">{meta.subtitle}</span>
+                              )}
+                            </div>
+                            {isMove && !isChecked && (
+                              <span className="game-quests-move-arrow">+</span>
+                            )}
                           </div>
                         )
                       })}
@@ -690,6 +771,117 @@ export default function GameQuests({ ambition }) {
                     </div>
                   )}
                 </div>
+
+                {/* Choice modal: Build this now vs I already have this */}
+                {learningChoice && (
+                  <div className="mc-overlay centered" onClick={() => setLearningChoice(null)}>
+                    <div className="game-quests-choice-modal" onClick={e => e.stopPropagation()}>
+                      <div className="game-quests-choice-title">{learningChoice.task.label}</div>
+                      {learningChoice.meta?.subtitle && (
+                        <div className="game-quests-choice-subtitle">{learningChoice.meta.subtitle}</div>
+                      )}
+                      <button
+                        className="game-quests-choice-btn primary"
+                        onClick={() => {
+                          setLearningMoveOpen(learningChoice)
+                          setLearningChoice(null)
+                        }}
+                      >
+                        Build this now
+                      </button>
+                      <button
+                        className="game-quests-choice-btn secondary"
+                        onClick={() => {
+                          setQuickComplete(learningChoice)
+                          setLearningChoice(null)
+                        }}
+                      >
+                        I already have this
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {/* MoveCreator triggered by learning item */}
+                {learningMoveOpen && (
+                  <MoveCreator
+                    userId={expandedMilestone?.user_id}
+                    questId={expandedMilestone?.quest_id}
+                    initialDescription={learningMoveOpen.meta?.prefill?.description || learningMoveOpen.task.label}
+                    prefill={learningMoveOpen.meta?.prefill || null}
+                    onMoveCreated={async () => {
+                      await ambition.toggleTask(learningMoveOpen.task.id)
+                      setLearningMoveOpen(null)
+                    }}
+                    onClose={() => setLearningMoveOpen(null)}
+                  />
+                )}
+
+                {/* Quick complete: "I already have this" */}
+                {quickComplete && (
+                  <div className="mc-overlay" onClick={() => setQuickComplete(null)}>
+                    <div className="mc-modal" onClick={e => e.stopPropagation()}>
+                      <div className="mc-question">Tell me about your {quickComplete.task.label.toLowerCase()}</div>
+                      <textarea
+                        className="mc-textarea"
+                        placeholder="What is it? How's it going?"
+                        value={quickCompleteText}
+                        onChange={e => setQuickCompleteText(e.target.value)}
+                        rows={3}
+                        autoFocus
+                      />
+                      <div className="mc-question" style={{ marginTop: 12 }}>How's it going?</div>
+                      <div className="mc-options">
+                        {[
+                          { score: 1, label: 'Just started. Early days.' },
+                          { score: 2, label: 'Working. Getting some results.' },
+                          { score: 3, label: 'Flying. This one is dialled in.' },
+                        ].map(lvl => (
+                          <button
+                            key={lvl.score}
+                            className={`mc-option${quickCompleteScore === lvl.score ? ' selected' : ''}`}
+                            onClick={() => setQuickCompleteScore(lvl.score)}
+                          >
+                            <span className="mc-option-score">{lvl.score}</span>
+                            <span className="mc-option-label">{lvl.label}</span>
+                          </button>
+                        ))}
+                      </div>
+                      <div className="mc-input-row" style={{ marginTop: 12 }}>
+                        <div className="mc-input-group">
+                          <label className="mc-label">Any revenue?</label>
+                          <input
+                            className="mc-input"
+                            type="number"
+                            placeholder="$0"
+                            value={quickCompleteRevenue}
+                            onChange={e => setQuickCompleteRevenue(e.target.value)}
+                          />
+                        </div>
+                        <div className="mc-input-group">
+                          <label className="mc-label">How many people?</label>
+                          <input
+                            className="mc-input"
+                            type="number"
+                            placeholder="0"
+                            value={quickCompletePeople}
+                            onChange={e => setQuickCompletePeople(e.target.value)}
+                          />
+                        </div>
+                      </div>
+                      <div className="mc-nav" style={{ marginTop: 16 }}>
+                        <button className="mc-btn-back" onClick={() => setQuickComplete(null)}>Cancel</button>
+                        <button
+                          className="mc-btn-submit"
+                          disabled={!quickCompleteScore || quickSaving}
+                          onClick={handleQuickComplete}
+                        >
+                          {quickSaving ? 'Saving...' : 'Mark complete'}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                )}
               </>
             )}
           </>
