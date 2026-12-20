@@ -1,0 +1,246 @@
+/* LiveWellCheckin.css */
+
+/* Component-level color tokens */
+.game-checkin {
+  --checkin-cyan: var(--game-cyan, #00BCD4);
+  --checkin-cyan-bg: rgba(0, 188, 212, 0.12);
+  --checkin-cyan-glow: rgba(0, 188, 212, 0.8);
+  --checkin-cyan-glow-soft: rgba(0, 188, 212, 0.6);
+  --checkin-cyan-band: rgba(0, 188, 212, 0.3);
+  --checkin-play-bg: rgba(0, 188, 212, 0.15);
+  --checkin-consumption-bg: rgba(255, 184, 0, 0.15);
+  padding: 0 0 32px;
+}
+
+/* Section cards */
+.game-checkin-section {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.game-checkin-section-header {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+@keyframes game-checkin-save-glow {
+  0% { text-shadow: 0 0 12px var(--checkin-cyan-glow); }
+  100% { text-shadow: none; }
+}
+
+.game-checkin-section-header.glow {
+  animation: game-checkin-save-glow 0.6s ease-out forwards;
+}
+
+.game-checkin-question {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+/* Sliders */
+.game-checkin-slider {
+  width: 100%;
+  accent-color: var(--checkin-cyan);
+  margin: 4px 0;
+}
+
+.game-checkin-slider-ends {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 2px;
+}
+
+.game-checkin-reading {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 6px;
+}
+
+/* Sleep toggle buttons */
+.game-checkin-toggle-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.game-checkin-toggle-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-default);
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.game-checkin-toggle-btn.active {
+  border-color: var(--checkin-cyan);
+  background: var(--checkin-cyan-bg);
+  color: var(--checkin-cyan);
+}
+
+/* Sleep green band overlay */
+.game-checkin-sleep-green {
+  position: absolute;
+  left: 54.5%;
+  width: 18.2%;
+  height: 4px;
+  background: var(--checkin-cyan-band);
+  border-radius: 2px;
+  top: -20px;
+  pointer-events: none;
+}
+
+.game-checkin-sleep-band {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 2px;
+  position: relative;
+}
+
+/* Nourishment placeholder */
+.game-checkin-placeholder {
+  border: 1px dashed var(--text-faint);
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-faint);
+  margin-bottom: 12px;
+}
+
+/* "Same as yesterday" button */
+.game-checkin-same-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: all 0.2s;
+}
+
+.game-checkin-same-btn:active {
+  background: var(--bg-surface-hover);
+  border-color: var(--checkin-cyan);
+}
+
+/* Leisure chips */
+.game-checkin-chip-label {
+  font-size: 12px;
+  color: var(--text-faint);
+  margin-bottom: 6px;
+  margin-top: 10px;
+}
+
+.game-checkin-chip-label:first-of-type {
+  margin-top: 0;
+}
+
+.game-checkin-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.game-checkin-chip {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-default);
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 38px;
+}
+
+.game-checkin-chip.play-active {
+  border-color: var(--checkin-cyan);
+  background: var(--checkin-play-bg);
+  color: var(--checkin-cyan);
+}
+
+.game-checkin-chip.consumption-active {
+  border-color: var(--accent-gold);
+  background: var(--checkin-consumption-bg);
+  color: var(--accent-gold);
+}
+
+/* History strip */
+.game-checkin-history {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.game-checkin-history-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--text-faint);
+  margin-bottom: 10px;
+}
+
+.game-checkin-history-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.game-checkin-history-row:last-child {
+  margin-bottom: 0;
+}
+
+.game-checkin-history-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-faint);
+  width: 14px;
+  text-align: right;
+  margin-right: 6px;
+}
+
+.game-checkin-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.game-checkin-dot.filled-good {
+  background: var(--checkin-cyan);
+}
+
+.game-checkin-dot.filled-bad {
+  background: var(--color-danger);
+}
+
+.game-checkin-dot.empty {
+  border: 1px solid var(--text-faint);
+  background: transparent;
+}
