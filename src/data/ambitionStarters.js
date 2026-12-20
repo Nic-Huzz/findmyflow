@@ -1,8 +1,8 @@
 /**
  * Default starter tasks seeded per milestone type.
  * Spec: sections 3.1-4.6
- * Each milestone has 'core' (tier tracks) and 'tools' (setup tasks).
- * 'learning' is TBC (personalised from second call) — not seeded here.
+ * Each milestone has 'core' (tier tracks), 'tools' (setup tasks), and 'learning' (setup tasks with subtitle/prefill).
+ * 'subtitle', 'creates_move', and 'prefill' are NOT stored in DB — render-time lookup only.
  */
 export const MILESTONE_STARTERS = {
   get_paid: {
@@ -19,6 +19,50 @@ export const MILESTONE_STARTERS = {
       { label: 'Build landing page', task_type: 'setup', gem_value: 5, sort_order: 1 },
       { label: 'Create first ad', task_type: 'setup', gem_value: 5, sort_order: 2 },
     ],
+    learning: [
+      {
+        label: 'Attraction offer',
+        subtitle: 'Something free or cheap that gets strangers to try you',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 0,
+        prefill: { description: 'Launch my attraction offer', kpiReason: 'To get strangers to try me', kpiLabel: 'Signups' },
+      },
+      {
+        label: 'Core offer with a price on it',
+        subtitle: 'The main thing you sell. Someone paid for it.',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 1,
+        prefill: { description: 'Sell my core offer', kpiReason: 'To prove someone will pay for this', kpiLabel: 'Buyers' },
+      },
+      {
+        label: 'Upsell offer',
+        subtitle: 'The next step for people who loved the first thing',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 2,
+        prefill: { description: 'Offer an upsell to existing buyers', kpiReason: 'People who want more after the core', kpiLabel: 'Upgrade rate' },
+      },
+      {
+        label: 'Downsell offer',
+        subtitle: 'A smaller version for people who aren\'t ready yet',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 3,
+        prefill: { description: 'Offer a smaller option', kpiReason: 'People who said no to the core', kpiLabel: 'Rescue rate' },
+      },
+      {
+        label: 'Continuity offer',
+        subtitle: 'Something people pay for every month',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 4,
+        prefill: { description: 'Launch a recurring offer', kpiReason: 'To earn money every month', kpiLabel: 'Subscribers' },
+      },
+      {
+        label: 'Best customer acquisition channel identified',
+        subtitle: 'You tried multiple channels and found the one that works',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 5,
+        prefill: { description: 'Test a customer acquisition channel', kpiReason: 'To find what works', kpiLabel: 'Cost per customer' },
+      },
+      {
+        label: 'Follow-on sell at an event',
+        subtitle: 'You made an offer at the end of an experience',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 6,
+        prefill: { description: 'Make an offer at my event', kpiReason: 'To turn attendees into buyers', kpiLabel: 'Sales on the night' },
+      },
+    ],
   },
   master_it: {
     core: [
@@ -30,6 +74,21 @@ export const MILESTONE_STARTERS = {
     ],
     tools: [
       { label: 'Equipment', task_type: 'setup', gem_value: 5, sort_order: 0 },
+    ],
+    learning: [
+      {
+        label: 'Get feedback from 3 participants',
+        subtitle: 'Ask people what they actually thought. Not friends. Participants.',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 0,
+        prefill: { description: 'Get honest feedback from 3 people', kpiReason: 'To know what to improve', kpiLabel: 'People who gave feedback', kpiTarget: '3' },
+      },
+      { label: 'Write your method down in one page', subtitle: 'Someone else could read this and understand what you do', task_type: 'setup', gem_value: 5, sort_order: 1 },
+      {
+        label: 'Change one thing based on feedback',
+        subtitle: 'The second version is different because someone told you what to fix',
+        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 2,
+        prefill: { description: 'Improve one thing and test it', kpiReason: 'To prove the change worked', kpiLabel: 'Improvement metric' },
+      },
     ],
   },
   be_it: {
@@ -44,6 +103,12 @@ export const MILESTONE_STARTERS = {
       { label: 'Content strategy', task_type: 'setup', gem_value: 5, sort_order: 1 },
       { label: 'Personal style items', task_type: 'setup', gem_value: 5, sort_order: 2 },
     ],
+    learning: [
+      { label: 'Outfit that makes me feel attractive', subtitle: 'Clothes that make you walk differently', task_type: 'setup', gem_value: 5, sort_order: 0 },
+      { label: 'Professional headshot or brand photo', subtitle: 'A photo that says "this is what I do"', task_type: 'setup', gem_value: 5, sort_order: 1 },
+      { label: 'Bio that makes strangers want to know more', subtitle: 'One line that makes people curious', task_type: 'setup', gem_value: 5, sort_order: 2 },
+      { label: 'First piece of content as this identity', subtitle: 'You said "I am this" publicly', task_type: 'setup', gem_value: 5, sort_order: 3 },
+    ],
   },
   live_there: {
     core: [
@@ -54,6 +119,10 @@ export const MILESTONE_STARTERS = {
     tools: [
       { label: 'Visa', task_type: 'setup', gem_value: 5, sort_order: 0 },
       { label: 'Find house', task_type: 'setup', gem_value: 5, sort_order: 1 },
+    ],
+    learning: [
+      { label: 'Cost of living plan', subtitle: 'You know the number. Rent, food, visa, transport.', task_type: 'setup', gem_value: 5, sort_order: 0 },
+      { label: 'Find somewhere to live', subtitle: 'You have a place. Not a hotel. A home.', task_type: 'setup', gem_value: 5, sort_order: 1 },
     ],
   },
   live_well: {
@@ -68,6 +137,7 @@ export const MILESTONE_STARTERS = {
       { label: 'Receipt Score tool', task_type: 'setup', gem_value: 5, sort_order: 0 },
       { label: 'Wearable connection', task_type: 'setup', gem_value: 5, sort_order: 1 },
     ],
+    learning: [],
   },
   regulate: {
     core: [],
@@ -76,6 +146,7 @@ export const MILESTONE_STARTERS = {
       { label: 'Triple Warmer exercise', task_type: 'setup', gem_value: 5, sort_order: 1 },
       { label: 'Garbage Can exercise', task_type: 'setup', gem_value: 5, sort_order: 2 },
     ],
+    learning: [],
   },
 }
 

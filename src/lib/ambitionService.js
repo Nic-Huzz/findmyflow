@@ -62,7 +62,7 @@ async function seedTasksForMilestone(milestoneId, type) {
   const starters = MILESTONE_STARTERS[type]
   if (!starters) return
 
-  for (const trunk of ['core', 'tools']) {
+  for (const trunk of ['core', 'tools', 'learning']) {
     const items = starters[trunk] || []
     for (const item of items) {
       await supabase.from('milestone_tasks').upsert({
