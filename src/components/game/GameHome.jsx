@@ -80,7 +80,7 @@ export default function GameHome({ ambition, userId }) {
   const [streakDays, setStreakDays] = useState(null)
   const [liveWellBars, setLiveWellBars] = useState([
     { label: 'M', height: 4, good: false },
-    { label: 'E', height: 4, good: false },
+    { label: 'N', height: 4, good: false },
     { label: 'S', height: 4, good: false },
     { label: 'B', height: 4, good: false },
     { label: 'L', height: 4, good: false },
@@ -166,7 +166,7 @@ export default function GameHome({ ambition, userId }) {
     fetchTodayCheckins(userId).then(checkins => {
       const BRANCH_MAP = [
         { key: 'movement', label: 'M' },
-        { key: 'nourishment', label: 'E' },
+        { key: 'nourishment', label: 'N' },
         { key: 'sleep', label: 'S' },
         { key: 'bonds', label: 'B' },
         { key: 'leisure', label: 'L' },

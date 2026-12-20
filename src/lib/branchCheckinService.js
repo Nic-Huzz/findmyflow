@@ -9,13 +9,13 @@ function daysAgoStr(n) {
 
 function todayStr() { return daysAgoStr(0) }
 
-export async function saveBranchCheckin(userId, branch, value, rawData = null) {
+export async function saveBranchCheckin(userId, branch, value, rawData = null, date = null) {
   const { data, error } = await supabase
     .from('branch_checkins')
     .upsert({
       user_id: userId,
       branch,
-      checkin_date: todayStr(),
+      checkin_date: date || todayStr(),
       value,
       raw_data: rawData,
       updated_at: new Date().toISOString(),

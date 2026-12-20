@@ -151,7 +151,7 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
     await saveBranchCheckin(userId, 'nourishment', dayScore, {
       receipt_count: dayReceipts.length,
       total_classified_spend: dayReceipts.reduce((s, r) => s + Number(r.classified_spend || 0), 0),
-    })
+    }, scannedDate)
 
     if (onScoreChange) onScoreChange(dayScore)
     hapticLight()
@@ -335,7 +335,7 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
         await saveBranchCheckin(userId, 'nourishment', dayScore, {
           receipt_count: (allForDay || []).length,
           total_classified_spend: (allForDay || []).reduce((s, r) => s + Number(r.classified_spend || 0), 0),
-        })
+        }, date)
         if (date === todayStr() && onScoreChange) onScoreChange(dayScore)
       }
 
