@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import { getWeekStartLocal } from '../../lib/dateUtils'
 import RegulateNSOverview from './RegulateNSOverview'
+import RegulatePractices from './RegulatePractices'
 import RegulateExercises from './RegulateExercises'
 import './RegulateCheckin.css'
 
@@ -35,6 +36,7 @@ export default function RegulateCheckin({ userId }) {
   return (
     <div className="game-regulate">
       <RegulateNSOverview userId={userId} refreshKey={refreshKey} completions={completions} />
+      <RegulatePractices userId={userId} completions={completions} loading={loading} onComplete={refresh} />
       <RegulateExercises userId={userId} completions={completions} onComplete={refresh} />
     </div>
   )
