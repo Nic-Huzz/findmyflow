@@ -9,6 +9,8 @@
   --rs-foreign-bg: rgba(189, 47, 75, 0.15);
   --rs-unknown: rgba(138, 147, 141, 0.6);
   --rs-unknown-bg: rgba(138, 147, 141, 0.1);
+  --rs-cyan-bg: rgba(0, 188, 212, 0.1);
+  --rs-cyan-bg-active: rgba(0, 188, 212, 0.2);
 }
 
 /* Scan button */
@@ -17,7 +19,7 @@
   padding: 12px;
   border-radius: 10px;
   border: 1.5px solid var(--game-cyan, #00BCD4);
-  background: rgba(0, 188, 212, 0.1);
+  background: var(--rs-cyan-bg);
   color: var(--game-cyan, #00BCD4);
   font: inherit;
   font-size: 14px;
@@ -27,7 +29,7 @@
 }
 
 .receipt-scanner-scan-btn:active {
-  background: rgba(0, 188, 212, 0.2);
+  background: var(--rs-cyan-bg-active);
 }
 
 .receipt-scanner-file-input {
@@ -213,7 +215,7 @@
 
 .receipt-scanner-date-btn.active {
   border-color: var(--game-cyan, #00BCD4);
-  background: rgba(0, 188, 212, 0.1);
+  background: var(--rs-cyan-bg);
   color: var(--game-cyan, #00BCD4);
 }
 

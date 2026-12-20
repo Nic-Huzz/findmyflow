@@ -1,7 +1,7 @@
 // src/components/game/ReceiptScanner.jsx
-import { useState, useEffect, useRef, useCallback } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { supabase } from '../../lib/supabaseClient'
-import { computeScore, prepImages, cleanLine, blobToBase64, formatMoney, TIERS, TESTS } from '../../lib/receiptScoring'
+import { computeScore, prepImages, cleanLine, blobToBase64, formatMoney, TESTS } from '../../lib/receiptScoring'
 import { saveBranchCheckin } from '../../lib/branchCheckinService'
 import { hapticLight } from '../../lib/haptics'
 import { isNativeApp } from '../../lib/platform'
@@ -51,6 +51,9 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
   const abortRef = useRef(null)
   const saveTimer = useRef(null)
   const mountedRef = useRef(true)
+  const currentReceiptRef = useRef(currentReceipt)
+
+  useEffect(() => { currentReceiptRef.current = currentReceipt }, [currentReceipt])
 
   useEffect(() => {
     mountedRef.current = true
@@ -81,7 +84,7 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
       lines: r.line_items || [],
     }))
     setTodayReceipts(receipts)
-    if (receipts.length > 0 && !currentReceipt) {
+    if (receipts.length > 0 && !currentReceiptRef.current) {
       setCurrentReceipt(receipts[0])
       setPhase('result')
     }
@@ -572,7 +575,7 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
               <div
                 key={r.id}
                 className="receipt-scanner-today-item"
-                onClick={() => { setCurrentReceipt(r); setExpandedLine(null); setDateChoice(null) }}
+                onClick={() => { setCurrentReceipt(r); setExpandedLine(null); setDateChoice(r.scanned_date !== r.receipt_date && r.receipt_date ? 'resolved' : null) }}
               >
                 <span>{r.retailer || 'Receipt'}</span>
                 <span className="receipt-scanner-today-item-score">{r.score ?? '\u2013'}</span>
