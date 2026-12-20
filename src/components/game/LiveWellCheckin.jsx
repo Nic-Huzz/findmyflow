@@ -107,10 +107,15 @@ export default function LiveWellCheckin({ userId }) {
   const [glowBranch, setGlowBranch] = useState(null)
   const [insights, setInsights] = useState([])
   const saveTimers = useRef({})
+  const mountedRef = useRef(true)
 
-  // Cleanup pending debounce timers on unmount
+  // Cleanup pending debounce timers + mark unmounted
   useEffect(() => {
-    return () => Object.values(saveTimers.current).forEach(clearTimeout)
+    mountedRef.current = true
+    return () => {
+      mountedRef.current = false
+      Object.values(saveTimers.current).forEach(clearTimeout)
+    }
   }, [])
 
   // Load existing data on mount
@@ -146,7 +151,7 @@ export default function LiveWellCheckin({ userId }) {
         const monthData = await fetchMonthCheckins(userId)
         const result = computeInsights(monthData)
         setInsights(result)
-        localStorage.setItem(INSIGHTS_KEY, JSON.stringify({ ts: Date.now(), insights: result }))
+        try { localStorage.setItem(INSIGHTS_KEY, JSON.stringify({ ts: Date.now(), insights: result })) } catch {}
       }
 
       for (const c of today) {
@@ -170,9 +175,10 @@ export default function LiveWellCheckin({ userId }) {
     clearTimeout(saveTimers.current[branch])
     saveTimers.current[branch] = setTimeout(async () => {
       await saveBranchCheckin(userId, branch, value, rawData)
+      if (!mountedRef.current) return
       hapticLight()
       setGlowBranch(branch)
-      setTimeout(() => setGlowBranch(null), 600)
+      setTimeout(() => { if (mountedRef.current) setGlowBranch(null) }, 600)
       setHasCheckedInToday(true)
     }, 500)
   }, [userId])
@@ -191,24 +197,22 @@ export default function LiveWellCheckin({ userId }) {
   }
 
   function toggleActivity(name) {
-    setLeisureActivities(prev => {
-      const current = prev[name] ?? 0
-      const next = current >= 2 ? 0 : current + 1
-      const updated = { ...prev, [name]: next }
-      // Compute score from updated state
-      let play = 0
-      let consumption = 0
-      for (const [n, count] of Object.entries(updated)) {
-        if (!count) continue
-        if (PLAY_ACTIVITIES.includes(n)) play += count
-        if (CONSUMPTION_ACTIVITIES.includes(n)) consumption += count
-      }
-      const score = play > 0 || consumption > 0
-        ? Math.round((play / (play + consumption)) * 100)
-        : 0
-      debouncedSave('leisure', score, { play, consumption, activities: updated })
-      return updated
-    })
+    const current = leisureActivities[name] ?? 0
+    const next = current >= 2 ? 0 : current + 1
+    const updated = { ...leisureActivities, [name]: next }
+    setLeisureActivities(updated)
+    // Compute score and save outside the updater
+    let play = 0
+    let consumption = 0
+    for (const [n, count] of Object.entries(updated)) {
+      if (!count) continue
+      if (PLAY_ACTIVITIES.includes(n)) play += count
+      if (CONSUMPTION_ACTIVITIES.includes(n)) consumption += count
+    }
+    const score = play > 0 || consumption > 0
+      ? Math.round((play / (play + consumption)) * 100)
+      : 0
+    debouncedSave('leisure', score, { play, consumption, activities: updated })
   }
 
   // "Same as yesterday" copies all branches in one batch

@@ -175,12 +175,11 @@ export default function GameQuests({ ambition }) {
     return () => clearTimeout(timer)
   }, [])
 
-  // Auto-expand from ?open= deep link (runs after loading completes)
+  // Auto-expand from ?open= deep link (runs once after loading completes)
+  const openParam = searchParams.get('open')
   useEffect(() => {
-    if (ambition.loading) return
-    const openParam = searchParams.get('open')
+    if (ambition.loading || !openParam) return
     if (openParam === 'live_well' && !expandedMilestoneId) {
-      // Find the Live Well global milestone
       const ms = ambition.getActiveMilestones()
       const liveWellMs = ms.find(m => m.milestone_type === 'live_well' && !m.quest_id)
       if (liveWellMs) {
@@ -189,7 +188,7 @@ export default function GameQuests({ ambition }) {
         setSearchParams(searchParams, { replace: true })
       }
     }
-  }, [searchParams, ambition.loading, expandedMilestoneId, setSearchParams])
+  }, [openParam, ambition.loading, expandedMilestoneId, setSearchParams])
 
   // Scroll L2 to top when collapsing
   function collapse() {
