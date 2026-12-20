@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { supabase } from '../../lib/supabaseClient'
-import { getWeekStartLocal, getTodayLocal } from '../../lib/dateUtils'
+import { getWeekStartLocal } from '../../lib/dateUtils'
 import { hapticLight, hapticSuccess } from '../../lib/haptics'
 import { REGULATION_EXERCISES } from '../../lib/nervousSystemConstants'
 import PatternInterruptFlow from '../PatternInterruptFlow'

@@ -22,12 +22,12 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #e5e7eb;
+  background: var(--border-default);
   transition: background 0.2s;
 }
 
 .adac-step-dot.active {
-  background: #5e17eb;
+  background: var(--accent-primary);
 }
 
 .adac-screen {
@@ -37,13 +37,13 @@
 .adac-title {
   font-size: 20px;
   font-weight: 800;
-  color: #1a1a2e;
+  color: var(--text-primary);
   margin: 0 0 4px;
 }
 
 .adac-copy {
   font-size: 14px;
-  color: #6b7280;
+  color: var(--text-secondary);
   margin: 0 0 16px;
   line-height: 1.6;
 }
@@ -58,25 +58,25 @@
 
 .adac-pill {
   padding: 10px 18px;
-  border: 1.5px solid #eef0f3;
+  border: 1.5px solid var(--border-light);
   border-radius: 24px;
-  background: #f8f8fa;
+  background: var(--bg-muted);
   font-size: 14px;
   font-weight: 600;
-  color: #374151;
+  color: var(--text-secondary);
   cursor: pointer;
   transition: all 0.2s;
 }
 
 .adac-pill:hover {
-  border-color: #d1d5db;
+  border-color: var(--border-default);
 }
 
 .adac-pill.selected {
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
-  border-color: #5e17eb;
-  color: #5e17eb;
-  box-shadow: 0 2px 12px rgba(94, 23, 235, 0.1);
+  background: var(--accent-primary-bg);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+  box-shadow: 0 2px 12px var(--accent-primary-bg);
 }
 
 .adac-custom-toggle {
@@ -84,7 +84,7 @@
   border: none;
   font-size: 13px;
   font-weight: 600;
-  color: #9ca3af;
+  color: var(--text-muted);
   cursor: pointer;
   padding: 4px 0;
   margin-bottom: 16px;
@@ -95,30 +95,30 @@
 .adac-custom-input {
   width: 100%;
   padding: 12px 14px;
-  border: 1.5px solid #5e17eb;
+  border: 1.5px solid var(--accent-primary);
   border-radius: 14px;
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
+  background: var(--accent-primary-bg);
   font-size: 14px;
   font-weight: 500;
-  color: #1a1a2e;
+  color: var(--text-primary);
   outline: none;
   margin-bottom: 16px;
   box-sizing: border-box;
 }
 
 .adac-custom-input::placeholder {
-  color: #c4b5fd;
+  color: var(--text-faint);
 }
 
 .adac-anchor-input {
   width: 100%;
   padding: 12px 14px;
-  border: 1.5px solid #eef0f3;
+  border: 1.5px solid var(--border-light);
   border-radius: 14px;
-  background: #f8f8fa;
+  background: var(--bg-muted);
   font-size: 14px;
   font-weight: 500;
-  color: #1a1a2e;
+  color: var(--text-primary);
   outline: none;
   margin-bottom: 16px;
   box-sizing: border-box;
@@ -126,8 +126,8 @@
 }
 
 .adac-anchor-input:focus {
-  border-color: #5e17eb;
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
+  border-color: var(--accent-primary);
+  background: var(--accent-primary-bg);
 }
 
 .adac-actions {
@@ -138,10 +138,10 @@
 
 .adac-skip {
   padding: 14px 20px;
-  border: 1.5px solid #e5e7eb;
+  border: 1.5px solid var(--border-default);
   border-radius: 14px;
-  background: white;
-  color: #9ca3af;
+  background: var(--bg-surface);
+  color: var(--text-muted);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
@@ -153,13 +153,13 @@
   padding: 14px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 100%);
+  background: var(--gradient-primary);
   color: white;
   font-size: 15px;
   font-weight: 800;
   cursor: pointer;
   transition: transform 0.15s;
-  box-shadow: 0 4px 16px rgba(94, 23, 235, 0.25);
+  box-shadow: var(--shadow-accent);
 }
 
 .adac-next:disabled {

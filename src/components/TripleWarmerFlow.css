@@ -18,7 +18,7 @@
 }
 
 .twf-modal {
-  background: white;
+  background: var(--bg-surface);
   border-radius: 24px;
   padding: 32px 24px;
   max-width: 400px;
@@ -41,7 +41,7 @@
   background: none;
   border: none;
   font-size: 24px;
-  color: #9ca3af;
+  color: var(--text-muted);
   cursor: pointer;
   line-height: 1;
   padding: 4px;
@@ -56,8 +56,8 @@
 .twf-loading .spinner {
   width: 32px;
   height: 32px;
-  border: 3px solid #e5e7eb;
-  border-top-color: #5e17eb;
+  border: 3px solid var(--border-default);
+  border-top-color: var(--accent-primary);
   border-radius: 50%;
   animation: twf-spin 0.8s linear infinite;
 }
@@ -72,13 +72,13 @@
 .twf-title {
   font-size: 24px;
   font-weight: 800;
-  color: #1a1a2e;
+  color: var(--text-primary);
   margin: 0 0 8px;
 }
 
 .twf-copy {
   font-size: 14px;
-  color: #6b7280;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin: 0 0 24px;
 }
@@ -89,8 +89,8 @@
   justify-content: center;
   gap: 10px;
   padding: 16px;
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
-  border: 1.5px solid rgba(94, 23, 235, 0.1);
+  background: var(--accent-primary-bg);
+  border: 1.5px solid var(--accent-primary-border);
   border-radius: 16px;
   margin-bottom: 24px;
 }
@@ -102,7 +102,7 @@
 .twf-hand-label {
   font-size: 13px;
   font-weight: 600;
-  color: #5e17eb;
+  color: var(--accent-primary);
 }
 
 .twf-start {
@@ -110,12 +110,12 @@
   padding: 16px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 100%);
+  background: var(--gradient-primary);
   color: white;
   font-size: 16px;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(94, 23, 235, 0.25);
+  box-shadow: var(--shadow-accent);
   transition: transform 0.15s;
 }
 
@@ -133,11 +133,11 @@
 .twf-declaration {
   font-size: 22px;
   font-weight: 800;
-  color: #1a1a2e;
+  color: var(--text-primary);
   line-height: 1.4;
   padding: 20px;
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
-  border: 1.5px solid rgba(94, 23, 235, 0.1);
+  background: var(--accent-primary-bg);
+  border: 1.5px solid var(--accent-primary-border);
   border-radius: 16px;
   animation: twf-declaration-in 0.4s ease both;
 }
@@ -152,7 +152,7 @@
 
 .twf-instruction {
   font-size: 13px;
-  color: #9ca3af;
+  color: var(--text-muted);
   margin: 0 0 20px;
   font-style: italic;
 }
@@ -162,12 +162,12 @@
   padding: 16px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #E9A23B 0%, #f0b955 100%);
+  background: var(--gradient-gold);
   color: white;
   font-size: 16px;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(233, 162, 59, 0.3);
+  box-shadow: 0 4px 16px var(--accent-gold-bg);
   transition: transform 0.15s;
 }
 

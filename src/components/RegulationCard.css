@@ -44,7 +44,7 @@
 
 .regulation-state-badge.state-vibe_rise {
   background: rgba(233, 162, 59, 0.12);
-  color: #d4890e;
+  color: var(--accent-gold);
 }
 
 .regulation-state-badge.state-sympathetic {
@@ -54,7 +54,7 @@
 
 .regulation-state-badge.state-dorsal {
   background: rgba(107, 114, 128, 0.12);
-  color: #4b5563;
+  color: var(--text-muted);
 }
 
 .regulation-title {
@@ -73,8 +73,8 @@
 
 /* Single exercise (ventral / vibe_rise) */
 .regulation-single {
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
-  border: 1.5px solid rgba(94, 23, 235, 0.1);
+  background: var(--accent-primary-bg);
+  border: 1.5px solid var(--accent-primary-border);
   border-radius: 16px;
   padding: 20px;
   margin-bottom: 18px;
@@ -119,13 +119,13 @@
 
 .regulation-exercise:hover {
   border-color: var(--border-input);
-  background: #f3f4f6;
+  background: var(--bg-input);
 }
 
 .regulation-exercise.expanded {
-  background: linear-gradient(135deg, #f5f3ff 0%, #faf5ff 100%);
+  background: var(--accent-primary-bg);
   border-color: var(--accent-primary);
-  box-shadow: 0 2px 12px rgba(94, 23, 235, 0.1);
+  box-shadow: 0 2px 12px var(--accent-primary-bg);
 }
 
 .regulation-exercise-header {
@@ -145,20 +145,20 @@
   font-size: 11px;
   font-weight: 700;
   color: var(--text-faint);
-  background: rgba(0, 0, 0, 0.04);
+  background: var(--bg-muted);
   padding: 3px 10px;
   border-radius: 20px;
   flex-shrink: 0;
 }
 
 .regulation-exercise.expanded .regulation-duration {
-  background: rgba(94, 23, 235, 0.08);
+  background: var(--accent-primary-bg);
   color: var(--accent-primary);
 }
 
 .regulation-instruction {
   font-size: 13px;
-  color: #4b5563;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin: 10px 0 0;
 }
@@ -174,13 +174,13 @@
   padding: 14px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 100%);
+  background: var(--gradient-primary);
   color: var(--text-on-accent);
   font-size: 15px;
   font-weight: 800;
   cursor: pointer;
   transition: transform 0.15s;
-  box-shadow: 0 4px 16px rgba(94, 23, 235, 0.25);
+  box-shadow: var(--shadow-accent);
 }
 
 .regulation-done:hover {

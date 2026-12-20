@@ -18,7 +18,7 @@
 }
 
 .gcf-modal {
-  background: white;
+  background: var(--bg-surface);
   border-radius: 24px;
   padding: 32px 24px;
   max-width: 400px;
@@ -41,7 +41,7 @@
   background: none;
   border: none;
   font-size: 24px;
-  color: #9ca3af;
+  color: var(--text-muted);
   cursor: pointer;
   line-height: 1;
   padding: 4px;
@@ -56,8 +56,8 @@
 .gcf-loading .spinner {
   width: 32px;
   height: 32px;
-  border: 3px solid #e5e7eb;
-  border-top-color: #5e17eb;
+  border: 3px solid var(--border-default);
+  border-top-color: var(--accent-primary);
   border-radius: 50%;
   animation: gcf-spin 0.8s linear infinite;
 }
@@ -72,13 +72,13 @@
 .gcf-title {
   font-size: 24px;
   font-weight: 800;
-  color: #1a1a2e;
+  color: var(--text-primary);
   margin: 0 0 8px;
 }
 
 .gcf-copy {
   font-size: 14px;
-  color: #6b7280;
+  color: var(--text-secondary);
   line-height: 1.6;
   margin: 0 0 20px;
 }
@@ -96,9 +96,9 @@
   align-items: center;
   gap: 12px;
   padding: 14px 16px;
-  border: 1.5px solid #eef0f3;
+  border: 1.5px solid var(--border-light);
   border-radius: 14px;
-  background: #f8f8fa;
+  background: var(--bg-muted);
   cursor: pointer;
   transition: all 0.4s ease;
   text-align: left;
@@ -106,7 +106,7 @@
 }
 
 .gcf-card:hover:not(.thrown) {
-  border-color: #d1d5db;
+  border-color: var(--border-default);
 }
 
 .gcf-card.thrown {
@@ -136,7 +136,7 @@
   display: block;
   font-size: 12px;
   font-weight: 700;
-  color: #9ca3af;
+  color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 0.3px;
 }
@@ -144,7 +144,7 @@
 .gcf-card-note {
   display: block;
   font-size: 13px;
-  color: #374151;
+  color: var(--text-secondary);
   margin-top: 2px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -154,7 +154,7 @@
 .gcf-card-action {
   font-size: 12px;
   font-weight: 700;
-  color: #9ca3af;
+  color: var(--text-muted);
   flex-shrink: 0;
 }
 
@@ -162,12 +162,12 @@
 .gcf-custom-input {
   width: 100%;
   padding: 12px 14px;
-  border: 1.5px solid #eef0f3;
+  border: 1.5px solid var(--border-light);
   border-radius: 14px;
-  background: #f8f8fa;
+  background: var(--bg-muted);
   font-size: 14px;
   font-weight: 500;
-  color: #1a1a2e;
+  color: var(--text-primary);
   outline: none;
   margin-bottom: 12px;
   box-sizing: border-box;
@@ -175,17 +175,17 @@
 }
 
 .gcf-custom-input:focus {
-  border-color: #5e17eb;
-  background: white;
+  border-color: var(--accent-primary);
+  background: var(--bg-surface);
 }
 
 .gcf-throw-btn {
   width: 100%;
   padding: 12px;
-  border: 1.5px solid #ef4444;
+  border: 1.5px solid var(--color-danger);
   border-radius: 14px;
-  background: rgba(239, 68, 68, 0.05);
-  color: #dc2626;
+  background: var(--color-danger-bg);
+  color: var(--color-danger-dark);
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
@@ -199,13 +199,13 @@
 }
 
 .gcf-throw-btn:not(:disabled):hover {
-  background: rgba(239, 68, 68, 0.1);
+  background: var(--color-danger-bg);
 }
 
 .gcf-thrown-text {
   font-size: 16px;
   font-weight: 700;
-  color: #9ca3af;
+  color: var(--text-muted);
   padding: 20px 0;
   font-style: italic;
 }
@@ -219,7 +219,7 @@
   border: none;
   font-size: 13px;
   font-weight: 600;
-  color: #9ca3af;
+  color: var(--text-muted);
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -230,12 +230,12 @@
 .gcf-framed-input {
   width: 100%;
   padding: 12px 14px;
-  border: 1.5px solid #eef0f3;
+  border: 1.5px solid var(--border-light);
   border-radius: 14px;
-  background: #f8f8fa;
+  background: var(--bg-muted);
   font-size: 14px;
   font-weight: 500;
-  color: #1a1a2e;
+  color: var(--text-primary);
   outline: none;
   margin-bottom: 12px;
   box-sizing: border-box;
@@ -243,13 +243,13 @@
 }
 
 .gcf-framed-input:focus {
-  border-color: #E9A23B;
-  background: rgba(233, 162, 59, 0.03);
+  border-color: var(--accent-gold);
+  background: var(--accent-gold-bg);
 }
 
 .gcf-amplify {
   font-size: 13px;
-  color: #E9A23B;
+  color: var(--accent-gold);
   font-weight: 600;
   font-style: italic;
   margin: 0 0 20px;
@@ -261,12 +261,12 @@
   padding: 14px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #5e17eb 0%, #7c3aed 100%);
+  background: var(--gradient-primary);
   color: white;
   font-size: 15px;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(94, 23, 235, 0.25);
+  box-shadow: var(--shadow-accent);
   transition: transform 0.15s;
 }
 
@@ -278,12 +278,12 @@
   padding: 16px;
   border: none;
   border-radius: 14px;
-  background: linear-gradient(135deg, #E9A23B 0%, #f0b955 100%);
+  background: var(--gradient-gold);
   color: white;
   font-size: 16px;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 16px rgba(233, 162, 59, 0.3);
+  box-shadow: 0 4px 16px var(--accent-gold-bg);
   transition: transform 0.15s;
 }
 
