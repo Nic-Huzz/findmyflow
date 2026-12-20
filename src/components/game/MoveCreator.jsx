@@ -74,7 +74,6 @@ export default function MoveCreator({ userId, questId, onMoveCreated, onClose })
 
   // Step 4: Distribution
   const [shareableMoment, setShareableMoment] = useState('')
-  const [platforms, setPlatforms] = useState([])
   const [reachEstimate, setReachEstimate] = useState('')
   const [distributionScore, setDistributionScore] = useState(null)
 
@@ -170,7 +169,7 @@ export default function MoveCreator({ userId, questId, onMoveCreated, onClose })
           audience_size: audienceSize ? parseInt(audienceSize) : null,
           people_target: audienceSize ? parseInt(audienceSize) : null,
           shareable_moment: shareableMoment || null,
-          distribution_platforms: platforms.length > 0 ? platforms : null,
+          distribution_platforms: null,
           reach_estimate: reachEstimate ? parseInt(reachEstimate) : null,
           revenue_target: revenueTarget || null,
           source: 'user_created',
@@ -199,7 +198,7 @@ export default function MoveCreator({ userId, questId, onMoveCreated, onClose })
   }, [
     saving, userId, questId, description, experienceScore, kpiScore,
     distributionScore, resultsScore, audienceSize, kpiReason, kpiLabel,
-    kpiTarget, shareableMoment, platforms, reachEstimate, price, buyers,
+    kpiTarget, shareableMoment, reachEstimate, price, buyers,
     dimValues, bodyScore, onMoveCreated, onClose,
   ])
 

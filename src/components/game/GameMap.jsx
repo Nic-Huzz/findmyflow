@@ -90,26 +90,31 @@ function computeGemCoords(move) {
     (Math.log10(revenue + 1) + Math.log10(people + 1)) * 15
   )
 
-  // Y = remarkability (avg of 4 pre-scores, normalized 0-1)
+  // Y = remarkability (avg of 4 scores, normalized 0-1)
   //   + courage (avg of 6 dome dimensions, normalized 0-1)
   //   scaled to 0-100 for the SVG coordinate space
 
-  // Remarkability component
-  const expPre  = move.experience_pre_score || 0
-  const kpiPre  = move.kpi_pre_score || 0
-  const distPre = move.distribution_pre_score || 0
-  const resPre  = move.results_pre_score || 0
-  const hasRemarkability = expPre + kpiPre + distPre + resPre > 0
+  // Remarkability component — use post-scores when available (completed gem shows truth, not intention)
+  const usePost = !!(move.experience_post_score || move.kpi_post_score || move.distribution_post_score || move.results_post_score)
 
   let remarkability = 0
-  if (hasRemarkability) {
+  if (usePost) {
     const parts = []
-    if (expPre)  parts.push((expPre - 1) / 3)   // 1-4 scale
-    if (kpiPre)  parts.push((kpiPre - 1) / 2)   // 1-3 scale
-    if (distPre) parts.push((distPre - 1) / 2)  // 1-3 scale
-    if (resPre)  parts.push((resPre - 1) / 2)   // 1-3 scale
-    remarkability = parts.reduce((a, b) => a + b, 0) / parts.length
+    if (move.experience_post_score)    parts.push((move.experience_post_score - 1) / 2)    // 1-3
+    if (move.kpi_post_score)           parts.push((move.kpi_post_score - 1) / 2)           // 1-3
+    if (move.distribution_post_score)  parts.push((move.distribution_post_score - 1) / 2)  // 1-3
+    if (move.results_post_score)       parts.push((move.results_post_score - 1) / 2)       // 1-3
+    remarkability = parts.length > 0 ? parts.reduce((a, b) => a + b, 0) / parts.length : 0
+  } else {
+    const parts = []
+    if (move.experience_pre_score)     parts.push((move.experience_pre_score - 1) / 3)     // 1-4
+    if (move.kpi_pre_score)            parts.push((move.kpi_pre_score - 1) / 2)            // 1-3
+    if (move.distribution_pre_score)   parts.push((move.distribution_pre_score - 1) / 2)   // 1-3
+    if (move.results_pre_score)        parts.push((move.results_pre_score - 1) / 2)        // 1-3
+    remarkability = parts.length > 0 ? parts.reduce((a, b) => a + b, 0) / parts.length : 0
   }
+
+  const hasRemarkability = usePost || !!(move.experience_pre_score || move.kpi_pre_score || move.distribution_pre_score || move.results_pre_score)
 
   // Courage component — from groan_challenge dimension_values
   // Dimensions: vulnerability(1-5), identity(1-5), context(1-5),
