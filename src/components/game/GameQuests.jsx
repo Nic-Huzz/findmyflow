@@ -6,6 +6,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
 import TrackIcon from './trackIcons'
+import LiveWellCheckin from './LiveWellCheckin'
 import './GameQuests.css'
 
 // Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
@@ -440,130 +441,136 @@ export default function GameQuests({ ambition }) {
               </div>
             </div>
 
-            {/* TOOLS section */}
-            <div className="game-quests-swim-section">
-              <div className="game-quests-swim-header">
-                {/* wrench icon */}
-                <svg viewBox="0 0 24 24">
-                  <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
-                </svg>
-                <span className="game-quests-swim-label">Tools</span>
-              </div>
-              {expandedSetupTasks.length > 0 ? (
-                <div className={`game-quests-swim-card ${expandedColorCls}`}>
-                  {expandedSetupTasks.map(task => {
-                    const isChecked = !!task.completed_at
-                    return (
-                      <div
-                        key={task.id}
-                        className="game-quests-check-item"
-                        onClick={e => {
-                          e.stopPropagation()
-                          ambition.toggleTask(task.id)
-                        }}
-                      >
-                        <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
-                          <svg viewBox="0 0 24 24">
-                            <path d="M20 6L9 17l-5-5"/>
-                          </svg>
-                        </div>
-                        <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
-                          {task.label}
-                        </span>
-                      </div>
-                    )
-                  })}
-                </div>
-              ) : (
-                <div className="game-quests-placeholder-card">No tools yet</div>
-              )}
-            </div>
-
-            {/* LEARNING section */}
-            <div className="game-quests-swim-section">
-              <div className="game-quests-swim-header">
-                {/* book icon */}
-                <svg viewBox="0 0 24 24">
-                  <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
-                </svg>
-                <span className="game-quests-swim-label">Learning</span>
-              </div>
-              {expandedLearningTasks.length > 0 ? (
-                <div className={`game-quests-swim-card ${expandedColorCls}`}>
-                  {expandedLearningTasks.map(task => {
-                    const isChecked = !!task.completed_at
-                    return (
-                      <div
-                        key={task.id}
-                        className="game-quests-check-item"
-                        onClick={e => {
-                          e.stopPropagation()
-                          ambition.toggleTask(task.id)
-                        }}
-                      >
-                        <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
-                          <svg viewBox="0 0 24 24">
-                            <path d="M20 6L9 17l-5-5"/>
-                          </svg>
-                        </div>
-                        <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
-                          {task.label}
-                        </span>
-                      </div>
-                    )
-                  })}
-                </div>
-              ) : (
-                <div className="game-quests-placeholder-card">
-                  Personalised from your session
-                </div>
-              )}
-            </div>
-
-            {/* LOCKS section */}
-            <div className="game-quests-swim-section">
-              <div className="game-quests-swim-header">
-                {/* lock icon */}
-                <svg viewBox="0 0 24 24">
-                  <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
-                </svg>
-                <span className="game-quests-swim-label">Locks</span>
-              </div>
-              {allDisplayedLocks.length > 0 ? (
-                <div className={`game-quests-swim-card ${expandedColorCls}`}>
-                  {allDisplayedLocks.map(lock => (
-                    <div key={lock.id} className="game-quests-lock-item">
-                      {lock.cleared ? (
-                        <>
-                          <span className="game-quests-lock-icon game-quests-cleared-mark">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-                          </span>
-                          <span className="game-quests-lock-cleared-text game-quests-cleared-mark">
-                            Cleared
-                          </span>
-                        </>
-                      ) : (
-                        <>
-                          <span className="game-quests-lock-icon">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
-                          </span>
-                          <span className="game-quests-lock-belief">
-                            {lock.belief_text || '"Limiting belief"'}
-                          </span>
-                          <button className={`game-quests-book-btn ${expandedColorCls}`}>
-                            Book Session
-                          </button>
-                        </>
-                      )}
+            {expandedType === 'live_well' ? (
+              <LiveWellCheckin userId={expandedMilestone.user_id} />
+            ) : (
+              <>
+                {/* TOOLS section */}
+                <div className="game-quests-swim-section">
+                  <div className="game-quests-swim-header">
+                    {/* wrench icon */}
+                    <svg viewBox="0 0 24 24">
+                      <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
+                    </svg>
+                    <span className="game-quests-swim-label">Tools</span>
+                  </div>
+                  {expandedSetupTasks.length > 0 ? (
+                    <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                      {expandedSetupTasks.map(task => {
+                        const isChecked = !!task.completed_at
+                        return (
+                          <div
+                            key={task.id}
+                            className="game-quests-check-item"
+                            onClick={e => {
+                              e.stopPropagation()
+                              ambition.toggleTask(task.id)
+                            }}
+                          >
+                            <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
+                              <svg viewBox="0 0 24 24">
+                                <path d="M20 6L9 17l-5-5"/>
+                              </svg>
+                            </div>
+                            <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
+                              {task.label}
+                            </span>
+                          </div>
+                        )
+                      })}
                     </div>
-                  ))}
+                  ) : (
+                    <div className="game-quests-placeholder-card">No tools yet</div>
+                  )}
                 </div>
-              ) : (
-                <div className="game-quests-placeholder-card">
-                  No limiting beliefs identified yet
+
+                {/* LEARNING section */}
+                <div className="game-quests-swim-section">
+                  <div className="game-quests-swim-header">
+                    {/* book icon */}
+                    <svg viewBox="0 0 24 24">
+                      <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
+                    </svg>
+                    <span className="game-quests-swim-label">Learning</span>
+                  </div>
+                  {expandedLearningTasks.length > 0 ? (
+                    <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                      {expandedLearningTasks.map(task => {
+                        const isChecked = !!task.completed_at
+                        return (
+                          <div
+                            key={task.id}
+                            className="game-quests-check-item"
+                            onClick={e => {
+                              e.stopPropagation()
+                              ambition.toggleTask(task.id)
+                            }}
+                          >
+                            <div className={`game-quests-check-box${isChecked ? ' checked' : ''}`}>
+                              <svg viewBox="0 0 24 24">
+                                <path d="M20 6L9 17l-5-5"/>
+                              </svg>
+                            </div>
+                            <span className={`game-quests-check-text${isChecked ? ' done' : ''}`}>
+                              {task.label}
+                            </span>
+                          </div>
+                        )
+                      })}
+                    </div>
+                  ) : (
+                    <div className="game-quests-placeholder-card">
+                      Personalised from your session
+                    </div>
+                  )}
                 </div>
-              )}
-            </div>
+
+                {/* LOCKS section */}
+                <div className="game-quests-swim-section">
+                  <div className="game-quests-swim-header">
+                    {/* lock icon */}
+                    <svg viewBox="0 0 24 24">
+                      <path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/>
+                    </svg>
+                    <span className="game-quests-swim-label">Locks</span>
+                  </div>
+                  {allDisplayedLocks.length > 0 ? (
+                    <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                      {allDisplayedLocks.map(lock => (
+                        <div key={lock.id} className="game-quests-lock-item">
+                          {lock.cleared ? (
+                            <>
+                              <span className="game-quests-lock-icon game-quests-cleared-mark">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                              </span>
+                              <span className="game-quests-lock-cleared-text game-quests-cleared-mark">
+                                Cleared
+                              </span>
+                            </>
+                          ) : (
+                            <>
+                              <span className="game-quests-lock-icon">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                              </span>
+                              <span className="game-quests-lock-belief">
+                                {lock.belief_text || '"Limiting belief"'}
+                              </span>
+                              <button className={`game-quests-book-btn ${expandedColorCls}`}>
+                                Book Session
+                              </button>
+                            </>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="game-quests-placeholder-card">
+                      No limiting beliefs identified yet
+                    </div>
+                  )}
+                </div>
+              </>
+            )}
           </>
         )}
       </div>
