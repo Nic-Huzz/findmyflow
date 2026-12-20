@@ -8,6 +8,7 @@ import { useSearchParams } from 'react-router-dom'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
 import TrackIcon from './trackIcons'
 import LiveWellCheckin from './LiveWellCheckin'
+import RegulateCheckin from './RegulateCheckin'
 import './GameQuests.css'
 
 // Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
@@ -460,6 +461,8 @@ export default function GameQuests({ ambition }) {
 
             {expandedType === 'live_well' ? (
               <LiveWellCheckin userId={expandedMilestone.user_id} />
+            ) : expandedType === 'regulate' ? (
+              <RegulateCheckin userId={expandedMilestone.user_id} />
             ) : (
               <>
                 {/* TOOLS section */}

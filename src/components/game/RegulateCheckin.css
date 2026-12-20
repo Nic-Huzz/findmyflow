@@ -1,0 +1,644 @@
+/* RegulateCheckin — shared tokens and section styles */
+
+/* Component-level tokens */
+.game-regulate {
+  --regulate-purple: var(--accent-primary-light, #7C4DFF);
+  --regulate-purple-bg: rgba(124, 77, 255, 0.12);
+  --regulate-purple-glow: rgba(124, 77, 255, 0.8);
+  --regulate-purple-glow-soft: rgba(124, 77, 255, 0.6);
+  padding: 0 0 32px;
+}
+
+/* Section cards (reuses LiveWellCheckin pattern) */
+.game-regulate-section {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.game-regulate-section-header {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@keyframes game-regulate-save-glow {
+  0% { text-shadow: 0 0 12px var(--regulate-purple-glow); }
+  100% { text-shadow: none; }
+}
+
+.game-regulate-section-header.glow {
+  animation: game-regulate-save-glow 0.6s ease-out forwards;
+}
+
+/* Collapsible sub-groups */
+.game-regulate-subgroup {
+  margin-bottom: 8px;
+}
+
+.game-regulate-subgroup-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.game-regulate-subgroup-icon {
+  font-size: 14px;
+}
+
+.game-regulate-subgroup-label {
+  font-size: 13px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.game-regulate-subgroup-label.maintenance { color: var(--text-secondary); }
+.game-regulate-subgroup-label.safety { color: var(--accent-gold); }
+.game-regulate-subgroup-label.expression { color: var(--accent-primary); }
+
+.game-regulate-subgroup-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-faint);
+}
+
+.game-regulate-subgroup-chevron {
+  width: 16px;
+  height: 16px;
+  fill: var(--text-faint);
+  transition: transform 0.2s;
+}
+
+.game-regulate-subgroup-chevron.collapsed {
+  transform: rotate(-90deg);
+}
+
+.game-regulate-subgroup-body {
+  overflow: hidden;
+  max-height: 2000px;
+  transition: max-height 0.3s ease;
+}
+
+.game-regulate-subgroup-body.collapsed {
+  max-height: 0;
+  transition: max-height 0.2s ease;
+}
+
+/* Practice row */
+.game-regulate-practice-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.game-regulate-practice-row:last-child {
+  border-bottom: none;
+}
+
+.game-regulate-practice-row.done {
+  opacity: 0.5;
+}
+
+.game-regulate-practice-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--border-input);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: transparent;
+}
+
+.game-regulate-practice-check.done {
+  border-color: var(--color-success);
+  color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.game-regulate-practice-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.game-regulate-practice-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.game-regulate-practice-meta {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 1px;
+}
+
+.game-regulate-practice-action {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-default);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.game-regulate-practice-action:active {
+  transform: scale(0.96);
+}
+
+.game-regulate-practice-action.done-action {
+  border-color: var(--color-success);
+  color: var(--color-success);
+  cursor: default;
+}
+
+/* Streak dots */
+.game-regulate-streak-dots {
+  display: flex;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.game-regulate-streak-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.game-regulate-streak-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border-default);
+}
+
+.game-regulate-streak-dot.filled {
+  background: var(--color-success);
+}
+
+.game-regulate-streak-label {
+  font-size: 9px;
+  color: var(--text-faint);
+}
+
+/* Streak counter */
+.game-regulate-streak-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: var(--accent-gold-bg);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-gold);
+  margin: 8px 0 12px;
+}
+
+/* 7-day history strip (matches LiveWellCheckin) */
+.game-regulate-history {
+  padding: 12px 0 0;
+}
+
+.game-regulate-history-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.game-regulate-history-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.game-regulate-history-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--border-default);
+}
+
+.game-regulate-history-dot.filled-good {
+  background: var(--color-success);
+}
+
+.game-regulate-history-dot.filled-bad {
+  background: var(--color-danger);
+}
+
+/* Exercise launcher cards */
+.game-regulate-exercise-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  background: var(--bg-surface);
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: border-color 0.2s;
+}
+
+.game-regulate-exercise-card:active {
+  transform: scale(0.98);
+}
+
+.game-regulate-exercise-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.game-regulate-exercise-body {
+  flex: 1;
+}
+
+.game-regulate-exercise-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.game-regulate-exercise-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.game-regulate-exercise-action {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--accent-primary);
+  background: transparent;
+  color: var(--accent-primary);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.game-regulate-exercise-action.done {
+  border-color: var(--color-success);
+  color: var(--color-success);
+  cursor: default;
+}
+
+/* Drain/stall form */
+.game-regulate-drain-form {
+  margin-top: 10px;
+}
+
+.game-regulate-drain-categories {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.game-regulate-drain-cat-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border-default);
+  border-radius: 10px;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  flex: 1;
+  min-width: 60px;
+}
+
+.game-regulate-drain-cat-btn.selected {
+  border-color: var(--accent-primary);
+  background: var(--accent-primary-bg);
+  color: var(--accent-primary);
+}
+
+.game-regulate-drain-note {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--border-input);
+  border-radius: 10px;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 13px;
+  outline: none;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.game-regulate-drain-note:focus {
+  border-color: var(--accent-primary);
+}
+
+.game-regulate-drain-note::placeholder {
+  color: var(--text-faint);
+}
+
+.game-regulate-state-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.game-regulate-state-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.game-regulate-state-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px;
+  border: 1.5px solid var(--border-default);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.game-regulate-state-btn.selected.activated {
+  border-color: var(--color-danger);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.game-regulate-state-btn.selected.shutdown {
+  border-color: var(--color-neutral);
+  background: rgba(107, 114, 128, 0.1);
+  color: var(--text-muted);
+}
+
+.game-regulate-voice-buttons {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.game-regulate-voice-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 14px;
+  border: 1.5px solid var(--border-default);
+  border-radius: 20px;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.game-regulate-voice-btn.selected {
+  border-color: var(--accent-primary);
+  background: var(--accent-primary-bg);
+  color: var(--accent-primary);
+}
+
+.game-regulate-drain-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.game-regulate-drain-save {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+  color: var(--text-on-accent);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.game-regulate-drain-save:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Recent drain/stall items */
+.game-regulate-drain-list {
+  margin-top: 10px;
+}
+
+.game-regulate-drain-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.game-regulate-drain-item:last-child {
+  border-bottom: none;
+}
+
+.game-regulate-drain-item-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.game-regulate-drain-item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.game-regulate-drain-item-cat {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.game-regulate-drain-item-note {
+  font-size: 12px;
+  color: var(--text-faint);
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.game-regulate-drain-item-state {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* Recovery bottom sheet */
+.game-regulate-recovery-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.game-regulate-recovery-sheet {
+  background: var(--bg-surface);
+  border-radius: 20px 20px 0 0;
+  padding: 16px 20px 32px;
+  max-width: 480px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.game-regulate-recovery-handle {
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border-default);
+  margin: 0 auto 16px;
+}
+
+.game-regulate-recover-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--color-success);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-success);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.game-regulate-recovered-badge {
+  font-size: 11px;
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+/* Info overlay (for practice info + regulation modals) */
+.game-regulate-info-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.game-regulate-info-modal {
+  background: var(--bg-surface);
+  border-radius: 20px;
+  padding: 24px 20px;
+  max-width: 400px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+/* Meal grid */
+.game-regulate-meal-grid {
+  margin-top: 8px;
+}
+
+.game-regulate-meal-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.game-regulate-meal-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  width: 70px;
+}
+
+.game-regulate-meal-options {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+}
+
+.game-regulate-meal-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.game-regulate-meal-done {
+  color: var(--color-success);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Info icon */
+.game-regulate-info-icon {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+/* Score badges */
+.game-regulate-score-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.game-regulate-score-maintenance {
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+}
+
+.game-regulate-score-safety {
+  background: var(--accent-gold-bg);
+  color: var(--accent-gold);
+}
+
+.game-regulate-score-expression {
+  background: var(--accent-primary-bg);
+  color: var(--accent-primary);
+}
