@@ -1,16 +1,34 @@
 // src/components/game/LiveWellCheckin.jsx
 import { useState, useEffect, useRef, useCallback } from 'react'
-import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins } from '../../lib/branchCheckinService'
+import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins, fetchWeekCheckins } from '../../lib/branchCheckinService'
 import { hapticLight } from '../../lib/haptics'
 import './LiveWellCheckin.css'
+
+const PLAY_ACTIVITIES = ['Sport or dance', 'Games with people', 'Made something', 'Long conversation', 'Nap']
+const CONSUMPTION_ACTIVITIES = ['Streaming', 'Scrolling', 'Gaming alone', 'Drinking']
+
+function daysAgoStr(n) {
+  const d = new Date()
+  d.setDate(d.getDate() - n)
+  return d.toISOString().split('T')[0]
+}
+
+function isInRange(branch, value, rawData) {
+  if (value === null || value === undefined) return null
+  if (branch === 'sleep') return rawData?.rested === true // rested is the signal, not hours
+  if (branch === 'leisure') return value > 50 // play > consumption
+  return null // movement, bonds: no threshold yet, show neutral
+}
 
 export default function LiveWellCheckin({ userId }) {
   const [movement, setMovement] = useState(50)
   const [sleepRested, setSleepRested] = useState(null)
   const [sleepHours, setSleepHours] = useState(7)
   const [bonds, setBonds] = useState(2)
+  const [leisureActivities, setLeisureActivities] = useState({})
   const [hasCheckedInToday, setHasCheckedInToday] = useState(false)
   const [yesterdayData, setYesterdayData] = useState(null)
+  const [weekData, setWeekData] = useState([])
   const [loading, setLoading] = useState(true)
   const [glowBranch, setGlowBranch] = useState(null)
   const saveTimers = useRef({})
@@ -24,11 +42,13 @@ export default function LiveWellCheckin({ userId }) {
   useEffect(() => {
     if (!userId) return
     async function load() {
-      const [today, yesterday] = await Promise.all([
+      const [today, yesterday, week] = await Promise.all([
         fetchTodayCheckins(userId),
         fetchYesterdayCheckins(userId),
+        fetchWeekCheckins(userId),
       ])
       setYesterdayData(yesterday)
+      setWeekData(week)
       setHasCheckedInToday(today.length > 0)
       for (const c of today) {
         if (c.branch === 'movement') setMovement(c.value ?? 50)
@@ -37,6 +57,9 @@ export default function LiveWellCheckin({ userId }) {
           setSleepHours(c.raw_data?.hours ?? 7)
         }
         if (c.branch === 'bonds') setBonds(c.value ?? 2)
+        if (c.branch === 'leisure' && c.raw_data?.activities) {
+          setLeisureActivities(c.raw_data.activities)
+        }
       }
       setLoading(false)
     }
@@ -55,11 +78,45 @@ export default function LiveWellCheckin({ userId }) {
     }, 500)
   }, [userId])
 
+  // Leisure helpers
+  function getLeisureScore() {
+    let play = 0
+    let consumption = 0
+    for (const [name, count] of Object.entries(leisureActivities)) {
+      if (!count) continue
+      if (PLAY_ACTIVITIES.includes(name)) play += count
+      if (CONSUMPTION_ACTIVITIES.includes(name)) consumption += count
+    }
+    const total = play + consumption
+    return { play, consumption, total }
+  }
+
+  function toggleActivity(name) {
+    setLeisureActivities(prev => {
+      const current = prev[name] ?? 0
+      const next = current >= 2 ? 0 : current + 1
+      const updated = { ...prev, [name]: next }
+      // Compute score from updated state
+      let play = 0
+      let consumption = 0
+      for (const [n, count] of Object.entries(updated)) {
+        if (!count) continue
+        if (PLAY_ACTIVITIES.includes(n)) play += count
+        if (CONSUMPTION_ACTIVITIES.includes(n)) consumption += count
+      }
+      const score = play > 0 || consumption > 0
+        ? Math.round((play / (play + consumption)) * 100)
+        : 0
+      debouncedSave('leisure', score, { play, consumption, activities: updated })
+      return updated
+    })
+  }
+
   // "Same as yesterday" copies all branches in one batch
   async function copyYesterday() {
     if (!yesterdayData?.length) return
     const entries = yesterdayData
-      .filter(c => ['movement', 'sleep', 'bonds'].includes(c.branch))
+      .filter(c => ['movement', 'sleep', 'bonds', 'leisure'].includes(c.branch))
       .map(c => ({ branch: c.branch, value: c.value, rawData: c.raw_data }))
     await batchSaveBranchCheckins(userId, entries)
     // Restore state from yesterday
@@ -70,6 +127,9 @@ export default function LiveWellCheckin({ userId }) {
         setSleepHours(c.raw_data?.hours ?? 7)
       }
       if (c.branch === 'bonds') setBonds(c.value ?? 2)
+      if (c.branch === 'leisure' && c.raw_data?.activities) {
+        setLeisureActivities(c.raw_data.activities)
+      }
     }
     hapticLight()
     setHasCheckedInToday(true)
@@ -78,6 +138,52 @@ export default function LiveWellCheckin({ userId }) {
   // Sleep value: proportional (hours-based), not binary. raw_data stores both signals.
   function sleepValue(rested, hours) {
     return rested ? Math.round((hours / 11) * 100) : 0
+  }
+
+  function renderLeisure() {
+    const { play, consumption, total } = getLeisureScore()
+    const score = total > 0 ? Math.round((play / total) * 100) : 0
+    return (
+      <div className="game-checkin-section" key="leisure">
+        <div className={`game-checkin-section-header${glowBranch === 'leisure' ? ' glow' : ''}`}>
+          Leisure
+        </div>
+        <div className="game-checkin-question">What did you do with your free time?</div>
+        <div className="game-checkin-chip-label">Play and rest</div>
+        <div className="game-checkin-chips">
+          {PLAY_ACTIVITIES.map(name => {
+            const count = leisureActivities[name] ?? 0
+            return (
+              <button
+                key={name}
+                className={`game-checkin-chip${count > 0 ? ' play-active' : ''}`}
+                onClick={() => toggleActivity(name)}
+              >
+                {name}{count === 2 ? ' ×2' : ''}
+              </button>
+            )
+          })}
+        </div>
+        <div className="game-checkin-chip-label">Consumption</div>
+        <div className="game-checkin-chips">
+          {CONSUMPTION_ACTIVITIES.map(name => {
+            const count = leisureActivities[name] ?? 0
+            return (
+              <button
+                key={name}
+                className={`game-checkin-chip${count > 0 ? ' consumption-active' : ''}`}
+                onClick={() => toggleActivity(name)}
+              >
+                {name}{count === 2 ? ' ×2' : ''}
+              </button>
+            )
+          })}
+        </div>
+        <div className="game-checkin-reading">
+          Play {play}, Consumption {consumption} (Score: {score})
+        </div>
+      </div>
+    )
   }
 
   // Time-of-day ordering
@@ -170,8 +276,17 @@ export default function LiveWellCheckin({ userId }) {
   }
 
   const sections = isMorning
-    ? [renderSleep, renderMovement, renderBonds]
-    : [renderMovement, renderBonds, renderSleep]
+    ? [renderSleep, renderMovement, renderBonds, renderLeisure]
+    : [renderMovement, renderBonds, renderSleep, renderLeisure]
+
+  // History strip data
+  const historyDays = Array.from({ length: 7 }, (_, i) => daysAgoStr(6 - i))
+  const historyRows = [
+    { key: 'movement', label: 'M' },
+    { key: 'sleep',    label: 'S' },
+    { key: 'bonds',    label: 'B' },
+    { key: 'leisure',  label: 'L' },
+  ]
 
   return (
     <div className="game-checkin">
@@ -180,6 +295,27 @@ export default function LiveWellCheckin({ userId }) {
       )}
       {sections.map(fn => fn())}
       <div className="game-checkin-placeholder">Scan a receipt to score your food (coming soon)</div>
+      <div className="game-checkin-history">
+        <div className="game-checkin-history-title">This week</div>
+        {historyRows.map(({ key, label }) => (
+          <div className="game-checkin-history-row" key={key}>
+            <div className="game-checkin-history-label">{label}</div>
+            {historyDays.map(day => {
+              const entry = weekData.find(c => c.branch === key && c.checkin_date === day)
+              let dotClass = 'empty'
+              if (entry) {
+                const inRange = isInRange(key, entry.value, entry.raw_data)
+                if (inRange === null) dotClass = 'filled-good'
+                else if (inRange) dotClass = 'filled-good'
+                else dotClass = 'filled-bad'
+              }
+              return (
+                <div key={day} className={`game-checkin-dot ${dotClass}`} />
+              )
+            })}
+          </div>
+        ))}
+      </div>
     </div>
   )
 }
