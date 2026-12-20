@@ -685,7 +685,7 @@ export default function GameQuests({ ambition }) {
                         return (
                           <div
                             key={task.id}
-                            className={`game-quests-learning-item${isChecked ? ' done' : ''}${isMove ? ' move-type' : ''}`}
+                            className={`game-quests-learning-item${isChecked ? ' done' : ''}`}
                             onClick={e => {
                               e.stopPropagation()
                               if (isChecked) return
@@ -870,7 +870,7 @@ export default function GameQuests({ ambition }) {
                         </div>
                       </div>
                       <div className="mc-nav" style={{ marginTop: 16 }}>
-                        <button className="mc-btn-back" onClick={() => setQuickComplete(null)}>Cancel</button>
+                        <button className="mc-btn-back" onClick={() => { setQuickComplete(null); setQuickCompleteText(''); setQuickCompleteScore(null); setQuickCompleteRevenue(''); setQuickCompletePeople('') }}>Cancel</button>
                         <button
                           className="mc-btn-submit"
                           disabled={!quickCompleteScore || quickSaving}
