@@ -178,9 +178,27 @@ export async function reinforceFromMove(move, userId) {
 
     const monthlyIncomeTask = await findTask('get_paid', 'Monthly income')
     if (monthlyIncomeTask) {
-      // "Monthly income" accumulates — add revenue
-      const updated = await incrementTierTask(monthlyIncomeTask.id, move.revenue_actual)
-      if (updated) reinforcedIds.push(monthlyIncomeTask.id)
+      // Monthly income = sum of all revenue_actual for this quest this month
+      const now = new Date()
+      const monthStart = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-01`
+      const { data: monthMoves } = await supabase
+        .from('monopoly_moves')
+        .select('revenue_actual')
+        .eq('user_id', userId)
+        .eq('quest_id', move.quest_id)
+        .gt('revenue_actual', 0)
+        .gte('updated_at', monthStart)
+
+      const monthlyTotal = (monthMoves || []).reduce((sum, m) => sum + (m.revenue_actual || 0), 0)
+      await supabase
+        .from('milestone_tasks')
+        .update({
+          current_count: monthlyTotal,
+          current_tier: computeTier(monthlyTotal, monthlyIncomeTask.tier_thresholds),
+          updated_at: new Date().toISOString(),
+        })
+        .eq('id', monthlyIncomeTask.id)
+      reinforcedIds.push(monthlyIncomeTask.id)
     }
   }
 
@@ -203,12 +221,64 @@ export async function reinforceFromMove(move, userId) {
     }
   }
 
+  // 3b. KPI hit or smashed → Master It: 3% improvement inputs
+  if (move.kpi_post_score && move.kpi_post_score >= 2) {
+    const improvementTask = await findTask('master_it', '3% improvement inputs')
+    if (improvementTask) {
+      const updated = await incrementTierTask(improvementTask.id, 1)
+      if (updated) reinforcedIds.push(improvementTask.id)
+    }
+  }
+
   // 4. trunk_tags includes 'be_it' → Be It: accountability cadence
   if (Array.isArray(move.trunk_tags) && move.trunk_tags.includes('be_it')) {
     const accountabilityTask = await findTask('be_it', 'Accountability cadence')
     if (accountabilityTask) {
       const updated = await incrementTierTask(accountabilityTask.id, 1)
       if (updated) reinforcedIds.push(accountabilityTask.id)
+    }
+  }
+
+  // 4b. Experience post-score → Be It: Recognition
+  if (move.experience_post_score) {
+    const recognitionTask = await findTask('be_it', 'Recognition')
+    if (recognitionTask) {
+      // Map post-score (1-3) to tier thresholds: 1→tier1, 2→tier3, 3→tier5
+      const scoreToCount = { 1: 1, 2: 3, 3: 5 }
+      const newCount = scoreToCount[move.experience_post_score] || 1
+      // Only upgrade, never downgrade
+      if (newCount > (recognitionTask.current_count || 0)) {
+        await supabase
+          .from('milestone_tasks')
+          .update({
+            current_count: newCount,
+            current_tier: computeTier(newCount, recognitionTask.tier_thresholds),
+            updated_at: new Date().toISOString(),
+          })
+          .eq('id', recognitionTask.id)
+        reinforcedIds.push(recognitionTask.id)
+      }
+    }
+  }
+
+  // 4c. Distribution post-score → Be It: Media leverage
+  if (move.distribution_post_score) {
+    const mediaTask = await findTask('be_it', 'Media leverage')
+    if (mediaTask) {
+      // Map post-score (1-3) to tier thresholds: 1→tier1, 2→tier3, 3→tier4
+      const scoreToCount = { 1: 1, 2: 3, 3: 4 }
+      const newCount = scoreToCount[move.distribution_post_score] || 1
+      if (newCount > (mediaTask.current_count || 0)) {
+        await supabase
+          .from('milestone_tasks')
+          .update({
+            current_count: newCount,
+            current_tier: computeTier(newCount, mediaTask.tier_thresholds),
+            updated_at: new Date().toISOString(),
+          })
+          .eq('id', mediaTask.id)
+        reinforcedIds.push(mediaTask.id)
+      }
     }
   }
 
@@ -221,6 +291,36 @@ export async function reinforceFromMove(move, userId) {
   }
 
   return reinforcedIds
+}
+
+/**
+ * Set a manual tier task's current_count directly (for user-picked tiers).
+ * Recomputes current_tier from tier_thresholds.
+ * Returns the updated task.
+ */
+export async function setTierLevel(taskId, newCount) {
+  const { data: task } = await supabase
+    .from('milestone_tasks')
+    .select('tier_thresholds')
+    .eq('id', taskId)
+    .single()
+
+  if (!task) return null
+
+  const newTier = computeTier(newCount, task.tier_thresholds)
+
+  const { data } = await supabase
+    .from('milestone_tasks')
+    .update({
+      current_count: newCount,
+      current_tier: newTier,
+      updated_at: new Date().toISOString(),
+    })
+    .eq('id', taskId)
+    .select()
+    .single()
+
+  return data
 }
 
 /**

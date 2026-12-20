@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '../lib/supabaseClient'
-import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask } from '../lib/ambitionService'
+import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel } from '../lib/ambitionService'
 import { hapticLight } from '../lib/haptics'
 
 export default function useAmbitionMilestones(userId) {
@@ -99,6 +99,12 @@ export default function useAmbitionMilestones(userId) {
     togglingRef.current.delete(taskId)
   }, [fetchAll])
 
+  const handleSetTierLevel = useCallback(async (taskId, newCount) => {
+    hapticLight()
+    await setTierLevel(taskId, newCount)
+    await fetchAll()
+  }, [fetchAll])
+
   // Helper: get milestones for the selected quest (per-path + global)
   const getActiveMilestones = useCallback(() => {
     if (!selectedQuestId) return milestones.filter(m => !m.quest_id) // globals only
@@ -123,6 +129,7 @@ export default function useAmbitionMilestones(userId) {
     selectedQuestId, setSelectedQuestId,
     getActiveMilestones, getTasksForMilestone, getLocksForMilestone,
     toggleTask: handleToggleTask,
+    setTierLevel: handleSetTierLevel,
     refresh: fetchAll,
   }
 }
