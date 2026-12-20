@@ -471,3 +471,29 @@
   font-size: 48px;
   opacity: 0.4;
 }
+
+/* ── FAB (create new move) ── */
+.game-map-fab {
+  position: absolute;
+  bottom: calc(80px + env(safe-area-inset-bottom));
+  right: 20px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  border: none;
+  color: var(--text-on-gradient);
+  font-size: 28px;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-accent);
+  z-index: 20;
+  transition: transform 0.15s;
+}
+
+.game-map-fab:active {
+  transform: scale(0.92);
+}

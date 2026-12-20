@@ -2,6 +2,7 @@
 // Full-screen constellation where monopoly_moves render as gems on an SVG canvas.
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { supabase } from '../../lib/supabaseClient'
+import MoveCreator from './MoveCreator'
 import './GameMap.css'
 
 // ── Constants ──────────────────────────────────────────────────────────────
@@ -390,6 +391,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   const [loading, setLoading]       = useState(true)
   const [activeFilter, setFilter]   = useState('all')
   const [selectedGem, setSelected]  = useState(null)
+  const [showCreator, setShowCreator] = useState(false)
 
   // Fetch monopoly_moves on mount / questId change
   useEffect(() => {
@@ -610,6 +612,29 @@ export default function GameMap({ questId, bigAmbition, userId }) {
           ))}
         </div>
       </div>
+
+      {/* FAB — create new move */}
+      <button
+        className="game-map-fab"
+        onClick={() => setShowCreator(true)}
+        aria-label="Create new move"
+      >
+        +
+      </button>
+
+      {/* Move creation flow */}
+      {showCreator && (
+        <MoveCreator
+          userId={userId}
+          questId={questId}
+          onMoveCreated={(move) => {
+            // move.dimension_values is attached by MoveCreator before callback
+            setMoves(prev => [...prev, move])
+            setShowCreator(false)
+          }}
+          onClose={() => setShowCreator(false)}
+        />
+      )}
 
       {/* Bottom sheet (always rendered, open/closed via selectedGem) */}
       <GemSheet gem={selectedGem} onClose={handleCloseSheet} />
