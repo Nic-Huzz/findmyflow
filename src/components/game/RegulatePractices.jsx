@@ -220,7 +220,7 @@ export default function RegulatePractices({ userId, completions, loading: shellL
     }
   }
 
-  const handleReconnectComplete = (q, data) => {
+  const handleReconnectComplete = async (q, data) => {
     setHealingModalQuest(null)
     const isSetup = data?.quest_type === 'weekly_focus_setup' || data?.quest_type === 'peak_state_setup'
     if (isSetup) {
@@ -230,25 +230,29 @@ export default function RegulatePractices({ userId, completions, loading: shellL
       return
     }
     // Save completion for non-setup reconnect quests
-    supabase.from('quest_completions').insert({
-      user_id: userId,
-      quest_id: q.id,
-      quest_category: 'Tune',
-      quest_type: q.type,
-      points_earned: q.points || 3,
-      challenge_instance_id: null,
-      challenge_day: 0,
-      project_id: null,
-      reflection_text: typeof data === 'string' ? data : JSON.stringify(data),
-    }).then(() => {
-      supabase.rpc('increment_scores', {
+    try {
+      const { error } = await supabase.from('quest_completions').insert({
+        user_id: userId,
+        quest_id: q.id,
+        quest_category: 'Tune',
+        quest_type: q.type,
+        points_earned: q.points || 3,
+        challenge_instance_id: null,
+        challenge_day: 0,
+        project_id: null,
+        reflection_text: typeof data === 'string' ? data : JSON.stringify(data),
+      })
+      if (error) throw error
+      await supabase.rpc('increment_scores', {
         p_user_id: userId,
         p_project_id: null,
         p_category: getScoringCategory('Tune'),
         p_points: q.points || 3,
         p_week_start: getWeekStartLocal(),
       }).catch(() => {})
-    })
+    } catch (err) {
+      console.error('Reconnect completion error:', err)
+    }
     hapticSuccess()
     confetti({ particleCount: 50, spread: 45, origin: { y: 0.7 }, ticks: 100, gravity: 1.4, scalar: 0.8 })
     onComplete()

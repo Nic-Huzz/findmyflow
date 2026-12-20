@@ -43,7 +43,8 @@ export default function RegulateExercises({ userId, completions, onComplete }) {
     if (reflectionData) {
       insertData.reflection_text = typeof reflectionData === 'string' ? reflectionData : JSON.stringify(reflectionData)
     }
-    await supabase.from('quest_completions').insert(insertData)
+    const { error } = await supabase.from('quest_completions').insert(insertData)
+    if (error) { console.error('Exercise save error:', error); return }
     await supabase.rpc('increment_scores', {
       p_user_id: userId,
       p_project_id: null,

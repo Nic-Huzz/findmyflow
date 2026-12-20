@@ -186,12 +186,20 @@ export default function RegulateDrainStalls({ userId, onComplete }) {
     if (savingRecovery || !recoveryItem) return
     setSavingRecovery(true)
     try {
+      // Re-fetch current drain_note (regulation flow may have appended [adac]/[rescript] data)
+      const { data: row } = await supabase
+        .from('nervous_system_checkins')
+        .select('drain_note')
+        .eq('id', recoveryItem.id)
+        .single()
+      const currentNote = row?.drain_note || recoveryItem.drain_note
+
       await supabase
         .from('nervous_system_checkins')
         .update({
           recovered_at: new Date().toISOString(),
           drain_note: [
-            recoveryItem.drain_note,
+            currentNote,
             recoveryMinutes ? `[recovery] ${recoveryMinutes}m` : null,
             recoveryActivities.length ? `[activities] ${recoveryActivities.join(', ')}` : null,
             recoveryOther.trim() ? `[other] ${recoveryOther.trim()}` : null,
