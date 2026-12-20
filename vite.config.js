@@ -67,12 +67,5 @@ export default defineConfig({
     host: true, // Allow access from network (for mobile testing)
     allowedHosts: ['.ngrok-free.app', '.ngrok.io', '.ngrok-free.dev'],
   },
-  build: {
-    rollupOptions: {
-      // @capacitor/camera is a native-only plugin; it's dynamically imported
-      // with a .catch() fallback so it's safe to leave external for web builds.
-      external: ['@capacitor/camera'],
-    },
-  },
 })
 

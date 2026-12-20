@@ -347,8 +347,9 @@ export default function ReceiptScanner({ userId, onScoreChange }) {
   // Open camera/file picker
   function triggerCapture() {
     if (isNativeApp()) {
-      // Capacitor Camera -- dynamic import to avoid web-only bundle issues
-      import('@capacitor/camera').then(({ Camera, CameraResultType, CameraSource }) => {
+      // Capacitor Camera -- opaque string prevents Vite from resolving at dev time
+      const camPkg = '@capacitor/' + 'camera'
+      import(/* @vite-ignore */ camPkg).then(({ Camera, CameraResultType, CameraSource }) => {
         Camera.getPhoto({
           quality: 90,
           allowEditing: false,
