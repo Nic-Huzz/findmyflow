@@ -5,6 +5,7 @@ import { supabase } from '../../lib/supabaseClient'
 import MoveCreator from './MoveCreator'
 import PostMoveScorer from './PostMoveScorer'
 import './GameMap.css'
+import './MoveCreator.css'
 
 // ── Constants ──────────────────────────────────────────────────────────────
 
