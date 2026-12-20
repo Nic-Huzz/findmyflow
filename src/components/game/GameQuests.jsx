@@ -11,6 +11,28 @@ import LiveWellCheckin from './LiveWellCheckin'
 import RegulateCheckin from './RegulateCheckin'
 import './GameQuests.css'
 
+// Tracks the user picks manually (all others are auto-reinforced from move data)
+const MANUAL_TRACKS = new Set([
+  'Business model',
+  'Revenue split',
+  'Capital leverage',
+  'Labor leverage',
+  'Code leverage',
+  'Inbound ratio',
+  'Time there',
+])
+
+// Human-readable tier labels for manual tracks (index = tier_thresholds index)
+const MANUAL_TIER_LABELS = {
+  'Business model': ['Employed', 'Per Session', 'Group', 'Digital Product'],
+  'Revenue split': ['0% leveraged', '25% leveraged', '50% leveraged', '75%+ leveraged'],
+  'Capital leverage': ['Bootstrapping', 'Small grants', 'Significant capital', 'OPM'],
+  'Labor leverage': ['Solo', 'Contractors', 'Team with initiative', 'Runs without you'],
+  'Code leverage': ['No product', 'Exists', 'Paying users', 'Growing without you'],
+  'Inbound ratio': ['You chase', '50/50', 'Opportunities find you'],
+  'Time there': ['Trial week', '3 months', 'Based there'],
+}
+
 // Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
 const TYPE_TO_ATTR = {
   be_it:      'be-it',
@@ -166,6 +188,7 @@ function DrillGemCircle({ earned, pct, color, animated }) {
 // ——— Main component ———
 export default function GameQuests({ ambition }) {
   const [expandedMilestoneId, setExpandedMilestoneId] = useState(null)
+  const [expandedTrackId, setExpandedTrackId] = useState(null)
   const [animated, setAnimated] = useState(false)
   const level2Ref = useRef(null)
   const [searchParams, setSearchParams] = useSearchParams()
@@ -240,6 +263,7 @@ export default function GameQuests({ ambition }) {
   const expandedPct     = expandedMax > 0 ? Math.round((expandedEarned / expandedMax) * 100) : 0
 
   const expandedSetupTasks    = expandedTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
+  const expandedCoreTasks     = expandedTasks.filter(t => t.trunk_type === 'core' && t.task_type === 'tier')
   const expandedLearningTasks = expandedTasks.filter(t => t.trunk_type === 'learning')
   const allDisplayedLocks     = expandedLocks // show all locks together
 
@@ -465,6 +489,82 @@ export default function GameQuests({ ambition }) {
               <RegulateCheckin userId={expandedMilestone.user_id} />
             ) : (
               <>
+                {/* CORE tracks section */}
+                {expandedCoreTasks.length > 0 && (
+                  <div className="game-quests-swim-section">
+                    <div className="game-quests-swim-header">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/>
+                      </svg>
+                      <span className="game-quests-swim-label">Core</span>
+                    </div>
+                    <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                      {expandedCoreTasks.map(task => {
+                        const isManual = MANUAL_TRACKS.has(task.label)
+                        const isExpanded = expandedTrackId === task.id
+                        const fillPct = getTierProgressPct(task)
+                        const valueLabel = getTierValueLabel(task)
+                        const tierLabels = MANUAL_TIER_LABELS[task.label]
+                        const thresholds = task.tier_thresholds || []
+
+                        return (
+                          <div key={task.id} className="game-quests-core-track">
+                            <div
+                              className={`game-quests-track-item${isManual ? ' tappable' : ''}`}
+                              onClick={isManual ? () => setExpandedTrackId(isExpanded ? null : task.id) : undefined}
+                            >
+                              <div className="game-quests-track-top-line">
+                                <div className="game-quests-track-name-group">
+                                  <TrackIcon label={task.label} color={expandedCfg.colorVar} size={18} />
+                                  <span className="game-quests-track-name">{task.label}</span>
+                                </div>
+                                <div className="game-quests-track-right">
+                                  <span className="game-quests-track-value">{valueLabel}</span>
+                                  {isManual && (
+                                    <svg className={`game-quests-track-chevron${isExpanded ? ' open' : ''}`} width="14" height="14" viewBox="0 0 24 24">
+                                      <path d="M7 10l5 5 5-5z" fill="currentColor"/>
+                                    </svg>
+                                  )}
+                                  {!isManual && (
+                                    <span className="game-quests-track-auto-badge">auto</span>
+                                  )}
+                                </div>
+                              </div>
+                              <div className="game-quests-track-bar">
+                                <div className="game-quests-track-bar-fill" style={{ width: `${fillPct}%` }} />
+                              </div>
+                            </div>
+
+                            {/* Tier picker (manual tracks only) */}
+                            {isManual && isExpanded && tierLabels && (
+                              <div className="game-quests-tier-picker">
+                                {tierLabels.map((label, i) => {
+                                  const tierValue = thresholds[i] || (i + 1)
+                                  const isActive = (task.current_tier || 0) > i
+                                  return (
+                                    <button
+                                      key={i}
+                                      className={`game-quests-tier-btn${isActive ? ' active' : ''}`}
+                                      onClick={e => {
+                                        e.stopPropagation()
+                                        ambition.setTierLevel(task.id, tierValue)
+                                        setExpandedTrackId(null)
+                                      }}
+                                    >
+                                      <span className="game-quests-tier-num">{i + 1}</span>
+                                      <span className="game-quests-tier-label">{label}</span>
+                                    </button>
+                                  )
+                                })}
+                              </div>
+                            )}
+                          </div>
+                        )
+                      })}
+                    </div>
+                  </div>
+                )}
+
                 {/* TOOLS section */}
                 <div className="game-quests-swim-section">
                   <div className="game-quests-swim-header">
