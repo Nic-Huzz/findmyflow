@@ -19,15 +19,16 @@ Four sections in TuneTab:
 3. **Reconnect Practices** — opens `HealingCompletionModal` for multi-step input
 4. **Rest** — simple checkbox with inline 2-option state check
 
-### Related components imported by TuneTab
-- `RegulationCard` (`src/components/RegulationCard.jsx`) — NS state display
-- `PatternInterruptFlow` (`src/components/PatternInterruptFlow.jsx`)
-- `ADACFlow` (`src/components/ADACFlow.jsx`)
-- `TripleWarmerFlow` (`src/components/TripleWarmerFlow.jsx`)
-- `GarbageCanFlow` (`src/components/GarbageCanFlow.jsx`)
-- `HealingCompletionModal` (`src/components/HealingCompletionModal.jsx`)
+### Related components imported by TuneTab (with line counts)
+- `RegulationCard` (`src/components/RegulationCard.jsx`, 81 lines) — NS state display
+- `PatternInterruptFlow` (`src/components/PatternInterruptFlow.jsx`, 144 lines)
+- `ADACFlow` (`src/components/ADACFlow.jsx`, 189 lines)
+- `TripleWarmerFlow` (`src/components/TripleWarmerFlow.jsx`, 156 lines)
+- `GarbageCanFlow` (`src/components/GarbageCanFlow.jsx`, 230 lines)
+- `HealingCompletionModal` (`src/components/HealingCompletionModal.jsx`, 149 lines)
 - `QuadrantCard` (`src/components/level/QuadrantCard.jsx`)
-- `REGULATION_EXERCISES` from `src/lib/nervousSystemConstants.js`
+- `REGULATION_EXERCISES` from `src/lib/nervousSystemConstants.js` (82 lines)
+- `DailyCheckin` (`src/components/DailyCheckin.jsx`, 224 lines)
 
 ### Related data
 - `src/components/DailyCheckin.jsx` + `.css` — daily check-in component
@@ -40,27 +41,19 @@ Four sections in TuneTab:
 - `src/components/game/GameQuests.jsx` — Regulate currently renders the standard Tools/Learning/Locks L2 (should render a custom component instead, like Live Well does)
 - The conditional pattern already exists: `expandedType === 'live_well'` renders `LiveWellCheckin`. Add `expandedType === 'regulate'` to render `RegulateCheckin`.
 
-## Key design decisions to make during brainstorm
+## Design decisions
 
-1. **What moves, what stays?** The Tune tab has 4 sections. Which belong in Regulate vs elsewhere?
-   - Daily Practices (6 items) → Regulate? Or some feed Live Well branches?
-   - Reconnect Practices → Regulate (healing/NS regulation)
-   - Rest → Live Well Sleep branch? Or Regulate?
-   - Today's Experiences → This might belong on a different tab (Courage?) or in the per-path milestones
+### RESOLVED (the user has ruled on these, don't re-ask)
 
-2. **Reuse vs rebuild?** TuneTab.jsx is 1557 lines with its own state management, data fetching, and UI patterns. Options:
-   - Extract and re-import the same components into `RegulateCheckin`
-   - Build fresh components that read the same data but use the game's bioluminescent theme
-   - Hybrid: reuse the logic/hooks, rebuild the UI
+1. **ALL of the Tune tab feeds Regulate.** The user said "all of the tune tab fields feeds the regulate milestone." Don't split content between Regulate and Live Well. All 4 sections move into Regulate's L2.
+2. **Keep `/7-day-challenge` running in parallel.** The spec (section 17.1) says "build on new routes alongside existing app, swap when ready." Don't remove or modify the Tune tab. The game reads the same data.
+3. **Bioluminescent theme.** Regulate L2 uses the game's dark theme, not the existing Tune tab's styles. Reuse logic/hooks but rebuild the UI with `.game-regulate-` prefixed CSS, same pattern as `LiveWellCheckin`.
 
-3. **Data sources.** The Tune tab reads from `nervous_system_checkins`, `experience_checkins`, and inline state. The Regulate milestone should derive its progress from this data:
-   - % time in ventral/vibe rise (from `nervous_system_checkins.after_state`)
-   - Regulation exercise completion (ADAC, Triple Warmer, Garbage Can)
-   - Daily practice streak
+### OPEN (decide during brainstorm)
 
-4. **Should `/7-day-challenge` Tune tab be removed after migration?** Or keep both until the full navigation swap? The spec (section 17.1) says build on new routes alongside existing app, swap when ready.
-
-5. **The 3 regulation exercise flows (ADACFlow, TripleWarmerFlow, GarbageCanFlow) already exist.** How should they launch from the game — modal overlay? Navigate to existing route? Inline in the drill-down?
+1. **Reuse vs rebuild depth.** The exercise flows (ADAC, Triple Warmer, Garbage Can) are 189/156/230 lines each with their own styling. Options: (a) render them as modal overlays from the game, (b) navigate to existing routes, (c) build lightweight versions. The user should see the existing flows to decide.
+2. **How to show NS state.** `RegulationCard` (81 lines) exists but uses light-theme styling. Rebuild for bioluminescent, or wrap with theme override?
+3. **Regulate progress metric.** The spec says "Tiers TBC (% time in ventral/vibe rise)" but the data is in `nervous_system_checkins.after_state`. What counts as "in range" for the Regulate milestone?
 
 ## What the Regulate L2 should show (proposed)
 
@@ -98,6 +91,16 @@ Continue on `feat/ambition-game`.
 7. `src/components/game/GameQuests.jsx` — where RegulateCheckin will be wired (see the Live Well pattern at `expandedType === 'live_well'`)
 8. `src/components/game/LiveWellCheckin.jsx` — reference for the custom L2 pattern
 9. `docs/superpowers/specs/2026-12-19-ambition-game-design.md` — section 3.3 (Regulate milestone), section 9.1 (what the game absorbs)
+
+## Lessons from the Ambition Game session (avoid these traps)
+
+1. **Don't skip brainstorm → spec → plan.** Dispatching agents with inline prompts (no plan) produces code with bugs that take longer to fix than writing the plan would have taken.
+2. **Full code blocks in the plan, not prose bullet points.** Plans with "implement these 8 requirements" produced worse code than plans with the actual JSX to copy.
+3. **Gun-to-head the plan before executing.** Self-review catches real issues every time.
+4. **CSS: define component-level tokens for any rgba/hex values.** Pattern: `.game-foo { --foo-cyan: rgba(...) }` then `var(--foo-cyan)`.
+5. **No em dashes in user-facing strings.** Use commas, parentheses, or rephrase.
+6. **Agents switch branches silently.** Always verify `git branch --show-current` before committing.
+7. **When modifying existing files: search for the insertion point by content pattern, not line number.** Line numbers shift after every edit.
 
 ## Process
 
