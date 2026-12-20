@@ -77,28 +77,64 @@ function starPoints(cx, cy, outerR, innerR = outerR * 0.4, numPoints = 5) {
   return pts.join(' ')
 }
 
-// Derive gem X (business scale) + Y (aliveness) from move data
+// Derive gem X (business scale) + Y (remarkability + courage) from move data
 function computeGemCoords(move) {
   // X = business scale (revenue + people log scale)
-  const revenue = move.revenue_actual || 0
-  const people  = move.people_actual || 0
+  // Use actuals if available (completed), otherwise targets
+  const revenue = move.revenue_actual || move.revenue_target || 0
+  const people  = move.people_actual || move.audience_size || move.people_target || 0
   const x = Math.min(100,
     (Math.log10(revenue + 1) + Math.log10(people + 1)) * 15
   )
 
-  // Y = aliveness: average of three scores (1-5), scaled 0-100
-  const u = move.uniqueness_score || 0
-  const s = move.shareability_score || 0
-  const sim = move.simplicity_score || 0
-  const hasScores = u + s + sim > 0
+  // Y = remarkability (avg of 4 pre-scores, normalized 0-1)
+  //   + courage (avg of 6 dome dimensions, normalized 0-1)
+  //   scaled to 0-100 for the SVG coordinate space
+
+  // Remarkability component
+  const expPre  = move.experience_pre_score || 0
+  const kpiPre  = move.kpi_pre_score || 0
+  const distPre = move.distribution_pre_score || 0
+  const resPre  = move.results_pre_score || 0
+  const hasRemarkability = expPre + kpiPre + distPre + resPre > 0
+
+  let remarkability = 0
+  if (hasRemarkability) {
+    const parts = []
+    if (expPre)  parts.push((expPre - 1) / 3)   // 1-4 scale
+    if (kpiPre)  parts.push((kpiPre - 1) / 2)   // 1-3 scale
+    if (distPre) parts.push((distPre - 1) / 2)  // 1-3 scale
+    if (resPre)  parts.push((resPre - 1) / 2)   // 1-3 scale
+    remarkability = parts.reduce((a, b) => a + b, 0) / parts.length
+  }
+
+  // Courage component — from groan_challenge dimension_values
+  // Dimensions: vulnerability(1-5), identity(1-5), context(1-5),
+  //             stakes(1-4), rarity(1-5), biz_commitment(1-4)
+  // People + Money excluded (already in X axis)
+  const dv = move.dimension_values || {}
+  const courageDims = [
+    dv.vulnerability  ? (dv.vulnerability - 1) / 4 : null,
+    dv.identity       ? (dv.identity - 1) / 4 : null,
+    dv.context        ? (dv.context - 1) / 4 : null,
+    dv.stakes         ? (dv.stakes - 1) / 3 : null,
+    dv.rarity         ? (dv.rarity - 1) / 4 : null,
+    dv.business_commitment ? (dv.business_commitment - 1) / 3 : null,
+  ].filter(v => v !== null)
+
+  const courage = courageDims.length > 0
+    ? courageDims.reduce((a, b) => a + b, 0) / courageDims.length
+    : 0
+
   let y
-  if (hasScores) {
-    y = Math.round(((u + s + sim) / 3) * 20) // 1-5 avg * 20 → 20-100
+  if (hasRemarkability || courageDims.length > 0) {
+    // (remarkability + courage) * 50 maps 0-2 → 0-100
+    y = Math.round((remarkability + courage) * 50)
   } else {
-    // Scatter with mild structure if no score data — deterministic so gems don't jump on re-render
+    // Fallback: deterministic scatter for moves with no score data
     const hash = parseInt(move.id.replace(/-/g, '').slice(-8), 16)
-    const pseudoRandom = (hash % 60) / 60  // 0–1 range
-    y = Math.round(10 + pseudoRandom * 60)  // 10–70 range
+    const pseudoRandom = (hash % 60) / 60
+    y = Math.round(10 + pseudoRandom * 60)
   }
 
   return { x: Math.round(x), y: Math.max(2, Math.min(98, y)) }
@@ -261,8 +297,12 @@ function GemSheet({ gem, onClose }) {
   const primaryTrunk = gem.trunk_tags?.[0] || 'get_paid'
   const scoreClass   = TRUNK_SCORE_CLASS[primaryTrunk] || 'gold'
 
-  const scoreKeys   = ['uniqueness_score', 'shareability_score', 'simplicity_score']
-  const scoreLabels = ['Unique', 'Share', 'Simple']
+  const hasPostScores = gem.experience_post_score || gem.kpi_post_score || gem.distribution_post_score || gem.results_post_score
+  const scoreKeys   = hasPostScores
+    ? ['experience_post_score', 'kpi_post_score', 'distribution_post_score', 'results_post_score']
+    : ['experience_pre_score', 'kpi_pre_score', 'distribution_pre_score', 'results_pre_score']
+  const scoreLabels = ['Experience', 'KPI', 'Distribution', 'Results']
+  const maxScores   = hasPostScores ? [3, 3, 3, 3] : [4, 3, 3, 3]
 
   const revenueStr = (gem.revenue_actual || 0) > 0
     ? `$${(gem.revenue_actual).toLocaleString()}`
@@ -311,11 +351,12 @@ function GemSheet({ gem, onClose }) {
             <div className="game-map-scores">
               {scoreKeys.map((key, i) => {
                 const val = gem[key] || 0
+                const max = maxScores[i]
                 return (
                   <div key={key} className="game-map-score-item">
                     <div className="game-map-score-label">{scoreLabels[i]}</div>
                     <div className="game-map-score-dots">
-                      {Array.from({ length: 5 }, (_, d) => (
+                      {Array.from({ length: max }, (_, d) => (
                         <div
                           key={d}
                           className={`game-map-score-dot${d < val ? ` filled ${scoreClass}` : ''}`}
@@ -359,11 +400,15 @@ export default function GameMap({ questId, bigAmbition, userId }) {
     setLoading(true)
     supabase
       .from('monopoly_moves')
-      .select('*')
+      .select('*, groan_challenges(dimension_values)')
       .eq('user_id', userId)
       .eq('quest_id', questId)
       .then(({ data }) => {
-        setMoves(data || [])
+        const enriched = (data || []).map(m => ({
+          ...m,
+          dimension_values: m.groan_challenges?.dimension_values || {},
+        }))
+        setMoves(enriched)
         setLoading(false)
       })
   }, [userId, questId])
@@ -524,7 +569,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
           className="game-map-axis-label"
           transform="rotate(-90, 12, 400)"
         >
-          Aliveness →
+          Remarkability + Courage →
         </text>
 
         {/* Gems */}
