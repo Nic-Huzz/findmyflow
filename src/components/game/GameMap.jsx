@@ -336,7 +336,7 @@ function GemSheet({ gem, onClose, onRequestPostScore }) {
         </div>
         <div className="game-map-sheet-body">
           <div className="game-map-sheet-header">
-            <div className="game-map-sheet-name">{gem.gem_name}</div>
+            <div className="game-map-sheet-name">{gem.gem_name || gem.description}</div>
             <button className="game-map-sheet-close" onClick={onClose}>×</button>
           </div>
 
@@ -430,7 +430,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       .then(({ data }) => {
         const enriched = (data || []).map(m => ({
           ...m,
-          dimension_values: m.groan_challenges?.dimension_values || {},
+          dimension_values: (Array.isArray(m.groan_challenges) ? m.groan_challenges[0] : m.groan_challenges)?.dimension_values || {},
         }))
         setMoves(enriched)
         setLoading(false)

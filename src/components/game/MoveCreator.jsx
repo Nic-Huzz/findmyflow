@@ -159,6 +159,7 @@ export default function MoveCreator({ userId, questId, onMoveCreated, onClose })
           groan_challenge_id: challenge.id,
           quest_id: questId,
           description: description.trim(),
+          gem_name: description.trim(),
           experience_pre_score: experienceScore,
           kpi_pre_score: kpiScore,
           distribution_pre_score: distributionScore,
