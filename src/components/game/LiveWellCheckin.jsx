@@ -1,6 +1,6 @@
 // src/components/game/LiveWellCheckin.jsx
 import { useState, useEffect, useRef, useCallback } from 'react'
-import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins, fetchWeekCheckins } from '../../lib/branchCheckinService'
+import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins, fetchWeekCheckins, fetchMonthCheckins } from '../../lib/branchCheckinService'
 import { hapticLight } from '../../lib/haptics'
 import './LiveWellCheckin.css'
 
@@ -20,6 +20,80 @@ function isInRange(branch, value, rawData) {
   return null // movement, bonds: no threshold yet, show neutral
 }
 
+function pearson(pairs) {
+  const n = pairs.length
+  let sumX = 0, sumY = 0, sumXY = 0, sumX2 = 0, sumY2 = 0
+  for (const [x, y] of pairs) {
+    sumX += x; sumY += y; sumXY += x * y; sumX2 += x * x; sumY2 += y * y
+  }
+  const num = n * sumXY - sumX * sumY
+  const den = Math.sqrt((n * sumX2 - sumX * sumX) * (n * sumY2 - sumY * sumY))
+  return den === 0 ? 0 : num / den
+}
+
+function computeInsights(data) {
+  const days = [...new Set(data.map(d => d.checkin_date))]
+  if (days.length < 14) return []
+
+  const insights = []
+  const branches = ['movement', 'sleep', 'bonds', 'leisure']
+
+  const dayMap = {}
+  for (const d of data) {
+    if (!dayMap[d.checkin_date]) dayMap[d.checkin_date] = {}
+    dayMap[d.checkin_date][d.branch] = d.value
+  }
+
+  // Pairwise correlation
+  for (let i = 0; i < branches.length; i++) {
+    for (let j = i + 1; j < branches.length; j++) {
+      const a = branches[i], b = branches[j]
+      const pairs = days
+        .filter(d => dayMap[d]?.[a] != null && dayMap[d]?.[b] != null)
+        .map(d => [dayMap[d][a], dayMap[d][b]])
+      if (pairs.length < 10) continue
+
+      const r = pearson(pairs)
+      if (Math.abs(r) > 0.3) {
+        const aName = a.charAt(0).toUpperCase() + a.slice(1)
+        const bName = b.charAt(0).toUpperCase() + b.slice(1)
+        if (r > 0) {
+          insights.push(`On days you have more ${aName}, your ${bName} tends to be higher too.`)
+        } else {
+          insights.push(`On days you have more ${aName}, your ${bName} tends to drop.`)
+        }
+      }
+    }
+  }
+
+  // Weekday vs weekend patterns
+  for (const branch of branches) {
+    const weekday = [], weekend = []
+    for (const day of days) {
+      const v = dayMap[day]?.[branch]
+      if (v == null) continue
+      const dow = new Date(day).getDay()
+      if (dow === 0 || dow === 6) weekend.push(v)
+      else weekday.push(v)
+    }
+    if (weekday.length < 5 || weekend.length < 2) continue
+    const wdAvg = weekday.reduce((s, v) => s + v, 0) / weekday.length
+    const weAvg = weekend.reduce((s, v) => s + v, 0) / weekend.length
+    const delta = Math.abs(wdAvg - weAvg)
+    const max = Math.max(wdAvg, weAvg) || 1
+    if (delta / max > 0.2) {
+      const name = branch.charAt(0).toUpperCase() + branch.slice(1)
+      if (wdAvg > weAvg) {
+        insights.push(`Your ${name} is higher on weekdays than weekends.`)
+      } else {
+        insights.push(`Your ${name} is higher on weekends than weekdays.`)
+      }
+    }
+  }
+
+  return insights.slice(0, 2)
+}
+
 export default function LiveWellCheckin({ userId }) {
   const [movement, setMovement] = useState(50)
   const [sleepRested, setSleepRested] = useState(null)
@@ -31,6 +105,7 @@ export default function LiveWellCheckin({ userId }) {
   const [weekData, setWeekData] = useState([])
   const [loading, setLoading] = useState(true)
   const [glowBranch, setGlowBranch] = useState(null)
+  const [insights, setInsights] = useState([])
   const saveTimers = useRef({})
 
   // Cleanup pending debounce timers on unmount
@@ -50,6 +125,30 @@ export default function LiveWellCheckin({ userId }) {
       setYesterdayData(yesterday)
       setWeekData(week)
       setHasCheckedInToday(today.length > 0)
+
+      // Only compute insights weekly (recalculate weekly, not on every render)
+      const INSIGHTS_KEY = `checkin-insights-${userId}`
+      const INSIGHTS_TTL = 7 * 24 * 60 * 60 * 1000 // 7 days
+      const cached = localStorage.getItem(INSIGHTS_KEY)
+      let cachedInsights = null
+      if (cached) {
+        try {
+          const parsed = JSON.parse(cached)
+          if (Date.now() - parsed.ts < INSIGHTS_TTL) {
+            cachedInsights = parsed.insights
+          }
+        } catch {}
+      }
+
+      if (cachedInsights) {
+        setInsights(cachedInsights)
+      } else {
+        const monthData = await fetchMonthCheckins(userId)
+        const result = computeInsights(monthData)
+        setInsights(result)
+        localStorage.setItem(INSIGHTS_KEY, JSON.stringify({ ts: Date.now(), insights: result }))
+      }
+
       for (const c of today) {
         if (c.branch === 'movement') setMovement(c.value ?? 50)
         if (c.branch === 'sleep') {
@@ -316,6 +415,14 @@ export default function LiveWellCheckin({ userId }) {
           </div>
         ))}
       </div>
+      {insights.length > 0 && (
+        <div className="game-checkin-section" style={{ marginTop: 12 }}>
+          <div className="game-checkin-section-header">Patterns</div>
+          {insights.map((text, i) => (
+            <div key={i} className="game-checkin-reading">{text}</div>
+          ))}
+        </div>
+      )}
     </div>
   )
 }
