@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
+import { fetchTodayCheckins } from '../../lib/branchCheckinService'
 import './GameHome.css'
 
 // Equalizer segment colours per column (darkest at bottom, lightest at top)
@@ -23,15 +24,6 @@ const TYPE_TO_COL = {
 
 // Column render order
 const COLUMNS = ['be_it', 'master_it', 'get_paid', 'live_there']
-
-// Placeholder Live Well bar data
-const LIVE_WELL_BARS = [
-  { label: 'M', height: 22, good: true },
-  { label: 'E', height: 14, good: false },
-  { label: 'S', height: 26, good: true },
-  { label: 'B', height: 18, good: true },
-  { label: 'L', height: 10, good: false },
-]
 
 function computeProgress(milestoneId, getTasksForMilestone) {
   const mTasks = getTasksForMilestone(milestoneId)
@@ -84,6 +76,13 @@ export default function GameHome({ ambition, userId }) {
   const [activePanel, setActivePanel] = useState(null)
   const [pathDropdownOpen, setPathDropdownOpen] = useState(false)
   const [animated, setAnimated] = useState(false)
+  const [liveWellBars, setLiveWellBars] = useState([
+    { label: 'M', height: 4, good: false },
+    { label: 'E', height: 4, good: false },
+    { label: 'S', height: 4, good: false },
+    { label: 'B', height: 4, good: false },
+    { label: 'L', height: 4, good: false },
+  ])
   const dropdownRef = useRef(null)
 
   // Fetch user stage + profile data
@@ -113,6 +112,43 @@ export default function GameHome({ ambition, userId }) {
     const timer = setTimeout(() => setAnimated(true), 100)
     return () => clearTimeout(timer)
   }, [])
+
+  // Fetch today's Live Well check-ins and map to bar format
+  useEffect(() => {
+    if (!userId) return
+    fetchTodayCheckins(userId).then(checkins => {
+      const BRANCH_MAP = [
+        { key: 'movement', label: 'M' },
+        { key: 'nourishment', label: 'E' },
+        { key: 'sleep', label: 'S' },
+        { key: 'bonds', label: 'B' },
+        { key: 'leisure', label: 'L' },
+      ]
+      const bars = BRANCH_MAP.map(b => {
+        const c = checkins.find(ci => ci.branch === b.key)
+        if (!c || c.value === null) return { label: b.label, height: 4, good: false }
+        let height, good
+        if (b.key === 'movement') {
+          height = Math.max(4, Math.round((c.value / 100) * 28))
+          good = false // no researched threshold
+        } else if (b.key === 'sleep') {
+          height = Math.max(4, Math.round((c.value / 100) * 28))
+          good = c.raw_data?.rested === true
+        } else if (b.key === 'bonds') {
+          height = Math.max(4, Math.round((c.value / 8) * 28))
+          good = false // no researched threshold
+        } else if (b.key === 'leisure') {
+          height = Math.max(4, Math.round((c.value / 100) * 28))
+          good = c.value > 50 // play > consumption
+        } else {
+          height = 4 // nourishment placeholder
+          good = false
+        }
+        return { label: b.label, height, good }
+      })
+      setLiveWellBars(bars)
+    })
+  }, [userId])
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -212,7 +248,7 @@ export default function GameHome({ ambition, userId }) {
         {/* Live Well */}
         <div className="game-home-health-section">
           <div className="game-home-live-well-bars">
-            {LIVE_WELL_BARS.map(b => (
+            {liveWellBars.map(b => (
               <div key={b.label} className="game-home-lw-bar-wrap">
                 <div
                   className={`game-home-lw-bar ${b.good ? 'good' : 'bad'}`}
