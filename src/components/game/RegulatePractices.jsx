@@ -425,7 +425,76 @@ export default function RegulatePractices({ userId, completions, loading: shellL
       <div className="game-regulate-section-header">Daily Practices</div>
       {groups.map(g => renderSubgroup(g.key, g.label, g.labelClass, g.icon, g.practices, g.scoreLabel))}
 
-      {/* Task 5b adds: info popup, HealingCompletionModal, guided flows (Triple Warmer, Garbage Can) */}
+      {/* Practice info popup */}
+      {infoQuest && (
+        <div className="game-regulate-info-overlay" onClick={() => setInfoQuest(null)}>
+          <div className="game-regulate-info-modal" onClick={e => e.stopPropagation()}>
+            <div style={{ fontWeight: 700, fontSize: 15, color: 'var(--text-primary)', marginBottom: 8 }}>{infoQuest.name}</div>
+            <div style={{ fontSize: 13, color: 'var(--text-secondary)', lineHeight: 1.6 }}>{infoQuest.description}</div>
+            <button
+              style={{ marginTop: 16, width: '100%', padding: 12, border: 'none', borderRadius: 10, background: 'var(--gradient-primary)', color: 'var(--text-on-accent)', fontWeight: 700, fontSize: 14, cursor: 'pointer' }}
+              onClick={() => setInfoQuest(null)}
+            >Got it</button>
+          </div>
+        </div>
+      )}
+
+      {/* HealingCompletionModal for reconnect quests */}
+      {healingModalQuest && (
+        <HealingCompletionModal
+          quest={healingModalQuest}
+          userId={userId}
+          weeklyFocus={weeklyFocus}
+          onComplete={handleReconnectComplete}
+          onClose={() => setHealingModalQuest(null)}
+        />
+      )}
+
+      {/* Guided flows */}
+      {guidedFlowId === 'practice_triple_warmer' && (
+        <TripleWarmerFlow
+          userId={userId}
+          onComplete={async () => {
+            await handleInlineComplete({ id: 'practice_triple_warmer', type: 'Practice', points: 5 })
+            setGuidedFlowId(null)
+          }}
+          onClose={() => setGuidedFlowId(null)}
+        />
+      )}
+      {guidedFlowId === 'safety_garbage_can' && (
+        <GarbageCanFlow
+          userId={userId}
+          onComplete={async (reflectionData) => {
+            try {
+              await supabase.from('quest_completions').insert({
+                user_id: userId,
+                quest_id: 'safety_garbage_can',
+                quest_category: 'Tune',
+                quest_type: 'Reconnect',
+                points_earned: 4,
+                challenge_instance_id: null,
+                challenge_day: 0,
+                project_id: null,
+                reflection_text: JSON.stringify(reflectionData),
+              })
+              await supabase.rpc('increment_scores', {
+                p_user_id: userId,
+                p_project_id: null,
+                p_category: getScoringCategory('Tune'),
+                p_points: 4,
+                p_week_start: getWeekStartLocal(),
+              })
+            } catch (err) {
+              console.error('Garbage Can save error:', err)
+            }
+            hapticSuccess()
+            confetti({ particleCount: 80, spread: 60, origin: { y: 0.5 } })
+            setGuidedFlowId(null)
+            onComplete()
+          }}
+          onClose={() => setGuidedFlowId(null)}
+        />
+      )}
     </div>
   )
 }
