@@ -187,8 +187,11 @@ export default function GameHome({ ambition, userId }) {
         } else if (b.key === 'leisure') {
           height = Math.max(4, Math.round((c.value / 100) * 28))
           good = c.value > 50 // play > consumption
+        } else if (b.key === 'nourishment') {
+          height = Math.max(4, Math.round((c.value / 100) * 28))
+          good = c.value >= 70
         } else {
-          height = 4 // nourishment placeholder
+          height = 4
           good = false
         }
         return { label: b.label, height, good }

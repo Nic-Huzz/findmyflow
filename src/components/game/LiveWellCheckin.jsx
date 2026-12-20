@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins, fetchWeekCheckins, fetchMonthCheckins } from '../../lib/branchCheckinService'
 import { hapticLight } from '../../lib/haptics'
+import ReceiptScanner from './ReceiptScanner'
 import './LiveWellCheckin.css'
 
 const PLAY_ACTIVITIES = ['Sport or dance', 'Games with people', 'Made something', 'Long conversation', 'Nap']
@@ -17,6 +18,7 @@ function isInRange(branch, value, rawData) {
   if (value === null || value === undefined) return null
   if (branch === 'sleep') return rawData?.rested === true // rested is the signal, not hours
   if (branch === 'leisure') return value > 50 // play > consumption
+  if (branch === 'nourishment') return value >= 40 // existing dot UI has no neutral state; < 40 = bad, >= 40 = good. Score number coloring (green/amber/red) provides finer distinction.
   return null // movement, bonds: no threshold yet, show neutral
 }
 
@@ -385,10 +387,11 @@ export default function LiveWellCheckin({ userId }) {
   // History strip data
   const historyDays = Array.from({ length: 7 }, (_, i) => daysAgoStr(6 - i))
   const historyRows = [
-    { key: 'movement', label: 'M' },
-    { key: 'sleep',    label: 'S' },
-    { key: 'bonds',    label: 'B' },
-    { key: 'leisure',  label: 'L' },
+    { key: 'movement',    label: 'M' },
+    { key: 'nourishment', label: 'N' },
+    { key: 'sleep',       label: 'S' },
+    { key: 'bonds',       label: 'B' },
+    { key: 'leisure',     label: 'L' },
   ]
 
   return (
@@ -397,7 +400,19 @@ export default function LiveWellCheckin({ userId }) {
         <button className="game-checkin-same-btn" onClick={copyYesterday}>Same as yesterday</button>
       )}
       {sections.map(fn => fn())}
-      <div className="game-checkin-placeholder">Scan a receipt to score your food (coming soon)</div>
+      <div className="game-checkin-section" key="nourishment">
+        <div className={`game-checkin-section-header${glowBranch === 'nourishment' ? ' glow' : ''}`}>
+          Nourishment
+        </div>
+        <ReceiptScanner
+          userId={userId}
+          onScoreChange={() => {
+            setGlowBranch('nourishment')
+            setTimeout(() => { if (mountedRef.current) setGlowBranch(null) }, 600)
+            setHasCheckedInToday(true)
+          }}
+        />
+      </div>
       <div className="game-checkin-history">
         <div className="game-checkin-history-title">This week</div>
         {historyRows.map(({ key, label }) => (
