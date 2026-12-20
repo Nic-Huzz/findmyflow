@@ -76,6 +76,8 @@ export default function GameHome({ ambition, userId }) {
   const [activePanel, setActivePanel] = useState(null)
   const [pathDropdownOpen, setPathDropdownOpen] = useState(false)
   const [animated, setAnimated] = useState(false)
+  const [regulatePct, setRegulatePct] = useState(null)
+  const [streakDays, setStreakDays] = useState(null)
   const [liveWellBars, setLiveWellBars] = useState([
     { label: 'M', height: 4, good: false },
     { label: 'E', height: 4, good: false },
@@ -103,6 +105,51 @@ export default function GameHome({ ambition, userId }) {
       ])
       setStageData(stage)
       setProfile(prof)
+
+      // Regulate %: ventral/vibe_rise rate over last 7 days
+      const weekAgo = new Date()
+      weekAgo.setDate(weekAgo.getDate() - 7)
+      const { data: nsCheckins } = await supabase
+        .from('nervous_system_checkins')
+        .select('after_state')
+        .eq('user_id', userId)
+        .gte('created_at', weekAgo.toISOString())
+      if (nsCheckins && nsCheckins.length > 0) {
+        const ventral = nsCheckins.filter(c => c.after_state === 'vibe_rise' || c.after_state === 'ventral').length
+        setRegulatePct(Math.round((ventral / nsCheckins.length) * 100))
+      }
+
+      // Streak: consecutive days with quest completions (same logic as useChallengeData)
+      const { data: completions } = await supabase
+        .from('quest_completions')
+        .select('completed_at')
+        .eq('user_id', userId)
+        .not('completed_at', 'is', null)
+        .order('completed_at', { ascending: false })
+        .limit(200)
+      if (completions && completions.length > 0) {
+        const fmtDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+        const dates = new Set(completions.map(c => fmtDate(new Date(c.completed_at))))
+        let streak = 0
+        let missesUsed = 0
+        const checkDate = new Date()
+        for (let i = 0; i < 200; i++) {
+          const dateKey = fmtDate(checkDate)
+          if (dates.has(dateKey)) {
+            streak++
+            missesUsed = 0
+            checkDate.setDate(checkDate.getDate() - 1)
+          } else if (i === 0) {
+            checkDate.setDate(checkDate.getDate() - 1)
+          } else if (missesUsed < 1) {
+            missesUsed++
+            checkDate.setDate(checkDate.getDate() - 1)
+          } else {
+            break
+          }
+        }
+        setStreakDays(streak)
+      }
     }
     fetchUserData()
   }, [userId])
@@ -268,7 +315,7 @@ export default function GameHome({ ambition, userId }) {
               <div className="game-home-pulse-ring" />
               <div className="game-home-pulse-dot" />
             </div>
-            <span className="game-home-regulate-val">72%</span>
+            <span className="game-home-regulate-val">{regulatePct !== null ? `${regulatePct}%` : '--'}</span>
           </div>
           <div className="game-home-health-label">Regulate</div>
         </div>
@@ -279,7 +326,7 @@ export default function GameHome({ ambition, userId }) {
             <span className="game-home-streak-flame">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--accent-gold)"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg>
             </span>
-            <span className="game-home-streak-val">12 days</span>
+            <span className="game-home-streak-val">{streakDays !== null ? `${streakDays} day${streakDays !== 1 ? 's' : ''}` : '--'}</span>
           </div>
           <div className="game-home-health-label">Streak</div>
         </div>
