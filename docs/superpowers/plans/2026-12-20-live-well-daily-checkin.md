@@ -483,20 +483,195 @@ All classes prefixed `.game-checkin-`. Define component-level color tokens on `.
 
 - [ ] **Step 2: Create LiveWellCheckin.jsx (Movement, Sleep, Bonds only)**
 
-Create the component with the 3 slider sections + nourishment placeholder. No Leisure or history yet (Task 3b adds those).
+Create `src/components/game/LiveWellCheckin.jsx`. No Leisure or history yet (Task 3b adds those).
 
-Key implementation details:
+```jsx
+// src/components/game/LiveWellCheckin.jsx
+import { useState, useEffect, useRef, useCallback } from 'react'
+import { saveBranchCheckin, batchSaveBranchCheckins, fetchTodayCheckins, fetchYesterdayCheckins } from '../../lib/branchCheckinService'
+import { hapticLight } from '../../lib/haptics'
+import './LiveWellCheckin.css'
 
-1. **State:** `movement` (number 0-100), `sleepRested` (null | boolean), `sleepHours` (number 0-11), `bonds` (number 0-8), `hasCheckedInToday` (boolean), `yesterdayData` (array), `loading` (boolean), `glowBranch` (string | null)
-2. **Debounce refs:** `saveTimers = useRef({})` for per-branch debounce
-3. **Cleanup effect:** Return `() => Object.values(saveTimers.current).forEach(clearTimeout)` from a useEffect to cancel pending saves on unmount
-4. **debouncedSave callback:** `clearTimeout(saveTimers.current[branch])` then `setTimeout(async () => { await saveBranchCheckin(...); hapticLight(); setGlowBranch(branch); setTimeout(() => setGlowBranch(null), 600); setHasCheckedInToday(true) }, 500)`
-5. **Mount effect:** Fetch today + yesterday via `Promise.all([fetchTodayCheckins, fetchYesterdayCheckins])`. Restore today's values into state. Set `hasCheckedInToday` based on today.length.
-6. **"Same as yesterday" button:** Only show when `!hasCheckedInToday && yesterdayData?.length > 0`. On click, build an entries array from yesterdayData and call `batchSaveBranchCheckins(userId, entries)` (one batch call, one `hapticLight()` after it resolves, no per-branch glow animation). Set all state values from yesterday's data. Set `hasCheckedInToday = true`.
-7. **Time-of-day ordering:** `new Date().getHours() < 12` = Sleep first, then Movement, Bonds. Otherwise Movement, Bonds, Sleep.
-8. **Sleep bar height for Home tab:** Sleep value includes hours info. Save `value` as: `sleepRested ? Math.round((sleepHours / 11) * 100) : 0`. This makes it proportional like the other bars, not binary. `raw_data` still stores `{ rested, hours }` for the full picture.
+export default function LiveWellCheckin({ userId }) {
+  const [movement, setMovement] = useState(50)
+  const [sleepRested, setSleepRested] = useState(null)
+  const [sleepHours, setSleepHours] = useState(7)
+  const [bonds, setBonds] = useState(2)
+  const [hasCheckedInToday, setHasCheckedInToday] = useState(false)
+  const [yesterdayData, setYesterdayData] = useState(null)
+  const [loading, setLoading] = useState(true)
+  const [glowBranch, setGlowBranch] = useState(null)
+  const saveTimers = useRef({})
 
-Render: Movement slider, Sleep (yes/no + hours slider with green band), Bonds slider, Nourishment placeholder.
+  // Cleanup pending debounce timers on unmount
+  useEffect(() => {
+    return () => Object.values(saveTimers.current).forEach(clearTimeout)
+  }, [])
+
+  // Load existing data on mount
+  useEffect(() => {
+    if (!userId) return
+    async function load() {
+      const [today, yesterday] = await Promise.all([
+        fetchTodayCheckins(userId),
+        fetchYesterdayCheckins(userId),
+      ])
+      setYesterdayData(yesterday)
+      setHasCheckedInToday(today.length > 0)
+      for (const c of today) {
+        if (c.branch === 'movement') setMovement(c.value ?? 50)
+        if (c.branch === 'sleep') {
+          setSleepRested(c.raw_data?.rested ?? null)
+          setSleepHours(c.raw_data?.hours ?? 7)
+        }
+        if (c.branch === 'bonds') setBonds(c.value ?? 2)
+      }
+      setLoading(false)
+    }
+    load()
+  }, [userId])
+
+  // Debounced save per branch
+  const debouncedSave = useCallback((branch, value, rawData) => {
+    clearTimeout(saveTimers.current[branch])
+    saveTimers.current[branch] = setTimeout(async () => {
+      await saveBranchCheckin(userId, branch, value, rawData)
+      hapticLight()
+      setGlowBranch(branch)
+      setTimeout(() => setGlowBranch(null), 600)
+      setHasCheckedInToday(true)
+    }, 500)
+  }, [userId])
+
+  // "Same as yesterday" copies all branches in one batch
+  async function copyYesterday() {
+    if (!yesterdayData?.length) return
+    const entries = yesterdayData
+      .filter(c => ['movement', 'sleep', 'bonds'].includes(c.branch))
+      .map(c => ({ branch: c.branch, value: c.value, rawData: c.raw_data }))
+    await batchSaveBranchCheckins(userId, entries)
+    // Restore state from yesterday
+    for (const c of yesterdayData) {
+      if (c.branch === 'movement') setMovement(c.value ?? 50)
+      if (c.branch === 'sleep') {
+        setSleepRested(c.raw_data?.rested ?? null)
+        setSleepHours(c.raw_data?.hours ?? 7)
+      }
+      if (c.branch === 'bonds') setBonds(c.value ?? 2)
+    }
+    hapticLight()
+    setHasCheckedInToday(true)
+  }
+
+  // Sleep value: proportional (hours-based), not binary. raw_data stores both signals.
+  function sleepValue(rested, hours) {
+    return rested ? Math.round((hours / 11) * 100) : 0
+  }
+
+  // Time-of-day ordering
+  const isMorning = new Date().getHours() < 12
+
+  function renderMovement() {
+    return (
+      <div className="game-checkin-section" key="movement">
+        <div className={`game-checkin-section-header${glowBranch === 'movement' ? ' glow' : ''}`}>
+          Movement
+        </div>
+        <div className="game-checkin-question">Was your body moving, or held in one position?</div>
+        <input
+          type="range" className="game-checkin-slider"
+          min="0" max="100" step="1" value={movement}
+          onChange={e => { const v = Number(e.target.value); setMovement(v); debouncedSave('movement', v, null) }}
+        />
+        <div className="game-checkin-slider-ends">
+          <span>Mostly one position</span><span>Mostly moving</span>
+        </div>
+        <div className="game-checkin-reading">
+          Reading: {Math.round(movement)}
+          {movement < 40 ? ' (mostly held still)' : movement < 70 ? ' (mixed)' : ' (mostly moving)'}
+        </div>
+      </div>
+    )
+  }
+
+  function renderSleep() {
+    return (
+      <div className="game-checkin-section" key="sleep">
+        <div className={`game-checkin-section-header${glowBranch === 'sleep' ? ' glow' : ''}`}>
+          Sleep
+        </div>
+        <div className="game-checkin-question">Did you wake rested, without an alarm?</div>
+        <div className="game-checkin-toggle-row">
+          <button
+            className={`game-checkin-toggle-btn${sleepRested === true ? ' active' : ''}`}
+            onClick={() => { setSleepRested(true); debouncedSave('sleep', sleepValue(true, sleepHours), { rested: true, hours: sleepHours }) }}
+          >Yes</button>
+          <button
+            className={`game-checkin-toggle-btn${sleepRested === false ? ' active' : ''}`}
+            onClick={() => { setSleepRested(false); debouncedSave('sleep', sleepValue(false, sleepHours), { rested: false, hours: sleepHours }) }}
+          >No</button>
+        </div>
+        <div className="game-checkin-question">Hours slept</div>
+        <div style={{ position: 'relative' }}>
+          <input
+            type="range" className="game-checkin-slider"
+            min="0" max="11" step="0.5" value={sleepHours}
+            onChange={e => {
+              const v = Number(e.target.value); setSleepHours(v)
+              if (sleepRested !== null) debouncedSave('sleep', sleepValue(sleepRested, v), { rested: sleepRested, hours: v })
+            }}
+          />
+          <div className="game-checkin-sleep-green" />
+        </div>
+        <div className="game-checkin-sleep-band">
+          <span>0</span><span>6 to 8</span><span>11</span>
+        </div>
+        <div className="game-checkin-reading">{sleepHours} hours</div>
+      </div>
+    )
+  }
+
+  function renderBonds() {
+    return (
+      <div className="game-checkin-section" key="bonds">
+        <div className={`game-checkin-section-header${glowBranch === 'bonds' ? ' glow' : ''}`}>
+          Bonds
+        </div>
+        <div className="game-checkin-question">Hours of real time, in person, with people you know</div>
+        <input
+          type="range" className="game-checkin-slider"
+          min="0" max="8" step="0.5" value={bonds}
+          onChange={e => { const v = Number(e.target.value); setBonds(v); debouncedSave('bonds', v, null) }}
+        />
+        <div className="game-checkin-slider-ends">
+          <span>0</span><span>8 or more</span>
+        </div>
+        <div className="game-checkin-reading">
+          {bonds >= 8 ? '8 or more' : String(bonds)} hours today
+        </div>
+      </div>
+    )
+  }
+
+  if (loading) {
+    return <div className="game-checkin"><div style={{ padding: 24, textAlign: 'center', color: 'var(--text-muted)' }}>Loading...</div></div>
+  }
+
+  const sections = isMorning
+    ? [renderSleep, renderMovement, renderBonds]
+    : [renderMovement, renderBonds, renderSleep]
+
+  return (
+    <div className="game-checkin">
+      {!hasCheckedInToday && yesterdayData && yesterdayData.length > 0 && (
+        <button className="game-checkin-same-btn" onClick={copyYesterday}>Same as yesterday</button>
+      )}
+      {sections.map(fn => fn())}
+      <div className="game-checkin-placeholder">Scan a receipt to score your food (coming soon)</div>
+    </div>
+  )
+}
+```
 
 - [ ] **Step 3: Verify**
 
@@ -717,15 +892,19 @@ git commit -m "feat: wire Home tab Live Well bars to real check-in data"
 
 - [ ] **Step 1: Add check-in reminder to scheduled-notifications**
 
-Read `supabase/functions/scheduled-notifications/index.ts` to understand its structure. Add a new block (similar to existing notification types) that:
+Read `supabase/functions/scheduled-notifications/index.ts`. The function already has:
+- A `NUDGE_24H` and `FAREWELL_7D` notification constant
+- Logic that builds `nudge24hUserIds` and `farewell7dUserIds` arrays
+- An `allTargetUserIds` array that combines them
+- A `notificationsToSend` array built from subscriptions + notification type
+- APNs + Web Push sending loop
 
-1. Queries `push_subscriptions` for all user IDs with subscriptions
-2. Queries `branch_checkins` for today's date, filtered to those user IDs
-3. Counts check-ins per user. Users with < 4 branches checked in get a notification
-4. Calls `send-push-notification` for each user with:
-```javascript
-{
-  userId: userId,
+Add a third notification type for check-in reminders. Here are the exact changes:
+
+**A) Add the constant** after `FAREWELL_7D` (around line 23):
+
+```typescript
+const CHECKIN_REMINDER = {
   title: 'How was today?',
   body: 'Quick check-in on your branches',
   url: '/game/quests?open=live_well',
@@ -733,7 +912,76 @@ Read `supabase/functions/scheduled-notifications/index.ts` to understand its str
 }
 ```
 
-Gate this block so it only runs in the evening (after 20:00 UTC+8 or the user's timezone if stored).
+**B) Add check-in reminder logic** after the `farewell7dUserIds` loop (after line 77). Gate it to evening hours only (UTC+8, so 12:00-14:00 UTC = 20:00-22:00 Bali time):
+
+```typescript
+// Check-in reminders: only in the evening (20:00-22:00 UTC+8 = 12:00-14:00 UTC)
+const checkinReminderUserIds: string[] = []
+const utcHour = new Date().getUTCHours()
+if (utcHour >= 12 && utcHour <= 14) {
+  // Find all users with push subscriptions
+  const { data: allSubs } = await supabaseClient
+    .from('push_subscriptions')
+    .select('user_id')
+  const allSubUserIds = [...new Set((allSubs || []).map(s => s.user_id))]
+
+  if (allSubUserIds.length > 0) {
+    // Count today's check-ins per user
+    const today = new Date().toISOString().split('T')[0]
+    const { data: checkins } = await supabaseClient
+      .from('branch_checkins')
+      .select('user_id, branch')
+      .eq('checkin_date', today)
+      .in('user_id', allSubUserIds)
+
+    const checkinCounts = new Map<string, number>()
+    for (const c of (checkins || [])) {
+      checkinCounts.set(c.user_id, (checkinCounts.get(c.user_id) || 0) + 1)
+    }
+
+    // Users with < 4 branches checked in today
+    for (const uid of allSubUserIds) {
+      if ((checkinCounts.get(uid) || 0) < 4) {
+        checkinReminderUserIds.push(uid)
+      }
+    }
+  }
+}
+```
+
+**C) Add checkin reminder IDs to `allTargetUserIds`** (around line 79):
+
+Change:
+```typescript
+const allTargetUserIds = [...nudge24hUserIds, ...farewell7dUserIds]
+```
+To:
+```typescript
+const allTargetUserIds = [...new Set([...nudge24hUserIds, ...farewell7dUserIds, ...checkinReminderUserIds])]
+```
+
+Use `new Set()` to deduplicate since a user could be in both the inactivity nudge and the check-in reminder lists.
+
+**D) Add checkin reminder to the notification builder** (around line 110). Add after the farewell7dSet:
+
+```typescript
+const checkinReminderSet = new Set(checkinReminderUserIds)
+```
+
+And in the `for (const sub of subscriptions)` loop, add before the closing brace:
+
+```typescript
+      // Check-in reminder (lowest priority, don't send if already getting nudge/farewell)
+      if (checkinReminderSet.has(sub.user_id) && !farewell7dSet.has(sub.user_id) && !nudge24hSet.has(sub.user_id)) {
+        notificationsToSend.push({ subscription: sub, notification: CHECKIN_REMINDER })
+      }
+```
+
+**E) Update the console.log** to include check-in count:
+
+```typescript
+console.log(`Sending ${notificationsToSend.length} notifications (24h: ${nudge24hUserIds.length}, 7d: ${farewell7dUserIds.length}, checkin: ${checkinReminderUserIds.length})`)
+```
 
 - [ ] **Step 2: Add query param handling to GameQuests**
 
@@ -870,10 +1118,31 @@ import { fetchMonthCheckins } from '../../lib/branchCheckinService'
 
 Add state: `const [insights, setInsights] = useState([])`
 
-Inside the existing mount `useEffect`'s `load()` function, add after the week data fetch:
+Inside the existing mount `useEffect`'s `load()` function, add after the week data fetch. Gate the month fetch behind a localStorage timestamp so it only runs once per week:
+
 ```javascript
-const monthData = await fetchMonthCheckins(userId)
-setInsights(computeInsights(monthData))
+// Only compute insights weekly (spec says "recalculate weekly, not on every render")
+const INSIGHTS_KEY = `checkin-insights-${userId}`
+const INSIGHTS_TTL = 7 * 24 * 60 * 60 * 1000 // 7 days
+const cached = localStorage.getItem(INSIGHTS_KEY)
+let cachedInsights = null
+if (cached) {
+  try {
+    const parsed = JSON.parse(cached)
+    if (Date.now() - parsed.ts < INSIGHTS_TTL) {
+      cachedInsights = parsed.insights
+    }
+  } catch {}
+}
+
+if (cachedInsights) {
+  setInsights(cachedInsights)
+} else {
+  const monthData = await fetchMonthCheckins(userId)
+  const result = computeInsights(monthData)
+  setInsights(result)
+  localStorage.setItem(INSIGHTS_KEY, JSON.stringify({ ts: Date.now(), insights: result }))
+}
 ```
 
 - [ ] **Step 3: Render insights below history strip**
