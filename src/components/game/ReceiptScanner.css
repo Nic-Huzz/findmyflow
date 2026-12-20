@@ -1,0 +1,382 @@
+/* ReceiptScanner.css */
+
+.receipt-scanner {
+  --rs-native: rgba(28, 124, 69, 0.85);
+  --rs-native-bg: rgba(28, 124, 69, 0.15);
+  --rs-adapted: rgba(168, 106, 18, 0.85);
+  --rs-adapted-bg: rgba(168, 106, 18, 0.15);
+  --rs-foreign: rgba(189, 47, 75, 0.85);
+  --rs-foreign-bg: rgba(189, 47, 75, 0.15);
+  --rs-unknown: rgba(138, 147, 141, 0.6);
+  --rs-unknown-bg: rgba(138, 147, 141, 0.1);
+}
+
+/* Scan button */
+.receipt-scanner-scan-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--game-cyan, #00BCD4);
+  background: rgba(0, 188, 212, 0.1);
+  color: var(--game-cyan, #00BCD4);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.receipt-scanner-scan-btn:active {
+  background: rgba(0, 188, 212, 0.2);
+}
+
+.receipt-scanner-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+/* Day score (shown when receipts exist) */
+.receipt-scanner-day-score {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.receipt-scanner-day-score-num {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.receipt-scanner-day-score-num.good { color: var(--rs-native); }
+.receipt-scanner-day-score-num.mid { color: var(--rs-adapted); }
+.receipt-scanner-day-score-num.bad { color: var(--rs-foreign); }
+.receipt-scanner-day-score-num.none { color: var(--text-muted); }
+
+.receipt-scanner-day-score-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Processing state */
+.receipt-scanner-processing {
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.receipt-scanner-processing-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+@keyframes receipt-scanner-spin {
+  to { transform: rotate(360deg); }
+}
+
+.receipt-scanner-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border-default);
+  border-top-color: var(--game-cyan, #00BCD4);
+  border-radius: 50%;
+  animation: receipt-scanner-spin 0.8s linear infinite;
+  margin: 0 auto 12px;
+}
+
+.receipt-scanner-cancel-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border-default);
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Error state */
+.receipt-scanner-error {
+  text-align: center;
+  padding: 16px;
+}
+
+.receipt-scanner-error-msg {
+  font-size: 13px;
+  color: var(--color-danger);
+  margin-bottom: 12px;
+}
+
+.receipt-scanner-retry-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1.5px solid var(--game-cyan, #00BCD4);
+  background: transparent;
+  color: var(--game-cyan, #00BCD4);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Receipt slip (result) */
+.receipt-scanner-slip {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.receipt-scanner-slip-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+/* Score display */
+.receipt-scanner-score-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 8px 0;
+  border-top: 1px dashed var(--border-default);
+  border-bottom: 1px dashed var(--border-default);
+  margin-bottom: 12px;
+}
+
+.receipt-scanner-score-num {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+}
+
+.receipt-scanner-score-num.good { color: var(--rs-native); }
+.receipt-scanner-score-num.mid { color: var(--rs-adapted); }
+.receipt-scanner-score-num.bad { color: var(--rs-foreign); }
+.receipt-scanner-score-num.none { color: var(--text-muted); }
+
+.receipt-scanner-score-of {
+  font-size: 12px;
+  color: var(--text-faint);
+  padding-bottom: 4px;
+  line-height: 1.4;
+}
+
+.receipt-scanner-coverage {
+  margin-left: auto;
+  text-align: right;
+  font-size: 11px;
+  padding-bottom: 4px;
+}
+
+.receipt-scanner-coverage.low { color: var(--rs-adapted); }
+.receipt-scanner-coverage.ok { color: var(--text-faint); }
+
+/* Date picker prompt */
+.receipt-scanner-date-prompt {
+  background: var(--rs-adapted-bg);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.receipt-scanner-date-prompt-btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.receipt-scanner-date-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-default);
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.receipt-scanner-date-btn.active {
+  border-color: var(--game-cyan, #00BCD4);
+  background: rgba(0, 188, 212, 0.1);
+  color: var(--game-cyan, #00BCD4);
+}
+
+/* Spend bar */
+.receipt-scanner-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--border-default);
+  margin-bottom: 8px;
+}
+
+.receipt-scanner-bar-seg { height: 100%; }
+.receipt-scanner-bar-seg.native { background: var(--rs-native); }
+.receipt-scanner-bar-seg.adapted { background: var(--rs-adapted); }
+.receipt-scanner-bar-seg.foreign { background: var(--rs-foreign); }
+.receipt-scanner-bar-seg.unknown { background: var(--rs-unknown); }
+
+/* Legend */
+.receipt-scanner-legend {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 3px 8px;
+  font-size: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.receipt-scanner-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.receipt-scanner-dot.native { background: var(--rs-native); }
+.receipt-scanner-dot.adapted { background: var(--rs-adapted); }
+.receipt-scanner-dot.foreign { background: var(--rs-foreign); }
+.receipt-scanner-dot.unknown { background: var(--rs-unknown); }
+
+.receipt-scanner-legend-label { color: var(--text-secondary); }
+.receipt-scanner-legend-value { text-align: right; color: var(--text-muted); }
+
+/* Lines list */
+.receipt-scanner-lines-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  margin-bottom: 4px;
+}
+
+.receipt-scanner-line {
+  border-top: 1px dotted var(--border-default);
+}
+
+.receipt-scanner-line-summary {
+  display: grid;
+  grid-template-columns: 12px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+.receipt-scanner-line.not-food .receipt-scanner-line-summary {
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+
+.receipt-scanner-line-product {
+  overflow-wrap: anywhere;
+}
+
+.receipt-scanner-line-price {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+/* Expanded line detail */
+.receipt-scanner-line-detail {
+  padding: 0 0 12px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-faint);
+}
+
+.receipt-scanner-tier-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.receipt-scanner-tier-btn {
+  padding: 7px 10px;
+  border: 1.5px solid var(--border-default);
+  background: transparent;
+  color: var(--text-primary);
+  border-radius: 6px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.receipt-scanner-tier-btn[aria-pressed="true"] {
+  background: var(--game-cyan, #00BCD4);
+  border-color: var(--game-cyan, #00BCD4);
+  color: var(--bg-page);
+}
+
+/* Today's receipts list */
+.receipt-scanner-today-list {
+  margin-top: 12px;
+}
+
+.receipt-scanner-today-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  margin-bottom: 6px;
+}
+
+.receipt-scanner-today-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-secondary);
+  transition: background 0.15s;
+}
+
+.receipt-scanner-today-item:active {
+  background: var(--bg-muted);
+}
+
+.receipt-scanner-today-item-score {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.receipt-scanner-today-item-meta {
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+/* Slip footer */
+.receipt-scanner-slip-foot {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 8px;
+}
