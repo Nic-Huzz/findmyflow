@@ -55,21 +55,21 @@ const MANUAL_DIMS = ['vulnerability', 'identity', 'context', 'stakes', 'rarity',
 
 const STEPS = ['describe', 'experience', 'kpi', 'distribution', 'results', 'dimensions', 'body']
 
-export default function MoveCreator({ userId, questId, onMoveCreated, onClose }) {
-  const [step, setStep] = useState(0)
+export default function MoveCreator({ userId, questId, initialDescription, prefill, onMoveCreated, onClose }) {
+  const [step, setStep] = useState((initialDescription || prefill?.description) ? 1 : 0)
   const [saving, setSaving] = useState(false)
 
   // Step 1: Description
-  const [description, setDescription] = useState('')
+  const [description, setDescription] = useState(initialDescription || prefill?.description || '')
 
   // Step 2: Experience
   const [experienceScore, setExperienceScore] = useState(null)
 
-  // Step 3: KPI
+  // Step 3: KPI — pre-fill from learning item if available
   const [audienceSize, setAudienceSize] = useState('')
-  const [kpiReason, setKpiReason] = useState('')
-  const [kpiLabel, setKpiLabel] = useState('')
-  const [kpiTarget, setKpiTarget] = useState('')
+  const [kpiReason, setKpiReason] = useState(prefill?.kpiReason || '')
+  const [kpiLabel, setKpiLabel] = useState(prefill?.kpiLabel || '')
+  const [kpiTarget, setKpiTarget] = useState(prefill?.kpiTarget || '')
   const [kpiScore, setKpiScore] = useState(null)
 
   // Step 4: Distribution
