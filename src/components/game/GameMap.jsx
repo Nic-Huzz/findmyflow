@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import MoveCreator from './MoveCreator'
+import PostMoveScorer from './PostMoveScorer'
 import './GameMap.css'
 
 // ── Constants ──────────────────────────────────────────────────────────────
@@ -271,7 +272,7 @@ function GemGroup({ gem, isSelected, onClick }) {
 
 // ── Bottom Sheet ───────────────────────────────────────────────────────────
 
-function GemSheet({ gem, onClose }) {
+function GemSheet({ gem, onClose, onRequestPostScore }) {
   const sheetTouchStart = useRef(0)
   const isOpen = !!gem
 
@@ -378,6 +379,20 @@ function GemSheet({ gem, onClose }) {
               People: <span className="game-map-sheet-meta-value">{peopleStr}</span>
             </div>
           </div>
+
+          {gem.state === 'completed' && !gem.experience_post_score && (
+            <button
+              className="mc-btn-submit"
+              style={{ marginTop: 12, width: '100%' }}
+              onClick={() => {
+                onClose()
+                // Parent will handle opening PostMoveScorer
+                if (typeof onRequestPostScore === 'function') onRequestPostScore(gem)
+              }}
+            >
+              Score this move
+            </button>
+          )}
         </div>
       </div>
     </>
@@ -392,6 +407,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   const [activeFilter, setFilter]   = useState('all')
   const [selectedGem, setSelected]  = useState(null)
   const [showCreator, setShowCreator] = useState(false)
+  const [showPostScorer, setShowPostScorer] = useState(null) // move object or null
 
   // Fetch monopoly_moves on mount / questId change
   useEffect(() => {
@@ -637,7 +653,23 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       )}
 
       {/* Bottom sheet (always rendered, open/closed via selectedGem) */}
-      <GemSheet gem={selectedGem} onClose={handleCloseSheet} />
+      <GemSheet
+        gem={selectedGem}
+        onClose={handleCloseSheet}
+        onRequestPostScore={(gem) => setShowPostScorer(gem)}
+      />
+
+      {showPostScorer && (
+        <PostMoveScorer
+          move={showPostScorer}
+          userId={userId}
+          onScored={(updatedMove) => {
+            setMoves(prev => prev.map(m => m.id === updatedMove.id ? { ...m, ...updatedMove } : m))
+            setShowPostScorer(null)
+          }}
+          onClose={() => setShowPostScorer(null)}
+        />
+      )}
     </div>
   )
 }
