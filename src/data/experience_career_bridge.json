@@ -1,0 +1,551 @@
+{
+  "_meta": {
+    "description": "Many-to-many bridge: dome experience → career paths. Each dome_id maps to 1+ career paths (from career_paths.json). career_type mirrors the type on the career path record. strength: primary = best match, secondary = viable alternative.",
+    "version": "1.0",
+    "created": "2026-12-20",
+    "coverage": "95 dome nodes + 4 new experience nodes. Every node has at least 1 career path.",
+    "note": "content career_type = make content ABOUT this experience. direct = do this FOR money."
+  },
+
+  "exp-caring-kids": [
+    { "career_id": "childcare-provider", "career_type": "direct", "strength": "primary" },
+    { "career_id": "family-parenting-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-coaching-1937": [
+    { "career_id": "event-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "intimacy-2012": [
+    { "career_id": "dating-advice-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "talk-therapist", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-family-time": [
+    { "career_id": "family-parenting-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-drinks-friends": [
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "event-producer", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-digital-2015": [
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "primary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-pets": [
+    { "career_id": "animal-trainer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-ordeal-2015": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-volunteering": [
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-vulnerable-convo": [
+    { "career_id": "talk-therapist", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-combustion-1400": [
+    { "career_id": "event-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-bodywork-1960": [
+    { "career_id": "massage-therapist", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-breathwork-2015": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "yoga-instructor", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-psychedelic-2018": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-temperature-2019": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-somatic-2010": [
+    { "career_id": "talk-therapist", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-energy-2015": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-spiritual": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-mental-1964": [
+    { "career_id": "talk-therapist", "career_type": "direct", "strength": "primary" },
+    { "career_id": "clinical-psychologist", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-outdoor-1907": [
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-strength-2000": [
+    { "career_id": "personal-trainer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-cycling": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-club-dancing": [
+    { "career_id": "dance-instructor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "event-producer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-strength-2010": [
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-fishing": [
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-gym": [
+    { "career_id": "personal-trainer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-horse-riding": [
+    { "career_id": "animal-trainer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-temperature-2018": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-martial-1900": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-flexibility-1920": [
+    { "career_id": "yoga-instructor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "personal-trainer", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "car-1886": [
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-climbing": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-endurance-1962": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-skiing": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-surfing": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-swimming": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-taichi-2000": [
+    { "career_id": "yoga-instructor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-walking": [
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-flexibility-1893": [
+    { "career_id": "yoga-instructor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-baking": [
+    { "career_id": "chef-caterer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "food-nutrition-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-new-cuisine": [
+    { "career_id": "food-nutrition-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "chef-caterer", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-gardening": [
+    { "career_id": "food-nutrition-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-farmers-market": [
+    { "career_id": "food-nutrition-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "chef-caterer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-thrill": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "car-1952": [
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-board-1995": [
+    { "career_id": "game-designer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-djing-live": [
+    { "career_id": "dj", "career_type": "direct", "strength": "primary" },
+    { "career_id": "event-producer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "music-producer", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-toy-1932": [
+    { "career_id": "game-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "sub-chance-2003": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "financial-analyst", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-puzzles": [
+    { "career_id": "game-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "sub-sport-1871": [
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "primary" },
+    { "career_id": "event-producer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-travel": [
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "play-1972": [
+    { "career_id": "game-designer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "freelance-web-developer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-sport-1936": [
+    { "career_id": "sports-commentary-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "sports-coach", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-proptech-2020": [
+    { "career_id": "carpenter-builder", "career_type": "direct", "strength": "primary" },
+    { "career_id": "interior-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-communal-2017": [
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "secondary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-hosting-home": [
+    { "career_id": "event-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "social-skills-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-interior-design": [
+    { "career_id": "interior-designer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "graphic-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-making": [
+    { "career_id": "carpenter-builder", "career_type": "direct", "strength": "primary" },
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-alt-2011": [
+    { "career_id": "travel-nomad-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "travel-guide", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-nature-stillness": [
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-states-1954": [
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "primary" },
+    { "career_id": "nature-wellness-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-dream-1975": [
+    { "career_id": "sleep-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-sleep-2017": [
+    { "career_id": "sleep-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-fashion-design": [
+    { "career_id": "graphic-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-choosing-style": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-tattoo": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-quilting": [
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-sewing": [
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "exp-acting": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-attending-workshop": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-coaching": [
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-creative-writing": [
+    { "career_id": "freelance-copywriter", "career_type": "direct", "strength": "primary" },
+    { "career_id": "self-published-author", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "sub-video-2005": [
+    { "career_id": "video-editor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-cinema": [
+    { "career_id": "film-movie-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "sub-written-1999": [
+    { "career_id": "freelance-copywriter", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "self-published-author", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "sub-oral-2015": [
+    { "career_id": "event-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "dj", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "media-2018": [
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "primary" },
+    { "career_id": "video-editor", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-craft-1880": [
+    { "career_id": "graphic-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "media-1826": [
+    { "career_id": "photographer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "media-1954": [
+    { "career_id": "music-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "dj", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-audio-2005": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "freelance-copywriter", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-public-speaking": [
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-rapping": [
+    { "career_id": "music-producer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "sub-written-1719": [
+    { "career_id": "book-literary-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "self-published-author", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "freelance-copywriter", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-research": [
+    { "career_id": "market-research-analyst", "career_type": "direct", "strength": "primary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "self-published-author", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-selling": [
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "primary" },
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-singing": [
+    { "career_id": "music-producer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" }
+  ],
+
+  "sub-oral-1860": [
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "primary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-teaching": [
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "primary" },
+    { "career_id": "retreat-facilitator", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-coding": [
+    { "career_id": "freelance-web-developer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "automation-consultant", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "game-designer", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-graphic-design": [
+    { "career_id": "graphic-designer", "career_type": "direct", "strength": "primary" },
+    { "career_id": "ux-ui-designer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-investing": [
+    { "career_id": "financial-analyst", "career_type": "direct", "strength": "primary" },
+    { "career_id": "virtual-bookkeeper", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-learning-tech": [
+    { "career_id": "automation-consultant", "career_type": "direct", "strength": "primary" },
+    { "career_id": "online-tutor", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-spreadsheets": [
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "primary" },
+    { "career_id": "virtual-bookkeeper", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "market-research-analyst", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-audience-growth": [
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "primary" },
+    { "career_id": "content-strategist", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "general-content-creator", "career_type": "content", "strength": "secondary" }
+  ],
+
+  "exp-money-tracking": [
+    { "career_id": "virtual-bookkeeper", "career_type": "direct", "strength": "primary" },
+    { "career_id": "financial-analyst", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-online-store": [
+    { "career_id": "ecommerce-seller", "career_type": "direct", "strength": "primary" },
+    { "career_id": "social-media-manager", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" }
+  ],
+
+  "exp-automations": [
+    { "career_id": "automation-consultant", "career_type": "direct", "strength": "primary" },
+    { "career_id": "freelance-web-developer", "career_type": "direct", "strength": "secondary" },
+    { "career_id": "data-analyst", "career_type": "direct", "strength": "secondary" }
+  ]
+}

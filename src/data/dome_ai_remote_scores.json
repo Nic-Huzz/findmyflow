@@ -1,0 +1,572 @@
+[
+  {
+    "dome_id": "play-1972",
+    "label": "Video games / PC gaming",
+    "ai_exposure": 0.6894,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-coding",
+    "label": "Coding / building software",
+    "ai_exposure": 0.6894,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-learning-tech",
+    "label": "Learning new technologies",
+    "ai_exposure": 0.6894,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "car-1952",
+    "label": "Backpacking / gap years / exploring",
+    "ai_exposure": 0.6597,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-travel",
+    "label": "Travel / exploring a new place",
+    "ai_exposure": 0.6597,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-research",
+    "label": "Researching / going down rabbit holes",
+    "ai_exposure": 0.6483,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-investing",
+    "label": "Investing / trading",
+    "ai_exposure": 0.5716,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-spreadsheets",
+    "label": "Spreadsheets / data",
+    "ai_exposure": 0.4858,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-digital-2015",
+    "label": "Online communities / group chats",
+    "ai_exposure": 0.4802,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-alt-2011",
+    "label": "Van life / nomad culture",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-creative-writing",
+    "label": "Creative writing",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-written-1999",
+    "label": "Journaling / personal writing",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-rapping",
+    "label": "Rapping / freestyle",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-written-1719",
+    "label": "Reading novels",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-oral-1860",
+    "label": "Stand-up comedy / open mic",
+    "ai_exposure": 0.3958,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-fashion-design",
+    "label": "Creating something others wear or use",
+    "ai_exposure": 0.3672,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-graphic-design",
+    "label": "Graphic design",
+    "ai_exposure": 0.3672,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-craft-1880",
+    "label": "Painting / pottery / art workshops",
+    "ai_exposure": 0.3565,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "media-2018",
+    "label": "Making Reels / TikToks / short videos",
+    "ai_exposure": 0.2942,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-board-1995",
+    "label": "Board games / game nights",
+    "ai_exposure": 0.249,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-puzzles",
+    "label": "Puzzles / escape rooms",
+    "ai_exposure": 0.249,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-coaching",
+    "label": "Coaching / mentoring someone",
+    "ai_exposure": 0.2435,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-sport-1936",
+    "label": "Watching live sport",
+    "ai_exposure": 0.228,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-video-2005",
+    "label": "Filming / editing / publishing videos",
+    "ai_exposure": 0.2234,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-acting",
+    "label": "Acting / improv / theatre",
+    "ai_exposure": 0.2142,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "media-1826",
+    "label": "Photography / visual storytelling",
+    "ai_exposure": 0.195,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-spiritual",
+    "label": "Spiritual practice",
+    "ai_exposure": 0.1818,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-coaching-1937",
+    "label": "Community meetups / social groups",
+    "ai_exposure": 0.1808,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-volunteering",
+    "label": "Volunteering / giving back",
+    "ai_exposure": 0.1808,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-communal-2017",
+    "label": "Expat life / living abroad",
+    "ai_exposure": 0.1808,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-hosting-home",
+    "label": "Hosting people in your home",
+    "ai_exposure": 0.1653,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-breathwork-2015",
+    "label": "Meditation / breathwork / yoga nidra",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-temperature-2019",
+    "label": "Sauna / steam rooms / hot springs",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-strength-2000",
+    "label": "CrossFit / HIIT / bootcamp",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-gym",
+    "label": "Gym / weight training / classes",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "sub-flexibility-1920",
+    "label": "Pilates / barre / spin class",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "sub-taichi-2000",
+    "label": "Tai chi / qigong",
+    "ai_exposure": 0.1244,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-proptech-2020",
+    "label": "DIY construction / renovating",
+    "ai_exposure": 0.1186,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-combustion-1400",
+    "label": "Fire rituals / gathering",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-club-dancing",
+    "label": "Dancing",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-endurance-1962",
+    "label": "Running / jogging / marathons",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-farmers-market",
+    "label": "Visiting a farmers market",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-djing-live",
+    "label": "DJing / playing a set for a crowd",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-attending-workshop",
+    "label": "Attending a workshop / class",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-oral-2015",
+    "label": "Live music / concerts / festivals",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-public-speaking",
+    "label": "Public speaking / presenting",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-teaching",
+    "label": "Teaching / facilitating a workshop",
+    "ai_exposure": 0.1023,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-pets",
+    "label": "Pet ownership / caring for animals",
+    "ai_exposure": 0.0926,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-vulnerable-convo",
+    "label": "Vulnerable conversation",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-bodywork-1960",
+    "label": "Massage / acupuncture / bodywork",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-somatic-2010",
+    "label": "Somatic experiencing / body-based healing",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-energy-2015",
+    "label": "Sound healing / gong baths",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-mental-1964",
+    "label": "Talk therapy / counselling",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-outdoor-1907",
+    "label": "Camping / hiking / bushcraft",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-cycling",
+    "label": "Cycling",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-fishing",
+    "label": "Fishing",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-horse-riding",
+    "label": "Horse riding",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-temperature-2018",
+    "label": "Ice baths / cold plunges",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-martial-1900",
+    "label": "Martial arts / combat sports",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-climbing",
+    "label": "Rock climbing / bouldering",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-skiing",
+    "label": "Skiing / snowboarding",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-surfing",
+    "label": "Surfing",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-swimming",
+    "label": "Swimming / ocean",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-flexibility-1893",
+    "label": "Yoga / stretching",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-baking",
+    "label": "Cooking / baking",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-gardening",
+    "label": "Gardening / growing food",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-thrill",
+    "label": "Adrenaline / thrill ride",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-toy-1932",
+    "label": "LEGO / model kits / building",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-chance-2003",
+    "label": "Poker / card games",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-interior-design",
+    "label": "Interior / spatial design",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-making",
+    "label": "Making something with your hands",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-dream-1975",
+    "label": "Lucid dreaming / dream journaling",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-choosing-style",
+    "label": "Dressing in a style you love",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-tattoo",
+    "label": "Marking your body with something meaningful",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-quilting",
+    "label": "Quilting / textile crafts",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-sewing",
+    "label": "Sewing / tailoring",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "media-1954",
+    "label": "Playing an instrument / making music",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-audio-2005",
+    "label": "Podcasts / audiobooks",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-selling",
+    "label": "Selling / pitching",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-singing",
+    "label": "Singing",
+    "ai_exposure": 0.0662,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-caring-kids",
+    "label": "Caring for kids",
+    "ai_exposure": 0.0395,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "intimacy-2012",
+    "label": "Dating / getting to know someone",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-family-time",
+    "label": "Family outings / quality time",
+    "ai_exposure": null,
+    "remote_deliverable": null
+  },
+  {
+    "dome_id": "exp-drinks-friends",
+    "label": "Hanging out with friends",
+    "ai_exposure": null,
+    "remote_deliverable": null
+  },
+  {
+    "dome_id": "sub-ordeal-2015",
+    "label": "Survival experiences / outdoor challenges",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-psychedelic-2018",
+    "label": "Plant medicine / ceremony",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-strength-2010",
+    "label": "Day hikes / nature walks",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "car-1886",
+    "label": "Road trips / scenic drives",
+    "ai_exposure": null,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-walking",
+    "label": "Walking",
+    "ai_exposure": null,
+    "remote_deliverable": false
+  },
+  {
+    "dome_id": "exp-new-cuisine",
+    "label": "Food you eat",
+    "ai_exposure": null,
+    "remote_deliverable": null
+  },
+  {
+    "dome_id": "sub-sport-1871",
+    "label": "Team sports / pickup games",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "exp-nature-stillness",
+    "label": "Being in nature without an activity",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-states-1954",
+    "label": "Float tanks / sensory deprivation",
+    "ai_exposure": 0,
+    "remote_deliverable": true
+  },
+  {
+    "dome_id": "sub-sleep-2017",
+    "label": "Rest / sleep",
+    "ai_exposure": null,
+    "remote_deliverable": null
+  },
+  {
+    "dome_id": "exp-cinema",
+    "label": "Going to the cinema / a great film",
+    "ai_exposure": null,
+    "remote_deliverable": null
+  }
+]
