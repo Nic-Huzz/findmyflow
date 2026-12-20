@@ -187,7 +187,7 @@ export async function reinforceFromMove(move, userId) {
         .eq('user_id', userId)
         .eq('quest_id', move.quest_id)
         .gt('revenue_actual', 0)
-        .gte('updated_at', monthStart)
+        .gte('created_at', monthStart)
 
       const monthlyTotal = (monthMoves || []).reduce((sum, m) => sum + (m.revenue_actual || 0), 0)
       await supabase

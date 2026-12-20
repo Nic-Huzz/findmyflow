@@ -631,7 +631,7 @@
 .game-quests-check-box svg {
   width: 12px;
   height: 12px;
-  fill: var(--bg-page, #0A0812);
+  fill: var(--bg-page);
   opacity: 0;
   transition: opacity 0.2s ease;
 }

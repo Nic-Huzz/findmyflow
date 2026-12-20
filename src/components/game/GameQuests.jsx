@@ -220,6 +220,7 @@ export default function GameQuests({ ambition }) {
       level2Ref.current.scrollTop = 0
     }
     setExpandedMilestoneId(null)
+    setExpandedTrackId(null)
   }
 
   if (ambition.loading) {
@@ -539,7 +540,7 @@ export default function GameQuests({ ambition }) {
                             {isManual && isExpanded && tierLabels && (
                               <div className="game-quests-tier-picker">
                                 {tierLabels.map((label, i) => {
-                                  const tierValue = thresholds[i] || (i + 1)
+                                  const tierValue = thresholds[i] !== undefined ? thresholds[i] : (i + 1)
                                   const isActive = (task.current_tier || 0) > i
                                   return (
                                     <button
