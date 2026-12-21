@@ -21,6 +21,7 @@ import confetti from 'canvas-confetti'
 import { getLevelConfig, LEVEL_CONFIG } from './LevelConfig'
 import { STATES, STATE_META } from '../LifePathMap/lifePaths'
 import QuestBoardCard from '../QuestBoardCard'
+import { getCareerMatches, QUADRANT_META } from '../../lib/careerMatchEngine'
 import DeepDiveCard from './DeepDiveCard'
 import BossFightCard from './BossFightCard'
 import MilestoneCard from './MilestoneCard'
@@ -628,6 +629,30 @@ export default function LevelTab({ currentLevel = 1, maxUnlockedLevel = null, us
         {activePathQuests.length === 0 && hasLifePaths && (
           <div className="quest-empty">No active paths yet. Add one from your life paths below.</div>
         )}
+
+        {/* Career ranking summary — shows when 2+ passion paths exist */}
+        {activePathQuests.length >= 2 && (() => {
+          const quadrantOrder = { gold: 0, gold_local: 1, worth_investing: 2, quick_but_limited: 3, avoid: 4 }
+          const ranked = activePathQuests
+            .map(q => {
+              const matches = getCareerMatches(q.dome_node_ids || [])
+              const top = matches[0]
+              return { quest: q, topCareer: top, quadrant: top?.monetisation_quadrant || 'avoid' }
+            })
+            .sort((a, b) => (quadrantOrder[a.quadrant] ?? 4) - (quadrantOrder[b.quadrant] ?? 4))
+          const best = ranked[0]
+          if (!best?.topCareer) return null
+          const meta = QUADRANT_META[best.quadrant]
+          return (
+            <div className="career-ranking-hint">
+              <span className="career-ranking-hint-label">Fastest to earn from:</span>
+              <strong>{best.quest.label}</strong>
+              <span className="career-ranking-hint-tag" style={{ color: meta?.color }}>
+                {best.topCareer.label} · {meta?.tag}
+              </span>
+            </div>
+          )
+        })()}
 
         {/* Quest tiles — vertical stack */}
         {activePathQuests.length > 0 && (
