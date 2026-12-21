@@ -234,8 +234,11 @@ export default function GameQuests({ ambition }) {
     }
   }, [openParam, ambition.loading, expandedMilestoneId, setSearchParams])
 
+  const quickSavingRef = useRef(false)
+
   async function handleQuickComplete() {
-    if (!quickComplete || quickSaving) return
+    if (!quickComplete || quickSavingRef.current) return
+    quickSavingRef.current = true
     setQuickSaving(true)
 
     const { task } = quickComplete
@@ -245,7 +248,7 @@ export default function GameQuests({ ambition }) {
     const revNum = quickCompleteRevenue ? parseInt(quickCompleteRevenue) : null
     const pplNum = quickCompletePeople ? parseInt(quickCompletePeople) : null
 
-    const { data: move } = await supabase
+    const { data: move, error: moveErr } = await supabase
       .from('monopoly_moves')
       .insert({
         user_id: expandedMilestone?.user_id,
@@ -262,8 +265,15 @@ export default function GameQuests({ ambition }) {
       .select()
       .single()
 
+    if (moveErr || !move) {
+      console.error('Quick-complete insert failed:', moveErr)
+      quickSavingRef.current = false
+      setQuickSaving(false)
+      return
+    }
+
     // Fire reinforcement (feeds Get Paid, Master It tracks from revenue/people)
-    if (move) await reinforceFromMove(move, expandedMilestone?.user_id)
+    await reinforceFromMove(move, expandedMilestone?.user_id)
 
     // Mark learning task as completed
     await ambition.toggleTask(task.id)
@@ -273,6 +283,7 @@ export default function GameQuests({ ambition }) {
     setQuickCompleteScore(null)
     setQuickCompleteRevenue('')
     setQuickCompletePeople('')
+    quickSavingRef.current = false
     setQuickSaving(false)
   }
 
