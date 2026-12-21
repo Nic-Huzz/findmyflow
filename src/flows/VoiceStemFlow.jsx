@@ -2731,6 +2731,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               const domeIds = quest?.dome_node_ids || []
               return domeIds[0] || null
             })()}
+            domeIds={pathDefQuests[pathDefIndex]?.dome_node_ids || []}
             locationKey={(() => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY))?.dreamLocation || 'bali' } catch { return 'bali' } })()}
             locationLabel={(() => { try { const k = JSON.parse(localStorage.getItem(STORAGE_KEY))?.dreamLocation; return k ? LIVING_COSTS[k]?.label : 'Bali' } catch { return 'Bali' } })()}
             crosswalkNode={(() => {

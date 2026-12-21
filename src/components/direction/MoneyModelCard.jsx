@@ -65,14 +65,10 @@ export default function MoneyModelCard({ userId, onComplete, onClose }) {
 
       if (!data?.length) return
 
-      // Build label lookup from all sources
+      // Build label lookup from dome config
       let nodeLabels
       try {
-        const [indMod, configMod] = await Promise.all([
-          import('../../data/experienceIndustryMap.json'),
-          import('../../lib/experienceDomeConfig.js'),
-        ])
-        const indNodes = (indMod.default || indMod).nodes || (indMod.default || indMod)
+        const configMod = await import('../../lib/experienceDomeConfig.js')
         const getLabel = configMod.getExperienceLabel
         const virtualNodes = configMod.VIRTUAL_EXPERIENCE_NODES || []
 
@@ -82,9 +78,8 @@ export default function MoneyModelCard({ userId, onComplete, onClose }) {
 
         nodeLabels = {}
         data.forEach(d => {
-          const label = getLabel?.(d.node_id, indNodes[d.node_id]?.label)
+          const label = getLabel?.(d.node_id)
             || virtualLabels[d.node_id]
-            || indNodes[d.node_id]?.label
           if (label) nodeLabels[d.node_id] = label
         })
       } catch {

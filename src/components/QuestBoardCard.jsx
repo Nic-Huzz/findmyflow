@@ -714,6 +714,7 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             <EconomicsScreen
               questLabel={quest.label || 'this path'}
               domeId={quest.dome_node_ids?.[0] || null}
+              domeIds={quest.dome_node_ids || []}
               locationKey={quest.dream_location || 'bali'}
               locationLabel={quest.dream_location ? LIVING_COSTS[quest.dream_location]?.label : 'Bali'}
               crosswalkNode={quest.dome_node_ids?.[0] ? getCrosswalkNode(quest.dome_node_ids[0]) : null}
