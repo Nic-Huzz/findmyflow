@@ -30,9 +30,9 @@ const MANUAL_TRACKS = new Set([
 const MANUAL_TIER_LABELS = {
   'Business model': ['Employed', 'Per Session', 'Group', 'Digital Product'],
   'Revenue split': ['0% leveraged', '25% leveraged', '50% leveraged', '75%+ leveraged'],
-  'Capital leverage': ['Bootstrapping', 'Small grants', 'Significant capital', 'OPM'],
+  'Capital leverage': ['Self-funded', 'Small investment ($1-5K)', 'Revenue-funded', 'Investor or partner money'],
   'Labor leverage': ['Solo', 'Contractors', 'Team with initiative', 'Runs without you'],
-  'Code leverage': ['No product', 'Exists', 'Paying users', 'Growing without you'],
+  'Code leverage': ['No product yet', 'Built something basic', 'People pay for it', 'It grows on its own'],
   'Inbound ratio': ['You chase', '50/50', 'Opportunities find you'],
   'Time there': ['Trial week', '3 months', 'Based there'],
 }
