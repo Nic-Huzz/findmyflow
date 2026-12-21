@@ -55,7 +55,9 @@
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.663,
       "automation_pct": 0.337,
-      "augmentation_note": "avg of 15- computer occupation codes"
+      "augmentation_note": "avg of 15- computer occupation codes",
+      "telework_pct": 77.2,
+      "telework_source": "BLS ORS Wave 3 (2025)"
     },
     {
       "id": "freelance-copywriter",
@@ -351,7 +353,9 @@
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.663,
       "automation_pct": 0.337,
-      "augmentation_note": "avg of 15- computer occupation codes"
+      "augmentation_note": "avg of 15- computer occupation codes",
+      "telework_pct": 77.2,
+      "telework_source": "BLS ORS Wave 3 (2025)"
     },
     {
       "id": "game-designer",
