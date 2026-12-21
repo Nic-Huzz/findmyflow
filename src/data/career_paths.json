@@ -462,9 +462,10 @@
       "soi_avg_net": 14140,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
-      "monetisation_quadrant": "gold",
+      "monetisation_quadrant": "quick_but_limited",
       "augmentation_pct": 0.622,
-      "automation_pct": 0.378
+      "automation_pct": 0.378,
+      "monetisation_quadrant_note": "0% AI exposure means no AI acceleration. Remote-possible but typically requires site visits. Decent BLS median but slow to build client base."
     },
     {
       "id": "music-producer",
@@ -489,9 +490,10 @@
       "soi_avg_net": 7786,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
-      "monetisation_quadrant": "gold",
+      "monetisation_quadrant": "quick_but_limited",
       "augmentation_pct": 0.487,
-      "automation_pct": 0.513
+      "automation_pct": 0.513,
+      "monetisation_quadrant_note": "Remote and no barrier, but only 3.7% AI exposure, low sole prop earnings ($7.8K avg), and highly competitive. Accessible but hard to earn consistently."
     },
     {
       "id": "sports-coach",
@@ -501,7 +503,7 @@
       "career_type": "direct",
       "ai_exposure": 0,
       "ai_exposure_note": "Coaches and Scouts — Anthropic Economic Index (0% observed exposure)",
-      "remote_deliverable": true,
+      "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
@@ -516,9 +518,10 @@
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
-      "monetisation_quadrant": "gold",
+      "monetisation_quadrant": "gold_local",
       "augmentation_pct": 1,
-      "automation_pct": 0
+      "automation_pct": 0,
+      "monetisation_quadrant_note": "Most sports coaching requires physical presence. Online coaching exists but is niche. 0% AI exposure."
     },
     {
       "id": "photographer",
