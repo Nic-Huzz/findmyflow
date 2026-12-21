@@ -309,6 +309,9 @@ Rules:
 - NEVER use em dashes. Use periods, commas, or restructure.`
   }
 
+  const questLabel = context.questLabel || ''
+  const questContext = questLabel ? `\n- Their life path: "${questLabel}"` : ''
+
   return `You are synthesizing a Category Statement for someone who just completed a deep self-discovery exercise.
 
 They discovered:
@@ -319,13 +322,15 @@ They discovered:
 - Their nervous system response: ${context.nsLabel || 'unknown'}
 - Their archetype: ${context.primaryArchetype || 'unknown'} + ${context.secondaryArchetype || 'unknown'}
 - Their essence blend: ${context.essenceBlend || ''}
-- Their lowest dimension: ${context.lowestDimension || 'unknown'}
+- Their lowest dimension: ${context.lowestDimension || 'unknown'}${questContext}
 
 They then answered 5 category stems (spoken, raw, unfiltered):
 
 ${stemLines}
 
 Synthesize a Category Statement that connects their essence to their category. This should feel like a revelation, not a business plan.
+
+Also infer which industry their unique angle operates in, based on their path name and stem responses.
 
 Return ONLY valid JSON:
 
@@ -334,6 +339,7 @@ Return ONLY valid JSON:
   "categoryStatement": "3-4 sentences in second person. First: connect their wound to the problem they see. Second: name the wrong assumption and why they see through it. Third: how their archetype essence solves it differently. Fourth: one sentence that makes them feel like they were MADE for this. Max 80 words total.",
   "connectionThread": "One sentence connecting their childhood essence to their category. E.g. 'The kid who could not stop moving became the person who teaches others that the body knows before the mind does.' Max 30 words.",
   "superProfile": "1-2 sentences describing who already spends time and money on this, based on the 5th stem response. Describe a vivid person, not a market segment. Use the user's own words. If they did not answer the 5th stem or gave no useful response, return null.",
+  "suggestedNaics": ["Pick 1-2 NAICS sector codes that best match the INDUSTRY this person's unique angle operates in. Choose from: 11 (Agriculture), 23 (Construction), 51 (Information/Media), 52 (Finance), 53 (Real Estate), 54 (Professional Services), 56 (Admin/Support), 61 (Education), 62 (Health Care), 71 (Arts/Entertainment/Recreation), 72 (Accommodation/Food), 81 (Other Services). First code is the best match. E.g. if their path is about breathwork for corporate burnout, pick 62 (Health Care) not 71 (Arts). If their path is about teaching coding, pick 61 (Education) not 54 (Professional Services). Return the codes as strings."],
   "nudgeSuggestions": [
     "A specific action they could take this week based on their category and essence. Concrete, doable, slightly scary. Max 20 words.",
     "A second nudge from a different angle. Max 20 words.",
@@ -348,6 +354,7 @@ Rules:
 - The nudgeSuggestions should feel like dares, not homework. Slightly scary, deeply meaningful.
 - The connectionThread should read like a movie tagline about their life.
 - The superProfile should describe a vivid person, not a market segment. Use the user's own words from stem 5. If they said nothing useful for stem 5, return null.
+- For suggestedNaics, think about WHO PAYS for the problem this person is solving, not what the activity looks like. A yoga teacher solving back pain for office workers is Health Care (62), not Arts (71). A content creator making finance education is Education (61), not Information (51).
 - NEVER use em dashes. Use periods, commas, or restructure the sentence instead.`
 }
 

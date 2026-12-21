@@ -1961,6 +1961,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
             flow_statement: results.categoryStatement || null,
             category_name: results.categoryName || null,
             super_profile: results.superProfile || null,
+            suggested_naics: results.suggestedNaics || null,
           }).eq('id', pathDefQuests[pathDefIndex].id)
             .then(({ error }) => {
               if (error) console.error('Category persist error:', error)
@@ -2775,6 +2776,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (!branch) return null
               return Object.values(lookupData.crosswalk || {}).find(n => n.dome_branch === branch) || null
             })()}
+            suggestedNaics={categoryResults?.suggestedNaics || null}
             onComplete={async (data) => {
               setEconomicsData(data)
               saveSession({ economicsData: data })

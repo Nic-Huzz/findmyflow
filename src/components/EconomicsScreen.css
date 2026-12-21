@@ -337,6 +337,16 @@
   color: var(--text-muted);
 }
 
+.vs-econ-career-soi {
+  font-size: 0.75rem;
+  color: var(--accent-gold);
+  margin-top: 2px;
+}
+
+.vs-econ-career-soi span {
+  color: var(--text-muted);
+}
+
 .vs-econ-divider {
   display: flex;
   align-items: center;

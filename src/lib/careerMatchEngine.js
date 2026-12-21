@@ -7,6 +7,7 @@
 
 import careerPathsData from '../data/career_paths.json'
 import bridgeData from '../data/experience_career_bridge.json'
+import soiData from '../data/soiSolePropData.json'
 import { CAREER_PATH_PRICING } from '../data/careerPathPricing'
 
 const careersById = {}
@@ -77,6 +78,23 @@ export function getCareerById(id) {
     pricing: CAREER_PATH_PRICING[career.id] || null,
     quadrant_meta: QUADRANT_META[career.monetisation_quadrant] || QUADRANT_META.avoid,
   }
+}
+
+// SOI sole prop lookup by NAICS sector code
+const soiByNaics = {}
+Object.values(soiData.sectors).forEach(s => {
+  if (s.naics_sector && s.level === 'sector') {
+    soiByNaics[s.naics_sector] = { name: s.name, avg_net: s.avg_net, pct_profitable: s.pct_profitable }
+  }
+})
+
+/**
+ * Look up SOI sole prop data by NAICS sector code.
+ * Returns { name, avg_net, pct_profitable } or null.
+ */
+export function getSoiByNaics(naicsCode) {
+  if (!naicsCode) return null
+  return soiByNaics[naicsCode] || null
 }
 
 export { QUADRANT_META }

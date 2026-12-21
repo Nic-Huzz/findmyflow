@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react'
 import { getLadderForExperience, computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
-import { getCareerMatches } from '../lib/careerMatchEngine'
+import { getCareerMatches, getSoiByNaics } from '../lib/careerMatchEngine'
 import './EconomicsScreen.css'
 
 const FREQUENCY_OPTIONS = {
@@ -28,6 +28,7 @@ export default function EconomicsScreen({
   locationKey,
   locationLabel,
   crosswalkNode,
+  suggestedNaics,
   onComplete,
 }) {
   const [step, setStep] = useState(0) // 0=Q1, 1=Q2, 2=Q3, 3=Q4, 4=result
@@ -269,6 +270,17 @@ export default function EconomicsScreen({
                           <div className="vs-econ-career-wage">
                             Median employed: ${career.bls_median_wage?.toLocaleString()}/yr
                           </div>
+                          {(() => {
+                            const naics = suggestedNaics?.[0] || career.naics_code
+                            const soi = getSoiByNaics(naics)
+                            if (!soi) return null
+                            return (
+                              <div className="vs-econ-career-soi">
+                                Self-employed in {soi.name.toLowerCase()}: ${soi.avg_net?.toLocaleString()}/yr avg
+                                {soi.pct_profitable && <span> ({Math.round(soi.pct_profitable)}% profitable)</span>}
+                              </div>
+                            )
+                          })()}
                         </div>
                       )}
                     </button>
