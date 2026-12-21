@@ -2676,7 +2676,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         {screen === 'path_definition' && pathDefQuests.length > 0 && pathDefIndex >= 0 && (
           <div style={{
             position: 'fixed', top: 0, left: 0, right: 0, bottom: 0,
-            background: '#f5f5f0', overflowY: 'auto', zIndex: 10,
+            background: 'var(--bg-page)', overflowY: 'auto', zIndex: 10,
           }}>
             <PathDefinitionFlow
               key={pathDefQuests[pathDefIndex]?.id}

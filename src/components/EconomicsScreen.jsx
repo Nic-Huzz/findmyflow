@@ -38,8 +38,11 @@ export default function EconomicsScreen({
   const [expandedCareer, setExpandedCareer] = useState(null)
 
   // Career matches from bridge data
-  const allDomeIds = domeIds || (domeId ? [domeId] : [])
-  const careerMatches = useMemo(() => getCareerMatches(allDomeIds), [allDomeIds.join(',')])
+  const allDomeIds = useMemo(
+    () => domeIds?.length ? domeIds : (domeId ? [domeId] : []),
+    [domeIds, domeId]
+  )
+  const careerMatches = useMemo(() => getCareerMatches(allDomeIds), [allDomeIds])
 
   // Check if Q2 (credential) needs to show
   const needsCredentialCheck = crosswalkNode?.easiest_entry?.gate && crosswalkNode.easiest_entry.gate !== 'none'
