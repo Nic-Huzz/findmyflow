@@ -811,11 +811,11 @@ export default function GameQuests({ ambition }) {
                             key={q.id}
                             className="game-quests-quest-picker-btn"
                             onClick={() => {
-                              setSelectedQuestForItem(q.id)
-                              // Find equivalent task on selected quest's milestone
                               const targetTask = findLearningTaskOnQuest(ambition, q.id, expandedType, questPickerItem.task.label)
+                              if (!targetTask) return
+                              setSelectedQuestForItem(q.id)
                               setLearningChoice({
-                                task: targetTask || questPickerItem.task,
+                                task: targetTask,
                                 meta: questPickerItem.meta,
                               })
                               setQuestPickerItem(null)
@@ -831,7 +831,7 @@ export default function GameQuests({ ambition }) {
 
                 {/* Choice modal: Build this now vs I already have this */}
                 {learningChoice && (
-                  <div className="mc-overlay centered" onClick={() => setLearningChoice(null)}>
+                  <div className="mc-overlay centered" onClick={() => { setLearningChoice(null); setSelectedQuestForItem(null) }}>
                     <div className="game-quests-choice-modal" onClick={e => e.stopPropagation()}>
                       <div className="game-quests-choice-title">{learningChoice.task.label}</div>
                       {learningChoice.meta?.subtitle && (
@@ -877,7 +877,7 @@ export default function GameQuests({ ambition }) {
 
                 {/* Quick complete: "I already have this" */}
                 {quickComplete && (
-                  <div className="mc-overlay" onClick={() => setQuickComplete(null)}>
+                  <div className="mc-overlay" onClick={() => { setQuickComplete(null); setSelectedQuestForItem(null) }}>
                     <div className="mc-modal" onClick={e => e.stopPropagation()}>
                       <div className="mc-question">Tell me about your {quickComplete.task.label.toLowerCase()}</div>
                       <textarea
