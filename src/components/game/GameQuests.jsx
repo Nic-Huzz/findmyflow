@@ -32,7 +32,7 @@ const MANUAL_TIER_LABELS = {
   'Revenue split': ['0% leveraged', '25% leveraged', '50% leveraged', '75%+ leveraged'],
   'Capital leverage': ['Self-funded', 'Small investment ($1-5K)', 'Revenue-funded', 'Investor or partner money'],
   'Labor leverage': ['Solo', 'Contractors', 'Team with initiative', 'Runs without you'],
-  'Code leverage': ['No product yet', 'Built something basic', 'People pay for it', 'It grows on its own'],
+  'Code leverage': ['No code leverage', 'AI app supports me', "I've built custom tools", 'AI agents executing'],
   'Inbound ratio': ['You chase', '50/50', 'Opportunities find you'],
   'Time there': ['Trial week', '3 months', 'Based there'],
 }
