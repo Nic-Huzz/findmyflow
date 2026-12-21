@@ -43,6 +43,16 @@ function getLearningMeta(milestoneType, taskLabel) {
   return starters.find(s => s.label === taskLabel) || null
 }
 
+// Find the equivalent learning task on a different quest's milestone
+function findLearningTaskOnQuest(ambition, targetQuestId, milestoneType, taskLabel) {
+  const milestone = ambition.milestones.find(
+    m => m.quest_id === targetQuestId && m.milestone_type === milestoneType
+  )
+  if (!milestone) return null
+  const tasks = ambition.getTasksForMilestone(milestone.id)
+  return tasks.find(t => t.trunk_type === 'learning' && t.label === taskLabel) || null
+}
+
 // Map milestone_type (snake_case) → data-milestone attribute (kebab-case)
 const TYPE_TO_ATTR = {
   be_it:      'be-it',
@@ -210,6 +220,8 @@ export default function GameQuests({ ambition }) {
   const [quickCompleteRevenue, setQuickCompleteRevenue] = useState('')
   const [quickCompletePeople, setQuickCompletePeople] = useState('')
   const [quickSaving, setQuickSaving] = useState(false)
+  const [questPickerItem, setQuestPickerItem] = useState(null)    // { task, meta } waiting for quest selection
+  const [selectedQuestForItem, setSelectedQuestForItem] = useState(null)  // quest id chosen in picker
   const level2Ref = useRef(null)
   const [searchParams, setSearchParams] = useSearchParams()
 
@@ -242,7 +254,7 @@ export default function GameQuests({ ambition }) {
     setQuickSaving(true)
 
     const { task } = quickComplete
-    const questId = expandedMilestone?.quest_id
+    const questId = selectedQuestForItem || expandedMilestone?.quest_id
 
     // Create a minimal monopoly_move (no groan_challenge — this is a backdated acknowledgment)
     const revNum = quickCompleteRevenue ? parseInt(quickCompleteRevenue) : null
@@ -279,6 +291,7 @@ export default function GameQuests({ ambition }) {
     await ambition.toggleTask(task.id)
 
     setQuickComplete(null)
+    setSelectedQuestForItem(null)
     setQuickCompleteText('')
     setQuickCompleteScore(null)
     setQuickCompleteRevenue('')
@@ -701,7 +714,7 @@ export default function GameQuests({ ambition }) {
                               e.stopPropagation()
                               if (isChecked) return
                               if (isMove) {
-                                setLearningChoice({ task, meta })
+                                setQuestPickerItem({ task, meta })
                               } else {
                                 ambition.toggleTask(task.id)
                               }
@@ -783,6 +796,39 @@ export default function GameQuests({ ambition }) {
                   )}
                 </div>
 
+                {/* Quest picker: which quest is this for? */}
+                {questPickerItem && (
+                  <div className="mc-overlay centered" onClick={() => setQuestPickerItem(null)}>
+                    <div className="game-quests-choice-modal" onClick={e => e.stopPropagation()}>
+                      <div className="game-quests-choice-title">{questPickerItem.task.label}</div>
+                      {questPickerItem.meta?.subtitle && (
+                        <div className="game-quests-choice-subtitle">{questPickerItem.meta.subtitle}</div>
+                      )}
+                      <div className="game-quests-quest-picker-label">Which quest is this for?</div>
+                      <div className="game-quests-quest-picker-list">
+                        {ambition.quests.map(q => (
+                          <button
+                            key={q.id}
+                            className="game-quests-quest-picker-btn"
+                            onClick={() => {
+                              setSelectedQuestForItem(q.id)
+                              // Find equivalent task on selected quest's milestone
+                              const targetTask = findLearningTaskOnQuest(ambition, q.id, expandedType, questPickerItem.task.label)
+                              setLearningChoice({
+                                task: targetTask || questPickerItem.task,
+                                meta: questPickerItem.meta,
+                              })
+                              setQuestPickerItem(null)
+                            }}
+                          >
+                            {q.label}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                )}
+
                 {/* Choice modal: Build this now vs I already have this */}
                 {learningChoice && (
                   <div className="mc-overlay centered" onClick={() => setLearningChoice(null)}>
@@ -817,14 +863,15 @@ export default function GameQuests({ ambition }) {
                 {learningMoveOpen && (
                   <MoveCreator
                     userId={expandedMilestone?.user_id}
-                    questId={expandedMilestone?.quest_id}
+                    questId={selectedQuestForItem || expandedMilestone?.quest_id}
                     initialDescription={learningMoveOpen.meta?.prefill?.description || learningMoveOpen.task.label}
                     prefill={learningMoveOpen.meta?.prefill || null}
                     onMoveCreated={async () => {
                       await ambition.toggleTask(learningMoveOpen.task.id)
                       setLearningMoveOpen(null)
+                      setSelectedQuestForItem(null)
                     }}
-                    onClose={() => setLearningMoveOpen(null)}
+                    onClose={() => { setLearningMoveOpen(null); setSelectedQuestForItem(null) }}
                   />
                 )}
 
@@ -881,7 +928,7 @@ export default function GameQuests({ ambition }) {
                         </div>
                       </div>
                       <div className="mc-nav" style={{ marginTop: 16 }}>
-                        <button className="mc-btn-back" onClick={() => { setQuickComplete(null); setQuickCompleteText(''); setQuickCompleteScore(null); setQuickCompleteRevenue(''); setQuickCompletePeople('') }}>Cancel</button>
+                        <button className="mc-btn-back" onClick={() => { setQuickComplete(null); setSelectedQuestForItem(null); setQuickCompleteText(''); setQuickCompleteScore(null); setQuickCompleteRevenue(''); setQuickCompletePeople('') }}>Cancel</button>
                         <button
                           className="mc-btn-submit"
                           disabled={!quickCompleteScore || quickSaving}
