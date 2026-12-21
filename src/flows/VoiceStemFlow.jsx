@@ -23,6 +23,7 @@ import ChooseQuestsFlow from './ChooseQuestsFlow'
 import PathDefinitionFlow from './PathDefinitionFlow'
 import OnboardingSidebar from '../components/OnboardingSidebar'
 import EconomicsScreen from '../components/EconomicsScreen'
+import { getCareerMatches, QUADRANT_META } from '../lib/careerMatchEngine'
 import lookupData from '../data/earningLookup.json'
 import { LIVING_COSTS } from '../data/livingCosts'
 import './VoiceStemFlow.css'
@@ -2598,46 +2599,78 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           </div>
         )}
 
-        {/* PATH DEFINITION PICKER (onboarding only, pick one quest to set up) */}
-        {screen === 'path_definition' && pathDefQuests.length > 0 && pathDefIndex === -1 && (
-          <div style={{
-            position: 'fixed', top: 0, left: 0, right: 0, bottom: 0,
-            background: '#f5f5f0', overflowY: 'auto', zIndex: 10,
-          }}>
-            <div style={{ padding: '60px 24px 24px', maxWidth: 480, margin: '0 auto' }}>
-              <h2 style={{ color: '#1a1a2e', margin: '0 0 8px' }}>Which path do you want to set up first?</h2>
-              <p style={{ color: '#666', fontSize: '0.95rem', margin: '0 0 24px' }}>
-                Pick one to define now. You can set up the rest in the app.
-              </p>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                {pathDefQuests.map((q, i) => (
-                  <button
-                    key={q.id}
-                    onClick={() => { setPathDefIndex(i); setSelectedQuestLabel(q.label); saveSession({ selectedQuestLabel: q.label }); setScreen(categoryResults ? 'path_definition' : 'category_intro') }}
-                    style={{
-                      background: '#fff', border: '2px solid #e0e0e0', borderRadius: 14,
-                      padding: '16px 18px', cursor: 'pointer', textAlign: 'left',
-                      display: 'flex', alignItems: 'center', gap: 14, fontFamily: 'inherit',
-                      transition: 'border-color 0.2s',
-                    }}
-                  >
-                    <span style={{ fontSize: '1.4rem' }}>{THEME_EMOJIS[i % THEME_EMOJIS.length]}</span>
-                    <strong style={{ color: '#1a1a2e', fontSize: '0.95rem' }}>{q.label || `Path ${i + 1}`}</strong>
-                  </button>
-                ))}
+        {/* PATH DEFINITION PICKER — ranked by monetisation ease */}
+        {screen === 'path_definition' && pathDefQuests.length > 0 && pathDefIndex === -1 && (() => {
+          // Compute career matches per quest, sort by best quadrant
+          const quadrantOrder = { gold: 0, gold_local: 1, worth_investing: 2, quick_but_limited: 3, avoid: 4 }
+          const rankedQuests = pathDefQuests.map((q, originalIndex) => {
+            const matches = getCareerMatches(q.dome_node_ids || [])
+            const topCareer = matches[0] || null
+            const bestQuadrant = topCareer?.monetisation_quadrant || 'avoid'
+            return { quest: q, originalIndex, topCareer, matches, bestQuadrant }
+          }).sort((a, b) => {
+            const qa = quadrantOrder[a.bestQuadrant] ?? 4
+            const qb = quadrantOrder[b.bestQuadrant] ?? 4
+            if (qa !== qb) return qa - qb
+            return (b.topCareer?.bls_median_wage || 0) - (a.topCareer?.bls_median_wage || 0)
+          })
+
+          const RANK_RECS = [
+            'Start here. This path gets you earning fastest.',
+            'Strong second path. Build this alongside or after.',
+            'Your long game. Invest in this once the others pay.',
+          ]
+
+          return (
+            <div className="vs-quest-picker-overlay">
+              <div className="vs-quest-picker">
+                <h2 className="vs-quest-picker-title">Your paths, ranked</h2>
+                <p className="vs-quest-picker-desc">
+                  Based on how quickly each path can pay you. Pick one to set up now.
+                </p>
+                <div className="vs-quest-picker-list">
+                  {rankedQuests.map((rq, rank) => {
+                    const meta = rq.topCareer ? (QUADRANT_META[rq.bestQuadrant] || QUADRANT_META.avoid) : null
+                    return (
+                      <button
+                        key={rq.quest.id}
+                        className={`vs-quest-picker-card ${rank === 0 ? 'vs-quest-picker-card-top' : ''}`}
+                        onClick={() => {
+                          setPathDefIndex(rq.originalIndex)
+                          setSelectedQuestLabel(rq.quest.label)
+                          saveSession({ selectedQuestLabel: rq.quest.label })
+                          setScreen(categoryResults ? 'path_definition' : 'category_intro')
+                        }}
+                      >
+                        <span className="vs-quest-picker-rank">{rank + 1}</span>
+                        <div className="vs-quest-picker-info">
+                          <strong className="vs-quest-picker-label">{rq.quest.label || `Path ${rq.originalIndex + 1}`}</strong>
+                          {rq.topCareer && (
+                            <div className="vs-quest-picker-career">
+                              <span className="vs-quest-picker-career-name">{rq.topCareer.label}</span>
+                              <span className="vs-quest-picker-quadrant" style={{ color: meta?.color }}>
+                                {meta?.tag}
+                              </span>
+                            </div>
+                          )}
+                          {rank < 3 && (
+                            <span className="vs-quest-picker-rec">{RANK_RECS[rank]}</span>
+                          )}
+                        </div>
+                      </button>
+                    )
+                  })}
+                </div>
+                <button
+                  className="vs-quest-picker-skip"
+                  onClick={() => setScreen('avatar')}
+                >
+                  Skip for now
+                </button>
               </div>
-              <button
-                onClick={() => setScreen('avatar')}
-                style={{
-                  marginTop: 16, background: 'none', border: 'none', color: '#888',
-                  fontSize: '0.9rem', cursor: 'pointer', fontFamily: 'inherit',
-                }}
-              >
-                Skip for now
-              </button>
             </div>
-          </div>
-        )}
+          )
+        })()}
 
         {/* PATH DEFINITION FLOW (onboarding only, single quest) */}
         {screen === 'path_definition' && pathDefQuests.length > 0 && pathDefIndex >= 0 && (
