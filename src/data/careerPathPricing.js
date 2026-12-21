@@ -170,16 +170,6 @@ export const CAREER_PATH_PRICING = {
     confidencePct: 65,
     bucket: 'professional',
   },
-  'ecommerce-seller': {
-    employed: 'N/A',
-    per_session: '$20-200/product (margin varies)',
-    group_program: 'N/A',
-    digital_product: '$500-10,000/month store revenue',
-    confidence: 'medium',
-    confidencePct: 60,
-    bucket: 'professional',
-  },
-
   // ── GOLD LOCAL (need physical presence) ────────────────────────────────
 
   'yoga-instructor': {
