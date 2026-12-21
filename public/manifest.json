@@ -1,7 +1,7 @@
 {
-  "name": "Find My Flow",
-  "short_name": "Find My Flow",
-  "description": "Live your ikigai. Safety × Expression = experiences you love.",
+  "name": "Press Play",
+  "short_name": "Press Play",
+  "description": "Find your song again. Play it. Turn the volume up.",
   "start_url": "/7-day-challenge",
   "scope": "/",
   "display": "standalone",

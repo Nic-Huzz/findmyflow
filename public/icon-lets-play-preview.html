@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Press Play — App Icon Preview</title>
+<style>
+  body {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px;
+    background: #1a1a2e;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    justify-content: center;
+  }
+
+  .preview-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .label {
+    color: #BAB0D0;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .icon {
+    width: 512px;
+    height: 512px;
+    border-radius: 112px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .icon-sm {
+    width: 180px;
+    height: 180px;
+    border-radius: 40px;
+  }
+
+  /* Option A: Bioluminescent dark with pink glow */
+  .icon-a {
+    background: #0A0812;
+    box-shadow: 0 0 80px rgba(255, 60, 172, 0.3);
+  }
+
+  .icon-a::before {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 60, 172, 0.15) 0%, transparent 70%);
+    top: -50px;
+    left: -50px;
+  }
+
+  .icon-a::after {
+    content: '';
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(224, 64, 251, 0.1) 0%, transparent 70%);
+    bottom: -30px;
+    right: -30px;
+  }
+
+  .icon-a .text {
+    position: relative;
+    z-index: 1;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 110px;
+    line-height: 0.95;
+    text-align: center;
+    background: linear-gradient(135deg, #FF3CAC 0%, #E040FB 50%, #FFB800 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Option B: Pink-to-magenta gradient with dark text */
+  .icon-b {
+    background: linear-gradient(135deg, #FF3CAC 0%, #E040FB 50%, #784BA0 100%);
+    box-shadow: 0 0 80px rgba(255, 60, 172, 0.4);
+  }
+
+  .icon-b .text {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 110px;
+    line-height: 0.95;
+    text-align: center;
+    color: #0A0812;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.15);
+  }
+
+  /* Option C: Dark with play button triangle */
+  .icon-c {
+    background: #0A0812;
+    box-shadow: 0 0 80px rgba(255, 60, 172, 0.3);
+  }
+
+  .icon-c::before {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(255, 60, 172, 0.08) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .icon-c .play-triangle {
+    position: absolute;
+    z-index: 0;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 140px 0 140px 230px;
+    border-color: transparent transparent transparent rgba(255, 60, 172, 0.08);
+    left: 55%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .icon-c .text {
+    position: relative;
+    z-index: 1;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 105px;
+    line-height: 0.95;
+    text-align: center;
+    background: linear-gradient(180deg, #FF3CAC 0%, #FFB800 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Option E: Pink→Magenta→Gold gradient bg, black text */
+  .icon-e {
+    background: linear-gradient(135deg, #FF3CAC 0%, #E040FB 50%, #FFB800 100%);
+    box-shadow: 0 0 80px rgba(255, 60, 172, 0.5);
+  }
+
+  .icon-e .text {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 110px;
+    line-height: 0.95;
+    text-align: center;
+    color: #0A0812;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  }
+
+  /* Option G: Pink Ruby gradient bg, playful font */
+  .icon-g {
+    background: linear-gradient(135deg, #FF2D78 0%, #D4145A 40%, #C2185B 70%, #FF4081 100%);
+    box-shadow: 0 0 80px rgba(255, 45, 120, 0.5);
+  }
+
+  .icon-g .text {
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 110px;
+    line-height: 0.95;
+    text-align: center;
+    background: linear-gradient(180deg, #FFB6C1 0%, #FF1493 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Option D: Gold text on dark, matching current icon energy */
+  .icon-d {
+    background: linear-gradient(135deg, #0A0812 0%, #1A1628 50%, #12101C 100%);
+    box-shadow: 0 0 80px rgba(233, 162, 59, 0.2);
+  }
+
+  .icon-d::before {
+    content: '';
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(255, 60, 172, 0.06) 0%, transparent 60%);
+    top: -40px;
+    right: -40px;
+  }
+
+  .icon-d .text {
+    position: relative;
+    z-index: 1;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-weight: 900;
+    font-size: 115px;
+    line-height: 0.95;
+    text-align: center;
+    color: #FFB800;
+    text-shadow: 0 0 40px rgba(255, 184, 0, 0.3);
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Fredoka:wght@700&family=Nunito:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="preview-group">
+    <div class="label">A — Bioluminescent gradient text</div>
+    <div class="icon icon-a">
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-a icon-sm">
+      <div class="text" style="font-size: 38px;">Press<br>Play</div>
+    </div>
+  </div>
+
+  <div class="preview-group">
+    <div class="label">B — Pink gradient bg, dark text</div>
+    <div class="icon icon-b">
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-b icon-sm">
+      <div class="text" style="font-size: 38px;">Press<br>Play</div>
+    </div>
+  </div>
+
+  <div class="preview-group">
+    <div class="label">C — Dark with play triangle</div>
+    <div class="icon icon-c">
+      <div class="play-triangle"></div>
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-c icon-sm">
+      <div class="play-triangle" style="border-width: 50px 0 50px 82px;"></div>
+      <div class="text" style="font-size: 38px;">Press<br>Play</div>
+    </div>
+  </div>
+
+  <div class="preview-group">
+    <div class="label">E — Pink→Magenta→Gold gradient bg, black text</div>
+    <div class="icon icon-e">
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-e icon-sm">
+      <div class="text" style="font-size: 38px;">Press<br>Play</div>
+    </div>
+  </div>
+
+  <div class="preview-group">
+    <div class="label">G — Ruby gradient bg, black text</div>
+    <div class="icon icon-g">
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-g icon-sm">
+      <div class="text" style="font-size: 38px;">Press<br>Play</div>
+    </div>
+  </div>
+
+  <div class="preview-group">
+    <div class="label">D — Gold on dark (closest to current)</div>
+    <div class="icon icon-d">
+      <div class="text">Press<br>Play</div>
+    </div>
+    <div class="icon icon-d icon-sm">
+      <div class="text" style="font-size: 40px;">Press<br>Play</div>
+    </div>
+  </div>
+
+</body>
+</html>
