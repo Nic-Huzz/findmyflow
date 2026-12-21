@@ -1,5 +1,6 @@
 import { useState, useMemo } from 'react'
 import { getLadderForExperience, computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
+import { getCareerMatches } from '../lib/careerMatchEngine'
 import './EconomicsScreen.css'
 
 const FREQUENCY_OPTIONS = {
@@ -14,9 +15,16 @@ const FREQUENCY_OPTIONS = {
   certification: { label: 'How many trainees per year?', options: ['5', '10', '20', '50'] },
 }
 
+const BARRIER_LABELS = {
+  none: 'No qualification needed',
+  soft: 'Degree preferred, not required',
+  hard: 'License required',
+}
+
 export default function EconomicsScreen({
   questLabel,
   domeId,
+  domeIds,
   locationKey,
   locationLabel,
   crosswalkNode,
@@ -27,6 +35,11 @@ export default function EconomicsScreen({
   const [credentialStatus, setCredentialStatus] = useState(null)
   const [businessModel, setBusinessModel] = useState(null)
   const [frequency, setFrequency] = useState(null)
+  const [expandedCareer, setExpandedCareer] = useState(null)
+
+  // Career matches from bridge data
+  const allDomeIds = domeIds || (domeId ? [domeId] : [])
+  const careerMatches = useMemo(() => getCareerMatches(allDomeIds), [allDomeIds.join(',')])
 
   // Check if Q2 (credential) needs to show
   const needsCredentialCheck = crosswalkNode?.easiest_entry?.gate && crosswalkNode.easiest_entry.gate !== 'none'
@@ -165,7 +178,7 @@ export default function EconomicsScreen({
 
   // Result — fallback to skip if estimate fails
   if (step === 4 && !estimate) {
-    onComplete({ pathType, credentialStatus, businessModel, deliveryFrequency: frequency, earningEstimateLow: 0, earningEstimateHigh: 0 })
+    onComplete({ pathType, credentialStatus, businessModel, deliveryFrequency: frequency, earningEstimateLow: 0, earningEstimateHigh: 0, careerMatches })
     return null
   }
 
@@ -176,11 +189,95 @@ export default function EconomicsScreen({
       ? convertToLocal(estimate.coversLocation.threshold, locationKey)
       : null
 
+    const hasCareerData = careerMatches.length > 0
+
     return (
       <div className="vs-econ">
         <div className="vs-econ-container">
           <div className="vs-econ-label">{questLabel}</div>
-          <h2 className="vs-econ-title">Your earning estimate</h2>
+
+          {/* Career ranking headline (new) — shown when career match data exists */}
+          {hasCareerData && (
+            <>
+              <h2 className="vs-econ-title">How you could get paid</h2>
+              <p className="vs-econ-desc">Ranked by how quickly you can start earning</p>
+              <div className="vs-econ-career-list">
+                {careerMatches.slice(0, 6).map((career, i) => {
+                  const isExpanded = expandedCareer === career.id
+                  return (
+                    <button
+                      key={career.id}
+                      className={`vs-econ-career ${isExpanded ? 'vs-econ-career-expanded' : ''}`}
+                      onClick={() => setExpandedCareer(isExpanded ? null : career.id)}
+                    >
+                      <div className="vs-econ-career-row">
+                        <span className="vs-econ-career-rank">{i + 1}</span>
+                        <div className="vs-econ-career-info">
+                          <strong>{career.label}</strong>
+                          <span
+                            className="vs-econ-career-quadrant"
+                            style={{ color: career.quadrant_meta.color }}
+                          >
+                            {career.quadrant_meta.tag}
+                          </span>
+                        </div>
+                      </div>
+
+                      {isExpanded && (
+                        <div className="vs-econ-career-detail">
+                          <div className="vs-econ-career-stats">
+                            <div className="vs-econ-career-stat">
+                              <span className="vs-econ-career-stat-label">AI accelerated</span>
+                              <span className="vs-econ-career-stat-value">{Math.round(career.ai_exposure * 100)}%</span>
+                            </div>
+                            <div className="vs-econ-career-stat">
+                              <span className="vs-econ-career-stat-label">Remote</span>
+                              <span className="vs-econ-career-stat-value">{career.remote_deliverable ? 'Yes' : 'No'}</span>
+                            </div>
+                            <div className="vs-econ-career-stat">
+                              <span className="vs-econ-career-stat-label">Barrier</span>
+                              <span className="vs-econ-career-stat-value">{BARRIER_LABELS[career.barrier_gate] || career.barrier_gate}</span>
+                            </div>
+                            <div className="vs-econ-career-stat">
+                              <span className="vs-econ-career-stat-label">First dollar</span>
+                              <span className="vs-econ-career-stat-value">{career.time_to_first_dollar}</span>
+                            </div>
+                          </div>
+                          {career.pricing && (
+                            <div className="vs-econ-career-pricing">
+                              {career.pricing.per_session && (
+                                <div className="vs-econ-career-price-row">
+                                  <span>Per session</span>
+                                  <span>{career.pricing.per_session}</span>
+                                </div>
+                              )}
+                              {career.pricing.group_program && career.pricing.group_program !== 'N/A' && (
+                                <div className="vs-econ-career-price-row">
+                                  <span>Program</span>
+                                  <span>{career.pricing.group_program}</span>
+                                </div>
+                              )}
+                            </div>
+                          )}
+                          <div className="vs-econ-career-wage">
+                            Median employed: ${career.bls_median_wage?.toLocaleString()}/yr
+                          </div>
+                        </div>
+                      )}
+                    </button>
+                  )
+                })}
+              </div>
+
+              {/* Divider before legacy estimate */}
+              <div className="vs-econ-divider">
+                <span>Your personalised estimate</span>
+              </div>
+            </>
+          )}
+
+          {/* Legacy dollar estimate (kept as supporting evidence) */}
+          {!hasCareerData && <h2 className="vs-econ-title">Your earning estimate</h2>}
 
           <div className="vs-econ-result">
             <div className="vs-econ-result-main">
@@ -221,6 +318,7 @@ export default function EconomicsScreen({
                 deliveryFrequency: frequency,
                 earningEstimateLow: estimate.annualLow,
                 earningEstimateHigh: estimate.annualHigh,
+                careerMatches,
               })}
             >
               Continue

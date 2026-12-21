@@ -213,6 +213,154 @@
   color: var(--text-muted);
 }
 
+/* Career ranking */
+.vs-econ-career-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+.vs-econ-career {
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  border: 1px solid var(--border-default);
+  border-bottom: none;
+  background: var(--bg-surface);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.vs-econ-career:first-child {
+  border-radius: 12px 12px 0 0;
+}
+
+.vs-econ-career:last-child {
+  border-bottom: 1px solid var(--border-default);
+  border-radius: 0 0 12px 12px;
+}
+
+.vs-econ-career:only-child {
+  border-radius: 12px;
+  border-bottom: 1px solid var(--border-default);
+}
+
+.vs-econ-career-expanded {
+  background: var(--bg-muted);
+}
+
+.vs-econ-career-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vs-econ-career-rank {
+  color: var(--text-faint);
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 16px;
+}
+
+.vs-econ-career-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.vs-econ-career-info strong {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.vs-econ-career-quadrant {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.vs-econ-career-detail {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-light);
+}
+
+.vs-econ-career-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.vs-econ-career-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.vs-econ-career-stat-label {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.vs-econ-career-stat-value {
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.vs-econ-career-pricing {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vs-econ-career-price-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.vs-econ-career-price-row span:last-child {
+  font-weight: 600;
+  color: var(--accent-gold);
+}
+
+.vs-econ-career-wage {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.vs-econ-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.vs-econ-divider::before,
+.vs-econ-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border-light);
+}
+
+.vs-econ-divider span {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
 /* Fixed bottom CTA */
 .vs-econ-bottom-action {
   position: fixed;
