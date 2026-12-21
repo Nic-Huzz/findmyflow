@@ -415,9 +415,9 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   const [showCreator, setShowCreator] = useState(false)
   const [showPostScorer, setShowPostScorer] = useState(null) // move object or null
 
-  // Fetch monopoly_moves on mount / questId change
+  // Fetch monopoly_moves on mount — all quests (map shows everything)
   useEffect(() => {
-    if (!userId || !questId) {
+    if (!userId) {
       setLoading(false)
       return
     }
@@ -426,7 +426,6 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       .from('monopoly_moves')
       .select('*, groan_challenges(dimension_values)')
       .eq('user_id', userId)
-      .eq('quest_id', questId)
       .then(({ data }) => {
         const enriched = (data || []).map(m => ({
           ...m,
@@ -435,7 +434,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
         setMoves(enriched)
         setLoading(false)
       })
-  }, [userId, questId])
+  }, [userId])
 
   // Build gem list: moves → mapped gems + virtual BHAA gem
   const allGems = moves.map((move) => {
