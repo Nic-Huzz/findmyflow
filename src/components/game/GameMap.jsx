@@ -226,9 +226,9 @@ function GemGroup({ gem, isSelected, onClick }) {
           <circle cx={cx} cy={cy} r={r} fill={color} opacity="0.55" />
           {/* White tick checkmark */}
           <path
-            d={`M${cx - r * 0.5 - r * 0.3} ${cy - r * 0.1} L${cx - r * 0.5} ${cy - r * 0.1 + r * 0.5} L${cx - r * 0.5 + r * 0.7} ${cy - r * 0.1 - r * 0.4}`}
+            d={`M${cx - r * 0.35} ${cy} L${cx - r * 0.05} ${cy + r * 0.3} L${cx + r * 0.4} ${cy - r * 0.3}`}
             stroke="#fff"
-            strokeWidth={Math.max(r * 0.2, 1.5)}
+            strokeWidth={Math.max(r * 0.22, 1.5)}
             fill="none"
             strokeLinecap="round"
             strokeLinejoin="round"
