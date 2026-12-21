@@ -83,8 +83,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "social-media-manager",
@@ -110,8 +110,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.623,
-      "automation_pct": 0.377
+      "augmentation_pct": 0.669,
+      "automation_pct": 0.331
     },
     {
       "id": "content-strategist",
@@ -137,8 +137,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.623,
-      "automation_pct": 0.377
+      "augmentation_pct": 0.669,
+      "automation_pct": 0.331
     },
     {
       "id": "video-editor",
@@ -163,8 +163,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.362,
-      "automation_pct": 0.638
+      "augmentation_pct": 0.333,
+      "automation_pct": 0.667
     },
     {
       "id": "virtual-bookkeeper",
@@ -244,8 +244,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.468,
-      "automation_pct": 0.532
+      "augmentation_pct": 0.431,
+      "automation_pct": 0.569
     },
     {
       "id": "ux-ui-designer",
@@ -297,8 +297,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Market research and public opinion polling (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.622,
-      "automation_pct": 0.378
+      "augmentation_pct": 0.568,
+      "automation_pct": 0.432
     },
     {
       "id": "online-tutor",
@@ -324,8 +324,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Educational services (NAICS 61)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.665,
-      "automation_pct": 0.335
+      "augmentation_pct": 0.498,
+      "automation_pct": 0.502
     },
     {
       "id": "automation-consultant",
@@ -409,8 +409,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Publishing industries (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "financial-analyst",
@@ -436,8 +436,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Market research and public opinion polling (NAICS 54, closest available)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.709,
-      "automation_pct": 0.291
+      "augmentation_pct": 0.663,
+      "automation_pct": 0.337
     },
     {
       "id": "interior-designer",
@@ -463,8 +463,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.624,
-      "automation_pct": 0.376
+      "augmentation_pct": 0.622,
+      "automation_pct": 0.378
     },
     {
       "id": "music-producer",
@@ -490,8 +490,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "augmentation_pct": 0.595,
-      "automation_pct": 0.405
+      "augmentation_pct": 0.487,
+      "automation_pct": 0.513
     },
     {
       "id": "sports-coach",
@@ -545,8 +545,8 @@
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
       "monetisation_quadrant": "quick_but_limited",
       "monetisation_quadrant_note": "Market saturated; accessible but hard to earn above median without a niche",
-      "augmentation_pct": 0.526,
-      "automation_pct": 0.474
+      "augmentation_pct": 0.446,
+      "automation_pct": 0.554
     },
     {
       "id": "ecommerce-seller",
@@ -682,8 +682,9 @@
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "monetisation_quadrant_note": "SOI underestimates high-end retreat facilitators; BLS reflects recreation workers, not 5-day immersive retreat leaders",
-      "augmentation_pct": 0,
-      "automation_pct": 0
+      "augmentation_pct": null,
+      "automation_pct": null,
+      "augmentation_note": "N/A — 0% AI exposure, no augmentation/automation split applicable"
     },
     {
       "id": "dance-instructor",
@@ -709,8 +710,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
-      "augmentation_pct": 0.414,
-      "automation_pct": 0.586
+      "augmentation_pct": 0.652,
+      "automation_pct": 0.348
     },
     {
       "id": "chef-caterer",
@@ -737,8 +738,8 @@
       "soi_naics_label": "Restaurants and drinking places (NAICS 72) — private catering earns above this average",
       "monetisation_quadrant": "gold_local",
       "monetisation_quadrant_note": "SOI reflects restaurants; private chefs/caterers earn significantly more as sole props",
-      "augmentation_pct": 0.679,
-      "automation_pct": 0.321
+      "augmentation_pct": 0.747,
+      "automation_pct": 0.253
     },
     {
       "id": "massage-therapist",
@@ -764,8 +765,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other ambulatory health care services (NAICS 62)",
       "monetisation_quadrant": "gold_local",
-      "augmentation_pct": 0.913,
-      "automation_pct": 0.087
+      "augmentation_pct": 0.936,
+      "automation_pct": 0.064
     },
     {
       "id": "dj",
@@ -791,8 +792,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
-      "augmentation_pct": 0.507,
-      "automation_pct": 0.493
+      "augmentation_pct": 0.478,
+      "automation_pct": 0.522
     },
     {
       "id": "animal-trainer",
@@ -817,8 +818,9 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other services (NAICS 81)",
       "monetisation_quadrant": "gold_local",
-      "augmentation_pct": 0,
-      "automation_pct": 0
+      "augmentation_pct": null,
+      "automation_pct": null,
+      "augmentation_note": "N/A — 0% AI exposure, no augmentation/automation split applicable"
     },
     {
       "id": "travel-guide",
@@ -844,8 +846,8 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
-      "augmentation_pct": 0.554,
-      "automation_pct": 0.446
+      "augmentation_pct": 0.523,
+      "automation_pct": 0.477
     },
     {
       "id": "carpenter-builder",
@@ -896,8 +898,8 @@
       "soi_naics_label": "Social assistance (NAICS 62)",
       "monetisation_quadrant": "quick_but_limited",
       "monetisation_quadrant_note": "Low income ceiling. Accessible but hard to earn above $35K without scaling to a home daycare or centre.",
-      "augmentation_pct": 0.47,
-      "automation_pct": 0.53
+      "augmentation_pct": 0.503,
+      "automation_pct": 0.497
     },
     {
       "id": "talk-therapist",
@@ -923,8 +925,8 @@
       "soi_naics_label": "Offices of mental health practitioners and social therapists (NAICS 62)",
       "monetisation_quadrant": "worth_investing",
       "monetisation_quadrant_note": "Masters + license = 4-6 year commitment before first paying client. High demand when qualified.",
-      "augmentation_pct": 0.822,
-      "automation_pct": 0.178
+      "augmentation_pct": 0.664,
+      "automation_pct": 0.336
     },
     {
       "id": "clinical-psychologist",
@@ -951,7 +953,7 @@
       "monetisation_quadrant_note": "Doctoral + license = 8-10 year path. High pay when qualified.",
       "augmentation_pct": 0.798,
       "automation_pct": 0.202,
-      "augmentation_note": "proxy from 19-3011 Economists (closest 19- SOC)"
+      "augmentation_note": "proxy from 19-3011 (only 19- SOC in dataset; actual value likely higher given therapy is human-relationship work)"
     },
     {
       "id": "general-content-creator",
@@ -979,8 +981,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Any experience or passion — this is the universal content career",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "sleep-content-creator",
@@ -1007,8 +1009,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Sleep, rest, recovery, nervous system regulation",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "film-movie-content-creator",
@@ -1035,8 +1037,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Cinema, film reviews, movie commentary",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "food-nutrition-content-creator",
@@ -1063,8 +1065,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Food reviews, recipes, nutrition, farmers markets",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "dating-advice-content-creator",
@@ -1091,8 +1093,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Dating advice, relationships, social dynamics",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "book-literary-content-creator",
@@ -1119,8 +1121,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Book reviews, literary criticism, reading lists",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "sports-commentary-creator",
@@ -1176,8 +1178,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Nature, outdoor life, wellness, sauna culture, biohacking",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "travel-nomad-content-creator",
@@ -1204,8 +1206,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Travel, van life, nomad culture, expat life, road trips",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "family-parenting-content-creator",
@@ -1232,8 +1234,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Family outings, parenting, quality time, activity reviews",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     },
     {
       "id": "social-skills-content-creator",
@@ -1260,8 +1262,8 @@
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
       "content_about": "Social skills, making friends as an adult, building community, vulnerable conversations",
-      "augmentation_pct": 0.534,
-      "automation_pct": 0.466
+      "augmentation_pct": 0.56,
+      "automation_pct": 0.44
     }
   ]
 }
