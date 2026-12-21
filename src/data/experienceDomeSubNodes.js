@@ -565,6 +565,32 @@ export const DOME_SUB_NODES = {
     { id: 'fmt-sheet-modelling', label: 'Financial modelling and dashboards' },
   ],
 
+  'exp-audience-growth': [
+    { id: 'fmt-audience-social', label: 'Social media (Instagram, TikTok, YouTube)' },
+    { id: 'fmt-audience-newsletter', label: 'Newsletter / email list' },
+    { id: 'fmt-audience-podcast', label: 'Podcast / audio' },
+    { id: 'fmt-audience-community', label: 'Community building (Discord, Circle)' },
+  ],
+
+  'exp-money-tracking': [
+    { id: 'fmt-money-bookkeeping', label: 'Bookkeeping / accounting' },
+    { id: 'fmt-money-budgeting', label: 'Budgeting / personal finance' },
+    { id: 'fmt-money-invoicing', label: 'Invoicing / getting paid' },
+    { id: 'fmt-money-tax', label: 'Tax prep / deductions' },
+  ],
+
+  'exp-online-store': [
+    { id: 'fmt-store-physical', label: 'Physical products (Etsy, Shopify)' },
+    { id: 'fmt-store-digital', label: 'Digital products (courses, templates)' },
+    { id: 'fmt-store-dropship', label: 'Dropshipping / print-on-demand' },
+  ],
+
+  'exp-automations': [
+    { id: 'fmt-auto-nocode', label: 'No-code tools (Zapier, Make, n8n)' },
+    { id: 'fmt-auto-ai', label: 'AI workflows (ChatGPT, Claude, agents)' },
+    { id: 'fmt-auto-scripts', label: 'Scripts and bots' },
+  ],
+
   'exp-caring-kids': [
     // Caring for kids — context
     { id: 'fmt-kids-play', label: 'Playing with kids' },

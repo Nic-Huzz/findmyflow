@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Canonical crosswalk connecting all economic data sources via dome node ID. One row per experience node. Nulls where data doesn't exist.",
-    "version": "1.3",
+    "version": "1.4",
     "created": "2026-12-14",
     "purpose": "Bridge between dome node IDs, experience pricing labels, role slugs, SOC occupation codes, NAICS industry codes, and IRS SOI subsectors.",
     "confidence_key": {
@@ -17,11 +17,11 @@
       "revenue_model_label": "experienceRevenueModels.js",
       "budget_slug": "directEntryBudgets.js",
       "indie_earnings_slug": "independentEarningsData.json",
-      "soc_codes": "domeToSocMapping.js \u2192 blsWageData.json \u2192 career-map-data.json",
+      "soc_codes": "domeToSocMapping.js → blsWageData.json → career-map-data.json",
       "eim_industries": "experienceIndustryMap.json",
-      "primary_naics": "economicGuidanceIndex.json \u2192 soiSolePropData.json + careerMapQualByNaics.json"
+      "primary_naics": "economicGuidanceIndex.json → soiSolePropData.json + careerMapQualByNaics.json"
     },
-    "updated": "2026-12-14 \u2014 v1.3: soi_blended caveat on 5 subsectors, easiest_entry/hardest_entry gate per node"
+    "updated": "2026-12-21 — v1.4: added 4 new GOLD career experience nodes (audience-growth, money-tracking, online-store, automations)"
   },
   "nodes": [
     {
@@ -3747,6 +3747,163 @@
         "education": "Bachelor's degree"
       },
       "soi_blended": false
+    },
+    {
+      "dome_id": "exp-audience-growth",
+      "dome_label": "Growing an audience online",
+      "dome_branch": "tools",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "27-3031.00",
+        "11-2011.00"
+      ],
+      "eim_industries": [
+        "tech_digital",
+        "entertainment_media"
+      ],
+      "primary_naics": "54",
+      "soi_subsector": "Advertising and related services",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false,
+      "easiest_entry": {
+        "soc": "27-3031.00",
+        "title": "Public Relations Specialists",
+        "gate": "none",
+        "license": false,
+        "education": "None required"
+      },
+      "hardest_entry": {
+        "soc": "11-2011.00",
+        "title": "Advertising and Promotions Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      }
+    },
+    {
+      "dome_id": "exp-money-tracking",
+      "dome_label": "Tracking money / managing accounts",
+      "dome_branch": "tools",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "43-3031.00",
+        "13-2011.00"
+      ],
+      "eim_industries": [
+        "finance_professional"
+      ],
+      "primary_naics": "54",
+      "soi_subsector": "Other accounting services",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false,
+      "easiest_entry": {
+        "soc": "43-3031.00",
+        "title": "Bookkeeping, Accounting, and Auditing Clerks",
+        "gate": "soft",
+        "license": false,
+        "education": "Post-secondary certificate"
+      },
+      "hardest_entry": {
+        "soc": "13-2011.00",
+        "title": "Accountants and Auditors",
+        "gate": "hard",
+        "license": true,
+        "education": "Bachelor's degree"
+      }
+    },
+    {
+      "dome_id": "exp-online-store",
+      "dome_label": "Running an online store",
+      "dome_branch": "tools",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "41-3091.00",
+        "11-2022.00"
+      ],
+      "eim_industries": [
+        "tech_digital"
+      ],
+      "primary_naics": "44",
+      "soi_subsector": "Retail trade",
+      "business_type": "hybrid",
+      "content_business": false,
+      "soi_blended": false,
+      "easiest_entry": {
+        "soc": "41-3091.00",
+        "title": "Sales Representatives of Services",
+        "gate": "none",
+        "license": false,
+        "education": "None required"
+      },
+      "hardest_entry": {
+        "soc": "11-2022.00",
+        "title": "Sales Managers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      }
+    },
+    {
+      "dome_id": "exp-automations",
+      "dome_label": "Building automations / workflows",
+      "dome_branch": "tools",
+      "pricing_label": null,
+      "pricing_confidence": "none",
+      "revenue_model_label": null,
+      "revenue_model_confidence": "none",
+      "budget_slug": null,
+      "budget_title": null,
+      "indie_earnings_slug": null,
+      "indie_earnings_title": null,
+      "soc_codes": [
+        "15-1252.00",
+        "15-1254.00"
+      ],
+      "eim_industries": [
+        "tech_digital"
+      ],
+      "primary_naics": "54",
+      "soi_subsector": "Computer systems design services",
+      "business_type": "service",
+      "content_business": false,
+      "soi_blended": false,
+      "easiest_entry": {
+        "soc": "15-1254.00",
+        "title": "Web Developers",
+        "gate": "none",
+        "license": false,
+        "education": "None required"
+      },
+      "hardest_entry": {
+        "soc": "15-1252.00",
+        "title": "Software Developers",
+        "gate": "soft",
+        "license": false,
+        "education": "Bachelor's degree"
+      }
     }
   ]
 }

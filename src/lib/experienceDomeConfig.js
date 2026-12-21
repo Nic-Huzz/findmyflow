@@ -153,6 +153,10 @@ const EXPERIENCE_LABELS = {
   'exp-graphic-design': 'Graphic design',
   'exp-investing': 'Investing / trading',
   'exp-spreadsheets': 'Spreadsheets / data',
+  'exp-audience-growth': 'Growing an audience online',
+  'exp-money-tracking': 'Tracking money / managing accounts',
+  'exp-online-store': 'Running an online store',
+  'exp-automations': 'Building automations / workflows',
   'exp-caring-kids': 'Caring for kids',
   'exp-baking': 'Baking',
   'exp-travel': 'Travel / exploring a new place',
@@ -671,11 +675,15 @@ const CORE_NODE_IDS = new Set([
   'exp-style-becoming',      // Changing your look to match who you're becoming
   'exp-style-comfort',       // Choosing comfort over expectation
 
-  // Tools (5) — extending capability
+  // Tools (9) — extending capability
   'exp-coding',              // Coding / building software
   'exp-graphic-design',      // Graphic design
   'exp-investing',           // Investing / trading
   'exp-spreadsheets',        // Spreadsheets / data
+  'exp-audience-growth',     // Growing an audience online
+  'exp-money-tracking',      // Tracking money / managing accounts
+  'exp-online-store',        // Running an online store
+  'exp-automations',         // Building automations / workflows
 
   // Bonds (9) — Living abroad moved to Shelter, Unique stays dropped
   'intimacy-2012',           // Going on a date
@@ -808,6 +816,10 @@ export const VIRTUAL_EXPERIENCE_NODES = [
   { id: 'exp-skiing', label: 'Skiing / snowboarding', branch: 'move-outdoor', primal: 'movement' },
   { id: 'exp-fishing', label: 'Fishing', branch: 'move-outdoor', primal: 'movement' },
   { id: 'exp-horse-riding', label: 'Horse riding', branch: 'move-outdoor', primal: 'movement' },
+  { id: 'exp-audience-growth', label: 'Growing an audience online', branch: 'tech', primal: 'tools' },
+  { id: 'exp-money-tracking', label: 'Tracking money / managing accounts', branch: 'tech', primal: 'tools' },
+  { id: 'exp-online-store', label: 'Running an online store', branch: 'tech', primal: 'tools' },
+  { id: 'exp-automations', label: 'Building automations / workflows', branch: 'tech', primal: 'tools' },
 ]
 
 // ── NS State colors ──
