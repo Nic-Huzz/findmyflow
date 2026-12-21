@@ -163,13 +163,15 @@ export default function RegulatePractices({ userId, completions, loading: shellL
       const { error } = await supabase.from('quest_completions').insert(insertData)
       if (error) throw error
 
-      await supabase.rpc('increment_scores', {
-        p_user_id: userId,
-        p_project_id: null,
-        p_category: getScoringCategory('Tune'),
-        p_points: quest.points,
-        p_week_start: getWeekStartLocal(),
-      }).catch(() => {})
+      try {
+        await supabase.rpc('increment_scores', {
+          p_user_id: userId,
+          p_project_id: null,
+          p_category: getScoringCategory('Tune'),
+          p_points: quest.points,
+          p_week_start: getWeekStartLocal(),
+        })
+      } catch (_) { /* scoring is non-critical */ }
 
       hapticSuccess()
       confetti({ particleCount: 50, spread: 45, origin: { y: 0.7 }, ticks: 100, gravity: 1.4, scalar: 0.8 })
@@ -201,13 +203,15 @@ export default function RegulatePractices({ userId, completions, loading: shellL
       if (error) throw error
 
       if (mealType === 'healthy') {
-        await supabase.rpc('increment_scores', {
-          p_user_id: userId,
-          p_project_id: null,
-          p_category: getScoringCategory('Tune'),
-          p_points: 1,
-          p_week_start: getWeekStartLocal(),
-        }).catch(() => {})
+        try {
+          await supabase.rpc('increment_scores', {
+            p_user_id: userId,
+            p_project_id: null,
+            p_category: getScoringCategory('Tune'),
+            p_points: 1,
+            p_week_start: getWeekStartLocal(),
+          })
+        } catch (_) { /* scoring is non-critical */ }
       }
 
       hapticSuccess()
@@ -243,13 +247,15 @@ export default function RegulatePractices({ userId, completions, loading: shellL
         reflection_text: typeof data === 'string' ? data : JSON.stringify(data),
       })
       if (error) throw error
-      await supabase.rpc('increment_scores', {
-        p_user_id: userId,
-        p_project_id: null,
-        p_category: getScoringCategory('Tune'),
-        p_points: q.points || 3,
-        p_week_start: getWeekStartLocal(),
-      }).catch(() => {})
+      try {
+        await supabase.rpc('increment_scores', {
+          p_user_id: userId,
+          p_project_id: null,
+          p_category: getScoringCategory('Tune'),
+          p_points: q.points || 3,
+          p_week_start: getWeekStartLocal(),
+        })
+      } catch (_) { /* scoring is non-critical */ }
     } catch (err) {
       console.error('Reconnect completion error:', err)
     }

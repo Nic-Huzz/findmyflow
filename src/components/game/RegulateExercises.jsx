@@ -45,13 +45,15 @@ export default function RegulateExercises({ userId, completions, onComplete }) {
     }
     const { error } = await supabase.from('quest_completions').insert(insertData)
     if (error) { console.error('Exercise save error:', error); return }
-    await supabase.rpc('increment_scores', {
-      p_user_id: userId,
-      p_project_id: null,
-      p_category: getScoringCategory('Tune'),
-      p_points: points,
-      p_week_start: getWeekStartLocal(),
-    }).catch(() => {})
+    try {
+      await supabase.rpc('increment_scores', {
+        p_user_id: userId,
+        p_project_id: null,
+        p_category: getScoringCategory('Tune'),
+        p_points: points,
+        p_week_start: getWeekStartLocal(),
+      })
+    } catch (_) { /* scoring is non-critical */ }
     hapticSuccess()
     confetti({ particleCount: 60, spread: 50, origin: { y: 0.6 }, ticks: 100, gravity: 1.4, scalar: 0.8 })
   }

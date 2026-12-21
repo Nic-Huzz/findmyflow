@@ -404,13 +404,15 @@ export default function RegulateDrainStalls({ userId, onComplete }) {
                       .update({ drain_note: newNote })
                       .eq('id', regulationCheckinId)
                   }
-                  await supabase.rpc('increment_scores', {
-                    p_user_id: userId,
-                    p_project_id: null,
-                    p_category: 'healing',
-                    p_points: 3,
-                    p_week_start: getWeekStartLocal(),
-                  }).catch(() => {})
+                  try {
+                    await supabase.rpc('increment_scores', {
+                      p_user_id: userId,
+                      p_project_id: null,
+                      p_category: 'healing',
+                      p_points: 3,
+                      p_week_start: getWeekStartLocal(),
+                    })
+                  } catch (_) { /* scoring is non-critical */ }
                   onComplete()
                   setRegulationFlowDone(true)
                   setRegulationVoice(null)
@@ -439,13 +441,15 @@ export default function RegulateDrainStalls({ userId, onComplete }) {
                       .update({ drain_note: newNote })
                       .eq('id', regulationCheckinId)
                   }
-                  await supabase.rpc('increment_scores', {
-                    p_user_id: userId,
-                    p_project_id: null,
-                    p_category: 'healing',
-                    p_points: 5,
-                    p_week_start: getWeekStartLocal(),
-                  }).catch(() => {})
+                  try {
+                    await supabase.rpc('increment_scores', {
+                      p_user_id: userId,
+                      p_project_id: null,
+                      p_category: 'healing',
+                      p_points: 5,
+                      p_week_start: getWeekStartLocal(),
+                    })
+                  } catch (_) { /* scoring is non-critical */ }
                   onComplete()
                   setRegulationFlowDone(true)
                   setRegulationType(null)

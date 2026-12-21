@@ -349,7 +349,7 @@ export default function GameQuests({ ambition }) {
   const expandedMax     = getMaxGems(expandedTasks)
   const expandedPct     = expandedMax > 0 ? Math.round((expandedEarned / expandedMax) * 100) : 0
 
-  const expandedSetupTasks    = expandedTasks.filter(t => t.trunk_type === 'tools' || t.task_type === 'setup')
+  const expandedSetupTasks    = expandedTasks.filter(t => t.trunk_type === 'tools')
   const expandedCoreTasks     = expandedTasks.filter(t => t.trunk_type === 'core' && t.task_type === 'tier')
   const expandedLearningTasks = expandedTasks.filter(t => t.trunk_type === 'learning')
   const allDisplayedLocks     = expandedLocks // show all locks together
