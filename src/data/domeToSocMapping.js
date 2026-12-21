@@ -1,22 +1,15 @@
 /**
- * domeToSocMapping.js
+ * @deprecated Use career_paths.json + experience_career_bridge.json instead.
  *
- * Maps dome experience node IDs (from EXPERIENCE_ACTIVITIES in voiceStems.js)
- * to relevant O*NET SOC occupation codes.
+ * This file had the catch-all SOC problem: 65% of nodes mapped to 25-3021
+ * (Self-Enrichment Teachers). Replaced by the many-to-many bridge architecture
+ * in Phase 1 of the Career Economics Redesign (Dec 2026).
  *
- * Each experience maps to 0-5 SOC codes representing careers someone could
- * pursue if they love that experience.
+ * See: docs/superpowers/specs/2026-12-20-career-economics-redesign.md
  *
- * Career vectors:
- *   do    = do it yourself (performer, practitioner)
- *   guide = teach / coach / facilitate others doing it
- *   build = build a business around it
+ * domeToSocMapping.js (LEGACY — no active imports)
  *
- * Sources:
- *   - occupationEducation.json (992 O*NET occupations with SOC codes)
- *   - independentEarningsData.json (onetProxy mappings for experiential roles)
- *   - roleExperienceFingerprints.json (10 roles mapped to dome nodes with SOC)
- *   - experienceIndustryMap.json (example roles per experience)
+ * Maps dome experience node IDs to relevant O*NET SOC occupation codes.
  *
  * Generated: 2026-12-05
  */
