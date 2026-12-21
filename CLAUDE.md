@@ -175,7 +175,13 @@ Sequential: Remarkable Results → Reach → Growth → Scale Score. Creator Pos
 
 **Economics Screen** (4 questions after category stems): path type, credential check, business model, delivery frequency. Computes personalised earning estimate.
 
-Key data files: `economicCrosswalk.json` (master bridge, 95 dome nodes across 5 identifier systems), `soiSolePropData.json` (IRS, 151 US subsectors), `atoSolePropData.json` (ATO, 527 AU rows), `careerMapQualByNaics.json` (qualification profiles), `pppConversionFactors.json` (23 countries). Full spec at `docs/superpowers/specs/2026-12-14-economic-guidance-system-brief.md`. Visual data map at `public/economic-data-map.html`.
+**Career Economics Data Layer (Dec 21, 2026):** `career_paths.json` (44 careers, source of truth — wages, AI exposure, augmentation, remote, barriers, revenue models, monetisation quadrant), `experience_career_bridge.json` (99 dome nodes → career paths, many-to-many), `careerPathPricing.js` (pricing tiers per career), `careerMatchEngine.js` (lookup + sorting engine). The ranked quest picker in onboarding uses this to sort paths by monetisation ease.
+
+**Supporting data:** `anthropic_job_exposure.csv` (756 occ, AI exposure), `anthropic_augmentation.csv` (501 occ, aug/auto split), `dingel_neiman_telework.csv` (968 occ, remote binary), `bls_ors_telework.csv` (77 occ, telework %), `economicCrosswalk.json` (99 dome nodes, v1.4), `soiSolePropData.json` (IRS, 151 US subsectors), `atoSolePropData.json` (ATO, 527 AU rows), `blsWageData.json` (992 occ), `pppConversionFactors.json` (23 countries).
+
+**Deprecated:** `domeToSocMapping.js` (@deprecated, 0 imports — had 65% catch-all SOC problem). `experienceIndustryMap.json` (0 live imports).
+
+Full spec at `docs/superpowers/specs/2026-12-20-career-economics-redesign.md`. Visual data map at `public/career-economics-data-map.html`.
 
 ## Architecture Patterns
 
