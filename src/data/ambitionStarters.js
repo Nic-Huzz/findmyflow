@@ -104,10 +104,8 @@ export const MILESTONE_STARTERS = {
       { label: 'Personal style items', task_type: 'setup', gem_value: 5, sort_order: 2 },
     ],
     learning: [
-      { label: 'Outfit that makes me feel attractive', subtitle: 'Clothes that make you walk differently', task_type: 'setup', gem_value: 5, sort_order: 0 },
-      { label: 'Professional headshot or brand photo', subtitle: 'A photo that says "this is what I do"', task_type: 'setup', gem_value: 5, sort_order: 1 },
-      { label: 'Bio that makes strangers want to know more', subtitle: 'One line that makes people curious', task_type: 'setup', gem_value: 5, sort_order: 2 },
-      { label: 'First piece of content as this identity', subtitle: 'You said "I am this" publicly', task_type: 'setup', gem_value: 5, sort_order: 3 },
+      { label: 'Bio that makes strangers want to know more', subtitle: 'One line that makes people curious', task_type: 'setup', gem_value: 5, sort_order: 0 },
+      { label: 'First piece of content as this identity', subtitle: 'You said "I am this" publicly', task_type: 'setup', gem_value: 5, sort_order: 1 },
     ],
   },
   live_there: {
@@ -120,10 +118,7 @@ export const MILESTONE_STARTERS = {
       { label: 'Visa', task_type: 'setup', gem_value: 5, sort_order: 0 },
       { label: 'Find house', task_type: 'setup', gem_value: 5, sort_order: 1 },
     ],
-    learning: [
-      { label: 'Cost of living plan', subtitle: 'You know the number. Rent, food, visa, transport.', task_type: 'setup', gem_value: 5, sort_order: 0 },
-      { label: 'Find somewhere to live', subtitle: 'You have a place. Not a hotel. A home.', task_type: 'setup', gem_value: 5, sort_order: 1 },
-    ],
+    learning: [],
   },
   live_well: {
     core: [
@@ -137,7 +132,12 @@ export const MILESTONE_STARTERS = {
       { label: 'Receipt Score tool', task_type: 'setup', gem_value: 5, sort_order: 0 },
       { label: 'Wearable connection', task_type: 'setup', gem_value: 5, sort_order: 1 },
     ],
-    learning: [],
+    learning: [
+      { label: 'Outfit that makes me feel attractive', subtitle: 'Clothes that make you walk differently', task_type: 'setup', gem_value: 5, sort_order: 0 },
+      { label: 'Professional headshot or brand photo', subtitle: 'A photo that says "this is what I do"', task_type: 'setup', gem_value: 5, sort_order: 1 },
+      { label: 'Cost of living plan', subtitle: 'You know the number. Rent, food, visa, transport.', task_type: 'setup', gem_value: 5, sort_order: 2 },
+      { label: 'Find somewhere to live', subtitle: 'You have a place. Not a hotel. A home.', task_type: 'setup', gem_value: 5, sort_order: 3 },
+    ],
   },
   regulate: {
     core: [],
