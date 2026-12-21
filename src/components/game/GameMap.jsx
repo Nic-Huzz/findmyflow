@@ -9,6 +9,17 @@ import './MoveCreator.css'
 
 // ── Constants ──────────────────────────────────────────────────────────────
 
+// Quest color palette — assigned by index to each quest
+const QUEST_COLOR_PALETTE = [
+  '#FFB800',  // gold
+  '#00BCD4',  // cyan
+  '#00D4AA',  // teal
+  '#FF3CAC',  // pink
+  '#E040FB',  // magenta
+  '#7C4DFF',  // purple
+]
+
+// Legacy trunk colors kept only for SVG filter/gradient IDs
 const TRUNK_COLORS = {
   get_paid:   '#FFB800',
   master_it:  '#E040FB',
@@ -60,13 +71,8 @@ const FILTER_CHIPS = [
 function mapX(x) { return 20 + (x / 100) * 400 }
 function mapY(y) { return 740 - (y / 100) * 620 }
 
-function gemRadius(revenue) {
-  if (revenue >= 15000) return 18
-  if (revenue >= 8000)  return 14
-  if (revenue >= 4000)  return 11
-  if (revenue >= 1000)  return 8
-  if (revenue > 0)      return 6
-  return 5
+function gemRadius() {
+  return 9
 }
 
 // 5-point star polygon points string
@@ -153,8 +159,8 @@ function computeGemCoords(move) {
 function GemGroup({ gem, isSelected, onClick }) {
   const cx = mapX(gem.x)
   const cy = mapY(gem.y)
-  const r  = gemRadius(gem.revenue_actual || 0)
-  const color   = TRUNK_COLORS[gem.trunk_tags?.[0]] || TRUNK_COLORS.get_paid
+  const r  = gemRadius()
+  const color   = gem.questColor || TRUNK_COLORS.get_paid
   const glowId  = TRUNK_GLOW_IDS[gem.trunk_tags?.[0]]  || TRUNK_GLOW_IDS.get_paid
   const radialId = TRUNK_RADIAL_IDS[gem.trunk_tags?.[0]] || TRUNK_RADIAL_IDS.get_paid
 
@@ -162,7 +168,7 @@ function GemGroup({ gem, isSelected, onClick }) {
     ? gem.gem_name.substring(0, 20) + '\u2026'
     : gem.gem_name || ''
 
-  const showLabel = r >= 8 || gem.state === 'completed'
+  const showLabel = gem.state === 'completed' || isSelected
   const labelOpacity = gem.state === 'completed' ? '0.7' : gem.state === 'active' ? '0.5' : '0.25'
 
   const classNames = [
@@ -407,13 +413,16 @@ function GemSheet({ gem, onClose, onRequestPostScore }) {
 
 // ── Main Component ─────────────────────────────────────────────────────────
 
-export default function GameMap({ questId, bigAmbition, userId }) {
+export default function GameMap({ questId, bigAmbition, userId, quests }) {
   const [moves, setMoves]           = useState([])
   const [loading, setLoading]       = useState(true)
   const [activeFilter, setFilter]   = useState('all')
   const [selectedGem, setSelected]  = useState(null)
   const [showCreator, setShowCreator] = useState(false)
   const [showPostScorer, setShowPostScorer] = useState(null) // move object or null
+  const [zoom, setZoom]             = useState(1)
+  const [pan, setPan]               = useState({ x: 0, y: 0 })
+  const svgWrapRef = useRef(null)
 
   // Fetch monopoly_moves on mount — all quests (map shows everything)
   useEffect(() => {
@@ -436,6 +445,12 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       })
   }, [userId])
 
+  // Build quest → color map
+  const questColorMap = {}
+  ;(quests || []).forEach((q, i) => {
+    questColorMap[q.id] = QUEST_COLOR_PALETTE[i % QUEST_COLOR_PALETTE.length]
+  })
+
   // Build gem list: moves → mapped gems + virtual BHAA gem
   const allGems = moves.map((move) => {
     const coords = computeGemCoords(move)
@@ -451,6 +466,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       state,
       x: coords.x,
       y: coords.y,
+      questColor: questColorMap[move.quest_id] || QUEST_COLOR_PALETTE[0],
       // Ensure trunk_tags is an array
       trunk_tags: Array.isArray(move.trunk_tags)
         ? move.trunk_tags
@@ -484,12 +500,10 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   const ghostCount     = visibleGems.filter(g => g.state === 'ghost').length
   const totalCount     = visibleGems.length
 
-  // Per-trunk counts for the dot legend (from all gems, not filtered)
-  const trunkCounts = { get_paid: 0, master_it: 0, be_it: 0, live_there: 0 }
+  // Per-quest counts for the dot legend
+  const questCounts = {}
   allGems.forEach(g => {
-    ;(g.trunk_tags || []).forEach(t => {
-      if (t in trunkCounts) trunkCounts[t]++
-    })
+    if (g.quest_id) questCounts[g.quest_id] = (questCounts[g.quest_id] || 0) + 1
   })
 
   const handleFilterClick = (filterId) => {
@@ -504,6 +518,26 @@ export default function GameMap({ questId, bigAmbition, userId }) {
   const handleCloseSheet = () => {
     setSelected(null)
   }
+
+  // Wheel zoom
+  const handleWheel = useCallback((e) => {
+    e.preventDefault()
+    setZoom(prev => Math.min(4, Math.max(1, prev - e.deltaY * 0.002)))
+  }, [])
+
+  // Attach wheel listener (non-passive for preventDefault)
+  useEffect(() => {
+    const el = svgWrapRef.current
+    if (!el) return
+    el.addEventListener('wheel', handleWheel, { passive: false })
+    return () => el.removeEventListener('wheel', handleWheel)
+  }, [handleWheel])
+
+  // Double-tap to reset zoom
+  const handleDoubleClick = useCallback(() => {
+    setZoom(1)
+    setPan({ x: 0, y: 0 })
+  }, [])
 
   return (
     <div className="game-map">
@@ -527,10 +561,17 @@ export default function GameMap({ questId, bigAmbition, userId }) {
       </div>
 
       {/* SVG constellation canvas */}
+      <div
+        ref={svgWrapRef}
+        className="game-map-zoom-wrap"
+        onDoubleClick={handleDoubleClick}
+        style={{ touchAction: 'pan-x pan-y' }}
+      >
       <svg
         className="game-map-svg"
         viewBox="0 0 440 800"
         preserveAspectRatio="xMidYMid slice"
+        style={{ transform: `scale(${zoom}) translate(${pan.x}px, ${pan.y}px)`, transformOrigin: 'center center' }}
       >
         <defs>
           {/* Glow filters per colour */}
@@ -605,6 +646,7 @@ export default function GameMap({ questId, bigAmbition, userId }) {
           />
         ))}
       </svg>
+      </div>
 
       {/* Empty state (no moves yet) */}
       {!loading && allGems.length === 0 && (
@@ -623,11 +665,11 @@ export default function GameMap({ questId, bigAmbition, userId }) {
           <strong>{ghostCount}</strong> ghost
         </div>
         <div className="game-map-trunk-dots">
-          {(['get_paid', 'master_it', 'be_it', 'live_there']).map(t => (
-            trunkCounts[t] > 0 && (
-              <span key={t} style={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                <span className={`game-map-trunk-dot ${t}`} />
-                <span className="game-map-trunk-count">{trunkCounts[t]}</span>
+          {(quests || []).map(q => (
+            questCounts[q.id] > 0 && (
+              <span key={q.id} style={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+                <span className="game-map-trunk-dot" style={{ background: questColorMap[q.id] }} />
+                <span className="game-map-trunk-count">{q.label.split(' ')[0]}</span>
               </span>
             )
           ))}

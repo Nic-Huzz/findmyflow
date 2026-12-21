@@ -52,6 +52,7 @@ export default function GamePage() {
             questId={ambition.selectedQuestId}
             bigAmbition={ambition.quests.find(q => q.id === ambition.selectedQuestId)?.big_ambition}
             userId={user.id}
+            quests={ambition.quests}
           />
         )}
         {activeTab === 'quests' && <GameQuests ambition={ambition} />}
