@@ -196,7 +196,7 @@ export default function AIDiagnosticCard({ results, businessModel, painLabel, on
 
     ctx.font = `bold 13px ${FONT}`
     ctx.fillStyle = '#E9A23B'
-    ctx.fillText('viberise.nichuzz.com/try/ai-diagnostic', CARD_WIDTH / 2, CARD_HEIGHT - 15)
+    ctx.fillText('pressplay.nichuzz.com/try/ai-diagnostic', CARD_WIDTH / 2, CARD_HEIGHT - 15)
 
     setImageDataUrl(canvas.toDataURL('image/png'))
   }

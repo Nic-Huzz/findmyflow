@@ -3,7 +3,7 @@
   "appName": "Scale",
   "webDir": "dist-creator",
   "server": {
-    "url": "https://create.viberise.com",
+    "url": "https://create.nichuzz.com",
     "cleartext": false
   },
   "ios": {

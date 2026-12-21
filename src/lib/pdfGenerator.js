@@ -227,9 +227,9 @@ export function generateMoneyModelPdf(results) {
 
       <div class="pdf-footer">
         <p>Ready to bring this to life?</p>
-        <a href="https://viberise.nichuzz.com" class="pdf-cta">Continue Your Journey</a>
+        <a href="https://pressplay.nichuzz.com" class="pdf-cta">Continue Your Journey</a>
         <p style="margin-top: 24px;">Based on Alex Hormozi's $100M Offers framework</p>
-        <p>© ${new Date().getFullYear()} Find My Flow | viberise.nichuzz.com</p>
+        <p>© ${new Date().getFullYear()} Press Play | pressplay.nichuzz.com</p>
       </div>
     </div>
   `
@@ -347,8 +347,8 @@ export function generateNervousSystemPdf(results) {
 
       <div class="pdf-footer">
         <p>Ready to expand your edges?</p>
-        <a href="https://viberise.nichuzz.com" class="pdf-cta">Continue Your Journey</a>
-        <p style="margin-top: 24px;">© ${new Date().getFullYear()} Find My Flow | viberise.nichuzz.com</p>
+        <a href="https://pressplay.nichuzz.com" class="pdf-cta">Continue Your Journey</a>
+        <p style="margin-top: 24px;">© ${new Date().getFullYear()} Press Play | pressplay.nichuzz.com</p>
       </div>
     </div>
   `

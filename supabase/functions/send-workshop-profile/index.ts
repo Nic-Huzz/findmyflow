@@ -14,7 +14,7 @@ const corsHeaders = {
 }
 
 const NOTIFY_EMAIL = 'huzz@nichuzz.com'
-const CTA_URL = 'https://viberise.nichuzz.com'
+const CTA_URL = 'https://pressplay.nichuzz.com'
 
 // ── Workshop content (canonical source: src/data/workshopContent.js) ────────
 
@@ -382,7 +382,7 @@ function buildWorkshopEmail(
           Vibe Rise &mdash; Healing Compass Workshop
         </td></tr>
         <tr><td align="center" style="padding:0 0 24px;">
-          <a href="${CTA_URL}" style="color:${B.purple};text-decoration:none;font-size:12px;font-family:${B.font};">viberise.nichuzz.com</a>
+          <a href="${CTA_URL}" style="color:${B.purple};text-decoration:none;font-size:12px;font-family:${B.font};">pressplay.nichuzz.com</a>
         </td></tr>
       </table>
 
@@ -506,7 +506,7 @@ serve(async (req) => {
       }
 
       const emailPayload: any = {
-        from: 'Vibe Rise <notifications@viberise.nichuzz.com>',
+        from: 'Press Play <notifications@pressplay.nichuzz.com>',
         to: email,
         subject,
         html: profileHtml,
@@ -543,7 +543,7 @@ serve(async (req) => {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          from: 'Vibe Rise <notifications@viberise.nichuzz.com>',
+          from: 'Press Play <notifications@pressplay.nichuzz.com>',
           to: NOTIFY_EMAIL,
           subject: `Workshop: ${name} — ${essenceArchetype}`,
           html: buildNotificationEmail(email, name, emotionalNeed, protectivePattern, essenceArchetype, whatsapp),

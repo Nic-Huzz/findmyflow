@@ -31,7 +31,7 @@ ${body}
 </td></tr>
 <tr><td style="padding:16px 32px 32px;color:#999;font-size:12px;line-height:1.5;border-top:1px solid #eee;">
 You're getting this because you signed up for Vibe Rise.<br>
-<a href="https://viberise.nichuzz.com/unsubscribe?email=${encodeURIComponent(unsubEmail)}" style="color:#999;text-decoration:underline;">Unsubscribe</a>
+<a href="https://pressplay.nichuzz.com/unsubscribe?email=${encodeURIComponent(unsubEmail)}" style="color:#999;text-decoration:underline;">Unsubscribe</a>
 </td></tr>
 </table>
 </td></tr></table>
@@ -139,7 +139,7 @@ ${ctaButton('See your score →', 'https://create.nichuzz.com/create')}
       subject: "Welcome to Vibe Rise",
       body: (t) => `
 <p style="margin:0 0 16px;font-size:18px;font-weight:600;">Wahoooo!!! Welcome ${t.name || 'there'}!</p>
-<p style="margin:0 0 16px;">To get started, check out the <a href="https://viberise.nichuzz.com/essence-mirror" style="color:#5e17eb;text-decoration:none;font-weight:600;">Essence Mirror</a> flow.</p>
+<p style="margin:0 0 16px;">To get started, check out the <a href="https://pressplay.nichuzz.com/essence-mirror" style="color:#5e17eb;text-decoration:none;font-weight:600;">Essence Mirror</a> flow.</p>
 <p style="margin:0 0 16px;">In three years of running workshops in Bali, this exercise is one of participants' favourites. It identifies your Essence Voice, the most loving, playful, energised version of you. The voice you embodied so effortlessly as a kid but can become dimmed as we grow up.</p>
 <p style="margin:0 0 16px;">It will also create a Pixar-animated version of you. Basically your very own real life cartoon. See this as your game character.</p>
 <p style="margin:0 0 4px;">Much Love,</p>
@@ -168,7 +168,7 @@ ${ctaButton('See your score →', 'https://create.nichuzz.com/create')}
 <p style="margin:0 0 16px;">The dome isn't set by your intelligence or your ambition. It's set by what your body believes is safe.</p>
 <p style="margin:0 0 16px;">In the app, the things that expand your dome are called Wahoos. They're courage challenges tied to the stuff that actually matters to you. Not generic "cold shower" content. Things connected to your skills, your curiosities, the life you're trying to build.</p>
 <p style="margin:0 0 16px;">The name comes from the sound people make after they've done the thing they were scared of. Half relief, half disbelief. You'll know it when you feel it.</p>
-${ctaButton('Try your first Wahoo →', 'https://viberise.nichuzz.com/7-day-challenge')}
+${ctaButton('Try your first Wahoo →', 'https://pressplay.nichuzz.com/7-day-challenge')}
 <p style="margin:0 0 4px;">Much Love,</p>
 <p style="margin:0;font-weight:600;">Huzz</p>`
     },
@@ -184,7 +184,7 @@ ${ctaButton('Try your first Wahoo →', 'https://viberise.nichuzz.com/7-day-chal
 <p style="margin:0 0 16px;">Drains siphon your expression. The job that hollows you out, the habits you fall into when you're running on empty.</p>
 <p style="margin:0 0 16px;">Then there's daily practices. Sleep, movement, connection, creative time. These maintain your baseline capacity. When maintenance drops, no matter what other work you're doing, everything feels harder.</p>
 <p style="margin:0 0 16px;">The score isn't about being perfect. It's about seeing the ratio. The Tune tab tracks all of this in about 30 seconds a day.</p>
-${ctaButton('Check in today →', 'https://viberise.nichuzz.com/7-day-challenge')}
+${ctaButton('Check in today →', 'https://pressplay.nichuzz.com/7-day-challenge')}
 <p style="margin:0 0 4px;">Much Love,</p>
 <p style="margin:0;font-weight:600;">Huzz</p>`
     },
@@ -197,7 +197,7 @@ ${ctaButton('Check in today →', 'https://viberise.nichuzz.com/7-day-challenge'
 <p style="margin:0 0 16px;">What matters more than daily perfection is the weekly pattern. Are you depositing more than you're draining? Are you doing things that scare you, even occasionally? Are you noticing what lights you up?</p>
 <p style="margin:0 0 16px;">Every Sunday or Monday, the app prompts a weekly review. Seven quick questions about your environment, your network, your bets, your identity, your learning, your compounding, and your attention.</p>
 <p style="margin:0 0 16px;">Takes two minutes. Worth more than the other six days combined. Because the weekly review isn't about what you DID. It's about what you're BECOMING.</p>
-${ctaButton('Do your first weekly review →', 'https://viberise.nichuzz.com/7-day-challenge')}
+${ctaButton('Do your first weekly review →', 'https://pressplay.nichuzz.com/7-day-challenge')}
 <p style="margin:0 0 4px;">Much Love,</p>
 <p style="margin:0;font-weight:600;">Huzz</p>`
     },
@@ -211,7 +211,7 @@ ${ctaButton('Do your first weekly review →', 'https://viberise.nichuzz.com/7-d
 <p style="margin:0 0 16px;">For some people it sounds like "this isn't working fast enough." For others it's "I don't want anyone to see me doing this." Or "I should focus on what other people need from me." Or "I need to stay in control of the outcome."</p>
 <p style="margin:0 0 16px;">These aren't flaws. They're defence strategies you built when you needed them. But they become the ceiling on everything. Your career, your relationships, your creativity, your willingness to take a risk.</p>
 <p style="margin:0 0 16px;">The app has a tool called Zone Diagnosis that helps you figure out which pattern is running the show. Takes about 5 minutes and it's uncomfortably accurate.</p>
-${ctaButton('Find your pattern →', 'https://viberise.nichuzz.com/7-day-challenge')}
+${ctaButton('Find your pattern →', 'https://pressplay.nichuzz.com/7-day-challenge')}
 <p style="margin:0 0 4px;">Much Love,</p>
 <p style="margin:0;font-weight:600;">Huzz</p>
 <p style="margin:16px 0 0;color:#666;font-size:14px;font-style:italic;">P.S. If you've already stopped using the app, that's probably one of these voices at work. Not a judgement. Just worth noticing.</p>`
@@ -228,7 +228,7 @@ ${ctaButton('Find your pattern →', 'https://viberise.nichuzz.com/7-day-challen
 <p style="margin:0 0 16px;">The Essence Mirror and healing work build self-knowledge. The Wahoos and daily practices build action. The score tracks whether they're moving together.</p>
 <p style="margin:0 0 16px;">Two weeks ago you signed up. Whatever you've done since then counts. Even reading these emails counts. Awareness is the first deposit.</p>
 <p style="margin:0 0 16px;">The app is here whenever you're ready to make the next one.</p>
-${ctaButton('Continue your journey →', 'https://viberise.nichuzz.com/7-day-challenge')}
+${ctaButton('Continue your journey →', 'https://pressplay.nichuzz.com/7-day-challenge')}
 <p style="margin:0 0 4px;">Much Love,</p>
 <p style="margin:0;font-weight:600;">Huzz</p>
 <p style="margin:16px 0 0;color:#666;font-size:14px;font-style:italic;">P.S. If you want to go deeper, the Level tab in the app maps out the full 9-level journey. Each level has its own boss fight. It gets wild.</p>`
@@ -342,7 +342,7 @@ serve(async (req) => {
       // Send email via Resend (or log if no API key)
       try {
         if (resendApiKey) {
-          const unsubUrl = `https://viberise.nichuzz.com/unsubscribe?email=${encodeURIComponent(recipientEmail)}`
+          const unsubUrl = `https://pressplay.nichuzz.com/unsubscribe?email=${encodeURIComponent(recipientEmail)}`
           const emailPayload: Record<string, any> = {
             from: 'Huzz <huzz@nichuzz.com>',
             reply_to: 'huzz@nichuzz.com',

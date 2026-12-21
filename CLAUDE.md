@@ -30,7 +30,7 @@ Personal development app helping burnt-out professionals discover their ideal ca
 
 React 18 + Vite + React Router v7 | Supabase (PostgreSQL, Auth, Edge Functions) | Anthropic Claude API | Vercel | Web Push API | Capacitor 8 (iOS)
 
-**Two Products, One Repo**: `VITE_APP_MODE` env var. Consumer at `viberise.nichuzz.com`, Creator at `create.nichuzz.com`. Vite plugin swaps meta/icons/manifest per mode.
+**Two Products, One Repo**: `VITE_APP_MODE` env var. Consumer at `pressplay.nichuzz.com`, Creator at `create.nichuzz.com`. Vite plugin swaps meta/icons/manifest per mode.
 
 **iOS App**: Capacitor 8 (SPM). `npm run build` → `npx cap sync` → Xcode. Xcode Cloud CI.
 
@@ -293,5 +293,5 @@ MCP server tracks user's self-knowledge graph. At session end, offer to sync via
 
 ## Links
 
-- **Consumer**: https://viberise.nichuzz.com | **Creator**: https://create.nichuzz.com
+- **Consumer**: https://pressplay.nichuzz.com | **Creator**: https://create.nichuzz.com
 - **Repo**: https://github.com/Nic-Huzz/findmyflow | **Supabase**: https://supabase.com/dashboard/project/qlwfcfypnoptsocdpxuv

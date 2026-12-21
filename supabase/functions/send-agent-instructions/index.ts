@@ -13,10 +13,10 @@ const corsHeaders = {
   'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
 }
 
-const FROM_ADDRESS = 'Vibe Rise <notifications@viberise.nichuzz.com>'
+const FROM_ADDRESS = 'Press Play <notifications@pressplay.nichuzz.com>'
 const MCP_SERVER_URL = 'https://qlwfcfypnoptsocdpxuv.supabase.co/functions/v1/mcp-server'
-const AGENT_ACCESS_URL = 'https://viberise.nichuzz.com/agent-access'
-const LLMS_FULL_URL = 'https://viberise.nichuzz.com/llms-full.txt'
+const AGENT_ACCESS_URL = 'https://pressplay.nichuzz.com/agent-access'
+const LLMS_FULL_URL = 'https://pressplay.nichuzz.com/llms-full.txt'
 
 // Brand tokens
 const B = {
@@ -191,7 +191,7 @@ function buildInstructionsEmail(keyPrefix: string | null): string {
               Vibe Rise &mdash; On a mission to make healing fun
             </td></tr>
             <tr><td align="center" style="padding:0 0 24px;">
-              <a href="https://viberise.nichuzz.com" style="color:${B.purple};text-decoration:none;font-size:12px;font-family:${B.font};">viberise.nichuzz.com</a>
+              <a href="https://pressplay.nichuzz.com" style="color:${B.purple};text-decoration:none;font-size:12px;font-family:${B.font};">pressplay.nichuzz.com</a>
             </td></tr>
           </table>
 

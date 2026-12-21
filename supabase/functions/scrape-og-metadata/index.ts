@@ -103,7 +103,7 @@ async function scrapeHtmlMeta(url: string): Promise<{
   try {
     const res = await fetch(url, {
       headers: {
-        'User-Agent': 'Mozilla/5.0 (compatible; Vibe Rise/1.0; +https://viberise.nichuzz.com)',
+        'User-Agent': 'Mozilla/5.0 (compatible; Vibe Rise/1.0; +https://pressplay.nichuzz.com)',
         'Accept': 'text/html',
       },
       redirect: 'follow',

@@ -45,7 +45,7 @@ For now, just let this sink in.
 Talk soon,
 Huzz
 
-P.S. If you want to dive deeper right away, you can explore the full Find My Flow platform here: https://viberise.nichuzz.com
+P.S. If you want to dive deeper right away, you can explore the full Find My Flow platform here: https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -85,7 +85,7 @@ More on this tomorrow.
 
 Huzz
 
-P.S. Curious where your nervous system boundary is? Try the Nervous System Map: https://viberise.nichuzz.com/try/nervous-system
+P.S. Curious where your nervous system boundary is? Try the Nervous System Map: https://pressplay.nichuzz.com/try/nervous-system
     `.trim()
   },
 
@@ -129,7 +129,7 @@ Building what works for YOU.
 
 Huzz
 
-P.S. Ready to design your version? The full platform walks you through it step by step: https://viberise.nichuzz.com
+P.S. Ready to design your version? The full platform walks you through it step by step: https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -171,7 +171,7 @@ Worth exploring if you're ready to go deeper.
 
 Huzz
 
-https://viberise.nichuzz.com
+https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -209,7 +209,7 @@ The question is: are you ready to actually build it?
 
 If yes, come on in:
 
-https://viberise.nichuzz.com
+https://pressplay.nichuzz.com
 
 See you inside (or not, no pressure),
 
@@ -259,7 +259,7 @@ For now, just sit with this awareness. Notice when your pattern shows up this we
 Talk soon,
 Huzz
 
-P.S. Your full profile and expansion practices are inside Find My Flow: https://viberise.nichuzz.com
+P.S. Your full profile and expansion practices are inside Find My Flow: https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -335,7 +335,7 @@ Makes the work actually... kinda fun.
 
 Huzz
 
-P.S. Ready to start expanding? https://viberise.nichuzz.com
+P.S. Ready to start expanding? https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -375,7 +375,7 @@ Your {{edge_earning}}/year edge doesn't mean you're capped there. It means we st
 
 Huzz
 
-https://viberise.nichuzz.com
+https://pressplay.nichuzz.com
     `.trim()
   },
 
@@ -419,7 +419,7 @@ Your edge is currently {{edge_earning}}/year.
 
 Where do you want it to be?
 
-https://viberise.nichuzz.com
+https://pressplay.nichuzz.com
 
 See you inside (or not, your choice),
 

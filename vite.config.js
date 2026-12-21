@@ -16,19 +16,19 @@ function creatorBrandPlugin() {
     ['content="Find your song again. Play it. Turn the volume up. Press Play helps you rediscover what makes you come alive, build courage to pursue it, and turn it into a life you love."',
      'content="Where experience creators grow. Design, fill, and scale transformational experiences."'],
     // OG
-    ['content="Press Play — Live Your Ikigai"', 'content="Scale — Where Experience Creators Grow"'],
+    ['content="Press Play — Find Your Flow"', 'content="Scale — Where Experience Creators Grow"'],
     ['content="Safety × Expression = experiences you love. Gamified courage challenges, daily practices, and a community that helps you feel more alive."',
      'content="Design, fill, and scale transformational experiences. The OS for experience creators."'],
-    ['content="https://viberise.nichuzz.com"', 'content="https://create.nichuzz.com"'],
-    ['content="https://viberise.nichuzz.com/icon-512.png"', 'content="https://create.nichuzz.com/icon-creator-512.png"'],
+    ['content="https://pressplay.nichuzz.com"', 'content="https://create.nichuzz.com"'],
+    ['content="https://pressplay.nichuzz.com/icon-512.png"', 'content="https://create.nichuzz.com/icon-creator-512.png"'],
     // Twitter
-    ['content="Press Play — Live Your Ikigai"', 'content="Scale — Where Experience Creators Grow"'],
+    ['content="Press Play — Find Your Flow"', 'content="Scale — Where Experience Creators Grow"'],
     // Apple
     ['content="Press Play"', 'content="Scale"'],
     // JSON-LD: swap all remaining Press Play refs
     [/"name": "Press Play"/g, '"name": "Scale"'],
-    [/"url": "https:\/\/viberise\.nichuzz\.com"/g, '"url": "https://create.nichuzz.com"'],
-    ['"logo": "https://viberise.nichuzz.com/icon-512.png"', '"logo": "https://create.nichuzz.com/icon-creator-512.png"'],
+    [/"url": "https:\/\/pressplay\.nichuzz\.com"/g, '"url": "https://create.nichuzz.com"'],
+    ['"logo": "https://pressplay.nichuzz.com/icon-512.png"', '"logo": "https://create.nichuzz.com/icon-creator-512.png"'],
     ['"applicationCategory": "LifestyleApplication"', '"applicationCategory": "BusinessApplication"'],
     ['Live your ikigai. Safety × Expression = experiences you love. Stack enough and you have a life you love.',
      'Where experience creators grow. Design, fill, and scale transformational experiences.'],

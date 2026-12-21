@@ -139,7 +139,7 @@ export default function WeeklyReviewCard({ review, weekLabel, onShare, onClose }
     ctx.textAlign = 'center'
     ctx.font = `12px ${FONT}`
     ctx.fillStyle = 'rgba(255,255,255,0.35)'
-    ctx.fillText('viberise.nichuzz.com', CARD_WIDTH / 2, CARD_HEIGHT - 30)
+    ctx.fillText('pressplay.nichuzz.com', CARD_WIDTH / 2, CARD_HEIGHT - 30)
 
     setImageDataUrl(canvas.toDataURL('image/png'))
   }

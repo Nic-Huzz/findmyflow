@@ -909,7 +909,7 @@ export default function PublicOfferAuditFlow() {
 
         <div style="text-align: center; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.5); font-size: 12px;">
           <p>Ready to build your complete offer stack?</p>
-          <p style="margin-top: 24px;">© ${new Date().getFullYear()} Find My Flow | viberise.nichuzz.com</p>
+          <p style="margin-top: 24px;">© ${new Date().getFullYear()} Press Play | pressplay.nichuzz.com</p>
         </div>
       </div>
     `

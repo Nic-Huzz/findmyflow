@@ -891,7 +891,7 @@ export default function PublicNervousSystemFlow() {
         </button>
         <button
           className="ns-hc-primary-button"
-          onClick={() => window.location.href = 'https://viberise.nichuzz.com'}
+          onClick={() => window.location.href = 'https://pressplay.nichuzz.com'}
           style={{ background: 'rgba(255,255,255,0.1)', color: 'white' }}
         >
           Continue to Find My Flow

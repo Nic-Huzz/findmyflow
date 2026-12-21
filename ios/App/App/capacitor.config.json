@@ -1,9 +1,9 @@
 {
 	"appId": "com.nichuzz.viberise",
-	"appName": "Find My Flow",
+	"appName": "Press Play",
 	"webDir": "dist",
 	"server": {
-		"url": "https://viberise.nichuzz.com",
+		"url": "https://pressplay.nichuzz.com",
 		"cleartext": false
 	},
 	"ios": {

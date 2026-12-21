@@ -15,7 +15,7 @@ import { getChainHealth, healMissingSkillTags, findMatchingClusters } from '../_
 // --- Constants ---
 const MCP_PROTOCOL_VERSION = '2025-03-26'
 const SERVER_INFO = { name: 'viberise', version: '1.1.0' }
-const SITE_URL = Deno.env.get('SITE_URL') || 'https://viberise.nichuzz.com'
+const SITE_URL = Deno.env.get('SITE_URL') || 'https://pressplay.nichuzz.com'
 
 // Quest catalog URL — served as static JSON from the app
 const QUEST_CATALOG_URL = `${SITE_URL}/challengeQuestsUpdate.json`

@@ -978,7 +978,7 @@ export default function DebFlow() {
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12, alignItems: 'center', marginTop: 24 }}>
               <a
-                href="https://viberise.nichuzz.com/get-started"
+                href="https://pressplay.nichuzz.com/get-started"
                 className="cqf-cta cqf-cta-gold"
                 style={{ textDecoration: 'none', textAlign: 'center', width: '100%', maxWidth: 320 }}
               >

@@ -206,7 +206,7 @@ export default function TryPlayProfile() {
             match={state.matchResult}
             onContinue={handleContinue}
             continueLabel="Go deeper. Find your stuck point"
-            shareUrl="viberise.nichuzz.com/try/play-profile"
+            shareUrl="pressplay.nichuzz.com/try/play-profile"
             onFounderChange={(selectedMatch) => {
               setState(prev => ({
                 ...prev,

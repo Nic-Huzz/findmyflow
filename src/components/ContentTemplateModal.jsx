@@ -124,8 +124,8 @@ function LeaderboardCard({ data }) {
         ))}
       </div>
       <div className="tpl-footer">
-        <span className="tpl-brand">FIND MY FLOW</span>
-        <span className="tpl-cta">viberise.nichuzz.com</span>
+        <span className="tpl-brand">PRESS PLAY</span>
+        <span className="tpl-cta">pressplay.nichuzz.com</span>
       </div>
     </div>
   )
@@ -184,7 +184,7 @@ function HeroCard({ data }) {
         </div>
       )}
       <div className="tpl-footer">
-        <span className="tpl-brand">FIND MY FLOW</span>
+        <span className="tpl-brand">PRESS PLAY</span>
         <span className="tpl-cta">What's your archetype?</span>
       </div>
     </div>
@@ -232,7 +232,7 @@ function ScorecardCard({ data }) {
         })}
       </div>
       <div className="tpl-footer">
-        <span className="tpl-brand">FIND MY FLOW</span>
+        <span className="tpl-brand">PRESS PLAY</span>
         <span className="tpl-cta">Fantasy League S1</span>
       </div>
     </div>
@@ -270,7 +270,7 @@ function IntentionsCard({ data }) {
         ))}
       </div>
       <div className="tpl-footer">
-        <span className="tpl-brand">FIND MY FLOW</span>
+        <span className="tpl-brand">PRESS PLAY</span>
         <span className="tpl-cta">🏆 {teamName}</span>
       </div>
     </div>
@@ -305,7 +305,7 @@ function CourageCard({ data }) {
       </div>
       <div className="tpl-cg-quote">"The things that scare you AND excite you are where growth lives"</div>
       <div className="tpl-footer">
-        <span className="tpl-brand">FIND MY FLOW</span>
+        <span className="tpl-brand">PRESS PLAY</span>
         <span className="tpl-cta">Play-List 🎭</span>
       </div>
     </div>
