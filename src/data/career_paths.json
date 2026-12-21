@@ -42,13 +42,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["project_fees", "retainer", "product_sales"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 135980,
       "soi_avg_net": 19550,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Computer systems design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.663,
+      "automation_pct": 0.337,
+      "augmentation_note": "avg of 15- computer occupation codes"
     },
     {
       "id": "freelance-copywriter",
@@ -63,13 +70,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["project_fees", "retainer", "ad_sponsorship"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "ad_sponsorship"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 20800,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "social-media-manager",
@@ -84,13 +97,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["retainer", "project_fees", "coaching_packages"],
+      "revenue_models": [
+        "retainer",
+        "project_fees",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 74750,
       "soi_avg_net": 20800,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.623,
+      "automation_pct": 0.377
     },
     {
       "id": "content-strategist",
@@ -105,13 +124,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["retainer", "project_fees", "coaching_packages"],
+      "revenue_models": [
+        "retainer",
+        "project_fees",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 74750,
       "soi_avg_net": 20800,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Advertising and related services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.623,
+      "automation_pct": 0.377
     },
     {
       "id": "video-editor",
@@ -126,13 +151,18 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["project_fees", "retainer"],
+      "revenue_models": [
+        "project_fees",
+        "retainer"
+      ],
       "business_type": "service",
       "bls_median_wage": 75420,
       "soi_avg_net": 7786,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.362,
+      "automation_pct": 0.638
     },
     {
       "id": "virtual-bookkeeper",
@@ -147,13 +177,18 @@
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["retainer", "project_fees"],
+      "revenue_models": [
+        "retainer",
+        "project_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 50670,
       "soi_avg_net": 13797,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other accounting services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.458,
+      "automation_pct": 0.542
     },
     {
       "id": "data-analyst",
@@ -168,13 +203,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "retainer", "wage"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "wage"
+      ],
       "business_type": "service",
       "bls_median_wage": 120230,
       "soi_avg_net": 19550,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Computer systems design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.877,
+      "automation_pct": 0.124,
+      "augmentation_note": "proxy from 15-2011 Actuaries (closest data science SOC)"
     },
     {
       "id": "graphic-designer",
@@ -189,13 +231,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["project_fees", "retainer", "product_sales"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 62960,
       "soi_avg_net": 14140,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.468,
+      "automation_pct": 0.532
     },
     {
       "id": "ux-ui-designer",
@@ -210,13 +258,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "retainer"],
+      "revenue_models": [
+        "project_fees",
+        "retainer"
+      ],
       "business_type": "service",
       "bls_median_wage": 104000,
       "soi_avg_net": 14140,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.663,
+      "automation_pct": 0.337,
+      "augmentation_note": "avg of 15- computer occupation codes"
     },
     {
       "id": "market-research-analyst",
@@ -231,13 +285,18 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "retainer"],
+      "revenue_models": [
+        "project_fees",
+        "retainer"
+      ],
       "business_type": "service",
       "bls_median_wage": 78760,
       "soi_avg_net": 6832,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Market research and public opinion polling (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.622,
+      "automation_pct": 0.378
     },
     {
       "id": "online-tutor",
@@ -252,13 +311,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["session_fees", "coaching_packages", "product_sales"],
+      "revenue_models": [
+        "session_fees",
+        "coaching_packages",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 66140,
       "soi_avg_net": 5731,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Educational services (NAICS 61)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.665,
+      "automation_pct": 0.335
     },
     {
       "id": "automation-consultant",
@@ -273,13 +338,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["project_fees", "retainer", "product_sales"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 135980,
       "soi_avg_net": 19550,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Computer systems design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.663,
+      "automation_pct": 0.337,
+      "augmentation_note": "avg of 15- computer occupation codes"
     },
     {
       "id": "game-designer",
@@ -294,13 +366,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["product_sales", "wage", "project_fees"],
+      "revenue_models": [
+        "product_sales",
+        "wage",
+        "project_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 104000,
       "soi_avg_net": 19550,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Computer systems design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.663,
+      "automation_pct": 0.337,
+      "augmentation_note": "avg of 15- computer occupation codes"
     },
     {
       "id": "self-published-author",
@@ -315,13 +394,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["product_sales", "ad_sponsorship", "coaching_packages"],
+      "revenue_models": [
+        "product_sales",
+        "ad_sponsorship",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 6102,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Publishing industries (NAICS 51)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "financial-analyst",
@@ -336,13 +421,19 @@
       "barrier_education": "bachelors",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["wage", "retainer", "project_fees"],
+      "revenue_models": [
+        "wage",
+        "retainer",
+        "project_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 102740,
       "soi_avg_net": 6832,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Market research and public opinion polling (NAICS 54, closest available)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.709,
+      "automation_pct": 0.291
     },
     {
       "id": "interior-designer",
@@ -350,20 +441,26 @@
       "soc_code": "27-1025.00",
       "naics_code": "54",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Interior Designers — Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": true,
       "barrier_gate": "soft",
       "barrier_education": "bachelors",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "retainer", "commission"],
+      "revenue_models": [
+        "project_fees",
+        "retainer",
+        "commission"
+      ],
       "business_type": "service",
       "bls_median_wage": 67190,
       "soi_avg_net": 14140,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Specialized design services (NAICS 54)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.624,
+      "automation_pct": 0.376
     },
     {
       "id": "music-producer",
@@ -378,13 +475,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "ad_sponsorship", "product_sales"],
+      "revenue_models": [
+        "project_fees",
+        "ad_sponsorship",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 73710,
       "soi_avg_net": 7786,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.595,
+      "automation_pct": 0.405
     },
     {
       "id": "sports-coach",
@@ -392,20 +495,26 @@
       "soc_code": "27-2022.00",
       "naics_code": "71",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Coaches and Scouts — Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": true,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["coaching_packages", "session_fees", "membership"],
+      "revenue_models": [
+        "coaching_packages",
+        "session_fees",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 47320,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 1,
+      "automation_pct": 0
     },
     {
       "id": "photographer",
@@ -420,14 +529,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "product_sales", "ad_sponsorship"],
+      "revenue_models": [
+        "project_fees",
+        "product_sales",
+        "ad_sponsorship"
+      ],
       "business_type": "service",
       "bls_median_wage": 44660,
       "soi_avg_net": 7786,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
       "monetisation_quadrant": "quick_but_limited",
-      "monetisation_quadrant_note": "Market saturated; accessible but hard to earn above median without a niche"
+      "monetisation_quadrant_note": "Market saturated; accessible but hard to earn above median without a niche",
+      "augmentation_pct": 0.526,
+      "automation_pct": 0.474
     },
     {
       "id": "ecommerce-seller",
@@ -442,14 +557,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "weeks",
-      "revenue_models": ["product_sales", "returns_capital"],
+      "revenue_models": [
+        "product_sales",
+        "returns_capital"
+      ],
       "business_type": "hybrid",
       "bls_median_wage": 69990,
       "soi_avg_net": 25388,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Professional, scientific, and technical services (NAICS 54, closest for digital commerce)",
       "soc_note": "No exact SOC for e-commerce seller; 41-3091 (Sales Reps) is closest available",
-      "monetisation_quadrant": "gold"
+      "monetisation_quadrant": "gold",
+      "augmentation_pct": 0.683,
+      "automation_pct": 0.317,
+      "augmentation_note": "proxy from 41-3011 Advertising Sales Agents"
     },
     {
       "id": "yoga-instructor",
@@ -457,20 +578,26 @@
       "soc_code": "39-9031.00",
       "naics_code": "71",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors — Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "membership", "coaching_packages"],
+      "revenue_models": [
+        "session_fees",
+        "membership",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 47160,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 1,
+      "automation_pct": 0
     },
     {
       "id": "personal-trainer",
@@ -478,20 +605,26 @@
       "soc_code": "39-9031.00",
       "naics_code": "71",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors — Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "coaching_packages", "membership"],
+      "revenue_models": [
+        "session_fees",
+        "coaching_packages",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 47160,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 1,
+      "automation_pct": 0
     },
     {
       "id": "event-producer",
@@ -506,13 +639,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ticket_sales", "venue_revenue", "ad_sponsorship"],
+      "revenue_models": [
+        "ticket_sales",
+        "venue_revenue",
+        "ad_sponsorship"
+      ],
       "business_type": "hybrid",
       "bls_median_wage": 61160,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.611,
+      "automation_pct": 0.389
     },
     {
       "id": "retreat-facilitator",
@@ -520,21 +659,27 @@
       "soc_code": "39-9032.00",
       "naics_code": "71",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Recreation Workers — Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ticket_sales", "coaching_packages", "session_fees"],
+      "revenue_models": [
+        "ticket_sales",
+        "coaching_packages",
+        "session_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 36560,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
-      "monetisation_quadrant_note": "SOI underestimates high-end retreat facilitators; BLS reflects recreation workers, not 5-day immersive retreat leaders"
+      "monetisation_quadrant_note": "SOI underestimates high-end retreat facilitators; BLS reflects recreation workers, not 5-day immersive retreat leaders",
+      "augmentation_pct": 0,
+      "automation_pct": 0
     },
     {
       "id": "dance-instructor",
@@ -549,13 +694,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "membership", "ticket_sales"],
+      "revenue_models": [
+        "session_fees",
+        "membership",
+        "ticket_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 55310,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.414,
+      "automation_pct": 0.586
     },
     {
       "id": "chef-caterer",
@@ -563,21 +714,27 @@
       "soc_code": "35-1011.00",
       "naics_code": "72",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Chefs and Head Cooks — Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "project_fees", "ticket_sales"],
+      "revenue_models": [
+        "session_fees",
+        "project_fees",
+        "ticket_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 62470,
       "soi_avg_net": 3995,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Restaurants and drinking places (NAICS 72) — private catering earns above this average",
       "monetisation_quadrant": "gold_local",
-      "monetisation_quadrant_note": "SOI reflects restaurants; private chefs/caterers earn significantly more as sole props"
+      "monetisation_quadrant_note": "SOI reflects restaurants; private chefs/caterers earn significantly more as sole props",
+      "augmentation_pct": 0.679,
+      "automation_pct": 0.321
     },
     {
       "id": "massage-therapist",
@@ -585,20 +742,26 @@
       "soc_code": "31-9011.00",
       "naics_code": "62",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Massage Therapists — Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "membership", "coaching_packages"],
+      "revenue_models": [
+        "session_fees",
+        "membership",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 58450,
       "soi_avg_net": 12391,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other ambulatory health care services (NAICS 62)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.913,
+      "automation_pct": 0.087
     },
     {
       "id": "dj",
@@ -613,13 +776,19 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "ticket_sales", "ad_sponsorship"],
+      "revenue_models": [
+        "session_fees",
+        "ticket_sales",
+        "ad_sponsorship"
+      ],
       "business_type": "service",
       "bls_median_wage": 47340,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.507,
+      "automation_pct": 0.493
     },
     {
       "id": "animal-trainer",
@@ -627,20 +796,25 @@
       "soc_code": "39-2011.00",
       "naics_code": "81",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Animal Trainers — Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees", "coaching_packages"],
+      "revenue_models": [
+        "session_fees",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 39990,
       "soi_avg_net": 7679,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other services (NAICS 81)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0,
+      "automation_pct": 0
     },
     {
       "id": "travel-guide",
@@ -648,20 +822,26 @@
       "soc_code": "39-7012.00",
       "naics_code": "71",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Travel Guides — not in Anthropic dataset",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ticket_sales", "session_fees", "ad_sponsorship"],
+      "revenue_models": [
+        "ticket_sales",
+        "session_fees",
+        "ad_sponsorship"
+      ],
       "business_type": "service",
       "bls_median_wage": 38120,
       "soi_avg_net": 7865,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.554,
+      "automation_pct": 0.446
     },
     {
       "id": "carpenter-builder",
@@ -669,20 +849,25 @@
       "soc_code": "47-2031.00",
       "naics_code": "23",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Carpenters — Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["project_fees", "product_sales"],
+      "revenue_models": [
+        "project_fees",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 60580,
       "soi_avg_net": 7679,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Other services (NAICS 81, closest for trades sole props)",
-      "monetisation_quadrant": "gold_local"
+      "monetisation_quadrant": "gold_local",
+      "augmentation_pct": 0.605,
+      "automation_pct": 0.395
     },
     {
       "id": "childcare-provider",
@@ -697,14 +882,18 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["session_fees"],
+      "revenue_models": [
+        "session_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 34980,
       "soi_avg_net": 11707,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Social assistance (NAICS 62)",
       "monetisation_quadrant": "quick_but_limited",
-      "monetisation_quadrant_note": "Low income ceiling. Accessible but hard to earn above $35K without scaling to a home daycare or centre."
+      "monetisation_quadrant_note": "Low income ceiling. Accessible but hard to earn above $35K without scaling to a home daycare or centre.",
+      "augmentation_pct": 0.47,
+      "automation_pct": 0.53
     },
     {
       "id": "talk-therapist",
@@ -712,21 +901,26 @@
       "soc_code": "21-1014.00",
       "naics_code": "62",
       "career_type": "direct",
-      "ai_exposure": 0.0,
+      "ai_exposure": 0,
       "ai_exposure_note": "Mental Health Counselors — Anthropic Economic Index (not in dataset; human relationship-dependent role)",
       "remote_deliverable": true,
       "barrier_gate": "hard",
       "barrier_education": "masters",
       "barrier_license": true,
       "time_to_first_dollar": "years",
-      "revenue_models": ["session_fees", "coaching_packages"],
+      "revenue_models": [
+        "session_fees",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 59350,
       "soi_avg_net": 29827,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Offices of mental health practitioners and social therapists (NAICS 62)",
       "monetisation_quadrant": "worth_investing",
-      "monetisation_quadrant_note": "Masters + license = 4-6 year commitment before first paying client. High demand when qualified."
+      "monetisation_quadrant_note": "Masters + license = 4-6 year commitment before first paying client. High demand when qualified.",
+      "augmentation_pct": 0.822,
+      "automation_pct": 0.178
     },
     {
       "id": "clinical-psychologist",
@@ -741,14 +935,19 @@
       "barrier_education": "doctoral",
       "barrier_license": true,
       "time_to_first_dollar": "years",
-      "revenue_models": ["session_fees"],
+      "revenue_models": [
+        "session_fees"
+      ],
       "business_type": "service",
       "bls_median_wage": 100580,
       "soi_avg_net": 29827,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Offices of mental health practitioners (NAICS 62)",
       "monetisation_quadrant": "worth_investing",
-      "monetisation_quadrant_note": "Doctoral + license = 8-10 year path. High pay when qualified."
+      "monetisation_quadrant_note": "Doctoral + license = 8-10 year path. High pay when qualified.",
+      "augmentation_pct": 0.798,
+      "automation_pct": 0.202,
+      "augmentation_note": "proxy from 19-3011 Economists (closest 19- SOC)"
     },
     {
       "id": "general-content-creator",
@@ -763,14 +962,21 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership", "coaching_packages"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Any experience or passion — this is the universal content career"
+      "content_about": "Any experience or passion — this is the universal content career",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "sleep-content-creator",
@@ -785,14 +991,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Sleep, rest, recovery, nervous system regulation"
+      "content_about": "Sleep, rest, recovery, nervous system regulation",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "film-movie-content-creator",
@@ -807,14 +1019,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "membership", "product_sales"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "membership",
+        "product_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Cinema, film reviews, movie commentary"
+      "content_about": "Cinema, film reviews, movie commentary",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "food-nutrition-content-creator",
@@ -829,14 +1047,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "coaching_packages"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Food reviews, recipes, nutrition, farmers markets"
+      "content_about": "Food reviews, recipes, nutrition, farmers markets",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "dating-advice-content-creator",
@@ -851,14 +1075,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "coaching_packages"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Dating advice, relationships, social dynamics"
+      "content_about": "Dating advice, relationships, social dynamics",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "book-literary-content-creator",
@@ -873,14 +1103,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Book reviews, literary criticism, reading lists"
+      "content_about": "Book reviews, literary criticism, reading lists",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "sports-commentary-creator",
@@ -895,14 +1131,21 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "membership", "ticket_sales"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "membership",
+        "ticket_sales"
+      ],
       "business_type": "service",
       "bls_median_wage": 62200,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Sports commentary, analysis, fantasy sports, fan content"
+      "content_about": "Sports commentary, analysis, fantasy sports, fan content",
+      "augmentation_pct": 0.478,
+      "automation_pct": 0.522,
+      "augmentation_note": "proxy from 27-3011 Broadcast Announcers"
     },
     {
       "id": "nature-wellness-content-creator",
@@ -917,14 +1160,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Nature, outdoor life, wellness, sauna culture, biohacking"
+      "content_about": "Nature, outdoor life, wellness, sauna culture, biohacking",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "travel-nomad-content-creator",
@@ -939,14 +1188,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Travel, van life, nomad culture, expat life, road trips"
+      "content_about": "Travel, van life, nomad culture, expat life, road trips",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "family-parenting-content-creator",
@@ -961,14 +1216,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "membership"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "membership"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Family outings, parenting, quality time, activity reviews"
+      "content_about": "Family outings, parenting, quality time, activity reviews",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     },
     {
       "id": "social-skills-content-creator",
@@ -983,14 +1244,20 @@
       "barrier_education": "none",
       "barrier_license": false,
       "time_to_first_dollar": "months",
-      "revenue_models": ["ad_sponsorship", "product_sales", "coaching_packages"],
+      "revenue_models": [
+        "ad_sponsorship",
+        "product_sales",
+        "coaching_packages"
+      ],
       "business_type": "service",
       "bls_median_wage": 76910,
       "soi_avg_net": 9095,
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Social skills, making friends as an adult, building community, vulnerable conversations"
+      "content_about": "Social skills, making friends as an adult, building community, vulnerable conversations",
+      "augmentation_pct": 0.534,
+      "automation_pct": 0.466
     }
   ]
 }

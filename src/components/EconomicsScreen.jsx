@@ -227,8 +227,12 @@ export default function EconomicsScreen({
                         <div className="vs-econ-career-detail">
                           <div className="vs-econ-career-stats">
                             <div className="vs-econ-career-stat">
-                              <span className="vs-econ-career-stat-label">AI accelerated</span>
-                              <span className="vs-econ-career-stat-value">{Math.round(career.ai_exposure * 100)}%</span>
+                              <span className="vs-econ-career-stat-label">AI helps you</span>
+                              <span className="vs-econ-career-stat-value">
+                                {career.augmentation_pct
+                                  ? (career.augmentation_pct > 0.6 ? 'Learn faster' : career.augmentation_pct > 0.4 ? 'Do more' : 'Some tasks')
+                                  : `${Math.round(career.ai_exposure * 100)}%`}
+                              </span>
                             </div>
                             <div className="vs-econ-career-stat">
                               <span className="vs-econ-career-stat-label">Remote</span>
