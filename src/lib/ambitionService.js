@@ -289,7 +289,43 @@ export async function reinforceFromMove(move, userId) {
     }
   }
 
-  // 5. Store reinforced task IDs on the move
+  // 5. revenue_actual > 0 → Live There: Afford it (income vs location cost)
+  if (move.revenue_actual > 0) {
+    const affordTask = await findTask('live_there', 'Afford it')
+    if (affordTask) {
+      // Sum all revenue this month across ALL quests (Afford it is global)
+      const now = new Date()
+      const monthStart = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-01`
+      const { data: allMonthMoves } = await supabase
+        .from('monopoly_moves')
+        .select('revenue_actual')
+        .eq('user_id', userId)
+        .gt('revenue_actual', 0)
+        .gte('created_at', monthStart)
+
+      const monthlyTotal = (allMonthMoves || []).reduce((sum, m) => sum + (m.revenue_actual || 0), 0)
+      // Bali comfortable = $1500 as default benchmark
+      // TODO: pull from user's dream_location when location picker is wired
+      const locationCost = 1500
+      let affordLevel = 1
+      if (monthlyTotal >= locationCost * 2) affordLevel = 3
+      else if (monthlyTotal >= locationCost) affordLevel = 2
+
+      if (affordLevel !== (affordTask.current_count || 0)) {
+        await supabase
+          .from('milestone_tasks')
+          .update({
+            current_count: affordLevel,
+            current_tier: computeTier(affordLevel, affordTask.tier_thresholds),
+            updated_at: new Date().toISOString(),
+          })
+          .eq('id', affordTask.id)
+        reinforcedIds.push(affordTask.id)
+      }
+    }
+  }
+
+  // 6. Store reinforced task IDs on the move
   if (reinforcedIds.length > 0) {
     await supabase
       .from('monopoly_moves')
