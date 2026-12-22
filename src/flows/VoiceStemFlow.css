@@ -1625,3 +1625,62 @@
   cursor: pointer;
   font-family: inherit;
 }
+
+/* ── Precursor question on path picker cards ── */
+/* Override existing .vs-quest-picker-card layout for new structure */
+.vs-quest-picker-card {
+  flex-direction: column;
+  padding: 0;
+  gap: 0;
+}
+
+.vs-quest-picker-card-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px 10px;
+  cursor: pointer;
+}
+
+.vs-precursor-section {
+  padding: 8px 18px 12px;
+  border-top: 1px solid var(--border-light);
+}
+
+.vs-precursor-label {
+  font-size: 0.7rem;
+  color: var(--text-faint);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.vs-precursor-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.vs-precursor-chip {
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border-default);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+
+.vs-precursor-chip:hover {
+  border-color: var(--accent-primary-light);
+}
+
+.vs-precursor-chip-active {
+  background: var(--accent-gold);
+  color: var(--text-on-gradient);
+  border-color: var(--accent-gold);
+  font-weight: 600;
+}

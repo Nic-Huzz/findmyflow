@@ -27,6 +27,7 @@ import EconomicsScreen from '../components/EconomicsScreen'
 import { getCareerMatches, QUADRANT_META } from '../lib/careerMatchEngine'
 import lookupData from '../data/earningLookup.json'
 import { LIVING_COSTS } from '../data/livingCosts'
+import { PRECURSOR_LEVELS } from '../data/precursorDefaults'
 import './VoiceStemFlow.css'
 
 const STORAGE_KEY = 'voice_stems_session'
@@ -1375,6 +1376,23 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
   const [economicsData, setEconomicsData] = useState(null)
+  // Map of quest.id → precursor_level id (e.g. 'not_yet', 'been_paid')
+  const [questPrecursors, setQuestPrecursors] = useState({})
+  // Save precursors for ALL paths (not just the picked one) when user exits the picker
+  const prevPathDefIndexRef = useRef(-1)
+  useEffect(() => {
+    if (prevPathDefIndexRef.current === -1 && pathDefIndex >= 0 && Object.keys(questPrecursors).length > 0) {
+      // Batch update all quests with their precursor levels
+      for (const [questId, level] of Object.entries(questPrecursors)) {
+        supabase.from('quests').update({ precursor_level: level })
+          .eq('id', questId)
+          .then(({ error }) => {
+            if (error) console.error('Precursor batch save error:', error)
+          })
+      }
+    }
+    prevPathDefIndexRef.current = pathDefIndex
+  }, [pathDefIndex, questPrecursors])
 
   // ── Sidebar progress flags (derived from transitions) ─────────────
   const [pathDefDone, setPathDefDone] = useState(false)
@@ -2635,33 +2653,63 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 <div className="vs-quest-picker-list">
                   {rankedQuests.map((rq, rank) => {
                     const meta = rq.topCareer ? (QUADRANT_META[rq.bestQuadrant] || QUADRANT_META.avoid) : null
+                    const precursor = questPrecursors[rq.quest.id] || null
                     return (
-                      <button
+                      <div
                         key={rq.quest.id}
                         className={`vs-quest-picker-card ${rank === 0 ? 'vs-quest-picker-card-top' : ''}`}
-                        onClick={() => {
-                          setPathDefIndex(rq.originalIndex)
-                          setSelectedQuestLabel(rq.quest.label)
-                          saveSession({ selectedQuestLabel: rq.quest.label })
-                          setScreen(categoryResults ? 'path_definition' : 'category_intro')
-                        }}
                       >
-                        <span className="vs-quest-picker-rank">{rank + 1}</span>
-                        <div className="vs-quest-picker-info">
-                          <strong className="vs-quest-picker-label">{rq.quest.label || `Path ${rq.originalIndex + 1}`}</strong>
-                          {rq.topCareer && (
-                            <div className="vs-quest-picker-career">
-                              <span className="vs-quest-picker-career-name">{rq.topCareer.label}</span>
-                              <span className="vs-quest-picker-quadrant" style={{ color: meta?.color }}>
-                                {meta?.tag}
-                              </span>
-                            </div>
-                          )}
-                          {rank < 3 && (
-                            <span className="vs-quest-picker-rec">{RANK_RECS[rank]}</span>
-                          )}
+                        <div
+                          className="vs-quest-picker-card-main"
+                          onClick={() => {
+                            // Save precursor to Supabase then navigate
+                            if (precursor && rq.quest.id) {
+                              supabase.from('quests').update({ precursor_level: precursor })
+                                .eq('id', rq.quest.id)
+                                .then(({ error }) => {
+                                  if (error) console.error('Precursor save error:', error)
+                                })
+                            }
+                            setPathDefIndex(rq.originalIndex)
+                            setSelectedQuestLabel(rq.quest.label)
+                            saveSession({ selectedQuestLabel: rq.quest.label })
+                            setScreen(categoryResults ? 'path_definition' : 'category_intro')
+                          }}
+                        >
+                          <span className="vs-quest-picker-rank">{rank + 1}</span>
+                          <div className="vs-quest-picker-info">
+                            <strong className="vs-quest-picker-label">{rq.quest.label || `Path ${rq.originalIndex + 1}`}</strong>
+                            {rq.topCareer && (
+                              <div className="vs-quest-picker-career">
+                                <span className="vs-quest-picker-career-name">{rq.topCareer.label}</span>
+                                <span className="vs-quest-picker-quadrant" style={{ color: meta?.color }}>
+                                  {meta?.tag}
+                                </span>
+                              </div>
+                            )}
+                            {rank < 3 && (
+                              <span className="vs-quest-picker-rec">{RANK_RECS[rank]}</span>
+                            )}
+                          </div>
                         </div>
-                      </button>
+                        <div className="vs-precursor-section">
+                          <div className="vs-precursor-label">Have you started this?</div>
+                          <div className="vs-precursor-chips">
+                            {PRECURSOR_LEVELS.map(level => (
+                              <button
+                                key={level.id}
+                                className={`vs-precursor-chip ${precursor === level.id ? 'vs-precursor-chip-active' : ''}`}
+                                onClick={(e) => {
+                                  e.stopPropagation()
+                                  setQuestPrecursors(prev => ({ ...prev, [rq.quest.id]: level.id }))
+                                }}
+                              >
+                                {level.label}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
                     )
                   })}
                 </div>
