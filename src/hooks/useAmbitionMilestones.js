@@ -43,7 +43,7 @@ export default function useAmbitionMilestones(userId) {
       }
       hasAutoSelected.current = true
     }
-  }, [userId])
+  }, [userId, setSelectedQuestId])
 
   // Fetch milestones, tasks, locks (sequential: milestones first, then tasks/locks using IDs)
   const fetchAll = useCallback(async () => {

@@ -414,7 +414,7 @@ function GemSheet({ gem, onClose, onRequestPostScore }) {
 
 // ── Main Component ─────────────────────────────────────────────────────────
 
-export default function GameMap({ questId, bigAmbition, userId, quests }) {
+export default function GameMap({ questId, setQuestId, bigAmbition, userId, quests }) {
   const [moves, setMoves]           = useState([])
   const [loading, setLoading]       = useState(true)
   const [activeFilter, setFilter]   = useState('all')
@@ -695,12 +695,23 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
                     ? 'Gravity is still pulling'
                     : 'Almost weightless'}
             </span>
+            {setQuestId && quests?.length > 1 && (
+              <select
+                className="game-map-62-quest-picker"
+                value={questId}
+                onChange={e => setQuestId(e.target.value)}
+              >
+                {quests.map(q => (
+                  <option key={q.id} value={q.id}>{q.label}</option>
+                ))}
+              </select>
+            )}
           </div>
         </div>
       )}
 
-      {/* FAB — create new move */}
-      {!showProgress && (
+      {/* FAB — create new move (hidden if no quest selected) */}
+      {!showProgress && questId && (
         <button
           className="game-map-fab"
           onClick={() => setShowCreator(true)}

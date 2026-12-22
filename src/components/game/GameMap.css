@@ -266,6 +266,17 @@
   font-style: italic;
 }
 
+.game-map-62-quest-picker {
+  margin-left: auto;
+  background: var(--bg-muted);
+  border: 1px solid var(--border-default);
+  border-radius: 6px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  padding: 3px 6px;
+  cursor: pointer;
+}
+
 .game-map-trunk-count {
   font-size: 11px;
   color: var(--text-faint);

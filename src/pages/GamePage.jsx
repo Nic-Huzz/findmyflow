@@ -50,6 +50,7 @@ export default function GamePage() {
         {activeTab === 'map' && (
           <GameMap
             questId={ambition.selectedQuestId}
+            setQuestId={ambition.setSelectedQuestId}
             bigAmbition={ambition.quests.find(q => q.id === ambition.selectedQuestId)?.big_ambition}
             userId={user.id}
             quests={ambition.quests}

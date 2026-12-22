@@ -1340,7 +1340,7 @@ export default function ProgressTab({ userId, gameMode }) {
       )}
 
       {/* ═══ OBSERVATIONS (Intelligence Observations) ═══ */}
-      {observations.length > 0 && (
+      {!gameMode && observations.length > 0 && (
         <>
           <div className="pt-bridge"><span className="pt-bridge-text">what your data shows...</span></div>
           <div className="obs-section-header">Observations</div>
