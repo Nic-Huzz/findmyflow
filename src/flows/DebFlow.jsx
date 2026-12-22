@@ -77,7 +77,7 @@ function PieChart({ scores, size = 160, dark = false }) {
   return (
     <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
       {/* Background ring */}
-      <circle cx={cx} cy={cy} r={r} fill="none" stroke={dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)'} strokeWidth={r - innerR} />
+      <circle cx={cx} cy={cy} r={(r + innerR) / 2} fill="none" stroke={dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)'} strokeWidth={r - innerR} />
       {segments.map(seg => (
         <path
           key={seg.cat}
@@ -133,7 +133,7 @@ export default function DebFlow() {
   const [aiLoading, setAiLoading] = useState(false)
   const [aiError, setAiError] = useState(null)
   const [email, setEmail] = useState(saved?.email || '')
-  const [emailSent, setEmailSent] = useState(false)
+  const [emailSent, setEmailSent] = useState(!!saved?.emailSent)
   const [leadId, setLeadId] = useState(saved?.leadId || null)
 
   // Dev mode defaults
@@ -154,7 +154,7 @@ export default function DebFlow() {
     if (prevScreenRef.current !== screen) {
       prevScreenRef.current = screen
       if (RESUMABLE_SCREENS.has(screen)) {
-        saveProgress({ screen, quizAnswers, quizScores, ranked, pickedCategories, gameResults, aiProjects, email, leadId })
+        saveProgress({ screen, quizAnswers, quizScores, ranked, pickedCategories, gameResults, aiProjects, email, leadId, emailSent })
       }
     }
   })
@@ -280,7 +280,7 @@ export default function DebFlow() {
         })
       }
       setEmailSent(true)
-      saveProgress({ screen, quizAnswers, quizScores, ranked, pickedCategories, gameResults, aiProjects, email, leadId })
+      saveProgress({ screen, quizAnswers, quizScores, ranked, pickedCategories, gameResults, aiProjects, email, leadId, emailSent: true })
     } catch {}
   }
 
@@ -742,36 +742,39 @@ export default function DebFlow() {
             </p>
             {emailSent ? (
               <p style={{ color: '#10b981', fontWeight: 600, fontSize: '0.9rem' }}>Sent! Check your inbox.</p>
-            ) : (
-              <div style={{ display: 'flex', gap: 8 }}>
-                <input
-                  type="email"
-                  value={email}
-                  onChange={e => setEmail(e.target.value)}
-                  placeholder="your@email.com"
-                  enterKeyHint="send"
-                  onKeyDown={e => { if (e.key === 'Enter') saveEmail() }}
-                  style={{
-                    flex: 1, padding: '12px 14px', borderRadius: 12,
-                    border: '1.5px solid rgba(0,0,0,0.1)', fontSize: '0.9rem',
-                    fontFamily: 'inherit', outline: 'none',
-                  }}
-                />
-                <button
-                  onClick={saveEmail}
-                  disabled={!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)}
-                  style={{
-                    padding: '12px 20px', borderRadius: 12, border: 'none',
-                    background: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'linear-gradient(135deg, #5e17eb, #E9A23B)' : 'rgba(0,0,0,0.1)',
-                    color: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? 'white' : 'rgba(0,0,0,0.3)',
-                    fontWeight: 700, fontSize: '0.85rem', cursor: 'pointer',
-                    fontFamily: 'inherit', whiteSpace: 'nowrap',
-                  }}
-                >
-                  Send
-                </button>
-              </div>
-            )}
+            ) : (() => {
+              const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+              return (
+                <div style={{ display: 'flex', gap: 8 }}>
+                  <input
+                    type="email"
+                    value={email}
+                    onChange={e => setEmail(e.target.value)}
+                    placeholder="your@email.com"
+                    enterKeyHint="send"
+                    onKeyDown={e => { if (e.key === 'Enter') saveEmail() }}
+                    style={{
+                      flex: 1, padding: '12px 14px', borderRadius: 12,
+                      border: '1.5px solid rgba(0,0,0,0.1)', fontSize: '0.9rem',
+                      fontFamily: 'inherit', outline: 'none',
+                    }}
+                  />
+                  <button
+                    onClick={saveEmail}
+                    disabled={!isValidEmail}
+                    style={{
+                      padding: '12px 20px', borderRadius: 12, border: 'none',
+                      background: isValidEmail ? 'linear-gradient(135deg, #5e17eb, #E9A23B)' : 'rgba(0,0,0,0.1)',
+                      color: isValidEmail ? 'white' : 'rgba(0,0,0,0.3)',
+                      fontWeight: 700, fontSize: '0.85rem', cursor: 'pointer',
+                      fontFamily: 'inherit', whiteSpace: 'nowrap',
+                    }}
+                  >
+                    Send
+                  </button>
+                </div>
+              )
+            })()}
           </div>
 
           {/* Start over */}
