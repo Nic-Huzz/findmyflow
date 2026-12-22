@@ -19,7 +19,6 @@ import { getEarningPreview } from '../lib/earningBandEngine'
 import { getCareerMatches } from '../lib/careerMatchEngine'
 import { computeTimeToFirstDollar } from '../lib/timeToFirstDollar'
 import { getLadderForCareer } from '../data/careerLadders'
-import { LIVING_COSTS } from '../data/livingCosts'
 import './ChooseQuestsFlow.css'
 
 const STEPS = {
@@ -47,7 +46,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
 
   const [step, setStep] = useState(STEPS.INTRO)
   const [essenceArchetype, setEssenceArchetype] = useState(null)
-  const [dreamLocation, setDreamLocation] = useState(null)
+  const [_dreamLocation, setDreamLocation] = useState(null)
 
   // Select step
   const [selectedIds, setSelectedIds] = useState(new Set())

@@ -1375,7 +1375,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   // ── Path definition (onboarding) ──────────────────────────────
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
-  const [economicsData, setEconomicsData] = useState(null)
+  const [_economicsData, setEconomicsData] = useState(null)
   // Map of quest.id → precursor_level id (e.g. 'not_yet', 'been_paid')
   const [questPrecursors, setQuestPrecursors] = useState({})
   // Save precursors for ALL paths (not just the picked one) when user exits the picker
