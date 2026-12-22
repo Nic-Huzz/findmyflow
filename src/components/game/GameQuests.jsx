@@ -336,14 +336,14 @@ export default function GameQuests({ ambition }) {
   // Get milestones for the selected quest
   const milestones = ambition.getActiveMilestones()
 
-  // Per-path milestones (4)
-  const PRIMARY_TYPES = ['be_it', 'master_it', 'get_paid', 'live_there']
+  // Per-path milestones (2 — per quest)
+  const PRIMARY_TYPES = ['master_it', 'get_paid']
   const cards = PRIMARY_TYPES.map(type => {
     return milestones.find(m => m.milestone_type === type) || null
   }).filter(Boolean)
 
-  // Global milestones (Live Well + Regulate)
-  const GLOBAL_TYPES = ['live_well', 'regulate']
+  // Global milestones (Live Well + Regulate + Be It + Live There)
+  const GLOBAL_TYPES = ['live_well', 'regulate', 'be_it', 'live_there']
   const globalCards = GLOBAL_TYPES.map(type => {
     return milestones.find(m => m.milestone_type === type && !m.quest_id) || null
   }).filter(Boolean)
