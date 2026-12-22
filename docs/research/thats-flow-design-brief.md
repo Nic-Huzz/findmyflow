@@ -74,12 +74,12 @@
 
 ---
 
-## D. Resistance Reframe in Post-Completion Flow
+## D. Resistance Reframe in Post-Completion Flow ✅ BUILT
 
 **What:** Language changes in `GroanCompletionModal.jsx`:
 
 **When `experienced > predicted` (harder than expected):**
-> *"The fact that it was harder means you went further than your dome knew you could. That's not a loss — that's your edge expanding."*
+> *"The fact that it was harder means you went further than your dome knew you could. That's not a loss. That's your edge expanding."*
 
 **When `aftertaste = "no"` (don't want to do it again):**
 > *"That's not failure. That's redirection. Your body is saying: not this path. The flow is somewhere else."*
@@ -87,20 +87,29 @@
 **When `aftertaste = "yes"` AND `experienced < predicted` (easier than expected):**
 > *"This was easier than you thought. That's your flow. When it's yours, it's easy."*
 
+**Implementation (Dec 22, 2026):** Gold italic reframe text on screen 3 (voice check) of `GroanCompletionModal.jsx`, shown after aftertaste selection. Reads `challenge.experienced_difficulty` and `challenge.predicted_difficulty` (or `preaction_difficulty`) to determine gap direction. CSS class `.gcm-reframe` with dark theme override.
+
 ---
 
-## E. Law of 62 Counter Component
+## E. Law of 62 Counter Component ✅ BUILT (Map)
 
-**What:** A reusable `<SixtyTwoTracker count={n} />` component showing progress toward 62 reps.
+**What:** Progress bar showing completed monopoly moves per quest toward 62 reps.
 
-**Used in TWO places:**
+**Built in ONE place so far:**
 
-1. **Monopoly Moves per quest** — count of completed quest tasks / courage challenges on a life path. "Rep 23 of 62. No judging yet."
-2. **Pin Action reps** — count of reps on the specific pin action task. "You're at mile 23. Gravity is still pulling. Keep going."
+1. **✅ Map page** (`GameMap.jsx`) — gold progress bar at bottom of `/game/map`. Counts completed moves for the selected quest. Shows `X/62` with phase-appropriate copy:
+   - 0-19: "No judging yet"
+   - 20-39: "Gravity is still pulling"
+   - 40-61: "Almost weightless"
+   - 62+: "Escape velocity reached"
 
-**Visual:** Rocket climbing vertically. 0-62 scale. At 62: "Escape velocity. From here, it's weightless."
+**Still to build:**
 
-**Integration with Protective Voices:** When count < 20 and user seems to be quitting/stalling:
+2. **Pin Action reps** — count of reps on the specific pin action task. "You're at mile 23. Gravity is still pulling. Keep going." Requires `is_pin_action: true` flag on `quest_tasks` (set during second onboarding call).
+
+**Deferred visual:** Rocket climbing vertically. Currently a horizontal gold progress bar (simpler, fits the map layout). Rocket visual can be added later.
+
+**Integration with Protective Voices (not yet built):** When count < 20 and user seems to be quitting/stalling:
 > *"That's your [Guard name]. They always show up early. [62-count] more reps and then we'll talk."*
 
 **Pin Action flow itself:** Happens in second onboarding call (guided by Huzz, not automated in app). The app captures the result — which task is flagged as `is_pin_action: true` on `quest_tasks`.
@@ -181,8 +190,16 @@ Each concept below is one bench video. 62 videos, one concept per video, followi
 2. **Bench video format** — sitting on bench like Charlie, or at Vibe Rise events, or at the studio? Test all three.
 3. **Which concepts become the 7-day challenge days** — let the bench video data decide (top 7 by engagement become the 7 days)
 4. **Book title** — "Find Your Flow" is the working title. "The Unlock" could replace it. Let the content decide.
-5. **62 tracker visual** — rocket vs progress bar vs domino chain. User test.
+5. **62 tracker visual** — ~~rocket vs progress bar vs domino chain. User test.~~ Progress bar shipped on map (Dec 22). Rocket visual deferred.
 
 ---
 
-*Source: Charlie Rocket "Identity Shifting Masterclass" podcast (You Choose with Billy Garton Jr. #024) + FindMyFlow app codebase + Obsidian vault IP inventory. Created 2026-12-20.*
+## I. Additional Features Built (Dec 21-22, 2026)
+
+**Map Progress Overlay:** Stats icon button in map header opens full-screen slide-up overlay containing ProgressTab in `gameMode`. Shows: Journey Quadrant Map, Zone Cal, Aliveness baseline + check-in, Observations, Voice patterns, Your Paths (PerQuestRadar). Hides: Hero Card, Essence Card, Onboarding banner, Evidence feed, Income card, Setup checklist.
+
+**Quest Picker on Quests Tab:** Dropdown button above per-path milestones showing selected quest name. Tap to switch quests. Shares `ambition.selectedQuestId` with Home tab equalizer bars.
+
+---
+
+*Source: Charlie Rocket "Identity Shifting Masterclass" podcast (You Choose with Billy Garton Jr. #024) + FindMyFlow app codebase + Obsidian vault IP inventory. Created 2026-12-20. Updated 2026-12-22.*
