@@ -32,7 +32,7 @@ const CATEGORY_ICONS = {
 }
 
 // ── SVG Pie Chart ──
-function PieChart({ scores, size = 160 }) {
+function PieChart({ scores, size = 160, dark = false }) {
   const total = Object.values(scores).reduce((a, b) => a + b, 0) || 1
   const cx = size / 2
   const cy = size / 2
@@ -77,7 +77,7 @@ function PieChart({ scores, size = 160 }) {
   return (
     <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
       {/* Background ring */}
-      <circle cx={cx} cy={cy} r={r} fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth={r - innerR} />
+      <circle cx={cx} cy={cy} r={r} fill="none" stroke={dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)'} strokeWidth={r - innerR} />
       {segments.map(seg => (
         <path
           key={seg.cat}
@@ -412,7 +412,7 @@ export default function DebFlow() {
 
           {/* Pie chart */}
           <div style={{ display: 'flex', justifyContent: 'center', marginTop: 24 }}>
-            <PieChart scores={quizScores} size={120} />
+            <PieChart scores={quizScores} size={120} dark />
           </div>
         </div>
       </div>
