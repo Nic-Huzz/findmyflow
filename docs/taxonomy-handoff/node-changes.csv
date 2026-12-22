@@ -1,0 +1,142 @@
+node_id,repo_label,repo_branch,action,new_label,branches,trunk,bark,decided_by,target_ids,note
+exp-pets,Pet ownership / caring for animals,bonds,relabel,Caring for animals / pets,Bonds,,,"from onboarding, never questioned",,
+exp-caring-kids,Caring for kids,bonds,keep,Caring for kids,Bonds,,,"from onboarding, never questioned",,
+new-caring-for-the-elderly,,,add,Caring for the elderly,Bonds,,,ruled by Huzz,,
+intimacy-2012,Dating / getting to know someone,bonds,keep,Dating / getting to know someone,Bonds,,,"from onboarding, never questioned",,
+exp-family-time,Family outings / quality time,bonds,keep,Family outings / quality time,Bonds,,,"from onboarding, never questioned",,
+sub-combustion-1400,Fire rituals / gathering,fire,relabel,Gathering round a fire,Bonds,,,ruled by Huzz,,
+sub-coaching-1937,Community meetups / social groups,bonds,relabel,Going to meetups,Bonds,,,"from onboarding, never questioned",,
+exp-drinks-friends,Hanging out with friends,bonds,keep,Hanging out with friends,Bonds,,,"from onboarding, never questioned",,
+exp-hosting-home,Hosting people in your home,shelter,keep,Hosting people in your home,Bonds,,,"from onboarding, never questioned",,
+sub-digital-2015,Online communities / group chats,bonds,relabel,Taking part in online communities,Bonds,,,"from onboarding, never questioned",,
+exp-volunteering,Volunteering / giving back,bonds,keep,Volunteering / giving back,Bonds,,,"from onboarding, never questioned",,
+exp-vulnerable-convo,Vulnerable conversation,bonds,keep,Vulnerable conversation,Bonds,,,"from onboarding, never questioned",,
+new-threat-mediating,,,add,Mediating conflict,Bonds,,threat fixing,ruled by Huzz,,
+new-threat-safeguarding,,,add,Safeguarding children or vulnerable people,Bonds,,threat fixing,ruled by Huzz,,
+exp-event-organising,,,keep (in the repo since 21 Dec; check its label matches),Organising events / experiences,Bonds,making,,ruled by Huzz,,
+exp-coaching,Coaching / mentoring someone,story,keep,Coaching / mentoring someone,Bonds,making,education,ruled by Huzz,,
+exp-teaching,Teaching / facilitating a workshop,story,keep,Teaching / facilitating a workshop,Bonds,making,education,ruled by Huzz,,
+exp-thrill,Adrenaline / thrill ride,play,keep,Adrenaline / thrill ride,Leisure,,,"from onboarding, never questioned",,
+fmt-spirit-astrology,Astrology / tarot / divination,,promote (a repo sub node becomes a node; id kept),Astrology / tarot readings,Leisure,,,ruled by Huzz,,
+exp-nature-stillness,Being in nature without an activity,sleep,keep,Being in nature without an activity,Leisure,,,ruled by Huzz,,
+sub-outdoor-1907,Camping / hiking / bushcraft,movement,keep,Camping / hiking / bushcraft,Leisure,,,ruled by Huzz,,
+new-collecting-items,,,add,Collecting items,Leisure,,,ruled by Huzz,,
+sub-states-1954,Float tanks / sensory deprivation,sleep,relabel,Floating / sensory deprivation,Leisure,,,ruled by Huzz,,"Is this healing as well, like sound baths?"
+sub-oral-2015,Live music / concerts / festivals,story,relabel,Going to live music / festivals,Leisure,,,"from onboarding, never questioned",,
+sub-audio-2005,Podcasts / audiobooks,story,keep,Podcasts / audiobooks,Leisure,,,ruled by Huzz,,
+sub-chance-2003,Poker / card games,play,keep,Poker / card games,Leisure,,,"from onboarding, never questioned",,
+exp-puzzles,Puzzles / escape rooms,play,keep,Puzzles / escape rooms,Leisure,,,"from onboarding, never questioned",,
+sub-written-1719,Reading novels,story,keep,Reading novels,Leisure,,,ruled by Huzz,,
+car-1886,Road trips / scenic drives,movement,keep,Road trips / scenic drives,Leisure,,,ruled by Huzz,,
+exp-travel,Travel / exploring a new place,play,keep,Travel / exploring a new place,Leisure,,,"from onboarding, never questioned",,
+play-1972,Video games / PC gaming,play,keep,Video games / PC gaming,Leisure,,,"from onboarding, never questioned",,
+new-visiting-museums-galleries,,,add,Visiting museums / galleries,Leisure,,,ruled by Huzz,,
+exp-cinema,Going to the cinema / a great film,story,relabel,Watching TV / Movies,Leisure,,,ruled by Huzz,,
+sub-sport-1936,Watching live sport,play,keep,Watching live sport,Leisure,,,"from onboarding, never questioned",,
+sub-energy-2015,Sound healing / gong baths,healing,relabel,Going to a sound bath,Leisure,,healing,ruled by Huzz,,
+exp-acting,Acting / improv / theatre,story,keep,Acting / improv / theatre,Leisure,making,,ruled by Huzz,,
+exp-fashion-design,Creating something others wear or use,status,keep,Creating something others wear or use,Leisure,making,,ruled by Huzz,,
+exp-creative-writing,Creative writing,story,keep,Creative writing,Leisure,making,,ruled by Huzz,,
+exp-djing-live,DJing / playing a set for a crowd,play,keep,DJing / playing a set for a crowd,Leisure,making,,ruled by Huzz,,
+sub-video-2005,Filming / editing / publishing videos,story,keep,Filming / editing / publishing videos,Leisure,making,,ruled by Huzz,,
+sub-written-1999,Journaling / personal writing,story,keep,Journaling / personal writing,Leisure,making,,ruled by Huzz,,
+sub-toy-1932,LEGO / model kits / building,play,keep,LEGO / model kits / building,Leisure,making,,ruled by Huzz,,
+media-2018,Making Reels / TikToks / short videos,story,keep,Making Reels / TikToks / short videos,Leisure,making,,ruled by Huzz,,
+exp-making,Making something with your hands,shelter,keep,Making something with your hands,Leisure,making,,ruled by Huzz,,
+sub-craft-1880,Painting / pottery / art workshops,story,keep,Painting / pottery / art workshops,Leisure,making,,ruled by Huzz,,
+media-1826,Photography / visual storytelling,story,keep,Photography / visual storytelling,Leisure,making,,ruled by Huzz,,
+media-1954,Playing an instrument / making music,story,keep,Playing an instrument / making music,Leisure,making,,ruled by Huzz,,
+exp-quilting,Quilting / textile crafts,status,keep,Quilting / textile crafts,Leisure,making,,ruled by Huzz,,
+exp-rapping,Rapping / freestyle,story,keep,Rapping / freestyle,Leisure,making,,ruled by Huzz,,
+exp-sewing,Sewing / tailoring,status,keep,Sewing / tailoring,Leisure,making,,ruled by Huzz,,
+exp-singing,Singing,story,keep,Singing,Leisure,making,,ruled by Huzz,,
+sub-oral-1860,Stand-up comedy / open mic,story,keep,Stand-up comedy / open mic,Leisure,making,,ruled by Huzz,,
+sub-board-1995,Board games / game nights,play,keep,Board games / game nights,Leisure; Bonds,,,ruled by Huzz,,
+fmt-retreat-wilderness,Multi-day wilderness expedition,,promote (a repo sub node becomes a node; id kept),Wilderness expeditions,Leisure; Movement,,,ruled by Huzz,,
+exp-fishing,Fishing,movement,keep,Fishing,Leisure; Nourishment,,,ruled by Huzz,,
+sub-strength-2000,CrossFit / HIIT / bootcamp,movement,keep,CrossFit / HIIT / bootcamp,Movement,,,"from onboarding, never questioned",,
+exp-cycling,Cycling,movement,keep,Cycling,Movement,,,"from onboarding, never questioned",,
+exp-club-dancing,Dancing,movement,keep,Dancing,Movement,,,"from onboarding, never questioned",,
+sub-strength-2010,Day hikes / nature walks,movement,keep,Day hikes / nature walks,Movement,,,"from onboarding, never questioned",,
+exp-gym,Gym / weight training / classes,movement,keep,Gym / weight training / classes,Movement,,,"from onboarding, never questioned",,
+exp-horse-riding,Horse riding,movement,keep,Horse riding,Movement,,,"from onboarding, never questioned",,
+sub-martial-1900,Martial arts / combat sports,movement,keep,Martial arts / combat sports,Movement,,,"from onboarding, never questioned",,
+fmt-retreat-obstacle,"Obstacle course (Tough Mudder, Spartan)",,promote (a repo sub node becomes a node; id kept),Obstacle races,Movement,,,ruled by Huzz,,
+sub-flexibility-1920,Pilates / barre / spin class,movement,keep,Pilates / barre / spin class,Movement,,,"from onboarding, never questioned",,
+exp-climbing,Rock climbing / bouldering,movement,keep,Rock climbing / bouldering,Movement,,,"from onboarding, never questioned",,
+sub-endurance-1962,Running / jogging / marathons,movement,keep,Running / jogging / marathons,Movement,,,"from onboarding, never questioned",,
+exp-skiing,Skiing / snowboarding,movement,keep,Skiing / snowboarding,Movement,,,"from onboarding, never questioned",,
+exp-surfing,Surfing,movement,keep,Surfing,Movement,,,"from onboarding, never questioned",,
+exp-swimming,Swimming / ocean,movement,keep,Swimming / ocean,Movement,,,"from onboarding, never questioned",,
+sub-taichi-2000,Tai chi / qigong,movement,keep,Tai chi / qigong,Movement,,,"from onboarding, never questioned",,
+exp-walking,Walking,movement,keep,Walking,Movement,,,"from onboarding, never questioned",,
+sub-flexibility-1893,Yoga / stretching,movement,keep,Yoga / stretching,Movement,,,"from onboarding, never questioned",,
+sub-bodywork-1960,Massage / acupuncture / bodywork,healing,relabel,Getting a massage / bodywork,Movement,,healing,ruled by Huzz,,
+fmt-spirit-pilgrimage,"Pilgrimage (Camino, Kailash, etc.)",,promote (a repo sub node becomes a node; id kept),Going on a pilgrimage,Movement,,healing,ruled by Huzz,,
+sub-somatic-2010,Somatic experiencing / body-based healing,healing,keep,Somatic experiencing / body-based healing,Movement,,healing,ruled by Huzz,,
+sub-sport-1871,Team sports / pickup games,play,keep,Team sports / pickup games,Movement; Bonds,,,ruled by Huzz,,
+exp-baking,Cooking / baking,nourishment,keep,Cooking / baking,Nourishment,,,"from onboarding, never questioned",,
+exp-new-cuisine,Food you eat,nourishment,relabel,Eating out / trying new food,Nourishment,,,"from onboarding, never questioned",,
+new-fasting,,,add,Fasting,Nourishment,,,ruled by Huzz,,
+exp-gardening,Gardening / growing food,nourishment,keep,Gardening / growing food,Nourishment,,,"from onboarding, never questioned",,
+sub-dream-1975,Lucid dreaming / dream journaling,sleep,keep,Lucid dreaming / dream journaling,Sleep,,,"from onboarding, never questioned",,
+sub-sleep-2017,Rest / sleep,sleep,keep,Rest / sleep,Sleep,,,ruled by Huzz,,Rename to 'Sleep'?
+new-breathwork,,,add,Breathwork,,,healing,ruled by Huzz,,
+fmt-spirit-chanting,Chanting / kirtan / mantra,,promote (a repo sub node becomes a node; id kept),Chanting / kirtan,,,healing,ruled by Huzz,,
+new-retreats,,,add,Going on a retreat,,,healing,ruled by Huzz,,Eva's saved picks point at its retired sub nodes
+sub-mental-1964,Talk therapy / counselling,healing,relabel,Going to therapy,,,healing,ruled by Huzz,,
+sub-breathwork-2015,Meditation / breathwork / yoga nidra,healing,relabel,Meditation / yoga nidra,,,healing,ruled by Huzz,,
+fmt-spirit-prayer,Prayer,,promote (a repo sub node becomes a node; id kept),Praying / worship,,,healing,ruled by Huzz,,
+sub-temperature-2018,Ice baths / cold plunges,movement,relabel,Taking ice baths,,,healing,ruled by Huzz,,
+sub-psychedelic-2018,Plant medicine / ceremony,healing,relabel,Taking part in plant medicine ceremonies,,,healing,ruled by Huzz,,
+sub-temperature-2019,Sauna / steam rooms / hot springs,healing,relabel,Using saunas / hot springs,,,healing,ruled by Huzz,,
+new-threat-first-aid,,,add,Giving first aid / emergency care,,,threat fixing,ruled by Huzz,,
+new-threat-event-safety,,,add,Keeping people safe at events,,,threat fixing,ruled by Huzz,,
+new-threat-preparing,,,add,Preparing for emergencies,,,threat fixing,ruled by Huzz,,
+new-threat-rescue,,,add,Rescuing people,,,threat fixing,ruled by Huzz,,
+new-threat-standing-up,,,add,Standing up for people,,,threat fixing,ruled by Huzz,,
+exp-choosing-style,Dressing in a style you love,status,keep,Dressing in a style you love,,identity,,ruled by Huzz,,
+exp-tattoo,Marking your body with something meaningful,status,keep,Marking your body with something meaningful,,identity,,ruled by Huzz,,
+exp-automations,,,keep (in the repo since 21 Dec; check its label matches),Building automations / workflows,,making,,ruled by Huzz,,
+exp-coding,Coding / building software,tools,keep,Coding / building software,,making,,ruled by Huzz,,
+exp-graphic-design,Graphic design,tools,keep,Graphic design,,making,,ruled by Huzz,,
+exp-public-speaking,Public speaking / presenting,story,keep,Public speaking / presenting,,making,,ruled by Huzz,,
+exp-spreadsheets,Spreadsheets / data,tools,relabel,Working with spreadsheets / data,,making,,ruled by Huzz,,
+exp-attending-workshop,Attending a workshop / class,story,keep,Attending a workshop / class,,making,education,ruled by Huzz,,
+exp-learning-tech,Learning new technologies,tools,keep,Learning new technologies,,making,education,ruled by Huzz,,
+exp-research,Researching / going down rabbit holes,story,keep,Researching / going down rabbit holes,,making,education,ruled by Huzz,,
+sub-proptech-2020,DIY construction / renovating,shelter,keep,DIY construction / renovating,,making; place,,ruled by Huzz,,
+exp-interior-design,Interior / spatial design,shelter,keep,Interior / spatial design,,making; place,,ruled by Huzz,,
+new-freelancing,,,add,Freelancing / client work,,money making,,ruled by Huzz,,
+exp-audience-growth,,,keep (in the repo since 21 Dec; check its label matches),Growing an audience online,,money making,,ruled by Huzz,,
+new-leading-a-team,,,add,Hiring and leading a team,,money making,,ruled by Huzz,,
+exp-investing,Investing / trading,tools,keep,Investing / trading,,money making,,ruled by Huzz,,
+new-launching-an-offer,,,add,Launching a new offer or product,,money making,,ruled by Huzz,,
+exp-online-store,,,keep (in the repo since 21 Dec; check its label matches),Running an online store,,money making,,ruled by Huzz,,
+exp-selling,Selling / pitching,story,keep,Selling / pitching,,money making,,ruled by Huzz,,
+exp-money-tracking,,,keep (in the repo since 21 Dec; check its label matches),Tracking money / managing accounts,,money making,,ruled by Huzz,,
+sub-communal-2017,Expat life / living abroad,shelter,relabel,Living abroad,,place,,ruled by Huzz,,
+sub-alt-2011,Van life / nomad culture,shelter,relabel,Living in a van / on the road,,place,,ruled by Huzz,,
+car-1952,Backpacking / gap years / exploring,,removed: fold into node,,,,,ruled by Huzz,exp-travel,Its three kept sub nodes already sit under Travel (2 saved ratings)
+exp-farmers-market,Visiting a farmers market,,removed: fold into sub node,,,,,ruled by Huzz,fmt-ftable-festival,"Becomes the sub node ""Food markets / festivals"" under Eating out / trying new food (3 saved ratings)"
+exp-spiritual,Spiritual practice,,removed: broken up,,,,,ruled by Huzz,fmt-spirit-prayer; fmt-spirit-pilgrimage; fmt-spirit-chanting; fmt-spirit-astrology,No single target. Keep saved ratings; stop offering the node. Ask Huzz how a saved rating should count (3 saved ratings)
+sub-ordeal-2015,Survival experiences / outdoor challenges,,removed: broken up,,,,,ruled by Huzz,fmt-retreat-wilderness; fmt-retreat-obstacle,No single target. Keep saved ratings; stop offering the node (1 saved ratings)
+exp-dance-expression,(old dance expression node),,removed: fold into node,,,,,ruled by Huzz,exp-club-dancing,Not an onboarding node; its sub nodes were folded into Dancing (3 saved ratings)
+sub-dance-1975,(old ecstatic dance node),,removed: fold into node,,,,,ruled by Huzz,exp-club-dancing,Its sub nodes were folded into Dancing (3 saved ratings)
+exp-style-becoming,(old style node),,removed: fold into node,,,,,ruled by Huzz,exp-choosing-style,Sub nodes folded into Dressing in a style you love (2 saved ratings)
+exp-style-scary,(old style node),,removed: fold into node,,,,,ruled by Huzz,exp-choosing-style,Same (2 saved ratings)
+exp-style-turning-heads,(old style node),,removed: fold into node,,,,,ruled by Huzz,exp-choosing-style,Same (3 saved ratings)
+exp-style-comfort,Choosing comfort over expectation,,removed: fold into node,,,,,ruled by Huzz,exp-choosing-style,No sub nodes in the repo (2 saved ratings)
+sub-light-2020,(old candlelight node),,removed: fold into node,,,,,ruled by Huzz,sub-combustion-1400,One sub node kept under Gathering round a fire; six retired (2 saved ratings)
+sub-ritual-fire-2015b,(old fire ceremony node),,removed: fold into node,,,,,ruled by Huzz,sub-combustion-1400,Sub nodes folded into Gathering round a fire (3 saved ratings)
+sub-combustion-2019,"Fire dancing, fire spinning, burn events",,removed: fold into node,,,,,ruled by Huzz,sub-combustion-1400,Matches the sub node Fire spinning / poi / flow arts (1 saved ratings)
+sub-mindbody-1979,(old meditation node),,removed: fold into node,,,,,ruled by Huzz,sub-breathwork-2015,Sub nodes folded into Meditation / yoga nidra (3 saved ratings)
+sub-meditation-1950,"Meditation retreats, Vipassana, silent sits",,removed: fold into node,,,,,default taken by Claude: Huzz did not pick,sub-breathwork-2015,Could equally be Going on a retreat (new-retreats). Ask Huzz (1 saved ratings)
+sub-somatic-1400,(old breathwork node),,removed: fold into node,,,,,ruled by Huzz,new-breathwork,Sub nodes folded into Breathwork (2 saved ratings)
+sub-traditional-2023,(old cacao node),,removed: fold into node,,,,,ruled by Huzz,sub-psychedelic-2018,Sub nodes folded into plant medicine ceremonies (3 saved ratings)
+sub-regen-1971,(old food experiences node),,removed: fold into node,,,,,ruled by Huzz,exp-new-cuisine,Sub nodes folded into Eating out / trying new food (2 saved ratings)
+sub-regen-1994,(old cooking events node),,removed: fold into node,,,,,ruled by Huzz,exp-baking,Sub nodes folded into Cooking / baking (3 saved ratings)
+sub-safety-1400b,(old martial arts node),,removed: fold into node,,,,,ruled by Huzz,sub-martial-1900,Sub nodes folded into Martial arts / combat sports (1 saved ratings)
+sub-safety-1993,(old combat sports node),,removed: fold into node,,,,,ruled by Huzz,sub-martial-1900,Same (2 saved ratings)
+sub-nap-2019,"Power naps, rest as practice",,removed: fold into node,,,,,default taken by Claude: Huzz did not pick,sub-sleep-2017,Huzz ruled rest is not sleep. Napping could go either way. Ask Huzz (1 saved ratings)
+sub-rest-1999,Intentional napping,,removed: fold into node,,,,,default taken by Claude: Huzz did not pick,sub-sleep-2017,Same question as sub-nap-2019 (3 saved ratings)

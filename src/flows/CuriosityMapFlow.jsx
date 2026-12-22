@@ -44,18 +44,20 @@ const MILESTONES = [
 
 // Map branches to plain-language icons (user never sees branch names)
 const CLUSTER_ICONS = {
+  // Branches
   movement: '\u{1F3C3}',
   nourishment: '\u{1F33F}',
-  tools: '\u{1F9E0}',
-  status: '\u2728',
   bonds: '\u{1F91D}',
-  shelter: '\u{1F3E1}',
-  story: '\u{1F4D6}',
-  fire: '\u{1F525}',
+  leisure: '\u{1F3AE}',
+  sleep: '\u{1F31C}',
+  // Trunk
+  making: '\u{1F6E0}\uFE0F',
+  money_making: '\u{1F4B0}',
+  identity: '\u2728',
+  place: '\u{1F3E1}',
+  // Bark
   healing: '\u{1F49C}',
-  threat: '\u26A1',
-  play: '\u{1F3AE}',
-  rest: '\u{1F31C}',
+  threat_fixing: '\u26A1',
   default: '\u2728',
 }
 

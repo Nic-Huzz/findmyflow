@@ -8,7 +8,7 @@
  */
 import { useState, useEffect, useRef } from 'react'
 import ExperienceGameLive from '../components/ExperienceGameLive'
-import { EXPERIENCE_ACTIVITIES } from '../data/voiceStems'
+import { TAXONOMY_ACTIVITIES as EXPERIENCE_ACTIVITIES } from '../lib/taxonomyConfig'
 import { supabase } from '../lib/supabaseClient'
 import {
   DEB_CATEGORIES, ARCHETYPE_QUESTIONS, DEB_CATEGORY_MAP, DEB_CONTEXT,

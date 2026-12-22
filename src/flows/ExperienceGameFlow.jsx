@@ -1,7 +1,6 @@
 import React, { useState, useMemo, useCallback, useEffect, useRef } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
-import { PRIMALS, INDUSTRIES, industryNodes } from '../lib/ruleBreakTreeData'
-import { isCoreNode, getExperienceLabel, VIRTUAL_EXPERIENCE_NODES } from '../lib/experienceDomeConfig'
+import { buildTaxonomyBranches } from '../lib/taxonomyConfig'
 import { useAuth } from '../auth/AuthProvider'
 import { useDomeData } from '../hooks/useDomeData'
 import { supabase } from '../lib/supabaseClient'
@@ -25,13 +24,6 @@ const INTRO_LINES = [
   { type: 'body', text: 'We\'ll use what lights you up to find your path.' },
   { type: 'body', text: 'The more you tick, the clearer it gets.' },
   { type: 'accent', text: 'Ready?' },
-]
-
-// Branch order: common/relatable first, niche last
-// 10 branches (Threat + Tools dropped — innovation branches, not human experience)
-const BRANCH_ORDER = [
-  'movement', 'play', 'bonds', 'story', 'nourishment', 'status',
-  'healing', 'shelter', 'fire', 'sleep',
 ]
 
 // ─── Experience descriptions (subtext) ───
@@ -150,61 +142,7 @@ const EXPERIENCE_DESC = {
   'exp-hosting-home': 'Having friends or guests stay, hosting dinners at yours, Airbnb hosting',
 }
 
-// Override primal assignment for nodes whose tree branch doesn't match their experiential primal
-const PRIMAL_OVERRIDES = {
-  'sub-safety-1400b': 'movement',  // Martial arts → Movement
-  'sub-safety-1993': 'movement',   // BJJ/MMA → Movement
-  'sub-craft-1880': 'story',       // Art class → Story
-  'sub-temperature-2019': 'healing', // Sauna → Healing (passive recovery)
-  'sub-communal-2017': 'shelter',   // Living abroad → Shelter (where you live)
-}
-
 // ─── Data helpers ───
-
-function buildBranches() {
-  const branchMap = {}
-  PRIMALS.forEach(primal => {
-    // Tree nodes
-    const nodes = industryNodes
-      .filter(n => {
-        if (!isCoreNode(n.id)) return false
-        const ind = INDUSTRIES[n.branch]
-        if (!ind) return false
-        const effectivePrimal = PRIMAL_OVERRIDES[n.id] || ind.primal
-        return effectivePrimal === primal.id
-      })
-      .map(n => ({
-        id: n.id,
-        label: getExperienceLabel(n.id, n.label),
-        desc: EXPERIENCE_DESC[n.id] || '',
-      }))
-
-    // Virtual experience nodes (human experiences not in the innovation tree)
-    VIRTUAL_EXPERIENCE_NODES
-      .filter(v => v.primal === primal.id)
-      .forEach(v => {
-        nodes.push({
-          id: v.id,
-          label: v.label,
-          desc: EXPERIENCE_DESC[v.id] || '',
-        })
-      })
-
-    if (nodes.length > 0) {
-      branchMap[primal.id] = {
-        id: primal.id,
-        label: primal.label,
-        color: primal.color,
-        nodes: nodes.sort((a, b) => a.label.localeCompare(b.label)),
-      }
-    }
-  })
-
-  // Order by BRANCH_ORDER (common first, niche last)
-  return BRANCH_ORDER
-    .filter(id => branchMap[id])
-    .map(id => branchMap[id])
-}
 
 function generateInsights(branches, ratings) {
   const primalStats = {}
@@ -697,7 +635,7 @@ export default function ExperienceGameFlow({ onComplete } = {}) {
   const returnTo = decodeURIComponent(searchParams.get('returnTo') || '/7-day-challenge?tab=daily')
   const { user } = useAuth()
   const { domeStates, loading: domeLoading, bulkSetStates } = useDomeData(user?.id)
-  const branches = useMemo(buildBranches, [])
+  const branches = useMemo(() => buildTaxonomyBranches(EXPERIENCE_DESC), [])
   const [phase, setPhase] = useState('framing')
   const [checked, setChecked] = useState({})
   const [ratings, setRatings] = useState({})

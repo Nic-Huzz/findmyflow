@@ -77,17 +77,21 @@ ${items.map((item: any, i: number) => {
 
 YOUR TASK: Identify 3-5 curiosity clusters from this content. These clusters should make the person feel SEEN, like you understand WHY they keep returning to these topics.
 
-BRANCH DEFINITIONS (map each cluster to the SINGLE closest branch):
+GROUP DEFINITIONS (map each cluster to the SINGLE closest group):
+Branches (human needs):
 - movement: physical activity, fitness, sports, dance, cold exposure, embodied practice, body-based challenge
 - nourishment: food, cooking, diet, fasting, nutrition, growing food, ancestral eating
-- tools: skills, productivity, learning methods, technology, AI, problem-solving, building things
-- status: craft, mastery, reputation, identity, self-expression, skill demonstration, creative work
-- bonds: relationships, community, gathering, friendship, belonging, connection, loneliness
-- shelter: architecture, space design, nature immersion, environment, co-living, sacred space
-- story: narrative, meaning-making, philosophy, worldview, spirituality, consciousness, truth-seeking, writing
-- fire: energy, ceremony, ritual, circadian rhythms, light, frequency, celebration
-- healing: therapy, trauma, emotions, nervous system, breathwork, somatic practice, inner work, psychology
-- threat: courage, fear, resilience, safety, boundaries, risk-taking, self-defence
+- bonds: relationships, community, gathering, friendship, belonging, connection, loneliness, fire circles, hosting
+- leisure: play, games, travel, entertainment, creative performance, acting, music, comedy, rest, nature, adrenaline
+- sleep: sleep, dreaming, napping, rest as recovery, float tanks
+Trunk (life milestones):
+- making: craft, building, designing, coding, writing, painting, woodwork, interior design, public speaking
+- money_making: freelancing, selling, investing, running a store, growing an audience, launching offers, managing money
+- identity: style, fashion, tattoos, self-expression through appearance
+- place: living abroad, van life, relocation, where you call home
+Bark (cross-cutting):
+- healing: therapy, trauma, emotions, nervous system, breathwork, somatic practice, inner work, psychology, plant medicine
+- threat_fixing: courage, fear, resilience, safety, boundaries, risk-taking, self-defence, first aid, emergency response
 
 CLUSTERING GUIDELINES:
 - The cluster NAME should feel like a friend describing your deepest interest back to you. Not a category label.

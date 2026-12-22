@@ -13,18 +13,19 @@ import { useState, useEffect } from 'react'
 import { useBranchScoring } from '../hooks/useBranchScoring'
 import './BranchInsightCard.css'
 
-// Branch metadata (colors + labels)
+// Branch metadata (colors + labels) — aligned to taxonomy groups
 const BRANCH_META = {
-  movement: { label: 'Movement', color: '#7c3aed', industry: 'Transport' },
-  nourishment: { label: 'Nourishment', color: '#22c55e', industry: 'Food' },
-  tools: { label: 'Tools', color: '#0ea5e9', industry: 'Technology' },
-  status: { label: 'Status', color: '#e879f9', industry: 'Fashion & Identity' },
-  bonds: { label: 'Bonds', color: '#f472b6', industry: 'Communication' },
-  shelter: { label: 'Shelter', color: '#38bdf8', industry: 'Property' },
-  story: { label: 'Story', color: '#fb923c', industry: 'Media' },
-  fire: { label: 'Fire', color: '#f59e0b', industry: 'Energy' },
-  healing: { label: 'Healing', color: '#a78bfa', industry: 'Medicine & Wellness' },
-  threat: { label: 'Threat', color: '#ef4444', industry: 'Security' },
+  movement:      { label: 'Movement',      color: '#7c3aed', industry: 'Fitness & Sport' },
+  bonds:         { label: 'Bonds',         color: '#f472b6', industry: 'Community & Events' },
+  leisure:       { label: 'Leisure',       color: '#10b981', industry: 'Entertainment & Travel' },
+  nourishment:   { label: 'Nourishment',   color: '#22c55e', industry: 'Food & Nutrition' },
+  sleep:         { label: 'Sleep',         color: '#6366f1', industry: 'Rest & Recovery' },
+  making:        { label: 'Making',        color: '#0ea5e9', industry: 'Creative & Tech' },
+  money_making:  { label: 'Money Making',  color: '#f59e0b', industry: 'Business & Finance' },
+  identity:      { label: 'Identity',      color: '#e879f9', industry: 'Style & Expression' },
+  place:         { label: 'Place',         color: '#38bdf8', industry: 'Living & Travel' },
+  healing:       { label: 'Healing',       color: '#a78bfa', industry: 'Wellness & Therapy' },
+  threat_fixing: { label: 'Protecting',    color: '#ef4444', industry: 'Safety & Response' },
 }
 
 export default function BranchInsightCard() {

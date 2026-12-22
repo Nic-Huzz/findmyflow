@@ -6,7 +6,7 @@
  */
 import { VIRTUAL_EXPERIENCE_NODES, getExperienceLabel, isCoreNode } from './experienceDomeConfig'
 import { INDUSTRIES, industryNodes } from './ruleBreakTreeData'
-import { getSubNodes as getSubNodesFromConfig } from '../data/experienceDomeSubNodes'
+import { getSubNodesForNode as getSubNodesFromConfig } from './taxonomyConfig'
 
 // Same overrides as DomeRadar + ExperienceGameFlow
 const PRIMAL_OVERRIDES = {

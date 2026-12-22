@@ -30,19 +30,20 @@ const STEPS = {
 
 // ── Branch data ──
 const BRANCHES = [
-  { key: 'movement',    label: 'Movement',    icon: '\u{1F3C3}', desc: 'Fitness, dance, cold exposure, physical challenge', creators: 21 },
-  { key: 'nourishment', label: 'Nourishment', icon: '\u{1F37D}\uFE0F', desc: 'Food, cooking, fasting, nutrition', creators: 1 },
-  { key: 'tools',       label: 'Tools/Tech',  icon: '\u{1F6E0}\uFE0F', desc: 'Skills, education, problem-solving, AI', creators: 3 },
-  { key: 'status',      label: 'Status',      icon: '\u2728', desc: 'Identity, craft, reputation, self-expression', creators: 3 },
-  { key: 'bonds',       label: 'Bonds',       icon: '\u{1F91D}', desc: 'Relationships, community, gathering, friendship', creators: 10 },
-  { key: 'shelter',     label: 'Shelter',     icon: '\u{1F3E0}', desc: 'Space design, environments, co-living', creators: 1 },
-  { key: 'story',       label: 'Story',       icon: '\u{1F4D6}', desc: 'Narrative, storytelling, live content, media', creators: 8 },
-  { key: 'fire',        label: 'Fire/Energy', icon: '\u{1F525}', desc: 'Ceremony, lighting, ritual, frequency', creators: 1 },
-  { key: 'healing',     label: 'Healing',     icon: '\u{1F49C}', desc: 'Therapy, breathwork, somatic, plant medicine', creators: 30 },
-  { key: 'threat',      label: 'Threat',      icon: '\u2694\uFE0F', desc: 'Courage, fear-facing, resilience, safety', creators: 0 },
+  { key: 'movement',      label: 'Movement',      icon: '\u{1F3C3}', desc: 'Fitness, dance, cold exposure, physical challenge', creators: 21 },
+  { key: 'bonds',         label: 'Bonds',         icon: '\u{1F91D}', desc: 'Relationships, community, gathering, friendship', creators: 10 },
+  { key: 'leisure',       label: 'Leisure',       icon: '\u{1F3AE}', desc: 'Play, games, travel, creative performance, rest', creators: 8 },
+  { key: 'nourishment',   label: 'Nourishment',   icon: '\u{1F37D}\uFE0F', desc: 'Food, cooking, fasting, nutrition', creators: 1 },
+  { key: 'sleep',         label: 'Sleep',         icon: '\u{1F31C}', desc: 'Sleep, dreaming, napping, float tanks', creators: 0 },
+  { key: 'making',        label: 'Making',        icon: '\u{1F6E0}\uFE0F', desc: 'Craft, building, designing, coding, writing', creators: 3 },
+  { key: 'money_making',  label: 'Money Making',  icon: '\u{1F4B0}', desc: 'Freelancing, selling, investing, launching offers', creators: 3 },
+  { key: 'identity',      label: 'Identity',      icon: '\u2728', desc: 'Style, fashion, tattoos, self-expression', creators: 1 },
+  { key: 'place',         label: 'Place',         icon: '\u{1F3E0}', desc: 'Living abroad, van life, where you call home', creators: 1 },
+  { key: 'healing',       label: 'Healing',       icon: '\u{1F49C}', desc: 'Therapy, breathwork, somatic, plant medicine', creators: 30 },
+  { key: 'threat_fixing', label: 'Protecting',    icon: '\u2694\uFE0F', desc: 'Courage, safety, first aid, standing up for people', creators: 0 },
 ]
 
-// ── Branch-specific examples for each question ──
+// ── Group-specific examples for each question (aligned to taxonomy groups) ──
 const BRANCH_EXAMPLES = {
   movement: {
     ancestral: ['fitness apps, online PT', 'gym classes with some bodyweight', 'running, swimming, martial arts', 'CrossFit, obstacle races, cold plunge', 'barefoot running, wrestling, group hunts'],
@@ -51,13 +52,6 @@ const BRANCH_EXAMPLES = {
     format: ['studio class, Zoom workout', 'outdoor instead of indoor', 'yoga + live DJ, fitness + silent disco', 'headset-guided training, gamified challenges', 'sober dance party at sunrise, wilderness bootcamp'],
     rulebreak: ['standard fitness results', 'slightly faster progress', 'surprising body composition changes', '"wait, you healed your back doing THAT?"', 'results doctors say shouldn\'t be possible'],
   },
-  healing: {
-    ancestral: ['therapy apps, online counseling', 'guided meditation apps, journaling prompts', 'breathwork, sound healing, group circles', 'sweat lodges, plant medicine ceremony, fasting retreats', 'sitting in silence, grief rituals, laying on of hands'],
-    body: ['talk therapy, a lecture', 'guided visualization, gentle meditation', 'sound bath, yin yoga, reiki', 'intense breathwork, cold exposure, somatic release', 'multi-day silent retreat, ayahuasca, extended fasting'],
-    identity: ['a therapy session', 'a workshop they remember', '"I did a breathwork session once"', '"I\'m a breather," "I do plant medicine"', '"I\'m a healer," "I hold space"'],
-    format: ['therapy room, Zoom session', 'outdoor sessions, walking therapy', 'breathwork + live music, therapy + nature', 'headset breathwork journeys, therapy via podcast', 'ceremony in a museum, healing at a music festival'],
-    rulebreak: ['expected healing outcomes', 'faster recovery than usual', 'emotional breakthroughs people talk about', '"wait, one session did THAT?"', 'results that challenge what medicine says is possible'],
-  },
   bonds: {
     ancestral: ['networking apps, LinkedIn events', 'team-building workshops', 'group dinners, community circles', 'men\'s/women\'s circles, fireside gatherings', 'tribal councils, communal feasts, rites of passage'],
     body: ['a networking event', 'a workshop with some movement', 'group activities, partner exercises', 'deep sharing circles, trust falls, vulnerability challenges', 'multi-day immersion, sleeping rough together, physical ordeals'],
@@ -65,7 +59,7 @@ const BRANCH_EXAMPLES = {
     format: ['meetups, Zoom calls', 'outdoor gatherings instead of offices', 'dinner + deep conversation, hikes + sharing', 'wilderness retreats, 24-hour challenges together', 'co-living experiments, year-long initiations'],
     rulebreak: ['people make a friend or two', 'deeper connections than expected', 'strangers crying together after 2 hours', '"I\'ve known these people 3 hours and I trust them more than friends I\'ve had for years"', 'lifelong bonds from a single weekend'],
   },
-  story: {
+  leisure: {
     ancestral: ['content creation courses, blogging tools', 'storytelling workshops', 'live spoken word, open mic nights', 'campfire storytelling, oral history circles', 'myths told around fire, passing down lineage stories'],
     body: ['watching a presentation', 'feeling moved by a talk', 'goosebumps during a live performance', 'full-body response to a story, crying, shaking', 'cathartic release, feeling physically different after sharing your story'],
     identity: ['attending a show', 'a talk they quote later', '"I told my story on stage once"', '"I\'m a storyteller," "I\'m a spoken word artist"', '"my story IS my work"'],
@@ -79,35 +73,49 @@ const BRANCH_EXAMPLES = {
     format: ['recipe blog, cooking video', 'outdoor cooking instead of kitchen', 'cooking + music, food + storytelling', 'foraging + cooking in the wild, farm-to-fire dinner', 'guests grow, harvest, and cook their own meal from scratch'],
     rulebreak: ['a tasty meal', 'healthier than expected', 'people change their diet after one experience', '"I haven\'t eaten processed food since that retreat"', 'bloodwork improvements doctors can\'t explain'],
   },
-  fire: {
-    ancestral: ['LED mood lighting, sound machines', 'candle-lit yoga, ambient playlists', 'fire circles, drumming sessions', 'sweat lodge ceremonies, fire walking, cacao ceremony', 'tending a fire all night, sunrise rituals, solstice gatherings'],
-    body: ['a relaxing ambiance', 'mild warmth, gentle sensory shift', 'heat exposure, drumming vibrations through the body', 'fire walking, sweat lodge, intense heat ceremony', 'altered states from sustained fire-gazing, overnight vigils'],
-    identity: ['attending an event', 'a memorable ceremony', '"I walked on fire once"', '"I keep a daily fire ritual," "I\'m a firekeeper"', '"ceremony IS how I live"'],
-    format: ['workshop in a studio', 'outdoor instead of indoor', 'fire + breathwork, ceremony + live music', 'firewalking at a corporate event, ceremony in a gallery', 'an all-night fire that people discover at dawn in a public space'],
-    rulebreak: ['a nice atmosphere', 'people feel more relaxed', 'people describe it as transformative', '"I can\'t explain what happened but something shifted"', 'measurable changes in stress, sleep, or pain after one session'],
+  sleep: {
+    ancestral: ['sleep tracking apps', 'white noise machines, sleep hygiene tips', 'yoga nidra, float tanks, nap pods', 'dream incubation, sleep temples, twilight rituals', 'sleeping under the stars, biphasic rest, seasonal rhythms'],
+    body: ['reading about sleep science', 'trying a bedtime routine', 'a guided body scan that knocks you out', 'float tank session, full sensory reset', 'multi-day rest retreat, dream engineering'],
+    identity: ['trying a sleep app', 'a nap that changed their day', '"I protect my sleep now"', '"I\'m a lucid dreamer," "I track my sleep religiously"', '"rest IS my practice"'],
+    format: ['blog post, sleep podcast', 'in-person sleep workshop', 'float tank + sound bath, nap pod + guided meditation', 'overnight dream retreat, sleep temple experience', 'multi-day rest immersion with no screens or clocks'],
+    rulebreak: ['slightly better sleep', 'noticeably more rested', 'people change their entire evening routine', '"I haven\'t needed an alarm since"', 'measurable improvements in HRV, deep sleep, or recovery'],
   },
-  tools: {
+  making: {
     ancestral: ['SaaS products, online courses', 'mentorship programs, skill workshops', 'apprenticeships, hands-on building', 'craft guilds, tool-making, building with your hands', 'flintknapping, weaving, shelter-building from raw materials'],
     body: ['watching a tutorial', 'light hands-on practice', 'building something physical, getting your hands dirty', 'exhausting physical build, hours of focused craft', 'building something from raw materials over days'],
     identity: ['taking a course', 'learning a useful skill', '"I built my own furniture"', '"I\'m a maker," "I build things"', '"I create with my hands every day, it\'s who I am"'],
     format: ['online course, YouTube tutorial', 'in-person workshop instead of video', 'build + community dinner, maker space + mentorship', 'wilderness building challenges, live-streamed craft', 'apprenticeship where you live with the craftsperson'],
     rulebreak: ['they learn a new skill', 'they build something better than expected', 'they solve a problem nobody thought they could', '"a beginner built THAT in one weekend?"', 'they create something a professional would charge thousands for'],
   },
-  status: {
+  money_making: {
+    ancestral: ['freelance platforms, Fiverr', 'client outreach, cold pitching', 'market stalls, barter networks, trade fairs', 'trade guilds, merchant caravans, apprenticeship earning', 'earning your place through demonstrated skill in front of the tribe'],
+    body: ['reading about freelancing', 'sending your first pitch', 'landing your first client, delivering work', 'running a full launch, handling real revenue', 'building a business from nothing, trading in a live market'],
+    identity: ['browsing business content', 'a side hustle attempt', '"I freelance sometimes"', '"I run my own business," "I\'m a founder"', '"I make money doing what I love every day"'],
+    format: ['online course, ebook', 'in-person pitch practice', 'sales + storytelling, launch + community', 'live selling on stage, pop-up shop experiment', 'build and sell a product in 24 hours with strangers'],
+    rulebreak: ['a small extra income', 'more revenue than expected', 'quit their job within months', '"they went from zero to full-time income in 90 days"', 'a business that runs itself from one original offer'],
+  },
+  identity: {
     ancestral: ['personal branding courses, LinkedIn optimization', 'confidence workshops, public speaking', 'style transformation, creative expression', 'rites of passage, initiation ceremonies, vision quests', 'earning your place through demonstrated skill in front of the tribe'],
     body: ['a personal branding talk', 'a confidence exercise', 'performing in front of people, style makeover', 'public challenge, standing in front of strangers and being seen', 'a physical test that proves something to yourself and witnesses'],
     identity: ['a workshop', 'a memorable coaching session', '"I did a vision quest"', '"I\'m someone who shows up fully," "I found my edge"', '"that experience made me who I am"'],
     format: ['coaching call, online course', 'outdoor challenge instead of classroom', 'style + storytelling, fashion + ceremony', 'public initiation, filmed transformation', 'a rite of passage with real stakes witnessed by strangers'],
     rulebreak: ['a confidence boost', 'noticeable behavior change', 'people around them ask "what happened to you?"', '"they walked in one person and walked out another"', 'a permanent identity shift from a single experience'],
   },
-  shelter: {
+  place: {
     ancestral: ['interior design apps, Pinterest boards', 'space organization workshops', 'communal builds, garden design, natural materials', 'earthship building, off-grid cabins, permaculture design', 'building a shelter from the land with your hands, sleeping in what you made'],
     body: ['browsing design inspiration', 'rearranging a room', 'building with your hands, gardening', 'full-day build in nature, sleeping in your creation', 'multi-day shelter build, exposure to elements'],
     identity: ['an interior design class', 'a satisfying reorganization', '"I built a cabin once"', '"I live off-grid," "I design with nature"', '"I build homes from the earth"'],
     format: ['blog, Pinterest, YouTube', 'in-person workshop instead of video', 'build + communal meal, design + nature walk', 'live-in build retreat, design + sleep in your creation', 'arrive with nothing, leave having built your shelter from scratch'],
     rulebreak: ['a nicer looking room', 'a space that feels noticeably different', 'guests say "I feel different in this room"', '"sleeping in a space I built with my hands changed something in me"', 'measurable improvements in sleep, stress, or wellbeing from the space'],
   },
-  threat: {
+  healing: {
+    ancestral: ['therapy apps, online counseling', 'guided meditation apps, journaling prompts', 'breathwork, sound healing, group circles', 'sweat lodges, plant medicine ceremony, fasting retreats', 'sitting in silence, grief rituals, laying on of hands'],
+    body: ['talk therapy, a lecture', 'guided visualization, gentle meditation', 'sound bath, yin yoga, reiki', 'intense breathwork, cold exposure, somatic release', 'multi-day silent retreat, ayahuasca, extended fasting'],
+    identity: ['a therapy session', 'a workshop they remember', '"I did a breathwork session once"', '"I\'m a breather," "I do plant medicine"', '"I\'m a healer," "I hold space"'],
+    format: ['therapy room, Zoom session', 'outdoor sessions, walking therapy', 'breathwork + live music, therapy + nature', 'headset breathwork journeys, therapy via podcast', 'ceremony in a museum, healing at a music festival'],
+    rulebreak: ['expected healing outcomes', 'faster recovery than usual', 'emotional breakthroughs people talk about', '"wait, one session did THAT?"', 'results that challenge what medicine says is possible'],
+  },
+  threat_fixing: {
     ancestral: ['resilience courses, fear workshops', 'confidence challenges, public speaking', 'martial arts, cold exposure, heights', 'fear-facing rituals, survival training, night walks', 'facing real danger together, hunting, defending the group'],
     body: ['learning about fear', 'mild nervousness, butterflies', 'adrenaline rush, elevated heart rate', 'full fight-or-flight activation, shaking, crying, then calm', 'sustained exposure that rewires your nervous system over days'],
     identity: ['a workshop on courage', 'a challenge they remember', '"I jumped out of a plane once"', '"I face my fears regularly," "I\'m someone who doesn\'t back down"', '"I\'m fearless. That experience proved it."'],

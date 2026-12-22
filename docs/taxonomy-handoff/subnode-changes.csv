@@ -1,0 +1,705 @@
+sub_node_id,repo_label,repo_parent_id,action,new_label,new_node_id,new_node,branches,trunk,bark,target_sub_node_ids,decision,note
+fmt-abroad-coliving,Co-living space abroad,sub-communal-2017,drop: retire,,sub-communal-2017,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-abroad-expat,Expat community / established abroad,sub-communal-2017,relabel,Relocating / expat life,sub-communal-2017,Living abroad,,place,,,current,
+fmt-abroad-nomad,Digital nomad (location-independent),sub-communal-2017,keep,Digital nomad (location-independent),sub-communal-2017,Living abroad,,place,,,current,
+fmt-abroad-seasonal,Seasonal living (summer/winter base),sub-communal-2017,keep,Seasonal living (summer/winter base),sub-communal-2017,Living abroad,,place,,,current,
+fmt-abroad-solo,Solo relocation (fresh start),sub-communal-2017,drop: fold into another sub node,Relocating / expat life,,Expat life / living abroad,,,,fmt-abroad-expat,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-abroad-study,Study abroad,sub-communal-2017,drop: fold into another sub node,Working holiday / study abroad,,Expat life / living abroad,,,,fmt-abroad-working-hol,ruled by Huzz,Matched by wording
+fmt-abroad-working-hol,Working holiday,sub-communal-2017,relabel,Working holiday / study abroad,sub-communal-2017,Living abroad,,place,,,current,
+fmt-act-class,Acting class / scene study,exp-acting,drop: retire,,exp-acting,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-act-community,Community theatre / amateur dramatics,exp-acting,relabel,Theatre (community / amateur),exp-acting,Acting / improv / theatre,Leisure,making,,,current,
+fmt-act-film,Film / TV acting,exp-acting,keep,Film / TV acting,exp-acting,Acting / improv / theatre,Leisure,making,,,current,
+fmt-act-improv,Improv comedy / theatre sports,exp-acting,keep,Improv comedy / theatre sports,exp-acting,Acting / improv / theatre,Leisure,making,,,current,
+fmt-act-sketch,Sketch comedy / short films,exp-acting,keep,Sketch comedy / short films,exp-acting,Acting / improv / theatre,Leisure,making,,,current,
+fmt-act-voiceover,Voice acting / voiceover,exp-acting,keep,Voice acting / voiceover,exp-acting,Acting / improv / theatre,Leisure,making,,,current,
+fmt-alt-bus,Converted bus (skoolie),sub-alt-2011,drop: fold into another sub node,Van / bus conversion,,Van life / nomad culture,,,,fmt-alt-van,ruled by Huzz,Matched by wording
+fmt-alt-camper,Campervan / RV,sub-alt-2011,drop: retire,,sub-alt-2011,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-alt-commune,Intentional community / commune,sub-alt-2011,keep,Intentional community / commune,sub-alt-2011,Living in a van / on the road,Bonds,place,,,current,
+fmt-alt-offgrid,Off-grid cabin / land,sub-alt-2011,drop: fold into another sub node,Tiny house / off-grid cabin,,Van life / nomad culture,,,,fmt-alt-tiny,ruled by Huzz,Matched by wording
+fmt-alt-sailboat,Sailboat / liveaboard,sub-alt-2011,keep,Sailboat / liveaboard,sub-alt-2011,Living in a van / on the road,,place,,,current,
+fmt-alt-tiny,Tiny house,sub-alt-2011,relabel,Tiny house / off-grid cabin,sub-alt-2011,Living in a van / on the road,,place,,,current,
+fmt-alt-van,Converted van,sub-alt-2011,relabel,Van / bus conversion,sub-alt-2011,Living in a van / on the road,,place,,,current,
+fmt-art-digital,Digital art / illustration,sub-craft-1880,keep,Digital art / illustration,sub-craft-1880,Painting / pottery / art workshops,Leisure,making,,,current,
+fmt-art-drawing,Drawing / sketching,sub-craft-1880,drop: fold into another sub node,Painting / drawing,,Painting / pottery / art workshops,,,,fmt-art-painting,ruled by Huzz,Matched by wording
+fmt-art-life-drawing,Life drawing class,sub-craft-1880,drop: fold into another sub node,Painting / drawing,,Painting / pottery / art workshops,,,,fmt-art-painting,ruled by Huzz,Matched by wording
+fmt-art-mixed,Mixed media / collage,sub-craft-1880,drop: fold into another sub node,Sculpture / printmaking / mixed media,,Painting / pottery / art workshops,,,,fmt-art-sculpture,ruled by Huzz,Matched by wording
+fmt-art-painting,"Painting (oil, acrylic, watercolour)",sub-craft-1880,relabel,Painting / drawing,sub-craft-1880,Painting / pottery / art workshops,Leisure,making,,,current,
+fmt-art-pottery,Pottery / ceramics,sub-craft-1880,keep,Pottery / ceramics,sub-craft-1880,Painting / pottery / art workshops,Leisure,making,,,current,
+fmt-art-printmaking,Printmaking,sub-craft-1880,drop: fold into another sub node,Sculpture / printmaking / mixed media,,Painting / pottery / art workshops,,,,fmt-art-sculpture,ruled by Huzz,Matched by wording
+fmt-art-sculpture,Sculpture,sub-craft-1880,relabel,Sculpture / printmaking / mixed media,sub-craft-1880,Painting / pottery / art workshops,Leisure,making,,,current,
+fmt-audience-community,"Community building (Discord, Circle)",exp-audience-growth,relabel,Community building,exp-audience-growth,Growing an audience online,Bonds,money making,,,current,
+fmt-audience-newsletter,Newsletter / email list,exp-audience-growth,keep,Newsletter / email list,exp-audience-growth,Growing an audience online,,money making,,,current,
+fmt-audience-podcast,Podcast / audio,exp-audience-growth,keep,Podcast / audio,exp-audience-growth,Growing an audience online,,money making,,,current,
+fmt-audience-social,"Social media (Instagram, TikTok, YouTube)",exp-audience-growth,relabel,Social media,exp-audience-growth,Growing an audience online,,money making,,,current,
+fmt-audio-audiobook,Audiobooks,sub-audio-2005,drop: retire,,sub-audio-2005,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-audio-comedy,Comedy podcasts,sub-audio-2005,drop: retire,,sub-audio-2005,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-audio-educational,Educational podcasts,sub-audio-2005,drop: fold into another sub node,Non-fiction podcasts / audiobooks,,Podcasts / audiobooks,,,,fmt-audio-interview,ruled by Huzz,Matched by wording
+fmt-audio-guided,Guided meditations / audio courses,sub-audio-2005,drop: retire,,sub-audio-2005,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-audio-interview,Interview podcasts,sub-audio-2005,relabel,Non-fiction podcasts / audiobooks,sub-audio-2005,Podcasts / audiobooks,,,education,,current,
+fmt-audio-narrative,Narrative / storytelling podcasts,sub-audio-2005,relabel,Fiction podcasts / audiobooks,sub-audio-2005,Podcasts / audiobooks,Leisure,,,,current,
+fmt-audio-true-crime,True crime,sub-audio-2005,drop: retire,,sub-audio-2005,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-auto-ai,"AI workflows (ChatGPT, Claude, agents)",exp-automations,relabel,AI workflows,exp-automations,Building automations / workflows,,making,,,current,
+fmt-auto-nocode,"No-code tools (Zapier, Make, n8n)",exp-automations,relabel,No-code tools,exp-automations,Building automations / workflows,,making,,,current,
+fmt-auto-scripts,Scripts and bots,exp-automations,keep,Scripts and bots,exp-automations,Building automations / workflows,,making,,,current,
+fmt-bake-bread,Bread / sourdough,exp-baking,relabel,"Baking (bread, pastry, cakes)",exp-baking,Cooking / baking,Nourishment,,,,current,
+fmt-bake-cakes,Cakes / cake decorating,exp-baking,drop: fold into another sub node,"Baking (bread, pastry, cakes)",,Cooking / baking,,,,fmt-bake-bread,ruled by Huzz,Matched by wording
+fmt-bake-cookies,Cookies / biscuits / brownies,exp-baking,drop: fold into another sub node,"Baking (bread, pastry, cakes)",,Cooking / baking,,,,fmt-bake-bread,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-bake-pastry,Pastries / croissants / pies,exp-baking,drop: fold into another sub node,"Baking (bread, pastry, cakes)",,Cooking / baking,,,,fmt-bake-bread,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-becoming-accessories,New accessories or jewellery,exp-style-becoming,move,New accessories or jewellery,exp-choosing-style,Dressing in a style you love,,identity,,,current,
+fmt-becoming-colours,New colour palette,exp-style-becoming,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-becoming-grooming,New grooming routine,exp-style-becoming,relabel+move,New grooming or makeup routine,exp-choosing-style,Dressing in a style you love,,identity,,,current,
+fmt-becoming-hair,New hairstyle,exp-style-becoming,drop: fold into another sub node,"New hair colour, cut or style",,Dressing in a style you love,,,,fmt-scary-hair,ruled by Huzz,Matched by wording
+fmt-becoming-upgrade,Upgrading your wardrobe,exp-style-becoming,move,Upgrading your wardrobe,exp-choosing-style,Dressing in a style you love,,identity,,,current,
+fmt-bjj-gi,BJJ (gi),sub-safety-1993,relabel+move,"Grappling (BJJ, judo, wrestling)",sub-martial-1900,Martial arts / combat sports,Movement,,,,current,
+fmt-bjj-kickboxing,Kickboxing,sub-safety-1993,drop: fold into another sub node,Muay Thai / kickboxing / MMA,,Martial arts / combat sports,,,,fmt-bjj-muay-thai,ruled by Huzz,Matched by wording
+fmt-bjj-mma,MMA,sub-safety-1993,drop: fold into another sub node,Muay Thai / kickboxing / MMA,,Martial arts / combat sports,,,,fmt-bjj-muay-thai,ruled by Huzz,Matched by wording
+fmt-bjj-muay-thai,Muay Thai,sub-safety-1993,relabel+move,Muay Thai / kickboxing / MMA,sub-martial-1900,Martial arts / combat sports,Movement,,,,current,
+fmt-bjj-nogi,BJJ (no-gi),sub-safety-1993,drop: fold into another sub node,"Grappling (BJJ, judo, wrestling)",,Martial arts / combat sports,,,,fmt-bjj-gi,ruled by Huzz,Matched by wording
+fmt-bjj-submission,Submission grappling,sub-safety-1993,drop: fold into another sub node,"Grappling (BJJ, judo, wrestling)",,Martial arts / combat sports,,,,fmt-bjj-gi,ruled by Huzz,Matched by wording
+fmt-bjj-wrestling,Wrestling,sub-safety-1993,drop: fold into another sub node,"Grappling (BJJ, judo, wrestling)",,Martial arts / combat sports,,,,fmt-bjj-gi,ruled by Huzz,Matched by wording
+fmt-board-cafe,Board game cafe,sub-board-1995,drop: retire,,sub-board-1995,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-board-coop,Cooperative games (Pandemic),sub-board-1995,relabel,Co-op / campaign games,sub-board-1995,Board games / game nights,Leisure; Bonds,,,,current,
+fmt-board-deck,Deck-building / card games,sub-board-1995,drop: fold into another sub node,Strategy games,,Board games / game nights,,,,fmt-board-euro,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-board-euro,"Euro strategy (Catan, Ticket to Ride)",sub-board-1995,relabel,Strategy games,sub-board-1995,Board games / game nights,Leisure; Bonds,,,,current,
+fmt-board-legacy,Legacy / campaign games,sub-board-1995,drop: fold into another sub node,Co-op / campaign games,,Board games / game nights,,,,fmt-board-coop,ruled by Huzz,Matched by wording
+fmt-board-party,"Party games (Codenames, Wavelength)",sub-board-1995,relabel,Party / trivia games,sub-board-1995,Board games / game nights,Leisure; Bonds,,,,current,
+fmt-board-trivia,Trivia / quiz night,sub-board-1995,drop: fold into another sub node,Party / trivia games,,Board games / game nights,,,,fmt-board-party,ruled by Huzz,Matched by wording
+fmt-board-war,Wargaming / miniatures,sub-board-1995,drop: fold into another sub node,Strategy games,,Board games / game nights,,,,fmt-board-euro,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-breath-app,Breathwork app (Othership),sub-somatic-1400,drop: retire,,new-breathwork,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-breath-box,Box breathing / tactical,sub-somatic-1400,relabel+move,Breath control for calm / performance,new-breathwork,Breathwork,,,healing,,current,
+fmt-breath-connected,Connected / circular breathwork,sub-somatic-1400,relabel+move,Emotional release / conscious connected breathwork,new-breathwork,Breathwork,,,healing,,current,
+fmt-breath-group,Group breathwork circle,sub-somatic-1400,move,Group breathwork circle,new-breathwork,Breathwork,Bonds,,healing,,current,
+fmt-breath-holotropic,Holotropic breathwork,sub-somatic-1400,drop: fold into another sub node,Emotional release / conscious connected breathwork,,Breathwork,,,,fmt-breath-connected,ruled by Huzz,Matched by wording
+fmt-breath-pranayama,Pranayama (yogic),sub-somatic-1400,move,Pranayama (yogic),new-breathwork,Breathwork,,,healing,,current,
+fmt-breath-rebirthing,Rebirthing breathwork,sub-somatic-1400,drop: fold into another sub node,Emotional release / conscious connected breathwork,,Breathwork,,,,fmt-breath-connected,ruled by Huzz,Matched by wording
+fmt-breath-wimhof,Wim Hof breathing,sub-somatic-1400,move,Wim Hof breathing,new-breathwork,Breathwork,,,healing,,current,
+fmt-cacao-1on1,1:1 cacao session,sub-traditional-2023,drop: fold into another sub node,Cacao ceremony,,Plant medicine / ceremony,,,,fmt-cacao-group,ruled by Huzz,Matched by wording
+fmt-cacao-breath,Cacao + breathwork,sub-traditional-2023,drop: split across two sub nodes,Cacao ceremony + Emotional release / conscious connected breathwork,,Plant medicine / ceremony + Breathwork,,,,fmt-cacao-group; fmt-breath-connected,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-cacao-group,Group cacao circle,sub-traditional-2023,relabel+move,Cacao ceremony,sub-psychedelic-2018,Taking part in plant medicine ceremonies,,,healing,,current,
+fmt-cacao-home,At-home cacao ritual (solo),sub-traditional-2023,drop: fold into another sub node,Cacao ceremony,,Plant medicine / ceremony,,,,fmt-cacao-group,ruled by Huzz,Matched by wording
+fmt-cacao-movement,Cacao + movement / dance,sub-traditional-2023,drop: split across two sub nodes,"Cacao ceremony + Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",,Plant medicine / ceremony + Dancing,,,,fmt-cacao-group; fmt-dance-5rhythms,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-cacao-retreat,Retreat cacao ceremony,sub-traditional-2023,drop: fold into another sub node,Cacao ceremony,,Plant medicine / ceremony,,,,fmt-cacao-group,ruled by Huzz,Matched by wording
+fmt-cacao-sound,Cacao + sound healing,sub-traditional-2023,drop: split across two sub nodes,"Cacao ceremony + Sound bath (bowls, gong)",,Plant medicine / ceremony + Sound healing / gong baths,,,,fmt-cacao-group; fmt-sound-crystal,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-camp-backpack,Backcountry / wild camping,sub-outdoor-1907,relabel,Wild / backcountry camping,sub-outdoor-1907,Camping / hiking / bushcraft,Leisure,,,,current,
+fmt-camp-bushcraft,Bushcraft / survival skills,sub-outdoor-1907,relabel,Bushcraft / foraging,sub-outdoor-1907,Camping / hiking / bushcraft,Leisure; Nourishment,,,,current,
+fmt-camp-car,Car camping / drive-up,sub-outdoor-1907,relabel,Campsite / car camping,sub-outdoor-1907,Camping / hiking / bushcraft,Leisure,,,,current,
+fmt-camp-foraging,Foraging in nature,sub-outdoor-1907,drop: fold into another sub node,Bushcraft / foraging,,Camping / hiking / bushcraft,,,,fmt-camp-bushcraft,ruled by Huzz,Matched by wording
+fmt-camp-glamping,Glamping,sub-outdoor-1907,keep,Glamping,sub-outdoor-1907,Camping / hiking / bushcraft,Leisure,,,,current,
+fmt-camp-overlanding,Overlanding / off-road,sub-outdoor-1907,drop: retire,,sub-outdoor-1907,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-camp-scouts,Scout camps / youth outdoor,sub-outdoor-1907,drop: retire,,sub-outdoor-1907,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-camp-survival,Survival course (Outward Bound),sub-outdoor-1907,relabel+move,Survival / bushcraft course,new-threat-preparing,Preparing for emergencies,,,threat fixing,,current,
+fmt-candle-bath,Candlelit bath,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-candle-dinner,Candlelit dinner,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-candle-hygge,"Hygge evening (blankets, glow, warmth)",sub-light-2020,move,"Hygge evening (blankets, glow, warmth)",sub-combustion-1400,Gathering round a fire,Leisure,,,,current,
+fmt-candle-lantern,Lantern festival / floating lights,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-candle-making,Candle making,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-candle-meditation,Meditation by candlelight,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-candle-religious,Religious / advent candles,sub-light-2020,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-ceremony-burning,Burning ceremony (writing + releasing),sub-ritual-fire-2015b,move,Burning ceremony (writing + releasing),sub-combustion-1400,Gathering round a fire,,,healing,,current,
+fmt-ceremony-cacao,Cacao + fire ceremony,sub-ritual-fire-2015b,drop: split across two sub nodes,"Cacao ceremony + Outdoor fire (beach, backyard, campsite)",,Plant medicine / ceremony + Fire rituals / gathering,,,,fmt-cacao-group; fmt-fire-beach,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-ceremony-circle,Fire circle ceremony,sub-ritual-fire-2015b,drop: fold into another sub node,"Outdoor fire (beach, backyard, campsite)",,Fire rituals / gathering,,,,fmt-fire-beach,ruled by Huzz,Matched by wording
+fmt-ceremony-lantern,Lantern / sky lantern release,sub-ritual-fire-2015b,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-ceremony-moon,Full moon fire ritual,sub-ritual-fire-2015b,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-ceremony-spin,Fire spinning / poi / flow arts,sub-ritual-fire-2015b,move,Fire spinning / poi / flow arts,sub-combustion-1400,Gathering round a fire,Movement,,,,current,
+fmt-ceremony-sweat,Sweat lodge,sub-ritual-fire-2015b,move,Sweat lodge,sub-temperature-2019,Using saunas / hot springs,,,healing,,current,
+fmt-ceremony-walk,Fire walking,sub-ritual-fire-2015b,move,Fire walking,sub-combustion-1400,Gathering round a fire,,,healing,,current,
+fmt-climb-boulder-indoor,Indoor bouldering,exp-climbing,relabel,Indoor climbing / bouldering,exp-climbing,Rock climbing / bouldering,Movement,,,,current,
+fmt-climb-deep-water,Deep water solo,exp-climbing,drop: fold into another sub node,Outdoor rock climbing (sport / trad),,Rock climbing / bouldering,,,,fmt-climb-sport-outdoor,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-climb-ice,Ice climbing,exp-climbing,drop: fold into another sub node,Mountaineering / alpine / ice,,Rock climbing / bouldering,,,,fmt-climb-mountaineering,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-climb-mountaineering,Mountaineering / alpine,exp-climbing,relabel,Mountaineering / alpine / ice,exp-climbing,Rock climbing / bouldering,Movement,,,,current,
+fmt-climb-sport-indoor,Indoor sport climbing (ropes),exp-climbing,drop: fold into another sub node,Indoor climbing / bouldering,,Rock climbing / bouldering,,,,fmt-climb-boulder-indoor,ruled by Huzz,Matched by wording
+fmt-climb-sport-outdoor,Outdoor sport climbing,exp-climbing,relabel,Outdoor rock climbing (sport / trad),exp-climbing,Rock climbing / bouldering,Movement,,,,current,
+fmt-climb-trad,Trad climbing,exp-climbing,drop: fold into another sub node,Outdoor rock climbing (sport / trad),,Rock climbing / bouldering,,,,fmt-climb-sport-outdoor,ruled by Huzz,Matched by wording
+fmt-climb-via-ferrata,Via ferrata,exp-climbing,keep,Via ferrata,exp-climbing,Rock climbing / bouldering,Movement,,,,current,
+fmt-club-bar,Bar dancing (spontaneous),exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-club-festival,Festival after-party / warehouse,exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,Matched by wording
+fmt-club-hiphop,Hip-hop / R&B night,exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-club-house,House / techno night,exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,Matched by wording
+fmt-club-latin,"Latin night (salsa, reggaeton)",exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,Matched by wording
+fmt-club-private,Private party / after-party,exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,Matched by wording
+fmt-club-rooftop,Rooftop / beach club,exp-club-dancing,drop: fold into another sub node,Nightclub,,Dancing,,,,fmt-dance-rave,ruled by Huzz,Matched by wording
+fmt-coach-1on1,1:1 coaching,exp-coaching,keep,1:1 coaching,exp-coaching,Coaching / mentoring someone,Bonds,making,education,,current,
+fmt-coach-accountability,Accountability partner,exp-coaching,drop: fold into another sub node,Peer coaching / accountability,,Coaching / mentoring someone,,,,fmt-coach-peer,ruled by Huzz,Matched by wording
+fmt-coach-group,Group coaching program,exp-coaching,keep,Group coaching program,exp-coaching,Coaching / mentoring someone,Bonds,making,education,,current,
+fmt-coach-mentor,Mentoring (experience-based),exp-coaching,keep,Mentoring (experience-based),exp-coaching,Coaching / mentoring someone,Bonds,making,education,,current,
+fmt-coach-online,Online / async coaching,exp-coaching,drop: fold into another sub node,1:1 coaching,,Coaching / mentoring someone,,,,fmt-coach-1on1,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-coach-peer,Peer coaching / co-coaching,exp-coaching,relabel,Peer coaching / accountability,exp-coaching,Coaching / mentoring someone,Bonds,making,education,,current,
+fmt-coach-walk,Walk-and-talk coaching,exp-coaching,drop: fold into another sub node,1:1 coaching,,Coaching / mentoring someone,,,,fmt-coach-1on1,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-code-apps,"Apps (mobile, web, SaaS)",exp-coding,keep,"Apps (mobile, web, SaaS)",exp-coding,Coding / building software,,making,,,current,
+fmt-code-tools,"Tools (automations, bots, Shopify, Notion)",exp-coding,keep,"Tools (automations, bots, Shopify, Notion)",exp-coding,Coding / building software,,making,,,current,
+fmt-cold-cryo,Cryotherapy chamber,sub-temperature-2018,keep,Cryotherapy chamber,sub-temperature-2018,Taking ice baths,,,healing,,current,
+fmt-cold-event,Group ice bath event,sub-temperature-2018,drop: fold into another sub node,Cold plunge / ice bath,,Ice baths / cold plunges,,,,fmt-cold-plunge,ruled by Huzz,Matched by wording
+fmt-cold-ocean,Cold ocean / lake swim,sub-temperature-2018,relabel,Cold water swim,sub-temperature-2018,Taking ice baths,Movement,,healing,,current,
+fmt-cold-plunge,Cold plunge tub,sub-temperature-2018,relabel,Cold plunge / ice bath,sub-temperature-2018,Taking ice baths,,,healing,,current,
+fmt-cold-river,Cold river / lake dip,sub-temperature-2018,drop: fold into another sub node,Cold water swim,,Ice baths / cold plunges,,,,fmt-cold-ocean,ruled by Huzz,Matched by wording
+fmt-cold-shower,Cold shower practice,sub-temperature-2018,keep,Cold shower practice,sub-temperature-2018,Taking ice baths,,,healing,,current,
+fmt-cold-wim-hof,Wim Hof ice bath / cold protocol,sub-temperature-2018,drop: fold into another sub node,Cold plunge / ice bath,,Ice baths / cold plunges,,,,fmt-cold-plunge,ruled by Huzz,Matched by wording
+fmt-comedy-club,Comedy club set,sub-oral-1860,drop: fold into another sub node,Stand-up (open mic / club set),,Stand-up comedy / open mic,,,,fmt-comedy-open-mic,ruled by Huzz,Matched by wording
+fmt-comedy-improv,Improv comedy,sub-oral-1860,drop: fold into another sub node,Improv comedy / theatre sports,,Acting / improv / theatre,,,,fmt-act-improv,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-comedy-moth,Storytelling night (The Moth),sub-oral-1860,keep,Storytelling night (The Moth),sub-oral-1860,Stand-up comedy / open mic,Leisure,making,,,current,
+fmt-comedy-one-person,One-person show,sub-oral-1860,keep,One-person show,sub-oral-1860,Stand-up comedy / open mic,Leisure,making,,,current,
+fmt-comedy-open-mic,Open mic night,sub-oral-1860,relabel,Stand-up (open mic / club set),sub-oral-1860,Stand-up comedy / open mic,Leisure,making,,,current,
+fmt-comedy-roast,Roast,sub-oral-1860,drop: fold into another sub node,Stand-up (open mic / club set),,Stand-up comedy / open mic,,,,fmt-comedy-open-mic,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-comedy-sketch,Sketch comedy,sub-oral-1860,drop: fold into another sub node,Sketch comedy / short films,,Acting / improv / theatre,,,,fmt-act-sketch,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-bake-off,Bake-off / cooking competition,sub-regen-1994,drop: retire,,exp-baking,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-cook-bbq,BBQ / cookout,sub-regen-1994,drop: fold into another sub node,Cooking for friends / dinner party,,Cooking / baking,,,,fmt-cook-dinner-party,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-class-host,Hosting a cooking class,sub-regen-1994,move,Hosting a cooking class,exp-baking,Cooking / baking,Nourishment,making,,,current,
+fmt-cook-cuisine,Trying new cuisines / recipes,exp-baking,drop: fold into another sub node,Everyday cooking from scratch,,Cooking / baking,,,,fmt-cook-meals,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-dinner-party,Dinner party (friends over),sub-regen-1994,relabel+move,Cooking for friends / dinner party,exp-baking,Cooking / baking,Nourishment; Bonds,,,,current,
+fmt-cook-entertaining,Cooking for friends / family,exp-baking,drop: fold into another sub node,Cooking for friends / dinner party,,Cooking / baking,,,,fmt-cook-dinner-party,ruled by Huzz,Matched by wording
+fmt-cook-family,Family meal prep,sub-regen-1994,drop: fold into another sub node,Everyday cooking from scratch,,Cooking / baking,,,,fmt-cook-meals,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-meal-prep,Batch cooking / meal prep for others,sub-regen-1994,drop: fold into another sub node,Everyday cooking from scratch,,Cooking / baking,,,,fmt-cook-meals,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-meals,Cooking meals from scratch,exp-baking,relabel,Everyday cooking from scratch,exp-baking,Cooking / baking,Nourishment,,,,current,
+fmt-cook-potluck,Potluck / shared meal,sub-regen-1994,drop: fold into another sub node,Cooking for friends / dinner party,,Cooking / baking,,,,fmt-cook-dinner-party,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cook-preserving,Preserving / fermenting / pickling,exp-baking,keep,Preserving / fermenting / pickling,exp-baking,Cooking / baking,Nourishment,,,,current,
+fmt-cook-supper-club,Supper club (strangers),sub-regen-1994,move,Supper club (strangers),exp-baking,Cooking / baking,Nourishment; Bonds,,,,current,
+fmt-cycle-bmx,BMX / track,exp-cycling,drop: fold into another sub node,Mountain biking / BMX,,Cycling,,,,fmt-cycle-mountain,ruled by Huzz,Matched by wording
+fmt-cycle-commute,Commuter cycling,exp-cycling,relabel,Everyday / commuter cycling,exp-cycling,Cycling,Movement,,,,current,
+fmt-cycle-gravel,Gravel / bikepacking,exp-cycling,keep,Gravel / bikepacking,exp-cycling,Cycling,Movement,,,,current,
+fmt-cycle-indoor,Indoor cycling / Peloton,exp-cycling,drop: fold into another sub node,Spin class,,Pilates / barre / spin class,,,,fmt-studio-spin,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-cycle-mountain,Mountain biking,exp-cycling,relabel,Mountain biking / BMX,exp-cycling,Cycling,Movement,,,,current,
+fmt-cycle-road,Road cycling,exp-cycling,keep,Road cycling,exp-cycling,Cycling,Movement,,,,current,
+fmt-dance-5rhythms,5Rhythms,sub-dance-1975,relabel+move,"Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",exp-club-dancing,Dancing,Movement,,healing,,current,
+fmt-dance-battle,Dance battle / cypher,exp-dance-expression,drop: retire,,exp-club-dancing,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-dance-choreo,Choreography / dance routine,exp-dance-expression,relabel+move,Choreography / performance,exp-club-dancing,Dancing,Movement,making,,,current,
+fmt-dance-class,"Dance class (hip-hop, contemporary, ballet)",exp-dance-expression,relabel+move,Learning a dance style (class or partner dance),exp-club-dancing,Dancing,Movement; Bonds,,,,current,
+fmt-dance-contact,Contact improvisation,sub-dance-1975,drop: fold into another sub node,"Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",,Dancing,,,,fmt-dance-5rhythms,ruled by Huzz,Matched by wording
+fmt-dance-freeform,"Freeform / no instruction, just move",sub-dance-1975,drop: fold into another sub node,"Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",,Dancing,,,,fmt-dance-5rhythms,ruled by Huzz,Matched by wording
+fmt-dance-improv,Improvised / freestyle dance,exp-dance-expression,drop: fold into another sub node,"Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",,Dancing,,,,fmt-dance-5rhythms,ruled by Huzz,Matched by wording
+fmt-dance-morning,"Morning sober dance (Daybreaker, Morning Gloryville)",sub-dance-1975,drop: fold into another sub node,"Ecstatic / sober dance (5Rhythms, morning dance, freeform, contact improvisation)",,Dancing,,,,fmt-dance-5rhythms,ruled by Huzz,Matched by wording
+fmt-dance-partner,"Partner dance (salsa, bachata, tango)",exp-dance-expression,drop: fold into another sub node,Learning a dance style (class or partner dance),,Dancing,,,,fmt-dance-class,ruled by Huzz,Matched by wording
+fmt-dance-performance,Dance performance / recital,exp-dance-expression,drop: fold into another sub node,Choreography / performance,,Dancing,,,,fmt-dance-choreo,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-dance-rave,Rave / warehouse party,sub-dance-1975,relabel+move,Nightclub,exp-club-dancing,Dancing,Movement; Bonds; Leisure,,,,current,
+fmt-dance-silent-disco,Silent disco,sub-dance-1975,move,Silent disco,exp-club-dancing,Dancing,Movement,,healing,,current,
+fmt-dance-social,"Partner dance class (swing, salsa, bachata)",sub-dance-1975,drop: fold into another sub node,Learning a dance style (class or partner dance),,Dancing,,,,fmt-dance-class,ruled by Huzz,Matched by wording
+fmt-dance-tribal,Tribal / ceremonial dance,sub-dance-1975,move,Tribal / ceremonial dance,exp-club-dancing,Dancing,Movement,,,,current,
+fmt-date-activity,"Activity date (bowling, climbing, cooking)",intimacy-2012,drop: retire,,intimacy-2012,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-date-adventure,"Adventure date (day trip, surprise)",intimacy-2012,drop: fold into node,,intimacy-2012,Dating / getting to know someone,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-date-coffee,Coffee date,intimacy-2012,drop: fold into node,,intimacy-2012,Dating / getting to know someone,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-date-dinner,Dinner date,intimacy-2012,drop: retire,,intimacy-2012,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-date-double,Double date / group,intimacy-2012,drop: retire,,intimacy-2012,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-date-drinks,Drinks / bar date,intimacy-2012,drop: fold into node,,intimacy-2012,Dating / getting to know someone,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-date-video,Video call date,intimacy-2012,drop: retire,,intimacy-2012,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-date-walk,Walk / park / nature date,intimacy-2012,drop: retire,,intimacy-2012,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-dj-club,Club DJ set,exp-djing-live,keep,Club DJ set,exp-djing-live,DJing / playing a set for a crowd,Leisure,making,,,current,
+fmt-dj-festival,Festival / outdoor set,exp-djing-live,keep,Festival / outdoor set,exp-djing-live,DJing / playing a set for a crowd,Leisure,making,,,current,
+fmt-dj-house-party,House party / private event,exp-djing-live,relabel,Private events / weddings,exp-djing-live,DJing / playing a set for a crowd,Leisure,making; money making,,,current,
+fmt-dj-radio,Radio / online set,exp-djing-live,keep,Radio / online set,exp-djing-live,DJing / playing a set for a crowd,Leisure,making,,,current,
+fmt-dj-silent-disco,Silent disco,exp-djing-live,keep,Silent disco,exp-djing-live,DJing / playing a set for a crowd,Leisure,making,,,current,
+fmt-dj-wedding,Wedding / event DJ,exp-djing-live,drop: fold into another sub node,Private events / weddings,,DJing / playing a set for a crowd,,,,fmt-dj-house-party,ruled by Huzz,Matched by wording
+fmt-dream-hypnagogia,Sleep onset / hypnagogia exploration,sub-dream-1975,drop: fold into another sub node,Lucid dreaming practice,,Lucid dreaming / dream journaling,,,,fmt-dream-lucid,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-dream-incubation,Dream incubation (planting a question),sub-dream-1975,drop: fold into another sub node,Lucid dreaming practice,,Lucid dreaming / dream journaling,,,,fmt-dream-lucid,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-dream-journal,Dream journaling,sub-dream-1975,keep,Dream journaling,sub-dream-1975,Lucid dreaming / dream journaling,Sleep,,,,current,
+fmt-dream-jungian,Jungian dream analysis,sub-dream-1975,relabel,Dream analysis / sharing,sub-dream-1975,Lucid dreaming / dream journaling,Sleep; Bonds,,,,current,
+fmt-dream-lucid,Lucid dreaming practice,sub-dream-1975,keep,Lucid dreaming practice,sub-dream-1975,Lucid dreaming / dream journaling,Sleep,,,,current,
+fmt-dream-sharing,Dream sharing circle,sub-dream-1975,drop: fold into another sub node,Dream analysis / sharing,,Lucid dreaming / dream journaling,,,,fmt-dream-jungian,ruled by Huzz,Matched by wording
+fmt-event-corporate,Corporate events / team days,exp-event-organising,keep,Corporate events / team days,exp-event-organising,Organising events / experiences,Bonds,making; money making,,,current,
+fmt-event-festivals,Festivals / multi-day events,exp-event-organising,keep,Festivals / multi-day events,exp-event-organising,Organising events / experiences,Bonds,making,,,current,
+fmt-event-online,Online events / virtual summits,exp-event-organising,keep,Online events / virtual summits,exp-event-organising,Organising events / experiences,Bonds,making,,,current,
+fmt-event-popups,Pop-ups / one-night events,exp-event-organising,keep,Pop-ups / one-night events,exp-event-organising,Organising events / experiences,Bonds,making,,,current,
+fmt-event-retreats,Retreats / immersives,exp-event-organising,keep,Retreats / immersives,exp-event-organising,Organising events / experiences,Bonds,making,,,current,
+fmt-event-workshops,Workshops / classes,exp-event-organising,keep,Workshops / classes,exp-event-organising,Organising events / experiences,Bonds,making,,,current,
+fmt-fashion-accessories,Accessories / jewellery,exp-fashion-design,keep,Accessories / jewellery,exp-fashion-design,Creating something others wear or use,Leisure,making,,,current,
+fmt-fashion-clothing,Clothing design,exp-fashion-design,keep,Clothing design,exp-fashion-design,Creating something others wear or use,Leisure,making,,,current,
+fmt-fashion-costume,Costume / theatrical design,exp-fashion-design,keep,Costume / theatrical design,exp-fashion-design,Creating something others wear or use,Leisure,making,,,current,
+fmt-fashion-sustainable,Sustainable / upcycled fashion,exp-fashion-design,drop: fold into another sub node,Clothing design,,Creating something others wear or use,,,,fmt-fashion-clothing,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-fire-backyard,Backyard fire pit,sub-combustion-1400,drop: fold into another sub node,"Outdoor fire (beach, backyard, campsite)",,Fire rituals / gathering,,,,fmt-fire-beach,ruled by Huzz,Matched by wording
+fmt-fire-bbq,BBQ / fire cooking,sub-combustion-1400,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-fire-beach,Beach bonfire,sub-combustion-1400,relabel,"Outdoor fire (beach, backyard, campsite)",sub-combustion-1400,Gathering round a fire,Bonds,,,,current,
+fmt-fire-camping,Camping campfire,sub-combustion-1400,drop: fold into another sub node,"Outdoor fire (beach, backyard, campsite)",,Fire rituals / gathering,,,,fmt-fire-beach,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-fire-hearth,Fireplace / wood-burning stove (indoor),sub-combustion-1400,drop: fold into another sub node,"Hygge evening (blankets, glow, warmth)",,Fire rituals / gathering,,,,fmt-candle-hygge,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-fire-party,Fire pit party / gathering,sub-combustion-1400,drop: fold into another sub node,"Outdoor fire (beach, backyard, campsite)",,Fire rituals / gathering,,,,fmt-fire-beach,ruled by Huzz,Matched by wording
+fmt-fire-solo,"Solo fire (quiet, contemplative)",sub-combustion-1400,drop: retire,,sub-combustion-1400,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-fish-fly,Fly fishing,exp-fishing,keep,Fly fishing,exp-fishing,Fishing,Leisure; Nourishment,,,,current,
+fmt-fish-freshwater,Freshwater / lake fishing,exp-fishing,relabel,Freshwater / shore fishing,exp-fishing,Fishing,Leisure; Nourishment,,,,current,
+fmt-fish-sea,Sea fishing / deep sea,exp-fishing,keep,Sea fishing / deep sea,exp-fishing,Fishing,Leisure; Nourishment,,,,current,
+fmt-fish-shore,Shore / pier fishing,exp-fishing,drop: fold into another sub node,Freshwater / shore fishing,,Fishing,,,,fmt-fish-freshwater,ruled by Huzz,Matched by wording
+fmt-fish-spear,Spearfishing,exp-fishing,keep,Spearfishing,exp-fishing,Fishing,Leisure; Nourishment,,,,current,
+fmt-ftable-festival,Food festival,sub-regen-1971,relabel+move,Food markets / festivals,exp-new-cuisine,Eating out / trying new food,Nourishment,,,,current,
+fmt-ftable-foraging,Foraging experience,sub-regen-1971,drop: fold into another sub node,Bushcraft / foraging,,Camping / hiking / bushcraft,,,,fmt-camp-bushcraft,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-ftable-market,Food market / food hall,sub-regen-1971,drop: fold into another sub node,Food markets / festivals,,Food you eat,,,,fmt-ftable-festival,ruled by Huzz,Matched by wording
+fmt-ftable-restaurant,Farm-to-table restaurant,sub-regen-1971,relabel+move,Restaurants / tasting menus,exp-new-cuisine,Eating out / trying new food,Nourishment,,,,current,
+fmt-ftable-tasting,Tasting menu / degustation,sub-regen-1971,drop: fold into another sub node,Restaurants / tasting menus,,,,,,fmt-ftable-restaurant,ruled by Huzz,Merged in the 21 Dec review
+fmt-ftable-wine,Wine tasting / vineyard visit,sub-regen-1971,move,Wine tasting / vineyard visit,exp-new-cuisine,Eating out / trying new food,Nourishment,,,,current,
+fmt-game-casual,Casual / mobile,play-1972,relabel,Casual / retro gaming,play-1972,Video games / PC gaming,Leisure,,,,current,
+fmt-game-competitive,Competitive / ranked,play-1972,drop: fold into another sub node,Online multiplayer / competitive,,Video games / PC gaming,,,,fmt-game-online,ruled by Huzz,Matched by wording
+fmt-game-online,Online multiplayer,play-1972,relabel,Online multiplayer / competitive,play-1972,Video games / PC gaming,Leisure; Bonds,,,,current,
+fmt-game-retro,Retro gaming,play-1972,drop: fold into another sub node,Casual / retro gaming,,Video games / PC gaming,,,,fmt-game-casual,ruled by Huzz,Matched by wording
+fmt-game-rpg-tabletop,Tabletop RPG (D&D),play-1972,move,Tabletop RPG (D&D),sub-board-1995,Board games / game nights,Leisure; Bonds,,,,current,
+fmt-game-sandbox,"Sandbox (Minecraft, creative)",play-1972,keep,"Sandbox (Minecraft, creative)",play-1972,Video games / PC gaming,Leisure,,,,current,
+fmt-game-story,"Single player story (RPG, adventure)",play-1972,keep,"Single player story (RPG, adventure)",play-1972,Video games / PC gaming,Leisure,,,,current,
+fmt-game-vr,VR gaming,play-1972,keep,VR gaming,play-1972,Video games / PC gaming,Leisure,,,,current,
+fmt-garden-balcony,Balcony / small-space gardening,exp-gardening,drop: fold into another sub node,Houseplants / balcony garden,,Gardening / growing food,,,,fmt-garden-indoor,ruled by Huzz,Matched by wording
+fmt-garden-community,Community garden / allotment,exp-gardening,keep,Community garden / allotment,exp-gardening,Gardening / growing food,Nourishment; Bonds,,,,current,
+fmt-garden-flower,Flower garden,exp-gardening,relabel,Flower / ornamental garden,exp-gardening,Gardening / growing food,Leisure,,,,current,
+fmt-garden-herbs,Herb garden,exp-gardening,drop: fold into another sub node,"Growing food (veg, herbs)",,Gardening / growing food,,,,fmt-garden-veg,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-garden-indoor,Indoor plants / houseplants,exp-gardening,relabel,Houseplants / balcony garden,exp-gardening,Gardening / growing food,Leisure,,,,current,
+fmt-garden-permaculture,Permaculture / food forest,exp-gardening,keep,Permaculture / food forest,exp-gardening,Gardening / growing food,Nourishment,,,,current,
+fmt-garden-veg,Vegetable patch,exp-gardening,relabel,"Growing food (veg, herbs)",exp-gardening,Gardening / growing food,Nourishment,,,,current,
+fmt-graphic-content,"Content assets (social posts, thumbnails, brand)",exp-graphic-design,keep,"Content assets (social posts, thumbnails, brand)",exp-graphic-design,Graphic design,,making,,,current,
+fmt-graphic-web,Website design,exp-graphic-design,keep,Website design,exp-graphic-design,Graphic design,,making,,,current,
+fmt-heads-bold-colour,Bold colours / patterns,exp-style-turning-heads,drop: fold into another sub node,Wearing something bolder or more revealing,,Dressing in a style you love,,,,fmt-scary-bold,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-heads-custom,Custom / one-of-a-kind pieces,exp-style-turning-heads,drop: fold into another sub node,Customising or making what you wear,,Dressing in a style you love,,,,new-style-engage-4,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-heads-high-fashion,High fashion / designer,exp-style-turning-heads,drop: fold into another sub node,"Following fashion closely (trends, designers, new releases)",,Dressing in a style you love,,,,new-style-engage-2,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-heads-streetwear,Streetwear,exp-style-turning-heads,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-heads-vintage,Vintage / retro,exp-style-turning-heads,drop: fold into another sub node,"Hunting for pieces (thrifting, vintage, markets)",,Dressing in a style you love,,,,new-style-engage-3,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-heat-banya,Russian banya,sub-temperature-2019,drop: fold into another sub node,"Sauna (Finnish, infrared, banya)",,Sauna / steam rooms / hot springs,,,,fmt-heat-finnish,ruled by Huzz,Matched by wording
+fmt-heat-contrast,Contrast therapy (sauna + cold plunge),sub-temperature-2019,keep,Contrast therapy (sauna + cold plunge),sub-temperature-2019,Using saunas / hot springs,,,healing,,current,Open: split across Sauna and Cold plunge?
+fmt-heat-finnish,Finnish sauna,sub-temperature-2019,relabel,"Sauna (Finnish, infrared, banya)",sub-temperature-2019,Using saunas / hot springs,,,healing,,current,
+fmt-heat-hotspring,Hot springs / onsen,sub-temperature-2019,keep,Hot springs / onsen,sub-temperature-2019,Using saunas / hot springs,,,healing,,current,
+fmt-heat-infrared,Infrared sauna,sub-temperature-2019,drop: fold into another sub node,"Sauna (Finnish, infrared, banya)",,Sauna / steam rooms / hot springs,,,,fmt-heat-finnish,ruled by Huzz,Matched by wording
+fmt-heat-korean,Korean jjimjilbang,sub-temperature-2019,drop: fold into another sub node,Steam room / hammam / bathhouse,,Sauna / steam rooms / hot springs,,,,fmt-heat-steam,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-heat-steam,Steam room / hammam,sub-temperature-2019,relabel,Steam room / hammam / bathhouse,sub-temperature-2019,Using saunas / hot springs,,,healing,,current,
+fmt-hike-day,Day hike,sub-strength-2010,relabel,Day hike / nature walk,sub-strength-2010,Day hikes / nature walks,Movement,,,,current,
+fmt-hike-dog,Dog walking / walking with someone,sub-strength-2010,relabel+move,Walking with a dog or a friend,exp-walking,Walking,Movement; Bonds,,,,current,
+fmt-hike-forest,Forest walk / nature trail,sub-strength-2010,drop: fold into another sub node,Day hike / nature walk,,Day hikes / nature walks,,,,fmt-hike-day,ruled by Huzz,Matched by wording
+fmt-hike-mountain,Mountain / summit hike,sub-strength-2010,keep,Mountain / summit hike,sub-strength-2010,Day hikes / nature walks,Movement,,,,current,
+fmt-hike-multi,"Multi-day trek (Camino, Inca Trail)",sub-strength-2010,keep,"Multi-day trek (Camino, Inca Trail)",sub-strength-2010,Day hikes / nature walks,Movement,,,,current,
+fmt-hike-scramble,Scrambling / ridge walking,sub-strength-2010,drop: fold into another sub node,Mountain / summit hike,,Day hikes / nature walks,,,,fmt-hike-mountain,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-hike-urban,Urban walking / city exploration,sub-strength-2010,relabel+move,City walking / exploring on foot,exp-walking,Walking,Movement,,,,current,
+fmt-horse-dressage,Dressage,exp-horse-riding,relabel,Dressage / show jumping,exp-horse-riding,Horse riding,Movement,,,,current,
+fmt-horse-jumping,Show jumping / eventing,exp-horse-riding,drop: fold into another sub node,Dressage / show jumping,,Horse riding,,,,fmt-horse-dressage,ruled by Huzz,Matched by wording
+fmt-horse-therapy,Equine therapy,exp-horse-riding,keep,Equine therapy,exp-horse-riding,Horse riding,Movement,,healing,,current,
+fmt-horse-trail,Trail riding / hacking,exp-horse-riding,keep,Trail riding / hacking,exp-horse-riding,Horse riding,Movement,,,,current,
+fmt-horse-western,Western riding,exp-horse-riding,keep,Western riding,exp-horse-riding,Horse riding,Movement,,,,current,
+fmt-host-airbnb,Airbnb / guest hosting,exp-hosting-home,keep,Airbnb / guest hosting,exp-hosting-home,Hosting people in your home,,money making,,,current,
+fmt-host-creating,"Creating the whole hosting experience (food, music, vibe)",exp-hosting-home,drop: fold into another sub node,House party / gathering,,Hosting people in your home,,,,fmt-host-party,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-host-game,Games night hosting,exp-hosting-home,relabel,Games / dinner night,exp-hosting-home,Hosting people in your home,Bonds,,,,current,
+fmt-host-guest,Having friends/family stay,exp-hosting-home,keep,Having friends/family stay,exp-hosting-home,Hosting people in your home,Bonds,,,,current,
+fmt-host-holiday,Holiday gathering,exp-hosting-home,drop: fold into another sub node,House party / gathering,,Hosting people in your home,,,,fmt-host-party,ruled by Huzz,Matched by wording
+fmt-host-party,House party,exp-hosting-home,relabel,House party / gathering,exp-hosting-home,Hosting people in your home,Bonds,,,,current,
+fmt-interior-commercial,Commercial / hospitality spaces,exp-interior-design,keep,Commercial / hospitality spaces,exp-interior-design,Interior / spatial design,,making; place; money making,,,current,
+fmt-interior-residential,Residential / home design,exp-interior-design,keep,Residential / home design,exp-interior-design,Interior / spatial design,,making; place,,,current,
+fmt-interior-set,Set design / event spaces,exp-interior-design,relabel,Styling / set and event spaces,exp-interior-design,Interior / spatial design,,making; place,,,current,
+fmt-interior-staging,Styling / staging,exp-interior-design,drop: fold into another sub node,Styling / set and event spaces,,Interior / spatial design,,,,fmt-interior-set,ruled by Huzz,Matched by wording
+fmt-invest-crypto,Crypto / blockchain,exp-investing,keep,Crypto / blockchain,exp-investing,Investing / trading,,money making,,,current,
+fmt-invest-passive,Index funds / passive investing,exp-investing,drop: fold into another sub node,Stocks / index funds,,Investing / trading,,,,fmt-invest-stocks,ruled by Huzz,Matched by wording
+fmt-invest-property,Property / real estate,exp-investing,keep,Property / real estate,exp-investing,Investing / trading,,money making,,,current,
+fmt-invest-startups,Angel investing / venture,exp-investing,keep,Angel investing / venture,exp-investing,Investing / trading,,money making,,,current,
+fmt-invest-stocks,Stock market / equities,exp-investing,relabel,Stocks / index funds,exp-investing,Investing / trading,,money making,,,current,
+fmt-invest-trading,Day trading / active trading,exp-investing,keep,Day trading / active trading,exp-investing,Investing / trading,,money making,,,current,
+fmt-kids-bedtime,Bedtime stories / routines,exp-caring-kids,drop: retire,,exp-caring-kids,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-kids-creative,Creative activities with kids,exp-caring-kids,drop: fold into another sub node,Playing / creative activities,,Caring for kids,,,,fmt-kids-play,ruled by Huzz,Matched by wording
+fmt-kids-newborn,Newborn / baby care,exp-caring-kids,keep,Newborn / baby care,exp-caring-kids,Caring for kids,Bonds,,,,current,
+fmt-kids-play,Playing with kids,exp-caring-kids,relabel,Playing / creative activities,exp-caring-kids,Caring for kids,Bonds,,,,current,
+fmt-kids-sports,Kids sports / activities,exp-caring-kids,keep,Kids sports / activities,exp-caring-kids,Caring for kids,Bonds; Movement,,,,current,
+fmt-kids-teaching,Teaching / homework help,exp-caring-kids,keep,Teaching / homework help,exp-caring-kids,Caring for kids,Bonds,,,,current,
+fmt-lego-miniature,Miniature painting (Warhammer),sub-toy-1932,drop: fold into another sub node,Model kits / miniatures,,LEGO / model kits / building,,,,fmt-lego-model,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-lego-moc,LEGO MOC (custom builds),sub-toy-1932,drop: fold into another sub node,LEGO (sets and custom builds),,LEGO / model kits / building,,,,fmt-lego-sets,ruled by Huzz,Matched by wording
+fmt-lego-model,"Model kits (aircraft, ships)",sub-toy-1932,relabel,Model kits / miniatures,sub-toy-1932,LEGO / model kits / building,Leisure,making,,,current,
+fmt-lego-rc,RC cars / drones,sub-toy-1932,keep,RC cars / drones,sub-toy-1932,LEGO / model kits / building,Leisure,making,,,current,
+fmt-lego-sets,LEGO sets (following instructions),sub-toy-1932,relabel,LEGO (sets and custom builds),sub-toy-1932,LEGO / model kits / building,Leisure,making,,,current,
+fmt-lego-trading,"Trading card games (MTG, Pokemon)",sub-toy-1932,move,"Trading card games (MTG, Pokemon)",sub-chance-2003,Poker / card games,Leisure,,,,current,
+fmt-lego-train,Train sets / miniature worlds,sub-toy-1932,drop: fold into another sub node,Model kits / miniatures,,LEGO / model kits / building,,,,fmt-lego-model,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-live-arena,Arena / stadium concert,sub-oral-2015,drop: fold into another sub node,Gig / concert,,,,,,fmt-live-intimate,ruled by Huzz,Merged in the 21 Dec review
+fmt-live-classical,Classical / orchestral concert,sub-oral-2015,keep,Classical / orchestral concert,sub-oral-2015,Going to live music / festivals,Leisure,,,,current,
+fmt-live-day-festival,Day festival,sub-oral-2015,drop: fold into another sub node,Music festival,,Live music / concerts / festivals,,,,fmt-live-festival-multi,ruled by Huzz,Matched by wording
+fmt-live-dj,DJ set / electronic event,sub-oral-2015,drop: retire,,sub-oral-2015,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-live-festival-multi,Multi-day music festival,sub-oral-2015,relabel,Music festival,sub-oral-2015,Going to live music / festivals,Leisure,,,,current,
+fmt-live-intimate,"Intimate gig (pub, bar, small venue)",sub-oral-2015,relabel,Gig / concert,sub-oral-2015,Going to live music / festivals,Leisure,,,,current,
+fmt-live-jazz,Jazz club / intimate jazz,sub-oral-2015,drop: fold into another sub node,"Small gig (pub, jazz club)",,Live music / concerts / festivals,,,,fmt-live-intimate,ruled by Huzz,Matched by wording
+fmt-live-open-air,Open air / park concert,sub-oral-2015,drop: fold into another sub node,Gig / concert,,Going to live music / festivals,,,,fmt-live-intimate,ruled by Huzz,Its first target was merged in the 21 Dec review; this is the merged sub node
+fmt-ma-aikido,Aikido,sub-safety-1400b,drop: retire,,sub-martial-1900,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-ma-capoeira,Capoeira,sub-safety-1400b,move,Capoeira,sub-martial-1900,Martial arts / combat sports,Movement,,,,current,
+fmt-ma-judo,Judo,sub-safety-1400b,drop: fold into another sub node,"Grappling (BJJ, judo, wrestling)",,Martial arts / combat sports,,,,fmt-bjj-gi,ruled by Huzz,Matched by wording
+fmt-ma-karate,Karate,sub-safety-1400b,relabel+move,"Striking arts (karate, taekwondo, kung fu)",sub-martial-1900,Martial arts / combat sports,Movement,,,,current,
+fmt-ma-krav-maga,Krav Maga,sub-safety-1400b,relabel+move,Self-defence (Krav Maga),sub-martial-1900,Martial arts / combat sports,Movement,,threat fixing,,current,
+fmt-ma-kung-fu,Kung fu,sub-safety-1400b,drop: fold into another sub node,"Striking arts (karate, taekwondo, kung fu)",,Martial arts / combat sports,,,,fmt-ma-karate,ruled by Huzz,Matched by wording
+fmt-ma-taekwondo,Taekwondo,sub-safety-1400b,drop: fold into another sub node,"Striking arts (karate, taekwondo, kung fu)",,Martial arts / combat sports,,,,fmt-ma-karate,ruled by Huzz,Matched by wording
+fmt-make-3d,3D printing,exp-making,drop: fold into another sub node,Electronics / 3D printing,,Making something with your hands,,,,fmt-make-electronics,ruled by Huzz,Matched by wording
+fmt-make-diy,DIY home improvement,exp-making,drop: fold into another sub node,Room renovation,,DIY construction / renovating,,,,fmt-reno-kitchen-bath,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-make-electronics,Electronics / Arduino / soldering,exp-making,relabel,Electronics / 3D printing,exp-making,Making something with your hands,Leisure,making,,,current,
+fmt-make-leather,Leatherwork,exp-making,keep,Leatherwork,exp-making,Making something with your hands,Leisure,making,,,current,
+fmt-make-metal,Metalwork / welding,exp-making,keep,Metalwork / welding,exp-making,Making something with your hands,Leisure,making,,,current,
+fmt-make-restore,Furniture / object restoration,exp-making,keep,Furniture / object restoration,exp-making,Making something with your hands,Leisure,making,,,current,
+fmt-make-wood,Woodworking,exp-making,keep,Woodworking,exp-making,Making something with your hands,Leisure,making,,,current,
+fmt-med-app,"Guided app (Headspace, Calm, Waking Up)",sub-mindbody-1979,relabel+move,Guided meditation (app),sub-breathwork-2015,Meditation / yoga nidra,,,healing,,current,Open: reword to 'Guided meditation'
+fmt-med-body-scan,Body scan,sub-mindbody-1979,drop: retire,,sub-breathwork-2015,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-med-group,Group sit / sangha,sub-mindbody-1979,move,Group sit / sangha,sub-breathwork-2015,Meditation / yoga nidra,Bonds,,healing,,current,
+fmt-med-metta,Loving-kindness (metta),sub-mindbody-1979,drop: retire,,sub-breathwork-2015,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-med-tm,Transcendental meditation (TM),sub-mindbody-1979,move,Transcendental meditation (TM),sub-breathwork-2015,Meditation / yoga nidra,,,healing,,current,
+fmt-med-vipassana,Vipassana (silent retreat),sub-mindbody-1979,relabel+move,Silent retreat (Vipassana),sub-breathwork-2015,Meditation / yoga nidra,,,healing,,current,Open: move to Going on a retreat?
+fmt-med-walking,Walking meditation,sub-mindbody-1979,drop: retire,,sub-breathwork-2015,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-med-zen,Zen / zazen,sub-mindbody-1979,drop: fold into another sub node,Group sit / sangha,,Meditation / yoga nidra,,,,fmt-med-group,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-mm-advisory,Advisory board / personal board,sub-coaching-1937,drop: retire,,sub-coaching-1937,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-mm-exec,Executive coaching (1:1),sub-coaching-1937,drop: fold into another sub node,1:1 coaching,,Coaching / mentoring someone,,,,fmt-coach-1on1,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-mm-group-program,Group program (as a participant),sub-coaching-1937,drop: retire,,sub-coaching-1937,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-mm-hot-seat,Hot seat (focused group feedback),sub-coaching-1937,drop: fold into another sub node,Mastermind / peer growth group,,Community meetups / social groups,,,,fmt-mm-peer,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-mm-paid,Paid mastermind (expert-led),sub-coaching-1937,drop: fold into another sub node,Mastermind / peer growth group,,Community meetups / social groups,,,,fmt-mm-peer,ruled by Huzz,Matched by wording
+fmt-mm-peer,"Peer mastermind (small, equal)",sub-coaching-1937,relabel,Mastermind / peer growth group,sub-coaching-1937,Going to meetups,Bonds,making,,,current,
+fmt-mm-retreat,Mastermind retreat (in-person intensive),sub-coaching-1937,drop: retire,,new-retreats,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-money-bookkeeping,Bookkeeping / accounting,exp-money-tracking,keep,Bookkeeping / accounting,exp-money-tracking,Tracking money / managing accounts,,money making,,,current,
+fmt-money-budgeting,Budgeting / personal finance,exp-money-tracking,keep,Budgeting / personal finance,exp-money-tracking,Tracking money / managing accounts,,money making,,,current,
+fmt-money-invoicing,Invoicing / getting paid,exp-money-tracking,keep,Invoicing / getting paid,exp-money-tracking,Tracking money / managing accounts,,money making,,,current,
+fmt-money-tax,Tax prep / deductions,exp-money-tracking,keep,Tax prep / deductions,exp-money-tracking,Tracking money / managing accounts,,money making,,,current,
+fmt-music-band,Band / ensemble,media-1954,keep,Band / ensemble,media-1954,Playing an instrument / making music,Leisure; Bonds,making,,,current,
+fmt-music-drums,Drums / percussion,media-1954,drop: fold into another sub node,"Playing an instrument (guitar, piano, drums)",,Playing an instrument / making music,,,,fmt-music-guitar,ruled by Huzz,Matched by wording
+fmt-music-guitar,Guitar (acoustic / electric),media-1954,relabel,"Playing an instrument (guitar, piano, drums)",media-1954,Playing an instrument / making music,Leisure,making,,,current,
+fmt-music-piano,Piano / keyboard,media-1954,drop: fold into another sub node,"Playing an instrument (guitar, piano, drums)",,Playing an instrument / making music,,,,fmt-music-guitar,ruled by Huzz,Matched by wording
+fmt-music-production,Home studio / music production,media-1954,keep,Home studio / music production,media-1954,Playing an instrument / making music,Leisure,making,,,current,
+fmt-music-solo,Solo acoustic performance,media-1954,relabel,Solo performance,media-1954,Playing an instrument / making music,Leisure,making,,,current,
+fmt-nature-beach,Beach listening (waves),exp-nature-stillness,drop: retire,,exp-nature-stillness,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-nature-forest,Forest bathing (shinrin-yoku),exp-nature-stillness,keep,Forest bathing (shinrin-yoku),exp-nature-stillness,Being in nature without an activity,Leisure,,,,current,
+fmt-nature-garden,Garden sitting,exp-nature-stillness,drop: retire,,exp-nature-stillness,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-nature-mountain,Mountain contemplation,exp-nature-stillness,drop: retire,,exp-nature-stillness,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-nature-rain,Walking in rain,exp-nature-stillness,drop: retire,,exp-nature-stillness,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-nature-river,River / lakeside sitting,exp-nature-stillness,drop: retire,,exp-nature-stillness,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-nature-stars,Stargazing,exp-nature-stillness,keep,Stargazing,exp-nature-stillness,Being in nature without an activity,Leisure,,,,current,
+fmt-nature-sunset,Sunset / sunrise watching,exp-nature-stillness,keep,Sunset / sunrise watching,exp-nature-stillness,Being in nature without an activity,Leisure,,,,current,
+fmt-online-cohort,Cohort-based course community,sub-digital-2015,keep,Cohort-based course community,sub-digital-2015,Taking part in online communities,Bonds,,,,current,
+fmt-online-discord,Discord server,sub-digital-2015,relabel,Free online community,sub-digital-2015,Taking part in online communities,Bonds,,,,current,
+fmt-online-facebook,Facebook group,sub-digital-2015,drop: fold into another sub node,Free online community,,Taking part in online communities,,,,fmt-online-discord,ruled by Huzz,Its first target was merged in the 21 Dec review; this is the merged sub node
+fmt-online-paid,"Paid community (Circle, Mighty Networks)",sub-digital-2015,relabel,Paid / membership community,sub-digital-2015,Taking part in online communities,Bonds,,,,current,
+fmt-online-reddit,Reddit / forum community,sub-digital-2015,drop: fold into another sub node,Free online community,,,,,,fmt-online-discord,ruled by Huzz,Merged in the 21 Dec review
+fmt-online-slack,Slack / workspace community,sub-digital-2015,drop: fold into another sub node,"Chat-based community (Discord, Slack)",,Online communities / group chats,,,,fmt-online-discord,ruled by Huzz,Matched by wording
+fmt-online-twitter,Twitter/X community,sub-digital-2015,drop: fold into another sub node,Free online community,,Taking part in online communities,,,,fmt-online-discord,ruled by Huzz,Its first target was merged in the 21 Dec review; this is the merged sub node
+fmt-photo-documentary,Documentary / photojournalism,media-1826,drop: fold into another sub node,Street / documentary photography,,Photography / visual storytelling,,,,fmt-photo-street,ruled by Huzz,Matched by wording
+fmt-photo-event,Event / wedding photography,media-1826,keep,Event / wedding photography,media-1826,Photography / visual storytelling,Leisure,making; money making,,,current,
+fmt-photo-film,Film / analogue photography,media-1826,drop: retire,,media-1826,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-photo-landscape,Landscape / travel photography,media-1826,keep,Landscape / travel photography,media-1826,Photography / visual storytelling,Leisure,making,,,current,
+fmt-photo-mobile,Mobile photography / Instagram,media-1826,drop: retire,,media-1826,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-photo-portrait,Portrait photography,media-1826,keep,Portrait photography,media-1826,Photography / visual storytelling,Leisure,making,,,current,
+fmt-photo-product,Product / commercial,media-1826,keep,Product / commercial,media-1826,Photography / visual storytelling,Leisure,making; money making,,,current,
+fmt-photo-street,Street photography,media-1826,relabel,Street / documentary photography,media-1826,Photography / visual storytelling,Leisure,making,,,current,
+fmt-poker-cards,"Card games (blackjack, bridge)",sub-chance-2003,keep,"Card games (blackjack, bridge)",sub-chance-2003,Poker / card games,Leisure,,,,current,
+fmt-poker-casino,Casino poker,sub-chance-2003,drop: fold into another sub node,Poker (home or casino),,Poker / card games,,,,fmt-poker-home,ruled by Huzz,Matched by wording
+fmt-poker-home,Home poker game,sub-chance-2003,relabel,Poker (home or casino),sub-chance-2003,Poker / card games,Leisure,,,,current,
+fmt-poker-online,Online poker,sub-chance-2003,drop: fold into another sub node,Poker (home or casino),,Poker / card games,,,,fmt-poker-home,ruled by Huzz,Matched by wording
+fmt-poker-strategy,Poker strategy / study,sub-chance-2003,drop: fold into another sub node,Poker (home or casino),,Poker / card games,,,,fmt-poker-home,ruled by Huzz,Matched by wording
+fmt-poker-tournament,Tournament play,sub-chance-2003,relabel,Tournament / online play,sub-chance-2003,Poker / card games,Leisure,,,,current,
+fmt-psych-ayahuasca,Ayahuasca ceremony,sub-psychedelic-2016,drop: fold into another sub node,"Guided psychedelic session (psilocybin, ayahuasca)",,Plant medicine / ceremony,,,,fmt-psych-psilocybin,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-psych-integration,Integration circle,sub-psychedelic-2016,move,Integration circle,sub-psychedelic-2018,Taking part in plant medicine ceremonies,Bonds,,healing,,current,
+fmt-psych-ketamine,Ketamine therapy,sub-psychedelic-2016,relabel+move,"Clinical psychedelic therapy (ketamine, MDMA)",sub-psychedelic-2018,Taking part in plant medicine ceremonies,,,healing,,current,
+fmt-psych-mdma,MDMA-assisted therapy,sub-psychedelic-2016,drop: fold into another sub node,"Clinical psychedelic therapy (ketamine, MDMA)",,Plant medicine / ceremony,,,,fmt-psych-ketamine,ruled by Huzz,Matched by wording
+fmt-psych-microdose,Microdosing protocol,sub-psychedelic-2016,move,Microdosing protocol,sub-psychedelic-2018,Taking part in plant medicine ceremonies,,,healing,,current,
+fmt-psych-psilocybin,Guided psilocybin session,sub-psychedelic-2016,relabel+move,"Guided psychedelic session (psilocybin, ayahuasca)",sub-psychedelic-2018,Taking part in plant medicine ceremonies,,,healing,,current,
+fmt-psych-retreat,Psychedelic retreat (multi-day),sub-psychedelic-2016,drop: fold into node,,new-retreats,Going on a retreat,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-psych-solo,Solo journey (experienced),sub-psychedelic-2016,drop: retire,,sub-psychedelic-2018,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-puzzle-brain,Brain teasers / riddles,exp-puzzles,drop: fold into another sub node,Jigsaws / crosswords / brain teasers,,Puzzles / escape rooms,,,,fmt-puzzle-jigsaw,ruled by Huzz,Matched by wording
+fmt-puzzle-crossword,Crosswords / word puzzles,exp-puzzles,drop: fold into another sub node,Jigsaws / crosswords / brain teasers,,Puzzles / escape rooms,,,,fmt-puzzle-jigsaw,ruled by Huzz,Matched by wording
+fmt-puzzle-escape,Escape rooms,exp-puzzles,keep,Escape rooms,exp-puzzles,Puzzles / escape rooms,Leisure,,,,current,
+fmt-puzzle-jigsaw,Jigsaw puzzles,exp-puzzles,relabel,Jigsaws / crosswords / brain teasers,exp-puzzles,Puzzles / escape rooms,Leisure,,,,current,
+fmt-puzzle-mystery,Murder mystery / detective games,exp-puzzles,keep,Murder mystery / detective games,exp-puzzles,Puzzles / escape rooms,Leisure,,,,current,
+fmt-rap-battle,Battle rap,exp-rapping,drop: fold into another sub node,Freestyle / battle,,Rapping / freestyle,,,,fmt-rap-freestyle,ruled by Huzz,Matched by wording
+fmt-rap-beatmaking,Beat-making / production,exp-rapping,keep,Beat-making / production,exp-rapping,Rapping / freestyle,Leisure,making,,,current,
+fmt-rap-freestyle,Freestyle / cypher,exp-rapping,relabel,Freestyle / battle,exp-rapping,Rapping / freestyle,Leisure,making,,,current,
+fmt-rap-open-mic,Open mic / live performance,exp-rapping,keep,Open mic / live performance,exp-rapping,Rapping / freestyle,Leisure,making,,,current,
+fmt-rap-recording,Recording tracks,exp-rapping,drop: fold into another sub node,Writing and recording tracks,,Rapping / freestyle,,,,fmt-rap-written,ruled by Huzz,Matched by wording
+fmt-rap-written,Writing bars / lyrics,exp-rapping,relabel,Writing and recording tracks,exp-rapping,Rapping / freestyle,Leisure,making,,,current,
+fmt-read-biography,Biography / memoir,sub-written-1719,drop: fold into another sub node,Non-fiction / biography,,Reading novels,,,,fmt-read-nonfiction,ruled by Huzz,Matched by wording
+fmt-read-book-club,Book club (reading + discussing),sub-written-1719,keep,Book club (reading + discussing),sub-written-1719,Reading novels,Leisure; Bonds,,,,current,
+fmt-read-fiction-genre,"Genre fiction (thriller, sci-fi, romance)",sub-written-1719,drop: fold into another sub node,Fiction,,Reading novels,,,,fmt-read-fiction-lit,ruled by Huzz,Matched by wording
+fmt-read-fiction-lit,Literary fiction,sub-written-1719,relabel,Fiction,sub-written-1719,Reading novels,Leisure,,,,current,
+fmt-read-nonfiction,"Non-fiction (ideas, science, history)",sub-written-1719,relabel,Non-fiction / biography,sub-written-1719,Reading novels,,,education,,current,
+fmt-read-poetry,Poetry collections,sub-written-1719,drop: retire,,sub-written-1719,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-read-self-help,Self-help / personal development,sub-written-1719,keep,Self-help / personal development,sub-written-1719,Reading novels,,,education,,current,
+fmt-read-short,Short stories / essays,sub-written-1719,drop: retire,,sub-written-1719,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-reno-carpentry,Carpentry / shelving / built-ins,sub-proptech-2020,keep,Carpentry / shelving / built-ins,sub-proptech-2020,DIY construction / renovating,,making; place,,,current,
+fmt-reno-garden,Garden / outdoor construction,sub-proptech-2020,keep,Garden / outdoor construction,sub-proptech-2020,DIY construction / renovating,,making; place,,,current,
+fmt-reno-kitchen-bath,Kitchen / bathroom renovation,sub-proptech-2020,relabel,Room renovation,sub-proptech-2020,DIY construction / renovating,,making; place,,,current,
+fmt-reno-smart,Smart home / electrical setup,sub-proptech-2020,drop: retire,,sub-proptech-2020,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-reno-tiling,Tiling / flooring,sub-proptech-2020,drop: fold into another sub node,Room renovation,,DIY construction / renovating,,,,fmt-reno-kitchen-bath,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-reno-walls,Knocking down / building walls,sub-proptech-2020,drop: fold into another sub node,Room renovation,,DIY construction / renovating,,,,fmt-reno-kitchen-bath,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-research-academic,Academic papers / journals,exp-research,relabel,Academic / library research,exp-research,Researching / going down rabbit holes,,making,education,,current,
+fmt-research-data,Data analysis / spreadsheets,exp-research,drop: fold into node,,exp-spreadsheets,Working with spreadsheets / data,,,,,ruled by Huzz,Covered by the Spreadsheets node
+fmt-research-field,Field research / observation,exp-research,drop: fold into another sub node,Investigative / field research,,Researching / going down rabbit holes,,,,fmt-research-investigative,ruled by Huzz,Matched by wording
+fmt-research-interview,Interviewing experts / people,exp-research,keep,Interviewing experts / people,exp-research,Researching / going down rabbit holes,,making,education,,current,
+fmt-research-investigative,Investigative / journalism,exp-research,relabel,Investigative / field research,exp-research,Researching / going down rabbit holes,,making,education,,current,
+fmt-research-library,Library / archive research,exp-research,drop: fold into another sub node,Academic / library research,,Researching / going down rabbit holes,,,,fmt-research-academic,ruled by Huzz,Matched by wording
+fmt-research-web,Deep web research / rabbit holes,exp-research,keep,Deep web research / rabbit holes,exp-research,Researching / going down rabbit holes,,making,education,,current,
+fmt-retreat-cold,Cold exposure / Wim Hof retreat,sub-ordeal-2015,drop: retire,,new-retreats,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-retreat-healing,"Healing retreat (breathwork, ceremony, inner work)",sub-ordeal-2015,drop: retire,,new-retreats,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-retreat-hyrox,Hyrox / functional fitness competition,sub-ordeal-2015,drop: fold into node,,fmt-retreat-obstacle,Obstacle races,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-retreat-obstacle,"Obstacle course (Tough Mudder, Spartan)",sub-ordeal-2015,promote to node,Obstacle races,fmt-retreat-obstacle,Obstacle races,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-retreat-urban,Urban adventure challenge,sub-ordeal-2015,relabel+move,Scavenger hunt,exp-puzzles,Puzzles / escape rooms,Leisure,,,,current,
+fmt-retreat-wellness,"Wellness retreat (yoga, spa, reset)",sub-ordeal-2015,drop: retire,,new-retreats,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-retreat-wilderness,Multi-day wilderness expedition,sub-ordeal-2015,promote to node,Wilderness expeditions,fmt-retreat-wilderness,Wilderness expeditions,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-road-campervan,Campervan / RV trip,car-1886,keep,Campervan / RV trip,car-1886,Road trips / scenic drives,Leisure,,,,current,
+fmt-road-cross-country,Cross-country road trip,car-1886,drop: fold into another sub node,Road trip (weekend or long-haul),,Road trips / scenic drives,,,,fmt-road-weekend,ruled by Huzz,Matched by wording
+fmt-road-motorcycle,Motorcycle trip,car-1886,keep,Motorcycle trip,car-1886,Road trips / scenic drives,Leisure,,,,current,
+fmt-road-rally,Rally / track day / driving experience,car-1886,drop: fold into another sub node,Go-karting / racing,,Adrenaline / thrill ride,,,,fmt-thrill-karting,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-road-scenic,Scenic coastal/mountain drive,car-1886,drop: fold into another sub node,Road trip (weekend or long-haul),,Road trips / scenic drives,,,,fmt-road-weekend,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-road-solo,"Solo driving (music, thinking, freedom)",car-1886,drop: retire,,car-1886,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-road-weekend,Weekend road trip,car-1886,relabel,Road trip (weekend or long-haul),car-1886,Road trips / scenic drives,Leisure,,,,current,
+fmt-run-barefoot,Barefoot / minimal running,sub-endurance-1962,drop: fold into another sub node,Casual running / jogging,,Running / jogging / marathons,,,,fmt-run-casual,ruled by Huzz,Matched by wording
+fmt-run-casual,Casual jogging / daily run,sub-endurance-1962,relabel,Casual running / jogging,sub-endurance-1962,Running / jogging / marathons,Movement,,,,current,
+fmt-run-half,Half marathon,sub-endurance-1962,drop: fold into another sub node,"Races (half, full, ultra)",,Running / jogging / marathons,,,,fmt-run-marathon,ruled by Huzz,Matched by wording
+fmt-run-marathon,Full marathon,sub-endurance-1962,relabel,"Races (half, full, ultra)",sub-endurance-1962,Running / jogging / marathons,Movement,,,,current,
+fmt-run-social,Parkrun / social running group,sub-endurance-1962,relabel,Run club / parkrun,sub-endurance-1962,Running / jogging / marathons,Movement; Bonds,,,,current,
+fmt-run-trail,Trail running,sub-endurance-1962,keep,Trail running,sub-endurance-1962,Running / jogging / marathons,Movement,,,,current,
+fmt-run-treadmill,Treadmill / indoor running,sub-endurance-1962,drop: fold into another sub node,Casual running / jogging,,Running / jogging / marathons,,,,fmt-run-casual,ruled by Huzz,Matched by wording
+fmt-run-ultra,Ultra-endurance (50K+),sub-endurance-1962,drop: fold into another sub node,"Races (half, full, ultra)",,Running / jogging / marathons,,,,fmt-run-marathon,ruled by Huzz,Matched by wording
+fmt-scary-bold,Something bolder than usual,exp-style-scary,relabel+move,Wearing something bolder or more revealing,exp-choosing-style,Dressing in a style you love,,identity,,,current,
+fmt-scary-different,A completely different style,exp-style-scary,drop: fold into another sub node,Wearing something bolder or more revealing,,Dressing in a style you love,,,,fmt-scary-bold,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-scary-hair,A new hair colour or cut,exp-style-scary,relabel+move,"New hair colour, cut or style",exp-choosing-style,Dressing in a style you love,,identity,,,current,
+fmt-scary-makeup,Makeup or no makeup (whichever scares you),exp-style-scary,drop: fold into another sub node,New grooming or makeup routine,,Dressing in a style you love,,,,fmt-becoming-grooming,ruled by Huzz,Matched by wording
+fmt-scary-revealing,More revealing than you're used to,exp-style-scary,drop: fold into another sub node,Wearing something bolder or more revealing,,Dressing in a style you love,,,,fmt-scary-bold,ruled by Huzz,Matched by wording
+fmt-sell-amazon,Amazon ads,exp-selling,drop: fold into another sub node,"Paid ads (Meta, Google, Amazon)",,Selling / pitching,,,,fmt-sell-meta,ruled by Huzz,Matched by wording
+fmt-sell-cold-call,Cold calling,exp-selling,relabel,Cold outreach / calling,exp-selling,Selling / pitching,,money making,,,current,
+fmt-sell-google,Google ads,exp-selling,drop: fold into another sub node,"Paid ads (Meta, Google, Amazon)",,Selling / pitching,,,,fmt-sell-meta,ruled by Huzz,Matched by wording
+fmt-sell-meta,Meta ads (Facebook + Instagram),exp-selling,relabel,"Paid ads (Meta, Google, Amazon)",exp-selling,Selling / pitching,,money making,,,current,
+fmt-sell-setter,Sales call setter,exp-selling,relabel,Sales calls (setting / closing),exp-selling,Selling / pitching,,money making,,,current,
+fmt-sheet-modelling,Financial modelling and dashboards,exp-spreadsheets,keep,Financial modelling and dashboards,exp-spreadsheets,Working with spreadsheets / data,,making,,,current,
+fmt-short-comedy,Comedy skits,media-2018,keep,Comedy skits,media-2018,Making Reels / TikToks / short videos,Leisure,making,,,current,
+fmt-short-reels,Instagram Reels,media-2018,drop: retire,,media-2018,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-short-talking-head,Talking head / opinion,media-2018,keep,Talking head / opinion,media-2018,Making Reels / TikToks / short videos,Leisure,making,,,current,
+fmt-short-tiktok,TikTok,media-2018,drop: retire,,media-2018,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-short-transitions,Edit-heavy / transitions,media-2018,drop: retire,,media-2018,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-short-tutorial,Tutorial / how-to,media-2018,keep,Tutorial / how-to,media-2018,Making Reels / TikToks / short videos,Leisure,making,education,,current,
+fmt-short-vlog,Vlog / day-in-my-life,media-2018,keep,Vlog / day-in-my-life,media-2018,Making Reels / TikToks / short videos,Leisure,making,,,current,
+fmt-short-yt-shorts,YouTube Shorts,media-2018,drop: retire,,media-2018,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-sing-campfire,Campfire / group sing-along,exp-singing,drop: fold into another sub node,Choir / group singing,,Singing,,,,fmt-sing-choir,ruled by Huzz,Matched by wording
+fmt-sing-choir,Choir / group singing,exp-singing,keep,Choir / group singing,exp-singing,Singing,Leisure; Bonds,making,,,current,
+fmt-sing-karaoke,Karaoke,exp-singing,keep,Karaoke,exp-singing,Singing,Leisure; Bonds,,,,current,
+fmt-sing-lessons,Singing lessons / vocal training,exp-singing,keep,Singing lessons / vocal training,exp-singing,Singing,Leisure,making,education,,current,
+fmt-sing-solo,Solo performance / open mic,exp-singing,keep,Solo performance / open mic,exp-singing,Singing,Leisure,making,,,current,
+fmt-ski-cross-country,Cross-country skiing,exp-skiing,keep,Cross-country skiing,exp-skiing,Skiing / snowboarding,Movement,,,,current,
+fmt-ski-offpiste,Off-piste / backcountry,exp-skiing,relabel,Off-piste / ski touring,exp-skiing,Skiing / snowboarding,Movement,,,,current,
+fmt-ski-park,Terrain park / freestyle,exp-skiing,keep,Terrain park / freestyle,exp-skiing,Skiing / snowboarding,Movement,,,,current,
+fmt-ski-resort,Resort skiing / piste,exp-skiing,relabel,Resort skiing / snowboarding,exp-skiing,Skiing / snowboarding,Movement,,,,current,
+fmt-ski-snowboard,Snowboarding,exp-skiing,drop: fold into another sub node,Resort skiing / snowboarding,,Skiing / snowboarding,,,,fmt-ski-resort,ruled by Huzz,Matched by wording
+fmt-ski-touring,Ski touring / splitboarding,exp-skiing,drop: fold into another sub node,Off-piste / ski touring,,Skiing / snowboarding,,,,fmt-ski-offpiste,ruled by Huzz,Matched by wording
+fmt-sound-binaural,Binaural beats / frequency,sub-energy-2015,keep,Binaural beats / frequency,sub-energy-2015,Going to a sound bath,Leisure,,healing,,current,
+fmt-sound-cacao,Sound + cacao ceremony,sub-energy-2015,drop: split across two sub nodes,"Sound bath (bowls, gong) + Cacao ceremony",,Sound healing / gong baths + Plant medicine / ceremony,,,,fmt-sound-crystal; fmt-cacao-group,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-sound-crystal,Crystal bowl sound bath,sub-energy-2015,relabel,"Sound bath (bowls, gong)",sub-energy-2015,Going to a sound bath,Leisure,,healing,,current,
+fmt-sound-gong,Gong bath,sub-energy-2015,drop: fold into another sub node,"Sound bath (bowls, gong)",,Sound healing / gong baths,,,,fmt-sound-crystal,ruled by Huzz,Matched by wording
+fmt-sound-nidra,Sound + yoga nidra,sub-energy-2015,drop: split across two sub nodes,"Sound bath (bowls, gong) + Yoga nidra",,Sound healing / gong baths + Meditation / yoga nidra,,,,fmt-sound-crystal; fmt-states-nidra,ruled by Huzz,A combination: counts toward both sub nodes
+fmt-sound-tibetan,Tibetan singing bowls,sub-energy-2015,drop: fold into another sub node,"Sound bath (bowls, gong)",,Sound healing / gong baths,,,,fmt-sound-crystal,ruled by Huzz,Matched by wording
+fmt-sound-tuning,Tuning fork therapy,sub-energy-2015,keep,Tuning fork therapy,sub-energy-2015,Going to a sound bath,Leisure,,healing,,current,
+fmt-speak-keynote,Keynote / conference talk,exp-public-speaking,relabel,Keynote / big-stage talk,exp-public-speaking,Public speaking / presenting,,making,,,current,
+fmt-speak-mc,MC / event hosting,exp-public-speaking,keep,MC / event hosting,exp-public-speaking,Public speaking / presenting,,making,,,current,
+fmt-speak-panel,Panel discussion,exp-public-speaking,keep,Panel discussion,exp-public-speaking,Public speaking / presenting,,making,,,current,
+fmt-speak-pitch,Pitch / demo day,exp-public-speaking,relabel+move,Pitching investors or partners,exp-selling,Selling / pitching,,money making,,,current,
+fmt-speak-podcast,Podcast guesting,exp-public-speaking,keep,Podcast guesting,exp-public-speaking,Public speaking / presenting,,making,,,current,
+fmt-speak-tedx,TEDx / big-stage talk,exp-public-speaking,drop: fold into another sub node,Keynote / big-stage talk,,Public speaking / presenting,,,,fmt-speak-keynote,ruled by Huzz,Matched by wording
+fmt-speak-workshop,Workshop facilitation,exp-public-speaking,drop: retire,,exp-public-speaking,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-spirit-astrology,Astrology / tarot / divination,exp-spiritual,promote to node,Astrology / tarot readings,fmt-spirit-astrology,Astrology / tarot readings,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-spirit-buddhist,Buddhist practice / sangha,exp-spiritual,drop: fold into another sub node,Group sit / sangha,,Meditation / yoga nidra,,,,fmt-med-group,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-spirit-chanting,Chanting / kirtan / mantra,exp-spiritual,promote to node,Chanting / kirtan,fmt-spirit-chanting,Chanting / kirtan,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-spirit-church,Church / mosque / temple / synagogue,exp-spiritual,drop: fold into node,,fmt-spirit-prayer,Praying / worship,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-spirit-meditation,Meditation as spiritual practice,exp-spiritual,drop: retire,,,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-spirit-mystical,Sufi / mystical / esoteric traditions,exp-spiritual,drop: retire,,,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-spirit-nature,Nature reverence / earth spirituality,exp-spiritual,move,Nature reverence / earth spirituality,exp-nature-stillness,Being in nature without an activity,Leisure,,,,current,
+fmt-spirit-pilgrimage,"Pilgrimage (Camino, Kailash, etc.)",exp-spiritual,promote to node,Going on a pilgrimage,fmt-spirit-pilgrimage,Going on a pilgrimage,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-spirit-prayer,Prayer,exp-spiritual,promote to node,Praying / worship,fmt-spirit-prayer,Praying / worship,,,,,ruled by Huzz,Now a node. See node-changes.csv
+fmt-sport-basketball,Basketball,sub-sport-1871,relabel,"Court sports (basketball, volleyball)",sub-sport-1871,Team sports / pickup games,Movement; Bonds,,,,current,
+fmt-sport-cricket,Cricket,sub-sport-1871,drop: fold into another sub node,"Field sports (football, rugby, hockey)",,Team sports / pickup games,,,,fmt-sport-football,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-sport-football,Football / soccer,sub-sport-1871,relabel,"Field sports (football, rugby, hockey)",sub-sport-1871,Team sports / pickup games,Movement; Bonds,,,,current,
+fmt-sport-hockey,Hockey (field or ice),sub-sport-1871,drop: fold into another sub node,"Field sports (football, rugby, hockey)",,Team sports / pickup games,,,,fmt-sport-football,ruled by Huzz,Matched by wording
+fmt-sport-rugby,Rugby,sub-sport-1871,drop: fold into another sub node,"Field sports (football, rugby, hockey)",,Team sports / pickup games,,,,fmt-sport-football,ruled by Huzz,Matched by wording
+fmt-sport-touch,Touch / tag rugby / social sport,sub-sport-1871,relabel,Social / mixed league,sub-sport-1871,Team sports / pickup games,Movement; Bonds,,,,current,
+fmt-sport-ultimate,Ultimate frisbee,sub-sport-1871,drop: fold into another sub node,"Field sports (football, rugby, hockey)",,Team sports / pickup games,,,,fmt-sport-football,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-sport-volleyball,Volleyball / beach volleyball,sub-sport-1871,drop: fold into another sub node,"Court sports (basketball, volleyball)",,Team sports / pickup games,,,,fmt-sport-basketball,ruled by Huzz,Matched by wording
+fmt-states-float,Float tank session,sub-states-1954,keep,Float tank session,sub-states-1954,Floating / sensory deprivation,Leisure,,,,current,
+fmt-states-guided-rest,Guided deep rest protocol,sub-states-1954,drop: fold into another sub node,NSDR protocol (Huberman),,Float tanks / sensory deprivation,,,,fmt-states-nsdr,ruled by Huzz,Matched by wording
+fmt-states-hypno,Hypnotherapy,sub-states-1954,move,Hypnotherapy,sub-mental-1964,Going to therapy,,,healing,,current,
+fmt-states-nidra,Yoga nidra,sub-states-1954,move,Yoga nidra,sub-breathwork-2015,Meditation / yoga nidra,Leisure,,healing,,current,
+fmt-states-nsdr,NSDR protocol (Huberman),sub-states-1954,keep,NSDR protocol (Huberman),sub-states-1954,Floating / sensory deprivation,Leisure,,,,current,
+fmt-store-digital,"Digital products (courses, templates)",exp-online-store,relabel,"Selling digital products (courses, templates)",exp-online-store,Running an online store,,money making,,,current,
+fmt-store-dropship,Dropshipping / print-on-demand,exp-online-store,keep,Dropshipping / print-on-demand,exp-online-store,Running an online store,,money making,,,current,
+fmt-store-physical,"Physical products (Etsy, Shopify)",exp-online-store,relabel,Selling physical products you made,exp-online-store,Running an online store,,money making,,,current,
+fmt-str-bodybuilding,Bodybuilding / physique training,sub-strength-2000,relabel+move,Bodybuilding / weightlifting,exp-gym,Gym / weight training / classes,Movement,,,,current,
+fmt-str-bootcamp,Outdoor bootcamp,sub-strength-2000,drop: retire,,sub-strength-2000,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-str-calisthenics,Calisthenics / bodyweight,sub-strength-2000,move,Calisthenics / bodyweight,exp-gym,Gym / weight training / classes,Movement,,,,current,
+fmt-str-crossfit,CrossFit box,sub-strength-2000,drop: retire,,sub-strength-2000,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-str-f45,F45 / group HIIT class,sub-strength-2000,drop: retire,,sub-strength-2000,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-str-gym,Solo gym session,sub-strength-2000,relabel+move,Gym training (solo),exp-gym,Gym / weight training / classes,Movement,,,,current,
+fmt-str-home,"Home workout (Peloton, YouTube)",sub-strength-2000,drop: retire,,exp-gym,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-str-olympic,Olympic weightlifting,sub-strength-2000,drop: fold into another sub node,Bodybuilding / weightlifting,,Gym / weight training / classes,,,,fmt-str-bodybuilding,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-studio-barre,Barre,sub-flexibility-1920,keep,Barre,sub-flexibility-1920,Pilates / barre / spin class,Movement,,,,current,
+fmt-studio-boxing,Boxing fitness,sub-flexibility-1920,keep,Boxing fitness,sub-flexibility-1920,Pilates / barre / spin class,Movement,,,,current,
+fmt-studio-dance-fitness,"Dance fitness (Zumba, 305)",sub-flexibility-1920,keep,"Dance fitness (Zumba, 305)",sub-flexibility-1920,Pilates / barre / spin class,Movement,,,,current,
+fmt-studio-mega,Megaformer / Lagree,sub-flexibility-1920,drop: fold into another sub node,Pilates (reformer / mat),,Pilates / barre / spin class,,,,fmt-studio-pilates-reformer,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-studio-pilates-mat,Pilates (mat),sub-flexibility-1920,drop: fold into another sub node,Pilates (reformer / mat),,Pilates / barre / spin class,,,,fmt-studio-pilates-reformer,ruled by Huzz,Matched by wording
+fmt-studio-pilates-reformer,Pilates (reformer),sub-flexibility-1920,relabel,Pilates (reformer / mat),sub-flexibility-1920,Pilates / barre / spin class,Movement,,,,current,
+fmt-studio-spin,Spin / SoulCycle,sub-flexibility-1920,relabel,Spin class,sub-flexibility-1920,Pilates / barre / spin class,Movement,,,,current,
+fmt-style-athletic,Athleisure / sportswear,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-bohemian,Bohemian / free-spirited,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-colour,Colours that represent who I am,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-custom,Made-to-order / tailored,exp-choosing-style,drop: fold into another sub node,Customising or making what you wear,,Dressing in a style you love,,,,new-style-engage-4,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-style-high-fashion,High fashion / designer,exp-choosing-style,drop: fold into another sub node,"Following fashion closely (trends, designers, new releases)",,Dressing in a style you love,,,,new-style-engage-2,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-style-minimal,Minimalist / capsule wardrobe,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-streetwear,Streetwear,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-sustainable,Ethical / sustainable brands,exp-choosing-style,drop: retire,,exp-choosing-style,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-style-upcycle,Upcycling / mending / DIY,exp-choosing-style,drop: fold into another sub node,Customising or making what you wear,,Dressing in a style you love,,,,new-style-engage-4,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-style-vintage,Vintage / retro / thrifting,exp-choosing-style,drop: fold into another sub node,"Hunting for pieces (thrifting, vintage, markets)",,Dressing in a style you love,,,,new-style-engage-3,ruled by Huzz,Matched by wording
+fmt-surf-bodyboard,Bodyboarding,exp-surfing,relabel,Bodyboarding / bodysurfing,exp-surfing,Surfing,Movement,,,,current,
+fmt-surf-bodysurf,Bodysurfing,exp-surfing,drop: fold into another sub node,Bodyboarding / bodysurfing,,Surfing,,,,fmt-surf-bodyboard,ruled by Huzz,Matched by wording
+fmt-surf-foil,Foil surfing,exp-surfing,drop: fold into another sub node,Kitesurfing / wakeboarding / foil,,Surfing,,,,fmt-surf-kite,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-surf-kite,Kitesurfing,exp-surfing,relabel,Kitesurfing / wakeboarding / foil,exp-surfing,Surfing,Movement,,,,current,
+fmt-surf-longboard,Longboard surfing,exp-surfing,drop: fold into another sub node,Surfing (shortboard / longboard),,Surfing,,,,fmt-surf-shortboard,ruled by Huzz,Matched by wording
+fmt-surf-shortboard,Shortboard surfing,exp-surfing,relabel,Surfing (shortboard / longboard),exp-surfing,Surfing,Movement,,,,current,
+fmt-surf-sup,Stand-up paddle (SUP),exp-surfing,keep,Stand-up paddle (SUP),exp-surfing,Surfing,Movement,,,,current,
+fmt-surf-wake,Wakeboarding / wakesurfing,exp-surfing,drop: fold into another sub node,Kitesurfing / wakeboarding / foil,,Surfing,,,,fmt-surf-kite,ruled by Huzz,Matched by wording
+fmt-swim-diving,Diving / snorkelling,exp-swimming,keep,Diving / snorkelling,exp-swimming,Swimming / ocean,Movement,,,,current,
+fmt-swim-lake,Lake / river swimming,exp-swimming,drop: fold into another sub node,"Open water swimming (ocean, lake, river)",,Swimming / ocean,,,,fmt-swim-ocean,ruled by Huzz,Matched by wording
+fmt-swim-ocean,Ocean swimming,exp-swimming,relabel,"Open water swimming (ocean, lake, river)",exp-swimming,Swimming / ocean,Movement,,,,current,
+fmt-swim-open-event,Open water events / races,exp-swimming,keep,Open water events / races,exp-swimming,Swimming / ocean,Movement,,,,current,
+fmt-swim-pool,Pool laps,exp-swimming,relabel,Pool swimming,exp-swimming,Swimming / ocean,Movement,,,,current,
+fmt-swim-waterpolo,Water polo,exp-swimming,drop: retire,,exp-swimming,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-swim-wild,Wild swimming (cold + scenic),exp-swimming,drop: fold into another sub node,"Open water swimming (ocean, lake, river)",,Swimming / ocean,,,,fmt-swim-ocean,ruled by Huzz,Matched by wording
+fmt-tattoo-blackwork,Blackwork / tribal,exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-tattoo-fineline,Fine line / minimal,exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-tattoo-geometric,Geometric / sacred geometry,exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-tattoo-japanese,Japanese (irezumi),exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-tattoo-realism,Realism / portrait,exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-tattoo-stick-poke,Stick and poke / hand-poked,exp-tattoo,relabel,Hand-poked / traditional methods,exp-tattoo,Marking your body with something meaningful,,identity,,,current,
+fmt-tattoo-traditional,Traditional / old school,exp-tattoo,relabel,Tattoo,exp-tattoo,Marking your body with something meaningful,,identity,,,current,
+fmt-tattoo-watercolour,Watercolour / abstract,exp-tattoo,drop: fold into another sub node,Tattoo,,Marking your body with something meaningful,,,,fmt-tattoo-traditional,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-teach-1on1,Tutoring / 1-on-1 teaching,exp-teaching,keep,Tutoring / 1-on-1 teaching,exp-teaching,Teaching / facilitating a workshop,Bonds,making,education,,current,
+fmt-teach-classroom,Teaching a class / course,exp-teaching,keep,Teaching a class / course,exp-teaching,Teaching / facilitating a workshop,Bonds,making,education,,current,
+fmt-teach-kids,Teaching kids,exp-teaching,keep,Teaching kids,exp-teaching,Teaching / facilitating a workshop,Bonds,making,education,,current,
+fmt-teach-online,Online teaching / webinars,exp-teaching,keep,Online teaching / webinars,exp-teaching,Teaching / facilitating a workshop,Bonds,making,education,,current,
+fmt-teach-workshop,Workshops / group facilitation,exp-teaching,keep,Workshops / group facilitation,exp-teaching,Teaching / facilitating a workshop,Bonds,making,education,,current,
+fmt-therapy-cbt,CBT (cognitive behavioural),sub-mental-1964,relabel,"Talk therapy (CBT, psychodynamic)",sub-mental-1964,Going to therapy,,,healing,,current,
+fmt-therapy-couples,Couples / relationship therapy,sub-mental-1964,keep,Couples / relationship therapy,sub-mental-1964,Going to therapy,Bonds,,healing,,current,
+fmt-therapy-emdr,EMDR,sub-mental-1964,drop: fold into another sub node,Somatic therapy / EMDR,,Talk therapy / counselling,,,,fmt-therapy-somatic,ruled by Huzz,Matched by wording
+fmt-therapy-group,Group therapy,sub-mental-1964,keep,Group therapy,sub-mental-1964,Going to therapy,Bonds,,healing,,current,
+fmt-therapy-ifs,IFS / parts work,sub-mental-1964,keep,IFS / parts work,sub-mental-1964,Going to therapy,,,healing,,current,
+fmt-therapy-online,"Online therapy (BetterHelp, etc.)",sub-mental-1964,drop: fold into another sub node,"Talk therapy (CBT, psychodynamic)",,Talk therapy / counselling,,,,fmt-therapy-cbt,ruled by Huzz,Matched by wording
+fmt-therapy-psychodynamic,Psychodynamic / depth therapy,sub-mental-1964,drop: fold into another sub node,"Talk therapy (CBT, psychodynamic)",,Talk therapy / counselling,,,,fmt-therapy-cbt,ruled by Huzz,Matched by wording
+fmt-therapy-somatic,Somatic therapy,sub-mental-1964,relabel,Somatic therapy / EMDR,sub-mental-1964,Going to therapy,,,healing,,current,Open: relabel 'EMDR / trauma therapy'
+fmt-thrill-base,Base jumping / wingsuit,exp-thrill,drop: fold into another sub node,Skydiving / bungee / base jumping,,Adrenaline / thrill ride,,,,fmt-thrill-skydive,ruled by Huzz,Matched by wording
+fmt-thrill-bungee,Bungee jumping,exp-thrill,drop: fold into another sub node,Skydiving / bungee / base jumping,,Adrenaline / thrill ride,,,,fmt-thrill-skydive,ruled by Huzz,Matched by wording
+fmt-thrill-coaster,Roller coasters / theme parks,exp-thrill,keep,Roller coasters / theme parks,exp-thrill,Adrenaline / thrill ride,Leisure,,,,current,
+fmt-thrill-karting,Go-karting / racing,exp-thrill,keep,Go-karting / racing,exp-thrill,Adrenaline / thrill ride,Leisure,,,,current,
+fmt-thrill-paraglide,Paragliding / hang gliding,exp-thrill,keep,Paragliding / hang gliding,exp-thrill,Adrenaline / thrill ride,Leisure,,,,current,
+fmt-thrill-rafting,White water rafting,exp-thrill,keep,White water rafting,exp-thrill,Adrenaline / thrill ride,Leisure,,,,current,
+fmt-thrill-skydive,Skydiving,exp-thrill,relabel,Skydiving / bungee / base jumping,exp-thrill,Adrenaline / thrill ride,Leisure,,,,current,
+fmt-thrill-zip,Zip lining,exp-thrill,drop: retire,,exp-thrill,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-travel-adventure,"Adventure travel (trekking, expeditions)",car-1952,remove this duplicate (the id is used twice in the repo; it lives under the node shown),Adventure travel / off the beaten path,exp-travel,Travel / exploring a new place,Leisure,,,,current,
+fmt-travel-adventure,Adventure travel / off the beaten path,exp-travel,keep,Adventure travel / off the beaten path,exp-travel,Travel / exploring a new place,Leisure,,,,current,
+fmt-travel-backpacking,"Backpacking (hostels, budget)",car-1952,remove this duplicate (the id is used twice in the repo; it lives under the node shown),Backpacking / long-term travel,exp-travel,Travel / exploring a new place,Leisure,,,,current,
+fmt-travel-backpacking,Backpacking / gap year,exp-travel,relabel,Backpacking / long-term travel,exp-travel,Travel / exploring a new place,Leisure,,,,current,
+fmt-travel-city,City breaks / weekend trips,exp-travel,keep,City breaks / weekend trips,exp-travel,Travel / exploring a new place,Leisure,,,,current,
+fmt-travel-culture,Cultural immersion / local experiences,exp-travel,relabel,Cultural immersion / food travel,exp-travel,Travel / exploring a new place,Leisure; Nourishment,,,,current,
+fmt-travel-food,Food tourism / eating around the world,exp-travel,drop: fold into another sub node,Cultural immersion / food travel,,Travel / exploring a new place,,,,fmt-travel-culture,ruled by Huzz,Matched by wording
+fmt-travel-gap-year,Gap year / long-term travel,car-1952,drop: fold into another sub node,Backpacking / long-term travel,,Travel / exploring a new place,,,,fmt-travel-backpacking,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-travel-group-tour,Group tour / guided trip,car-1952,move,Group tour / guided trip,exp-travel,Travel / exploring a new place,Leisure; Bonds,,,,current,
+fmt-travel-luxury,Boutique / luxury travel,car-1952,drop: retire,,exp-travel,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-travel-solo,Solo travel,car-1952,drop: retire,,exp-travel,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-travel-solo,Solo travel,exp-travel,drop: retire,,exp-travel,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-travel-volunteer,Volunteering abroad,car-1952,drop: fold into another sub node,International volunteering,,Volunteering / giving back,,,,fmt-vol-international,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-vid-ai,AI video creation,sub-video-2005,drop: fold into another sub node,Animation / AI video,,Filming / editing / publishing videos,,,,fmt-vid-animation,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-vid-animation,Animation / motion graphics,sub-video-2005,relabel,Animation / AI video,sub-video-2005,Filming / editing / publishing videos,Leisure,making,,,current,
+fmt-vid-course,Course / tutorial video,sub-video-2005,keep,Course / tutorial video,sub-video-2005,Filming / editing / publishing videos,Leisure,making,education,,current,
+fmt-vid-documentary,Documentary,sub-video-2005,relabel,Documentary / short film,sub-video-2005,Filming / editing / publishing videos,Leisure,making,,,current,
+fmt-vid-livestream,Live stream,sub-video-2005,keep,Live stream,sub-video-2005,Filming / editing / publishing videos,Leisure,making,,,current,
+fmt-vid-music-video,Music video,sub-video-2005,drop: retire,,sub-video-2005,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-vid-short-film,Short film / narrative,sub-video-2005,drop: fold into another sub node,Documentary / short film,,Filming / editing / publishing videos,,,,fmt-vid-documentary,ruled by Huzz,Matched by wording
+fmt-vid-vlog,Vlog,sub-video-2005,drop: fold into another sub node,Vlog / day-in-my-life,,Making Reels / TikToks / short videos,,,,fmt-short-vlog,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-vid-youtube,YouTube long-form,sub-video-2005,keep,YouTube long-form,sub-video-2005,Filming / editing / publishing videos,Leisure,making,,,current,
+fmt-vol-animal,Animal shelter / wildlife,exp-volunteering,relabel,Animals / environment,exp-volunteering,Volunteering / giving back,Bonds,,,,current,
+fmt-vol-crisis,Crisis / disaster response,exp-volunteering,relabel,Crisis / food relief,exp-volunteering,Volunteering / giving back,Bonds,,threat fixing,,current,
+fmt-vol-environment,Environmental cleanup / conservation,exp-volunteering,drop: fold into another sub node,Animals / environment,,Volunteering / giving back,,,,fmt-vol-animal,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-vol-food,Food bank / soup kitchen,exp-volunteering,drop: fold into another sub node,Crisis / food relief,,Volunteering / giving back,,,,fmt-vol-crisis,ruled by Huzz,Matched by wording
+fmt-vol-international,International volunteering,exp-volunteering,keep,International volunteering,exp-volunteering,Volunteering / giving back,Bonds,,,,current,
+fmt-vol-local,Local charity / community,exp-volunteering,keep,Local charity / community,exp-volunteering,Volunteering / giving back,Bonds,,,,current,
+fmt-vol-mentor,Mentoring / tutoring,exp-volunteering,drop: fold into another sub node,Skills-based volunteering / mentoring,,Volunteering / giving back,,,,fmt-vol-skills,ruled by Huzz,Matched by wording
+fmt-vol-skills,Skills-based volunteering (pro bono),exp-volunteering,relabel,Skills-based volunteering / mentoring,exp-volunteering,Volunteering / giving back,Bonds,,,,current,
+fmt-vuln-1on1,Deep 1:1 conversation,exp-vulnerable-convo,keep,Deep 1:1 conversation,exp-vulnerable-convo,Vulnerable conversation,Bonds,,,,current,
+fmt-vuln-family,Honest family conversation,exp-vulnerable-convo,keep,Honest family conversation,exp-vulnerable-convo,Vulnerable conversation,Bonds,,,,current,
+fmt-vuln-group,Group vulnerability exercise,exp-vulnerable-convo,drop: fold into another sub node,Sharing circle (men's / women's / group),,Vulnerable conversation,,,,fmt-vuln-circle,ruled by Huzz,Matched by wording
+fmt-vuln-online,Sharing something real online / in writing,exp-vulnerable-convo,keep,Sharing something real online / in writing,exp-vulnerable-convo,Vulnerable conversation,Bonds,,,,current,
+fmt-vuln-stranger,Opening up to a stranger,exp-vulnerable-convo,drop: fold into another sub node,Deep 1:1 conversation,,Vulnerable conversation,,,,fmt-vuln-1on1,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-vuln-therapy,Therapeutic conversation,exp-vulnerable-convo,keep,Therapeutic conversation,exp-vulnerable-convo,Vulnerable conversation,Bonds,,healing,,current,
+fmt-watch-analysis,Tactics / analysis / podcasts,sub-sport-1936,drop: fold into another sub node,Fantasy leagues / analysis,,Watching live sport,,,,fmt-watch-fantasy,ruled by Huzz,Matched by wording
+fmt-watch-betting,Sports betting,sub-sport-1936,drop: retire,,sub-sport-1936,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-watch-fantasy,Fantasy league / stats nerd,sub-sport-1936,relabel,Fantasy leagues / analysis,sub-sport-1936,Watching live sport,Leisure,,,,current,
+fmt-watch-home,TV at home,sub-sport-1936,drop: fold into another sub node,"Watching the game (at the ground, pub or home)",,Watching live sport,,,,fmt-watch-stadium,ruled by Huzz,Its first target was merged in the 21 Dec review; this is the merged sub node
+fmt-watch-pub,Pub / bar with friends,sub-sport-1936,drop: fold into another sub node,"Watching the game (at the ground, pub or home)",,,,,,fmt-watch-stadium,ruled by Huzz,Merged in the 21 Dec review
+fmt-watch-season,Following a team through the season,sub-sport-1936,drop: retire,,sub-sport-1936,,,,,,ruled by Huzz,Nothing fits. Keep any saved pick at node level; stop offering it
+fmt-watch-stadium,Stadium / live at the ground,sub-sport-1936,relabel,"Watching the game (at the ground, pub or home)",sub-sport-1936,Watching live sport,Leisure,,,,current,
+fmt-write-blog,Blog / newsletter (Substack),sub-written-1999,drop: fold into another sub node,Blogging / newsletter writing,,Creative writing,,,,fmt-write-blogging,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-write-blogging,Blogging / newsletter writing,exp-creative-writing,keep,Blogging / newsletter writing,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-creative,Creative writing / fiction,sub-written-1999,drop: fold into another sub node,Fiction / novels / short stories,,Creative writing,,,,fmt-write-fiction,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-write-essays,Essays / longform non-fiction,exp-creative-writing,keep,Essays / longform non-fiction,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-fiction,Fiction / novels / short stories,exp-creative-writing,keep,Fiction / novels / short stories,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-journal,Reflective journaling,sub-written-1999,drop: fold into another sub node,Journaling / morning pages,,Journaling / personal writing,,,,fmt-write-morning,ruled by Huzz,Matched by wording
+fmt-write-memoir,Memoir writing,sub-written-1999,keep,Memoir writing,sub-written-1999,Journaling / personal writing,Leisure,making,,,current,
+fmt-write-morning,Morning pages / stream of consciousness,sub-written-1999,relabel,Journaling / morning pages,sub-written-1999,Journaling / personal writing,Leisure,making,,,current,
+fmt-write-poetry,Poetry,exp-creative-writing,keep,Poetry,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-poetry,Poetry,sub-written-1999,remove this duplicate (the id is used twice in the repo; it lives under the node shown),Poetry,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-screen,Screenwriting / scriptwriting,sub-written-1999,drop: fold into another sub node,Screenwriting / playwriting,,Creative writing,,,,fmt-write-screenplay,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-write-screenplay,Screenwriting / playwriting,exp-creative-writing,keep,Screenwriting / playwriting,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-write-social,"Social writing (threads, LinkedIn essays)",sub-written-1999,keep,"Social writing (threads, LinkedIn essays)",sub-written-1999,Journaling / personal writing,Leisure,making,,,current,
+fmt-write-song,Songwriting,sub-written-1999,drop: fold into another sub node,Songwriting / lyrics,,Creative writing,,,,fmt-write-songwriting,ruled by Huzz,"Proposed: fold. A variant or duplicate of the target, so the same experience"
+fmt-write-songwriting,Songwriting / lyrics,exp-creative-writing,keep,Songwriting / lyrics,exp-creative-writing,Creative writing,Leisure,making,,,current,
+fmt-yoga-aerial,Aerial yoga,sub-flexibility-1893,keep,Aerial yoga,sub-flexibility-1893,Yoga / stretching,Movement,,,,current,
+fmt-yoga-ashtanga,Ashtanga,sub-flexibility-1893,drop: fold into another sub node,"Dynamic yoga (vinyasa, ashtanga, hot)",,Yoga / stretching,,,,fmt-yoga-vinyasa,ruled by Huzz,Matched by wording
+fmt-yoga-home,Home practice (app/YouTube),sub-flexibility-1893,drop: retire,,sub-flexibility-1893,,,,,,ruled by Huzz,Removed in the 21 Dec review. Keep any saved pick at node level; stop offering it
+fmt-yoga-hot,Hot yoga (Bikram),sub-flexibility-1893,drop: fold into another sub node,"Dynamic yoga (vinyasa, ashtanga, hot)",,Yoga / stretching,,,,fmt-yoga-vinyasa,ruled by Huzz,Matched by wording
+fmt-yoga-restorative,Restorative yoga,sub-flexibility-1893,drop: fold into another sub node,"Slow yoga (yin, restorative)",,Yoga / stretching,,,,fmt-yoga-yin,ruled by Huzz,Matched by wording
+fmt-yoga-retreat,Yoga retreat,sub-flexibility-1893,drop: fold into node,,new-retreats,Going on a retreat,,,,,ruled by Huzz,"Its first target was removed in the 21 Dec review, so it counts at node level"
+fmt-yoga-vinyasa,Vinyasa flow,sub-flexibility-1893,relabel,"Dynamic yoga (vinyasa, ashtanga, hot)",sub-flexibility-1893,Yoga / stretching,Movement,,,,current,
+fmt-yoga-yin,Yin yoga,sub-flexibility-1893,relabel,"Slow yoga (yin, restorative)",sub-flexibility-1893,Yoga / stretching,Movement,,,,current,
+new-attending-workshop-4,,,add,Conference / summit,exp-attending-workshop,Attending a workshop / class,,making,education,,current,
+new-attending-workshop-1,,,add,In-person workshop,exp-attending-workshop,Attending a workshop / class,,making,education,,current,
+new-attending-workshop-2,,,add,Online course / class,exp-attending-workshop,Attending a workshop / class,,making,education,,current,
+new-hands-on-care,,,add,Hands-on care,new-caring-for-the-elderly,Caring for the elderly,Bonds,,,,current,
+new-regular-visits-and-time-together,,,add,Regular visits and time together,new-caring-for-the-elderly,Caring for the elderly,Bonds,,,,current,
+new-dance-guided-journey,,,add,Guided journey,exp-club-dancing,Dancing,Movement,,healing,,current,
+new-style-engage-4,,,add,Customising or making what you wear,exp-choosing-style,Dressing in a style you love,,identity; making,,,current,
+new-style-engage-5,,,add,"Dressing up for events (themes, costumes, statement outfits)",exp-choosing-style,Dressing in a style you love,,identity,,,current,
+new-style-engage-2,,,add,"Following fashion closely (trends, designers, new releases)",exp-choosing-style,Dressing in a style you love,,identity,,,current,
+new-style-engage-1,,,add,Having a signature look you dress to every day,exp-choosing-style,Dressing in a style you love,,identity,,,current,
+new-style-engage-3,,,add,"Hunting for pieces (thrifting, vintage, markets)",exp-choosing-style,Dressing in a style you love,,identity,,,current,
+new-family-time-1,,,add,Day trips / outings,exp-family-time,Family outings / quality time,Bonds,,,,current,
+new-family-time-2,,,add,Family meals,exp-family-time,Family outings / quality time,Bonds; Nourishment,,,,current,
+new-family-time-3,,,add,Holidays together,exp-family-time,Family outings / quality time,Bonds; Leisure,,,,current,
+new-extended-fast,,,add,Extended fast,new-fasting,Fasting,Nourishment,,,,current,
+new-intermittent-fasting,,,add,Intermittent fasting,new-fasting,Fasting,Nourishment,,,,current,
+new-consulting-advising,,,add,Consulting / advising,new-freelancing,Freelancing / client work,,money making,,,current,
+new-managing-ongoing-clients,,,add,Managing ongoing clients,new-freelancing,Freelancing / client work,,money making,,,current,
+new-project-work-for-clients,,,add,Project work for clients,new-freelancing,Freelancing / client work,,money making,,,current,
+new-winning-new-clients,,,add,Winning new clients,new-freelancing,Freelancing / client work,,money making,,,current,
+new-bodywork-1960-3,,,add,Acupuncture,sub-bodywork-1960,Getting a massage / bodywork,,,healing,,current,
+new-bodywork-1960-1,,,add,Massage,sub-bodywork-1960,Getting a massage / bodywork,Movement,,healing,,current,
+new-bodywork-1960-4,,,add,Osteopathy / chiropractic,sub-bodywork-1960,Getting a massage / bodywork,Movement,,healing,,current,
+new-bodywork-physio,,,add,Physiotherapy,sub-bodywork-1960,Getting a massage / bodywork,Movement,,healing,,current,
+new-bodywork-1960-5,,,add,Reiki / energy work,sub-bodywork-1960,Getting a massage / bodywork,,,healing,,current,
+new-disaster-relief,,,add,Disaster relief,new-threat-first-aid,Giving first aid / emergency care,,,threat fixing,,current,
+new-first-aid-cpr,,,add,First aid / CPR,new-threat-first-aid,Giving first aid / emergency care,,,threat fixing,,current,
+new-paramedic-or-ambulance-work,,,add,Paramedic or ambulance work,new-threat-first-aid,Giving first aid / emergency care,,,threat fixing,,current,
+new-meetup-4,,,add,Community dinner / social club,sub-coaching-1937,Going to meetups,Bonds,,,,current,
+new-meetup-1,,,add,"Interest meetup (hobby, language exchange)",sub-coaching-1937,Going to meetups,Bonds,,,,current,
+new-meetup-3,,,add,Networking event / mixer,sub-coaching-1937,Going to meetups,,money making,,,current,
+new-event-welfare-harm-reduction,,,add,Event welfare / harm reduction,new-threat-event-safety,Keeping people safe at events,,,threat fixing,,current,
+new-security-and-crowd-safety,,,add,Security and crowd safety,new-threat-event-safety,Keeping people safe at events,,,threat fixing,,current,
+new-learning-tech-1,,,add,AI tools,exp-learning-tech,Learning new technologies,,making,education,,current,
+new-learning-tech-2,,,add,No-code / automation tools,exp-learning-tech,Learning new technologies,,making,education,,current,
+new-learning-tech-4,,,add,Online tech courses,exp-learning-tech,Learning new technologies,,making,education,,current,
+new-de-escalation,,,add,De-escalation,new-threat-mediating,Mediating conflict,Bonds,,threat fixing,,current,
+new-mediation,,,add,Mediation,new-threat-mediating,Mediating conflict,Bonds,,threat fixing,,current,
+new-restorative-circles,,,add,Restorative circles,new-threat-mediating,Mediating conflict,Bonds,,threat fixing,,current,
+new-audio-making,,,add,Making a podcast / audiobook,sub-audio-2005,Podcasts / audiobooks,,making,,,current,
+new-building-a-financial-safety-net,,,add,Building a financial safety net,new-threat-preparing,Preparing for emergencies,,,threat fixing,,current,
+new-digital-security,,,add,Digital security,new-threat-preparing,Preparing for emergencies,,,threat fixing,,current,
+new-emergency-preparedness,,,add,Emergency preparedness,new-threat-preparing,Preparing for emergencies,,,threat fixing,,current,
+new-quilting-2,,,add,Knitting / crochet,exp-quilting,Quilting / textile crafts,Leisure,making,,,current,
+new-quilting-1,,,add,Quilting,exp-quilting,Quilting / textile crafts,Leisure,making,,,current,
+new-quilting-3,,,add,Weaving,exp-quilting,Quilting / textile crafts,Leisure,making,,,current,
+new-firefighting,,,add,Firefighting,new-threat-rescue,Rescuing people,,,threat fixing,,current,
+new-lifeguarding-surf-lifesaving,,,add,Lifeguarding / surf lifesaving,new-threat-rescue,Rescuing people,,,threat fixing,,current,
+new-search-and-rescue,,,add,Search and rescue,new-threat-rescue,Rescuing people,,,threat fixing,,current,
+new-sleep-2017-1,,,add,Napping,sub-sleep-2017,Rest / sleep,Sleep,,,,current,
+new-sleep-2017-3,,,add,Wind-down / sleep routine,sub-sleep-2017,Rest / sleep,Sleep,,,,current,
+new-sewing-2,,,add,Alterations / tailoring,exp-sewing,Sewing / tailoring,Leisure,making,,,current,
+new-sewing-4,,,add,Embroidery,exp-sewing,Sewing / tailoring,Leisure,making,,,current,
+new-sewing-1,,,add,Garment sewing,exp-sewing,Sewing / tailoring,Leisure,making,,,current,
+new-somatic-2010-1,,,add,Somatic experiencing session,sub-somatic-2010,Somatic experiencing / body-based healing,,,healing,,current,
+new-somatic-2010-3,,,add,Somatic movement class,sub-somatic-2010,Somatic experiencing / body-based healing,Movement,,healing,,current,
+new-somatic-2010-2,,,add,TRE / shaking,sub-somatic-2010,Somatic experiencing / body-based healing,Movement,,healing,,current,
+new-campaigning,,,add,Campaigning,new-threat-standing-up,Standing up for people,,,threat fixing,,current,
+new-defending-rights,,,add,Defending rights,new-threat-standing-up,Standing up for people,,,threat fixing,,current,
+new-exposing-wrongdoing,,,add,Exposing wrongdoing,new-threat-standing-up,Standing up for people,,,threat fixing,,current,
+new-standing-up-for-someone,,,add,Standing up for someone,new-threat-standing-up,Standing up for people,,,threat fixing,,current,
+new-taichi-2000-2,,,add,Qigong,sub-taichi-2000,Tai chi / qigong,Movement,,,,current,
+new-taichi-2000-1,,,add,Tai chi,sub-taichi-2000,Tai chi / qigong,Movement,,,,current,
+new-art-galleries,,,add,Art galleries,new-visiting-museums-galleries,Visiting museums / galleries,Leisure,,,,current,
+new-immersive-exhibitions,,,add,Immersive exhibitions,new-visiting-museums-galleries,Visiting museums / galleries,Leisure,,,,current,
+new-museums-history-science,,,add,"Museums (history, science)",new-visiting-museums-galleries,Visiting museums / galleries,Leisure,,,,current,
+fmt-vuln-circle,Men's / women's sharing circle,exp-vulnerable-convo,relabel,Sharing circle (men's / women's / group),exp-vulnerable-convo,Vulnerable conversation,Bonds,,healing,,current,
+new-walking-1,,,add,Daily walk,exp-walking,Walking,Movement,,,,current,
+fmt-ma-self-defence,Women's self-defence,sub-safety-1400b,drop: fold into another sub node,Self-defence (Krav Maga),,Martial arts / combat sports,,,,fmt-ma-krav-maga,decided by Claude from a Huzz ruling; not seen by Huzz,A variant of the same experience
+fmt-ftable-chefs-table,Chef's table / private dining,sub-regen-1971,drop: fold into another sub node,Restaurants / tasting menus,,Eating out / trying new food,,,,fmt-ftable-restaurant,decided by Claude from a Huzz ruling; not seen by Huzz,Huzz merged Restaurants and Tasting menu / chef's table into one sub node

@@ -15,7 +15,8 @@ import { supabase } from '../lib/supabaseClient'
 import { useAudioRecorder } from '../hooks/useAudioRecorder'
 import { transcribeAudio } from '../lib/deepgramClient'
 import { processStage } from '../lib/stemProcessing'
-import { getStemsForStage, EXPERIENCE_ACTIVITIES } from '../data/voiceStems'
+import { getStemsForStage } from '../data/voiceStems'
+import { TAXONOMY_ACTIVITIES } from '../lib/taxonomyConfig'
 import { getArchetype } from '../data/essenceArchetypes'
 import { getVoice } from '../data/protectiveVoices'
 import ExperienceGameLive from '../components/ExperienceGameLive'
@@ -2439,7 +2440,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 Activities will appear one at a time. For each one, say <strong>&quot;fun&quot;</strong> or <strong>&quot;not fun&quot;</strong> (or yes/no). Go fast. Trust your gut.
               </p>
               <p className="vs-exp-intro-sub">
-                {EXPERIENCE_ACTIVITIES.length} activities. About 4 minutes.
+                {TAXONOMY_ACTIVITIES.length} activities. About 4 minutes.
               </p>
             </div>
             <div className="vs-bottom-action">
@@ -2455,7 +2456,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         {/* EXPERIENCE GAME LIVE — one at a time */}
         {screen === 'exp_live' && (
           <ExperienceGameLive
-            activities={EXPERIENCE_ACTIVITIES}
+            activities={TAXONOMY_ACTIVITIES}
             onComplete={(results) => {
               setStage5Results(results)
               stage5ResultsRef.current = results

@@ -23,54 +23,52 @@ import { useAuth } from '../auth/AuthProvider'
 import { supabase } from '../lib/supabaseClient'
 import careerModelsData from '../../public/data/careerModels.json'
 
-// Problem categoryId → branch mapping (from wheel taxonomy)
+// Problem categoryId → group mapping (taxonomy groups)
 const PROBLEM_BRANCH_MAP = {
   kids_deserved_better: ['healing', 'bonds'],
   pain_not_believed: ['healing'],
   minds_hurting: ['healing', 'bonds'],
-  money_stress: ['tools', 'status'],
+  money_stress: ['money_making', 'identity'],
   lonely_disconnected: ['bonds', 'healing'],
-  feeling_stupid: ['tools', 'status'],
-  work_treated_nothing: ['status'],
+  feeling_stupid: ['making', 'identity'],
+  work_treated_nothing: ['identity'],
   work_hollows: ['healing', 'movement'],
-  teams_leaders_broken: ['status', 'tools'],
-  world_losing: ['fire', 'threat'],
-  people_treated_unfairly: ['healing', 'status', 'bonds'],
-  feeling_lost: ['healing', 'story'],
-  voice_taken: ['healing', 'story'],
-  life_not_yours: ['healing', 'story'],
+  teams_leaders_broken: ['identity', 'making'],
+  world_losing: ['threat_fixing'],
+  people_treated_unfairly: ['healing', 'bonds'],
+  feeling_lost: ['healing', 'leisure'],
+  voice_taken: ['healing', 'making'],
+  life_not_yours: ['healing', 'identity'],
 }
 
-// Career label → branch keyword matching
+// Career label → group keyword matching (taxonomy groups)
 const CAREER_BRANCH_KEYWORDS = {
-  healing: ['coach', 'therapist', 'healer', 'breathwork', 'wellness', 'nervous system', 'transformation', 'workshop facilitator', 'personal transformation'],
-  story: ['teacher', 'speaker', 'writer', 'content', 'keynote', 'author', 'storytell', 'seminar', 'curriculum', 'education'],
-  tools: ['developer', 'engineer', 'builder', 'coder', 'software', 'tech', 'ai ', 'coding', 'startup'],
-  bonds: ['event', 'host', 'facilitator', 'community', 'festival', 'retreat', 'circle', 'gathering'],
-  movement: ['athlete', 'fitness', 'movement', 'dance', 'sport', 'physical', 'travel', 'tuk tuk', 'game host'],
-  status: ['designer', 'brand', 'stylist', 'creative', 'fashion', 'luxury', 'image'],
+  movement: ['athlete', 'fitness', 'movement', 'dance', 'sport', 'physical', 'tuk tuk', 'game host'],
+  bonds: ['event', 'host', 'facilitator', 'community', 'festival', 'circle', 'gathering'],
+  leisure: ['game', 'music', 'improv', 'comedy', 'play', 'fun', 'travel'],
   nourishment: ['chef', 'nutrition', 'farm', 'food', 'cook', 'diet', 'restaurant'],
-  shelter: ['architect', 'property', 'interior', 'real estate', 'housing', 'building'],
-  fire: ['energy', 'sustainability', 'climate', 'solar', 'power'],
-  threat: ['security', 'police', 'military', 'safety', 'defense'],
-  play: ['game', 'sport', 'music', 'festival', 'creative', 'improv', 'comedy', 'play', 'fun'],
-  rest: ['sleep', 'rest', 'dream', 'meditation', 'retreat', 'recovery', 'stillness', 'sabbatical'],
+  sleep: ['sleep', 'dream', 'recovery', 'stillness'],
+  making: ['developer', 'engineer', 'builder', 'coder', 'software', 'tech', 'ai ', 'coding', 'startup', 'teacher', 'speaker', 'writer', 'content', 'keynote', 'author', 'storytell', 'architect', 'interior', 'creative'],
+  money_making: ['freelanc', 'sales', 'invest', 'trading', 'e-commerce', 'store', 'bookkeep', 'financial'],
+  identity: ['designer', 'brand', 'stylist', 'fashion', 'luxury', 'image'],
+  place: ['property', 'real estate', 'housing', 'building', 'retreat'],
+  healing: ['coach', 'therapist', 'healer', 'breathwork', 'wellness', 'nervous system', 'transformation', 'workshop facilitator', 'personal transformation', 'meditation', 'sabbatical', 'rest'],
+  threat_fixing: ['security', 'police', 'military', 'safety', 'defense', 'first aid', 'rescue'],
 }
 
-// Skill cluster label → branch keyword matching
+// Skill cluster label → group keyword matching (taxonomy groups)
 const SKILL_BRANCH_KEYWORDS = {
-  healing: ['transform', 'healing', 'emotional', 'subconscious', 'alchemist', 'nervous system', 'therapy'],
   movement: ['movement', 'dance', 'embodied', 'physical', 'presence'],
   bonds: ['community', 'experience', 'facilitat', 'event', 'catalyst', 'joy', 'connect'],
-  story: ['storytell', 'teaching', 'writing', 'present', 'speak', 'narrative', 'guide'],
-  tools: ['build', 'innovation', 'startup', 'coding', 'visionary', 'architect', 'creator'],
-  status: ['brand', 'design', 'creative', 'identity', 'style'],
+  leisure: ['play', 'game', 'sport', 'music', 'improv', 'comedy', 'fun', 'festival'],
   nourishment: ['nutrition', 'food', 'chef', 'cook'],
-  shelter: ['architect', 'space', 'interior'],
-  fire: ['energy', 'sustainability'],
-  threat: ['security', 'resilience', 'protect'],
-  play: ['play', 'game', 'sport', 'music', 'improv', 'comedy', 'fun', 'festival'],
-  rest: ['rest', 'sleep', 'dream', 'meditat', 'stillness', 'recovery', 'retreat'],
+  sleep: ['sleep', 'dream', 'stillness', 'recovery'],
+  making: ['build', 'innovation', 'startup', 'coding', 'visionary', 'architect', 'creator', 'storytell', 'teaching', 'writing', 'present', 'speak', 'narrative', 'guide'],
+  money_making: ['freelanc', 'sales', 'invest', 'trading', 'store', 'bookkeep'],
+  identity: ['brand', 'design', 'creative', 'identity', 'style'],
+  place: ['space', 'interior', 'property'],
+  healing: ['transform', 'healing', 'emotional', 'subconscious', 'alchemist', 'nervous system', 'therapy', 'meditat', 'rest', 'retreat'],
+  threat_fixing: ['security', 'resilience', 'protect', 'rescue', 'first aid'],
 }
 
 function matchCareerToBranches(label) {
@@ -137,7 +135,7 @@ export function useBranchScoring() {
 
         // ── Score accumulation ──
         const scores = {}
-        const ALL_BRANCHES = ['movement', 'nourishment', 'tools', 'status', 'bonds', 'shelter', 'story', 'fire', 'healing', 'threat', 'play', 'rest']
+        const ALL_BRANCHES = ['movement', 'bonds', 'leisure', 'nourishment', 'sleep', 'making', 'money_making', 'identity', 'place', 'healing', 'threat_fixing']
         ALL_BRANCHES.forEach(b => { scores[b] = 0 })
 
         const addScore = (branch, weight) => {

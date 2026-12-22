@@ -1,7 +1,6 @@
 import React, { useState, useMemo, useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { PRIMALS, INDUSTRIES, industryNodes } from '../lib/ruleBreakTreeData'
-import { isCoreNode, getExperienceLabel } from '../lib/experienceDomeConfig'
+import { buildTaxonomyBranches } from '../lib/taxonomyConfig'
 import { useAuth } from '../auth/AuthProvider'
 import { useDomeData } from '../hooks/useDomeData'
 import { hapticLight, hapticSuccess } from '../lib/haptics'
@@ -11,35 +10,11 @@ const NS_STATES = ['vibe_rise', 'fun', 'growth_edge', 'pressure', 'bored']
 const NS_LABELS = { vibe_rise: 'Love it', fun: "It's fun", growth_edge: 'Growth edge', pressure: 'Stresses me', bored: 'Bored by it' }
 const NS_ICONS = { vibe_rise: '✦', fun: '○', growth_edge: '↗', pressure: '◇', bored: '—' }
 
-// Build ordered primal data with their core nodes
-function buildPrimalCards() {
-  return PRIMALS.map(primal => {
-    const nodes = industryNodes
-      .filter(n => {
-        if (!isCoreNode(n.id)) return false
-        const ind = INDUSTRIES[n.branch]
-        return ind && ind.primal === primal.id
-      })
-      .map(n => ({
-        id: n.id,
-        label: getExperienceLabel(n.id, n.label),
-      }))
-
-    return {
-      id: primal.id,
-      label: primal.label,
-      color: primal.color,
-      desc: primal.desc,
-      nodes,
-    }
-  }).filter(p => p.nodes.length > 0)
-}
-
 export default function ExperienceDomeOnboarding() {
   const navigate = useNavigate()
   const { user } = useAuth()
   const { bulkSetStates } = useDomeData(user?.id)
-  const primalCards = useMemo(buildPrimalCards, [])
+  const primalCards = useMemo(buildTaxonomyBranches, [])
   const [currentIndex, setCurrentIndex] = useState(0)
   const [ratings, setRatings] = useState({})
   const [exiting, setExiting] = useState(false)
