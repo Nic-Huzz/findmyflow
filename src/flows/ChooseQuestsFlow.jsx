@@ -42,7 +42,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
     return () => document.body.classList.remove('hide-toolbar')
   }, [])
 
-  const [step, setStep] = useState(STEPS.DREAM_LOCATION)
+  const [step, setStep] = useState(STEPS.INTRO)
   const [essenceArchetype, setEssenceArchetype] = useState(null)
   const [dreamLocation, setDreamLocation] = useState(null)
 
@@ -113,7 +113,7 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
       return {
         ...path,
         domeNodeIds: domeIds,
-        earningPreview: domeIds.length ? getEarningPreview(domeIds, dreamLocation) : null,
+        earningPreview: domeIds.length ? getEarningPreview(domeIds, null) : null,
       }
     })
   }
@@ -369,7 +369,6 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
           format_picks: questFormats.length ? questFormats : null,
           protective_voice: detectedVoice,
           dome_node_ids: path.domeNodeIds?.length ? path.domeNodeIds : null,
-          dream_location: dreamLocation,
         }).select('id').single()
 
         const questId = newQuest?.id
@@ -810,8 +809,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
                   {path.earningPreview && (
                     <EarningPreviewCard
                       preview={path.earningPreview}
-                      locationLabel={dreamLocation ? LIVING_COSTS[dreamLocation]?.label : null}
-                      locationKey={dreamLocation}
+                      locationLabel={null}
+                      locationKey={null}
                     />
                   )}
                 </div>
