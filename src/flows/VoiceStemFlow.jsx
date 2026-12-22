@@ -1888,7 +1888,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         }
 
       } else if (stageIndex === 1 && layerIndex === 0) {
-        // Stage 2 layer 2 — extract prediction
+        // Stage 2 layer 1 — extract prediction
+        // Layer 2 (origin tracing) skipped in merged onboarding — moves to future pacing
         const results = await processStage(2, transcripts, { selectedExpression })
         setStage2Results(results)
         saveSession({ stage2Transcripts: transcriptsRef.current, stage2Results: results })
@@ -1897,9 +1898,10 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         if (predictions.length > 0) {
           setScreen('selection_2')
         } else if (singlePrediction) {
-          // Single prediction returned — auto-confirm and move to layer 3
+          // Single prediction — auto-confirm and skip to results
           setConfirmedPrediction(singlePrediction)
-          beginStage({ stageIndex: 1, layerIndex: 1 })
+          saveSession({ confirmedPrediction: singlePrediction })
+          setScreen('results_2')
         } else {
           // Fallback
           setScreen('selection_2')
@@ -2022,8 +2024,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     const label = typeof option === 'string' ? option : option.label || option.text || String(option)
     setConfirmedPrediction(label)
     saveSession({ confirmedPrediction: label })
-    // Start layer 3
-    setTimeout(() => beginStage({ stageIndex: 1, layerIndex: 1 }), 400)
+    // Skip Layer 2 — go straight to results
+    setTimeout(() => setScreen('results_2'), 400)
   }
 
   // ── Error retry ────────────────────────────────────────────────
