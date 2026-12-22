@@ -113,6 +113,17 @@
   color: var(--text-muted);
 }
 
+/* Be It / Live There percentage display (global health strip) */
+.game-home-health-pct {
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* Live Well bars */
 .game-home-live-well-bars {
   display: flex;
