@@ -8,11 +8,18 @@ export default function useAmbitionMilestones(userId) {
   const [tasks, setTasks] = useState([])
   const [locks, setLocks] = useState([])
   const [quests, setQuests] = useState([])
-  const [selectedQuestId, setSelectedQuestId] = useState(null)
+  const [selectedQuestId, setSelectedQuestIdRaw] = useState(() => {
+    try { return localStorage.getItem('ambition_selected_quest') || null } catch { return null }
+  })
   const [loading, setLoading] = useState(true)
   const [seeded, setSeeded] = useState(false)
   const hasAutoSelected = useRef(false)
   const togglingRef = useRef(new Set())
+
+  const setSelectedQuestId = useCallback((id) => {
+    setSelectedQuestIdRaw(id)
+    try { if (id) localStorage.setItem('ambition_selected_quest', id); else localStorage.removeItem('ambition_selected_quest') } catch {}
+  }, [])
 
   // Fetch all quests for path picker
   const fetchQuests = useCallback(async () => {
@@ -25,9 +32,15 @@ export default function useAmbitionMilestones(userId) {
       .eq('is_current_job', false)
       .order('created_at', { ascending: true })
     setQuests(data || [])
-    // Auto-select first quest on initial load only
+    // Auto-select: use saved quest if still valid, otherwise first quest
     if (!hasAutoSelected.current && data?.length > 0) {
-      setSelectedQuestId(data[0].id)
+      let saved = null
+      try { saved = localStorage.getItem('ambition_selected_quest') } catch {}
+      if (saved && data.some(q => q.id === saved)) {
+        setSelectedQuestIdRaw(saved)
+      } else {
+        setSelectedQuestId(data[0].id)
+      }
       hasAutoSelected.current = true
     }
   }, [userId])
@@ -72,13 +85,17 @@ export default function useAmbitionMilestones(userId) {
     const questIds = new Set(milestones.filter(m => m.quest_id).map(m => m.quest_id))
     const unseeded = quests.filter(q => !questIds.has(q.id))
 
-    if (unseeded.length > 0 || milestones.filter(m => !m.quest_id).length === 0) {
+    // Check if all 4 global types exist (live_well, regulate, be_it, live_there)
+    const globalTypes = new Set(milestones.filter(m => !m.quest_id).map(m => m.milestone_type))
+    const EXPECTED_GLOBALS = 4 // live_well, regulate, be_it, live_there — count matches GLOBAL_TYPES in ambitionService.js
+    const missingGlobals = globalTypes.size < EXPECTED_GLOBALS
+
+    if (unseeded.length > 0 || missingGlobals) {
       (async () => {
         for (const q of unseeded) {
           await seedMilestonesForQuest(userId, q.id)
         }
-        // Ensure globals exist
-        if (milestones.filter(m => !m.quest_id).length === 0) {
+        if (missingGlobals) {
           await seedGlobalMilestones(userId)
         }
         setSeeded(true)
