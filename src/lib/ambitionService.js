@@ -1,8 +1,8 @@
 import { supabase } from './supabaseClient'
 import { MILESTONE_STARTERS } from '../data/ambitionStarters'
 
-const PER_PATH_TYPES = ['be_it', 'live_there', 'master_it', 'get_paid']
-const GLOBAL_TYPES = ['live_well', 'regulate']
+const PER_PATH_TYPES = ['master_it', 'get_paid']
+const GLOBAL_TYPES = ['live_well', 'regulate', 'be_it', 'live_there']
 
 /**
  * Seed milestones + standard starter tasks for a quest.
@@ -25,7 +25,7 @@ export async function seedMilestonesForQuest(userId, questId) {
 }
 
 /**
- * Seed global milestones (live_well, regulate). Call once per user.
+ * Seed global milestones (live_well, regulate, be_it, live_there). Call once per user.
  * Note: Cannot use upsert for NULL quest_id — PostgreSQL treats NULLs as distinct
  * in UNIQUE constraints. The partial unique index prevents duplicates at DB level,
  * but Supabase's onConflict won't match it. So we check existence first.
@@ -135,17 +135,24 @@ async function incrementTierTask(taskId, increment, { useMax = false, currentCou
 export async function reinforceFromMove(move, userId) {
   if (!move || !userId) return []
 
-  // 1. Fetch milestones for this quest
-  const { data: milestones } = await supabase
+  // 1. Fetch milestones for this quest AND global milestones
+  const { data: questMilestones } = await supabase
     .from('ambition_milestones')
     .select('id, milestone_type')
     .eq('user_id', userId)
     .eq('quest_id', move.quest_id)
 
-  if (!milestones || milestones.length === 0) return []
+  const { data: globalMilestones } = await supabase
+    .from('ambition_milestones')
+    .select('id, milestone_type')
+    .eq('user_id', userId)
+    .is('quest_id', null)
+
+  const allMilestones = [...(questMilestones || []), ...(globalMilestones || [])]
+  if (allMilestones.length === 0) return []
 
   const milestoneByType = {}
-  for (const ms of milestones) {
+  for (const ms of allMilestones) {
     milestoneByType[ms.milestone_type] = ms.id
   }
 
