@@ -22,8 +22,8 @@ const TYPE_TO_COL = {
   live_there: 'live-there',
 }
 
-// Column render order — per-quest only; be_it/live_there moved to global health strip
-const COLUMNS = ['master_it', 'get_paid']
+// Column render order — all 4 milestone types as equalizer bars
+const COLUMNS = ['be_it', 'master_it', 'get_paid', 'live_there']
 
 function computeProgress(milestoneId, getTasksForMilestone) {
   const mTasks = getTasksForMilestone(milestoneId)
@@ -323,28 +323,6 @@ export default function GameHome({ ambition, userId }) {
           <div className="game-home-health-label">Regulate</div>
         </div>
 
-        {/* Be It (global) */}
-        <div className="game-home-health-section" onClick={() => togglePanel('be_it')}>
-          <div className="game-home-health-pct" style={{ color: 'var(--color-pink, #FF3CAC)' }}>
-            {(() => {
-              const m = ambition.getActiveMilestones().find(ms => ms.milestone_type === 'be_it' && !ms.quest_id)
-              return m ? computeProgress(m.id, ambition.getTasksForMilestone) + '%' : '--'
-            })()}
-          </div>
-          <div className="game-home-health-label">Be It</div>
-        </div>
-
-        {/* Live There (global) */}
-        <div className="game-home-health-section" onClick={() => togglePanel('live_there')}>
-          <div className="game-home-health-pct" style={{ color: 'var(--color-teal, #00D4AA)' }}>
-            {(() => {
-              const m = ambition.getActiveMilestones().find(ms => ms.milestone_type === 'live_there' && !ms.quest_id)
-              return m ? computeProgress(m.id, ambition.getTasksForMilestone) + '%' : '--'
-            })()}
-          </div>
-          <div className="game-home-health-label">Live There</div>
-        </div>
-
         {/* Streak */}
         <div className="game-home-health-section">
           <div className="game-home-streak-badge">
@@ -460,7 +438,7 @@ export default function GameHome({ ambition, userId }) {
       </div>
 
       {/* ——— Detail Panels — per-quest + global identity/location ——— */}
-      {[...COLUMNS, 'be_it', 'live_there'].map(type => {
+      {COLUMNS.map(type => {
         const cfg = MILESTONE_CONFIG[type]
         const milestone = getMilestoneByType(type)
         const isOpen = activePanel === type
