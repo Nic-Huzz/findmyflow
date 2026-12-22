@@ -339,6 +339,26 @@ export default function GroanCompletionModal({ challenge, userId, onComplete, on
             {!isMoneyMap && (
               <button className="gcm-back-btn" onClick={() => { clearTimeout(advanceTimer.current); setScreen(2) }}>&larr;</button>
             )}
+
+            {/* Resistance reframe — contextual copy based on aftertaste + gap */}
+            {!isMoneyMap && (() => {
+              const exp = challenge?.experienced_difficulty
+              const pred = challenge?.predicted_difficulty || challenge?.preaction_difficulty
+              const harderThanExpected = exp && pred && exp > pred
+              const easierThanExpected = exp && pred && exp < pred
+
+              if (aftertaste === 'no') {
+                return <p className="gcm-reframe">That's not failure. That's redirection. Your body is saying: not this path. The flow is somewhere else.</p>
+              }
+              if (aftertaste === 'yes' && easierThanExpected) {
+                return <p className="gcm-reframe">This was easier than you thought. That's your flow. When it's yours, it's easy.</p>
+              }
+              if (harderThanExpected) {
+                return <p className="gcm-reframe">The fact that it was harder means you went further than your dome knew you could. That's not a loss. That's your edge expanding.</p>
+              }
+              return null
+            })()}
+
             <h2 className="gcm-title">Did a protective voice show up before or during?</h2>
             <div className="gcm-wahoo-options gcm-voice-grid">
               {voices.map(v => (

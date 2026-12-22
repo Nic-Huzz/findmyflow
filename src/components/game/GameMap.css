@@ -216,6 +216,56 @@
 .game-map-trunk-dot.be_it     { background: var(--accent-primary); }
 .game-map-trunk-dot.live_there{ background: var(--teal); }
 
+/* ── 62 Counter (escape velocity) ────────────────────────────── */
+.game-map-62 {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  padding: 24px 20px 14px;
+  background: linear-gradient(to top, rgba(10, 8, 18, 0.95) 0%, rgba(10, 8, 18, 0.7) 60%, transparent 100%);
+}
+
+.game-map-62-bar {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--bg-muted);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.game-map-62-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent-gold);
+  transition: width 0.6s ease-out;
+}
+
+.game-map-62-text {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.game-map-62-count {
+  font-weight: 700;
+  color: var(--accent-gold);
+  font-size: 15px;
+}
+
+.game-map-62-of {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.game-map-62-label {
+  color: var(--text-faint);
+  margin-left: 8px;
+  font-style: italic;
+}
+
 .game-map-trunk-count {
   font-size: 11px;
   color: var(--text-faint);
@@ -500,4 +550,89 @@
 
 .game-map-fab:active {
   transform: scale(0.92);
+}
+
+/* ── Stats button in header ──────────────────────────────────── */
+.game-map-stats-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  padding: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s, background 0.15s;
+}
+.game-map-stats-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-muted);
+}
+
+/* ── Progress overlay ────────────────────────────────────────── */
+.game-map-progress-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  animation: game-map-fade-in 0.2s ease-out;
+}
+
+.game-map-progress-panel {
+  position: absolute;
+  inset: 0;
+  background: var(--bg-page);
+  display: flex;
+  flex-direction: column;
+  animation: game-map-slide-up 0.3s ease-out;
+}
+
+.game-map-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+  flex-shrink: 0;
+}
+
+.game-map-progress-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--text-primary);
+}
+
+.game-map-progress-close {
+  background: var(--bg-muted);
+  border: none;
+  color: var(--text-secondary);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+.game-map-progress-close:hover {
+  background: var(--bg-input);
+}
+
+.game-map-progress-scroll {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@keyframes game-map-slide-up {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes game-map-fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }

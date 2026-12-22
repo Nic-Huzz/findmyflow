@@ -442,12 +442,12 @@ function ReflectionItem({ item, challengeId, userId, reflectionData, onSaved }) 
 }
 // ── End reflection sub-components ─────────────────────────────────────────────
 
-export default function ProgressTab({ userId }) {
+export default function ProgressTab({ userId, gameMode }) {
   const navigate = useNavigate()
   const [heroStage, setHeroStage] = useState(0)
   const [matrixData, setMatrixData] = useState(null)
   const [loading, setLoading] = useState(true)
-  const [showStages, setShowStages] = useState(false)
+  const [showStages, setShowStages] = useState(!!gameMode)
   const [directionComplete, setDirectionComplete] = useState(false)
 
   // Data availability flags
@@ -1032,11 +1032,13 @@ export default function ProgressTab({ userId }) {
 
       {/* ═══ HERO CARD ═══ */}
       <div className="pt-hero">
+        {!gameMode && (
         <StageCard heroStage={heroStage} directionComplete={directionComplete}>
           <button className="sc-journey-toggle" onClick={() => setShowStages(!showStages)}>
             {showStages ? 'Hide map' : 'See your journey'} {showStages ? '▴' : '▾'}
           </button>
         </StageCard>
+        )}
 
         {/* ═══ Expandable Journey Quadrant Map ═══ */}
         {showStages && (
@@ -1198,7 +1200,7 @@ export default function ProgressTab({ userId }) {
       </div>
 
       {/* ═══ ONBOARDING BANNER ═══ */}
-      {!allSetupDone && (
+      {!gameMode && !allSetupDone && (
         <div className="pt-onboarding-banner">
           <div className="pt-onboarding-title">Complete your onboarding</div>
           <button className="pt-cta pt-cta-purple" onClick={() => window.open('https://cal.com/nichuzz/onboarding', '_blank')}>
@@ -1214,7 +1216,7 @@ export default function ProgressTab({ userId }) {
       <ZoneCalSection userId={userId} userEmail={userEmail} hasEssence={hasEssence} />
 
       {/* ═══ ESSENCE CARD ═══ */}
-      {hasEssence && essenceData && (
+      {!gameMode && hasEssence && essenceData && (
         <>
           <div className="pt-bridge"><span className="pt-bridge-text">you are...</span></div>
           <div className="pt-essence-card">
@@ -1464,7 +1466,7 @@ export default function ProgressTab({ userId }) {
       )}
 
       {/* ═══ EVIDENCE SECTION ═══ */}
-      {allSetupDone && (
+      {!gameMode && allSetupDone && (
         <>
           <div className="pt-bridge">
             <span className="pt-bridge-text">
@@ -1582,7 +1584,7 @@ export default function ProgressTab({ userId }) {
       )}
 
       {/* ═══ INCOME CARD (Stage 8+) ═══ */}
-      {heroStage >= 8 && incomeData && essenceData && (
+      {!gameMode && heroStage >= 8 && incomeData && essenceData && (
         <>
           <div className="pt-bridge">
             <span className="pt-bridge-text">the {essenceData.name} is earning from what they love.</span>
@@ -1615,7 +1617,7 @@ export default function ProgressTab({ userId }) {
       )}
 
       {/* ═══ SETUP CHECKLIST (during onboarding) ═══ */}
-      {!allSetupDone && (
+      {!gameMode && !allSetupDone && (
         <>
           <div className="pt-bridge"><span className="pt-bridge-text">your setup so far.</span></div>
           <div className="pt-checklist">

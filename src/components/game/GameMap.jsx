@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import MoveCreator from './MoveCreator'
 import PostMoveScorer from './PostMoveScorer'
+import ProgressTab from '../ProgressTab'
 import './GameMap.css'
 import './MoveCreator.css'
 
@@ -420,6 +421,7 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
   const [selectedGem, setSelected]  = useState(null)
   const [showCreator, setShowCreator] = useState(false)
   const [showPostScorer, setShowPostScorer] = useState(null) // move object or null
+  const [showProgress, setShowProgress] = useState(false)
   const [zoom, setZoom]             = useState(1)
   const [pan, setPan]               = useState({ x: 0, y: 0 })
   const svgWrapRef = useRef(null)
@@ -506,6 +508,11 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
     if (g.quest_id) questCounts[g.quest_id] = (questCounts[g.quest_id] || 0) + 1
   })
 
+  // 62 counter — completed moves for selected quest
+  const ESCAPE_VELOCITY = 62
+  const questCompletedCount = allGems.filter(g => g.quest_id === questId && g.state === 'completed').length
+  const questLabel = (quests || []).find(q => q.id === questId)?.label
+
   const handleFilterClick = (filterId) => {
     setFilter(filterId)
     setSelected(null)
@@ -545,6 +552,17 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
       {/* Floating header */}
       <div className="game-map-header">
         <div className="game-map-title">Map</div>
+        <button
+          className="game-map-stats-btn"
+          onClick={() => setShowProgress(true)}
+          aria-label="View progress"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <rect x="2" y="10" width="4" height="8" rx="1" fill="currentColor" opacity="0.6"/>
+            <rect x="8" y="6" width="4" height="12" rx="1" fill="currentColor" opacity="0.8"/>
+            <rect x="14" y="2" width="4" height="16" rx="1" fill="currentColor"/>
+          </svg>
+        </button>
       </div>
 
       {/* Filter chips */}
@@ -656,34 +674,41 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
         </div>
       )}
 
-      {/* Summary strip */}
-      <div className="game-map-summary">
-        <div className="game-map-summary-text">
-          <strong>{totalCount}</strong> moves:{' '}
-          <strong>{completedCount}</strong> completed,{' '}
-          <strong>{activeCount}</strong> active,{' '}
-          <strong>{ghostCount}</strong> ghost
+      {/* 62 Counter — escape velocity */}
+      {questId && (
+        <div className="game-map-62">
+          <div className="game-map-62-bar">
+            <div
+              className="game-map-62-fill"
+              style={{ width: `${Math.min(100, (questCompletedCount / ESCAPE_VELOCITY) * 100)}%` }}
+            />
+          </div>
+          <div className="game-map-62-text">
+            <span className="game-map-62-count">{questCompletedCount}</span>
+            <span className="game-map-62-of">/{ESCAPE_VELOCITY}</span>
+            <span className="game-map-62-label">
+              {questCompletedCount >= ESCAPE_VELOCITY
+                ? 'Escape velocity reached'
+                : questCompletedCount < 20
+                  ? 'No judging yet'
+                  : questCompletedCount < 40
+                    ? 'Gravity is still pulling'
+                    : 'Almost weightless'}
+            </span>
+          </div>
         </div>
-        <div className="game-map-trunk-dots">
-          {(quests || []).map(q => (
-            questCounts[q.id] > 0 && (
-              <span key={q.id} style={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-                <span className="game-map-trunk-dot" style={{ background: questColorMap[q.id] }} />
-                <span className="game-map-trunk-count">{q.label.split(' ')[0]}</span>
-              </span>
-            )
-          ))}
-        </div>
-      </div>
+      )}
 
       {/* FAB — create new move */}
-      <button
-        className="game-map-fab"
-        onClick={() => setShowCreator(true)}
-        aria-label="Create new move"
-      >
-        +
-      </button>
+      {!showProgress && (
+        <button
+          className="game-map-fab"
+          onClick={() => setShowCreator(true)}
+          aria-label="Create new move"
+        >
+          +
+        </button>
+      )}
 
       {/* Move creation flow */}
       {showCreator && (
@@ -716,6 +741,27 @@ export default function GameMap({ questId, bigAmbition, userId, quests }) {
           }}
           onClose={() => setShowPostScorer(null)}
         />
+      )}
+
+      {/* Progress overlay */}
+      {showProgress && (
+        <div className="game-map-progress-overlay">
+          <div className="game-map-progress-panel">
+            <div className="game-map-progress-header">
+              <span className="game-map-progress-title">Progress</span>
+              <button
+                className="game-map-progress-close"
+                onClick={() => setShowProgress(false)}
+                aria-label="Close progress"
+              >
+                ✕
+              </button>
+            </div>
+            <div className="game-map-progress-scroll">
+              <ProgressTab userId={userId} gameMode />
+            </div>
+          </div>
+        </div>
       )}
     </div>
   )

@@ -242,13 +242,78 @@
   margin-bottom: 20px;
 }
 
-.game-quests-global-label {
+.game-quests-global-label,
+.game-quests-path-label {
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1.2px;
   color: var(--text-faint);
   margin-bottom: 10px;
+}
+
+/* ——— Path picker ——— */
+.game-quests-path-picker {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.game-quests-path-picker-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+  width: 100%;
+}
+
+.game-quests-path-picker-btn:hover {
+  background: var(--bg-muted);
+  border-color: var(--border-input);
+}
+
+.game-quests-path-chevron {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+.game-quests-path-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 200px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  box-shadow: var(--shadow-card);
+  z-index: 20;
+  overflow: hidden;
+}
+
+.game-quests-path-option {
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.game-quests-path-option:hover {
+  background: var(--bg-muted);
+  color: var(--text-primary);
+}
+
+.game-quests-path-option.selected {
+  color: var(--accent-primary);
+  font-weight: 600;
 }
 
 /* ——— Card header area ——— */

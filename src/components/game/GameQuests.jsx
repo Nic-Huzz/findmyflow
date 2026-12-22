@@ -224,12 +224,26 @@ export default function GameQuests({ ambition }) {
   const [selectedQuestForItem, setSelectedQuestForItem] = useState(null)  // quest id chosen in picker
   const level2Ref = useRef(null)
   const [searchParams, setSearchParams] = useSearchParams()
+  const [pathPickerOpen, setPathPickerOpen] = useState(false)
+  const pathPickerRef = useRef(null)
 
   // Animate rings after mount
   useEffect(() => {
     const timer = setTimeout(() => setAnimated(true), 100)
     return () => clearTimeout(timer)
   }, [])
+
+  // Close path picker on outside click
+  useEffect(() => {
+    if (!pathPickerOpen) return
+    function handleClick(e) {
+      if (pathPickerRef.current && !pathPickerRef.current.contains(e.target)) {
+        setPathPickerOpen(false)
+      }
+    }
+    document.addEventListener('mousedown', handleClick)
+    return () => document.removeEventListener('mousedown', handleClick)
+  }, [pathPickerOpen])
 
   // Auto-expand from ?open= deep link (runs once after loading completes)
   const openParam = searchParams.get('open')
@@ -433,6 +447,33 @@ export default function GameQuests({ ambition }) {
         )}
 
         {/* Per-path milestones */}
+        {ambition.quests.length > 0 && (
+          <div className="game-quests-path-picker" ref={pathPickerRef}>
+            <button
+              className="game-quests-path-picker-btn"
+              onClick={() => setPathPickerOpen(o => !o)}
+            >
+              <span>{ambition.quests.find(q => q.id === ambition.selectedQuestId)?.label || 'Select path'}</span>
+              <span className="game-quests-path-chevron">{pathPickerOpen ? '▴' : '▾'}</span>
+            </button>
+            {pathPickerOpen && (
+              <div className="game-quests-path-dropdown">
+                {ambition.quests.map(q => (
+                  <div
+                    key={q.id}
+                    className={`game-quests-path-option${q.id === ambition.selectedQuestId ? ' selected' : ''}`}
+                    onClick={() => {
+                      ambition.setSelectedQuestId(q.id)
+                      setPathPickerOpen(false)
+                    }}
+                  >
+                    {q.label}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
         <div className="game-quests-card-list">
           {cards.map(milestone => {
             const type   = milestone.milestone_type
