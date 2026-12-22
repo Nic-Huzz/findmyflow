@@ -16,6 +16,9 @@ import { hapticLight, hapticSuccess } from '../lib/haptics'
 import DreamLocationPicker from '../components/DreamLocationPicker'
 import EarningPreviewCard from '../components/EarningPreviewCard'
 import { getEarningPreview } from '../lib/earningBandEngine'
+import { getCareerMatches } from '../lib/careerMatchEngine'
+import { computeTimeToFirstDollar } from '../lib/timeToFirstDollar'
+import { getLadderForCareer } from '../data/careerLadders'
 import { LIVING_COSTS } from '../data/livingCosts'
 import './ChooseQuestsFlow.css'
 
@@ -110,10 +113,29 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
         .filter(e => selectedIds.has(e.id))
         .filter(e => drawsText.includes(e.label.toLowerCase()) || pathNameLower.includes(e.label.toLowerCase()))
         .map(e => e.id)
+
+      const earningPreview = domeIds.length ? getEarningPreview(domeIds, null) : null
+
+      // Compute time-to-first-dollar from top career match
+      let timeToFirstDollar = null
+      let ladderType = null
+      if (domeIds.length) {
+        const matches = getCareerMatches(domeIds)
+        const topCareer = matches[0] || null
+        if (topCareer) {
+          const ttfd = computeTimeToFirstDollar(topCareer)
+          timeToFirstDollar = ttfd.label
+          const ladder = getLadderForCareer(topCareer.id)
+          ladderType = ladder?.label || null
+        }
+      }
+
       return {
         ...path,
         domeNodeIds: domeIds,
-        earningPreview: domeIds.length ? getEarningPreview(domeIds, null) : null,
+        earningPreview,
+        timeToFirstDollar,
+        ladderType,
       }
     })
   }
@@ -811,6 +833,8 @@ export default function ChooseQuestsFlow({ onComplete } = {}) {
                       preview={path.earningPreview}
                       locationLabel={null}
                       locationKey={null}
+                      timeToFirstDollar={path.timeToFirstDollar}
+                      ladderType={path.ladderType}
                     />
                   )}
                 </div>

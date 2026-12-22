@@ -90,3 +90,17 @@
   font-style: italic;
   margin-top: 4px;
 }
+
+/* Time to first dollar */
+.epc-row-ttfd {
+  margin-top: 2px;
+}
+
+.epc-value-ttfd {
+  color: var(--color-success);
+}
+
+.epc-tag-ladder {
+  background: var(--accent-primary-bg);
+  color: var(--accent-primary);
+}

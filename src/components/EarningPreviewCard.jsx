@@ -5,7 +5,7 @@ import './EarningPreviewCard.css'
  * Compact earning preview shown on each AI-suggested path in Choose Quests.
  * Shows ranges (not point estimates) because industry hasn't been refined yet.
  */
-export default function EarningPreviewCard({ preview, locationLabel, locationKey }) {
+export default function EarningPreviewCard({ preview, locationLabel, locationKey, timeToFirstDollar, ladderType }) {
   if (!preview) return null
 
   const { soiRange, employedRange, profitablePctRange, gate, startup, businessType, coversLocation, hasBlended } = preview
@@ -78,6 +78,12 @@ export default function EarningPreviewCard({ preview, locationLabel, locationKey
           }
         </div>
       )}
+      {timeToFirstDollar && (
+        <div className="epc-row epc-row-ttfd">
+          <span className="epc-label">Time to first dollar:</span>
+          <span className="epc-value epc-value-ttfd">{timeToFirstDollar}</span>
+        </div>
+      )}
       <div className="epc-tags">
         <span className="epc-tag">{typeLabel}</span>
         <span className={`epc-tag epc-gate-${gate}`}>{gateLabel}</span>
@@ -86,6 +92,9 @@ export default function EarningPreviewCard({ preview, locationLabel, locationKey
             ${startup.cost.toLocaleString()} startup
             {startupLocal && ` (${formatLocalAmount(startupLocal.amount, startupLocal.currency)})`}
           </span>
+        )}
+        {ladderType && (
+          <span className="epc-tag epc-tag-ladder">{ladderType}</span>
         )}
       </div>
       {coversLocation && locationLabel && (
