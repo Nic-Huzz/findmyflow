@@ -63,7 +63,92 @@
         "first_event_target_revenue": "$800-$2,400 for a 12-person supper club at $70-$200/head"
       },
       "unique_to_career": "Unlike other event careers, chefs have a hard material cost floor. A DJ renting speakers pays once. A chef buying ingredients pays every single event. This means you MUST nail food cost percentage from day one. The 28-35% rule is not optional. Also, the private chef platform pipeline (Take a Chef, etc.) does not exist for DJs or event producers. These platforms handle marketing, booking, and payment while you build your brand. Use them.",
-      "pricing": "Supper Club Per Head: $60-$120 for a multi-course dinner (drinks included or BYO). Private Chef Dinner: $145-$250 per person (through platforms), $100-$200 per person (direct). Private Chef Hourly: $65-$120/hr for meal prep and personal chef services. Platform Commission: Take a Chef and similar platforms take 15-30% commission. First Event Target Revenue: $800-$2,400 for a 12-person supper club at $70-$200/head"
+      "pricing": "Supper Club Per Head: $60-$120 for a multi-course dinner (drinks included or BYO). Private Chef Dinner: $145-$250 per person (through platforms), $100-$200 per person (direct). Private Chef Hourly: $65-$120/hr for meal prep and personal chef services. Platform Commission: Take a Chef and similar platforms take 15-30% commission. First Event Target Revenue: $800-$2,400 for a 12-person supper club at $70-$200/head",
+      "tools": [
+        {
+          "name": "Chef's knife set (Victorinox Fibrox or equivalent)",
+          "purpose": "Your own knives are non-negotiable. Restaurant knives are shared and dull. A sharp knife is faster, safer, and shows clients you are serious.",
+          "cost": "$50-$300",
+          "when": "Before first event"
+        },
+        {
+          "name": "Cambro food storage containers + insulated food carriers",
+          "purpose": "Transport prepped ingredients and finished dishes safely to off-site events. Keeps food at safe temperatures during transit.",
+          "cost": "$80-$200",
+          "when": "Before first off-site event"
+        },
+        {
+          "name": "Digital instant-read thermometer (ThermoWorks Thermapen)",
+          "purpose": "Food safety compliance. Proteins must hit safe internal temps. Health inspectors check this. One undercooked chicken breast can end your business.",
+          "cost": "$30-$100",
+          "when": "Before first event"
+        },
+        {
+          "name": "Portable induction burner (2-burner)",
+          "purpose": "Gives you cooking capability at any venue, not just commercial kitchens. Essential for pop-ups in galleries, lofts, and non-kitchen spaces.",
+          "cost": "$60-$200",
+          "when": "Before first pop-up in a non-kitchen venue"
+        },
+        {
+          "name": "Square or Stripe payment reader",
+          "purpose": "Accept card payments at events. Cash-only loses you 40% of potential clients. Also creates a digital paper trail for accounting.",
+          "cost": "$0-$50 for reader, 2.6-2.9% per transaction",
+          "when": "Before first paid event"
+        },
+        {
+          "name": "Canva Pro or basic design tool",
+          "purpose": "Create menus, event flyers, and Instagram graphics. A printed menu at a supper club makes the experience feel professional. Clients photograph it and share.",
+          "cost": "$0-$13/month",
+          "when": "Before first event marketing"
+        }
+      ],
+      "education": [
+        {
+          "name": "ServSafe Food Handler Certification",
+          "type": "required",
+          "cost": "$15-$36",
+          "time": "4-8 hours study + exam",
+          "note": "Legally required in most US jurisdictions for anyone handling food commercially. The base-level credential. Without it, a health inspector can shut your pop-up mid-service."
+        },
+        {
+          "name": "Local food handler's permit / health department registration",
+          "type": "required",
+          "cost": "$25-$100 depending on jurisdiction",
+          "time": "1-3 hours application + inspection",
+          "note": "Separate from ServSafe. Your city or county health department issues the permit. Some require a kitchen inspection. Check your local requirements before your first event."
+        },
+        {
+          "name": "ServSafe Food Protection Manager Certification",
+          "type": "recommended",
+          "cost": "$150-$200 (exam + study materials)",
+          "time": "8-16 hours study + proctored exam",
+          "note": "Higher-level than Food Handler. Required in some states for anyone running a food operation (not just working in one). Having this early signals professionalism and covers you in stricter jurisdictions."
+        },
+        {
+          "name": "Cottage food law research for your state/country",
+          "type": "recommended",
+          "cost": "$0",
+          "time": "2-4 hours research",
+          "note": "If you plan to run supper clubs from a home kitchen, you must know your local cottage food laws. Some states allow it with labeling requirements. Others ban it entirely. Getting this wrong can mean fines or a cease-and-desist."
+        },
+        {
+          "name": "First aid / CPR certification",
+          "type": "optional",
+          "cost": "$50-$80",
+          "time": "4-6 hours",
+          "note": "Not legally required for most pop-ups, but if a guest has an allergic reaction at your table and you are the only person in the room, you want to know what to do. Some venue contracts require it."
+        }
+      ],
+      "startup_costs": "$500-$2,500 total. Breaks down to: food safety certifications ($40-$250), portable equipment (knives, induction burner, thermometer, containers: $200-$800), first event ingredients for 12 guests ($200-$500), serving ware if venue does not provide ($100-$400), payment processing setup ($0-$50), marketing materials and menus ($0-$100), first commissary kitchen rental ($50-$200). This is LOW compared to later rungs. The whole point of Rung 1 is proving the concept before investing heavily.",
+      "hours_per_week": "5-15 hours on top of your day job. Breaks down to: 2-4 hours menu planning and sourcing per event, 4-8 hours prep and cooking on event day, 1-2 hours marketing and client communication, 1-2 hours admin (bookings, payments, food cost tracking). You are running 1-2 events per month at this stage. This is a side hustle, not a full-time operation yet.",
+      "risk_profile": "Very low. You lose ingredient costs for one dinner ($200-$500) if nobody shows up or the food does not land. You still have your employed chef job. The certifications and equipment transfer to any food career. The reputational risk is contained because your first events are for friends-of-friends, not strangers reviewing you on Yelp. The worst realistic outcome is you spend $1,000-$2,000 and learn you do not like running your own events.",
+      "failure_patterns": [
+        "Posted on r/KitchenConfidential about doing a 30-person supper club as their first ever solo event. Ran out of a main course component mid-service, had to 86 the entree for the last 8 guests. 'I wanted to go big for my launch and it blew up in my face. Should have done 10 people first.' (Pattern: Scaling before proving)",
+        "r/catering poster did 6 supper clubs at home over 3 months, got reported to the health department by a neighbour. Had to shut down and start over with a commercial kitchen rental. Lost all momentum and the email list they had built. 'I thought nobody would care. Turns out one annoyed neighbour is all it takes.' (Pattern: Skipping permits to save money)",
+        "Chef on r/KitchenConfidential quit their restaurant job to 'go full private chef' with zero clients lined up. Burned through savings for 4 months getting only 2 bookings through Take a Chef. Went back to restaurant work. 'I should have built the client base while still employed.' (Pattern: Quitting the day job too early)",
+        "r/foodtrucks poster priced their pop-up dinners at $35/head to 'fill seats fast'. Sold out every event but lost money after food cost, kitchen rental, and supplies. 'I was basically paying people to eat my food. The seats were full but my bank account was empty.' (Pattern: Underpricing to fill seats)",
+        "r/catering poster invested $3,000 in custom plates, branded napkins, and a logo before hosting a single event. Ran one dinner, realized they hated the front-of-house interaction and preferred being in the kitchen. All the branding was wasted. 'I bought the costume before I auditioned for the role.' (Pattern: Branding before validation)"
+      ]
     },
     "1_to_2": {
       "rung_from": "ticket_event",
@@ -95,7 +180,92 @@
         "annual_catering_business_revenue": "$100K-$500K for established single-operator or small-team caterers"
       },
       "unique_to_career": "The pop-up-to-permanent pipeline is a proven, industry-recognized path that does not exist in other event careers. Ludo Lefebvre ran Ludobites pop-ups for years before opening Trois Mec. Maillards in San Francisco went from pop-up to permanent in the Outer Sunset. The residency model lets you test a concept, build a following, and de-risk a permanent location. No DJ or event producer has this equivalent. Also, wedding and corporate catering is the revenue backbone. Pop-ups build the brand. Catering pays the bills.",
-      "pricing": "Pop Up Residency Split: Typically 70-80% to chef, 20-30% to venue (or flat kitchen fee of $200-$500/night). Wedding Catering Per Head: $80-$200+ per person (full service), $50-$80 (buffet style). Corporate Catering Per Head: $30-$100 per person depending on format. Private Dining Event: $500-$5,000 per event (depending on guest count and menu). Monthly Catering Revenue Target: $8,000-$25,000 at 4-10 events per month. Annual Catering Business Revenue: $100K-$500K for established single-operator or small-team caterers"
+      "pricing": "Pop Up Residency Split: Typically 70-80% to chef, 20-30% to venue (or flat kitchen fee of $200-$500/night). Wedding Catering Per Head: $80-$200+ per person (full service), $50-$80 (buffet style). Corporate Catering Per Head: $30-$100 per person depending on format. Private Dining Event: $500-$5,000 per event (depending on guest count and menu). Monthly Catering Revenue Target: $8,000-$25,000 at 4-10 events per month. Annual Catering Business Revenue: $100K-$500K for established single-operator or small-team caterers",
+      "tools": [
+        {
+          "name": "Commercial-grade chafing dishes and hotel pans",
+          "purpose": "Buffet and catering service. You cannot serve 50+ people plated from a home kitchen setup. Chafing dishes keep food hot and presentable for 2-4 hours at events.",
+          "cost": "$200-$600 for a set of 6-8",
+          "when": "Before first catering event over 20 people"
+        },
+        {
+          "name": "Refrigerated van or insulated catering vehicle setup",
+          "purpose": "Transport large quantities of prepped food safely to venues. A regular car with coolers works for 12-person dinners. A 50-person wedding requires temperature-controlled transport.",
+          "cost": "$200-$500/month rental, or $5,000-$15,000 used van with refrigeration unit",
+          "when": "When regularly doing events for 30+ guests"
+        },
+        {
+          "name": "CaterZen, Total Party Planner, or catering management software",
+          "purpose": "Manage event bookings, generate BEOs (banquet event orders), track food costs per event, create proposals, and schedule staff. Spreadsheets break at 5+ events per month.",
+          "cost": "$50-$200/month",
+          "when": "When booking 4+ events per month"
+        },
+        {
+          "name": "QuickBooks Self-Employed or Wave accounting",
+          "purpose": "Track revenue, expenses, food cost percentages, and tax obligations per event. The IRS considers catering a business once you are doing it regularly. Proper books prevent an audit nightmare.",
+          "cost": "$0-$30/month",
+          "when": "When you register as a business"
+        },
+        {
+          "name": "Commercial food processor (Robot Coupe or Cuisinart)",
+          "purpose": "Prep speed for large events. Dicing 20 lbs of onions by hand takes 90 minutes. A food processor does it in 15. Time saved on prep = more events you can take.",
+          "cost": "$150-$500",
+          "when": "When regularly prepping for 30+ guests"
+        },
+        {
+          "name": "Squarespace or WordPress website with booking integration",
+          "purpose": "Professional online presence with menus, galleries, testimonials, and inquiry forms. Moves you off Instagram DMs as your booking channel. Integrates with calendars and payment.",
+          "cost": "$15-$40/month",
+          "when": "Within first month of this rung"
+        }
+      ],
+      "education": [
+        {
+          "name": "Business registration (LLC or sole proprietorship)",
+          "type": "required",
+          "cost": "$50-$500 depending on state/country",
+          "time": "1-5 hours paperwork",
+          "note": "You are now taking money from strangers for food service. Operating without a business registration exposes your personal assets if someone sues. An LLC costs $50-$500 and separates your personal finances from the business."
+        },
+        {
+          "name": "General liability + product liability insurance",
+          "type": "required",
+          "cost": "$500-$2,000/year",
+          "time": "1-2 hours to compare and purchase",
+          "note": "Most venues require proof of insurance before they let you cater on their property. Product liability specifically covers food-related claims (allergic reactions, foodborne illness). Without it, one incident can bankrupt you."
+        },
+        {
+          "name": "ServSafe Food Protection Manager (if not done at Rung 1)",
+          "type": "required",
+          "cost": "$150-$200",
+          "time": "8-16 hours study + proctored exam",
+          "note": "At this rung you are the person responsible for food safety at every event. Many jurisdictions require the manager-level certification for the person in charge, not just the handler-level."
+        },
+        {
+          "name": "Allergen awareness and dietary restriction training",
+          "type": "recommended",
+          "cost": "$0-$50 (many free online courses)",
+          "time": "2-4 hours",
+          "note": "Wedding and corporate clients will have guests with severe allergies. Knowing cross-contamination protocols for the top 9 allergens is not optional at scale. One anaphylaxis incident with no protocol in place ends your catering career."
+        },
+        {
+          "name": "TIPS (Training for Intervention ProcedureS) alcohol certification",
+          "type": "optional",
+          "cost": "$40-$60",
+          "time": "3-4 hours online",
+          "note": "If your pop-up residency or catering events include alcohol service, many states and venues require this. Even where not required, it reduces your liability if a guest over-serves themselves at your event."
+        }
+      ],
+      "startup_costs": "$3,000-$15,000 total. Breaks down to: business registration and insurance ($550-$2,500), catering equipment upgrade (chafing dishes, hotel pans, transport containers: $500-$2,000), vehicle upgrade or rental for transport ($200-$500/month or $5,000-$15,000 for a used van), website and booking system ($200-$500 setup), catering management software ($50-$200/month), first staff hire for prep assistance ($500-$1,500 for first month), marketing materials (business cards, printed menus, tasting samples: $200-$500). This is where the costs jump significantly. You are building infrastructure, not just cooking dinners.",
+      "hours_per_week": "25-50 hours depending on event load. Breaks down to: 8-15 hours prep and cooking across events, 4-8 hours sourcing and supplier management, 3-5 hours client communication (proposals, tastings, follow-ups), 3-5 hours marketing and relationship building (venue visits, wedding fairs, vendor networking), 2-4 hours admin (invoicing, food cost tracking, scheduling), 2-4 hours staff coordination. At 4-8 events per month with a residency, this is becoming a full-time job. Most people transition off their employed position during this rung.",
+      "risk_profile": "Moderate. You have business registration costs, insurance premiums, and potentially a vehicle investment that do not pay back if the business stalls. A bad wedding (food poisoning, running out of food, late arrival) can generate negative reviews that cascade through the tight-knit wedding vendor community. Seasonal revenue gaps (Nov-Feb) can drain savings if you do not plan. The realistic downside is $5,000-$15,000 in sunk costs and a bruised professional reputation in your local market. The upside is you still have all your culinary skills, certifications, and network contacts.",
+      "failure_patterns": [
+        "r/catering poster signed a 12-month commercial kitchen lease ($3,500/month) after 4 months of successful pop-ups. Wedding season ended, bookings dropped 70%, and they were locked into $42,000/year of fixed overhead with $800/month revenue. Had to break the lease and lost their deposit. 'The pop-ups made me feel invincible. The lease humbled me.' (Pattern: Fixed costs before stable revenue)",
+        "Chef on r/KitchenConfidential got on a popular wedding venue's vendor list and booked 8 weddings in 3 months. Tried to do all of them solo with one helper. By wedding 5, their food quality had visibly dropped. Venue removed them from the list. 'I said yes to everything and my standards went to hell.' (Pattern: Growth beyond capacity)",
+        "r/catering poster did a 150-person corporate event and quoted $45/head. Did not factor in that the venue had no kitchen, so they needed to rent portable cooking equipment ($800), plus 3 extra staff ($600), plus generator rental ($300). After food cost they made $4/head. 'I quoted the food, not the event.' (Pattern: Incomplete event costing)",
+        "Chef on r/KitchenConfidential ran a popular weekly residency for 8 months but never collected email addresses or built their own brand. When the bar closed, they lost their entire customer base overnight. Had to start from zero at a new venue. 'I was building the bar's brand, not mine.' (Pattern: Building on rented land)",
+        "r/catering poster focused exclusively on pop-ups and supper clubs because they were 'more creative'. Turned down wedding and corporate inquiries for 2 years. When pop-up fatigue hit their market, they had no catering revenue to fall back on. Had to get a restaurant job to cover bills. 'I was too proud for weddings and it cost me the business.' (Pattern: Revenue snobbery)"
+      ]
     },
     "2_to_3": {
       "rung_from": "venue_series",
@@ -126,7 +296,84 @@
         "monthly_content_revenue_target": "$1,000-$5,000/month from ads + sponsors at 20K-50K subscribers"
       },
       "unique_to_career": "Food content has a massive structural advantage: eating is universal. Everyone watches cooking content, not just people who want to become chefs. A copywriting tutorial only attracts aspiring copywriters. A recipe video attracts anyone who eats. This means food channels have larger addressable audiences and higher sponsorship rates than most career content. Also, the cookbook is a uniquely natural product for chefs. It is not forced. People expect chefs to write cookbooks the way they expect musicians to release albums.",
-      "pricing": "Youtube Ad Revenue: $3-$8 CPM for cooking content, $8-$14 CPM for kitchen equipment reviews. Youtube Rpm: $2.50-$8.00 per 1,000 views for food channels. Sponsorships Per Video: $500-$5,000 at 10K-100K subscribers, $5,000-$25,000 at 100K+. Cookbook Self Published: $20-$35 retail, $15-$25 profit per unit, 5,000-50,000 units realistic with an audience. Cookbook Traditional Deal: $50K-$100K advance at 200K+ subscribers. Monthly Content Revenue Target: $1,000-$5,000/month from ads + sponsors at 20K-50K subscribers"
+      "pricing": "Youtube Ad Revenue: $3-$8 CPM for cooking content, $8-$14 CPM for kitchen equipment reviews. Youtube Rpm: $2.50-$8.00 per 1,000 views for food channels. Sponsorships Per Video: $500-$5,000 at 10K-100K subscribers, $5,000-$25,000 at 100K+. Cookbook Self Published: $20-$35 retail, $15-$25 profit per unit, 5,000-50,000 units realistic with an audience. Cookbook Traditional Deal: $50K-$100K advance at 200K+ subscribers. Monthly Content Revenue Target: $1,000-$5,000/month from ads + sponsors at 20K-50K subscribers",
+      "tools": [
+        {
+          "name": "Camera (Sony ZV-1, iPhone 15 Pro, or similar)",
+          "purpose": "Food content lives or dies on visual quality. Overhead shots of sizzling pans, close-ups of plating, slow-motion sauce pours. A phone with a good camera works, but a dedicated camera with autofocus tracking is noticeably better.",
+          "cost": "$0 (phone) to $750 (dedicated camera)",
+          "when": "Before first video"
+        },
+        {
+          "name": "Overhead camera mount or tripod with boom arm",
+          "purpose": "The overhead shot is the signature angle of food content. You cannot hold a camera and cook simultaneously. A fixed overhead rig lets you film entire recipes hands-free.",
+          "cost": "$30-$150",
+          "when": "Before first recipe video"
+        },
+        {
+          "name": "Ring light or 2-point LED lighting kit",
+          "purpose": "Kitchen lighting is typically overhead fluorescent, which makes food look grey and unappetizing. Even one ring light at $30 makes food pop on camera. Professional food photography uses warm, directional light.",
+          "cost": "$30-$200",
+          "when": "Before first video"
+        },
+        {
+          "name": "CapCut, DaVinci Resolve, or Adobe Premiere (editing software)",
+          "purpose": "Cut, color-grade, add text overlays and music. CapCut is free and handles 90% of short-form food content. DaVinci Resolve is free and professional-grade for long-form.",
+          "cost": "$0 (CapCut/DaVinci) to $22/month (Premiere)",
+          "when": "Before first published video"
+        },
+        {
+          "name": "ConvertKit or Mailchimp (email marketing)",
+          "purpose": "Collect emails from video viewers via free recipe downloads. This email list is the asset that powers Rung 4 (membership) and Rung 5 (certification). Every view without an email capture is a wasted opportunity.",
+          "cost": "$0-$29/month",
+          "when": "Before first video goes live"
+        },
+        {
+          "name": "Amazon KDP or Blurb (cookbook self-publishing)",
+          "purpose": "Self-publish your cookbook without a publisher. Keep 60-70% royalty instead of the 10-15% a traditional publisher gives you. Print-on-demand means zero inventory risk.",
+          "cost": "$0-$500 (design and formatting)",
+          "when": "When you have 20+ proven recipes and 2,000+ email subscribers"
+        }
+      ],
+      "education": [
+        {
+          "name": "YouTube Creator Academy (free courses on SEO, thumbnails, retention)",
+          "type": "recommended",
+          "cost": "$0",
+          "time": "4-8 hours",
+          "note": "YouTube is a search engine. Understanding how titles, thumbnails, and retention curves work is the difference between 500 views and 50,000 views on the same recipe video. Most chefs skip this and wonder why nobody watches."
+        },
+        {
+          "name": "Food photography and styling basics (Skillshare or YouTube tutorials)",
+          "type": "recommended",
+          "cost": "$0-$14/month",
+          "time": "4-8 hours",
+          "note": "Food that tastes amazing can look terrible on camera. Learning basic plating-for-camera, sauce drizzle techniques, and garnish placement takes a few hours and immediately improves every thumbnail and frame."
+        },
+        {
+          "name": "Copyright and licensing basics for recipes and content",
+          "type": "recommended",
+          "cost": "$0",
+          "time": "2-3 hours research",
+          "note": "Recipes themselves are not copyrightable (ingredient lists are facts), but your specific written descriptions, photos, and videos are. Understanding this protects your cookbook content and prevents you from accidentally using copyrighted material in your videos."
+        },
+        {
+          "name": "ISBN registration for cookbook publishing",
+          "type": "optional",
+          "cost": "$125 for a single ISBN, $295 for 10",
+          "time": "1-2 hours",
+          "note": "An ISBN lets your cookbook appear in bookstore databases and library catalogs. Amazon KDP gives you a free ASIN, but an ISBN lets you sell on any platform. Worth it if you plan to sell outside Amazon."
+        }
+      ],
+      "startup_costs": "$200-$2,500 total (content equipment only, not counting existing catering business). Breaks down to: camera ($0 if using phone, $400-$750 for dedicated), lighting ($30-$200), tripod/overhead mount ($30-$150), microphone ($30-$80), editing software ($0 if using free tools), email marketing platform ($0-$29/month), cookbook design and formatting ($0-$500 if self-designed, $1,000-$3,000 if hiring a designer). This rung has the best ROI because the content itself generates revenue (ads, sponsors) while also marketing your existing catering business for free.",
+      "hours_per_week": "8-15 hours on top of catering operations. Breaks down to: 2-4 hours filming (batch 2-3 videos in one session), 3-5 hours editing and post-production, 1-2 hours platform management (titles, descriptions, thumbnails, scheduling), 1-2 hours community engagement (comments, DMs, collaborations), 1-2 hours email list management and content. Many chefs film during their existing catering prep and events, which reduces additional time. The key is batching: film 3 videos in one Sunday session, edit throughout the week.",
+      "risk_profile": "Low. The main cost is time, not money. If your content does not take off, you still have your catering business generating revenue. The camera and lighting equipment retains resale value. The skills you learn (video editing, copywriting, email marketing) transfer to marketing your catering business even if the content channel never grows. The cookbook is the biggest financial risk ($500-$3,000 to design and publish) but print-on-demand eliminates inventory risk. Worst case: you spend 6 months making videos nobody watches and learn a lot about marketing.",
+      "failure_patterns": [
+        "r/KitchenConfidential chef quit catering to 'go full-time content creator' after one viral TikTok (800K views). Next 50 videos averaged 2,000 views. No catering revenue to fall back on. 'One viral video made me think I had cracked the code. I had not. I had one lucky clip.' (Pattern: Mistaking one viral hit for a sustainable channel)",
+        "Food creator on r/KitchenConfidential posted 3 times per week for 6 months targeting other chefs with advanced technique content. Grew to 2,000 subscribers. Pivoted to home-cook-friendly content and hit 20,000 in 3 months. 'I was making content for people who already knew how to cook. The audience is people who want to learn.' (Pattern: Wrong audience targeting)",
+        "r/catering poster tried to launch a cookbook with 400 email subscribers. Sold 23 copies in the first month. 'I thought my catering clients would buy it. They book me because they do NOT want to cook. I needed a content audience first.' (Pattern: Selling to the wrong buyer)",
+        "Chef on r/KitchenConfidential spent $4,000 on a professional studio setup (4K camera, professional lighting, custom kitchen backdrop) before posting a single video. First 20 videos averaged 300 views. 'I built a studio for an audience I did not have. My phone videos from actual catering events would have been more interesting.' (Pattern: Overinvesting in production before audience)"
+      ]
     },
     "3_to_4": {
       "rung_from": "content",
@@ -157,7 +404,84 @@
         "revenue_at_scale": "500 members at $14.99/month = $7,495/month. 2,000 members at $19.99/month = $39,980/month"
       },
       "unique_to_career": "Cooking memberships have a unique retention advantage: people cook every day. A fitness membership competes with motivation dips. A cooking membership integrates into a daily necessity. Also, chefs can add physical product layers (spice kits, sauces, ingredient boxes) that other creators cannot. This blended digital-physical model increases revenue per member and creates switching costs that pure content memberships lack. Sorted Food's Sidekick app and subscription boxes prove this hybrid model works at scale.",
-      "pricing": "Meal Plan Subscription: $9.99-$19.99/month for digital plans, grocery lists, and video walkthroughs. Cooking Community Membership: $14.99-$49.99/month with live sessions and community. Structured Cooking Course: $97-$297 one-time (entry product that feeds the membership). Premium Membership Tier: $49-$97/month with 1:1 consultations and exclusive content. Physical Product Addon: $29-$59/month for spice kits, sauce subscriptions, or ingredient boxes. Revenue At Scale: 500 members at $14.99/month = $7,495/month. 2,000 members at $19.99/month = $39,980/month"
+      "pricing": "Meal Plan Subscription: $9.99-$19.99/month for digital plans, grocery lists, and video walkthroughs. Cooking Community Membership: $14.99-$49.99/month with live sessions and community. Structured Cooking Course: $97-$297 one-time (entry product that feeds the membership). Premium Membership Tier: $49-$97/month with 1:1 consultations and exclusive content. Physical Product Addon: $29-$59/month for spice kits, sauce subscriptions, or ingredient boxes. Revenue At Scale: 500 members at $14.99/month = $7,495/month. 2,000 members at $19.99/month = $39,980/month",
+      "tools": [
+        {
+          "name": "Circle, Skool, or Mighty Networks (community platform)",
+          "purpose": "Host your membership community with forums, live events, course hosting, and member profiles. This replaces a Facebook Group with something you own and control. Members can interact, share their cook results, and ask questions.",
+          "cost": "$39-$99/month",
+          "when": "Before membership launch"
+        },
+        {
+          "name": "Memberful, Stripe, or Gumroad (payment and subscription management)",
+          "purpose": "Handle recurring billing, failed payment recovery, free trial management, and churn analytics. Memberful integrates with most platforms and handles the payment infrastructure so you focus on content.",
+          "cost": "$0-$49/month + 2.9% per transaction",
+          "when": "Before membership launch"
+        },
+        {
+          "name": "Stovoo or MemberKitchens (food-specific membership platform)",
+          "purpose": "Purpose-built for food creators. Includes meal plan delivery, grocery list generation, recipe scaling, and cooking timers. Generic platforms like Circle work but lack food-specific features that reduce your workload.",
+          "cost": "$29-$99/month",
+          "when": "If choosing a food-specific platform instead of generic"
+        },
+        {
+          "name": "StreamYard or Zoom (live cook-along sessions)",
+          "purpose": "Host live cooking sessions where members cook with you in real time. The live element is the main churn reducer. A recipe PDF is worth $5. Cooking alongside the chef in real time is worth $15/month.",
+          "cost": "$0-$25/month",
+          "when": "Before first live session"
+        },
+        {
+          "name": "ShipStation or Pirate Ship (physical product fulfillment)",
+          "purpose": "If you add spice kits, sauce subscriptions, or ingredient boxes, you need shipping management. These tools batch-print labels, compare carrier rates, and track deliveries. Manual shipping breaks at 50+ orders.",
+          "cost": "$0-$10/month at low volume",
+          "when": "When launching a physical product tier"
+        },
+        {
+          "name": "Notion or Airtable (content calendar and recipe database)",
+          "purpose": "Plan weekly meal plans, track which recipes have been published vs queued, manage the content pipeline across membership, YouTube, and social. A disorganized content pipeline is the number one reason memberships feel stale after month 3.",
+          "cost": "$0-$10/month",
+          "when": "Before membership launch"
+        }
+      ],
+      "education": [
+        {
+          "name": "Community management and engagement strategies",
+          "type": "recommended",
+          "cost": "$0 (blogs, YouTube tutorials from Circle, Skool founders)",
+          "time": "4-8 hours",
+          "note": "Building a membership is not the same as building a content audience. A content audience consumes passively. A membership community needs facilitation, rituals, challenges, and responsive engagement. Learning community management from people like Greg Isenberg or the Circle team prevents the 'ghost town' problem."
+        },
+        {
+          "name": "Food business cottage food and shipping regulations",
+          "type": "required",
+          "cost": "$0",
+          "time": "4-8 hours research",
+          "note": "If you ship spice kits, sauces, or ingredient boxes, you enter food product regulation territory. Labeling requirements, allergen declarations, shelf-stable vs refrigerated shipping rules, and state-by-state cottage food laws all apply. Getting this wrong can mean FDA warnings or product recalls."
+        },
+        {
+          "name": "Subscription business metrics (MRR, churn rate, LTV, CAC)",
+          "type": "recommended",
+          "cost": "$0",
+          "time": "2-4 hours",
+          "note": "A membership is a recurring revenue business. If you do not understand monthly recurring revenue, churn rate (target under 5% monthly), lifetime value, and customer acquisition cost, you will make pricing and marketing decisions blind. This is business literacy, not optional."
+        },
+        {
+          "name": "Recipe development and testing methodology",
+          "type": "optional",
+          "cost": "$0-$200 (cookbook development courses)",
+          "time": "8-16 hours",
+          "note": "Membership recipes must work in home kitchens with home equipment and grocery store ingredients. What works in your commercial kitchen may not translate. Learning to test recipes in home conditions (testing 3x with different equipment) prevents frustrated members and churn."
+        }
+      ],
+      "startup_costs": "$500-$3,000 total (membership infrastructure, not counting existing content and catering business). Breaks down to: community platform ($39-$99/month), payment processing setup ($0-$49/month), live streaming equipment upgrade if needed ($0-$200), recipe photography and formatting for membership content ($200-$500), founding member promotion (discounts reduce initial revenue by 30%), physical product initial inventory if offering spice kits ($500-$2,000 for first batch). The membership itself has very high margins (80-90% for digital-only). The physical product tier has lower margins (40-60%) but higher retention.",
+      "hours_per_week": "10-20 hours on top of existing operations. Breaks down to: 3-5 hours creating weekly meal plans and recipes, 2-3 hours filming and editing membership-exclusive content, 2-4 hours community management (responding to posts, moderating, welcoming new members), 1-2 hours hosting live cook-along sessions (weekly or bi-weekly), 1-2 hours admin (subscription management, analytics review, churn analysis), 1-2 hours physical product management if applicable (sourcing, packaging, shipping). The key efficiency: much of the membership content overlaps with your YouTube content. Film one cooking session, publish a short clip on YouTube and the full walkthrough in the membership.",
+      "risk_profile": "Low to moderate. The main risk is launching to crickets if your audience is too small. At 2,000+ email subscribers, you have enough for a viable founding cohort. Platform costs ($39-$99/month) are low and cancelable. Physical product inventory ($500-$2,000) is the biggest upfront risk. If the membership fails to gain traction, you have learned community management skills and have a library of premium recipes you can repurpose as a cookbook. The reputational risk is low because a quiet membership is invisible to the public, unlike a failed pop-up.",
+      "failure_patterns": [
+        "Food creator on r/KitchenConfidential launched a $4.99/month recipe membership with 400 email subscribers. Got 12 sign-ups. Spent 15 hours/week on membership content for $60/month revenue. Shut it down after 3 months. 'I priced it like Netflix but I am not Netflix. And 400 subscribers is not an audience, it is a mailing list.' (Pattern: Launching without critical mass)",
+        "r/catering chef built a beautiful membership site with 200+ recipes organized by cuisine, difficulty, and season. Zero live sessions. Zero community interaction. Members churned at 25% per month because a static recipe library is just a cookbook they pay monthly for. 'I built a database, not a community. People can Google recipes for free.' (Pattern: Content without community)",
+        "Food creator on r/KitchenConfidential added a spice kit subscription ($35/month) before validating demand. Ordered 500 kits from a co-packer. Sold 47 in month one. Had $15,000 of perishable inventory aging in a storage unit. 'I should have done a pre-order with 50 kits before committing to 500.' (Pattern: Inventory before validation)",
+        "r/catering chef ran live cook-alongs every week for the first 3 months, then burned out and switched to pre-recorded only. Lost 40% of members in the next 2 months. 'The live sessions were the reason people stayed. When I stopped, they had no reason to pay monthly instead of just buying my cookbook.' (Pattern: Unsustainable promises at launch)"
+      ]
     },
     "4_to_5": {
       "rung_from": "membership",
@@ -188,7 +512,85 @@
         "train_the_chef_cohort": "10 trainees at $3,500 each = $35,000 per cohort, 2-4 cohorts per year"
       },
       "unique_to_career": "Unlike yoga or PT certification (which trains people for a single modality), chef certification has two distinct paths: (1) the culinary education path (teach cooking technique, requires ACF-level credentialing), and (2) the business path (teach how to build a food business, requires proven results). Path 2 is the gap. Culinary schools teach knife skills. Nobody teaches 'how to go from line cook to profitable pop-up chef in 6 months.' The coaching programs that exist (Prepped For Profit, Chef Business Academy) prove the market. The franchise path also scales uniquely: Secret Food Tours expanded to 140+ cities by licensing local operators. A pop-up chef brand with a proven concept can replicate this model.",
-      "pricing": "Individual Certification: $2,000-$5,000 per trainee for 8-16 week business accelerator program. Annual Renewal: $200-$500/year for continued access to templates, recipes, and community. Licensing Upfront: $5,000-$20,000 per city/territory for brand and concept licensing. Licensing Ongoing: 5-10% of revenue from licensed operators. Institutional Curriculum: $10,000-$50,000/year per culinary school or hospitality program. Train The Chef Cohort: 10 trainees at $3,500 each = $35,000 per cohort, 2-4 cohorts per year"
+      "pricing": "Individual Certification: $2,000-$5,000 per trainee for 8-16 week business accelerator program. Annual Renewal: $200-$500/year for continued access to templates, recipes, and community. Licensing Upfront: $5,000-$20,000 per city/territory for brand and concept licensing. Licensing Ongoing: 5-10% of revenue from licensed operators. Institutional Curriculum: $10,000-$50,000/year per culinary school or hospitality program. Train The Chef Cohort: 10 trainees at $3,500 each = $35,000 per cohort, 2-4 cohorts per year",
+      "tools": [
+        {
+          "name": "Teachable, Kajabi, or Thinkific (course/certification platform)",
+          "purpose": "Host your certification curriculum with modules, quizzes, assignments, completion tracking, and certificates. Kajabi is all-in-one (site + email + community + courses). Teachable is simpler. Either beats building your own.",
+          "cost": "$39-$199/month",
+          "when": "Before beta cohort launch"
+        },
+        {
+          "name": "Zoom Pro + Calendly (live coaching and scheduling)",
+          "purpose": "1:1 and group coaching sessions with trainees. Calendly handles scheduling without the email back-and-forth. Record sessions for trainees who miss and for quality control.",
+          "cost": "$13-$30/month total",
+          "when": "Before beta cohort launch"
+        },
+        {
+          "name": "Google Workspace or Notion (templates, documents, shared resources)",
+          "purpose": "Deliver your menu costing spreadsheets, event planning templates, pricing calculators, vendor outreach scripts, and business setup checklists. These templates are the tangible IP that justifies the premium price.",
+          "cost": "$0-$12/month",
+          "when": "Before beta cohort launch"
+        },
+        {
+          "name": "Canva Pro or Adobe InDesign (certification and marketing materials)",
+          "purpose": "Design professional certificates, program brochures, and social proof graphics. A polished certificate with your brand that graduates can display creates word-of-mouth marketing. 'Certified by [Your Name]' has value when your brand has credibility.",
+          "cost": "$13-$23/month",
+          "when": "Before first cohort graduation"
+        },
+        {
+          "name": "Franchise/licensing agreement template (from a franchise attorney)",
+          "purpose": "If pursuing the licensing model, you need a legally sound agreement covering territory rights, brand usage, menu standards, quality control, royalty payments, and termination clauses. A template from a franchise attorney costs far less than building from scratch.",
+          "cost": "$1,000-$5,000 for attorney-drafted template",
+          "when": "Before first licensing deal"
+        },
+        {
+          "name": "Loom or Vimeo (async video feedback)",
+          "purpose": "Review trainee menu proposals, event plans, and food photography asynchronously. Record 5-minute video feedback instead of scheduling another call. Scales your coaching time 3-4x.",
+          "cost": "$0-$20/month",
+          "when": "During first cohort"
+        }
+      ],
+      "education": [
+        {
+          "name": "Instructional design fundamentals",
+          "type": "recommended",
+          "cost": "$0-$200 (online courses)",
+          "time": "8-16 hours",
+          "note": "Teaching chefs how to build a business is different from cooking for them. Learning how to structure a curriculum, build assignments that create real outcomes, and sequence learning properly is the difference between a transformative program and a glorified YouTube playlist."
+        },
+        {
+          "name": "Franchise law basics (if pursuing licensing model)",
+          "type": "required",
+          "cost": "$500-$2,000 (attorney consultation)",
+          "time": "4-8 hours consultation + research",
+          "note": "Franchise law in the US (FTC Franchise Rule) has strict disclosure requirements. If your licensing model looks like a franchise (trademarks, operational control, ongoing fees), you may need to file a Franchise Disclosure Document. Getting this wrong means FTC violations. Consult a franchise attorney before selling your first license."
+        },
+        {
+          "name": "ACF (American Culinary Federation) Certified Culinary Educator credential",
+          "type": "optional",
+          "cost": "$325-$450 (application + exam)",
+          "time": "Requires documented teaching experience + exam",
+          "note": "If targeting institutional partnerships with culinary schools, the ACF-CCE credential adds legitimacy. It is not required for private certification programs, but culinary schools prefer to partner with ACF-credentialed educators. Worth pursuing if the institutional market is part of your plan."
+        },
+        {
+          "name": "Business coaching certification (ICF or similar)",
+          "type": "optional",
+          "cost": "$2,000-$10,000",
+          "time": "60-125 hours over 3-6 months",
+          "note": "Not required, but adds credibility if your program is positioned as business coaching for chefs. The ICF credential is recognized globally. Some enterprise clients and hospitality companies require it for contracted coaching engagements."
+        }
+      ],
+      "startup_costs": "$5,000-$25,000 total. Breaks down to: course platform ($39-$199/month), legal setup for licensing (attorney fees: $1,000-$5,000), beta cohort marketing ($500-$1,000), template and curriculum development (your time, valued at $5,000-$10,000), professional branding for the program ($500-$2,000), ACF or coaching credentials if pursuing ($325-$10,000). If going the licensing route, add franchise attorney consultation ($2,000-$5,000) and operations manual development ($2,000-$5,000 of your time). This is the highest upfront investment rung, but also the highest margin. A single cohort of 10 trainees at $3,500 each generates $35,000.",
+      "hours_per_week": "15-25 hours during active cohorts, 5-10 hours between cohorts. During a cohort: 4-6 hours live coaching sessions (group + 1:1), 3-5 hours reviewing trainee work and providing feedback, 2-4 hours curriculum updates and content creation, 2-3 hours marketing and sales for next cohort, 2-3 hours admin (enrollment, payments, scheduling), 1-2 hours community management for graduates. Between cohorts: 3-5 hours marketing and application review for next cohort, 2-3 hours curriculum improvement based on feedback, 1-2 hours graduate community maintenance. Most people at this rung have reduced their direct catering work and content creation to make room for the higher-leverage certification income.",
+      "risk_profile": "Moderate to high. The main risks are: (1) reputational, because a failed student who blames your program can damage your brand publicly; (2) legal, particularly if pursuing licensing without proper franchise compliance; (3) financial, because curriculum development and legal setup costs $5,000-$25,000 before the first dollar of revenue. A beta cohort that flops (zero results for trainees) means you need to redesign the program before selling it. A licensing deal that goes wrong (operator serves unsafe food under your brand) exposes you to liability even with good contracts. The upside is that this rung generates the most revenue per hour of any rung ($150-$300/hr effective rate vs $50-$80/hr for catering).",
+      "failure_patterns": [
+        "Chef on r/KitchenConfidential launched a $3,500 'Chef Business Accelerator' with 3 years of catering experience. Charged 8 trainees. When trainees asked how to handle specific business situations (insurance claims, venue contract negotiation, scaling to 100-person events), the chef had no answer because they had never done it themselves. 4 requested refunds. 'I was teaching one rung ahead of where I was. They needed someone who had done the whole ladder.' (Pattern: Teaching beyond your experience)",
+        "r/catering poster built a certification program focused entirely on culinary technique (knife skills, sauce mastery, plating). Priced at $2,500. Sold 2 seats in 6 months. 'Turns out aspiring chefs can learn technique on YouTube for free. What they cannot learn is how to price a wedding, get clients, and not go broke. I was selling the wrong thing.' (Pattern: Teaching skills instead of business outcomes)",
+        "Chef on r/KitchenConfidential licensed their pop-up brand to 3 operators in different cities. Did not include quality control provisions or mandatory training. One operator served undercooked chicken at an event. The food poisoning story linked to the original chef's brand, not the operator's. 'My name was on the door. The bad press was mine.' (Pattern: Licensing without quality control)",
+        "r/catering poster ran a free beta cohort of 15 people to 'get testimonials'. Only 3 completed the program because there was zero financial commitment. Got 1 lukewarm testimonial. 'Free attracts people who are curious, not people who are committed. I should have charged 50% and attracted people who would actually do the work.' (Pattern: Free beta attracts uncommitted trainees)",
+        "Chef on r/KitchenConfidential created a 40-module certification program covering everything from knife skills to restaurant financing. Completion rate was 8%. 'I built a culinary school curriculum for people who wanted a weekend workshop. They needed 5 modules and a workbook, not 40 hours of video.' (Pattern: Curriculum bloat)"
+      ]
     }
   },
   "unique_vs_other_careers": "Unlike DJs or event producers who sell atmosphere, chefs sell a perishable physical product with real material costs. This means: (1) every event has a hard cost floor (ingredients + kitchen), (2) margins are thinner than pure service events, (3) scaling requires prep staff and kitchen space not just more bookings, (4) the pop-up-to-permanent pipeline is a proven industry path that does not exist in DJ or event production, (5) the cookbook is the natural digital product (not a course), and (6) food content is one of the highest-performing categories on YouTube and TikTok because eating is universal.",

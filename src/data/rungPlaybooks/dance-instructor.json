@@ -80,7 +80,92 @@
         "studio_rental_cost": "$30-60/hr or 50/50 split with min 5 students",
         "first_month_target": "$800-2,000 from 2-3 weekly classes"
       },
-      "unique_to_career": "Dance has a content advantage no other experience career matches. A yoga instructor's Instagram clip shows a pose. A PT's clip shows an exercise. A dance instructor's clip shows choreography set to trending music that people want to learn and share. This makes social media the primary acquisition channel from rung 1, not just rung 4. Also, pop-up and outdoor classes are viable in dance (parks, rooftops, beach) in ways they are not for most experience careers, keeping overhead near zero while building a following."
+      "unique_to_career": "Dance has a content advantage no other experience career matches. A yoga instructor's Instagram clip shows a pose. A PT's clip shows an exercise. A dance instructor's clip shows choreography set to trending music that people want to learn and share. This makes social media the primary acquisition channel from rung 1, not just rung 4. Also, pop-up and outdoor classes are viable in dance (parks, rooftops, beach) in ways they are not for most experience careers, keeping overhead near zero while building a following.",
+      "tools": [
+        {
+          "name": "Peerspace / Giggster",
+          "purpose": "Find and book hourly studio rental space without long-term leases. Filter by mirrors, sprung floors, sound systems.",
+          "cost": "$30-80/hr depending on city and studio quality",
+          "when": "From day one. Use until you have enough students to justify a recurring studio contract."
+        },
+        {
+          "name": "Epidemic Sound / Artlist",
+          "purpose": "Royalty-free music for class playlists and content. Avoids DMCA takedowns on tutorial content. Not needed for TikTok/Reels (platform-licensed) but essential for YouTube.",
+          "cost": "$13-17/month (Epidemic Sound), $17/month (Artlist)",
+          "when": "When you start posting YouTube tutorials or selling recorded classes. TikTok and Reels handle music licensing on-platform."
+        },
+        {
+          "name": "Momoyoga / Momence",
+          "purpose": "Class scheduling, booking, and payment processing built for movement instructors. Handles drop-ins, class packs, and recurring memberships.",
+          "cost": "$0-59/month (Momoyoga free tier up to 1 class/week, Momence from $59/month)",
+          "when": "Once you run 2+ classes per week. Before that, Venmo/Cash App and a Google Form work fine."
+        },
+        {
+          "name": "CapCut / InShot",
+          "purpose": "Edit dance clips for social media. Sync cuts to beats, add slow-motion, text overlays. CapCut is free and dominant in the dance content space.",
+          "cost": "Free (CapCut basic), $8-10/month (CapCut Pro, InShot Pro)",
+          "when": "Immediately. Every class should produce at least one edited clip."
+        },
+        {
+          "name": "Phone tripod + Bluetooth remote",
+          "purpose": "Film classes hands-free. Mount at mirror height for front-facing shots or in the corner for full-room coverage.",
+          "cost": "$20-50 one-time",
+          "when": "Day one. No excuse not to film."
+        },
+        {
+          "name": "Liability insurance (K&K Insurance / NEXT Insurance)",
+          "purpose": "General liability coverage for freelance instructors. Covers student injuries during class. Required by most rental studios.",
+          "cost": "$200-400/year",
+          "when": "Before your first independent class. Non-negotiable."
+        }
+      ],
+      "education": [
+        {
+          "name": "CPR/First Aid certification (American Red Cross or equivalent)",
+          "type": "required",
+          "cost": "$50-80",
+          "time": "1 day (4-6 hours)",
+          "note": "Most studios require this for independent instructors. Renew every 2 years. Some insurance policies require it."
+        },
+        {
+          "name": "Dance Education Alliance (DEA) or RAD Teaching Certificate",
+          "type": "recommended",
+          "cost": "$400-750 (DEA), $500-2,000 (RAD depending on level)",
+          "time": "2-8 weeks part-time",
+          "note": "Not legally required to teach, but adds credibility and teaches pedagogy (how to structure a class, progressions, safety). Most valuable if you plan to teach children or at institutions."
+        },
+        {
+          "name": "Anatomy and injury prevention for dancers (online course)",
+          "type": "recommended",
+          "cost": "$50-200",
+          "time": "10-20 hours self-paced",
+          "note": "Understanding hip turnout limitations, knee alignment, ankle stability, and common dance injuries prevents you from hurting students. Available through IADMS (International Association for Dance Medicine & Science)."
+        },
+        {
+          "name": "Style-specific training or mentorship",
+          "type": "recommended",
+          "cost": "$0-500 (workshops, masterclasses with established teachers)",
+          "time": "Ongoing",
+          "note": "Take classes from the best teachers in your style. This is not a certificate, it is how you level up. Budget $50-100/month for your own training."
+        },
+        {
+          "name": "Business basics for creatives (Skillshare / free YouTube)",
+          "type": "optional",
+          "cost": "$0-15/month",
+          "time": "5-10 hours",
+          "note": "Pricing, basic bookkeeping, invoicing, tax deductions for instructors. Most dance training programs skip this entirely."
+        }
+      ],
+      "startup_costs": "$500-1,500 to launch. Breakdown: liability insurance ($200-400), first month of studio rental or deposits ($120-240 for weekly 1hr slot), phone tripod + accessories ($30-50), CPR certification ($50-80), booking platform first month ($0-59), marketing materials and class flyers ($0-50). If using community centres or outdoor spaces instead of studio rental, startup drops to $300-600. Keep your studio employment income covering personal expenses while building.",
+      "hours_per_week": "8-15 hours on top of your studio job. Teaching your own classes (3-6 hours for 2-3 classes including setup/breakdown), content creation and social media (3-5 hours filming, editing, posting), admin and student communication (1-2 hours), your own practice and class prep (1-2 hours). This is a side hustle phase. It gets heavier only when you drop the studio job.",
+      "risk_profile": "Low risk. You keep your studio employment income while testing. Studio rental is hourly (no lease commitment). If nobody shows up, you lose $30-60 in rental. If 5 people show up at $15 each, you break even on the room. The main risk is ego, not financial: teaching to 3 people in a rented room when you are used to full studio classes. The financial downside is capped at a few hundred dollars per month. The upside (building your own brand and student base) compounds over time.",
+      "failure_patterns": [
+        "Taught at a studio for 4 years, finally launched my own Sunday hip hop class. Rented a beautiful space downtown for $65/hr. Had 8 students week one, then 5, then 3. Realised I was paying more for the room than I earned. Moved to a community centre at $15/hr and rebuilt from there. The fancy studio was for my ego, not my bank account. (Pattern: premature overhead scaling)",
+        "I tried to run classes in 4 different styles because I did not want to 'limit myself.' Ended up competing with every other instructor in town and none of my classes had a loyal following. When I dropped everything except adult beginner salsa, my class filled up in 3 weeks. People want a specialist, not a generalist. (Pattern: niche avoidance)",
+        "Posted my first choreography video and it got 200K views. I thought I had made it. But views did not translate to class attendance because I forgot to tag my city or mention I taught locally. Had a viral clip and an empty studio. Always geo-tag everything. (Pattern: content without conversion)",
+        "Quit my studio job the week I had 20 students in my own class. Did not account for the fact that 20 students at $15/class twice a week is $600/week before studio rental. After rent, I was making less than the studio paid me. Should have waited until I had 30+ regulars across 3-4 classes. (Pattern: premature income dependency)",
+        "Spent 3 months designing the perfect logo, website, booking system, and class descriptions before teaching a single class. By the time I launched, the momentum I had from leaving my studio had evaporated. My former students had already found other teachers. Just start teaching. (Pattern: perfectionism procrastination)"
+      ]
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -110,7 +195,92 @@
         "custom_choreography": "$200-500 solo, $500-1,500 group piece",
         "monthly_coaching_retainer": "$800-2,000/month for weekly privates + ongoing support"
       },
-      "unique_to_career": "Dance coaching has a revenue stream that no other experience career has: choreography commissions. When you create a competition routine, a showcase piece, or a wedding dance, you are selling intellectual property on top of teaching. This is pure creative work that commands premium pricing. Additionally, the competition circuit creates recurring demand: competition dancers need new routines every season, prep for regionals, nationals, and worlds. This built-in calendar of events drives repeat package purchases in a way that yoga or PT coaching does not naturally produce."
+      "unique_to_career": "Dance coaching has a revenue stream that no other experience career has: choreography commissions. When you create a competition routine, a showcase piece, or a wedding dance, you are selling intellectual property on top of teaching. This is pure creative work that commands premium pricing. Additionally, the competition circuit creates recurring demand: competition dancers need new routines every season, prep for regionals, nationals, and worlds. This built-in calendar of events drives repeat package purchases in a way that yoga or PT coaching does not naturally produce.",
+      "tools": [
+        {
+          "name": "Dubsado / HoneyBook",
+          "purpose": "CRM, contracts, invoicing, and package management for coaching clients. Sends automated payment reminders, stores signed agreements, tracks package session counts.",
+          "cost": "$20-40/month (Dubsado from $20/month, HoneyBook from $19/month)",
+          "when": "Once you have 3+ private coaching clients. Before that, manual invoicing works."
+        },
+        {
+          "name": "Competition registration platforms (StarQuest, Showstopper, NUVO)",
+          "purpose": "Register students for competitions. Understanding which competitions to target is part of your coaching value. Some platforms also host results you can use for marketing.",
+          "cost": "$75-150 per entry (paid by student/parent, not you)",
+          "when": "When you take on your first competition prep client. Know the competition calendar cold."
+        },
+        {
+          "name": "Stager Live / DanceBUG",
+          "purpose": "Video review platforms used in the competition world. Upload performance footage, add annotations, share private feedback. DanceBUG provides official competition videos.",
+          "cost": "$0-50/month depending on plan",
+          "when": "When coaching competition dancers. Video review between sessions accelerates progress and justifies package pricing."
+        },
+        {
+          "name": "Stripe / Square for in-person payments",
+          "purpose": "Process package deposits and recurring payments. Square tap-to-pay works for walk-in privates. Stripe for online invoicing and recurring billing.",
+          "cost": "2.6-2.9% + $0.10-0.30 per transaction",
+          "when": "From the first package sale. Never accept 'I will pay you next week' on a coaching package."
+        },
+        {
+          "name": "Portable Bluetooth speaker (JBL Charge / Bose SoundLink)",
+          "purpose": "High-quality sound for private lessons in any space. Studio speakers are not always available for private rentals. A good speaker is a professional tool, not a luxury.",
+          "cost": "$100-200 one-time",
+          "when": "If you teach privates outside your regular studio space. Essential for pop-up privates."
+        },
+        {
+          "name": "Music editing software (Audacity / GarageBand)",
+          "purpose": "Edit music for custom choreography: cut tracks to competition time limits (typically 2:00-3:00), mix intros/outros, adjust tempo for student skill level. This is a core choreography skill.",
+          "cost": "Free (Audacity, GarageBand)",
+          "when": "When you create your first custom competition routine or wedding dance mix."
+        }
+      ],
+      "education": [
+        {
+          "name": "Choreography composition and musicality training",
+          "type": "required",
+          "cost": "$200-500 (masterclass workshops with established choreographers)",
+          "time": "Ongoing (2-4 intensive workshops per year)",
+          "note": "If you are selling choreography as IP, you need to be excellent at it. Take workshops from choreographers whose work you admire. Kyle Hanagami, Sean Lew, and many others teach choreography-specific masterclasses."
+        },
+        {
+          "name": "Competition judging criteria certification (optional but powerful)",
+          "type": "recommended",
+          "cost": "$100-300",
+          "time": "1-2 days",
+          "note": "Understanding how judges score (technique, performance quality, difficulty, costume) makes your competition coaching dramatically more effective. Some competitions offer judge training programs. This is insider knowledge that justifies premium pricing."
+        },
+        {
+          "name": "Dance science and conditioning (IADMS or equivalent)",
+          "type": "recommended",
+          "cost": "$100-400",
+          "time": "20-40 hours self-paced",
+          "note": "Understanding periodisation, peak performance timing, injury prevention for competition season. Differentiates you from instructors who just teach moves. Especially important for young competition dancers."
+        },
+        {
+          "name": "Coaching psychology and communication",
+          "type": "optional",
+          "cost": "$50-200 (online courses)",
+          "time": "10-20 hours",
+          "note": "Working 1:1 with students (especially teenagers and their parents) requires different communication skills than group teaching. Understanding motivation, managing performance anxiety, and handling parent expectations are coachable skills."
+        },
+        {
+          "name": "Music theory basics for choreographers",
+          "type": "optional",
+          "cost": "$0-50 (YouTube / Skillshare)",
+          "time": "5-10 hours",
+          "note": "Understanding time signatures, phrasing, dynamics, and song structure makes your choreography musically intelligent instead of just on-beat. Students and judges notice the difference."
+        }
+      ],
+      "startup_costs": "$300-800 incremental beyond rung 1. Breakdown: CRM/invoicing platform first 3 months ($60-120), portable speaker ($100-200), music editing software (free), video review tools ($0-150), additional studio rental hours for privates ($120-300/month but offset by client payments). Competition coaching requires no upfront cost beyond your time, the students pay entry fees. The main 'cost' is the opportunity cost of private hours vs group class hours while you build the client base.",
+      "hours_per_week": "15-25 hours total. Private coaching sessions (8-15 hours for 8-15 clients/week), group classes maintained (4-6 hours), choreography creation and music editing (2-4 hours), admin/client communication/scheduling (1-2 hours), content from sessions (1-2 hours). The hours shift from group to private but total teaching time should not exceed 20 hours/week to avoid burnout and injury.",
+      "risk_profile": "Low-medium risk. You keep group class income as a floor. Private coaching income is variable but higher-margin. The main risks are: (1) physical burnout from too many private sessions (dancing full-out 15+ times per day wrecks your body), (2) client concentration risk if 2-3 high-paying clients account for most of your coaching income, (3) competition season volatility (coaching demand peaks before regionals/nationals and drops in off-season). Mitigate by keeping group classes, capping private sessions at 15/week, and diversifying across competition prep, wedding, and skill-building clients.",
+      "failure_patterns": [
+        "Had 12 private clients within 2 months of offering lessons. Was teaching 18 privates a week plus 4 group classes. By month 4, I had shin splints, a sore hip, and was marking through every session instead of dancing full out. Three clients left because my energy was not what they signed up for. Now I cap at 12 privates/week max and I warm up properly before each one. (Pattern: physical overload from under-pricing time)",
+        "Charged $60/hr for competition privates because that is what other teachers in my area charged. Then I found out the ballroom instructor across town charges $150/hr for the same age group and has a waitlist. The difference was not skill, it was positioning. She called it 'Competition Mastery Program' and I called it 'private lessons.' (Pattern: commodity pricing on premium service)",
+        "Created a custom solo for a competition student. Spent 8 hours choreographing, 6 sessions teaching it, 2 sessions cleaning it. Charged my regular $80/hr for the teaching sessions and nothing for the choreography. That is $640 for work that should have been a $2,000 package. The routine placed 2nd at regionals and the parent posted about it everywhere. I should have charged for the IP, not just the hours. (Pattern: giving away choreography IP for free)",
+        "Built my entire coaching income around 3 families with kids in competition dance. When one family moved away and another switched studios, I lost 60% of my coaching revenue overnight. Should have diversified across wedding, adult, and competition clients instead of going all-in on one segment. (Pattern: client concentration in one demographic)",
+        "Stopped teaching group classes when my private schedule filled up. Six months later, I had no pipeline for new private clients. Every private client I had originally came from my group classes. Had to restart group classes from scratch and it took 3 months to rebuild attendance. (Pattern: abandoning the acquisition channel that feeds coaching)"
+      ]
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -140,7 +310,91 @@
         "dance_retreat": "$750-2,500/person for 3-7 days (destination, lodging included)",
         "themed_experience": "$50-100/person (music video night, style battle, choreography showcase)"
       },
-      "unique_to_career": "Dance intensives have two advantages over yoga/PT group programs: (1) the performance element. Every intensive can culminate in a filmed performance or showcase, which creates shareable content and emotional payoff that a 'yoga retreat' cannot match. (2) the touring model. Dance workshops travel naturally. Studio owners in every city want to bring in guest choreographers. This creates a circuit that scales your reach without overhead. 1MILLION has held workshops in 22 countries. Kyle Hanagami tours with Velocity Dance Convention reaching thousands of young dancers annually. No yoga teacher or PT has an equivalent touring infrastructure."
+      "unique_to_career": "Dance intensives have two advantages over yoga/PT group programs: (1) the performance element. Every intensive can culminate in a filmed performance or showcase, which creates shareable content and emotional payoff that a 'yoga retreat' cannot match. (2) the touring model. Dance workshops travel naturally. Studio owners in every city want to bring in guest choreographers. This creates a circuit that scales your reach without overhead. 1MILLION has held workshops in 22 countries. Kyle Hanagami tours with Velocity Dance Convention reaching thousands of young dancers annually. No yoga teacher or PT has an equivalent touring infrastructure.",
+      "tools": [
+        {
+          "name": "Eventbrite / Partiful",
+          "purpose": "Event registration and ticketing for workshops and intensives. Handles capacity limits, waitlists, early bird pricing, and payment processing. Eventbrite for public discovery, Partiful for community-driven events.",
+          "cost": "Free for free events. Eventbrite: 3.7% + $1.79 per ticket. Partiful: free for small events.",
+          "when": "For every workshop and intensive. Even free community events benefit from a registration page for headcount and email capture."
+        },
+        {
+          "name": "Multi-camera filming setup (2-3 phones or action cameras + GoPro)",
+          "purpose": "Capture workshops from multiple angles simultaneously. Front-facing mirror shot, wide room shot, close-up detail shot. Essential for creating polished workshop content and future course material.",
+          "cost": "$200-500 (additional tripods + mounts, or used GoPro for wide angle)",
+          "when": "Every intensive from your first one. The footage has 10x the value of a single-angle recording."
+        },
+        {
+          "name": "Flodesk / Mailchimp",
+          "purpose": "Email marketing for workshop announcements, early bird offers, and community nurturing between events. Flodesk popular with creatives for visual templates.",
+          "cost": "$19-38/month (Flodesk flat rate), Mailchimp free up to 500 contacts",
+          "when": "Once you have 100+ past attendees. Email is how you fill future workshops without relying on social media algorithms."
+        },
+        {
+          "name": "Retreat booking platforms (BookRetreats.com / retreat.guru)",
+          "purpose": "List your retreat for discovery by people actively searching for dance retreats. Handles payment, deposits, and venue coordination.",
+          "cost": "10-15% commission on bookings, or $50-200 listing fee",
+          "when": "When launching your first destination retreat. Supplements your own marketing with organic discovery traffic."
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Create professional workshop flyers, social media graphics, and retreat branding. Dance workshops sell on visual energy. Templates speed up promotion for recurring events.",
+          "cost": "$13/month",
+          "when": "Once you are running monthly events. Free Canva works for occasional workshops."
+        },
+        {
+          "name": "Portable dance floor panels (Stagestep / Rosco)",
+          "purpose": "Bring your own sprung or marley floor to non-studio venues (outdoor events, conference spaces, retreat locations). Essential for touring and retreat work where the venue is not a dance studio.",
+          "cost": "$500-2,000 for a set of portable panels",
+          "when": "When running outdoor workshops, retreats, or touring to non-studio venues. Not needed if you always use proper dance studios."
+        }
+      ],
+      "education": [
+        {
+          "name": "Event management and logistics fundamentals",
+          "type": "required",
+          "cost": "$0-100 (online courses or free resources)",
+          "time": "5-10 hours",
+          "note": "Running a 30-person weekend intensive is event management, not just teaching. Venue contracts, liability waivers, emergency procedures, scheduling buffer time, managing assistant instructors. Learn this before your first large event, not during it."
+        },
+        {
+          "name": "Retreat leadership and facilitation training",
+          "type": "recommended",
+          "cost": "$200-800",
+          "time": "2-5 days (often retreats themselves)",
+          "note": "A dance retreat is not 5 days of classes, it is a transformational group experience. Understanding group dynamics, emotional facilitation, creating safe space for vulnerability through movement, and managing interpersonal dynamics in a residential setting. Attend someone else's retreat as a participant before running your own."
+        },
+        {
+          "name": "Guest teaching and workshop delivery masterclass",
+          "type": "recommended",
+          "cost": "$100-300 (convention or masterclass attendance)",
+          "time": "1-2 days",
+          "note": "Touring workshops require a different skill than regular classes. You have 90 minutes with strangers at mixed levels who paid premium prices. The warmup, pacing, energy management, and how you handle level gaps are all different. Observe how convention-circuit teachers like Matt Steffanina, Tricia Miranda, or Rie Hata manage a workshop room."
+        },
+        {
+          "name": "Basic video production and editing",
+          "type": "recommended",
+          "cost": "$0-200 (YouTube tutorials + one online course)",
+          "time": "10-20 hours",
+          "note": "Workshop footage becomes your marketing, your content, and potentially your course material. Understanding multi-angle filming, basic lighting, audio capture in echoey studios, and editing a workshop highlight reel is worth the investment."
+        },
+        {
+          "name": "Tourism and hospitality management basics (for retreats)",
+          "type": "optional",
+          "cost": "$0-100",
+          "time": "5-10 hours",
+          "note": "If running destination retreats, understanding accommodation booking, meal planning, liability across jurisdictions, travel insurance requirements, and deposit/refund policies. One bad retreat review can damage your brand more than 10 good workshops build it."
+        }
+      ],
+      "startup_costs": "$1,000-3,000 for the first intensive, scaling up for retreats. Breakdown: venue deposit for weekend intensive ($200-500), multi-camera setup ($200-500), event platform fees ($50-100 per event), marketing materials ($50-200), email platform ($0-40/month), assistant instructor payment ($100-300 for a weekend). For destination retreats, add venue deposit ($1,000-5,000 depending on location and group size), portable floor panels if needed ($500-2,000), travel costs ($300-1,000). Retreats typically require 50% participant deposits 60-90 days out to cover venue commitment. The intensive model is self-funding: ticket revenue covers costs before the event if you sell early enough.",
+      "hours_per_week": "20-30 hours during intensive weeks, 15-20 hours during normal weeks. Event weeks: intensive delivery (8-16 hours), setup/breakdown/logistics (4-6 hours), content capture and editing (3-5 hours). Normal weeks: group classes (4-6 hours), private coaching (6-10 hours), intensive planning and marketing (3-5 hours), community management (1-2 hours). Touring weekends add 10-15 hours of travel and delivery but are concentrated bursts, not weekly commitments.",
+      "risk_profile": "Medium risk. The financial exposure increases: venue deposits for intensives ($200-500) and retreats ($1,000-5,000) are committed costs before you have full enrollment. A retreat with 8 spots sold out of 20 needed to break even is a real financial hit. Mitigate by: (1) requiring minimum enrollment thresholds with refund clauses in venue contracts, (2) using early bird pricing to gauge demand before committing to venues, (3) starting with local intensives (low fixed cost) before destination retreats, (4) getting 50% deposits from participants 60-90 days before the event. The touring model has lower risk (studio host covers venue cost) but higher effort. Physical risk also increases: teaching 6-8 hours in a weekend intensive is significantly more demanding than your regular schedule.",
+      "failure_patterns": [
+        "Booked a beautiful Airbnb villa in Tulum for a 7-day dance retreat. Put down a $3,000 deposit. Only 4 people signed up out of the 15 I needed to break even. Lost $1,800 after partial refund. Lesson: never put down a large venue deposit until you have 50% of spots filled with actual deposits from participants. Now I use a 'deposit unlocks the booking' model where participants pay first. (Pattern: venue commitment before demand validation)",
+        "Ran a 'Hip Hop Intensive Weekend' with no clear outcome. It was just 4 classes over 2 days. Charged $200 and got complaints that it was 'just classes at a higher price.' The next one I called 'Learn This Entire Choreography in 48 Hours' and filmed a music video at the end. Same price, zero complaints, waitlist for the next one. The outcome is the product, not the hours. (Pattern: intensives without a deliverable)",
+        "Did a touring workshop in a new city. The host studio promoted it on their Instagram 3 days before the event. 11 people showed up in a room built for 60. We split $550 three ways (me, host, assistant). After flight and hotel, I lost $400. Now I require 4 weeks minimum promotion, see the marketing plan before confirming, and set minimum enrollment numbers with the host. (Pattern: trusting the host studio to handle promotion)",
+        "Got so focused on planning my first retreat that I stopped running local workshops for 4 months. The retreat ended up being amazing, but when I came back to run local events, my momentum was gone. Had to rebuild local attendance from scratch. The retreat was a one-time cash injection, but the local workshops were my foundation. (Pattern: chasing the big event at the cost of consistent small ones)"
+      ]
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -169,7 +423,92 @@
         "platform_teaching_fees": "STEEZY, CLI Studios pay per-class fees to instructors for recorded content",
         "content_as_leverage": "Content is not primarily the revenue at this rung. It is the audience-building engine that makes rung 5 (membership) and rung 6 (certification) possible and fills rung 1-3 offerings with demand."
       },
-      "unique_to_career": "Dance has the single biggest content advantage of any experience career. Dance is inherently visual, emotional, set to music, and shareable. A dance clip can go viral in ways that a yoga flow, a tutoring explanation, or a PT exercise demonstration simply cannot. TikTok was literally built on dance challenges. This means: (1) the content rung can arrive earlier in the dance ladder than in any other experience career, (2) content and teaching are almost the same activity (film your class, post clips), (3) collaboration with musicians creates unique cross-promotion opportunities, (4) the viral ceiling is orders of magnitude higher than other experience careers. The tradeoff: music rights mean YouTube ad revenue is often $0, so the content rung is about audience building, not direct ad revenue."
+      "unique_to_career": "Dance has the single biggest content advantage of any experience career. Dance is inherently visual, emotional, set to music, and shareable. A dance clip can go viral in ways that a yoga flow, a tutoring explanation, or a PT exercise demonstration simply cannot. TikTok was literally built on dance challenges. This means: (1) the content rung can arrive earlier in the dance ladder than in any other experience career, (2) content and teaching are almost the same activity (film your class, post clips), (3) collaboration with musicians creates unique cross-promotion opportunities, (4) the viral ceiling is orders of magnitude higher than other experience careers. The tradeoff: music rights mean YouTube ad revenue is often $0, so the content rung is about audience building, not direct ad revenue.",
+      "tools": [
+        {
+          "name": "Epidemic Sound",
+          "purpose": "Royalty-free music library with music cleared for YouTube monetisation. The single most important tool at this rung because it solves the music rights problem that makes 1MILLION's YouTube revenue $0. Use for tutorials and educational content; use trending songs on TikTok/Reels where platform licensing applies.",
+          "cost": "$13/month (personal), $49/month (commercial/YouTube monetisation)",
+          "when": "Before your first YouTube tutorial. This is not optional if you want YouTube ad revenue."
+        },
+        {
+          "name": "Adobe Premiere Pro / DaVinci Resolve",
+          "purpose": "Professional video editing for YouTube tutorials and long-form content. Multi-angle editing, slow motion breakdowns, text overlays for dance move names, split-screen comparisons. DaVinci Resolve is free and professional-grade.",
+          "cost": "$0 (DaVinci Resolve free), $23/month (Premiere Pro)",
+          "when": "When you start posting weekly YouTube content. CapCut handles short-form, but long-form tutorials need a proper editor."
+        },
+        {
+          "name": "ConvertKit / Beehiiv",
+          "purpose": "Email list building and management. Create landing pages for lead magnets (free choreography tutorial, dance challenge). Automate welcome sequences. Segment by dance style interest. This is your owned audience.",
+          "cost": "$0-29/month (ConvertKit free up to 1,000 subscribers, Beehiiv free up to 2,500)",
+          "when": "Before you hit 1,000 social media followers. Start collecting emails from day one of content creation."
+        },
+        {
+          "name": "Ring light + studio lighting kit",
+          "purpose": "Consistent, flattering lighting for dance content. Studio mirrors create reflection problems with overhead lighting. A ring light or 2-point softbox setup solves this. Visible production quality difference between amateur and professional dance content.",
+          "cost": "$50-300 (ring light $50-100, softbox kit $100-300)",
+          "when": "When you commit to weekly YouTube content. Social media clips can be filmed in natural or studio light; YouTube tutorials need consistent quality."
+        },
+        {
+          "name": "TubeBuddy / vidIQ",
+          "purpose": "YouTube SEO and analytics. Research which dance tutorial keywords get searched ('hip hop dance tutorial beginner' vs 'how to dance'), optimize titles and tags, track which videos drive subscribers vs views.",
+          "cost": "$0-10/month (free tiers available)",
+          "when": "Once you have 10+ YouTube videos published. Before that, focus on making content, not optimising it."
+        },
+        {
+          "name": "Linktree / Stan Store",
+          "purpose": "Single link in bio that routes to your class booking, email signup, YouTube, workshop registration, and merchandise. Stan Store adds digital product sales (choreography tutorials, music playlists) directly in the link page.",
+          "cost": "$0-29/month (Linktree free, Stan Store from $29/month)",
+          "when": "When your social media bio needs to serve multiple destinations. Stan Store when you start selling digital products."
+        }
+      ],
+      "education": [
+        {
+          "name": "YouTube content strategy and SEO (Ali Abdaal, Film Booth, or equivalent)",
+          "type": "required",
+          "cost": "$0-500 (free YouTube resources or paid course)",
+          "time": "10-20 hours",
+          "note": "Dance content on YouTube is a search-driven business. Understanding thumbnails, titles, retention graphs, and how to structure a tutorial for watch time is as important as the dance itself. The instructors who succeed on YouTube are not always the best dancers, they are the best teachers on camera."
+        },
+        {
+          "name": "Short-form content and TikTok algorithm understanding",
+          "type": "required",
+          "cost": "$0 (free resources, study what works in your niche)",
+          "time": "5-10 hours initial, then ongoing observation",
+          "note": "Understanding hook structure (first 2 seconds), trending sounds, hashtag strategy, posting times, and how the For You Page algorithm surfaces dance content. This is learnable by studying what performs well in your dance style niche."
+        },
+        {
+          "name": "Music licensing and copyright law basics",
+          "type": "recommended",
+          "cost": "$0 (free resources)",
+          "time": "3-5 hours",
+          "note": "Understanding Content ID, fair use (it rarely applies to full choreography set to commercial music), sync licensing, and the difference between platform-licensed music (TikTok/Reels) vs YouTube music rights. This knowledge directly affects your revenue strategy."
+        },
+        {
+          "name": "On-camera presence and presentation skills",
+          "type": "recommended",
+          "cost": "$0-200",
+          "time": "5-10 hours + ongoing practice",
+          "note": "Teaching a class and teaching to a camera are different skills. Eye contact with the lens, verbal cuing while dancing, pacing for video vs live, and personality on camera. The dance creators who grow fastest are charismatic on camera, not just technically excellent."
+        },
+        {
+          "name": "Brand partnerships and sponsorship negotiation",
+          "type": "optional",
+          "cost": "$0-100",
+          "time": "5-10 hours",
+          "note": "Understanding your CPM, how to pitch to dancewear brands, negotiating usage rights, and structuring sponsorship deals. Relevant once you hit 10K+ followers. Before that, focus on content quality and consistency."
+        }
+      ],
+      "startup_costs": "$200-800 incremental. Breakdown: Epidemic Sound or Artlist subscription ($150-200/year), lighting upgrade ($50-300), DaVinci Resolve (free) or Premiere Pro ($270/year), email platform ($0-29/month), YouTube optimization tools ($0-120/year). The biggest 'cost' is time: 10-15 hours per week on content creation on top of your teaching schedule. Most dance instructors at this rung do not hire editors until they hit 50K+ subscribers and have revenue to reinvest. The good news: your teaching generates the content. You are not creating from scratch, you are capturing and editing what you already do.",
+      "hours_per_week": "25-35 hours total. Teaching and coaching (12-18 hours, maintained from rungs 1-3), content filming (largely embedded in teaching, 1-2 extra hours for setup), video editing (5-8 hours for 1-2 YouTube videos + 3-5 short clips), content planning and social media management (2-3 hours), email marketing (1-2 hours), community engagement and comments (1-2 hours). The editing is the new time sink. Some instructors batch-film tutorials on a dedicated day to separate teaching from content creation.",
+      "risk_profile": "Low-medium risk. Content creation has near-zero financial cost (you already have the studio, the skills, and the footage from teaching). The risk is opportunity cost: time spent editing could be spent coaching at $80-150/hr. The other risk is platform dependency. If TikTok gets banned in your market or Instagram changes its algorithm, your audience growth stalls overnight. Mitigate with email list building from day one. The music rights risk is specific to dance: YouTube ad revenue may be $0 regardless of view count. Plan for content as an audience builder (feeding rung 5 membership), not a direct revenue source.",
+      "failure_patterns": [
+        "Posted consistently on TikTok for 6 months. Got 50K followers. But I never built an email list or mentioned my classes. When I tried to launch an online course, I had no way to contact my audience except hoping the algorithm showed them my post. TikTok followers are not your audience. Your email list is your audience. (Pattern: audience without ownership)",
+        "Spent 15 hours editing a single choreography tutorial to make it 'perfect.' Posted it. Got 2,000 views. The next week I posted a raw 30-second clip from class that I edited in 10 minutes. Got 180,000 views. Learned that production value matters far less than energy, music choice, and timing. Now I batch-edit in 2-hour blocks and ship imperfect content. (Pattern: over-production killing consistency)",
+        "Got excited about YouTube and stopped running in-person workshops for 3 months to 'focus on content.' My YouTube earned $0 (music rights claims on every video). Meanwhile, I lost $4,000/month in workshop revenue. Content at this stage is a marketing channel, not a business. I should have kept teaching and filmed the teaching. (Pattern: treating content as the business instead of the funnel)",
+        "Collaborated with a musician who asked me to choreograph a dance challenge for their new song. Spent 20 hours creating and filming it. They posted it, tagged me, and it got 2M views on their account. My account got 200 followers from it. I had no agreement about cross-posting, no link to my profile in their bio, and no way to capture that audience. Now I always negotiate cross-posting terms and ensure my handle is watermarked on shared content. (Pattern: unstructured collaborations without capture mechanisms)",
+        "Tried to be a 'dance content creator' and stopped teaching entirely. After 8 months, my content felt performative and disconnected. The best dance content comes from real teaching moments, real student breakthroughs, real class energy. When I went back to teaching, my content got better because it was authentic again. The content and the teaching feed each other. (Pattern: divorcing content from real teaching)"
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -198,7 +537,91 @@
         "standalone_course": "$97-297 one-time (entry product that feeds the membership)",
         "revenue_at_scale": "200 members at $25/month = $5,000/month. 1,000 members = $25,000/month. STEEZY at $19M/yr with 150+ instructors shows the platform ceiling."
       },
-      "unique_to_career": "Dance memberships have a retention advantage: dance is a practice, not a destination. Unlike tutoring (where you pass the exam and leave) or PT (where the injury heals), dance practice is lifelong. Members who love dancing will stay for years, not months. Additionally, dance memberships can serve multiple demographics simultaneously: teens learning choreography, adults doing dance fitness, competition dancers drilling technique, and hobbyists learning social dances. This breadth of audience is wider than yoga or PT memberships. The challenge is filming high-quality dance content (you need good mirrors, lighting, sound, and camera angles), but the production investment pays off across hundreds or thousands of members."
+      "unique_to_career": "Dance memberships have a retention advantage: dance is a practice, not a destination. Unlike tutoring (where you pass the exam and leave) or PT (where the injury heals), dance practice is lifelong. Members who love dancing will stay for years, not months. Additionally, dance memberships can serve multiple demographics simultaneously: teens learning choreography, adults doing dance fitness, competition dancers drilling technique, and hobbyists learning social dances. This breadth of audience is wider than yoga or PT memberships. The challenge is filming high-quality dance content (you need good mirrors, lighting, sound, and camera angles), but the production investment pays off across hundreds or thousands of members.",
+      "tools": [
+        {
+          "name": "Circle / Skool / Mighty Networks",
+          "purpose": "Community + course platform. Circle excels at community with course add-ons. Skool is simpler (community + classroom, one price). Mighty Networks has the strongest mobile app experience. All handle payments, member management, and content hosting.",
+          "cost": "$39-99/month (Skool $99/month, Circle from $49/month, Mighty Networks from $39/month)",
+          "when": "Before launch. Choose one platform and commit. The platform is not your differentiator; your teaching is."
+        },
+        {
+          "name": "Vimeo OTT / Uscreen",
+          "purpose": "Video-first membership platform built for content libraries. Better video hosting, streaming quality, and playback experience than general community platforms. Uscreen includes mobile app builder for branded iOS/Android apps.",
+          "cost": "$79-199/month (Vimeo OTT from $500/month for custom apps, Uscreen from $149/month)",
+          "when": "When your membership is primarily a video class library rather than a community. STEEZY and CLI Studios use dedicated video platforms, not community tools."
+        },
+        {
+          "name": "Zoom Pro (for live classes)",
+          "purpose": "Live weekly classes, Q&A sessions, and choreography walkthrough events. Screen sharing for music breakdown, gallery view for student feedback, breakout rooms for small group practice.",
+          "cost": "$13-20/month",
+          "when": "From membership launch. The live weekly class is your retention anchor."
+        },
+        {
+          "name": "Professional video production setup (camera, lights, mirrors, audio)",
+          "purpose": "Dedicated filming setup for membership classes. DSLR or mirrorless camera (not phone), 2-3 point lighting, clean mirror background, lapel mic or overhead audio. Members paying $20-30/month expect higher production quality than free YouTube content.",
+          "cost": "$1,000-3,000 one-time (camera $500-1,500, lights $200-500, audio $100-300, miscellaneous $200-700)",
+          "when": "Before launching your class library. The production quality sets the perceived value. STEEZY's production quality is a core differentiator."
+        },
+        {
+          "name": "Stripe / Paddle for recurring billing",
+          "purpose": "Process monthly and annual subscription payments. Handle failed payment recovery (dunning), proration for plan changes, and tax compliance. Most community platforms integrate Stripe natively.",
+          "cost": "2.9% + $0.30 per transaction (Stripe), 5% + $0.50 (Paddle, handles tax compliance)",
+          "when": "Built into your platform choice. Ensure automatic failed payment retry is enabled, it recovers 20-40% of involuntary churn."
+        },
+        {
+          "name": "Notion / Airtable (membership operations)",
+          "purpose": "Track content calendar (which classes to film and when), member requests, class library inventory, instructor schedules (if you bring in guest teachers), and engagement metrics that your platform does not cover.",
+          "cost": "$0-20/month",
+          "when": "Once your library exceeds 50 classes and you need to track what has been covered, what members request, and your content pipeline."
+        }
+      ],
+      "education": [
+        {
+          "name": "Online community building and membership retention strategy",
+          "type": "required",
+          "cost": "$0-500 (free resources from community platform founders, or paid course)",
+          "time": "10-15 hours",
+          "note": "Membership churn is the silent killer. Understanding onboarding flows (what happens in a member's first 48 hours), engagement loops (challenges, progress tracking, member spotlights), and win-back campaigns for lapsed members. The dance content is your strength. The retention mechanics are what you need to learn."
+        },
+        {
+          "name": "Video production for online education",
+          "type": "required",
+          "cost": "$100-500 (equipment + course)",
+          "time": "15-25 hours",
+          "note": "Filming a class for YouTube is different from filming a class for a paid membership. Members need multiple angles, slow motion breakdowns, verbal cuing synced to music, and consistent framing. Understanding camera placement for dance (mirror-facing front, side profile, overhead for footwork) dramatically improves class quality."
+        },
+        {
+          "name": "Curriculum design and learning progression",
+          "type": "recommended",
+          "cost": "$0-200",
+          "time": "10-15 hours",
+          "note": "Designing 'Beginner to Intermediate' as a structured 20-class journey (not just 20 random classes) requires understanding skill progression, spaced repetition, and scaffolding. Dance pedagogy training from organisations like DEA or NDEO covers this."
+        },
+        {
+          "name": "Email marketing for subscription businesses",
+          "type": "recommended",
+          "cost": "$0-200",
+          "time": "5-10 hours",
+          "note": "Onboarding sequences, win-back campaigns, monthly content highlights, upsell from monthly to annual. Email is how you reduce churn and increase lifetime value. Most dance instructors focus only on acquisition and ignore retention."
+        },
+        {
+          "name": "Financial modelling for recurring revenue",
+          "type": "optional",
+          "cost": "$0 (spreadsheet templates available free)",
+          "time": "3-5 hours",
+          "note": "Understanding MRR, churn rate, LTV, and CAC lets you make informed decisions about pricing, marketing spend, and when to invest in production quality. A simple spreadsheet showing 'if I add 20 members/month and churn 8%, where am I in 12 months' changes how you think about the business."
+        }
+      ],
+      "startup_costs": "$2,000-5,000 to launch properly. Breakdown: platform subscription first 3 months ($120-300), professional video production setup ($1,000-3,000), Zoom Pro ($40-60 for 3 months), initial content production time (40-80 hours of your time filming 30-50 classes before launch), email marketing platform upgrade if needed ($0-100/month), launch marketing and promotional content ($100-500). The production setup is the big upfront cost. Everything else is monthly and covered by member revenue within 2-3 months if you launch with 50+ founding members. Some instructors offset this by offering a 'founding member' annual plan at a discount, collecting $5,000-10,000 in cash before the platform goes live.",
+      "hours_per_week": "30-40 hours total. Live membership classes and community (4-6 hours), content filming for class library (4-8 hours), video editing and production (6-10 hours), community management and member engagement (3-5 hours), in-person teaching maintained (6-10 hours), admin and marketing (2-4 hours). This is the rung where you either hire help (video editor, community manager) or accept that your in-person teaching hours need to decrease. Most dance instructors at this stage hire a part-time video editor first ($500-1,500/month) to reclaim 15-20 hours/week.",
+      "risk_profile": "Medium risk. The upfront production investment ($2,000-5,000) is committed before you have paying members. Monthly platform costs ($50-200) run regardless of enrollment. The churn risk is real: if your content stalls or live classes become inconsistent, members leave faster than you can replace them. The main mitigation is launching with a large enough founding cohort (50+ members) to create community momentum and cover costs from month one. The annual plan strategy (2 months free) reduces churn risk by locking in commitment. The strategic risk is that you are now competing with STEEZY ($20/month, 1,500+ classes, 150+ instructors). Your edge is personal connection and niche specialisation, not volume.",
+      "failure_patterns": [
+        "Launched my membership with 15 classes and 30 members. Added 2 new classes per month. By month 3, members had watched everything and started cancelling. I was told I needed 50+ classes at launch and 4-8 new ones per month but thought I could get away with less. You cannot. The library needs to feel deep from day one or members feel ripped off at $25/month when YouTube is free. (Pattern: launching with too thin a content library)",
+        "Built a beautiful membership site on Kajabi with 80+ classes. But I skipped the live weekly class because 'it did not scale.' Churn was 15%/month. I was losing members as fast as I gained them. Added a live Thursday class and churn dropped to 6%. Members do not pay for a video library. They pay for access to you. (Pattern: all on-demand, no live connection)",
+        "Hired a developer to build a custom dance class app. Spent $12,000 and 5 months. The app had bugs, the video player was slow, and there was no community feature. Meanwhile, three other dance instructors launched on Circle in a weekend. The platform is not the product. Your teaching is the product. Use what exists. (Pattern: building custom tech instead of using existing platforms)",
+        "Priced my membership at $9/month because I was 'just starting out.' Got 200 members in 3 months. Revenue: $1,800/month. After platform costs, payment processing, and the 15 hours/week I spent on it, I was making $8/hour. Raising the price to $25/month lost 60% of members but doubled my revenue and tripled my hourly rate. The $9 members were also the least engaged and most likely to complain. (Pattern: underpricing attracts the wrong members)"
+      ]
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -228,7 +651,92 @@
         "certification_cohort": "8 trainees at $3,000 each = $24,000 per cohort, 3-4 cohorts per year",
         "franchise_model": "$10,000-50,000 per territory (Zumba-style full brand licensing)"
       },
-      "unique_to_career": "Dance certification has the clearest franchise precedent of any experience career. Zumba built a global empire: $225 certification + $40-50/month instructor network x 100,000+ instructors. 305 Fitness licenses its format to other cities. Jazzercise operates as a franchise model. No yoga certification, PT certification, or tutoring certification has achieved this scale of recurring revenue from an instructor network. The key insight: in dance, the choreography and music refresh constantly (new songs, new moves, new trends), which creates natural demand for ongoing instructor support. Yoga poses do not change. SAT math does not change. But dance trends change every month, which means your certified instructors NEED your monthly content to stay current. This built-in obsolescence of choreography is the engine that drives certification recurring revenue in dance."
+      "unique_to_career": "Dance certification has the clearest franchise precedent of any experience career. Zumba built a global empire: $225 certification + $40-50/month instructor network x 100,000+ instructors. 305 Fitness licenses its format to other cities. Jazzercise operates as a franchise model. No yoga certification, PT certification, or tutoring certification has achieved this scale of recurring revenue from an instructor network. The key insight: in dance, the choreography and music refresh constantly (new songs, new moves, new trends), which creates natural demand for ongoing instructor support. Yoga poses do not change. SAT math does not change. But dance trends change every month, which means your certified instructors NEED your monthly content to stay current. This built-in obsolescence of choreography is the engine that drives certification recurring revenue in dance.",
+      "tools": [
+        {
+          "name": "Thinkific / Kajabi (certification delivery platform)",
+          "purpose": "Host the certification curriculum: video modules, quizzes, assignments, practicum submission portal, and certificate generation. Tracks trainee progress, handles cohort management, and stores training materials. Thinkific has stronger certification features; Kajabi has better marketing tools.",
+          "cost": "$49-199/month (Thinkific from $49/month, Kajabi from $149/month)",
+          "when": "Before your beta cohort. The platform needs to be professional from day one. Certification trainees judge your professionalism by the training experience."
+        },
+        {
+          "name": "DocuSign / PandaDoc",
+          "purpose": "Certification agreements, licensing contracts, and studio partnership agreements. Legally binding documents for: trainee code of conduct, brand usage rights, territory agreements, annual renewal terms, and liability waivers.",
+          "cost": "$10-25/month (DocuSign from $10/month, PandaDoc from $19/month)",
+          "when": "Before your first cohort signs up. Legal agreements protect your brand and intellectual property."
+        },
+        {
+          "name": "Private community platform (Circle / Slack / Mighty Networks)",
+          "purpose": "The instructor network hub. Separate from your consumer membership. This is where certified instructors access new choreography drops, class plan templates, marketing assets, troubleshooting support, and peer community. The network is the recurring revenue engine.",
+          "cost": "$49-99/month (may be a separate space within your existing Circle/Mighty Networks plan)",
+          "when": "Before your beta cohort completes. The network needs to be live and valuable from the moment they certify."
+        },
+        {
+          "name": "Trademark and IP registration (USPTO / legal counsel)",
+          "purpose": "Trademark your method name, logo, and certification marks. Without trademark protection, anyone can copy your method name and claim certification. This is non-negotiable once you license to studios.",
+          "cost": "$500-2,000 (USPTO filing $250-350 per class, legal counsel $500-1,500)",
+          "when": "Before you launch the certification publicly. File before anyone else uses your method name."
+        },
+        {
+          "name": "Loom / Vimeo (asynchronous feedback tool)",
+          "purpose": "Review trainee practicum videos asynchronously. Record screen and camera feedback on their teaching. Faster than scheduling live observation for every trainee. Also used for monthly choreography walkthroughs in the instructor network.",
+          "cost": "$0-20/month (Loom free tier, Vimeo $7-20/month)",
+          "when": "During the certification practicum phase and ongoing for instructor network content delivery."
+        },
+        {
+          "name": "Canva Pro + branded template library",
+          "purpose": "Create a library of branded marketing templates (class flyers, social media graphics, event posters) that certified instructors can customise with their details. This is a high-value network benefit that saves instructors time and maintains brand consistency across your certification ecosystem.",
+          "cost": "$13/month (Canva Pro), plus 10-20 hours to build initial template library",
+          "when": "Before launching the instructor network. The branded templates are a tangible benefit that justifies the monthly fee."
+        }
+      ],
+      "education": [
+        {
+          "name": "Instructional design and adult learning principles",
+          "type": "required",
+          "cost": "$200-800 (online certificate or course from recognised institution)",
+          "time": "30-50 hours",
+          "note": "You are now teaching teachers, not teaching dancers. Understanding adult learning theory (andragogy), competency-based assessment, practicum design, and how to evaluate whether a trainee is ready to teach under your brand. This is a fundamentally different skill set from choreography."
+        },
+        {
+          "name": "Intellectual property and licensing law basics",
+          "type": "required",
+          "cost": "$200-500 (consultation with IP attorney)",
+          "time": "5-10 hours (consultation + self-study)",
+          "note": "Understanding trademarks, licensing agreements, territorial rights, and how to protect your method from being copied without credit. Zumba's legal team is core to their business model. At your scale, one consultation with an IP attorney plus basic self-education covers you."
+        },
+        {
+          "name": "Franchise and licensing business model training",
+          "type": "recommended",
+          "cost": "$200-1,000 (IFA resources, franchise consultant session, or online courses)",
+          "time": "15-25 hours",
+          "note": "Understanding the difference between certification, licensing, and franchising. Territory management. Quality control systems. Revenue share models. How Zumba, 305 Fitness, and Jazzercise structured their instructor networks. This is business architecture, not dance education."
+        },
+        {
+          "name": "Quality assurance and assessment methodology",
+          "type": "recommended",
+          "cost": "$100-400",
+          "time": "10-20 hours",
+          "note": "Building rubrics for evaluating trainee teaching, creating standardised observation forms, designing practical assessments that predict real-world teaching quality. Without this, your certification becomes a pay-to-play credential that dilutes your brand."
+        },
+        {
+          "name": "Scaling leadership and team management",
+          "type": "optional",
+          "cost": "$0-500",
+          "time": "10-20 hours",
+          "note": "At this rung you are running an organisation, not a dance class. Managing certified instructors, studio relationships, brand ambassadors, and potentially staff. Leadership skills become more important than dance skills. Consider an executive coach or mentor who has scaled a service-based certification business."
+        }
+      ],
+      "startup_costs": "$5,000-15,000 to build and launch the certification program. Breakdown: curriculum development (80-150 hours of your time creating training materials, filming methodology videos, writing manuals), certification platform setup ($200-600 for first 3 months), trademark filing ($500-2,000), legal consultation for licensing agreements ($500-1,500), branded template library creation ($500-1,000 of your time or designer fees), instructor network platform ($150-300 for first 3 months), beta cohort marketing and administration ($200-500). The beta cohort at 50% price should generate $8,000-20,000 from 5-8 trainees, covering most startup costs. The ongoing cost is curriculum updates and network content (10-15 hours/month of your time, or hire a program manager at $2,000-4,000/month once you reach 50+ certified instructors).",
+      "hours_per_week": "35-45 hours total during certification cohort periods, 25-35 during maintenance periods. Cohort periods: certification delivery and practicum observation (10-15 hours), instructor network content creation (5-8 hours), business development and studio partnerships (3-5 hours), membership and content maintained (10-15 hours), admin and operations (3-5 hours). Maintenance periods: instructor network content (5-8 hours), quality control and instructor support (3-5 hours), membership and content (10-15 hours), business development (3-5 hours), admin (2-3 hours). This is the rung where you must hire: program manager, video editor, or community manager. You cannot deliver certification quality while maintaining all previous rungs solo.",
+      "risk_profile": "Medium-high risk. The certification is your brand on the line: a certified instructor who delivers a bad experience damages YOUR reputation. The startup investment ($5,000-15,000) is the highest of any rung. The certification market is competitive (Zumba, DEA, NASM, ACE all certify dance-adjacent instructors). Your advantage is niche specialisation and personal brand. Key risks: (1) quality control at scale (bad instructors erode brand), (2) legal exposure from licensing (need proper contracts), (3) slow cohort filling if your audience is not large enough, (4) certified instructors leaving the network after one year (high churn on annual renewal). Mitigate by: beta testing with loyal community members first, investing in legal contracts, requiring minimum audience size before launching, and making the monthly network genuinely indispensable with fresh choreography and business support.",
+      "failure_patterns": [
+        "Launched my certification with no documented methodology. I just taught people how I teach, which changed every session based on my mood. Three certified instructors taught wildly different versions of 'my method.' Parents and students noticed the inconsistency. Had to pause the program for 4 months to actually write down a replicable system with specific warm-up sequences, progressions, and class structures. Should have documented first. (Pattern: certifying before codifying the method)",
+        "Certified 25 instructors in year one. Only 8 renewed the monthly network in year two. The other 17 took my method, taught it under their own brand, and never paid another dollar. I had no trademark, no licensing agreement, and no legal protection. Now every trainee signs a brand usage agreement before certification begins. (Pattern: no IP protection or renewal enforcement)",
+        "Priced my certification at $500 because I 'did not want to be elitist.' Got 40 trainees in the first cohort. Half of them were hobbyists who had no intention of actually teaching. They diluted the community, asked basic questions that slowed down serious trainees, and 3 of them started teaching publicly with terrible quality. Low price attracted low commitment. Raised to $3,000, got 8 trainees who were all working instructors, and every one of them is still active and teaching well. (Pattern: low price attracting uncommitted trainees)",
+        "Focused entirely on the certification curriculum and neglected the instructor network content. Certified 15 people in 6 months. The network had the same 3 choreography videos from month one. By month 4, instructors were creating their own content and drifting from the method. The monthly network is not a bonus, it is the retention engine. If you stop feeding it, the ecosystem dies. (Pattern: building certification without sustaining the network)",
+        "Tried to scale to 3 cities simultaneously with studio licensing deals. Could not maintain quality control across all locations. One licensed studio had an instructor who was not properly trained and a student got injured. The studio's insurance covered it but my brand took the hit on social media. Now I add one new city at a time and personally observe the first 4 weeks of classes before moving on. (Pattern: scaling geography faster than quality control can follow)"
+      ]
     }
   },
   "unique_vs_other_careers": "Dance is uniquely visual and viral in a way tutoring, yoga, and PT are not. A 60-second choreography clip can reach millions overnight, which no other experience career can match. This means: (1) the content rung can arrive earlier and faster than the ladder suggests, (2) performance and choreography are separate revenue streams that exist alongside teaching, (3) the competition circuit creates a prestige economy that drives private coaching demand, (4) music industry connections (backup dancing, music videos, artist tours) provide income that feeds back into teaching credibility, (5) studio rental vs pop-up vs outdoor class models mean lower overhead than yoga studios. The downside: dance careers have high physical demands and shorter peak performance windows, so the ladder transition to content/membership/certification is not optional, it is a career longevity strategy."

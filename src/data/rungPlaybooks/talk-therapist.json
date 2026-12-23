@@ -63,7 +63,79 @@
       ],
       "acquisition": "Psychology Today ($29.95/mo) is the primary client acquisition channel for new therapists. Optimise your profile with specific specialisations, a warm headshot, and clear language about who you help. Add 1-2 additional directories (TherapyDen, GoodTherapy). Build a simple website optimised for local SEO ('anxiety therapist in [your city]'). Join local networking groups where your ideal clients gather. Ask every existing client for a Google review. Insurance panel membership provides steady referrals but at lower per-session rates.",
       "pricing": "Private pay: $120-175/session for new practitioners, $150-250/session for experienced specialists. Insurance: $80-150/session depending on payer and CPT code. Sliding scale: offer 2-3 reduced-fee slots per week at $60-80/session for accessibility. Couples sessions: $150-300/session (typically 75-90 min). The first 3 months should focus on filling 10-15 weekly sessions at sustainable rates, not maximising per-session price.",
-      "unique_to_career": "Talk therapy is the only service career where the government regulates who can provide the service and at what level of training. You cannot freelance as a therapist without completing a master's degree, 2,000-4,000 supervised clinical hours, and passing a licensing exam. This barrier to entry means that once licensed, you face less competition than a freelance copywriter or designer. The supervision requirement also creates the foundation for the agency rung: experienced therapists can earn revenue by supervising associates, something built into the career's licensing structure."
+      "unique_to_career": "Talk therapy is the only service career where the government regulates who can provide the service and at what level of training. You cannot freelance as a therapist without completing a master's degree, 2,000-4,000 supervised clinical hours, and passing a licensing exam. This barrier to entry means that once licensed, you face less competition than a freelance copywriter or designer. The supervision requirement also creates the foundation for the agency rung: experienced therapists can earn revenue by supervising associates, something built into the career's licensing structure.",
+      "tools": [
+        {
+          "name": "SimplePractice",
+          "purpose": "All-in-one EHR: scheduling, notes, telehealth, billing, client portal, Psychology Today sync",
+          "cost": "$49-99/mo (Starter to Plus plan)",
+          "when": "Before seeing your first client. This is your practice operating system."
+        },
+        {
+          "name": "Psychology Today directory listing",
+          "purpose": "Primary client acquisition channel for new therapists. 160K+ therapist profiles, largest therapy search engine.",
+          "cost": "$29.95/mo",
+          "when": "Day one of launch. Optimise profile before going live."
+        },
+        {
+          "name": "CAQH ProView",
+          "purpose": "Universal credentialing database used by all major insurance payers. Required for insurance panel enrollment.",
+          "cost": "Free for providers",
+          "when": "3-6 months before you want to see insured clients. Each payer takes 60-180 days to credential."
+        },
+        {
+          "name": "Doxy.me or Zoom for Healthcare",
+          "purpose": "HIPAA-compliant telehealth video platform. Required if seeing clients remotely.",
+          "cost": "Free (Doxy.me basic) or $13.33/mo (Zoom Healthcare)",
+          "when": "Before first telehealth session. SimplePractice includes built-in telehealth on Plus plan."
+        },
+        {
+          "name": "Malpractice insurance (HPSO or CPH & Associates)",
+          "purpose": "Professional liability coverage. Non-negotiable legal protection for clinical work.",
+          "cost": "$500-1,500/yr depending on license type and state",
+          "when": "Before seeing any clients. Most policies activate same-day."
+        }
+      ],
+      "education": [
+        {
+          "name": "Master's degree (MSW, MA Counseling, MFT)",
+          "type": "degree",
+          "cost": "$30,000-120,000 (2-3 years full-time)",
+          "time": "2-3 years",
+          "note": "Prerequisite. If you don't have this, you cannot practice. CACREP-accredited programs are preferred by most licensing boards."
+        },
+        {
+          "name": "Post-graduate supervised clinical hours",
+          "type": "supervised_practice",
+          "cost": "$0-150/hr for external supervision (many agency jobs include free supervision)",
+          "time": "2-4 years (2,000-4,000 hours depending on state and license type)",
+          "note": "Required for independent licensure (LCSW, LPC, LMFT). Without this, you practice under someone else's license."
+        },
+        {
+          "name": "EMDR Basic Training",
+          "type": "modality_certification",
+          "cost": "$2,000-3,500",
+          "time": "50+ hours (weekend intensives over 2-3 months)",
+          "note": "Most in-demand trauma specialisation. EMDR-trained therapists fill caseloads faster and can charge 15-25% more."
+        },
+        {
+          "name": "Gottman Level 1 & 2 Training",
+          "type": "modality_certification",
+          "cost": "$1,200-2,400 (both levels)",
+          "time": "4-6 days total",
+          "note": "Gold standard for couples therapy. Couples sessions command $150-300/session, the highest per-session rate in private practice."
+        }
+      ],
+      "startup_costs": "$1,000-3,000 for a virtual practice (EHR subscription, malpractice insurance, LLC formation, Psychology Today listing, basic website). $5,000-15,000 if adding a physical office (security deposit, furniture, soundproofing). Most practice coaches recommend launching virtual-only and adding office space after reaching 15+ weekly clients.",
+      "hours_per_week": "25-30 client sessions/week is the sustainable maximum for most therapists before burnout (the APA recommends 20-25). Each 50-minute session requires 10-20 minutes of documentation. At 25 sessions/week with notes, expect 30-38 hours of clinical + admin work. Add 3-5 hours for marketing, billing, and practice management in the early months. Full-time private practice = 35-45 hours/week total.",
+      "risk_profile": "Low financial risk, high burnout risk. Startup costs are minimal ($1K-3K virtual), demand for therapy exceeds supply in most US markets, and licensing creates a competitive moat. The real risk is compassion fatigue and vicarious trauma: 21-67% of therapists report moderate to high burnout (APA 2023). Mitigation: cap caseload at 25 sessions/week, maintain your own therapy, build peer consultation groups. Financial risk increases only if you sign a physical office lease before having enough clients to cover it.",
+      "failure_patterns": [
+        "Therapist launched private practice, spent $2,500/mo on office lease with only 6 weekly clients. Burned through savings in 4 months before subletting the extra days. 'I thought having a nice office would attract clients. It just attracted rent bills.' (Pattern: premature overhead)",
+        "LCSW left agency job for private practice, listed on Psychology Today but wrote a generic bio. Got 1 inquiry in 3 months while a colleague with a niche anxiety focus filled her caseload in 8 weeks. 'I was afraid to turn people away by specialising. Instead I turned everyone away by being invisible.' (Pattern: generalist positioning)",
+        "New private practice therapist joined BetterHelp 'just to get started' and ended up seeing 30 clients/week at $35/session to make ends meet. Burned out in 6 months and had no transferable client relationships because BetterHelp owns them. (Pattern: platform dependency trap)",
+        "Therapist got credentialed with 5 insurance panels, then 60% of revenue came from one payer who cut reimbursement rates by 15% with 30 days notice. Had no private-pay pipeline to absorb the loss. (Pattern: single-payer concentration risk)",
+        "Clinician set private-pay rate at $80/session because 'I'm just starting out.' Within a year, existing clients resisted rate increases and new clients perceived low quality. Took 2 years to rebuild at market rate. 'Undercharging is not generosity, it is a business mistake that follows you.' (Pattern: anchoring too low)"
+      ]
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -87,7 +159,66 @@
       ],
       "acquisition": "EAP contracts are obtained through direct outreach to employer HR departments or through EAP network companies (Lyra Health, Spring Health, ComPsych). Corporate wellness retainers sell through business networking events, chamber of commerce connections, and referrals from existing business-owner clients. Medical referral relationships build through sending introduction letters, attending local medical society events, and providing continuing education presentations to physician groups.",
       "pricing": "EAP sessions: $80-120/session (3-8 sessions per covered employee). Corporate wellness retainer: $2,000-5,000/mo covering a fixed number of sessions plus quarterly workshops. High-net-worth retainer: $1,500-3,000/mo for priority scheduling and crisis access. Organisational consulting: $200-400/hr for team dynamics, leadership coaching, and conflict resolution (clearly scoped as consulting, not therapy).",
-      "unique_to_career": "Talk therapy has a built-in retainer structure that does not exist in other service careers: the EAP contract. EAP programs are employer-paid mental health benefits that guarantee a flow of referred clients at pre-negotiated session rates. While the per-session rate is lower than private pay, the client acquisition cost is zero because the EAP company handles matching. No other service career has an equivalent institutional referral pipeline where employers pay for their employees to use your services."
+      "unique_to_career": "Talk therapy has a built-in retainer structure that does not exist in other service careers: the EAP contract. EAP programs are employer-paid mental health benefits that guarantee a flow of referred clients at pre-negotiated session rates. While the per-session rate is lower than private pay, the client acquisition cost is zero because the EAP company handles matching. No other service career has an equivalent institutional referral pipeline where employers pay for their employees to use your services.",
+      "tools": [
+        {
+          "name": "EAP network platforms (Lyra Health, Spring Health, ComPsych, Headway)",
+          "purpose": "Connect with employer-funded mental health benefit programs for guaranteed client referrals",
+          "cost": "Free to join (they take their cut from the employer, not you)",
+          "when": "Once you have 15+ weekly private-pay clients and want to fill remaining slots with guaranteed referrals."
+        },
+        {
+          "name": "Headway or Alma (insurance billing platforms)",
+          "purpose": "Handle insurance credentialing, billing, and claim submission. They credential you with payers and manage the admin.",
+          "cost": "They take a % of insurance reimbursements (typically 10-15%)",
+          "when": "If you want insurance clients without managing billing yourself. Alternative to in-house billing via SimplePractice."
+        },
+        {
+          "name": "Calendly or Acuity (advanced scheduling)",
+          "purpose": "Corporate and EAP scheduling automation with custom intake forms, buffer times, and multi-calendar sync",
+          "cost": "$10-20/mo",
+          "when": "When managing multiple referral channels (private pay, EAP, corporate). SimplePractice scheduling may not handle multi-stream routing."
+        },
+        {
+          "name": "QuickBooks Self-Employed or Wave",
+          "purpose": "Financial tracking for mixed revenue streams: private pay, insurance, EAP, corporate retainers",
+          "cost": "$0-30/mo",
+          "when": "Once you have 3+ revenue streams. Separating income sources is critical for tax planning and business decisions."
+        }
+      ],
+      "education": [
+        {
+          "name": "EAP Clinical Competencies Training",
+          "type": "continuing_education",
+          "cost": "$200-500",
+          "time": "8-16 CE hours",
+          "note": "Some EAP networks require specific short-term therapy training (solution-focused, brief intervention models). Demonstrates you can work within 3-8 session limits."
+        },
+        {
+          "name": "Corporate Consulting Certificate or Organizational Psychology CE",
+          "type": "continuing_education",
+          "cost": "$500-2,000",
+          "time": "20-40 hours",
+          "note": "Needed if pursuing corporate wellness retainers. Bridges clinical training to organisational consulting language without crossing the therapy-coaching line."
+        },
+        {
+          "name": "Supervisor qualification (state-specific)",
+          "type": "credential",
+          "cost": "$300-1,500 (training + application fees)",
+          "time": "15-30 hours plus 2-5 years post-licensure experience required",
+          "note": "Many states require specific supervisor training before you can supervise associates. This unlocks the supervision revenue stream that feeds into Rung 5 (agency)."
+        }
+      ],
+      "startup_costs": "$500-2,000 incremental beyond existing practice costs. EAP credentialing is free. Corporate consulting materials (proposals, slide decks, branded assessments) cost $200-500 to develop. If adding a dedicated corporate workshop space, budget $500-1,500 for setup. The main investment is time: EAP applications take 2-4 months, corporate networking takes 3-6 months before first retainer closes.",
+      "hours_per_week": "Same 25-30 session ceiling, but time allocation shifts. Expect 18-22 individual sessions, 3-5 EAP sessions, plus 3-5 hours/week on corporate retainer work (workshops, consulting sessions, travel). Administrative overhead increases to 5-8 hours/week with multiple billing streams. Total: 35-45 hours/week. The trap is treating corporate work as 'extra' on top of a full caseload instead of replacing lower-value individual sessions.",
+      "risk_profile": "Moderate. EAP contracts provide stability but at lower per-session rates, creating a floor but not a ceiling. Corporate retainers carry relationship risk: losing one $4,000/mo retainer is a 20-25% income hit. Mitigation: never let any single contract exceed 30% of total revenue. The legal risk increases slightly with corporate consulting work: clearly scope all organisational work as consulting/psychoeducation, not therapy, to stay within licensing boundaries.",
+      "failure_patterns": [
+        "Therapist signed up with 4 EAP networks expecting a flood of referrals. Got 2 clients in 3 months because the networks already had 200+ therapists in her zip code. 'EAP panels in metro areas are oversaturated. The referrals go to therapists who've been on the panel longest or accept the lowest rates.' (Pattern: oversaturated panel enrollment)",
+        "LMFT pitched corporate wellness retainers to 15 companies over 6 months. Got zero contracts because she led with clinical language ('reducing employee psychopathology') instead of business language ('reducing turnover costs and absenteeism'). 'I had to learn to speak CFO, not DSM.' (Pattern: clinical-to-corporate language mismatch)",
+        "Solo practitioner took on a large corporate retainer requiring 10 hours/week of on-site workshops and coaching. Didn't reduce individual caseload accordingly. Worked 55-hour weeks for 4 months and had a burnout episode that forced her to drop both the retainer and 8 individual clients. (Pattern: retainer overcommit without caseload reduction)",
+        "Therapist built 70% of her income from one EAP payer. Payer switched to a managed-care model and cut reimbursement from $110 to $75/session. Had no private-pay pipeline to absorb the 35% income drop. Took 6 months to recover financially. (Pattern: single-source dependency)",
+        "LPC offered 'executive coaching' retainer at $5,000/mo to a CEO. The work looked exactly like therapy: weekly sessions discussing anxiety, relationship patterns, childhood wounds. CEO's company HR flagged it. State licensing board opened an investigation for practicing therapy under a coaching label. (Pattern: coaching-therapy boundary violation)"
+      ]
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -110,7 +241,72 @@
       ],
       "acquisition": "Existing individual clients are your first group participants. Announce groups to your caseload and ask for referrals. Market groups through Psychology Today (separate listing), your website, and referral partners. Supervision clients come through state licensing board directories, graduate program career offices, and professional association job boards. Therapy intensives market well through specialisation directories and professional referral networks.",
       "pricing": "8-week group program: $200-500/person (6-10 participants, $1,200-5,000 per cohort). Couples intensive (3 days): $2,000-5,000. Individual therapy intensive (full day): $500-2,000. Structured 6-session package: $1,200-3,000. Clinical supervision: $150-250/hr, typically $600-1,000/mo per supervisee. Corporate workshop series (4 sessions): $2,000-5,000 per workshop. All prices are fixed with defined scope, duration, and outcomes.",
-      "unique_to_career": "Talk therapy has two productized offerings that are unique to the profession. First, group therapy: regulated by licensing boards, reimbursable by insurance, and clinically validated as equivalent to individual therapy for many conditions. Second, clinical supervision: a mandatory requirement for every new therapist to achieve independent licensure, creating guaranteed demand. No other service career has a government-mandated supervision pipeline that generates revenue for experienced practitioners."
+      "unique_to_career": "Talk therapy has two productized offerings that are unique to the profession. First, group therapy: regulated by licensing boards, reimbursable by insurance, and clinically validated as equivalent to individual therapy for many conditions. Second, clinical supervision: a mandatory requirement for every new therapist to achieve independent licensure, creating guaranteed demand. No other service career has a government-mandated supervision pipeline that generates revenue for experienced practitioners.",
+      "tools": [
+        {
+          "name": "Groups module in SimplePractice or TherapyNotes",
+          "purpose": "Schedule group sessions, manage group rosters, bill group CPT codes (90853), track attendance",
+          "cost": "Included in EHR subscription ($49-99/mo). TherapyNotes group features start at $59/mo.",
+          "when": "Before launching your first group. Group billing codes differ from individual (90837 vs 90853)."
+        },
+        {
+          "name": "Supervision tracking platform (SimplePractice or Motivo)",
+          "purpose": "Log supervision hours, track supervisee progress toward licensure, generate documentation for licensing boards",
+          "cost": "$0-49/mo (SimplePractice includes it; Motivo charges supervisees directly)",
+          "when": "Before taking on first supervisee. Licensing boards audit supervision logs."
+        },
+        {
+          "name": "Teachable or Thinkific",
+          "purpose": "Host structured psychoeducation workshops and corporate workshop series with participant materials",
+          "cost": "$39-99/mo",
+          "when": "When creating workshop series that need participant materials, homework, and progress tracking beyond a single session."
+        },
+        {
+          "name": "Canva Pro or Visme",
+          "purpose": "Create professional group therapy handouts, workshop slides, and psychoeducation materials",
+          "cost": "$13-30/mo",
+          "when": "When running groups or workshops. Polished materials increase perceived value and justify productized pricing."
+        },
+        {
+          "name": "Insurance billing service (Nirvana Health, BreezyBilling)",
+          "purpose": "Outsource group and individual insurance claim submission, follow-up on denials, manage credentialing",
+          "cost": "5-7% of collected revenue or $5-10 per claim",
+          "when": "When running 3+ groups and individual sessions on insurance. Billing admin at this scale becomes a part-time job."
+        }
+      ],
+      "education": [
+        {
+          "name": "Group therapy facilitation training",
+          "type": "continuing_education",
+          "cost": "$300-800",
+          "time": "12-24 CE hours",
+          "note": "Group dynamics, managing difficult participants, structuring manualized group protocols. Most master's programs underteach group work. Essential before running your first group."
+        },
+        {
+          "name": "Advanced modality certification (IFS Level 1, Somatic Experiencing, DBT Intensive)",
+          "type": "modality_certification",
+          "cost": "$2,000-6,000",
+          "time": "40-120 hours over 6-12 months",
+          "note": "Deepens your clinical specialisation for intensive and productized offerings. IFS and SE are particularly well-suited to intensive therapy formats."
+        },
+        {
+          "name": "Approved Clinical Supervisor credential (ACS or state equivalent)",
+          "type": "credential",
+          "cost": "$300-1,500 (training + CCE application)",
+          "time": "15-45 hours of supervisor-specific training",
+          "note": "Required in most states to supervise associates. Without this, you cannot charge for supervision or build toward the agency rung."
+        }
+      ],
+      "startup_costs": "$1,000-4,000 incremental. Group therapy materials and curriculum development ($200-500). Workshop space rental if not using your existing office ($100-300/session for a larger room). Supervision training and credential ($300-1,500). Marketing for groups (separate Psychology Today listing, landing pages, $200-500). If creating intensive therapy offerings, budget for extended-session liability rider on malpractice insurance ($100-300/yr extra).",
+      "hours_per_week": "Session structure shifts significantly. Instead of 25 individual sessions, a typical week might be: 15-18 individual sessions + 2-3 group sessions (1.5-2 hrs each) + 2-3 supervision hours + 1-2 intensive half-days/month. Groups are more efficient per-client-hour: a 90-minute group of 8 serves 8 clients in the time of 1.5 individual sessions. Documentation increases with groups (group notes per member). Total: 35-45 hours/week, but revenue-per-hour increases 30-60% compared to individual-only practice.",
+      "risk_profile": "Low-moderate. Groups have fill risk: a group that doesn't reach minimum enrollment (usually 5-6 members) may need to be cancelled or run at a loss. Mitigation: pre-sell groups with a waitlist before committing to a start date. Supervision carries malpractice exposure: you are legally responsible for your supervisee's clinical work. Mitigation: carry supervisor liability insurance ($100-300/yr extra), review supervisee cases weekly, document all supervision sessions. Intensives carry higher clinical risk per session due to concentrated emotional work.",
+      "failure_patterns": [
+        "Therapist announced a '12-Week Anxiety Group' on her website and got 2 signups. Ran the group anyway with 2 members. Lost money on the room rental and both members dropped after week 4 because the group lacked energy. 'You need 6+ members for group dynamics to work. I should have waited and kept building the waitlist.' (Pattern: launching groups without minimum enrollment)",
+        "LCSW started supervising 2 associates informally without documenting sessions. Associate filed a complaint with the licensing board claiming hours were not properly logged. Board could not verify supervision and both practitioner and associate faced consequences. 'I treated supervision like a casual mentorship. The board treats it like a legal record.' (Pattern: informal supervision without documentation)",
+        "Therapist created a beautiful 8-week couples communication workshop with 40 pages of handouts. Priced it at $60/person. At 8 participants, she earned $480 total for 12 hours of facilitation plus 20 hours of curriculum development. Her individual session rate would have earned $1,800 in those 12 hours. (Pattern: underpricing productized offerings)",
+        "Clinician ran back-to-back therapy intensives (full-day sessions with complex trauma clients) 3 days per week. Experienced secondary traumatic stress symptoms within 2 months. Had to pause all intensive work for 3 months. 'Intensives are emotionally dense. You cannot do them at the same pace as regular sessions.' (Pattern: intensive burnout from overcapacity)",
+        "LPC created a supervision package at $100/hr (well below market of $150-250/hr) to attract supervisees quickly. Got 5 supervisees. Spent 10+ hours/week on supervision, case review, and documentation while earning $1,000/mo. Same time spent on individual clients would have earned $3,000/mo. (Pattern: supervision as charity instead of business)"
+      ]
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -133,7 +329,64 @@
       ],
       "acquisition": "Content attracts inbound client inquiries at a lower cost than paid directories. A well-optimised website with 10-20 blog posts targeting therapy-related search terms can generate 5-15 monthly inquiries. Podcast guest appearances on mental health and wellness shows build authority. Newsletter content nurtures warm leads who are not ready for therapy today but will be in 3-12 months. At this rung, content supplements directory listings (Psychology Today) as a client acquisition channel.",
       "pricing": "Content does not change session pricing but enables premium positioning. Therapists with established content platforms can charge $200-350/session (top of market) because clients arrive pre-sold on their expertise. Secondary revenue: podcast sponsorships ($500-2,000/episode for therapy-adjacent brands like mental health apps, journals, or wellness products), speaking fees ($1,000-5,000 per event at conferences and corporate wellness programs), and affiliate revenue from recommending therapy tools and books.",
-      "unique_to_career": "Therapist content exists in a unique ethical framework. Unlike a designer or copywriter who can share any client work, therapists are bound by HIPAA, confidentiality, and licensing board ethics rules. This constraint actually becomes an advantage: therapists who create content within ethical boundaries are perceived as more trustworthy and professional. Additionally, mental health content has consistently growing demand as stigma decreases, making it one of the fastest-growing content categories with an audience that is actively seeking help."
+      "unique_to_career": "Therapist content exists in a unique ethical framework. Unlike a designer or copywriter who can share any client work, therapists are bound by HIPAA, confidentiality, and licensing board ethics rules. This constraint actually becomes an advantage: therapists who create content within ethical boundaries are perceived as more trustworthy and professional. Additionally, mental health content has consistently growing demand as stigma decreases, making it one of the fastest-growing content categories with an audience that is actively seeking help.",
+      "tools": [
+        {
+          "name": "Riverside.fm or Descript",
+          "purpose": "Record and edit podcast/video content with studio-quality audio. Descript's AI editing speeds post-production 3-5x.",
+          "cost": "$15-33/mo",
+          "when": "When launching a podcast or YouTube channel. Audio quality is non-negotiable for therapy content, since listeners are often in vulnerable states."
+        },
+        {
+          "name": "ConvertKit or Mailchimp",
+          "purpose": "Email list building and nurture sequences. Deliver free resources (worksheets, assessments) in exchange for email signups.",
+          "cost": "$0-29/mo (free tiers available up to 1,000 subscribers)",
+          "when": "Before creating any lead magnet. The email list is the asset that makes all future product launches viable."
+        },
+        {
+          "name": "WordPress or Squarespace (SEO-optimised blog)",
+          "purpose": "Long-form content hub for local SEO articles targeting therapy-related search terms in your area",
+          "cost": "$16-33/mo (Squarespace) or $4-25/mo (WordPress hosting)",
+          "when": "When you have 5+ blog post ideas mapped to search terms. Local therapy SEO is low competition and high intent."
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Create Instagram graphics, infographics, worksheet PDFs, and social media content from templates",
+          "cost": "$13/mo",
+          "when": "When producing social media content or downloadable resources. Therapist Instagram accounts with branded graphics grow faster."
+        },
+        {
+          "name": "Google Search Console + Ubersuggest",
+          "purpose": "Track local SEO rankings, discover therapy-related keywords, monitor which blog posts generate client inquiries",
+          "cost": "Free (GSC) + $29/mo (Ubersuggest, optional)",
+          "when": "After publishing 5+ blog posts. Data-driven content creation outperforms guessing what clients search for."
+        }
+      ],
+      "education": [
+        {
+          "name": "HIPAA-compliant content creation CE",
+          "type": "continuing_education",
+          "cost": "$50-200",
+          "time": "3-6 CE hours",
+          "note": "Covers what you can and cannot share on social media, case vignettes, composite examples, disclaimers. Essential ethical foundation before going public."
+        },
+        {
+          "name": "SEO fundamentals course (therapy-specific)",
+          "type": "online_course",
+          "cost": "$200-500",
+          "time": "5-10 hours",
+          "note": "Therapy SEO is a niche with specific keyword patterns ('anxiety therapist near me'). General SEO courses miss the local service provider angle."
+        }
+      ],
+      "startup_costs": "$500-1,500 for content creation setup. Microphone ($100-200), basic lighting ($50-100), email platform ($0-29/mo), blog hosting ($16-33/mo), Canva Pro ($13/mo), podcast hosting ($10-20/mo). Total ongoing: $70-150/mo. The major cost is time, not money: expect 5-10 hours/week on content creation in the first 6 months before it generates meaningful inbound leads.",
+      "hours_per_week": "Content creation adds 5-10 hours/week on top of clinical work. Most therapist content creators reduce their caseload by 3-5 sessions/week to make room (from 25 to 20-22 sessions). A typical split: 20 individual sessions + 2 groups + 5-8 hours content creation + 3-5 hours admin. The break-even question: each blog post or video needs to generate at least 1 new client inquiry to justify the time versus seeing one more client. Within 12-18 months, top-performing content generates 5-15 monthly inquiries passively.",
+      "risk_profile": "Low financial risk, moderate reputational and ethical risk. Financial downside is small (content costs $70-150/mo in tools). The real risks are ethical: accidentally providing therapy through content, sharing identifiable client information, or blurring the clinical-educational boundary. Licensing boards have sanctioned therapists for social media posts that crossed ethical lines. Mitigation: every piece of content goes through a mental HIPAA/ethics checklist before publishing. Additional risk: parasocial relationships where content consumers believe they have a therapeutic relationship with you.",
+      "failure_patterns": [
+        "Therapist started a podcast, YouTube channel, Instagram, TikTok, blog, and newsletter simultaneously. Produced mediocre content on all 6 platforms for 3 months, grew zero audience, and quit. 'I should have picked one platform and gone deep instead of going wide.' (Pattern: platform sprawl without depth)",
+        "LMFT shared a 'hypothetical' case study on Instagram that was clearly about a recognizable local family. The post went semi-viral locally, the family identified themselves, and she faced a licensing board complaint. Even 'composite' stories carry risk in small communities. (Pattern: de-identification failure)",
+        "Therapist created 50 blog posts in 6 months but none targeted local SEO terms. Posts were titled things like 'Understanding Attachment Theory' instead of 'Attachment Therapy in Portland, OR.' Got traffic from students doing homework, not potential clients. 'Academic content attracts academics. Local intent content attracts clients.' (Pattern: writing for peers instead of clients)",
+        "LPC built an email list of 2,000 subscribers but never sent more than one email per month. Open rates dropped to 8%. When she finally launched a workshop, 3 people signed up. 'An email list you don't nurture is just a list of people who forgot you exist.' (Pattern: list neglect between launches)"
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -156,7 +409,77 @@
       ],
       "acquisition": "Your email list and content audience are the primary buyers. For client-facing products (workbooks, courses), market through your website, Psychology Today profile, and social media. For therapist-facing products (practice courses, group curricula, supervision resources), market through professional associations, therapist Facebook groups, and professional conference presentations. Affiliate partnerships with EHR platforms (SimplePractice, TherapyNotes) and directory sites can amplify reach.",
       "pricing": "Therapy worksheet packs: $19-47. Self-guided psychoeducation courses: $97-497. Practice-building courses for therapists: $497-2,997. Group therapy facilitator guides: $197-497. Therapist membership community: $47-97/mo. Combined digital product income: $2,000-10,000/mo depending on audience size and product mix. Top therapist educators (The Entrepreneurial Therapist, McCance Method) generate $20,000+/mo from courses and programs.",
-      "unique_to_career": "Therapists face a unique constraint on digital products that no other service career has: the clinical-educational boundary. A designer can teach anything about design without licensing concerns. A therapist's digital product must be clearly educational (psychoeducation) rather than clinical (treatment). This constraint limits product types but also creates a moat: clinical credibility makes therapist-created mental health content more trustworthy than generic self-help, commanding premium pricing. Additionally, the therapist-to-therapist education market (practice-building, clinical training, supervision) is high-margin and undersupplied."
+      "unique_to_career": "Therapists face a unique constraint on digital products that no other service career has: the clinical-educational boundary. A designer can teach anything about design without licensing concerns. A therapist's digital product must be clearly educational (psychoeducation) rather than clinical (treatment). This constraint limits product types but also creates a moat: clinical credibility makes therapist-created mental health content more trustworthy than generic self-help, commanding premium pricing. Additionally, the therapist-to-therapist education market (practice-building, clinical training, supervision) is high-margin and undersupplied.",
+      "tools": [
+        {
+          "name": "Teachable, Kajabi, or Thinkific",
+          "purpose": "Host and sell online courses with payment processing, drip content, completion certificates, and student portals",
+          "cost": "$39-199/mo depending on platform and features",
+          "when": "Before launching your first online course. Kajabi is the all-in-one option (course + email + website). Teachable is simpler for course-only."
+        },
+        {
+          "name": "Gumroad or Payhip",
+          "purpose": "Sell digital downloads (worksheet packs, workbooks, facilitator guides) with minimal setup",
+          "cost": "Free + transaction fees (Gumroad 10%, Payhip 5%)",
+          "when": "For your first digital product. No monthly fees, no overhead. Validate demand before investing in a course platform."
+        },
+        {
+          "name": "Circle or Mighty Networks",
+          "purpose": "Host paid membership communities for therapists with forums, live events, and course integration",
+          "cost": "$49-99/mo",
+          "when": "When launching a therapist membership community ($47-97/mo per member). Need 15-20 paying members to cover platform costs."
+        },
+        {
+          "name": "DocuSign or HelloSign",
+          "purpose": "Digital consent forms, disclaimers, and terms of service for digital products that clarify educational vs clinical boundaries",
+          "cost": "$10-25/mo",
+          "when": "Before selling any digital product. Every course and workbook needs a legally reviewed disclaimer stating it is not therapy."
+        },
+        {
+          "name": "Stripe + TaxJar",
+          "purpose": "Payment processing with automated sales tax compliance across states and countries",
+          "cost": "2.9% + $0.30 per transaction (Stripe) + $19-99/mo (TaxJar)",
+          "when": "When selling to multiple states. Digital product sales tax varies by state and you are responsible for collection."
+        },
+        {
+          "name": "Loom or Vimeo",
+          "purpose": "Record and host course video content with privacy controls (no public indexing, no downloads)",
+          "cost": "$13-20/mo",
+          "when": "When creating video-based courses. Privacy controls matter: therapy course content should not be publicly accessible or downloadable."
+        }
+      ],
+      "education": [
+        {
+          "name": "Ethics of Digital Mental Health Products CE",
+          "type": "continuing_education",
+          "cost": "$100-300",
+          "time": "3-6 CE hours",
+          "note": "Covers the clinical-educational boundary for digital products, disclaimers, duty-to-warn implications, multi-state licensing for online products. Your licensing board may have specific guidance."
+        },
+        {
+          "name": "Course creation methodology (e.g., Course Builder's Lab, Accelerator Program)",
+          "type": "online_course",
+          "cost": "$500-2,000",
+          "time": "20-40 hours",
+          "note": "Generic course creation training adapted for the therapy context. Teaches curriculum design, pricing, launch sequences, and student outcomes measurement."
+        },
+        {
+          "name": "Business entity and intellectual property basics",
+          "type": "legal_education",
+          "cost": "$200-500 (consultation with business attorney)",
+          "time": "2-4 hours",
+          "note": "Copyright your clinical curriculum, trademark your program names, structure digital product sales through your LLC. Protects your IP when selling to other therapists."
+        }
+      ],
+      "startup_costs": "$2,000-5,000 for first digital product launch. Course platform ($39-199/mo), video recording equipment if not already owned ($200-500), legal review of disclaimers and terms ($500-1,000), graphic design for course materials ($200-500), email platform upgrade for launch sequences ($29-79/mo). First launch marketing budget: $500-1,500 (Facebook/Instagram ads targeting therapists for B2B products, or Google ads for B2C psychoeducation). Break-even typically requires 10-30 course sales depending on price point.",
+      "hours_per_week": "Product creation phase: 10-15 hours/week for 6-12 weeks (on top of reduced clinical caseload of 15-20 sessions). Post-launch maintenance: 3-5 hours/week for community management, student support, and marketing. Many therapist-entrepreneurs reduce to 15 sessions/week at this rung, with digital products replacing the lost session income at higher margins. The key time investment is upfront: a well-built course sells for years with minimal updates.",
+      "risk_profile": "Moderate. The largest risk is the coaching-therapy boundary violation: digital products that function as treatment can trigger licensing board investigations. The Michigan ruling and similar cases across states have established that relabeling therapy as 'coaching' does not exempt you from licensing requirements. Financial risk: a course that doesn't sell wastes $2,000-5,000 in development costs plus 100+ hours of your time. Mitigation: validate demand by pre-selling before building, use waitlists, test with a cheap PDF before creating a full course. Reputation risk: low-quality digital products from a licensed therapist damage your clinical credibility.",
+      "failure_patterns": [
+        "Therapist spent 6 months building a comprehensive $497 anxiety course with 12 modules, 60 videos, and a 200-page workbook. Launched to her email list of 300 people and sold 4 copies ($1,988 total). 'I built what I wanted to teach, not what anyone wanted to buy. I should have pre-sold with a waitlist first.' (Pattern: building before validating demand)",
+        "LCSW created a 'Healing Your Inner Child' online program that included guided visualizations, journaling prompts, and weekly group video calls. A participant experienced a trauma response during a visualization and had no clinical support. The participant's therapist filed a complaint. 'My program was therapy dressed up as education. I should have kept clinical work clinical.' (Pattern: disguised therapy in educational packaging)",
+        "Therapist launched a $97/mo membership community for other therapists. Got 25 members in month 1, peaked at 40 in month 3, then churned to 12 by month 6. Never posted consistently, rarely showed up for live calls, and provided no structured curriculum. 'A membership is not passive income. It is a commitment to show up weekly for your community or they leave.' (Pattern: membership community neglect)",
+        "LPC priced her therapist practice-building course at $97 because she felt uncomfortable charging more. Sold 200 copies ($19,400 gross). A competitor with similar content priced at $997 and sold 60 copies ($59,820 gross). Same audience, same effort, 3x less revenue. 'I let my discomfort with money cost me $40,000.' (Pattern: therapeutic-humility pricing)"
+      ]
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -182,7 +505,78 @@
       ],
       "acquisition": "At group practice scale, inbound from content, directory listings, and insurance panel referrals fill associate caseloads. Each new associate should be credentialed with your existing insurance panels before their start date. Build referral relationships with physicians, psychiatrists, and school counsellors who can refer to any clinician in your practice. The practice brand (not just your personal brand) needs its own Psychology Today profile, Google Business listing, and website. Hosting workshops, free community events, and speaking at local organisations generates awareness for the practice.",
       "pricing": "Associate split model: practice keeps 30-40% of session revenue. At $130/session average (blended insurance + private pay), the practice earns $39-52/session per associate. An associate seeing 25 clients/week generates $3,900-5,200/month for the practice. Group practice session rates: $100-175 (insurance-based), $150-250 (private pay). Supervision fees for external supervisees (not employed associates): $150-250/hr. Owner income at 3-5 associates: $180,000-400,000/year including owner's own clinical work.",
-      "unique_to_career": "The group practice model in therapy is unique because the licensing structure creates a built-in workforce pipeline. Every new therapist graduating with a master's degree needs 2,000-4,000 supervised hours before independent licensure. This means there is a constant supply of qualified, motivated associate therapists who need a supervisor (you) and a practice to work in (yours). No other service career has a government-mandated apprenticeship system that feeds directly into the agency model. The challenge is retention: once associates achieve independent licensure, many leave to start their own practices, so the supervision pipeline must be continuous."
+      "unique_to_career": "The group practice model in therapy is unique because the licensing structure creates a built-in workforce pipeline. Every new therapist graduating with a master's degree needs 2,000-4,000 supervised hours before independent licensure. This means there is a constant supply of qualified, motivated associate therapists who need a supervisor (you) and a practice to work in (yours). No other service career has a government-mandated apprenticeship system that feeds directly into the agency model. The challenge is retention: once associates achieve independent licensure, many leave to start their own practices, so the supervision pipeline must be continuous.",
+      "tools": [
+        {
+          "name": "SimplePractice or TherapyNotes (multi-clinician plan)",
+          "purpose": "Multi-provider EHR with clinician-level scheduling, billing, permissions, clinical notes, and reporting dashboards",
+          "cost": "$99-159/mo base + $39-59/mo per additional clinician",
+          "when": "Before hiring your first associate. The EHR must support multi-provider from day one: separate calendars, notes, billing streams, and clinical supervision tracking."
+        },
+        {
+          "name": "Gusto or ADP (payroll)",
+          "purpose": "W-2 payroll processing, tax filing, benefits administration for employed associates",
+          "cost": "$40-80/mo base + $6-12/mo per employee",
+          "when": "Before first associate's start date. W-2 employment (vs 1099) is required in most states for associates you supervise."
+        },
+        {
+          "name": "BreezyBilling or Nirvana Health",
+          "purpose": "Outsourced insurance billing, claims submission, denial management, and credentialing for multi-provider practice",
+          "cost": "5-7% of collected insurance revenue or $5-10 per claim",
+          "when": "When running 3+ clinicians on insurance panels. In-house billing at group practice scale requires a dedicated part-time staffer or outsourced service."
+        },
+        {
+          "name": "Monday.com or Notion (practice operations)",
+          "purpose": "Track associate onboarding, credentialing status per payer, supervision logs, compliance checklists, and practice KPIs",
+          "cost": "$10-30/mo",
+          "when": "Before second associate hire. Practice operations become a full workflow that needs project management, not sticky notes."
+        },
+        {
+          "name": "Indeed or Psychology Job Board",
+          "purpose": "Post associate therapist positions, screen candidates, manage hiring pipeline",
+          "cost": "$0-300/mo (sponsored postings for faster fill)",
+          "when": "Continuously. Plan for 20-30% annual associate turnover. Always have 1-2 candidates in the pipeline."
+        },
+        {
+          "name": "Supervisor liability insurance rider",
+          "purpose": "Additional malpractice coverage for clinical supervision responsibilities. You are legally liable for your supervisees' clinical work.",
+          "cost": "$100-400/yr (added to existing malpractice policy)",
+          "when": "Before supervising your first associate. Standard malpractice policies may not cover supervisory liability."
+        }
+      ],
+      "education": [
+        {
+          "name": "Group practice business management training (McCance Method, TET Scale Up, Practice of the Practice)",
+          "type": "business_training",
+          "cost": "$2,000-10,000",
+          "time": "3-12 months (cohort-based programs)",
+          "note": "Clinical training does not teach you to run a business. Group practice coaching covers hiring, splits, compliance, operations, and profitability. The McCance Clinic Growth Map and The Entrepreneurial Therapist Scale Up Mastermind are the two most referenced programs."
+        },
+        {
+          "name": "Employment law basics for healthcare employers",
+          "type": "legal_education",
+          "cost": "$300-800 (attorney consultation or CE workshop)",
+          "time": "4-8 hours",
+          "note": "W-2 vs 1099 classification for associates (most states require W-2 if you supervise and set schedules), non-compete clauses (many states now ban them), employee handbook requirements, and HR compliance."
+        },
+        {
+          "name": "Advanced clinical supervision training",
+          "type": "continuing_education",
+          "cost": "$500-1,500",
+          "time": "15-30 CE hours",
+          "note": "Moves beyond basic supervisor qualification to managing multiple supervisees, group supervision models, and supervising across modalities. Essential when supervising 3+ associates simultaneously."
+        }
+      ],
+      "startup_costs": "$10,000-30,000 for group practice launch. LLC or S-corp restructuring ($500-2,000), employment attorney for associate contracts ($1,500-3,000), multi-provider EHR upgrade ($500-1,500/yr), office expansion or second office ($3,000-10,000 for lease deposit + buildout), payroll system setup ($500-1,000), credentialing for each associate across multiple payers ($0 in fees but 60-180 days of no insurance revenue per associate), practice management training ($2,000-10,000). Many group practice owners fund startup through 6-12 months of elevated personal clinical caseload earnings.",
+      "hours_per_week": "The practice owner role is fundamentally different from the clinician role. Expect: 10-15 personal client sessions/week (reduced from 25), 3-5 hours of clinical supervision (1 hour per associate per week), 5-10 hours of practice management (hiring, billing oversight, compliance, marketing, operations), 2-3 hours of administrative meetings. Total: 25-35 hours/week, but the revenue-per-hour of your time increases dramatically. A practice owner with 5 associates generating $4,000/mo each earns $20,000/mo in practice revenue on top of personal session income, working fewer clinical hours. The trap: many practice owners keep a full personal caseload AND run the practice, hitting 50-60 hour weeks.",
+      "risk_profile": "Moderate-high. Financial exposure increases significantly: office leases ($1,000-3,000/mo per location), payroll obligations (associates expect consistent pay even during slow months), and insurance billing delays (60-90 day lag between service and payment). Key risks: (1) Associate turnover: losing a fully-caseloaded associate costs $3,000-5,000/mo in lost revenue plus 3-6 months to hire and ramp a replacement. (2) Malpractice exposure: you carry vicarious liability for all clinical work done under your supervision. (3) Insurance dependency: if 70%+ of practice revenue comes from insurance, payer rate cuts or panel closures hit hard. Mitigation: maintain 3+ months of operating expenses in reserves, diversify across 4+ insurance payers plus private pay, carry supervisor liability coverage, and always have 1-2 associates in the hiring pipeline.",
+      "failure_patterns": [
+        "Practice owner hired 4 associates in 6 months but had no operational infrastructure. Used spreadsheets for scheduling, managed billing manually, and tried to supervise all 4 individually while maintaining 20 personal clients. By month 4, clinical notes were 2 weeks behind, insurance claims were denied for late filing, and one associate quit citing 'disorganised management.' (Pattern: scaling headcount before scaling systems)",
+        "Group practice set a 50/50 split (practice keeps 50%). Associates compared notes with peers at other practices offering 60/40 or 70/30 splits. Lost 3 of 4 associates within 8 months. Each departure meant 3-4 months of lost revenue while hiring and ramping replacements. Total cost: estimated $60,000 in lost billings. 'I tried to maximise short-term margin and destroyed long-term stability.' (Pattern: exploitative split causing turnover cascade)",
+        "LCSW opened a group practice with 100% insurance-based revenue. Largest payer (40% of revenue) cut reimbursement by 20% and required pre-authorization for sessions beyond 12. Practice went from profitable to break-even overnight. No private-pay pipeline existed. Took 8 months to rebuild revenue mix. (Pattern: insurance monoculture without private-pay diversification)",
+        "Practice owner took a hands-off approach to supervision: 'My associates are adults, they don't need me hovering.' Associate made a clinical error (failed to assess suicidality in a high-risk client). The licensing board held the supervisor responsible. Practice faced both malpractice claim and licensing board sanctions. 'Supervision is not optional in a group practice. It is the legal and ethical foundation of everything.' (Pattern: delegation without clinical oversight)",
+        "Therapist opened a beautiful second office location before the first location was consistently profitable. The second location's associates never reached full caseload because the new area lacked referral relationships. The $2,500/mo lease drained profits from Location 1 for 14 months before she broke the lease. 'I confused growth with success. One thriving location is better than two struggling ones.' (Pattern: premature geographic expansion)"
+      ]
     }
   }
 }

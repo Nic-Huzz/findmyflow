@@ -46,6 +46,84 @@
     "0_to_1": {
       "rung_from": "employed",
       "rung_to": "freelance_project",
+      "tools": [
+        {
+          "name": "DaVinci Resolve (Free)",
+          "purpose": "Full NLE with industry-leading colour grading, fusion VFX, and Fairlight audio in one app",
+          "cost": "Free (Studio $295 one-time)",
+          "when": "Best free starting point; use Studio when you need noise reduction, GPU acceleration, or advanced HDR"
+        },
+        {
+          "name": "Adobe Premiere Pro",
+          "purpose": "Industry-standard NLE with the widest plugin ecosystem and deepest integrations (After Effects, Frame.io, Audition)",
+          "cost": "$22.99/mo (single app) or $59.99/mo (All Apps)",
+          "when": "When clients send Premiere project files or you need seamless round-tripping with After Effects and Audition"
+        },
+        {
+          "name": "CapCut Pro",
+          "purpose": "Fast short-form assembly with built-in auto-captions, templates, and AI background removal",
+          "cost": "Free (Pro $7.99/mo)",
+          "when": "Short-form social cutdowns (Reels, TikTok, Shorts) where speed matters more than fine control"
+        },
+        {
+          "name": "Descript",
+          "purpose": "Transcript-based editing, filler word removal, AI voice cloning for pickups",
+          "cost": "$24/mo (Hobbyist) or $33/mo (Pro)",
+          "when": "Podcast and talking-head rough cuts where text-based editing saves 50%+ assembly time"
+        },
+        {
+          "name": "Frame.io",
+          "purpose": "Timecoded client review and approval; comments drop directly onto your timeline in Premiere/Resolve",
+          "cost": "Free (2 projects) or $15/user/mo (Pro)",
+          "when": "From your very first paid client. Timecoded feedback cuts revision rounds in half and looks professional"
+        },
+        {
+          "name": "Google Drive or Dropbox",
+          "purpose": "File transfer and project asset delivery with organised folder templates",
+          "cost": "Google One $2.99/mo (200GB) or Dropbox Plus $11.99/mo (2TB)",
+          "when": "Immediately. Standardised upload/download folders are table stakes for professional delivery"
+        }
+      ],
+      "education": [
+        {
+          "name": "Full-Time Filmmaker (Parker Walbeck)",
+          "type": "online course",
+          "cost": "$997 one-time",
+          "time": "40+ hours",
+          "note": "Covers shooting + editing + business. Best for complete beginners who also shoot their own footage"
+        },
+        {
+          "name": "Edit Like An Artist (Hayden Hillier-Smith)",
+          "type": "online course",
+          "cost": "$400 one-time",
+          "time": "15-20 hours",
+          "note": "Storytelling-first editing philosophy (Kuleshov, Harmon Circle). Best for editors who want creative judgment, not button-clicking"
+        },
+        {
+          "name": "DaVinci Resolve Official Training",
+          "type": "free certification",
+          "cost": "Free (book $59 optional)",
+          "time": "30+ hours",
+          "note": "Blackmagic's own training. Covers every panel. Earns a certification badge for your portfolio"
+        },
+        {
+          "name": "YouTube: Jordan Orme, Film Riot, Peter McKinnon",
+          "type": "free YouTube channels",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "Best free education. Jordan for retention editing, Film Riot for narrative, McKinnon for cinematic style"
+        }
+      ],
+      "startup_costs": "$0-$1,500. Free path: DaVinci Resolve + CapCut free + Google Drive ($0). Paid path: Premiere Pro ($23/mo) + Frame.io ($15/mo) + Dropbox ($12/mo) + one course ($400-$997). A capable editing laptop (M-series Mac or Ryzen 7+ PC) runs $800-$1,500 if you don't already have one.",
+      "hours_per_week": "10-20 hours/week. 5-8 hours outreach and pitching, 5-12 hours editing projects and building spec portfolio pieces. The outreach hours matter more than the editing hours at this stage.",
+      "risk_profile": "Very low. Zero upfront inventory, near-zero required software costs (DaVinci Resolve is free), and you can start while employed. The only real risk is opportunity cost of time spent on outreach that doesn't convert. First paid project typically arrives within 2-6 weeks of daily outreach, so the feedback loop is fast.",
+      "failure_patterns": [
+        "Spent 3 months perfecting my showreel before sending a single pitch. By the time I started outreach, two editors who started after me had already landed retainers. (Pattern: perfectionism paralysis)",
+        "Took every project at $50-$75 per video on Fiverr for 6 months. Burned out editing 10+ videos a week and never built relationships with clients who could pay real rates. (Pattern: race-to-the-bottom pricing trap)",
+        "Positioned as 'I edit everything' and got zero responses. Rewrote my profile to 'YouTube retention editor for finance creators' and got 3 responses in the first week. (Pattern: generalist invisibility)",
+        "Applied to 200+ Upwork jobs with the same template proposal. Got 2 interviews. Started sending free 60-second re-edits of potential clients' videos instead, and converted 3 out of 5 within a month. (Pattern: passive platform dependency)",
+        "Bought Premiere Pro, After Effects, Audition, and 4 plugin packs before my first client. Spent $2K on tools I barely used. DaVinci Resolve free would have covered everything for the first year. (Pattern: gear acquisition syndrome)"
+      ],
       "actions": [
         "Pick one format niche (short-form social, YouTube long-form, corporate/brand, music videos, wedding) instead of positioning as a generalist. Specialisation commands 30-50% higher rates than generalists (Pixflow 2026 rate survey).",
         "Build a 60-90 second showreel leading with your strongest 6-8 seconds, your niche headline, and turnaround time. The reel is your trailer; individual project pages are the full episodes (Vimeo portfolio guide).",
@@ -71,6 +149,71 @@
     "1_to_2": {
       "rung_from": "freelance_project",
       "rung_to": "retainer",
+      "tools": [
+        {
+          "name": "Adobe Premiere Pro + After Effects",
+          "purpose": "Primary NLE with motion graphics round-tripping via Dynamic Link for intros, lower thirds, and transitions",
+          "cost": "$59.99/mo (All Apps bundle)",
+          "when": "When clients expect Premiere project files or you need After Effects for motion graphics and transitions"
+        },
+        {
+          "name": "Frame.io (Team plan)",
+          "purpose": "Timecoded review with unlimited reviewers, version stacking, and approval workflows",
+          "cost": "$22/user/mo (Team)",
+          "when": "Non-negotiable at retainer stage. Clients expect structured review, and it cuts revision rounds by 50%"
+        },
+        {
+          "name": "Dropbox Business",
+          "purpose": "Shared team folders with version history, Smart Sync for large projects, and branded file requests",
+          "cost": "$15/user/mo (Business)",
+          "when": "When managing multiple retainer clients with separate asset libraries and regular file exchanges"
+        },
+        {
+          "name": "Epidemic Sound or Artlist",
+          "purpose": "Licensed music library for YouTube-safe background tracks without copyright strikes",
+          "cost": "Epidemic $15/mo (Personal) or Artlist $14.99/mo",
+          "when": "Every YouTube retainer client. Copyright strikes on client channels destroy trust instantly"
+        },
+        {
+          "name": "Opus Clip or Vizard",
+          "purpose": "AI long-to-short repurposing to generate social cutdowns from YouTube long-form videos",
+          "cost": "Opus $19/mo (Starter) or Vizard $16/mo",
+          "when": "When retainer packages include social cutdowns. Generates 8-10 clips from one video in minutes"
+        }
+      ],
+      "education": [
+        {
+          "name": "The Editing Formula (Jordan Orme)",
+          "type": "online course",
+          "cost": "Premium-priced (varies)",
+          "time": "10-15 hours",
+          "note": "Retention editing and audience psychology. The course that teaches why cuts work, not just how to make them"
+        },
+        {
+          "name": "School of Motion (After Effects Kickstart)",
+          "type": "online course",
+          "cost": "$997 one-time",
+          "time": "60+ hours over 12 weeks",
+          "note": "If retainer clients need motion graphics, this is the fastest path to competent AE work without hiring a motion designer"
+        },
+        {
+          "name": "In the Cut (podcast by Mark Suszko / various)",
+          "type": "podcast",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "Professional editors discussing craft decisions, client management, and career strategy"
+        }
+      ],
+      "startup_costs": "$100-$250/month ongoing. Premiere All Apps ($60/mo) + Frame.io Team ($22/mo) + music library ($15/mo) + cloud storage ($15/mo) = ~$112/month minimum. After Effects and motion graphics tools add another $0-$80/month depending on plugin needs. Offset by first retainer covering 10-20x your tool costs.",
+      "hours_per_week": "20-35 hours/week. 15-25 hours editing across 2-3 retainer clients, 3-5 hours on client communication and revisions, 2-5 hours on new business development and referral nurturing. The trap is spending 0 hours on new business once you have 2 retainers.",
+      "risk_profile": "Low-moderate. Retainers create predictable monthly income, but losing one client without a 30-60 day notice clause can drop 30-50% of your income overnight. The key risk is client concentration: 2-3 retainer clients means each one is 33-50% of revenue. Mitigate with notice period clauses in every agreement and always maintaining one active prospecting channel.",
+      "failure_patterns": [
+        "Had 2 retainers at $1,500/month each and felt comfortable. One client ghosted, no contract, no notice period. Lost 50% of income overnight and had no pipeline because I'd stopped all outreach. Took 3 months to recover. (Pattern: client concentration without safety net)",
+        "Kept my beginner rate of $200/video for 14 months because I was afraid clients would leave if I raised prices. When I finally raised to $400/video, not a single client complained. I'd left $10K+ on the table. (Pattern: fear-based underpricing)",
+        "Tried to serve 5 retainer clients simultaneously as a solo editor. Quality dropped, turnaround slipped, and I lost 2 clients in the same month due to missed deadlines. Sweet spot was 3 clients max. (Pattern: overcommitment burnout)",
+        "Never asked for referrals because it felt 'salesy.' When I finally asked my best client right after their video hit 500K views, they connected me to 3 other creators in one week. (Pattern: referral avoidance)",
+        "Spent hours on email and Slack threads about revisions because I didn't use Frame.io. When I switched to timecoded review links, revision cycles dropped from 4 rounds average to 1.5. The client said 'why didn't we start with this?' (Pattern: manual revision chaos)"
+      ],
       "actions": [
         "After delivering 2-3 successful videos for a creator, propose a named monthly package: 'The Content Engine: 4 long-form videos + 8 social cutdowns/month for $2,500' beats 'I can keep editing for you'.",
         "Quote packages not hours. Frame as outcomes: '4 retention-edited YouTube videos/month' not '20 hours of editing'. Include 2 revision rounds per deliverable and charge for additional rounds.",
@@ -95,6 +238,76 @@
     "2_to_3": {
       "rung_from": "retainer",
       "rung_to": "productized",
+      "tools": [
+        {
+          "name": "Notion or ClickUp",
+          "purpose": "Client-facing production tracker with intake forms, delivery status boards, and SOP documentation",
+          "cost": "Notion $10/user/mo (Plus) or ClickUp $7/user/mo",
+          "when": "Before taking on your 4th client. Without a production tracker, adding clients multiplies chaos"
+        },
+        {
+          "name": "Frame.io (Business plan)",
+          "purpose": "Multi-project review dashboards, automated approval workflows, and client-specific workspaces",
+          "cost": "$35/user/mo (Business)",
+          "when": "When managing 4+ clients with separate review pipelines and you need workspace-level separation"
+        },
+        {
+          "name": "Zapier or Make",
+          "purpose": "Automate intake (new client upload triggers Slack notification + project card creation + revision timer)",
+          "cost": "Zapier $19.99/mo (Starter) or Make $9/mo",
+          "when": "When client onboarding takes more than 30 minutes or you're manually copying intake data between tools"
+        },
+        {
+          "name": "Stripe or Paddle",
+          "purpose": "Recurring subscription billing with automatic invoicing, failed payment retries, and churn reporting",
+          "cost": "Stripe 2.9% + 30c/transaction or Paddle 5% + 50c",
+          "when": "When you switch from manual invoicing to published package pricing with monthly or annual billing"
+        },
+        {
+          "name": "Adobe Premiere Pro + Team Libraries",
+          "purpose": "Shared brand kits (mogrt templates, colour presets, fonts) across editor seats for brand consistency",
+          "cost": "$35.99/user/mo (Teams)",
+          "when": "When you have 2+ editors working on the same client accounts and brand consistency is critical"
+        },
+        {
+          "name": "Loom",
+          "purpose": "Async video walkthroughs for client delivery notes and editor SOPs instead of meetings",
+          "cost": "Free (25 videos) or $12.50/user/mo (Business)",
+          "when": "Replace every 'quick call' with a 2-minute Loom. Scales your communication across 5+ clients"
+        }
+      ],
+      "education": [
+        {
+          "name": "Built to Sell (John Warrillow)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "5-6 hours",
+          "note": "The bible for turning a service into a sellable, systematised business. Read before hiring your first contractor"
+        },
+        {
+          "name": "ProductizeAndScale.com (Brian Casel)",
+          "type": "online community + content",
+          "cost": "Free content, paid community varies",
+          "time": "Ongoing",
+          "note": "Best resource specifically for productised service businesses. Case studies from editing, design, and content services"
+        },
+        {
+          "name": "$100M Offers (Alex Hormozi)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "4-5 hours",
+          "note": "Reframes pricing from cost-based to value-based. The 3-tier package structure comes directly from Grand Slam Offer methodology"
+        }
+      ],
+      "startup_costs": "$200-$500/month ongoing. Production tracker ($10-$20/mo) + Frame.io Business ($35/mo) + automation ($10-$20/mo) + payment processing ($50-$150/mo in fees at scale) + Premiere Teams ($36/user/mo per editor seat). One-time costs: legal review of service agreement template ($300-$800), branded website with published pricing ($0-$500).",
+      "hours_per_week": "25-40 hours/week. 10-15 hours on actual editing (decreasing as you systematise and potentially hire), 5-10 hours on client management and QC review, 5-8 hours on systems building (SOPs, automations, templates), 3-5 hours on sales and pipeline. The founder's time should shift from production to systems and sales.",
+      "risk_profile": "Moderate. The main risk is premature scaling: hiring editors or committing to published pricing before your delivery process is truly repeatable. Churn risk increases because productised clients have lower switching costs than retainer clients (they're buying a package, not a relationship). Mitigate with annual prepayment discounts (10-15% off) and delivery quality that exceeds the systematised expectation.",
+      "failure_patterns": [
+        "Published 3 pricing tiers on my website but hadn't actually documented a single SOP. First month I had 6 clients and every video was a custom firefight. Lost 3 clients in month 2 because delivery was inconsistent. (Pattern: packaging before process)",
+        "Offered unlimited revisions as a 'selling point' on my Growth tier. One client sent 8 rounds of revisions on a single video. I was doing 3x the work for the same monthly fee. Added a 2-revision cap the next month and nobody complained. (Pattern: unlimited scope as value proposition)",
+        "Priced my top tier at $1,500/month because I was scared of Vidchops at $995. My quality was 3x better than theirs. When I raised to $2,500 and added a strategy call, close rate actually went up because the price signalled quality. (Pattern: competitor-anchored underpricing)",
+        "Spent 4 months building the 'perfect' intake system with 12 Zapier automations and a custom Notion dashboard. Meanwhile, revenue was flat because I did zero sales during the build phase. A Google Form + Trello board would have worked for the first 10 clients. (Pattern: systems over-engineering before product-market fit)"
+      ],
       "actions": [
         "Create named, published packages with fixed scope, fixed price, and defined turnaround. Use a 3-tier structure: e.g. Starter (4 short-form clips/month, $495), Growth (4 long-form + 8 shorts, $1,995), Scale (8 long-form + 16 shorts + thumbnails, $3,995). Position the middle tier as the obvious choice.",
         "Build a standardised pipeline: single upload link (Google Drive or Dropbox with folder templates), reusable brand kit per client (intro/outro, fonts, colour palette, music library), defined delivery cadence, 2-revision policy. Use Frame.io for all client reviews.",
@@ -118,6 +331,71 @@
     "3_to_4": {
       "rung_from": "productized",
       "rung_to": "content",
+      "tools": [
+        {
+          "name": "YouTube Studio + TubeBuddy or vidIQ",
+          "purpose": "Channel analytics, keyword research, A/B thumbnail testing, and competitor analysis for your own channel",
+          "cost": "YouTube Studio free + TubeBuddy $7.50/mo (Pro) or vidIQ $7.50/mo",
+          "when": "From your first upload. Data-driven titles and thumbnails separate channels that grow from channels that stall"
+        },
+        {
+          "name": "Riverside.fm or Descript",
+          "purpose": "Remote recording for podcast interviews and collaborations with separate audio/video tracks",
+          "cost": "Riverside $15/mo (Standard) or Descript $33/mo (Pro)",
+          "when": "When collaborating with other creators or running interview-format content alongside tutorial content"
+        },
+        {
+          "name": "ConvertKit or Beehiiv",
+          "purpose": "Email list building with landing pages, automated sequences, and lead magnet delivery",
+          "cost": "ConvertKit free (1K subs) then $29/mo or Beehiiv free (2.5K subs) then $42/mo",
+          "when": "From your first video. The email list is the asset that monetises at Rung 5; YouTube subscribers alone aren't enough"
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Thumbnail creation, channel branding, lead magnet design, and social media graphics",
+          "cost": "$12.99/mo",
+          "when": "Unless you're already fast in Photoshop. Most editing YouTubers use Canva for thumbnails because speed matters"
+        }
+      ],
+      "education": [
+        {
+          "name": "Part-Time YouTuber Academy (Ali Abdaal)",
+          "type": "cohort course",
+          "cost": "$995-$1,495",
+          "time": "6-week cohort",
+          "note": "Best structured programme for growing a YouTube channel. Ali's team generated $4.6M from education built on YouTube audience"
+        },
+        {
+          "name": "Creator Science (Jay Clouse)",
+          "type": "newsletter + podcast + community",
+          "cost": "Free newsletter, $25/mo (community)",
+          "time": "Ongoing",
+          "note": "Data-driven creator economy analysis. Interviews with top creators reveal growth patterns and monetisation strategies"
+        },
+        {
+          "name": "Newsletter Mastery / Audience Building (various)",
+          "type": "online course",
+          "cost": "$0-$500",
+          "time": "5-10 hours",
+          "note": "Learn email list building specifically. The YouTube-to-email conversion rate is 1-3%; you need a strategy to maximise it"
+        },
+        {
+          "name": "Company of One (Paul Jarvis)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "5-6 hours",
+          "note": "Philosophy for staying small intentionally while growing revenue. Critical for editors balancing client work and content creation"
+        }
+      ],
+      "startup_costs": "$50-$200/month ongoing. YouTube is free to publish. TubeBuddy/vidIQ ($8-$15/mo) + email platform ($0-$30/mo) + Canva ($13/mo) + recording tool ($15-$33/mo). Camera/mic upgrade if needed: $300-$1,000 one-time (most editors already have good gear). The real cost is time, not money: 10-15 hours/week creating content that earns $0 for 6-12 months.",
+      "hours_per_week": "30-45 hours/week total. 15-25 hours maintaining productised editing clients (your income), 10-15 hours creating and publishing content (your investment), 3-5 hours on community engagement and audience growth. The danger is burning out trying to run both at full capacity.",
+      "risk_profile": "Moderate. You're investing 10-15 hours/week in content creation that may not pay off for 6-18 months. The risk is burnout from running client delivery and content creation simultaneously without boundaries. Ali Abdaal posted for 9 months (85 videos) before earning anything from YouTube. The upside is that content becomes the highest-leverage acquisition channel for both future products and higher-value editing clients.",
+      "failure_patterns": [
+        "Quit all my retainer clients to 'go full-time YouTube.' Burned through savings in 4 months with 2,000 subscribers. Had to scramble back to freelancing from scratch. Hayden explicitly says never stop editing for real projects. (Pattern: premature income-source switch)",
+        "Made 50 'How to colour grade in Resolve' videos competing with every other editing channel. Switched to 'Psychology of cuts that keep viewers watching' and my channel grew 5x in 3 months. No one was making that content. (Pattern: commodity tutorial trap)",
+        "Obsessed over production quality on my YouTube videos, spending 15 hours editing each one. Meanwhile Jordan Orme's behind-the-scenes videos with casual editing were getting 500K views. The content mattered more than the polish. (Pattern: over-production paralysis)",
+        "Had 50K subscribers but only 200 email subscribers because I never mentioned a lead magnet or newsletter. When I launched my course, I had almost no one to launch to because YouTube subscribers don't get your emails. (Pattern: audience without owned distribution)"
+      ],
       "actions": [
         "Start a YouTube channel breaking down your editing process, creative decisions, and the psychology behind cuts. Hayden Hillier-Smith's approach: 'Really love the art for the art, not because you can make money.' Share genuine craft passion, not just tutorials.",
         "Let client work directly inform educational content. Hayden's rule: 'For me to talk about editing on YouTube, I should still be editing on projects.' Before-after breakdowns, case studies, and decision-making walkthroughs from real client work are the highest-value content.",

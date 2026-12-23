@@ -62,7 +62,98 @@
       ],
       "acquisition": "Etsy search is the primary acquisition engine at this stage, responsible for 50-70% of sales for well-optimised shops. Local craft fairs provide immediate sales and customer feedback without shipping complexity (average $200-800 per show for beginners). Instagram and Pinterest drive supplementary traffic: Pinterest is particularly powerful for handmade products because pins have a 3-6 month discovery lifespan versus 24-48 hours for Instagram posts. Facebook Marketplace and local buy/sell groups work for lower-priced items in your geographic area. Word of mouth from early customers is your most valuable channel because handmade buyers are enthusiastic recommenders. Ask every customer for a review (Etsy shops with 50+ reviews see significantly higher conversion rates).",
       "pricing": "Start with the full cost formula and never go below it. Small items (candles, soap, jewelry under $30): price for $15-30 retail, targeting 50-60% gross margin after materials, labor, and fees. Mid-range items ($30-100): target 55-65% gross margin. Premium/custom items ($100+): target 60-70% gross margin. Etsy fees consume 10-12% of every sale (listing fee $0.20, transaction fee 6.5%, payment processing 3% + $0.25). First custom orders should be priced 20-30% above your standard items for the communication and design overhead. Never compete on price with mass-produced imports. Your price IS your positioning.",
-      "unique_to_career": "The hobby-to-business identity shift is uniquely painful for makers because most started their craft for personal joy, creative expression, or stress relief. Putting a price tag on something you do for love feels like betraying it. This emotional resistance causes chronic underpricing that no other service career experiences at this intensity. A web developer never agonises over charging for code, but a pottery maker genuinely struggles to charge $45 for a mug they spent 2 hours making. The other unique factor is that your first boss is not a client but an algorithm: Etsy's search engine determines who sees your products, making Etsy SEO a prerequisite skill that copywriters, coaches, and designers never need to learn."
+      "unique_to_career": "The hobby-to-business identity shift is uniquely painful for makers because most started their craft for personal joy, creative expression, or stress relief. Putting a price tag on something you do for love feels like betraying it. This emotional resistance causes chronic underpricing that no other service career experiences at this intensity. A web developer never agonises over charging for code, but a pottery maker genuinely struggles to charge $45 for a mug they spent 2 hours making. The other unique factor is that your first boss is not a client but an algorithm: Etsy's search engine determines who sees your products, making Etsy SEO a prerequisite skill that copywriters, coaches, and designers never need to learn.",
+      "tools": [
+        {
+          "name": "Etsy Seller Account",
+          "purpose": "Primary marketplace with 90M+ active buyers and built-in search discovery",
+          "cost": "$0.20/listing + 6.5% transaction fee + 3% payment processing",
+          "when": "Day 1. Open your shop before you have inventory ready so you can learn the interface."
+        },
+        {
+          "name": "eRank",
+          "purpose": "Etsy SEO keyword research, competitor analysis, listing audit, and trend tracking",
+          "cost": "Free tier available, Pro $9.99/mo",
+          "when": "Before your first listing. Research what buyers actually search for, not what you think they search for."
+        },
+        {
+          "name": "Craftybase",
+          "purpose": "Track materials, labor time, COGS per product, and true profitability across your entire line",
+          "cost": "Free for 1 product, Starter $19/mo, Pro $39/mo",
+          "when": "Before your first sale. If you are not tracking costs from day one, you will not know you are losing money until it is too late."
+        },
+        {
+          "name": "Foldable lightbox (24-inch)",
+          "purpose": "Consistent product photography with clean white backgrounds and even lighting",
+          "cost": "$20-40 one-time",
+          "when": "Before your first listing photos. The single highest-ROI purchase for any new Etsy seller."
+        },
+        {
+          "name": "Canva",
+          "purpose": "Create listing mockups, social media graphics, packaging labels, and thank-you card inserts",
+          "cost": "Free tier available, Pro $12.99/mo",
+          "when": "When creating listings and marketing materials. The free tier is enough to start."
+        },
+        {
+          "name": "Pirate Ship",
+          "purpose": "Discounted USPS and UPS shipping labels, often 30-50% cheaper than retail postage rates",
+          "cost": "Free (they make money from carrier commissions)",
+          "when": "Before your first shipment. Never buy postage at retail price."
+        },
+        {
+          "name": "Craft supply wholesaler (varies by craft)",
+          "purpose": "Bulk materials at wholesale pricing to bring COGS down to 13-26% of sale price",
+          "cost": "Varies. Candle wax $15-25/10lb, jewelry findings $20-50/100pc, yarn $3-8/skein wholesale",
+          "when": "Once you have validated which products sell. Do not buy bulk materials before you have sales data."
+        }
+      ],
+      "education": [
+        {
+          "name": "Starla Moore's Etsy SEO Masterclass",
+          "type": "online course",
+          "cost": "$97-197",
+          "time": "4-6 hours",
+          "note": "The most respected Etsy SEO education available. Covers all 13 tags, title structure, and how Etsy's algorithm actually ranks listings. Worth it if you plan to do more than $1,000/mo on Etsy."
+        },
+        {
+          "name": "Smartphone product photography (YouTube free education)",
+          "type": "self-study",
+          "cost": "Free",
+          "time": "2-3 hours of tutorials + 4-6 hours of practice",
+          "note": "Search 'Etsy product photography with phone' on YouTube. The key skills: white balance, composition rule of thirds, lifestyle context shots, and using all 10 Etsy image slots. This single skill multiplies every other investment."
+        },
+        {
+          "name": "Handmade pricing formula (Craftybase guides)",
+          "type": "articles + calculator",
+          "cost": "Free",
+          "time": "1-2 hours",
+          "note": "Read Craftybase's 'How to Determine Product Pricing' and 'Handmade Product COGS Ratios by Niche' articles. Build your pricing spreadsheet before your first sale, not after your first loss."
+        },
+        {
+          "name": "Renae Christine's YouTube channel (Handmade Titan)",
+          "type": "free video series",
+          "cost": "Free",
+          "time": "5-10 hours across key videos",
+          "note": "Strategic product line planning, Etsy shop setup, and common beginner mistakes. Renae has taught 100,000+ crafters. Watch the product line strategy videos before listing anything."
+        },
+        {
+          "name": "Local craft fair selling (learn by doing)",
+          "type": "experiential",
+          "cost": "$50-200 per booth fee",
+          "time": "1-2 full days per fair",
+          "note": "No course replaces the experience of standing behind a table and hearing what real customers say about your products and prices. Do 2-3 fairs before optimising anything else."
+        }
+      ],
+      "startup_costs": "$200-2,000 depending on craft type. Low end (jewelry, soap, candles): $200-500 for initial materials, lightbox, packaging, and first Etsy listing fees. Mid range (sewing, pottery, leather): $500-1,500 for materials, basic equipment, and packaging. High end (woodworking, metalwork, ceramics with kiln): $1,000-5,000+ for equipment. Most makers already own tools from their hobby phase, so the real startup cost is materials inventory ($100-300), photography setup ($20-60), packaging ($50-150), and Etsy fees ($20-50 for first batch of listings). The biggest hidden cost is your time: expect 100-200 unpaid hours before consistent sales.",
+      "hours_per_week": "10-20 hours while employed (evenings and weekends). Split roughly: 40% production, 25% photography and listing creation, 20% Etsy SEO and marketing, 15% shipping and admin. Craft fair weekends add 8-12 hours per show (setup, selling, teardown). Most makers underestimate the non-production time: for every hour making products, expect 30-45 minutes on photography, listing, shipping, and customer communication.",
+      "risk_profile": "Low financial risk, high time risk. You can start for under $500 and test demand before scaling. The main risk is investing hundreds of hours over 6-12 months and earning below minimum wage because of underpricing or poor SEO. Etsy has no upfront inventory requirements beyond what you choose to make. Product liability risk exists for skin-contact items (soap, candles, cosmetics) and consumables, but basic insurance is $200-500/yr. Platform dependency risk: Etsy can change fees, algorithm, or policies at any time. Mitigate by building an email list and social following from day one.",
+      "failure_patterns": [
+        "Posted 15 listings on Etsy, got zero sales in 2 months, assumed there was no demand. Turned out all 13 tag slots were empty and titles were creative descriptions instead of search terms. After learning SEO from Starla Moore's guide and rewriting every listing, got first sale within 9 days. (Pattern: invisible shop syndrome from zero SEO)",
+        "Made gorgeous hand-poured candles priced at $14 each because 'that is what other Etsy candles cost.' After tracking time for a month, realised effective hourly rate was $6.40. Materials were 38% of price instead of the 14% Craftybase benchmark for baked/poured goods. Raised prices to $28, lost some price-sensitive buyers, but tripled profit per sale. (Pattern: race-to-bottom pricing from copying competitors who are also losing money)",
+        "Spent $800 on Instagram ads in the first month with zero Etsy sales to show for it. Listings had one photo each, no lifestyle shots, and descriptions that read like ingredient lists. Paid traffic to unconverted listings is the fastest way to burn money. Should have fixed listings first, gotten organic sales, then amplified what already worked. (Pattern: premature ad spend before conversion-ready listings)",
+        "Opened shop with 47 unrelated products: earrings, candles, stickers, tote bags, and crocheted animals. Etsy's algorithm could not figure out what the shop was about, so it ranked nothing. Niched down to just earrings in 3 styles, hit 100 sales in 10 weeks. The algorithm rewards focus. (Pattern: department store shop that confuses the algorithm and the buyer)",
+        "Quit after 3 months because 'Etsy is saturated.' Had 8 listings with duplicate photos, no reviews, and had never done a craft fair or posted on social media. Meanwhile, a maker in the same niche with 40 optimised listings and an Instagram was doing $2,000/mo. The platform was not the problem. (Pattern: blaming the marketplace instead of doing the unglamorous groundwork)"
+      ]
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -86,7 +177,91 @@
       ],
       "acquisition": "Faire is the dominant wholesale acquisition channel for handmade brands, connecting you with 800,000+ independent retailers. Local outreach to boutiques and gift shops within driving distance provides your first accounts. Trade shows (National Stationery Show, NY Now, Renegade Craft Fair wholesale days) connect you with serious buyers at scale. Your existing Etsy reviews and social media presence serve as credibility proof when approaching retailers. Gift shop buyers frequently browse Etsy and Instagram for new products to stock, so your direct-to-consumer presence does double duty as a wholesale discovery tool.",
       "pricing": "Wholesale: 50% of retail price (keystone), with minimum orders of $100-150 for first orders and $75-100 for reorders. Payment terms: prepay or net-15 for new accounts, net-30 for established accounts with 3+ reorders. Consignment: 60/40 or 50/50 split. Custom orders: retail price + 20-50% premium for design time, communication, and revision rounds. Example: a soap bar retailing at $12 wholesales at $6, with COGS of $2-3 per bar (materials + labor + packaging), yielding $3-4 gross profit per bar on wholesale and $8-9 on retail. Volume makes wholesale viable despite thinner per-unit margins.",
-      "unique_to_career": "Wholesale for handmade products has a unique constraint that manufactured products do not face: production capacity. When a retailer orders 200 units, you physically have to make them. This creates a tension between growing wholesale accounts and maintaining direct-to-consumer sales. Many makers solve this by reserving certain products for wholesale (high-volume, simpler designs that batch efficiently) and keeping complex or custom pieces for direct retail at higher margins. The Faire marketplace has also fundamentally changed wholesale access for makers: before Faire, getting into retail required trade shows and cold calls. Now a maker with strong photos and reviews can be discovered by retailers worldwide from their home studio."
+      "unique_to_career": "Wholesale for handmade products has a unique constraint that manufactured products do not face: production capacity. When a retailer orders 200 units, you physically have to make them. This creates a tension between growing wholesale accounts and maintaining direct-to-consumer sales. Many makers solve this by reserving certain products for wholesale (high-volume, simpler designs that batch efficiently) and keeping complex or custom pieces for direct retail at higher margins. The Faire marketplace has also fundamentally changed wholesale access for makers: before Faire, getting into retail required trade shows and cold calls. Now a maker with strong photos and reviews can be discovered by retailers worldwide from their home studio.",
+      "tools": [
+        {
+          "name": "Faire",
+          "purpose": "Wholesale marketplace connecting you with 800,000+ independent retailers. Handles invoicing, payment terms, and returns.",
+          "cost": "15% commission on first orders from Faire-discovered retailers, 0% on reorders (just 1.9-3.5% + $0.30 processing)",
+          "when": "Once you have 50+ Etsy reviews and consistent monthly sales. Faire wants evidence that your products sell before approving your brand."
+        },
+        {
+          "name": "Canva or Adobe InDesign",
+          "purpose": "Create a professional line sheet (wholesale catalogue) with product photos, prices, MOQs, and terms",
+          "cost": "Canva Free/Pro $12.99/mo, InDesign $22.99/mo",
+          "when": "Before your first wholesale outreach. No retailer takes you seriously without a line sheet."
+        },
+        {
+          "name": "QuickBooks Self-Employed or Wave",
+          "purpose": "Track wholesale invoices, net-30 payment terms, consignment inventory, and cash flow across retail + wholesale channels",
+          "cost": "Wave free, QuickBooks $15-30/mo",
+          "when": "When you have your first wholesale account. Tracking net-30 invoices in a spreadsheet breaks down fast."
+        },
+        {
+          "name": "Thermal label printer (DYMO or Rollo)",
+          "purpose": "Print shipping labels at volume without ink costs. Essential when shipping 20+ wholesale orders per month.",
+          "cost": "$150-250 one-time, labels $15-30/500 labels",
+          "when": "When you are shipping 10+ orders per week. Before that, inkjet labels are fine."
+        },
+        {
+          "name": "Craftybase (upgrade to Pro)",
+          "purpose": "Track wholesale vs retail COGS separately, monitor production capacity, and calculate whether keystone pricing is viable per product",
+          "cost": "$39/mo",
+          "when": "When you are running dual pricing (retail + wholesale). You need to know your true margin per channel."
+        },
+        {
+          "name": "Wholesale packaging supplies (uline.com or similar)",
+          "purpose": "Kraft mailers, tissue paper, branded stickers, and poly bags at wholesale volume pricing",
+          "cost": "$100-300 initial order for packaging inventory",
+          "when": "Before your first wholesale shipment. Retail packaging (individual gift boxes) is too expensive for wholesale quantities."
+        }
+      ],
+      "education": [
+        {
+          "name": "Faire Brand Academy",
+          "type": "platform education",
+          "cost": "Free (built into Faire)",
+          "time": "2-3 hours",
+          "note": "Faire's own guides on optimising your brand profile, setting minimums, pricing for wholesale, and understanding retailer psychology. Read every article before going live on Faire."
+        },
+        {
+          "name": "Wholesale pricing and keystone markup (Craftybase guide)",
+          "type": "article + calculator",
+          "cost": "Free",
+          "time": "1-2 hours",
+          "note": "Craftybase's 'Pricing Handmade Products for Wholesale' breaks down the keystone formula with real examples. Essential reading before setting any wholesale price."
+        },
+        {
+          "name": "Trade show preparation (Renegade Craft Fair or NY Now resources)",
+          "type": "guides + webinars",
+          "cost": "Free guides, trade show booth $500-3,000",
+          "time": "4-8 hours preparation per show",
+          "note": "Trade shows are the most concentrated wholesale buyer exposure you can get. The investment is high ($500-3,000 for a booth) but one good show can land 10-20 wholesale accounts. Research show demographics before committing."
+        },
+        {
+          "name": "Line sheet design templates",
+          "type": "template + tutorial",
+          "cost": "Free templates on Canva, premium $15-30",
+          "time": "3-5 hours to create your first line sheet",
+          "note": "Your line sheet is your most important wholesale sales tool. It must include: hero product photos, wholesale and suggested retail prices, MOQs, payment terms, shipping policies, and your brand story. Update it every season."
+        },
+        {
+          "name": "B2B sales basics (cold outreach to boutiques)",
+          "type": "self-study + practice",
+          "cost": "Free",
+          "time": "2-3 hours study + ongoing practice",
+          "note": "Wholesale sales is a completely different skill from D2C selling. You need to learn how to talk to buyers, not consumers. Focus on sell-through data, margins, and display suggestions rather than emotional product stories."
+        }
+      ],
+      "startup_costs": "$500-2,000 beyond your existing Etsy business. Major costs: inventory buffer for wholesale orders ($300-1,000 in extra materials to fulfil bulk orders on time), professional line sheet design ($0-100), product samples for retailers ($100-300), trade show booth fees if attending ($500-3,000), packaging upgrade for wholesale quantities ($100-300), thermal label printer ($150-250 optional). Faire has no upfront cost to list. The hidden cost is production time: fulfilling a 100-unit wholesale order while maintaining your Etsy shop requires doubling your production capacity, which may mean equipment upgrades ($200-1,000 depending on craft).",
+      "hours_per_week": "20-30 hours. Production time roughly doubles as you serve both retail and wholesale channels. Split: 50% production (now batch-oriented), 15% wholesale account management and invoicing, 15% Etsy and retail maintenance, 10% photography and new product development, 10% shipping and logistics. Wholesale adds 3-5 hours/week of B2B communication (retailer emails, Faire messages, line sheet updates) that did not exist at the previous rung.",
+      "risk_profile": "Moderate financial risk, moderate cash flow risk. Wholesale introduces net-30 payment terms, meaning you spend money on materials and labor 30-60 days before getting paid. A single large wholesale order can tie up $500-2,000 in materials and labor before payment arrives. Consignment adds inventory risk (your products sit in a store you do not control). Faire mitigates some risk with their payment guarantee, but direct wholesale accounts require credit checks or prepayment from new retailers. The upside: predictable recurring revenue from repeat wholesale orders creates stability that project-based Etsy sales never provide.",
+      "failure_patterns": [
+        "Got excited about Faire, listed products at retail prices, and wondered why no retailers ordered. Wholesale buyers expect 50% off retail (keystone). Listing at retail meant retailers would need to mark up 2x, making a $30 candle cost $60 on the shelf. Redid all pricing with the keystone formula and got first wholesale order within 3 weeks. (Pattern: retail pricing on a wholesale platform)",
+        "Landed a 200-unit order from a boutique chain and could not fulfil it. Was still making everything one at a time and had no batch production system. Missed the delivery deadline by 3 weeks, retailer cancelled the reorder. Now builds 2 weeks of buffer inventory for the top 5 wholesale SKUs at all times. (Pattern: accepting orders beyond production capacity without batch systems)",
+        "Put products in 4 consignment shops and never tracked sell-through. After 6 months, discovered that 2 shops had sold almost nothing and $800 worth of inventory was sitting on dusty shelves. Now sets 60-day consignment trials with minimum sell-through requirements and retrieves inventory from underperforming locations. (Pattern: consignment without tracking or exit criteria)",
+        "Spent $2,500 on a trade show booth at a craft fair that was consumer-focused, not wholesale-focused. Sold $600 in retail products but got zero wholesale leads because the attendees were end consumers, not store buyers. Should have researched whether the show had dedicated wholesale buyer hours or was consumer-only. (Pattern: wrong type of trade show for the goal)"
+      ]
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -109,7 +284,92 @@
       ],
       "acquisition": "Your email list becomes the primary acquisition channel for repeat purchases (highest conversion rate, lowest cost). Etsy continues to drive new customer discovery. Instagram and Pinterest drive awareness to both platforms. SEO on your Shopify site builds over 6-12 months and eventually provides free organic traffic. Subscription boxes create automatic recurring revenue. Wholesale accounts (from Rung 2) provide B2B volume. The goal at this rung is diversified acquisition: no single channel should represent more than 40% of your revenue, because platform dependency is the single biggest risk for handmade businesses.",
       "pricing": "Standardised product line: price for 55-65% gross margin after all costs (materials, labor, packaging, shipping materials, platform fees). Subscription boxes: $30-60/mo priced to include 1.5-2x retail value of products inside (perceived value matters for retention). Shopify direct pricing can be 5-10% higher than Etsy pricing because you are not competing in a marketplace search result. Bundle pricing (3 candles for $48 instead of $18 each) increases average order value by 25-40%. Limited edition releases at 10-20% premium over standard line create urgency and train customers to buy quickly.",
-      "unique_to_career": "The Etsy-to-own-website transition is uniquely challenging for makers because Etsy's search algorithm does the marketing work for you. Moving to Shopify means you must generate your own traffic through content, email, social media, and SEO. No other service career faces this specific transition because freelancers and coaches are not dependent on a marketplace algorithm for discovery. The upside is massive: owning your customer data, keeping 97%+ of revenue instead of 88-90%, and building a brand asset that is sellable. Etsy shops are nearly worthless in a sale because the traffic belongs to Etsy. A Shopify brand with an email list and recurring revenue is a sellable business."
+      "unique_to_career": "The Etsy-to-own-website transition is uniquely challenging for makers because Etsy's search algorithm does the marketing work for you. Moving to Shopify means you must generate your own traffic through content, email, social media, and SEO. No other service career faces this specific transition because freelancers and coaches are not dependent on a marketplace algorithm for discovery. The upside is massive: owning your customer data, keeping 97%+ of revenue instead of 88-90%, and building a brand asset that is sellable. Etsy shops are nearly worthless in a sale because the traffic belongs to Etsy. A Shopify brand with an email list and recurring revenue is a sellable business.",
+      "tools": [
+        {
+          "name": "Shopify Basic",
+          "purpose": "Own website with full brand control, customer data ownership, and 97%+ revenue retention vs Etsy's 88-90%",
+          "cost": "$39/mo + 2.9% + $0.30 per transaction",
+          "when": "When Etsy revenue consistently exceeds $2,500-3,000/mo. Below that, the fee savings do not justify the marketing effort required to drive your own traffic."
+        },
+        {
+          "name": "Klaviyo",
+          "purpose": "Email marketing built for ecommerce. Automated flows for abandoned carts, post-purchase follow-ups, and product launches.",
+          "cost": "Free up to 250 contacts, then $20-45/mo for 250-1,500 contacts",
+          "when": "Day 1 of your Shopify launch. Your email list is the single most valuable asset you will build. Start collecting emails before the store is perfect."
+        },
+        {
+          "name": "Recharge or Shopify Subscriptions",
+          "purpose": "Subscription box and replenishment programme management integrated with Shopify",
+          "cost": "Shopify Subscriptions free, Recharge $99/mo for advanced features",
+          "when": "Once you have a consumable product (candles, soap, coffee, skincare) with 20+ repeat buyers. Subscription revenue is the most predictable revenue type."
+        },
+        {
+          "name": "ShipStation",
+          "purpose": "Multi-channel shipping automation that connects Etsy, Shopify, and wholesale orders into one dashboard with rate comparison",
+          "cost": "$9.99/mo (50 shipments) to $159.99/mo (unlimited)",
+          "when": "When you are shipping across 2+ channels (Etsy + Shopify + wholesale) and spending 5+ hours/week on shipping logistics."
+        },
+        {
+          "name": "Later or Planoly",
+          "purpose": "Schedule Instagram and Pinterest content to drive traffic to your Shopify store",
+          "cost": "Free tier available, Pro $16.67-25/mo",
+          "when": "When you commit to posting 3-5x/week on Instagram or Pinterest. Consistency drives the algorithm, and scheduling prevents gaps."
+        },
+        {
+          "name": "Professional product photography session",
+          "purpose": "Cohesive brand photography for Shopify store that competes with DTC brands, not just Etsy sellers",
+          "cost": "$300-800 one-time for a half-day shoot",
+          "when": "Before or at Shopify launch. Your Shopify store competes visually with every DTC brand online. A $500 photo shoot pays for itself within weeks."
+        }
+      ],
+      "education": [
+        {
+          "name": "Shopify's own free courses (Shopify Learn)",
+          "type": "online course",
+          "cost": "Free",
+          "time": "4-8 hours",
+          "note": "Covers store setup, product pages, SEO, and conversion optimisation. Well-structured and specifically designed for small brands. Complete before launching your store."
+        },
+        {
+          "name": "Email marketing for ecommerce (Klaviyo Academy)",
+          "type": "online course",
+          "cost": "Free",
+          "time": "3-5 hours",
+          "note": "Learn automated flows (welcome series, abandoned cart, post-purchase), segmentation, and launch sequences. Email is your highest-converting channel once built. Worth mastering early."
+        },
+        {
+          "name": "Product photography for ecommerce (Shopify blog guides)",
+          "type": "articles + tutorials",
+          "cost": "Free",
+          "time": "2-4 hours study + 4-8 hours practice",
+          "note": "Upgrade from Etsy-level photos to DTC-brand-level photos. Focus on consistent lighting, brand colour palette in styling, and lifestyle context shots. The visual gap between Etsy and Shopify stores is what most makers underestimate."
+        },
+        {
+          "name": "Subscription box business model (various YouTube case studies)",
+          "type": "self-study",
+          "cost": "Free",
+          "time": "2-3 hours",
+          "note": "Study how other handmade subscription boxes structure pricing, curation, and retention. The key insight: subscribers stay for the surprise element and the community, not just the products."
+        },
+        {
+          "name": "Batch production and SOPs (Craftybase production guides)",
+          "type": "articles + templates",
+          "cost": "Free",
+          "time": "4-6 hours to document your first 3-5 product SOPs",
+          "note": "Document every step, measurement, and timing for your top-selling products. This is the prerequisite for hiring help later. If you cannot hand someone a written process and get a consistent result, you are not ready to scale."
+        }
+      ],
+      "startup_costs": "$1,000-3,000 beyond your existing business. Major costs: Shopify subscription ($39/mo = $468/yr), professional product photography ($300-800), Shopify theme customisation ($0-350 for a premium theme), email marketing setup ($0-45/mo), subscription box packaging if applicable ($200-500 for custom boxes), and initial marketing budget to drive traffic to the new store ($200-500 for first 3 months). The hidden cost is the marketing learning curve: you now need to learn SEO, email marketing, and content creation to generate traffic that Etsy provided for free.",
+      "hours_per_week": "25-35 hours (this is typically where it becomes a full-time commitment or requires part-time help). Split: 35% production and batch manufacturing, 20% marketing and content creation (Instagram, Pinterest, email), 15% Shopify and Etsy store management, 15% shipping and logistics, 10% wholesale account management, 5% bookkeeping and admin. The addition of content marketing and email adds 5-10 hours/week that did not exist when Etsy's algorithm did the marketing for you.",
+      "risk_profile": "Moderate risk with higher fixed costs. Shopify is $39/mo regardless of sales (unlike Etsy which charges per listing). Subscription boxes create inventory commitment risk: you must produce and ship every month whether demand fluctuates or not. Cash flow improves significantly because subscription and email-driven sales are more predictable than Etsy's algorithm-dependent sales. The biggest risk at this rung is overextending: running Etsy + Shopify + wholesale + subscriptions + content simultaneously can burn out a solo maker. Most successful transitions happen by focusing on one new channel at a time.",
+      "failure_patterns": [
+        "Launched Shopify store, deleted all Etsy listings the same week, and watched revenue drop 70%. Shopify has zero built-in discovery. Without Etsy's search algorithm feeding you buyers, your beautiful new store sits empty. Had to reopen Etsy shop and run both in parallel, using Etsy for acquisition and Shopify for repeat customers. (Pattern: cutting off marketplace discovery before building owned traffic)",
+        "Built a 'custom everything' Shopify store where every product page said 'message me for details.' Conversion rate was 0.3% because modern shoppers expect to click, select options, and buy without a conversation. Rebuilt product pages with fixed sizes, colours, and add-to-cart buttons. Conversion went to 2.1%. (Pattern: carrying custom-only Etsy habits into a self-service ecommerce store)",
+        "Started a candle subscription box at $35/mo with beautiful packaging that cost $12/box. After factoring in product cost ($8), shipping ($6), and Shopify fees ($1), was making $8/box before labor. At 50 subscribers, that is $400/mo profit for 20+ hours of work. Had to redesign packaging to $4/box and raise price to $42/mo to make the math work. (Pattern: subscription box with packaging costs eating the margin)",
+        "Spent 6 months building the perfect Shopify store with custom theme, branded packaging, and professional photography, but collected zero email addresses during the entire buildout. Launched to crickets because there was no audience to announce to. The email list should start growing on day 1, not on launch day. (Pattern: building in isolation without growing an audience simultaneously)",
+        "Tried to standardise the product line but could not say no to custom requests. Kept accepting 'just this one special order' until 60% of revenue was custom work at standard prices. Standardisation only works if you either stop accepting custom orders or charge a 30-50% premium for them. (Pattern: inability to enforce boundaries between standard and custom)"
+      ]
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -132,7 +392,91 @@
       ],
       "acquisition": "Content IS the acquisition strategy at this rung. YouTube videos attract subscribers who become customers. Instagram Reels and TikTok drive rapid awareness and follower growth. Pinterest drives sustained traffic to your shop over months. Each platform feeds the email list, which feeds product sales. Brand sponsorships add direct revenue while your audience grows. The most effective maker content strategy is the content-to-commerce loop: free process video attracts viewer, viewer follows and joins email list, email converts viewer to product buyer, buyer photographs product and shares on social media, social post attracts new viewers. This loop compounds over time.",
       "pricing": "YouTube ad revenue: $4-12 per 1,000 views (craft RPM averages $6-10). At 100K monthly views: $600-1,000/mo. Brand sponsorships: $200-500/post at 10K followers, $500-2,000 at 50K, $2,000-5,000+ at 100K. Affiliate commissions on craft supplies: 5-15% per sale, typically $200-1,000/mo at 50K+ monthly views. Instagram/TikTok sponsored posts: $100-300 at 10K followers, $300-1,000 at 50K. The real value: content viewers convert to product customers at 2-5x higher lifetime value than marketplace-discovered customers because of the trust and connection built through process content.",
-      "unique_to_career": "Maker content has a structural advantage that no other service career can replicate: the physical transformation from raw materials to beautiful finished product is inherently satisfying and shareable. The visual and auditory pleasure of watching craft processes (pottery wheel, wax pouring, metal forging, fabric cutting) generates ASMR-like engagement that copywriting, coaching, or consulting content can never match. This is why craft YouTube channels achieve above-average engagement rates and why TikTok's algorithm aggressively promotes process videos. The craft itself IS the content, meaning content creation does not require additional creative work beyond documenting what you already do."
+      "unique_to_career": "Maker content has a structural advantage that no other service career can replicate: the physical transformation from raw materials to beautiful finished product is inherently satisfying and shareable. The visual and auditory pleasure of watching craft processes (pottery wheel, wax pouring, metal forging, fabric cutting) generates ASMR-like engagement that copywriting, coaching, or consulting content can never match. This is why craft YouTube channels achieve above-average engagement rates and why TikTok's algorithm aggressively promotes process videos. The craft itself IS the content, meaning content creation does not require additional creative work beyond documenting what you already do.",
+      "tools": [
+        {
+          "name": "Smartphone with 4K video (iPhone 13+ or Samsung S22+)",
+          "purpose": "Primary camera for all content. Modern phones shoot 4K video with excellent slow-mo for satisfying process shots.",
+          "cost": "Already owned by most makers, $0 incremental",
+          "when": "Day 1. Do not buy a camera. Your phone is better than 90% of craft content creators' setups."
+        },
+        {
+          "name": "Ring light or key light (Elgato Key Light or similar)",
+          "purpose": "Consistent, flattering lighting for studio process videos and product shots. Eliminates the amateur dark-corner look.",
+          "cost": "$30-60 for ring light, $130-200 for key light",
+          "when": "Before your first video. Lighting is the single biggest quality difference between amateur and professional-looking content."
+        },
+        {
+          "name": "CapCut (mobile and desktop)",
+          "purpose": "Free video editing with templates, captions, trending audio, and speed ramping perfect for process videos",
+          "cost": "Free (Pro $7.99/mo for no watermark and premium features)",
+          "when": "For your first video. CapCut's auto-captions and templates make editing fast enough to maintain a weekly posting schedule without burnout."
+        },
+        {
+          "name": "TubeBuddy or vidIQ",
+          "purpose": "YouTube SEO research, title/tag optimisation, and competitor analysis for craft content",
+          "cost": "Free tier available, Pro $7.50-16.50/mo",
+          "when": "Once you commit to YouTube as your primary platform. Keyword research for YouTube is as important as Etsy SEO was at Rung 1."
+        },
+        {
+          "name": "Tailwind",
+          "purpose": "Pinterest scheduling, smart loop for evergreen pins, and analytics. Pinterest is the hidden traffic giant for makers.",
+          "cost": "Free tier (limited), Pro $14.99/mo",
+          "when": "If Pinterest is part of your strategy. Tailwind's SmartLoop feature automatically re-pins your best content, keeping it circulating for months."
+        },
+        {
+          "name": "Amazon Associates and craft supply affiliate programmes",
+          "purpose": "Earn 1-10% commission on tools, materials, and equipment you recommend in content",
+          "cost": "Free to join",
+          "when": "Once you have 500+ followers or subscribers. Even small audiences generate $50-200/mo in affiliate income when you link the specific tools you use in every video."
+        }
+      ],
+      "education": [
+        {
+          "name": "Ali Abdaal's Part-Time YouTuber Academy (or free YouTube channel)",
+          "type": "online course or free videos",
+          "cost": "Free YouTube content, full course $997 (wait for sale at $497)",
+          "time": "Free: 5-10 hours, Full course: 20-30 hours",
+          "note": "Best overall education for understanding YouTube growth, thumbnails, titles, and retention. The free content on his channel covers 80% of what you need. Invest in the course only after you have committed to posting weekly for 3+ months."
+        },
+        {
+          "name": "Pinterest marketing for product businesses (various free guides)",
+          "type": "articles + tutorials",
+          "cost": "Free",
+          "time": "3-5 hours",
+          "note": "Pinterest drives more website traffic per follower than any other platform for physical product businesses. Learn: pin design, keyword-rich descriptions, board strategy, and pin scheduling. This is the most underused channel by makers."
+        },
+        {
+          "name": "Instagram Reels strategy for small business (Later blog + free courses)",
+          "type": "articles + short courses",
+          "cost": "Free",
+          "time": "2-3 hours",
+          "note": "Learn the hook-process-CTA format that works for maker content. Key insight: the first 3 seconds determine if someone watches. Start with the most visually satisfying moment of your process, not an introduction."
+        },
+        {
+          "name": "Brand sponsorship and affiliate income (Creator Economy guides)",
+          "type": "self-study",
+          "cost": "Free",
+          "time": "2-3 hours",
+          "note": "Learn when and how to approach craft supply brands for sponsorship. Most makers wait too long. At 5,000 engaged followers, you are already valuable to niche craft suppliers. Create a simple media kit with your audience demographics and engagement rate."
+        },
+        {
+          "name": "Video editing fundamentals (CapCut tutorials on YouTube)",
+          "type": "free tutorials",
+          "cost": "Free",
+          "time": "3-4 hours",
+          "note": "You do not need to become a video editor. Learn: cutting dead air, speed ramping process shots, adding captions, and matching trending audio. These 4 skills cover 90% of maker content editing needs."
+        }
+      ],
+      "startup_costs": "$100-600 beyond your existing business. Ring light or key light ($30-200), phone tripod or mount ($15-40), basic microphone for voiceovers ($30-80 for a lavalier mic), and potentially a backdrop or clean studio corner ($0-100). The biggest investment is time, not money: plan for 4-8 hours per week on content creation (filming, editing, posting, engaging) on top of your existing business operations. Most makers already have the most expensive equipment (the craft tools and materials that make the content interesting).",
+      "hours_per_week": "30-40 hours total (content adds 6-10 hours/week to your existing workload). Split: 30% production and fulfilment, 25% content creation (filming 2-3hrs, editing 2-4hrs, posting and engagement 1-2hrs), 20% marketing and community management, 15% business operations (Shopify, Etsy, wholesale), 10% strategy and planning. The first 3 months feel unsustainable until you develop a filming workflow that integrates with your production process (filming while you batch produce, for example).",
+      "risk_profile": "Low additional financial risk, significant time risk. Content creation costs almost nothing ($100-600 setup) but requires 6-12 months of consistent effort before generating meaningful returns. The risk is opportunity cost: every hour spent on content is an hour not spent producing and selling products. The mitigation is that content multiplies product sales once it compounds, so the initial time investment pays back at 3-10x within 12-24 months. Platform algorithm risk exists (Instagram or TikTok could throttle your reach), which is why the email list built through content is the real asset. Creator burnout is real: posting weekly while running production is the most common failure point.",
+      "failure_patterns": [
+        "Bought a $2,000 camera, studio lighting kit, and professional microphone before posting a single video. Spent 3 months 'preparing to launch the channel.' Meanwhile, a maker with an iPhone propped on a jar of peanut butter was posting weekly and hit 10K followers. Gear does not matter until you have a consistent posting habit. (Pattern: equipment procrastination disguised as preparation)",
+        "Posted 12 beautiful product showcase videos with zero process footage. Got likes but no followers or sales. Switched to filming the messy, real process of making products, complete with mistakes and restarts. Engagement tripled. Audiences follow makers for the process, not the product. (Pattern: polished product content instead of raw process content)",
+        "Went all-in on TikTok because a reel went viral (200K views). Stopped posting on Pinterest and email. TikTok views dropped to 500 within 2 weeks because the algorithm moved on. Meanwhile, Pinterest pins from 6 months ago were still driving 50 website visits per day. Built the business on the platform with the shortest content lifespan and ignored the one with the longest. (Pattern: chasing viral moments on ephemeral platforms instead of building on evergreen ones)",
+        "Posted consistently for 4 months, got to 2,000 YouTube subscribers, then stopped for 6 weeks because of a holiday rush in the shop. Lost all momentum, subscriber growth flatlined, and videos posted after the break got 50% fewer views than before. YouTube's algorithm rewards consistency. A 2-week break is recoverable, a 6-week break resets your position. (Pattern: content gaps from prioritising short-term production over long-term audience building)"
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -156,7 +500,91 @@
       ],
       "acquisition": "Your email list (built from content and free patterns) is the primary sales channel with the highest conversion rate. Etsy search provides marketplace discovery for patterns and templates. Pinterest drives passive long-tail traffic to pattern listings (craft patterns are one of the most-searched Pinterest categories). YouTube videos demonstrating the finished result of a pattern are the highest-converting sales tool: 'Want to make this exact sweater? Pattern link in the description.' Ravelry (for fiber arts) and craft-specific forums provide niche community discovery. Each physical product you sell is also a billboard for your digital products: include a card in every package with a QR code to your patterns or course.",
       "pricing": "Individual patterns: $3-12 depending on complexity and craft type. Pattern bundles (10-20 patterns): $29-67. SVG/cut files: $3-8 each, bundles $15-40. Procreate brushes and digital tools: $5-25 per pack. Self-paced courses: $20-100 (beginner), $97-297 (comprehensive). Courses with community: $197-497. Premium courses with live coaching: $297-997. Combined digital product potential: $1,000-5,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience). Top maker educators report six-figure annual digital product revenue.",
-      "unique_to_career": "The pattern or template as a digital product is the most natural digital-physical bridge in any service career. Every physical item you make contains the instructions for someone else to make it too. A carpenter can sell woodworking plans, but a maker can sell crochet patterns, sewing patterns, candle formulas, soap recipes, pottery glazing guides, and jewelry-making tutorials. The digital product library grows automatically as you create new physical products: every new candle scent is a potential formula to sell, every new knitting design is a pattern to list. No other service career generates digital products as a natural byproduct of doing the core physical work."
+      "unique_to_career": "The pattern or template as a digital product is the most natural digital-physical bridge in any service career. Every physical item you make contains the instructions for someone else to make it too. A carpenter can sell woodworking plans, but a maker can sell crochet patterns, sewing patterns, candle formulas, soap recipes, pottery glazing guides, and jewelry-making tutorials. The digital product library grows automatically as you create new physical products: every new candle scent is a potential formula to sell, every new knitting design is a pattern to list. No other service career generates digital products as a natural byproduct of doing the core physical work.",
+      "tools": [
+        {
+          "name": "Teachable, Thinkific, or Kajabi",
+          "purpose": "Host and sell online courses with student progress tracking, video hosting, and payment processing",
+          "cost": "Teachable $39/mo, Thinkific free tier (1 course), Kajabi $149/mo",
+          "when": "When you are ready to build your first comprehensive course (not for simple patterns). Start with Thinkific free tier to test, upgrade when you have 50+ students."
+        },
+        {
+          "name": "Ravelry",
+          "purpose": "Pattern marketplace for knitting, crochet, and fiber arts with 10M+ members. Free to list, no commission on sales.",
+          "cost": "Free",
+          "when": "If your craft is fiber arts, list patterns here from day one. It is the largest dedicated craft pattern marketplace in the world."
+        },
+        {
+          "name": "Gumroad or Payhip",
+          "purpose": "Simple digital product sales with minimal setup. Direct link sales for patterns, templates, and downloadable guides.",
+          "cost": "Gumroad 10% flat fee, Payhip free tier (3 products) then $29/mo",
+          "when": "For standalone digital products that do not need a full Shopify store. Quick to set up and great for testing new product ideas."
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Design professional pattern PDFs, course workbooks, printable planners, and digital tool layouts",
+          "cost": "$12.99/mo",
+          "when": "When creating your first pattern or digital product. The difference between a $3 pattern and a $10 pattern is often just the PDF design quality."
+        },
+        {
+          "name": "Loom or ScreenPal",
+          "purpose": "Record video walkthroughs to accompany written patterns. Modern buyers expect video with their pattern purchase.",
+          "cost": "Loom free (25 videos), ScreenPal free (15 min videos), paid $6-9/mo",
+          "when": "With your first pattern launch. Including a video walkthrough with a PDF pattern dramatically reduces refund requests and negative reviews."
+        },
+        {
+          "name": "ConvertKit or Flodesk",
+          "purpose": "Advanced email sequences for digital product launches, automated sales funnels, and lead magnet delivery",
+          "cost": "ConvertKit free up to 1,000 subs, paid $29/mo. Flodesk $38/mo flat.",
+          "when": "When you are launching digital products and need automated sales sequences. The welcome-to-launch email funnel is how most digital product income is generated."
+        }
+      ],
+      "education": [
+        {
+          "name": "Pattern writing for your craft (community-specific guides)",
+          "type": "articles + community standards",
+          "cost": "Free",
+          "time": "4-8 hours",
+          "note": "Every craft has conventions for how patterns are written. Crochet uses standard abbreviations (sc, dc, ch), sewing uses grading standards, woodworking uses cut lists. Learn the standard for your craft before writing your first pattern. A poorly formatted pattern generates returns."
+        },
+        {
+          "name": "Digital product launch strategy (various YouTube/blog resources)",
+          "type": "self-study",
+          "cost": "Free",
+          "time": "3-5 hours",
+          "note": "Learn the launch sequence: tease 2 weeks before, build anticipation on stories, email list gets early access, public launch, urgency close. This sequence works for every digital product from a $5 pattern to a $297 course."
+        },
+        {
+          "name": "Online course creation (Teachable or Thinkific free guides)",
+          "type": "platform education",
+          "cost": "Free",
+          "time": "4-6 hours",
+          "note": "Learn course structure, video production for courses (different from social content), student engagement tactics, and pricing psychology. The key insight: project-based courses where students make something real outperform lecture-style courses 3-5x on completion and satisfaction."
+        },
+        {
+          "name": "Beta testing methodology for digital products",
+          "type": "self-study + practice",
+          "cost": "Free (recruit 2-5 beta testers from your audience)",
+          "time": "2-3 hours study + 1-2 weeks of beta testing",
+          "note": "Every pattern and course should be tested by 2-5 real users before selling. Beta testers find the ambiguous instructions, missing steps, and confusing diagrams that you cannot see because you already know how to make the thing."
+        },
+        {
+          "name": "Email marketing for digital product sales (Pat Flynn or Amy Porterfield free content)",
+          "type": "podcast + blog",
+          "cost": "Free",
+          "time": "5-8 hours across key episodes",
+          "note": "Learn automated sales funnels: lead magnet (free pattern) attracts subscriber, welcome sequence builds trust, sales sequence launches paid product. This system sells digital products 24/7 without manual effort once built."
+        }
+      ],
+      "startup_costs": "$0-500 beyond your existing business. Digital products have the lowest startup costs of any rung because you already have the expertise (from making), the audience (from content), and the tools (Canva, your phone, your email list). Costs: course platform if applicable ($0-149/mo), Canva Pro upgrade ($12.99/mo), screen recording tool ($0-9/mo), and potentially hiring a graphic designer for pattern layout ($50-200 per pattern if you want premium design). The main investment is time: 4-8 hours for a simple pattern, 40-100 hours for a comprehensive course.",
+      "hours_per_week": "30-40 hours total. The mix shifts significantly at this rung: physical production decreases as digital income grows. Split: 25% digital product creation and updates, 25% content creation (now serving double duty as marketing AND course material), 20% physical product production and fulfilment, 15% email marketing and launches, 10% customer support and community management, 5% admin. The first 2-3 months of this rung have a temporary workload spike (40-50 hours) as you create your first digital products while maintaining everything else. After the initial products are built, digital product maintenance is 2-3 hours/week.",
+      "risk_profile": "Very low financial risk, very high upside. Digital products cost almost nothing to create (you already have the skills and audience) and have near-100% margins after creation. The risk is reputational: a poorly written pattern or a bad course damages the trust you built through content. Mitigate by beta testing everything before selling. Refund rates for well-tested craft patterns are under 2%. Course refund rates are 5-10% if the course delivers on its promise. The strategic risk is neglecting physical products entirely. Many makers over-rotate to digital and lose the craft credibility that makes their digital products valuable.",
+      "failure_patterns": [
+        "Wrote a crochet pattern in 2 hours without testing it, listed it on Etsy, and got 3 negative reviews in the first week. The stitch counts did not add up in row 14 and the finished product was 2 inches smaller than advertised. Had to issue refunds, relist, and rebuild review score. Now beta tests every pattern with 3 testers before listing. (Pattern: shipping untested patterns that damage your review score and reputation)",
+        "Built a 40-lesson online course over 4 months but had only 200 email subscribers. Launched to 6 sales ($582 total). The course was excellent but the audience was too small. Should have spent those 4 months growing email list to 2,000+ subscribers with free patterns and content, then launched the course. Audience size determines launch revenue, not course quality. (Pattern: building the product before building the audience)",
+        "Priced a detailed sewing pattern with 8 size variations and professional illustrations at $4 because 'patterns should be cheap.' Meanwhile, a competitor's pattern with fewer sizes and hand-drawn diagrams sold at $12. The low price actually signalled low quality. Raised to $10, sales increased because buyers interpreted the higher price as higher reliability. (Pattern: underpricing digital products based on cost-to-make instead of value-to-buyer)",
+        "Listed patterns only on Etsy and ignored Ravelry, own website, and Gumroad. Etsy algorithm change buried the listings for 3 months, and digital revenue dropped 60%. Had no other discovery channel. Now lists every pattern on 4 platforms minimum. The marginal effort of multi-platform listing is 15 minutes per product, but the risk reduction is enormous. (Pattern: single-platform dependency for digital products)"
+      ]
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -181,7 +609,92 @@
       ],
       "acquisition": "At studio or brand scale, inbound from content and email list drive the highest-margin direct sales. Wholesale through Faire and direct retailer relationships provide volume. Your brand's Instagram and YouTube presence generates inbound inquiries for custom and wholesale work. Amazon Handmade provides additional marketplace discovery at scale. PR and press coverage (local media, craft publications, lifestyle blogs) becomes viable at this level because you have a compelling brand story. Trade shows (NY Now, Renegade Craft Fair, National Stationery Show) connect you with large retailers and press. At this rung, your personal content brand and your product brand operate as parallel engines, each reinforcing the other.",
       "pricing": "Studio production pricing should maintain or increase retail margins through production efficiency: batch manufacturing reduces per-unit cost by 30-50% while retail prices stay the same, increasing gross margin from 50-60% to 60-75%. Wholesale accounts at scale: minimum orders of $250-500. Manufacturing partnerships: negotiate per-unit costs at 20-35% of retail for standardised products. Digital products and courses maintain 85-95% margins regardless of scale. Target revenue mix: $3,000-8,000/mo physical product direct sales, $2,000-5,000/mo digital products, $2,000-5,000/mo wholesale, $500-2,000/mo content and sponsorships. Total revenue target: $8,000-20,000/mo with 35-50% overall margins.",
-      "unique_to_career": "Handmade ecommerce is the only service career where scaling production inherently threatens brand authenticity. A copywriter can hire other writers without customers caring, but a maker's customers often believe they are buying something 'handmade by you personally.' This means the transition to team production requires deliberate brand storytelling: showing the studio, introducing team members, emphasising quality control and craft values. Brands that handle this transparency well (like Jono Pandolfi Ceramics, which openly shows their team of 20+ artisans) actually strengthen customer loyalty. Brands that try to hide the team behind a solo-maker facade eventually get exposed and lose trust. The honest path is also the most effective path."
+      "unique_to_career": "Handmade ecommerce is the only service career where scaling production inherently threatens brand authenticity. A copywriter can hire other writers without customers caring, but a maker's customers often believe they are buying something 'handmade by you personally.' This means the transition to team production requires deliberate brand storytelling: showing the studio, introducing team members, emphasising quality control and craft values. Brands that handle this transparency well (like Jono Pandolfi Ceramics, which openly shows their team of 20+ artisans) actually strengthen customer loyalty. Brands that try to hide the team behind a solo-maker facade eventually get exposed and lose trust. The honest path is also the most effective path.",
+      "tools": [
+        {
+          "name": "Gusto or Homebase",
+          "purpose": "Payroll, time tracking, and HR for part-time production assistants and studio team members",
+          "cost": "Gusto $40/mo + $6/person, Homebase free tier (basic scheduling) to $20/mo",
+          "when": "When you hire your first paid team member. Even part-time contractors need proper payment tracking for tax purposes."
+        },
+        {
+          "name": "Craftybase (Team plan)",
+          "purpose": "Multi-user inventory management, production tracking, COGS per product per channel, and manufacturing cost analysis",
+          "cost": "$59/mo",
+          "when": "When you have 2+ people involved in production. Tracking materials usage, batch yields, and per-unit costs across team members requires a system, not a spreadsheet."
+        },
+        {
+          "name": "Notion or Monday.com",
+          "purpose": "Production management, SOP documentation, order tracking, and team communication for studio operations",
+          "cost": "Notion free (small teams), Monday $8-10/seat/mo",
+          "when": "When you have 2+ team members. Document every SOP, batch recipe, quality checkpoint, and packaging standard here. This is the system that makes your quality consistent without you inspecting every piece."
+        },
+        {
+          "name": "ShipStation (Business plan)",
+          "purpose": "Multi-channel shipping automation with batch label printing, inventory sync, and return management at scale",
+          "cost": "$59.99-159.99/mo",
+          "when": "When shipping volume exceeds 200 orders/month across all channels. At this volume, manual shipping is a full-time job. ShipStation turns it into a 2-hour daily task."
+        },
+        {
+          "name": "QuickBooks Online (Small Business)",
+          "purpose": "Full bookkeeping, profit and loss per channel, payroll integration, tax preparation, and cash flow forecasting",
+          "cost": "$30-55/mo + bookkeeper $200-500/mo",
+          "when": "When you have team members, multiple revenue channels, and $8,000+/mo in revenue. At this scale, you need clean financials for tax, loan applications, and understanding true profitability."
+        },
+        {
+          "name": "Studio workshop lease or maker space membership",
+          "purpose": "Dedicated production space with room for team, inventory, shipping station, and content creation",
+          "cost": "Maker space $200-500/mo, solo lease $500-2,000/mo depending on location",
+          "when": "When home production is physically limiting team work, inventory storage, or shipping operations. Many makers delay this until $10K+/mo in revenue. Shared maker spaces are the lower-risk entry point."
+        }
+      ],
+      "education": [
+        {
+          "name": "Small business management and hiring (SCORE mentorship)",
+          "type": "mentorship + workshops",
+          "cost": "Free (SCORE is a US SBA partner with free mentors)",
+          "time": "2-4 hours initial, then monthly check-ins",
+          "note": "SCORE pairs you with retired business executives who mentor you through hiring, cash flow management, and growth decisions. This is the most underused free resource for small makers transitioning to studio brands."
+        },
+        {
+          "name": "SOP documentation and quality control systems",
+          "type": "self-study + implementation",
+          "cost": "Free",
+          "time": "20-40 hours to document all existing products and processes",
+          "note": "The single most important investment at this rung. If you cannot hand someone your SOP and get a product that meets your quality standard, you are not ready to hire. Document every step, measurement, temperature, timing, and quality checkpoint."
+        },
+        {
+          "name": "Manufacturing partnerships for small brands (various industry guides)",
+          "type": "articles + outreach",
+          "cost": "Free to research, samples $200-500 per manufacturer",
+          "time": "5-10 hours research + 2-4 weeks of sampling",
+          "note": "Learn how to find and evaluate domestic small-batch manufacturers. Key questions: minimum order quantities, lead times, quality sampling process, and pricing tiers. Start with one product line, not your entire catalogue."
+        },
+        {
+          "name": "Brand storytelling for team-made products",
+          "type": "self-study",
+          "cost": "Free",
+          "time": "3-5 hours",
+          "note": "Study how brands like Jono Pandolfi, Rifle Paper Co, and Bailey's Blossoms transitioned from solo maker to team while maintaining brand authenticity. The pattern: introduce team members, show the studio, emphasise craft values and quality control."
+        },
+        {
+          "name": "Financial management for creative businesses (Profit First for creatives)",
+          "type": "book + implementation",
+          "cost": "$15-20 for the book",
+          "time": "4-6 hours to read, 2-3 hours to set up accounts",
+          "note": "Profit First's envelope system (separate bank accounts for profit, tax, owner pay, and operating expenses) prevents the most common cash flow mistakes that kill growing maker businesses. Set this up before you have team payroll to manage."
+        }
+      ],
+      "startup_costs": "$5,000-20,000 beyond your existing business, depending on team size and studio needs. Major costs: first hire training period ($500-2,000 in paid training time before they are productive), production equipment for team use ($500-5,000 depending on craft), studio deposit and first month rent if applicable ($1,000-4,000), inventory buffer for increased production capacity ($1,000-3,000), business systems and software ($200-500/mo in new subscriptions), legal costs for employment contracts and business structure ($500-1,500), product liability insurance upgrade ($400-800/yr for team production). The hidden cost is the founder's reduced production time: every hour spent managing is an hour not spent making, and the team takes 2-3 months to reach the quality and speed that justifies their cost.",
+      "hours_per_week": "40-50+ hours (this is now a full-time business operation). The founder's role shifts dramatically. Split: 25% team management, training, and quality control, 20% business development and strategy (new products, new channels, wholesale growth), 20% content creation and marketing, 15% financial management and operations, 10% design and product development, 10% customer relationships and brand management. The key shift: you are now spending 0-10% of your time on actual production. If you are still making products 20+ hours/week with a team, you have hired assistants but have not transitioned to running a studio.",
+      "risk_profile": "Highest risk in the entire ladder. Fixed costs jump significantly: team payroll ($2,000-6,000/mo), studio rent ($500-2,000/mo), insurance ($400-800/yr), and software ($200-500/mo). Seasonal revenue fluctuations hit harder because your costs are now fixed regardless of sales. Cash flow risk is acute: you pay team and rent weekly or monthly, but revenue can be lumpy (holiday rush then January drought). The mitigation: digital product and course revenue provides high-margin stable income that subsidises the fixed costs of physical production. Manufacturing risk exists if you partner with an external manufacturer (quality control, minimum orders, lead times). The upside is proportional: a studio brand with diversified revenue streams is a sellable asset worth 2-4x annual profit.",
+      "failure_patterns": [
+        "Hired two full-time production assistants in October expecting the holiday rush to continue into January. December revenue was $18K, January was $4K. Could not cover payroll and had to let one person go after 6 weeks. Now hires seasonal help for October through December and keeps one part-time year-round. (Pattern: hiring for peak season as if it were baseline revenue)",
+        "Wrote zero SOPs before hiring. Showed the new assistant how to pour candles once, then left them to it. First batch had inconsistent fill levels, wrong wick sizes, and labels crooked. Spent more time fixing mistakes than the assistant saved. Stopped production, spent 2 weeks documenting every product's SOP with photos and measurements, then retrained. (Pattern: hiring before documenting processes, then managing by correction instead of by system)",
+        "Signed a 12-month studio lease at $1,800/mo when revenue was averaging $6,000/mo. Studio overhead (rent, utilities, insurance) consumed 35% of gross revenue, leaving no margin for materials, team, or personal pay. Had to sublease half the space to another maker. Now follows the rule: studio rent should be under 10% of monthly revenue. (Pattern: scaling fixed costs before revenue justifies them)",
+        "Kept personal brand identity as 'everything is handmade by me' while secretly having two assistants make 70% of the products. A customer visited the studio and posted about the team on Instagram. Comments ranged from disappointed to angry. Lost 200 followers and 3 wholesale accounts. The brands that openly introduce their team and show the studio actually gain trust. (Pattern: hiding team production behind a solo-maker persona until it is exposed)",
+        "Refused to delegate anything beyond packing and shipping. Still made every product, answered every email, designed every listing, and handled every wholesale order personally. At 60 hours/week, hit complete burnout after 8 months and nearly shut down the business. The team existed on paper but was underutilised because the founder could not let go of control. (Pattern: hiring a team but not actually delegating, leading to founder burnout)"
+      ]
     }
   }
 }
