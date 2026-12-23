@@ -45,7 +45,36 @@ alter table milestone_tasks add column if not exists challenge_category text;
 alter table milestone_tasks add column if not exists suggested_skills text[];
 -- e.g. ['landing-page-copy', 'hormozi-offers']
 
--- RLS policies
+-- User career progress for peer matching
+create table if not exists user_career_progress (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid references auth.users not null,
+  quest_id uuid references quests not null,
+  career_id text not null,
+  current_rung text not null default 'employed',
+  ladder_type text not null default 'service',
+  updated_at timestamptz default now(),
+  UNIQUE(user_id, quest_id)
+);
+
+create index if not exists idx_ucp_career_rung on user_career_progress(career_id, current_rung);
+create index if not exists idx_ucp_user on user_career_progress(user_id);
+
+alter table user_career_progress enable row level security;
+
+create policy "Users can view all career progress (for peer matching)"
+  on user_career_progress for select
+  using (true);
+
+create policy "Users can insert their own career progress"
+  on user_career_progress for insert
+  with check (auth.uid() = user_id);
+
+create policy "Users can update their own career progress"
+  on user_career_progress for update
+  using (auth.uid() = user_id);
+
+-- RLS policies for loop_scores
 alter table loop_scores enable row level security;
 
 create policy "Users can view their own loop scores"
