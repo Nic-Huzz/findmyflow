@@ -6,7 +6,6 @@
  * No auth required. All state in localStorage for resume.
  */
 import { useState, useEffect, useRef } from 'react'
-import { supabase } from '../lib/supabaseClient'
 import {
   DEB_CATEGORIES, ARCHETYPE_QUESTIONS,
   CATEGORY_ORDER, tallyScores, rankCategories,
@@ -116,7 +115,7 @@ export default function DebFlow() {
 
   // State
   const [screen, setScreen] = useState(() => {
-    if (isDevMode) return 'reveal'
+    if (isDevMode) return 'map'
     if (saved?.screen && RESUMABLE_SCREENS.has(saved.screen)) return saved.screen
     return 'landing'
   })
