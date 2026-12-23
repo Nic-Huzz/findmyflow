@@ -418,6 +418,77 @@
     "4_to_5": {
       "rung_from": "content",
       "rung_to": "digital_product",
+      "tools": [
+        {
+          "name": "Kajabi or Teachable",
+          "purpose": "Course hosting with payment processing, student management, drip content, and community features in one platform",
+          "cost": "Kajabi $149/mo (Basic) or Teachable $39/mo (Basic)",
+          "when": "When launching your first course ($297+). Kajabi for all-in-one (email + course + community), Teachable for course-only with lower overhead"
+        },
+        {
+          "name": "Gumroad or LemonSqueezy",
+          "purpose": "Digital product storefront for LUT packs, presets, templates, and project files with instant delivery",
+          "cost": "Gumroad 10% per sale or LemonSqueezy 5% + 50c",
+          "when": "For low-ticket digital assets ($15-$50). Faster to set up than a full course platform; handles global tax automatically"
+        },
+        {
+          "name": "Motion Array or Envato Market",
+          "purpose": "Template marketplaces for passive income from Premiere/Resolve templates, transitions, LUTs, and motion graphics",
+          "cost": "Free to list (70% royalty Motion Array, variable pool Envato)",
+          "when": "For passive income from templates. Create once, earn per download. Requires 20-50 items to generate meaningful monthly income"
+        },
+        {
+          "name": "Circle or Discord",
+          "purpose": "Community platform for course students with threads, events, and direct access to you",
+          "cost": "Circle $89/mo (Basic) or Discord free (Nitro $9.99/mo for server perks)",
+          "when": "When you launch a course above $200. Community access justifies premium pricing and generates testimonials"
+        },
+        {
+          "name": "Screen recording (OBS + Loom)",
+          "purpose": "Course video production: screen capture for tutorials, webcam overlay for personality, Loom for quick module recordings",
+          "cost": "OBS free + Loom $12.50/mo",
+          "when": "Course production. OBS for high-quality screen capture, Loom for fast module recordings when perfection isn't needed"
+        }
+      ],
+      "education": [
+        {
+          "name": "Launch (Jeff Walker)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "6-8 hours",
+          "note": "The Product Launch Formula that most successful course creators use, adapted from the original 1990s email launch strategy"
+        },
+        {
+          "name": "Ship 30 for 30 or Write of Passage",
+          "type": "cohort course",
+          "cost": "$350-$800",
+          "time": "30 days (Ship30) or 5 weeks (WoP)",
+          "note": "Learn to write online consistently. The sales page, email sequences, and landing page copy for your products all require writing skill"
+        },
+        {
+          "name": "Creator Science / Newsletter Operator",
+          "type": "newsletter + community",
+          "cost": "Free newsletter, paid community $25/mo",
+          "time": "Ongoing",
+          "note": "Data on what digital products sell, at what price points, and which launch strategies work for creator-educators"
+        },
+        {
+          "name": "Arvid Kahl - Zero to Sold",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "6-8 hours",
+          "note": "Bootstrapping a product business from audience. Relevant because you're building products from an existing audience, not cold"
+        }
+      ],
+      "startup_costs": "$200-$500/month ongoing. Course platform ($40-$150/mo) + digital product storefront ($0 upfront, % per sale) + community platform ($0-$89/mo) + email marketing ($30-$50/mo at 5K+ subscribers). One-time costs: course production (2-4 months of your time), legal terms of service review ($200-$500). Total first-year investment: $3,000-$6,000 in tools + significant time investment in course creation.",
+      "hours_per_week": "30-50 hours/week during launch, 15-25 hours/week ongoing. Launch phase (2-3 months): 15-20 hours course creation, 10-15 hours marketing/email sequences, 5-10 hours community management. Post-launch: 5-10 hours content creation for growth, 5-8 hours community and student support, 5-10 hours maintaining editing clients. The first launch is the most time-intensive; subsequent products leverage existing audience and systems.",
+      "risk_profile": "Moderate-high. You're investing 2-4 months of production time in a course that may not sell well on first launch. Average first course launch for creators with 10K YouTube subscribers generates $5K-$20K, but many make under $2K. The risk is building the wrong product (too broad, too niche, wrong price point) for your specific audience. Mitigate with pre-sales, beta cohorts, and audience surveys before full production. LUT packs and templates are lower risk ($0-$15 to create, test demand fast) but lower ceiling.",
+      "failure_patterns": [
+        "Built a 12-hour comprehensive editing masterclass as my first product. Took 5 months to produce. Launched to my 8K subscriber list and sold 23 copies at $197. If I'd started with a $29 LUT pack I could have tested demand in a week and iterated. (Pattern: over-scoped first product)",
+        "Priced my course at $49 because I didn't feel 'expert enough.' Got 200 sales but mostly price-sensitive students who demanded refunds and left bad reviews. Relaunched at $397 with a cohort model and got 50 students who were committed and left great testimonials. (Pattern: impostor-driven underpricing)",
+        "Created 40 LUT packs and uploaded them all to Envato. Made $87/month. Put the same LUTs in a bundle on my own site with a tutorial video showing how to use each one, priced at $39, and made $1,200/month. The tutorial context was the value, not the LUTs themselves. (Pattern: commodity product without context)",
+        "Launched on a random Tuesday with no email sequence, no countdown, no social proof. Sold 11 copies. Second launch with a 2-week email runway, 3 student testimonials, and a 48-hour early-bird window sold 87 copies. Same product, completely different result. (Pattern: launch without campaign infrastructure)"
+      ],
       "actions": [
         "Survey your audience for specific pain points before building anything. The highest-converting products solve problems your free content diagnoses but does not fully resolve.",
         "Start with low-ticket digital assets ($15-$50): LUT packs, colour grading presets, transition packs, sound effect libraries, motion graphics templates. Peter McKinnon sells LUT packs at $15-$20 and Lightroom presets from $20-$40, with a master bundle at $115. All one-time purchases, no subscription.",
@@ -441,6 +512,84 @@
     "5_to_6": {
       "rung_from": "digital_product",
       "rung_to": "agency",
+      "tools": [
+        {
+          "name": "Monday.com or Asana (Team plan)",
+          "purpose": "Multi-editor project management with client dashboards, assignment workflows, and deadline tracking",
+          "cost": "Monday $12/seat/mo (Standard) or Asana $10.99/user/mo (Premium)",
+          "when": "Before hiring your second editor. Manual project tracking in spreadsheets breaks at 3+ editors and 5+ clients"
+        },
+        {
+          "name": "Frame.io Enterprise or Wipster",
+          "purpose": "Enterprise-grade review with client workspaces, approval chains, automated versioning, and analytics on revision patterns",
+          "cost": "Frame.io Enterprise (custom pricing) or Wipster $29/user/mo",
+          "when": "When you have 3+ editors and 8+ clients needing separate review workspaces with approval chain management"
+        },
+        {
+          "name": "Gusto or Deel",
+          "purpose": "Payroll, contractor payments, tax compliance, and team management for remote editors across countries",
+          "cost": "Gusto $40/mo + $6/person or Deel $49/contractor/mo",
+          "when": "When you have 2+ contractors or employees. Deel specifically when hiring editors in Philippines, India, or other countries"
+        },
+        {
+          "name": "Lucid (NAS) or Google Drive Enterprise",
+          "purpose": "Centralised asset storage with per-client project folders, proxy workflows, and team-wide access to brand kits",
+          "cost": "Synology NAS $500-$2,000 one-time + drives, or Google Workspace $12/user/mo",
+          "when": "When multiple editors need simultaneous access to the same client assets and brand kits"
+        },
+        {
+          "name": "Slack or Teams",
+          "purpose": "Internal team communication with per-client channels, editor-to-PM handoff threads, and integration with PM tools",
+          "cost": "Slack $7.25/user/mo (Pro) or Teams $4/user/mo",
+          "when": "With your first hire. Email between editors and PMs is too slow; real-time channels prevent delivery bottlenecks"
+        },
+        {
+          "name": "Toggl or Harvest",
+          "purpose": "Time tracking per client per editor for profitability analysis, capacity planning, and identifying bottleneck projects",
+          "cost": "Toggl $9/user/mo (Starter) or Harvest $12/seat/mo (Pro)",
+          "when": "From the first month of agency operation. If you don't track time per client, you can't know which accounts are profitable"
+        }
+      ],
+      "education": [
+        {
+          "name": "The E-Myth Revisited (Michael Gerber)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "5-6 hours",
+          "note": "The foundational text on building a business that works without you. Technician vs Manager vs Entrepreneur framework is essential at agency stage"
+        },
+        {
+          "name": "Agency Accelerator (various programmes)",
+          "type": "coaching/mastermind",
+          "cost": "$3,000-$10,000",
+          "time": "3-6 months",
+          "note": "Peer group of agency owners at similar scale. The problems at agency stage (hiring, pricing, client management) are business problems, not editing problems"
+        },
+        {
+          "name": "Profit First (Mike Michalowicz)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "5-6 hours",
+          "note": "Cash management system for agencies with variable revenue. Separating profit before expenses prevents the 'agency makes $30K/month but owner takes home $3K' trap"
+        },
+        {
+          "name": "Who Not How (Dan Sullivan & Benjamin Hardy)",
+          "type": "book",
+          "cost": "$15-$25",
+          "time": "4-5 hours",
+          "note": "Mental shift from 'how do I do this?' to 'who can do this?' Critical for founders who struggle to delegate editing because they think they're the best editor"
+        }
+      ],
+      "startup_costs": "$2,000-$5,000/month ongoing. Project management ($12-$15/seat x 3-5 seats = $36-$75/mo) + review platform ($100-$300/mo) + contractor payments/payroll ($100-$300/mo in fees) + storage ($50-$200/mo) + communication ($22-$50/mo) + editor salaries or contractor fees ($3,000-$8,000/mo for 2-3 editors). First hire is the biggest jump: a junior editor costs $1,500-$3,000/month as a contractor. Break-even requires 2-3 retainer clients at agency rates ($5,000-$10,000/month each).",
+      "hours_per_week": "40-55 hours/week initially, trending to 25-35 as systems mature. 10-15 hours on client relationships and creative direction, 8-12 hours on QC review and editor feedback, 5-8 hours on operations (invoicing, hiring, HR), 5-8 hours on business development and sales, 5-10 hours on systems building and SOP documentation. The founder should do zero editing within 6-12 months of first hire.",
+      "risk_profile": "High. The jump from solo productised to agency involves fixed costs (editor salaries, tools, overhead) that must be covered regardless of client count. Losing a $10,000/month client when you have $8,000/month in fixed editor costs creates immediate cash flow crisis. Editor quality variance means your reputation depends on people you don't directly control. Mitigate with 60-90 day notice periods in all client contracts, 3-month cash reserve before first hire, and a rigorous QC process that catches problems before the client sees them.",
+      "failure_patterns": [
+        "Hired 2 editors at the same time because I had 6 retainer clients. One editor was great, one produced work I had to redo 70% of. Spent more time re-editing than I saved by hiring. Should have hired one, trained them for 2 months, then hired the second. (Pattern: simultaneous scaling without quality gates)",
+        "Kept editing videos myself while also managing 3 editors and 8 clients. Working 70-hour weeks and the editors felt micromanaged because I'd redo their work. Had to physically delete Premiere from my laptop for a month to force myself to become creative director instead of lead editor. (Pattern: founder can't stop editing)",
+        "Charged $3,000/month per client (retainer rates) but was paying editors $1,500/month each and spending 15 hours/week on each account in management and QC. After overhead, I was making less per hour than when I was solo. Raised to $6,000/month per client, lost 2 clients, but netted more with less stress. (Pattern: freelance pricing on agency costs)",
+        "Had no written SOPs. When my best editor quit, all the client-specific knowledge walked out the door. Took 6 weeks to train the replacement and 2 clients left during the transition. Now every client has a 10-page brand bible with pacing notes, music preferences, and edit examples. (Pattern: tribal knowledge without documentation)",
+        "Tried to run the agency, the YouTube channel, the course community, AND the template marketplace all at once. Revenue grew 20% but I worked 2x the hours and was miserable. Paused the channel and templates for 6 months to focus purely on agency operations. Revenue grew 40% with less total work. (Pattern: simultaneous growth engines)"
+      ],
       "actions": [
         "Document every step of your editing workflow into a written SOP before hiring anyone. A 50-page editor SOP makes editors interchangeable on any account. Without documented processes, adding people multiplies chaos.",
         "First hire: a junior editor to handle rough cuts, primary assembly, and high-volume versioning while you manage clients, creative direction, and QC review. Junior editors are the engine room; senior editors build the story from their assembled pieces.",
