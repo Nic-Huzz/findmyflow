@@ -1,15 +1,19 @@
 import { supabase } from './supabaseClient'
 import { MILESTONE_STARTERS } from '../data/ambitionStarters'
 import { LIVING_COSTS } from '../data/livingCosts'
+import { getPlaybook } from '../data/rungPlaybooks/index'
+import { CAREER_TO_LADDER } from '../data/careerLadders'
+import { generateChallenges, challengesToTaskRows } from './challengeGenerator'
 
 const PER_PATH_TYPES = ['master_it', 'get_paid']
 const GLOBAL_TYPES = ['live_well', 'regulate', 'be_it', 'live_there']
 
 /**
  * Seed milestones + standard starter tasks for a quest.
+ * If careerId is provided, also seeds career-specific playbook tasks.
  * Idempotent — safe to call multiple times (upserts).
  */
-export async function seedMilestonesForQuest(userId, questId) {
+export async function seedMilestonesForQuest(userId, questId, careerId) {
   for (const type of PER_PATH_TYPES) {
     const { data: ms, error } = await supabase
       .from('ambition_milestones')
@@ -22,6 +26,22 @@ export async function seedMilestonesForQuest(userId, questId) {
 
     if (error || !ms) continue
     await seedTasksForMilestone(ms.id, type)
+    if (careerId) {
+      await seedPlaybookTasks(ms.id, type, careerId)
+    }
+  }
+
+  // Track career progress for peer matching
+  if (careerId) {
+    const ladderType = CAREER_TO_LADDER[careerId] || 'service'
+    await supabase.from('user_career_progress').upsert({
+      user_id: userId,
+      quest_id: questId,
+      career_id: careerId,
+      current_rung: 'employed',
+      ladder_type: ladderType,
+      updated_at: new Date().toISOString(),
+    }, { onConflict: 'user_id,quest_id' })
   }
 }
 
@@ -74,6 +94,75 @@ async function seedTasksForMilestone(milestoneId, type) {
         tier_thresholds: item.tier_thresholds || null,
         gem_value: item.gem_value,
         sort_order: item.sort_order,
+      }, { onConflict: 'milestone_id,trunk_type,label' })
+    }
+  }
+}
+
+/**
+ * Seed career-specific tasks from rung playbooks using the challenge generator.
+ * For get_paid: generates merged playbook + business-launch challenges, categorized
+ *   into SETUP/BUILD/TEST/SYSTEM/MEASURE with courage tags + skill suggestions.
+ * For master_it: seeds playbook education items.
+ * Uses first transition (0_to_1) as default starting point.
+ * Sort orders start at 100 to sit after generic starters.
+ */
+async function seedPlaybookTasks(milestoneId, milestoneType, careerId) {
+  const playbook = getPlaybook(careerId)
+  if (!playbook) return
+
+  // Find the first available transition
+  const transitionKey = playbook.rung_transitions?.['0_to_1']
+    ? '0_to_1'
+    : playbook.rung_transitions?.['1_to_2']
+      ? '1_to_2'
+      : Object.keys(playbook.rung_transitions || {})[0]
+  if (!transitionKey) return
+
+  const transition = playbook.rung_transitions[transitionKey]
+
+  if (milestoneType === 'get_paid') {
+    // Use the challenge generator for merged, deduplicated, categorized challenges
+    const challengeMap = generateChallenges({
+      careerId,
+      transition: transitionKey,
+    })
+
+    const taskRows = challengesToTaskRows(challengeMap, milestoneId)
+
+    for (let i = 0; i < taskRows.length; i++) {
+      const row = taskRows[i]
+      await supabase.from('milestone_tasks').upsert({
+        milestone_id: row.milestone_id,
+        trunk_type: row.trunk_type,
+        label: row.label,
+        task_type: row.task_type,
+        gem_value: row.gem_value,
+        sort_order: 100 + i,
+        source: row.source,
+        challenge_category: row.challenge_category,
+        courage_tags: row.courage_tags,
+        suggested_skills: row.suggested_skills,
+      }, { onConflict: 'milestone_id,trunk_type,label' })
+    }
+  }
+
+  if (milestoneType === 'master_it') {
+    // Learning trunk: playbook education items (unchanged)
+    const education = transition.education || []
+    for (let i = 0; i < education.length; i++) {
+      const edu = education[i]
+      const name = edu.name || ''
+      if (!name) continue
+      const label = name.length > 80 ? name.slice(0, 77) + '...' : name
+      await supabase.from('milestone_tasks').upsert({
+        milestone_id: milestoneId,
+        trunk_type: 'learning',
+        label,
+        task_type: 'setup',
+        gem_value: 5,
+        sort_order: 100 + i,
+        source: 'playbook',
       }, { onConflict: 'milestone_id,trunk_type,label' })
     }
   }
@@ -502,4 +591,80 @@ export async function toggleSetupTask(taskId) {
     .single()
 
   return data
+}
+
+/**
+ * Save dimension ratings on a milestone task (micro-rating UX).
+ * Called after completing a get_paid track challenge.
+ * @param {string} taskId
+ * @param {object} ratings - { vulnerability: 1-5, stakes: 1-5, rarity: 1-5, identity: 1-5, context: 1-5 }
+ */
+export async function saveDimensionRatings(taskId, ratings) {
+  const { data } = await supabase
+    .from('milestone_tasks')
+    .update({
+      dimension_ratings: ratings,
+      updated_at: new Date().toISOString(),
+    })
+    .eq('id', taskId)
+    .select()
+    .single()
+
+  return data
+}
+
+/**
+ * Write a loop score to the loop_scores table.
+ * The DB trigger auto-syncs to quest computed columns.
+ * @param {string} userId
+ * @param {string} questId
+ * @param {'position'|'offer'|'flywheel'} loopType
+ * @param {number} score
+ * @param {object} [axisScores] - Per-axis breakdown
+ * @param {object} [data] - Raw data snapshot
+ * @param {string} [source='manual']
+ */
+export async function writeLoopScore(userId, questId, loopType, score, axisScores = null, data = null, source = 'manual') {
+  const { data: row, error } = await supabase
+    .from('loop_scores')
+    .insert({
+      user_id: userId,
+      quest_id: questId,
+      loop_type: loopType,
+      score,
+      axis_scores: axisScores,
+      data,
+      source,
+    })
+    .select()
+    .single()
+
+  if (error) console.error('writeLoopScore error:', error)
+  return row
+}
+
+/**
+ * Fetch the latest loop scores for a quest.
+ * @param {string} userId
+ * @param {string} questId
+ * @returns {Promise<{position: number|null, offer: number|null, flywheel: number|null}>}
+ */
+export async function getLoopScores(userId, questId) {
+  const { data: scores } = await supabase
+    .from('loop_scores')
+    .select('loop_type, score, scored_at')
+    .eq('user_id', userId)
+    .eq('quest_id', questId)
+    .order('scored_at', { ascending: false })
+
+  const result = { position: null, offer: null, flywheel: null }
+  if (!scores) return result
+
+  // Take the latest score per loop type
+  for (const s of scores) {
+    if (result[s.loop_type] === null) {
+      result[s.loop_type] = s.score
+    }
+  }
+  return result
 }

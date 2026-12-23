@@ -1044,3 +1044,216 @@
   color: var(--text-on-gradient);
   border-color: var(--accent-primary);
 }
+
+/* ══════════════════════════════════════════════
+   Loop Score Bar (3-loop progress)
+   ══════════════════════════════════════════════ */
+
+.game-quests-loop-scores {
+  margin-bottom: 0;
+}
+
+.game-quests-loop-row {
+  padding: 8px 0;
+}
+
+.game-quests-loop-row + .game-quests-loop-row {
+  border-top: 1px solid var(--border-light);
+}
+
+.game-quests-loop-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.game-quests-loop-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.game-quests-loop-score {
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ══════════════════════════════════════════════
+   Skill Badge
+   ══════════════════════════════════════════════ */
+
+.game-quests-skill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background: var(--accent-primary-border);
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-family: monospace;
+}
+
+.game-quests-skill-more {
+  font-size: 9px;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+/* ══════════════════════════════════════════════
+   Courage Tags
+   ══════════════════════════════════════════════ */
+
+.game-quests-courage-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.game-quests-courage-tag {
+  font-size: 10px;
+  font-weight: 500;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}
+
+.game-quests-courage-tag[data-level="3"],
+.game-quests-courage-tag[data-level="4"],
+.game-quests-courage-tag[data-level="5"] {
+  background: rgba(255, 184, 0, 0.12);
+  color: var(--accent-gold);
+}
+
+/* ══════════════════════════════════════════════
+   Challenge Meta (courage + skill inline)
+   ══════════════════════════════════════════════ */
+
+.game-quests-challenge-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+  flex-wrap: wrap;
+}
+
+/* ══════════════════════════════════════════════
+   Category headers
+   ══════════════════════════════════════════════ */
+
+.game-quests-cat-icon {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.game-quests-cat-count {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-faint);
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ══════════════════════════════════════════════
+   Source dot (playbook / business_launch / sparktoro)
+   ══════════════════════════════════════════════ */
+
+.game-quests-source-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.game-quests-source-dot.playbook {
+  background: var(--accent-primary);
+}
+
+.game-quests-source-dot.business_launch {
+  background: var(--accent-gold);
+}
+
+.game-quests-source-dot.sparktoro {
+  background: var(--game-teal);
+}
+
+/* ══════════════════════════════════════════════
+   Micro-Rating Modal
+   ══════════════════════════════════════════════ */
+
+.game-quests-micro-modal {
+  background: var(--bg-surface);
+  border-radius: 20px;
+  padding: 24px 20px;
+  width: 100%;
+  max-width: 380px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.game-quests-micro-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.game-quests-micro-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.game-quests-micro-dim {
+  margin-bottom: 10px;
+}
+
+.game-quests-micro-dim-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1px;
+}
+
+.game-quests-micro-dim-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.game-quests-micro-taps {
+  display: flex;
+  gap: 6px;
+}
+
+.game-quests-micro-tap {
+  width: 40px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-default);
+  background: var(--bg-muted);
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.game-quests-micro-tap:active {
+  transform: scale(0.95);
+}
+
+.game-quests-micro-tap.active {
+  border-color: var(--accent-gold);
+  background: rgba(255, 184, 0, 0.15);
+  color: var(--accent-gold);
+}

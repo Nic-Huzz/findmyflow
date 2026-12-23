@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '../lib/supabaseClient'
-import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel, computeBranchesInRange } from '../lib/ambitionService'
+import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel, computeBranchesInRange, getLoopScores, saveDimensionRatings } from '../lib/ambitionService'
 import { hapticLight } from '../lib/haptics'
 
 export default function useAmbitionMilestones(userId) {
@@ -8,6 +8,7 @@ export default function useAmbitionMilestones(userId) {
   const [tasks, setTasks] = useState([])
   const [locks, setLocks] = useState([])
   const [quests, setQuests] = useState([])
+  const [loopScores, setLoopScores] = useState({ position: null, offer: null, flywheel: null })
   const [selectedQuestId, setSelectedQuestIdRaw] = useState(() => {
     try { return localStorage.getItem('ambition_selected_quest') || null } catch { return null }
   })
@@ -26,7 +27,7 @@ export default function useAmbitionMilestones(userId) {
     if (!userId) return
     const { data } = await supabase
       .from('quests')
-      .select('id, label, skill_tags, big_ambition, big_ambition_unlocked')
+      .select('id, label, skill_tags, big_ambition, big_ambition_unlocked, career_id')
       .eq('user_id', userId)
       .eq('status', 'active')
       .eq('is_current_job', false)
@@ -93,7 +94,7 @@ export default function useAmbitionMilestones(userId) {
     if (unseeded.length > 0 || missingGlobals) {
       (async () => {
         for (const q of unseeded) {
-          await seedMilestonesForQuest(userId, q.id)
+          await seedMilestonesForQuest(userId, q.id, q.career_id || null)
         }
         if (missingGlobals) {
           await seedGlobalMilestones(userId)
@@ -114,9 +115,18 @@ export default function useAmbitionMilestones(userId) {
     computeBranchesInRange(userId).then(() => fetchAll())
   }, [userId, seeded]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Fetch loop scores when selected quest changes
+  useEffect(() => {
+    if (!userId || !selectedQuestId) {
+      setLoopScores({ position: null, offer: null, flywheel: null })
+      return
+    }
+    getLoopScores(userId, selectedQuestId).then(setLoopScores)
+  }, [userId, selectedQuestId])
+
   // Toggle a setup task (guarded against rapid double-tap)
   const handleToggleTask = useCallback(async (taskId) => {
-    if (togglingRef.current.has(taskId)) return
+    if (togglingRef.current.has(taskId)) return Promise.resolve()
     togglingRef.current.add(taskId)
     hapticLight()
     await toggleSetupTask(taskId)
@@ -127,6 +137,12 @@ export default function useAmbitionMilestones(userId) {
   const handleSetTierLevel = useCallback(async (taskId, newCount) => {
     hapticLight()
     await setTierLevel(taskId, newCount)
+    await fetchAll()
+  }, [fetchAll])
+
+  const handleSaveDimensionRatings = useCallback(async (taskId, ratings) => {
+    hapticLight()
+    await saveDimensionRatings(taskId, ratings)
     await fetchAll()
   }, [fetchAll])
 
@@ -150,11 +166,12 @@ export default function useAmbitionMilestones(userId) {
   }, [locks])
 
   return {
-    milestones, tasks, locks, quests, loading,
+    milestones, tasks, locks, quests, loading, loopScores,
     selectedQuestId, setSelectedQuestId,
     getActiveMilestones, getTasksForMilestone, getLocksForMilestone,
     toggleTask: handleToggleTask,
     setTierLevel: handleSetTierLevel,
+    saveDimensionRatings: handleSaveDimensionRatings,
     refresh: fetchAll,
   }
 }

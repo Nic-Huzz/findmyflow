@@ -6,6 +6,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { MILESTONE_CONFIG, MILESTONE_STARTERS } from '../../data/ambitionStarters'
+import { CHALLENGE_CATEGORIES } from '../../lib/challengeGenerator'
 import TrackIcon from './trackIcons'
 import LiveWellCheckin from './LiveWellCheckin'
 import RegulateCheckin from './RegulateCheckin'
@@ -205,6 +206,140 @@ function DrillGemCircle({ earned, pct, color, animated }) {
   )
 }
 
+// ——— Loop Score Bar (3-loop progress display) ———
+function LoopScoreBar({ loopScores }) {
+  const scores = loopScores || {}
+  const loops = [
+    { key: 'position', label: 'Position', max: 27, color: 'var(--accent-primary)' },
+    { key: 'offer', label: 'Offer', max: 10, color: 'var(--accent-gold)' },
+    { key: 'flywheel', label: 'Flywheel', max: 100, color: 'var(--game-teal)' },
+  ]
+
+  const hasAnyScore = loops.some(l => scores[l.key] !== null && scores[l.key] !== undefined && scores[l.key] > 0)
+  if (!hasAnyScore && !loops.some(l => scores[l.key] !== null && scores[l.key] !== undefined)) return null
+
+  return (
+    <div className="game-quests-loop-scores">
+      <div className="game-quests-swim-header">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+        </svg>
+        <span className="game-quests-swim-label">3-Loop Progress</span>
+      </div>
+      <div className="game-quests-swim-card gold">
+        {loops.map(loop => {
+          const score = scores[loop.key]
+          const pct = score !== null ? Math.round((score / loop.max) * 100) : 0
+          return (
+            <div key={loop.key} className="game-quests-loop-row">
+              <div className="game-quests-loop-info">
+                <span className="game-quests-loop-name">{loop.label}</span>
+                <span className="game-quests-loop-score" style={{ color: loop.color }}>
+                  {score !== null ? `${score}/${loop.max}` : 'Not scored'}
+                </span>
+              </div>
+              <div className="game-quests-track-bar">
+                <div
+                  className="game-quests-track-bar-fill"
+                  style={{ width: `${pct}%`, background: loop.color }}
+                />
+              </div>
+            </div>
+          )
+        })}
+      </div>
+    </div>
+  )
+}
+
+// ——— Skill Badge (shows matched guru skill) ———
+function SkillBadge({ skills }) {
+  if (!skills || skills.length === 0) return null
+  // Show first skill only, with a +N indicator if more
+  const primary = skills[0].replace(/-/g, ' ')
+  return (
+    <span className="game-quests-skill-badge" title={skills.join(', ')}>
+      /{skills[0]}
+      {skills.length > 1 && <span className="game-quests-skill-more">+{skills.length - 1}</span>}
+    </span>
+  )
+}
+
+// ——— Courage Tags display ———
+function CourageTags({ courage }) {
+  if (!courage) return null
+  const dims = []
+  if (courage.people > 0) dims.push({ label: 'People', value: courage.people })
+  if (courage.money > 0) dims.push({ label: 'Money', value: courage.money })
+  if (courage.business_commitment > 0) dims.push({ label: 'Commitment', value: courage.business_commitment })
+  if (dims.length === 0) return null
+
+  return (
+    <div className="game-quests-courage-tags">
+      {dims.map(d => (
+        <span key={d.label} className="game-quests-courage-tag" data-level={d.value}>
+          {d.label}
+        </span>
+      ))}
+    </div>
+  )
+}
+
+// ——— Micro-Rating Modal (5-tap dimension rating) ———
+const MICRO_DIMENSIONS = [
+  { key: 'vulnerability', label: 'Vulnerability', description: 'How exposed did you feel?' },
+  { key: 'stakes', label: 'Stakes', description: 'What could you lose?' },
+  { key: 'rarity', label: 'Rarity', description: 'How unusual is this for you?' },
+  { key: 'identity', label: 'Identity', description: 'Did this change how you see yourself?' },
+  { key: 'context', label: 'Context', description: 'How unfamiliar was the setting?' },
+]
+
+function MicroRatingModal({ task, onSave, onClose }) {
+  const [ratings, setRatings] = useState({})
+  const allRated = MICRO_DIMENSIONS.every(d => ratings[d.key] > 0)
+
+  return (
+    <div className="mc-overlay centered" onClick={onClose}>
+      <div className="game-quests-micro-modal" onClick={e => e.stopPropagation()}>
+        <div className="game-quests-micro-title">Rate your courage</div>
+        <div className="game-quests-micro-subtitle">
+          How did completing this challenge feel?
+        </div>
+        {MICRO_DIMENSIONS.map(dim => (
+          <div key={dim.key} className="game-quests-micro-dim">
+            <div className="game-quests-micro-dim-label">{dim.label}</div>
+            <div className="game-quests-micro-dim-desc">{dim.description}</div>
+            <div className="game-quests-micro-taps">
+              {[1, 2, 3, 4, 5].map(val => (
+                <button
+                  key={val}
+                  className={`game-quests-micro-tap${ratings[dim.key] === val ? ' active' : ''}`}
+                  onClick={() => setRatings(prev => ({ ...prev, [dim.key]: val }))}
+                >
+                  {val}
+                </button>
+              ))}
+            </div>
+          </div>
+        ))}
+        <div className="mc-nav" style={{ marginTop: 16 }}>
+          <button className="mc-btn-back" onClick={onClose}>Skip</button>
+          <button
+            className="mc-btn-submit"
+            disabled={!allRated}
+            onClick={() => onSave(task.id, ratings)}
+          >
+            Save ratings
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+// Category order for grouped display
+const CATEGORY_ORDER = ['setup', 'build', 'test', 'system', 'measure']
+
 // ——— Main component ———
 export default function GameQuests({ ambition }) {
   const [expandedMilestoneId, setExpandedMilestoneId] = useState(null)
@@ -215,6 +350,7 @@ export default function GameQuests({ ambition }) {
   const [learningChoice, setLearningChoice] = useState(null)       // { task, meta } when choice modal is open
   const [learningMoveOpen, setLearningMoveOpen] = useState(null)   // { task, meta } when MoveCreator is open
   const [quickComplete, setQuickComplete] = useState(null)          // { task, meta } when "I already have this" is open
+  const [microRatingTask, setMicroRatingTask] = useState(null)     // task awaiting dimension micro-rating
   const [quickCompleteText, setQuickCompleteText] = useState('')
   const [quickCompleteScore, setQuickCompleteScore] = useState(null)
   const [quickCompleteRevenue, setQuickCompleteRevenue] = useState('')
@@ -267,8 +403,9 @@ export default function GameQuests({ ambition }) {
     quickSavingRef.current = true
     setQuickSaving(true)
 
-    const { task } = quickComplete
-    const questId = selectedQuestForItem || expandedMilestone?.quest_id
+    const { task, _userId, _questId } = quickComplete
+    const questId = _questId || selectedQuestForItem || expandedMilestone?.quest_id
+    const userId = _userId || expandedMilestone?.user_id
 
     // Create a minimal monopoly_move (no groan_challenge — this is a backdated acknowledgment)
     const revNum = quickCompleteRevenue ? parseInt(quickCompleteRevenue) : null
@@ -277,7 +414,7 @@ export default function GameQuests({ ambition }) {
     const { data: move, error: moveErr } = await supabase
       .from('monopoly_moves')
       .insert({
-        user_id: expandedMilestone?.user_id,
+        user_id: userId,
         quest_id: questId,
         description: quickCompleteText || task.label,
         gem_name: task.label,
@@ -299,7 +436,7 @@ export default function GameQuests({ ambition }) {
     }
 
     // Fire reinforcement (feeds Get Paid, Master It tracks from revenue/people)
-    await reinforceFromMove(move, expandedMilestone?.user_id)
+    await reinforceFromMove(move, userId)
 
     // Mark learning task as completed
     await ambition.toggleTask(task.id)
@@ -617,6 +754,13 @@ export default function GameQuests({ ambition }) {
               <RegulateCheckin userId={expandedMilestone.user_id} />
             ) : (
               <>
+                {/* Loop Scores (get_paid only) */}
+                {expandedType === 'get_paid' && (
+                  <div className="game-quests-swim-section">
+                    <LoopScoreBar loopScores={ambition.loopScores} />
+                  </div>
+                )}
+
                 {/* CORE tracks section */}
                 {expandedCoreTasks.length > 0 && (
                   <div className="game-quests-swim-section">
@@ -732,65 +876,146 @@ export default function GameQuests({ ambition }) {
                   )}
                 </div>
 
-                {/* LEARNING section */}
-                <div className="game-quests-swim-section">
-                  <div className="game-quests-swim-header">
-                    <svg viewBox="0 0 24 24">
-                      <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
-                    </svg>
-                    <span className="game-quests-swim-label">Learning</span>
-                  </div>
-                  {expandedLearningTasks.length > 0 ? (
-                    <div className={`game-quests-swim-card ${expandedColorCls}`}>
-                      {expandedLearningTasks.map(task => {
-                        const isChecked = !!task.completed_at
-                        const meta = getLearningMeta(expandedType, task.label)
-                        const isMove = meta?.creates_move === true
+                {/* CHALLENGES section — categorized for get_paid, flat for others */}
+                {expandedType === 'get_paid' && expandedLearningTasks.some(t => t.challenge_category) ? (
+                  /* Categorized challenge display for get_paid milestones */
+                  [...CATEGORY_ORDER, '_uncategorized'].map(cat => {
+                    const isUncategorized = cat === '_uncategorized'
+                    const catConfig = isUncategorized
+                      ? { label: 'Offer Architecture', icon: '🎯' }
+                      : CHALLENGE_CATEGORIES[cat]
+                    const catTasks = isUncategorized
+                      ? expandedLearningTasks.filter(t => !t.challenge_category)
+                      : expandedLearningTasks.filter(t => t.challenge_category === cat)
+                    if (catTasks.length === 0) return null
 
-                        return (
-                          <div
-                            key={task.id}
-                            className={`game-quests-learning-item${isChecked ? ' done' : ''}`}
-                            onClick={e => {
-                              e.stopPropagation()
-                              if (isChecked) return
-                              if (isMove) {
-                                setQuestPickerItem({ task, meta })
-                              } else {
-                                ambition.toggleTask(task.id)
-                              }
-                            }}
-                          >
-                            <div className="game-quests-learning-icon">
-                              {isChecked ? (
-                                <svg viewBox="0 0 24 24" className="game-quests-learning-check"><path d="M20 6L9 17l-5-5"/></svg>
-                              ) : isMove ? (
-                                <svg viewBox="0 0 24 24" className="game-quests-learning-gem"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                              ) : (
-                                <div className="game-quests-check-box">
-                                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+                    return (
+                      <div key={cat} className="game-quests-swim-section">
+                        <div className="game-quests-swim-header">
+                          <span className="game-quests-cat-icon">{catConfig?.icon || '📋'}</span>
+                          <span className="game-quests-swim-label">{catConfig?.label || cat}</span>
+                          <span className="game-quests-cat-count">{catTasks.filter(t => t.completed_at).length}/{catTasks.length}</span>
+                        </div>
+                        <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                          {catTasks.map(task => {
+                            const isChecked = !!task.completed_at
+                            const meta = getLearningMeta(expandedType, task.label)
+                            const isMove = meta?.creates_move === true
+
+                            return (
+                              <div
+                                key={task.id}
+                                className={`game-quests-learning-item${isChecked ? ' done' : ''}`}
+                                onClick={e => {
+                                  e.stopPropagation()
+                                  if (isChecked) return
+                                  if (isMove) {
+                                    setQuestPickerItem({ task, meta })
+                                  } else {
+                                    // For get_paid tasks: toggle then show micro-rating
+                                    ambition.toggleTask(task.id).then(() => {
+                                      setMicroRatingTask(task)
+                                    })
+                                  }
+                                }}
+                              >
+                                <div className="game-quests-learning-icon">
+                                  {isChecked ? (
+                                    <svg viewBox="0 0 24 24" className="game-quests-learning-check"><path d="M20 6L9 17l-5-5"/></svg>
+                                  ) : isMove ? (
+                                    <svg viewBox="0 0 24 24" className="game-quests-learning-gem"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                  ) : (
+                                    <div className="game-quests-check-box">
+                                      <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+                                    </div>
+                                  )}
                                 </div>
+                                <div className="game-quests-learning-text">
+                                  <span className="game-quests-learning-label">{task.label}</span>
+                                  <div className="game-quests-challenge-meta">
+                                    <CourageTags courage={task.courage_tags} />
+                                    <SkillBadge skills={task.suggested_skills} />
+                                  </div>
+                                  {task.dimension_ratings && (
+                                    <span className="game-quests-learning-subtitle">
+                                      Rated: {Object.entries(task.dimension_ratings).map(([k,v]) => `${k[0].toUpperCase()}${v}`).join(' ')}
+                                    </span>
+                                  )}
+                                </div>
+                                {isMove && !isChecked && (
+                                  <span className="game-quests-move-arrow">+</span>
+                                )}
+                                {task.source && (
+                                  <span className={`game-quests-source-dot ${task.source}`} title={task.source} />
+                                )}
+                              </div>
+                            )
+                          })}
+                        </div>
+                      </div>
+                    )
+                  })
+                ) : (
+                  /* Default flat learning section (non-get_paid milestones + legacy tasks) */
+                  <div className="game-quests-swim-section">
+                    <div className="game-quests-swim-header">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/>
+                      </svg>
+                      <span className="game-quests-swim-label">Learning</span>
+                    </div>
+                    {expandedLearningTasks.length > 0 ? (
+                      <div className={`game-quests-swim-card ${expandedColorCls}`}>
+                        {expandedLearningTasks.map(task => {
+                          const isChecked = !!task.completed_at
+                          const meta = getLearningMeta(expandedType, task.label)
+                          const isMove = meta?.creates_move === true
+
+                          return (
+                            <div
+                              key={task.id}
+                              className={`game-quests-learning-item${isChecked ? ' done' : ''}`}
+                              onClick={e => {
+                                e.stopPropagation()
+                                if (isChecked) return
+                                if (isMove) {
+                                  setQuestPickerItem({ task, meta })
+                                } else {
+                                  ambition.toggleTask(task.id)
+                                }
+                              }}
+                            >
+                              <div className="game-quests-learning-icon">
+                                {isChecked ? (
+                                  <svg viewBox="0 0 24 24" className="game-quests-learning-check"><path d="M20 6L9 17l-5-5"/></svg>
+                                ) : isMove ? (
+                                  <svg viewBox="0 0 24 24" className="game-quests-learning-gem"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                ) : (
+                                  <div className="game-quests-check-box">
+                                    <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>
+                                  </div>
+                                )}
+                              </div>
+                              <div className="game-quests-learning-text">
+                                <span className="game-quests-learning-label">{task.label}</span>
+                                {meta?.subtitle && (
+                                  <span className="game-quests-learning-subtitle">{meta.subtitle}</span>
+                                )}
+                              </div>
+                              {isMove && !isChecked && (
+                                <span className="game-quests-move-arrow">+</span>
                               )}
                             </div>
-                            <div className="game-quests-learning-text">
-                              <span className="game-quests-learning-label">{task.label}</span>
-                              {meta?.subtitle && (
-                                <span className="game-quests-learning-subtitle">{meta.subtitle}</span>
-                              )}
-                            </div>
-                            {isMove && !isChecked && (
-                              <span className="game-quests-move-arrow">+</span>
-                            )}
-                          </div>
-                        )
-                      })}
-                    </div>
-                  ) : (
-                    <div className="game-quests-placeholder-card">
-                      Added during your onboarding call
-                    </div>
-                  )}
-                </div>
+                          )
+                        })}
+                      </div>
+                    ) : (
+                      <div className="game-quests-placeholder-card">
+                        Added during your onboarding call
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {/* LOCKS section */}
                 <div className="game-quests-swim-section">
@@ -893,7 +1118,11 @@ export default function GameQuests({ ambition }) {
                       <button
                         className="game-quests-choice-btn secondary"
                         onClick={() => {
-                          setQuickComplete(learningChoice)
+                          setQuickComplete({
+                            ...learningChoice,
+                            _userId: expandedMilestone?.user_id,
+                            _questId: selectedQuestForItem || expandedMilestone?.quest_id,
+                          })
                           setLearningChoice(null)
                         }}
                       >
@@ -983,6 +1212,18 @@ export default function GameQuests({ ambition }) {
                       </div>
                     </div>
                   </div>
+                )}
+
+                {/* Micro-rating modal (get_paid track only) */}
+                {microRatingTask && expandedType === 'get_paid' && (
+                  <MicroRatingModal
+                    task={microRatingTask}
+                    onSave={(taskId, ratings) => {
+                      ambition.saveDimensionRatings(taskId, ratings)
+                      setMicroRatingTask(null)
+                    }}
+                    onClose={() => setMicroRatingTask(null)}
+                  />
                 )}
               </>
             )}
