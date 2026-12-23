@@ -18,23 +18,80 @@ This MCP bridges three products: FindMyFlow (phone app with game), Scale (creato
 
 ## The 5 Tools
 
-### 1. `get_next_step`
+### 1. `get_next_step` — The Execution Dashboard
 
-**What it does:** Returns the user's execution dashboard — their gap (current vs target on milestones), their full categorised task list from Get Paid, their locks, and a nudge if stale.
+**What it does:** Returns the user's full execution dashboard. Claude does NOT pick the next step. Claude presents the full categorised task list. The user picks.
 
 **Key reads:**
-- `quests` — label, big_ambition, career_id, business_model, earning_estimate_low/high
-- `ambition_milestones` — per-path (get_paid, master_it) + global (be_it, live_there)
-- `milestone_tasks` — all tasks for the Get Paid milestone, with challenge_category, source, suggested_skills, courage_tags, completed_at
+- `quests` — label, big_ambition, career_id, earning_estimate_low/high
+- `ambition_milestones` — per-path (get_paid, master_it) + global
+- `milestone_tasks` — all tasks for the Get Paid milestone, with `challenge_category`, `source`, `suggested_skills`, `courage_tags`, `completed_at`
 - `milestone_locks` — belief_text, lock_type, cleared
 - `monopoly_moves` — count + last move date (for stale nudge)
-- `remarkable_angles` — existence check (any row for this user = positioning done)
-- `user_career_progress` — current_rung, ladder_type
-- `ecosystem_system_progress` — sell out checklist completion (optional, for pipeline_summary)
+- `remarkable_angles` — existence check (any row for this user, NOT per quest — table has no quest_id column)
+- `user_career_progress` — current_rung, ladder_type (may not exist for all users)
+- `ecosystem_system_progress` — sell out checklist completion (for pipeline_summary)
 
-**Response shape:** See spec section 4.1. Key fields: `step` (current pipeline position), `tasks_by_category` (the full categorised list), `gap` (current vs target per milestone), `locks`, `nudge` (days_since_last_move).
+**Response shape (inline — do NOT reference the spec for this, use this shape):**
 
-**Important:** The task list comes from `milestone_tasks` in the DB, NOT computed at query time. The `challengeGenerator` already seeded these at quest creation. This tool just reads them.
+```json
+{
+  "quest": {
+    "id": "uuid",
+    "label": "Breathwork Facilitation",
+    "big_ambition": "Run retreats across Southeast Asia...",
+    "career_id": "retreat-facilitator",
+    "current_rung": "per_session",
+    "ladder_type": "experience"
+  },
+  "gap": {
+    "get_paid": {
+      "current": 1200, "target": 5000, "unit": "monthly_income", "pct": 24,
+      "tracks": [
+        { "label": "Single sale", "current_tier": 1, "max_tier": 4, "current_value": 750, "next_threshold": 1000 },
+        { "label": "Monthly income", "current_tier": 1, "max_tier": 4, "current_value": 1200, "next_threshold": 3000 }
+      ]
+    },
+    "master_it": { "current": 3, "target": 50, "unit": "sessions_delivered", "pct": 6 }
+  },
+  "tasks_by_category": {
+    "setup": [
+      { "id": "uuid", "label": "List on Retreat Guru", "done": false, "source": "playbook", "suggested_skills": [], "courage_tags": null }
+    ],
+    "build": [
+      { "id": "uuid", "label": "Package into 8-Week program ($800-1,200)", "done": false, "source": "playbook", "suggested_skills": ["hormozi-offers"], "courage_tags": { "people": 1, "money": 2, "business_commitment": 2 } }
+    ],
+    "test": [
+      { "id": "uuid", "label": "Pitch offer to 1 person", "done": false, "source": "business_launch", "suggested_skills": ["hormozi-offers"], "courage_tags": { "people": 2, "money": 3 } }
+    ],
+    "system": [
+      { "id": "uuid", "label": "Post on Instagram about retreat prep", "done": false, "source": "playbook", "suggested_skills": ["social-content"], "frequency": "weekly" }
+    ],
+    "measure": [
+      { "id": "uuid", "label": "Ask 5 people: would you pay?", "done": false, "source": "business_launch", "suggested_skills": [] }
+    ]
+  },
+  "locks": [
+    { "id": "uuid", "belief_text": "If I charge more, people won't come", "lock_type": "inside", "cleared": false }
+  ],
+  "remarkable": true,
+  "moves_count": 3,
+  "nudge": { "days_since_last_move": 14, "message": "You haven't logged a move in 14 days." },
+  "pipeline_summary": { "remarkable": true, "moves_count": 3, "sellout_progress": { "foundation": "3/5", "attract": "0/4", "nurture": "0/4", "optimise": "0/5" } }
+}
+```
+
+**Important:** The task list comes from `milestone_tasks` in the DB, NOT computed at query time. The `challengeGenerator` already seeded these at quest creation. This tool just READS them and groups by `challenge_category`.
+
+**How to build the tasks_by_category:** Query `milestone_tasks` for the Get Paid milestone, then group:
+```sql
+SELECT id, label, completed_at, source, challenge_category, suggested_skills, courage_tags
+FROM milestone_tasks
+WHERE milestone_id = <get_paid_milestone_id>
+  AND trunk_type IN ('tools', 'learning')
+ORDER BY challenge_category, sort_order
+```
+Group results by `challenge_category` (setup/build/test/system/measure). Tasks with NULL `challenge_category` go in `_uncategorized`.
 
 ### 2. `get_game_state`
 

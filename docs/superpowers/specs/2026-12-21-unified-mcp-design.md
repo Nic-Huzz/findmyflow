@@ -199,54 +199,85 @@ For the 7 that need diagnostic, `get_guru_context` provides the user's situation
 
 ## 4. MCP Tools (5)
 
-### 4.1 `get_next_step` — The Router
+### 4.1 `get_next_step` — The Execution Dashboard
 
-**Purpose:** Returns the ONE thing the user should do next. Never returns a list of options.
+**Purpose:** Returns the user's full execution dashboard: their gap (current vs target), their categorised task list from Get Paid, their locks, and a nudge if stale. Claude does NOT pick the next step. Claude presents the full list. The user picks.
 
 **Input:** `user_id` (from auth), optional `quest_id` (defaults to first active quest)
 
-**Routing logic:**
-
-```
-1. Check remarkable_angles for this quest
-   → If empty: return { step: "remarkable", phase: "positioning" }
-
-2. Check monopoly_moves for this quest
-   → If 0: return { step: "first_move", phase: "delivery" }
-
-3. Check ecosystem_system_progress + auto-detection
-   → Find first incomplete step in Foundation → Attract → Nurture → Optimise order
-   → Return { step: step_id, phase: phase_id, label: step_label }
-
-4. If all 18 steps complete:
-   → Return { step: "review", phase: "optimise" }
-     with revenue_this_month, moves_this_month, benchmark_comparison
-```
+**What it reads:**
+- `quests` — label, big_ambition, career_id, earning_estimate_low/high
+- `ambition_milestones` — per-path (get_paid, master_it) + global
+- `milestone_tasks` — all tasks for the Get Paid milestone, with `challenge_category`, `source`, `suggested_skills`, `courage_tags`, `completed_at`
+- `milestone_locks` — belief_text, lock_type, cleared
+- `monopoly_moves` — count + last move date (for nudge)
+- `remarkable_angles` — any row for this user = positioning done (no quest_id column on this table)
+- `user_career_progress` — current_rung, ladder_type (if exists)
 
 **Response shape:**
 
 ```json
 {
-  "step": "build_core_offer",
-  "phase": "foundation",
-  "phase_number": 1,
-  "step_number": 1,
-  "label": "Build Your Core Offer",
-  "description": "Design your front-end offer using Hormozi's Value Equation. Claude opens with VE diagnosis, asks 10 diagnostic questions about your business, recommends one of 6 attraction offer types, then packages with Grand Slam framing and MAGIC naming.",
-  "method": "conversation",
-  "guru_skill": "hormozi-offers",
-  "app_link": null,
-  "reason": "You've positioned yourself with Remarkable. Now let's design what you're actually selling.",
-  "benchmark_hint": "Group session pricing for wellness: $50-150/head (Grade D)",
-  "pipeline_summary": {
-    "remarkable": true,
-    "moves_count": 0,
-    "sellout_progress": { "foundation": "0/5", "attract": "0/4", "nurture": "0/4", "optimise": "0/5" }
+  "quest": {
+    "id": "uuid",
+    "label": "Breathwork Facilitation",
+    "big_ambition": "Run retreats across Southeast Asia that change how people breathe",
+    "career_id": "retreat-facilitator",
+    "current_rung": "per_session",
+    "ladder_type": "experience"
   },
+  "gap": {
+    "get_paid": {
+      "current": 1200,
+      "target": 5000,
+      "unit": "monthly_income",
+      "pct": 24,
+      "tracks": [
+        { "label": "Single sale", "current_tier": 1, "max_tier": 4, "current_value": 750, "next_threshold": 1000 },
+        { "label": "Monthly income", "current_tier": 1, "max_tier": 4, "current_value": 1200, "next_threshold": 3000 }
+      ]
+    },
+    "master_it": {
+      "current": 3,
+      "target": 50,
+      "unit": "sessions_delivered",
+      "pct": 6
+    }
+  },
+  "tasks_by_category": {
+    "setup": [
+      { "id": "uuid", "label": "List on Retreat Guru (free, 14% commission)", "done": false, "source": "playbook", "suggested_skills": [], "courage_tags": null, "frequency": "setup", "type": "channel_setup" },
+      { "id": "uuid", "label": "Create booking page on WeTravel", "done": true, "source": "playbook", "suggested_skills": [], "courage_tags": null }
+    ],
+    "build": [
+      { "id": "uuid", "label": "Package into 8-Week Back Pain Recovery ($800-1,200)", "done": false, "source": "playbook", "suggested_skills": ["hormozi-offers"], "courage_tags": { "people": 1, "money": 2, "business_commitment": 2 } },
+      { "id": "uuid", "label": "Draft lead magnet headline", "done": false, "source": "business_launch", "suggested_skills": ["hormozi-leads"] }
+    ],
+    "test": [
+      { "id": "uuid", "label": "Pitch offer to 1 person face to face", "done": false, "source": "business_launch", "suggested_skills": ["hormozi-offers"], "courage_tags": { "people": 2, "money": 3, "business_commitment": 3 } }
+    ],
+    "system": [
+      { "id": "uuid", "label": "Email your existing list about the retreat", "done": false, "source": "playbook", "suggested_skills": [], "frequency": "per_event", "type": "outreach" },
+      { "id": "uuid", "label": "Post on Instagram about retreat prep", "done": false, "source": "playbook", "suggested_skills": ["social-content"], "frequency": "weekly", "type": "content" }
+    ],
+    "measure": [
+      { "id": "uuid", "label": "Ask 5 people: would you pay for this?", "done": false, "source": "business_launch", "suggested_skills": [] }
+    ]
+  },
+  "locks": [
+    { "id": "uuid", "belief_text": "If I charge more, people won't come", "lock_type": "inside", "cleared": false },
+    { "id": "uuid", "belief_text": "Who am I to call myself a leader?", "lock_type": "inside", "cleared": false }
+  ],
+  "remarkable": true,
+  "moves_count": 3,
   "nudge": {
     "days_since_last_move": 14,
-    "days_since_last_sellout_step": 7,
-    "message": "You haven't logged a move in 14 days. Your last session had 15 people. Are you running another one soon?"
+    "message": "You haven't logged a move in 14 days."
+  },
+  "pipeline_summary": {
+    "remarkable": true,
+    "moves_count": 3,
+    "sellout_progress": { "foundation": "3/5", "attract": "0/4", "nurture": "0/4", "optimise": "0/5" }
   }
 }
 ```
@@ -754,8 +785,9 @@ through delivery to selling out their sessions.
 
 Pipeline: Remarkable (position) → Moves (deliver) → Sell Out (market) → Guru Stack (expertise).
 
-ALWAYS call get_next_step first. It tells you where the user is and what
-they should do next. Follow its recommendation.
+ALWAYS call get_next_step first. It returns the user's full execution
+dashboard: gap, categorised task list, locks, and nudge. Present the
+full list. Do NOT pick the next step — the user picks.
 
 When get_next_step returns a guru_skill, load that skill from the Guru Stack
 MCP using load_guru or load_stack. Pass get_guru_context output as the
