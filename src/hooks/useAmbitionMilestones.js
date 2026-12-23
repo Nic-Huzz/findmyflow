@@ -106,9 +106,11 @@ export default function useAmbitionMilestones(userId) {
     }
   }, [userId, quests, milestones, loading, seeded, fetchAll])
 
-  // Compute "Branches in range" on load (auto-track for Live There)
+  // Compute "Branches in range" once on load (auto-track for Live There)
+  const branchesComputed = useRef(false)
   useEffect(() => {
-    if (!userId || !seeded) return
+    if (!userId || !seeded || branchesComputed.current) return
+    branchesComputed.current = true
     computeBranchesInRange(userId).then(() => fetchAll())
   }, [userId, seeded]) // eslint-disable-line react-hooks/exhaustive-deps
 
