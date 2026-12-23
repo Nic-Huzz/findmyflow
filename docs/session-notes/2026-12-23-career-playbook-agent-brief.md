@@ -1,24 +1,24 @@
 # Agent Brief: Career Rung Playbook System
 
 Read these docs FIRST before doing anything:
-1. `docs/session-notes/2026-12-23-next-session-prompt.md` — latest session state + 6 prioritized tasks
+1. `docs/session-notes/2026-12-23-next-session-prompt.md` — latest session state + prioritized tasks
 2. `src/data/rungPlaybooks/index.js` — the API surface
 3. `src/data/guruStackTriggerMap.js` — Guru Stack skill → action mapping (26 entries, 24 skills)
 4. `src/data/ambitionStarters.js` — the existing milestone structure you'll integrate with
-5. `src/data/careerLadders.js` — 5 ladder types (service, experience, event, creator, operator) + CAREER_TO_LADDER mapping
-6. `src/data/career_paths.json` — 47 careers with data_confidence layer
+5. `src/data/careerLadders.js` — 4 ladder types (service, experience, event, creator) + CAREER_TO_LADDER mapping
+6. `src/data/career_paths.json` — 46 careers with data_confidence layer
 
 ## What was built
 
-A complete career guidance data layer — 34 rung playbook JSON files covering 47 careers across 5 ladder types. Every career path a user can choose in the app now has a researched, structured progression guide with courage dimensions, failure patterns, tools, education, and time projections.
+A complete career guidance data layer — 33 rung playbook JSON files covering 46 careers across 4 ladder types (service, experience, event, creator). Every career path a user can choose in the app now has a researched, structured progression guide with courage dimensions, failure patterns, tools, education, and time projections.
 
 ### Scale of the data
 
 | Metric | Value |
 |--------|-------|
-| Playbook files | 34 (13 creator careers share 1, +1 franchise-operator) |
+| Playbook files | 33 (13 creator careers share 1) |
 | Total data | ~3 MB |
-| Transitions | 198 |
+| Transitions | 192 |
 | Fields per rung transition | 16+ |
 | Actions (what to do) | 1,233 — all {text, courage} objects |
 | Courage dimensions pre-tagged | 3 per action (people, money, business_commitment) on 1,233 actions |
@@ -69,13 +69,12 @@ rung_transitions: {
 }
 ```
 
-### The 5 ladder types
+### The 4 ladder types
 
 - **Service** (6 rungs): employed → freelance_project → retainer → productized → content → digital_product → agency
 - **Experience** (6 rungs): employed → per_session → coaching_package → group_program → content → membership → certification
 - **Event** (5 rungs): employed → ticket_event → venue_series → content → membership → certification
 - **Creator** (4 rungs): content → digital_product → coaching_package → membership → certification
-- **Operator** (6 rungs): research → first_unit → manager_hired → second_unit → multi_unit → regional → portfolio
 
 ### Courage dimensions
 
@@ -87,13 +86,11 @@ rung_transitions: {
 4 dimensions user-tagged at task creation/completion (subjective, personal):
 - **stakes**, **rarity**, **identity**, **context** — from the existing dome dimension system
 
-Franchise-operator has a 4th pre-tagged dimension: **capital_partners** (0=self-funded through 5=institutional capital).
-
 ### Supporting data
 
-- `career_paths.json` — 47 careers with SOC/NAICS codes, BLS wages, SOI sole prop data, AI exposure scores, barrier gates, revenue models, monetisation quadrant, speed_to_rung_2, AND `data_confidence` per career (tells you whether government data or playbook pricing is more accurate — playbook is best for 34 careers)
+- `career_paths.json` — 46 careers with SOC/NAICS codes, BLS wages, SOI sole prop data, AI exposure scores, barrier gates, revenue models, monetisation quadrant, speed_to_rung_2, AND `data_confidence` per career (tells you whether government data or playbook pricing is more accurate — playbook is best for 34 careers)
 - `experience_career_bridge.json` — 99 dome experience nodes → career paths (many-to-many)
-- `careerLadders.js` — CAREER_TO_LADDER mapping (47 entries), LADDER_RUNGS pool (22 rungs), getLadderForCareer(), getCareersByLadder()
+- `careerLadders.js` — CAREER_TO_LADDER mapping (46 entries), LADDER_RUNGS pool, getLadderForCareer(), getCareersByLadder()
 - `careerMatchEngine.js` — getCareerMatches(domeIds) returns careers sorted by monetisation ease
 - `guruStackTriggerMap.js` — getSkillsForAction(text), getSkillsForTransition(careerId, transition), 26 keyword entries mapping to 24 Guru Stack skills
 - `livingCosts.js` — monthly living costs by location, 3 tiers (budget/comfortable/premium), used for "which rung affords your dream place?"
@@ -101,13 +98,13 @@ Franchise-operator has a 4th pre-tagged dimension: **capital_partners** (0=self-
 ### Data quality
 
 - 1,233 actions, all tagged as {text, courage} objects — 0 untagged strings
-- 198 transitions, all with cumulative_months — monotonically increasing, 0 errors
+- 192 transitions, all with cumulative_months — monotonically increasing, 0 errors
 - 548 URLs, 87% resolve, 0% hallucinated in sample
 - Named practitioners with verifiable revenue (Adriene Mishler 13.4M subs, Brett Larkin $5M, Catherine Kontos $3,997 ICF cert, etc.)
 - Survivorship bias acknowledged — failure_patterns (788) exist as the counter-narrative
 - Geographic bias — all pricing US/Western-centric, no regional multiplier yet
-- Government data (BLS/SOI) is misleading for 37 of 47 careers — `data_confidence.best_source` tells you to prefer playbook pricing
-- QA audit: 0 errors, 0 warnings across all 34 files
+- Government data (BLS/SOI) is misleading for 37 of 46 careers — `data_confidence.best_source` tells you to prefer playbook pricing
+- QA audit: 0 errors, 0 warnings across all 33 files
 
 ## What the user wants to do with it
 
@@ -128,8 +125,6 @@ Franchise-operator has a 4th pre-tagged dimension: **capital_partners** (0=self-
 
 5. **EconomicsScreen preference** — when `data_confidence.best_source === 'playbook'`, show playbook pricing as primary instead of misleading government data.
 
-6. **Operator ladder enrichment** — franchise-operator.json skeleton exists, needs research enrichment. Full prompt at `docs/session-notes/2026-12-23-operator-ladder-agent-prompt.md`.
-
 ### Key design decisions (locked):
 
 - Phone app shows ACTIONS (what to do). MCP provides GUIDANCE (warnings, context, nuance).
@@ -137,9 +132,8 @@ Franchise-operator has a 4th pre-tagged dimension: **capital_partners** (0=self-
 - Tools map to `get_paid` tools trunk, education maps to `master_it` learning trunk
 - Failure patterns are MCP-only — proactive warnings when user is about to make a known mistake
 - 13 creator careers share one playbook (platform-driven not niche-driven)
-- Playbook pricing > government data for 34 of 47 careers
+- Playbook pricing > government data for 34 of 46 careers
 - 3 pre-tagged courage dims (objective) + 4 user-tagged dims (subjective) = dome growth on every task completion
-- Operator ladder is career-agnostic (1 playbook + industry modifiers, NOT separate careers per industry)
 - Income projections use unit_economics with user-controlled frequency toggle, NOT fixed annual estimates
 
 ## Branch state
@@ -161,9 +155,7 @@ Build passes. Total playbook data ~3MB (consider lazy-loading via dynamic import
 
 1. **`business_type` in career_paths.json is NOT the same as ladder type.** Use `careerLadders.js` CAREER_TO_LADDER.
 2. **13 creator careers share one playbook** (`general-content-creator.json`).
-3. **Franchise-operator has 4 courage dimensions** (adds `capital_partners`), all others have 3.
-4. **Rate limiting: max 6-8 parallel subagents** before hitting 429s.
-5. **The `pricing` field is free text, not structured.** That's why unit_economics is the #1 priority task.
-6. **Actions are objects now, not strings.** `{text: "...", courage: {people: N, money: N, business_commitment: N}}`. Any code reading actions must handle this shape.
-7. **Operator ladder skeleton already exists** in careerLadders.js, career_paths.json, bridge, and index.js. franchise-operator.json exists but needs research enrichment.
-8. **Other sessions have modified files on this branch.** The operator ladder, franchise comparison, and niche formula work came from a parallel session. Check `_context.md` for full state.
+3. **Rate limiting: max 6-8 parallel subagents** before hitting 429s.
+4. **The `pricing` field is free text, not structured.** That's why unit_economics is the #1 priority task.
+5. **Actions are objects now, not strings.** `{text: "...", courage: {people: N, money: N, business_commitment: N}}`. Any code reading actions must handle this shape.
+6. **Other sessions have modified files on this branch.** Check `_context.md` for full state.
