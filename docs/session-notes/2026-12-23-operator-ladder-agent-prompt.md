@@ -1,18 +1,27 @@
 # Agent Prompt: Build Operator Ladder for FindMyFlow
 
-You're building a 5th career ladder type for FindMyFlow, a personal development app at `/Users/nichuzz/creations/Findmyflow`. The app helps burnt-out professionals discover career paths and build courage to pursue them. It currently has 33 career playbooks across 4 ladder types (service, experience, event, creator) covering solopreneur-to-founder paths. You're adding the OPERATOR path — franchise ownership and scaling.
+You're ENRICHING the operator ladder playbook for FindMyFlow, a personal development app at `/Users/nichuzz/creations/Findmyflow`. The app helps burnt-out professionals discover career paths and build courage to pursue them.
+
+**IMPORTANT: The operator ladder skeleton is ALREADY built.** Another session added `careerLadders.js` operator definition, `franchise-operator` to `career_paths.json`, bridge entries, and `rungPlaybooks/index.js` wiring. The `franchise-operator.json` playbook file EXISTS but needs research enrichment to match the quality of the other 33 playbooks.
+
+**Current state (Dec 23, 2026):**
+- 34 playbook files covering 47 careers across 5 ladder types
+- Every transition has 16+ fields: actions (with courage dims), tools, education, startup_costs, hours_per_week, risk_profile, failure_patterns, cumulative_months, pricing, common_mistakes, acquisition, time_estimate, unique_to_career
+- `guruStackTriggerMap.js` maps playbook actions to 24 Guru Stack skills
+- All data QA'd: 0 errors, 0 warnings, 1,233 actions tagged, 198 transitions with cumulative_months
+- Build passes on `feat/ambition-game` branch (7 commits, not pushed)
 
 ## Step 0: Load full context
 
 Read these files in this exact order. Do not skip any.
 
-1. `/Users/nichuzz/creations/Findmyflow/docs/session-notes/2026-12-23-career-playbook-agent-brief.md` — what the data layer looks like, how it's structured, what fields exist per playbook
+1. `/Users/nichuzz/creations/Findmyflow/docs/session-notes/2026-12-23-next-session-prompt.md` — latest session state, what's built, what needs building, branch state
 2. `/Users/nichuzz/creations/Findmyflow/docs/session-notes/2026-12-23-operator-ladder-prompt.md` — the FULL spec for what to build, architecture decisions, research sources, schema, courage dimensions, success criteria
 3. `/Users/nichuzz/creations/Findmyflow/src/data/rungPlaybooks/retreat-facilitator.json` — the gold standard playbook. Your operator playbook must match this quality and structure.
-4. `/Users/nichuzz/creations/Findmyflow/src/data/careerLadders.js` — existing ladder definitions. You'll add the operator ladder here.
-5. `/Users/nichuzz/creations/Findmyflow/src/data/career_paths.json` — 46 careers. You'll add franchise-operator here.
-6. `/Users/nichuzz/creations/Findmyflow/src/data/experience_career_bridge.json` — dome → career mapping. You'll add bridge entries here.
-7. `/Users/nichuzz/creations/Findmyflow/src/data/rungPlaybooks/index.js` — playbook exports. You'll wire the new playbook here.
+4. `/Users/nichuzz/creations/Findmyflow/src/data/rungPlaybooks/franchise-operator.json` — the EXISTING skeleton to enrich
+5. `/Users/nichuzz/creations/Findmyflow/src/data/careerLadders.js` — 5 ladder types including operator (already added)
+6. `/Users/nichuzz/creations/Findmyflow/src/data/career_paths.json` — 47 careers including franchise-operator (already added)
+7. `/Users/nichuzz/creations/Findmyflow/src/data/rungPlaybooks/index.js` — already wires franchise-operator
 
 The operator ladder prompt (file 2) has the FULL spec including:
 - Architecture decision: 1 career-agnostic playbook + industry modifiers (NOT separate careers per industry)
