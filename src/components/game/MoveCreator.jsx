@@ -170,11 +170,18 @@ export default function MoveCreator({ userId, questId, initialDescription, prefi
           audience_size: audienceSize ? parseInt(audienceSize) : null,
           people_target: audienceSize ? parseInt(audienceSize) : null,
           shareable_moment: shareableMoment || null,
-          distribution_platforms: null,
+          // distribution_platforms: collected if/when platform picker step is added
           reach_estimate: reachEstimate ? parseInt(reachEstimate) : null,
           revenue_target: revenueTarget || null,
+          revenue_type: revenueType || null,
           source: 'user_created',
-          trunk_tags: [],
+          trunk_tags: (() => {
+            const tags = []
+            if (revenueTarget) tags.push('get_paid')
+            if (audienceSize) tags.push('master_it')
+            if (distributionScore >= 2 || shareableMoment) tags.push('be_it')
+            return tags.length > 0 ? tags : ['master_it']
+          })(),
           is_ghost: false,
         })
         .select()

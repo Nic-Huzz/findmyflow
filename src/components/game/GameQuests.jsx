@@ -728,7 +728,7 @@ export default function GameQuests({ ambition }) {
                       })}
                     </div>
                   ) : (
-                    <div className="game-quests-placeholder-card">No tools yet</div>
+                    <div className="game-quests-placeholder-card">Tools unlock during your onboarding call</div>
                   )}
                 </div>
 
@@ -787,7 +787,7 @@ export default function GameQuests({ ambition }) {
                     </div>
                   ) : (
                     <div className="game-quests-placeholder-card">
-                      Personalised from your session
+                      Added during your onboarding call
                     </div>
                   )}
                 </div>
@@ -822,7 +822,10 @@ export default function GameQuests({ ambition }) {
                               <span className="game-quests-lock-belief">
                                 {lock.belief_text || '"Limiting belief"'}
                               </span>
-                              <button className={`game-quests-book-btn ${expandedColorCls}`}>
+                              <button
+                                className={`game-quests-book-btn ${expandedColorCls}`}
+                                onClick={(e) => { e.stopPropagation(); window.open('https://cal.com/nichuzz/onboarding', '_blank') }}
+                              >
                                 Book Session
                               </button>
                             </>

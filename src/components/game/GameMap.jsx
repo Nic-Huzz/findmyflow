@@ -393,7 +393,7 @@ function GemSheet({ gem, onClose, onRequestPostScore }) {
             </div>
           </div>
 
-          {gem.state === 'completed' && !gem.experience_post_score && (
+          {gem.state === 'completed' && (!gem.experience_post_score || !gem.kpi_post_score || !gem.distribution_post_score || !gem.results_post_score) && (
             <button
               className="mc-btn-submit"
               style={{ marginTop: 12, width: '100%' }}
@@ -456,11 +456,11 @@ export default function GameMap({ questId, setQuestId, bigAmbition, userId, ques
   // Build gem list: moves → mapped gems + virtual BHAA gem
   const allGems = moves.map((move) => {
     const coords = computeGemCoords(move)
-    // Derive state from is_ghost + actuals (DB has no state column)
+    // Derive state from is_ghost + actuals + post-scores (DB has no state column)
     let state = 'active'
     if (move.is_ghost) {
       state = 'ghost'
-    } else if (move.revenue_actual > 0 || move.people_actual > 0 || move.kpi_actual > 0) {
+    } else if (move.revenue_actual > 0 || move.people_actual > 0 || move.kpi_actual > 0 || move.experience_post_score) {
       state = 'completed'
     }
     return {

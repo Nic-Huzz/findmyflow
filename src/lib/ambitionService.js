@@ -1,5 +1,6 @@
 import { supabase } from './supabaseClient'
 import { MILESTONE_STARTERS } from '../data/ambitionStarters'
+import { LIVING_COSTS } from '../data/livingCosts'
 
 const PER_PATH_TYPES = ['master_it', 'get_paid']
 const GLOBAL_TYPES = ['live_well', 'regulate', 'be_it', 'live_there']
@@ -304,9 +305,13 @@ export async function reinforceFromMove(move, userId) {
         .gte('created_at', monthStart)
 
       const monthlyTotal = (allMonthMoves || []).reduce((sum, m) => sum + (m.revenue_actual || 0), 0)
-      // Bali comfortable = $1500 as default benchmark
-      // TODO: pull from user's dream_location when location picker is wired
-      const locationCost = 1500
+      // Pull location cost from user's dream_location, fallback to Bali
+      const { data: questRow } = await supabase
+        .from('quests').select('dream_location').eq('user_id', userId)
+        .eq('status', 'active').eq('is_current_job', false)
+        .not('dream_location', 'is', null).limit(1).maybeSingle()
+      const loc = questRow?.dream_location || 'bali'
+      const locationCost = LIVING_COSTS[loc]?.tiers?.comfortable?.total || 1500
       let affordLevel = 1
       if (monthlyTotal >= locationCost * 2) affordLevel = 3
       else if (monthlyTotal >= locationCost) affordLevel = 2

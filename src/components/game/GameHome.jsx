@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
 import { fetchTodayCheckins } from '../../lib/branchCheckinService'
+import { getChapterForStage } from '../../data/journeyChapters'
 import './GameHome.css'
 
 // Equalizer segment colours per column (darkest at bottom, lightest at top)
@@ -289,7 +290,13 @@ export default function GameHome({ ambition, userId }) {
             {profile.custom_essence_name || profile.essence_archetype}
           </div>
         )}
-        <div className="game-home-character-chapter">Chapter 4: The Search</div>
+        <div className="game-home-character-chapter">
+          {(() => {
+            const level = stageData?.current_journey_level || 4
+            const { chapter } = getChapterForStage(level)
+            return `Chapter ${chapter.circleStage}: ${chapter.name}`
+          })()}
+        </div>
       </div>
 
       {/* ——— Global Health Strip ——— */}
