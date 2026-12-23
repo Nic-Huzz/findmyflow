@@ -1,0 +1,232 @@
+{
+  "career_id": "online-tutor",
+  "ladder_type": "experience",
+  "sources": [
+    "Ali Abdaal (Part-Time YouTuber Academy, started as tutor at 13)",
+    "Sal Khan (Khan Academy, started tutoring cousin in 2004)",
+    "Jose Portilla (Udemy, $13-26M est. revenue, 3M+ students)",
+    "Amy Porterfield (Digital Course Academy, $85M+ from courses)",
+    "Greg Smith (Thinkific founder, started as LSAT tutor)",
+    "Brett Larkin (online yoga teacher training, 4,000+ certified)"
+  ],
+  "source_urls": [
+    "https://www.builtbyfoundry.io/blog/ali-abdaal-doctor-to-10m-creator-empire",
+    "https://x.com/AliAbdaal/status/1539685691281575939",
+    "https://codehs.com/tut/how-khan-academy-started",
+    "https://support.khanacademy.org/hc/en-us/articles/202483180-What-is-the-history-of-Khan-Academy",
+    "https://x.com/i_gnosi/status/1475729195804229633",
+    "https://www.amyporterfield.com/transcript/395transcript/",
+    "https://sellcoursesonline.com/digital-course-academy-review",
+    "https://supatutor.in/wyzant-review-for-tutors/",
+    "https://wealthvieu.com/personal-finance/side-hustles/online-tutoring-income-guide/",
+    "https://www.ruzuku.com/learn/articles/cohort-course-pricing",
+    "https://www.brettlarkin.com/yoga-teacher-training-economics",
+    "https://viral.courses/from-side-hustle-to-50k-the-scalable-business-plan-for-onlin",
+    "https://marksinsights.com/how-to-make-money-as-an-online-tutor/",
+    "https://bizzby.ai/start-a/how-to-get-academic-tutoring-clients"
+  ],
+  "_meta": {
+    "ladder_note": "Online tutoring is on the Experience ladder, not the Service ladder. The progression mirrors yoga/PT: 1:1 sessions first, then group, then content, then membership, then certify others. The differentiator is teaching ability, not subject knowledge alone. Subject expertise is the minimum. The ability to explain, diagnose confusion, and adapt in real-time is what clients pay premium for.",
+    "niche_matters": "Test prep (SAT/ACT/GRE/LSAT/MCAT) commands 2-5x general subject rates at every rung. Language tutoring has the largest global marketplace (Preply, italki, Cambly). Academic subject tutoring (math, science) has the most consistent demand. Music and instrument tutoring follows a nearly identical experience ladder. Niche selection at Rung 0 determines ceiling at Rung 3+.",
+    "platform_economics": "Wyzant takes 25% (drops to 20% after $2K earned). Preply takes 100% of trial lesson + 18-33% ongoing. Outschool takes 30%. Chegg starts at $20/hr with 20-30% fee. The platform-to-independence jump (keeping the full rate) is the first real leverage point, same as yoga instructors leaving a studio.",
+    "unique_vs_other_experience_careers": "Unlike yoga or PT, tutors do not need physical space or equipment. The session is purely knowledge transfer. This means: (1) no geographic constraint from day one, (2) group scaling is easier (Zoom works fine for teaching), (3) the content rung is more natural because teaching IS content, (4) the certification rung maps to both train-the-tutor programs AND course platform creation (Thinkific, Teachable). The downside: lower switching costs for clients (they can find another tutor easily), so relationship and results matter more than atmosphere."
+  },
+  "rung_transitions": {
+    "0_to_1": {
+      "rung_from": "employed",
+      "rung_to": "per_session",
+      "actions": [
+        "Pick one subject and one student type (e.g. 'SAT math for high schoolers' or 'conversational Spanish for adults'). Niche selection determines your ceiling. Test prep pays 2-5x general subjects.",
+        "Sign up on 2-3 tutoring platforms (Wyzant, Preply, Tutor.com, Outschool, or italki for languages). Set initial rates 10-20% below market average to attract first students and build reviews.",
+        "Complete your first 10 sessions and collect 5-star reviews. Reviews are your storefront on platforms. One tutor built 14 regular weekly students in 5 months starting from zero.",
+        "Create a one-page 'results document' showing what students can expect: 'I helped 8 students raise their SAT math score by 80+ points in 3 months.' This becomes your positioning.",
+        "After 10+ platform sessions with strong reviews, begin taking direct bookings. Tell satisfied students: 'I also work directly at a better rate for both of us.' This avoids the 25-33% platform commission.",
+        "Tell every parent, friend, and former colleague you now tutor. Parent word-of-mouth is the highest-converting acquisition channel in tutoring. Ask your first 5 happy clients for referrals explicitly."
+      ],
+      "time_estimate": "4-12 weeks to first paying student on a platform; 3-5 months to 10+ regular weekly students ($2-5K/month)",
+      "common_mistakes": [
+        "Saying 'I tutor everything' instead of specialising. If you tutor everything, you are nothing to anyone. Specialisation lets you charge 2-5x more and market with clarity.",
+        "Staying at 'entry-level' rates after building reviews. Raise your rate every time you secure 5 new five-star reviews. Starting low is fine; staying low kills your business.",
+        "Benchmarking your rates against part-time platform tutors instead of independent specialists. A platform tutor at $25/hr and an independent SAT specialist at $150/hr serve different markets.",
+        "Skipping the platform phase entirely and trying to find clients from scratch. Platforms provide built-in demand. Use them as a launchpad, then migrate clients off-platform.",
+        "Not tracking student outcomes. Without measurable results ('raised score by X points', 'went from C to A'), you have no proof to justify premium rates or attract referrals."
+      ],
+      "acquisition": "Start on tutoring platforms (Wyzant, Preply, Tutor.com, Outschool) where buyer intent already exists. Platforms handle discovery while you build reviews. Simultaneously, tap parent networks: school parent groups, community Facebook groups, PTA newsletters, and local directories convert better than generic ads because the buyer already has context. After 10+ happy clients, referrals become your primary channel. One case study: a laid-off professional joined Wyzant, had 14 regular students and $3K/month within 5 months.",
+      "pricing_benchmarks": {
+        "platform_rates": "$15-35/hr general subjects, $50-150/hr test prep (before platform commission)",
+        "independent_rates": "$40-85/hr general, $100-300/hr test prep specialists",
+        "language_tutoring": "$10-50/hr depending on language and platform (Cambly $10-12/hr, Preply $15-50/hr, italki similar)",
+        "music_lessons": "$30-80/hr depending on instrument and level"
+      },
+      "unique_vs_other_experience_careers": "Unlike yoga or PT, there is zero equipment or space cost. You need a webcam and subject knowledge. This makes the barrier to entry extremely low, but it also means more competition. Your differentiator is not the subject knowledge (many people know calculus), it is your ability to diagnose where a student is stuck and explain it in a way that clicks. Teaching ability is the product.",
+      "pricing": "Platform Rates: $15-35/hr general subjects, $50-150/hr test prep (before platform commission). Independent Rates: $40-85/hr general, $100-300/hr test prep specialists. Language Tutoring: $10-50/hr depending on language and platform (Cambly $10-12/hr, Preply $15-50/hr, italki similar). Music Lessons: $30-80/hr depending on instrument and level",
+      "unique_to_career": "Unlike yoga or PT, there is zero equipment or space cost. You need a webcam and subject knowledge. This makes the barrier to entry extremely low, but it also means more competition. Your differentiator is not the subject knowledge (many people know calculus), it is your ability to diagnose where a student is stuck and explain it in a way that clicks. Teaching ability is the product."
+    },
+    "1_to_2": {
+      "rung_from": "per_session",
+      "rung_to": "coaching_package",
+      "actions": [
+        "Stop selling individual sessions and start selling outcomes. Package 10-20 sessions into a named program: 'SAT 200-Point Jump' (20 sessions, $2,500) or '90-Day Conversational Fluency' (24 sessions, $1,800). The name signals a result, not a time block.",
+        "Build a diagnostic assessment that identifies exactly where each student needs work. This positions you as an expert who prescribes a learning path, not a tutor who follows the student's homework.",
+        "Include supplementary materials in every package: practice worksheets, video explanations of common mistakes, progress trackers. This increases perceived value and makes students feel supported between sessions.",
+        "Raise rates and require upfront payment or deposits (50% upfront, 50% at midpoint). Package buyers are more committed and get better results, which generates better testimonials.",
+        "Create a simple intake form and onboarding process. When a new student signs up, they complete a diagnostic, receive a personalised learning plan, and know exactly what to expect. This professionalism justifies premium pricing.",
+        "Target parents of high-stakes students (exam years, college applications, struggling learners). These clients have urgency and budget. Premium test prep packages ($2-8K) exist because the stakes justify the investment."
+      ],
+      "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you are repeating the same 'first 5 sessions' structure with every student. That is your package.",
+      "common_mistakes": [
+        "Continuing to sell sessions by the hour when you have a proven process. If 80% of your SAT students do the same first 10 sessions, that is a package, not 10 separate bookings.",
+        "Discounting packages instead of pricing them higher. A 20-session package should cost MORE per session than drop-in, not less. The structure, materials, and guaranteed results justify the premium.",
+        "Not requiring upfront commitment. Students who pay session-by-session cancel more, get worse results, and leave worse reviews. Package buyers are invested.",
+        "Failing to document results. At this rung, you need case studies: 'Student A went from 1200 to 1480 SAT in 3 months.' Without proof, you cannot justify $2-5K packages.",
+        "Trying to serve too many niches simultaneously. The tutor who offers 'SAT Prep Premium Package' earns 3x more than the one who offers 'math tutoring for all ages'."
+      ],
+      "acquisition": "Your best package clients come from per-session students who saw results and want more structured help, plus referrals from their parents. School partnerships become viable here: email the head of school or learning-support coordinator to offer a free parent workshop on study skills or test prep, then convert attendees to packages. At this stage, your results document does the selling. Anthony-James Green charges $1,500 per 90-minute session (minimum 14 sessions = $21K+ packages) because he has documented results that justify it.",
+      "pricing_benchmarks": {
+        "basic_package": "$500-1,500 for 10-12 sessions (academic subjects)",
+        "premium_test_prep": "$2,000-8,000 for 20-40 session packages (SAT/ACT/GRE/LSAT/MCAT)",
+        "elite_college_prep": "$10,000-200,000 (Crimson Education model, full admissions consulting + tutoring)",
+        "language_packages": "$300-1,200 for 3-6 month structured programs",
+        "monthly_retainer": "$500-2,000/month for ongoing weekly sessions with supplementary materials"
+      },
+      "unique_vs_other_experience_careers": "In yoga/PT, the coaching package is a '12-week transformation program.' In tutoring, the package is defined by the exam date or academic milestone. The external deadline (SAT date, school term, college application) creates natural urgency that yoga does not have. This is an advantage: you do not need to manufacture urgency, the calendar does it for you.",
+      "pricing": "Basic Package: $500-1,500 for 10-12 sessions (academic subjects). Premium Test Prep: $2,000-8,000 for 20-40 session packages (SAT/ACT/GRE/LSAT/MCAT). Elite College Prep: $10,000-200,000 (Crimson Education model, full admissions consulting + tutoring). Language Packages: $300-1,200 for 3-6 month structured programs. Monthly Retainer: $500-2,000/month for ongoing weekly sessions with supplementary materials",
+      "unique_to_career": "In yoga/PT, the coaching package is a '12-week transformation program.' In tutoring, the package is defined by the exam date or academic milestone. The external deadline (SAT date, school term, college application) creates natural urgency that yoga does not have. This is an advantage: you do not need to manufacture urgency, the calendar does it for you."
+    },
+    "2_to_3": {
+      "rung_from": "coaching_package",
+      "rung_to": "group_program",
+      "actions": [
+        "Take your proven 1:1 package curriculum and adapt it for small groups of 4-8 students. The content stays the same; the delivery shifts from personalised to cohort-based. 'SAT Boot Camp: 6 Weeks, 12 Sessions, 8 Students' at $497/head = $3,976 per cohort vs $2,500 for one 1:1 package.",
+        "Run your first group as a beta at 50% price to validate the format. Record it. Use recordings as proof for future cohorts and as the seed for your self-paced course (Rung 4).",
+        "Structure each group session with teaching (30 min), practice (15 min), and Q&A (15 min). The peer learning effect is real: students learn from each other's questions, which is a genuine advantage over 1:1.",
+        "Create a cohort calendar tied to external deadlines: 'January SAT Prep Cohort' starts 8 weeks before the exam. The deadline creates natural urgency and repeat demand (new exam dates = new cohorts).",
+        "Add a community component between sessions: a WhatsApp or Discord group where students can ask questions and share progress. This increases completion rates and justifies the price.",
+        "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for students who want personalised attention. The group program becomes your volume play; 1:1 becomes your premium play."
+      ],
+      "time_estimate": "2-4 months to design, beta test, and launch first group cohort. Most tutors can run 2-4 cohorts per year per subject, with each cohort lasting 4-8 weeks.",
+      "common_mistakes": [
+        "Making groups too large. Beyond 8-10 students, individual attention drops and the experience degrades. Small groups (4-8) command higher per-head pricing and get better results.",
+        "Simply lecturing instead of facilitating. A group session is not a lecture. Build in breakout activities, peer practice, and Q&A. The interaction IS the product.",
+        "Not recording sessions. Every group session you record is a future self-paced course module (Rung 4). Record from day one.",
+        "Pricing groups too low. Five students at $497/head ($2,485) for 6 weeks is roughly 4x your hourly 1:1 rate per hour of work. The leverage is the point. Do not undercut yourself.",
+        "Running one cohort and stopping. Group programs need repetition to refine. The third cohort is always dramatically better than the first. Commit to at least 3 runs."
+      ],
+      "acquisition": "Existing 1:1 students are your first group members: 'I am running a small SAT prep cohort in January. Would your child like to join?' Parent networks scale here: one happy parent tells three others. Schools become a major channel: offer to run after-school exam prep groups. Online, promote cohorts through short-form content showing student results. Outschool proves the model: their teachers earn up to $20K/month running small group classes, with Jade Weatherington reporting $42K in a single month.",
+      "pricing_benchmarks": {
+        "small_group_per_head": "$97-497 per student for 4-8 week programs",
+        "workshop_intensive": "$50-150 per student for single-day or weekend workshops",
+        "cohort_total_revenue": "$800-4,000 per cohort of 4-8 students",
+        "premium_cohort": "$997-2,500 per student for comprehensive exam prep with 1:1 add-ons",
+        "comparison_to_1_on_1": "Revenue per teaching hour: group = 3-5x higher than 1:1"
+      },
+      "unique_vs_other_experience_careers": "Unlike yoga or PT group classes (which max out at 15-30 people in a room), tutoring groups work best SMALL (4-8). But the advantage is that tutoring groups can run entirely online via Zoom, meaning zero venue cost and students from anywhere. A yoga instructor needs a studio; a tutor needs a Zoom link. Also, tutoring cohorts have natural repeat demand tied to exam calendars (SAT dates, school terms, language certification dates), which yoga classes do not.",
+      "pricing": "Small Group Per Head: $97-497 per student for 4-8 week programs. Workshop Intensive: $50-150 per student for single-day or weekend workshops. Cohort Total Revenue: $800-4,000 per cohort of 4-8 students. Premium Cohort: $997-2,500 per student for comprehensive exam prep with 1:1 add-ons. Comparison To 1 On 1: Revenue per teaching hour: group = 3-5x higher than 1:1",
+      "unique_to_career": "Unlike yoga or PT group classes (which max out at 15-30 people in a room), tutoring groups work best SMALL (4-8). But the advantage is that tutoring groups can run entirely online via Zoom, meaning zero venue cost and students from anywhere. A yoga instructor needs a studio; a tutor needs a Zoom link. Also, tutoring cohorts have natural repeat demand tied to exam calendars (SAT dates, school terms, language certification dates), which yoga classes do not."
+    },
+    "3_to_4": {
+      "rung_from": "group_program",
+      "rung_to": "content",
+      "actions": [
+        "Pick one platform (YouTube or TikTok) and publish 3+ videos per week solving the exact problems your students ask about. Every question a student asks in a session is a video topic. Sal Khan started by recording tutoring sessions for his cousin and posting them on YouTube in 2006.",
+        "Turn your group program recordings into polished content. You already have the material from Rung 3. Edit the best 5-minute explanations into standalone videos. This is not extra work; it is repurposing.",
+        "Create a lead magnet: a free PDF study guide, practice test, or 'Top 10 Mistakes' checklist that requires email signup. Build your email list from day one. Ali Abdaal's email list became the primary sales channel for his $6M+ course business.",
+        "Focus on searchable, evergreen content: 'How to solve quadratic equations', 'SAT math: systems of equations walkthrough', 'Spanish subjunctive explained simply.' Educational content gets searched more than discovered on feeds.",
+        "Collaborate with other educators in adjacent niches. If you teach SAT math, partner with an SAT verbal tutor for cross-promotion. Guest on education podcasts and parenting shows.",
+        "Use your content to build authority, not to give everything away. Free content shows you CAN teach. Paid products show you can get RESULTS. The content proves competence; the course/membership delivers transformation."
+      ],
+      "time_estimate": "6-12 months of consistent publishing to reach 1,000+ subscribers and meaningful inbound leads. YouTube education channels grow slower but more sustainably than entertainment. Jose Portilla built to 3M+ students on Udemy over several years. Ali Abdaal grew his channel while working as a junior doctor for 2+ years before going full-time.",
+      "common_mistakes": [
+        "Trying to be on every platform simultaneously. Master one platform for 6 months before expanding. YouTube is best for education because videos are searchable and evergreen.",
+        "Stopping client work to focus on content. Content builds reach but generates $0 directly for months. Keep running 1:1 packages and group cohorts while building content on the side.",
+        "Making content too broad. 'Study tips' competes with everyone. 'How to go from 600 to 700 on SAT math in 4 weeks' targets a specific person with a specific problem.",
+        "Not building an email list from your content. Social media followers are rented; email subscribers are owned. Every video should drive people to a free resource that captures their email.",
+        "Giving away your entire curriculum for free. Your free content should diagnose the problem. Your paid product should deliver the solution. Ali Abdaal's free YouTube shows productivity frameworks; his $4,997 course teaches how to build a YouTube business."
+      ],
+      "acquisition": "Content shifts your acquisition from outbound (finding students) to inbound (students finding you). YouTube SEO is especially powerful for education: students literally search 'how to solve [topic]' and find your videos. Education-focused TikToks attract students and parents. Your email list from lead magnets becomes the core asset. At this stage, you stop chasing individual clients and start building an audience that feeds all higher rungs.",
+      "pricing_benchmarks": {
+        "youtube_ad_revenue": "$3-8 per 1,000 views for education content (higher CPM than entertainment)",
+        "sponsorships": "$500-5,000 per video at 10K-100K subscribers for education channels",
+        "lead_generation_value": "Each email subscriber is worth $1-5/month in future course and membership sales",
+        "content_as_leverage": "Content is not the revenue. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible."
+      },
+      "unique_vs_other_experience_careers": "This is where tutors have a MASSIVE advantage over yoga instructors and PTs. Teaching IS content. A yoga instructor demonstrating a pose on YouTube is showing a fraction of the experience. A tutor explaining a concept on YouTube is showing 90% of the experience. This means: (1) educational content converts to paid products at a higher rate, (2) the content itself builds the trust needed for premium pricing, (3) platforms like Udemy and Skillshare let you monetise teaching content directly (Jose Portilla: $13-26M est. from Udemy alone).",
+      "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for education content (higher CPM than entertainment). Sponsorships: $500-5,000 per video at 10K-100K subscribers for education channels. Lead Generation Value: Each email subscriber is worth $1-5/month in future course and membership sales. Content As Leverage: Content is not the revenue. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible.",
+      "unique_to_career": "This is where tutors have a MASSIVE advantage over yoga instructors and PTs. Teaching IS content. A yoga instructor demonstrating a pose on YouTube is showing a fraction of the experience. A tutor explaining a concept on YouTube is showing 90% of the experience. This means: (1) educational content converts to paid products at a higher rate, (2) the content itself builds the trust needed for premium pricing, (3) platforms like Udemy and Skillshare let you monetise teaching content directly (Jose Portilla: $13-26M est. from Udemy alone)."
+    },
+    "4_to_5": {
+      "rung_from": "content",
+      "rung_to": "membership",
+      "actions": [
+        "Create a membership community ($27-97/month) that combines your self-paced course library, live weekly Q&A sessions, and a student community. Platforms like Circle ($89/month), Mighty Networks ($79/month), or Skool ($99/month) handle the infrastructure.",
+        "Seed the membership with your existing group program curriculum (Rung 3 recordings) and content library (Rung 4 videos). You already have the material. Package it behind a paywall with live support as the differentiator.",
+        "Offer tiered access: $27/month for self-paced content only, $67/month for content + weekly group Q&A, $97/month for content + Q&A + monthly 1:1 check-in. Let members self-select.",
+        "Launch to your email list first. Even 500 subscribers can produce 25-50 founding members at $47/month = $1,175-2,350/month recurring. Ali Abdaal launched his Part-Time YouTuber Academy to his email list and hit $250K in the first cohort.",
+        "Add a self-paced course as the entry point. Record your best group program as a polished course (Teachable, Thinkific, Kajabi) priced at $97-497. This becomes the gateway to the membership. Greg Smith built Thinkific literally because he wanted to sell his LSAT prep course.",
+        "Create monthly content drops (new lessons, updated practice materials, guest expert sessions) to reduce churn. The membership must feel alive, not static."
+      ],
+      "time_estimate": "3-6 months to launch after building an audience of 1,000+ email subscribers. Reaching $5K/month recurring typically takes 6-12 months of active membership building. Amy Porterfield took several years to build to $85M+ in course revenue, but she started when the market was less mature.",
+      "common_mistakes": [
+        "Launching a membership before having an audience to seed it. You need at least 500-1,000 email subscribers or an active content audience to have enough founding members.",
+        "Making the membership purely self-paced with no live element. The community and live Q&A are what prevent members from cancelling. A library of videos is a course, not a membership.",
+        "Pricing too low out of imposter syndrome. $27/month for access to a proven educator with live support is a steal. Start at $47-67/month and test up.",
+        "Not having a clear 'member journey' that shows new members what to do first. Without onboarding, members feel overwhelmed by content and churn in month 2.",
+        "Trying to build the platform yourself instead of using existing tools. Teachable, Thinkific, Circle, or Skool handle everything. Build your teaching, not your tech stack."
+      ],
+      "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers become email subscribers via lead magnets; email subscribers become course buyers; course buyers upgrade to membership. This is the flywheel. Additionally, existing 1:1 and group program students become founding members who provide testimonials and social proof. Outschool's model proves this at scale: $200M+ revenue from tutors and educators selling recurring access to learners.",
+      "pricing_benchmarks": {
+        "self_paced_course": "$97-497 one-time (entry product that feeds the membership)",
+        "premium_course": "$997-4,997 (cohort-based with live support, e.g. Ali Abdaal's PTYA at $1,495-4,997)",
+        "membership_tiers": "$27-97/month for community + content + live support",
+        "annual_plans": "$247-797/year (offer 2 months free for annual commitment)",
+        "revenue_at_scale": "200 members at $67/month = $13,400/month recurring. Amy Porterfield: $85M+ total. Jose Portilla: $13-26M est. from courses."
+      },
+      "unique_vs_other_experience_careers": "Yoga memberships sell ongoing practice (you need to keep doing yoga). Tutoring memberships sell ongoing learning (there is always a next level, next exam, next subject). This means tutoring memberships have natural progression built in: a student starts with algebra, moves to calculus, then to test prep. The 'graduation' problem (students leaving when they pass their exam) can be solved by offering broader educational content, study skills, or exam prep for the next level. Also, tutoring memberships can serve both students AND parents (parent workshops, homework help strategies), doubling the addressable market.",
+      "pricing": "Self Paced Course: $97-497 one-time (entry product that feeds the membership). Premium Course: $997-4,997 (cohort-based with live support, e.g. Ali Abdaal's PTYA at $1,495-4,997). Membership Tiers: $27-97/month for community + content + live support. Annual Plans: $247-797/year (offer 2 months free for annual commitment). Revenue At Scale: 200 members at $67/month = $13,400/month recurring. Amy Porterfield: $85M+ total. Jose Portilla: $13-26M est. from courses.",
+      "unique_to_career": "Yoga memberships sell ongoing practice (you need to keep doing yoga). Tutoring memberships sell ongoing learning (there is always a next level, next exam, next subject). This means tutoring memberships have natural progression built in: a student starts with algebra, moves to calculus, then to test prep. The 'graduation' problem (students leaving when they pass their exam) can be solved by offering broader educational content, study skills, or exam prep for the next level. Also, tutoring memberships can serve both students AND parents (parent workshops, homework help strategies), doubling the addressable market."
+    },
+    "5_to_6": {
+      "rung_from": "membership",
+      "rung_to": "certification",
+      "actions": [
+        "Document your teaching methodology into a replicable system. What is YOUR method for diagnosing student gaps? YOUR framework for explaining concepts? YOUR process for preparing students for exams? This is your intellectual property.",
+        "Build a 'Train the Tutor' certification program ($2,000-5,000 per trainee) that teaches other tutors your method. Include: your diagnostic framework, lesson planning templates, session delivery scripts, and business setup guide.",
+        "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their student outcomes, and use those results to market the full-price program. Kumon built 25,689 centers worldwide by licensing its method to franchisees.",
+        "Create ongoing support for certified tutors: a private community, quarterly training updates, and access to your curriculum materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated materials.",
+        "Consider the platform play: if enough tutors want your method, build or license a tutoring marketplace that connects your certified tutors with students. Thinkific started as Greg Smith's LSAT course; now it powers $3.7B in creator sales.",
+        "Alternatively, license your curriculum to schools, tutoring centres, or education companies. Corporate and institutional licensing ($10K-100K/year) can dwarf individual certification revenue."
+      ],
+      "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 50+ certified tutors typically takes 2-3 years. Kumon took decades to reach 25,000+ centres; Crimson Education scaled to $100M+ revenue in under 10 years by targeting premium positioning from day one.",
+      "common_mistakes": [
+        "Trying to certify others before you have documented, proven results with YOUR method. If you cannot point to 50+ students who got measurable results using your approach, you are not ready to certify.",
+        "Making the certification too academic and not practical enough. Trainees need session scripts, diagnostic tools, and marketing templates, not just theory about pedagogy.",
+        "Not building quality control into the certification. If certified tutors deliver poor results, your brand suffers. Include evaluation, observation, and ongoing standards.",
+        "Pricing too low. A $500 certification attracts people who are not serious. The AMA Train the Trainer program charges $2,895. Your specialised tutoring method certification should be $2,000-5,000.",
+        "Ignoring the institutional market. Schools, tutoring centres, and education companies will pay $10K-100K/year for a proven curriculum. This is often more scalable than individual certifications."
+      ],
+      "acquisition": "Your membership community (Rung 5) is the primary source of certification candidates. Members who have seen your method work want to learn it. Your content audience includes aspiring tutors who want to replicate your success. Additionally, schools and education companies actively seek proven tutoring methodologies. Conferences (NCTM, ACTFL, ISTE) and education publications are channels for reaching institutional buyers. Kumon's model shows the ceiling: $607M group revenue from 25,689 franchised locations worldwide.",
+      "pricing_benchmarks": {
+        "individual_certification": "$2,000-5,000 per trainee for 6-12 week training program",
+        "annual_renewal": "$200-500/year for continued certification and updated materials",
+        "franchise_model": "$70K-230K startup (Kumon model, includes training, materials, territory)",
+        "curriculum_licensing": "$10,000-100,000/year per institution",
+        "train_the_trainer_cohort": "10 trainees at $3,000 each = $30,000 per cohort, 2-4 cohorts per year"
+      },
+      "unique_vs_other_experience_careers": "Yoga teacher training (YTT) is the closest analogy: Brett Larkin has certified 4,000+ teachers through her online YTT program. But tutoring certification has two routes that yoga does not: (1) the franchise route (Kumon, Mathnasium, Huntington), where you license a physical location model, and (2) the platform route (Thinkific, Teachable), where your method becomes the infrastructure other educators build on. Both routes can reach venture scale. Crimson Education (tutoring + admissions) hit unicorn status ($1B+ valuation). No yoga certification business has done this.",
+      "pricing": "Individual Certification: $2,000-5,000 per trainee for 6-12 week training program. Annual Renewal: $200-500/year for continued certification and updated materials. Franchise Model: $70K-230K startup (Kumon model, includes training, materials, territory). Curriculum Licensing: $10,000-100,000/year per institution. Train The Trainer Cohort: 10 trainees at $3,000 each = $30,000 per cohort, 2-4 cohorts per year",
+      "unique_to_career": "Yoga teacher training (YTT) is the closest analogy: Brett Larkin has certified 4,000+ teachers through her online YTT program. But tutoring certification has two routes that yoga does not: (1) the franchise route (Kumon, Mathnasium, Huntington), where you license a physical location model, and (2) the platform route (Thinkific, Teachable), where your method becomes the infrastructure other educators build on. Both routes can reach venture scale. Crimson Education (tutoring + admissions) hit unicorn status ($1B+ valuation). No yoga certification business has done this."
+    }
+  },
+  "unique_vs_other_careers": "Unlike yoga or PT, tutors do not need physical space or equipment. The session is purely knowledge transfer. This means: (1) no geographic constraint from day one, (2) group scaling is easier (Zoom works fine for teaching), (3) the content rung is more natural because teaching IS content, (4) the certification rung maps to both train-the-tutor programs AND course platform creation (Thinkific, Teachable). The downside: lower switching costs for clients (they can find another tutor easily), so relationship and results matter more than atmosphere.",
+  "pricing_benchmarks": {
+    "platform_rates": "$15-35/hr general subjects, $50-150/hr test prep (before platform commission)",
+    "independent_rates": "$40-85/hr general, $100-300/hr test prep specialists",
+    "language_tutoring": "$10-50/hr depending on language and platform (Cambly $10-12/hr, Preply $15-50/hr, italki similar)",
+    "music_lessons": "$30-80/hr depending on instrument and level",
+    "individual_certification": "$2,000-5,000 per trainee for 6-12 week training program",
+    "annual_renewal": "$200-500/year for continued certification and updated materials",
+    "franchise_model": "$70K-230K startup (Kumon model, includes training, materials, territory)",
+    "curriculum_licensing": "$10,000-100,000/year per institution",
+    "train_the_trainer_cohort": "10 trainees at $3,000 each = $30,000 per cohort, 2-4 cohorts per year"
+  }
+}

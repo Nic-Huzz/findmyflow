@@ -5,7 +5,8 @@
  * Each career from career_paths.json maps to exactly one ladder type.
  * The universal ladder in moneyModelLadder.js is the fallback for unmapped careers.
  *
- * Spec: docs/superpowers/specs/2026-12-22-merged-onboarding-spec.md section 8.2
+ * Source of truth: Obsidian Frameworks/Four Career Ladders.md
+ * Research: 740 people across 17 careers validated these 4 patterns (Dec 2026)
  */
 
 // ── Shared rung pool (15 rungs) ──
@@ -32,30 +33,72 @@ const RUNG_BY_ID = {}
 LADDER_RUNGS.forEach(r => { RUNG_BY_ID[r.id] = r })
 
 // ── 4 ladder types ──
+// Array order = progression order. Breakpoint = the key transition where you stop trading time for money.
 export const CAREER_LADDERS = {
-  experience: {
-    label: 'Experience Ladder',
-    description: 'Build a practice, then scale it.',
-    rungs: ['employed', 'per_session', 'coaching_package', 'group_program', 'content', 'membership', 'certification'],
-  },
   service: {
     label: 'Service Ladder',
+    tagline: 'Your skill is the instrument.',
     description: 'Deliver work, then productize it.',
     rungs: ['employed', 'freelance_project', 'retainer', 'productized', 'content', 'digital_product', 'agency'],
+    rungNotes: {
+      employed: 'Working for someone else',
+      freelance_project: 'Per-project client work',
+      retainer: 'Recurring client relationships',
+      productized: 'Fixed scope, fixed price',
+      content: 'Newsletter, YouTube, podcast',
+      digital_product: 'Courses, templates, tools',
+      agency: 'Team delivers, you manage',
+    },
+    breakpoint: { from: 'retainer', to: 'productized', insight: 'Stop selling hours, start selling outcomes' },
+  },
+  experience: {
+    label: 'Experience Ladder',
+    tagline: 'Your body is the instrument.',
+    description: 'Build a practice, then scale it.',
+    rungs: ['employed', 'per_session', 'coaching_package', 'group_program', 'content', 'membership', 'certification'],
+    rungNotes: {
+      employed: 'Teaching at a studio or gym',
+      per_session: 'Your own classes or privates',
+      coaching_package: 'Premium 1:1 or small group',
+      group_program: 'Cohorts, challenges, workshops',
+      content: 'YouTube, social, podcast',
+      membership: 'App, platform, community',
+      certification: 'Train others in your method',
+    },
+    breakpoint: { from: 'per_session', to: 'content', insight: 'Build audience that unlocks membership + certification' },
   },
   creator: {
     label: 'Creator Ladder',
+    tagline: 'Attention is the instrument.',
     description: 'Build an audience, then monetize it.',
     rungs: ['content', 'digital_product', 'coaching_package', 'membership', 'certification'],
+    rungNotes: {
+      content: 'Start here. Audience is the product.',
+      digital_product: 'Package knowledge for your audience',
+      coaching_package: 'Sell time to your audience',
+      membership: 'Recurring access to you',
+      certification: 'Train others in your niche',
+    },
+    breakpoint: { from: 'content', to: 'digital_product', insight: 'Stop giving everything free, start packaging' },
   },
   event: {
     label: 'Event Ladder',
+    tagline: 'The venue + crowd is the instrument.',
     description: 'Fill a room, then own the venue.',
     rungs: ['employed', 'ticket_event', 'venue_series', 'content', 'membership', 'certification'],
+    rungNotes: {
+      employed: 'Working someone else\'s events',
+      ticket_event: 'Your own events',
+      venue_series: 'Becoming THE venue or brand',
+      content: 'Document and amplify',
+      membership: 'Community around the events',
+      certification: 'Export your method',
+    },
+    breakpoint: { from: 'ticket_event', to: 'venue_series', insight: 'Stop renting, start owning the brand or space' },
   },
 }
 
-// ── Career → ladder type mapping (all 44 careers from career_paths.json) ──
+// ── Career → ladder type mapping (all 46 careers from career_paths.json) ──
 export const CAREER_TO_LADDER = {
   // Service careers (16) — project_fees / retainer / wage dominant
   'freelance-web-developer':    'service',
@@ -75,7 +118,7 @@ export const CAREER_TO_LADDER = {
   'financial-analyst':          'service',
   'game-designer':              'service',
 
-  // Experience careers (12) — session_fees / coaching dominant
+  // Experience careers (11) — session_fees / coaching dominant
   'online-tutor':               'experience',
   'sports-coach':               'experience',
   'yoga-instructor':            'experience',
@@ -87,9 +130,12 @@ export const CAREER_TO_LADDER = {
   'talk-therapist':             'experience',
   'clinical-psychologist':      'experience',
   'retreat-facilitator':        'experience',
-  'chef-caterer':               'experience',
+  'permaculture-farmer':        'experience',
 
-  // Creator careers (13) — content-type careers + content-first direct
+  // Service (new)
+  'ecommerce-maker':            'service',
+
+  // Creator careers (13) — content-first, audience-gated revenue
   'general-content-creator':          'creator',
   'sleep-content-creator':            'creator',
   'film-movie-content-creator':       'creator',
@@ -104,18 +150,19 @@ export const CAREER_TO_LADDER = {
   'self-published-author':            'creator',
   'music-producer':                   'creator',
 
-  // Event careers (3) — ticket_sales / venue dominant
+  // Event careers (4) — ticket_sales / venue dominant
   'event-producer':  'event',
   'dj':              'event',
   'travel-guide':    'event',
+  'chef-caterer':    'event',
 }
 
 /**
  * Get the ladder for a career ID.
- * Returns the full ladder object with expanded rung data.
+ * Returns the full ladder object with expanded rung data + per-ladder descriptions.
  *
  * @param {string} careerId - Career ID from career_paths.json
- * @returns {{ type: string, label: string, description: string, rungs: Array<{id, label, dealSize}> } | null}
+ * @returns {{ type: string, label: string, tagline: string, description: string, breakpoint: object, rungs: Array<{id, label, dealSize, note}> } | null}
  */
 export function getLadderForCareer(careerId) {
   const ladderType = CAREER_TO_LADDER[careerId]
@@ -127,8 +174,14 @@ export function getLadderForCareer(careerId) {
   return {
     type: ladderType,
     label: ladder.label,
+    tagline: ladder.tagline,
     description: ladder.description,
-    rungs: ladder.rungs.map(id => RUNG_BY_ID[id]).filter(Boolean),
+    breakpoint: ladder.breakpoint,
+    rungs: ladder.rungs.map(id => {
+      const rung = RUNG_BY_ID[id]
+      if (!rung) return null
+      return { ...rung, note: ladder.rungNotes?.[id] || '' }
+    }).filter(Boolean),
   }
 }
 
@@ -139,4 +192,15 @@ export function getLadderForCareer(careerId) {
  */
 export function getRungById(rungId) {
   return RUNG_BY_ID[rungId] || null
+}
+
+/**
+ * Get all career IDs on a given ladder type.
+ * @param {'service'|'experience'|'creator'|'event'} ladderType
+ * @returns {string[]}
+ */
+export function getCareersByLadder(ladderType) {
+  return Object.entries(CAREER_TO_LADDER)
+    .filter(([, type]) => type === ladderType)
+    .map(([id]) => id)
 }

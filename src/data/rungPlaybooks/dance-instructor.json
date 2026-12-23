@@ -1,0 +1,235 @@
+{
+  "career_id": "dance-instructor",
+  "ladder_type": "experience",
+  "sources": [
+    "Matt Steffanina (DNCR Academy, 15M+ YouTube subs, $5M net worth, seven-figure online dance platform)",
+    "STEEZY Studio ($19M revenue, 1500+ classes, 150+ instructors, subscription model)",
+    "Kyle Hanagami (4.5M YouTube subs, 1B+ views, choreographer for BLACKPINK/JLo/Bieber)",
+    "1MILLION Dance Studio (26M YouTube subs, $6.4M revenue, workshops in 22 countries, $0 from YouTube music videos)",
+    "CLI Studios (300+ choreographers, $199/yr consumer, $800/yr studio plan)",
+    "Zumba Fitness (100K+ instructors, ZIN network $50M+ recurring revenue, $400 certification + $40-50/mo network)",
+    "Misty Lown (More Than Just Great Dancing, studio owner to educator empire)",
+    "Millennium Dance Complex (founded 1992 LA, drop-in model, YouTube choreography videos)"
+  ],
+  "source_urls": [
+    "https://dncr.com/",
+    "https://get.steezy.co/",
+    "https://www.billboard.com/articles/news/lifestyle/8502518/kyle-hanagami-choreographer-dance-videos-youtube/",
+    "https://www.koreaboo.com/news/1million-dance-studio-youtube-channel-revenue-shocking-reveal/",
+    "https://www.clistudios.com/",
+    "https://www.zumba.com/en-US/become-a-zumba-instructor",
+    "https://dancestudiojournal.com/dance-teacher-salaries-2026-pay-by-style-region-experience/",
+    "https://dancestudiojournal.com/how-to-open-a-dance-studio-with-little-to-no-money-in-2026/",
+    "https://viryze.com/blog/dance-tiktok-monetization",
+    "https://viryze.com/blog/tiktok-for-dancers",
+    "https://dancestudiojournal.com/dance-teacher-certification-pathways-a-2026-guide/",
+    "https://dancestudiojournal.com/building-private-lesson-programs-for-competition-dancers/",
+    "https://danzaacademy.com/private-dance-class-cost/",
+    "https://perspire.tv/blog/how-much-are-dance-classes/",
+    "https://citydance.org/how-much-do-backup-dancers-make/",
+    "https://babayagamusic.com/Business/standardRates.htm",
+    "https://bellydanceclassfinder.com/practice/belly-dance-workshops-and-retreats/",
+    "https://usekilo.com/the-best-fitness-business-of-all-time/"
+  ],
+  "_meta": {
+    "ladder_note": "Dance instruction is on the Experience ladder. The body is the instrument. The progression mirrors yoga/PT: studio employment, then your own classes, then coaching packages, then group intensives, then content, then membership, then certification. The differentiator vs other experience careers is that dance has MULTIPLE parallel revenue streams at every rung: performance, choreography commissions, music video work, competition judging, and social media virality. These side channels accelerate ladder climbing because they build reputation and audience simultaneously.",
+    "niche_matters": "Style specialisation determines your ceiling. Hip hop and urban styles have the largest social media audience and viral potential. Ballroom and Latin have the highest per-session private lesson rates ($80-250/hr) and competition coaching premiums. Contemporary and jazz have the strongest studio and institutional demand. Cultural styles (salsa, bachata, Afro, K-pop) have passionate niche communities with high retention. Dance fitness (Zumba, barre, 305 Fitness) has the clearest certification-to-franchise path. Choose based on your audience, not just your skill.",
+    "unique_vs_other_careers": "Dance is uniquely visual and viral in a way tutoring, yoga, and PT are not. A 60-second choreography clip can reach millions overnight, which no other experience career can match. This means: (1) the content rung can arrive earlier and faster than the ladder suggests, (2) performance and choreography are separate revenue streams that exist alongside teaching, (3) the competition circuit creates a prestige economy that drives private coaching demand, (4) music industry connections (backup dancing, music videos, artist tours) provide income that feeds back into teaching credibility, (5) studio rental vs pop-up vs outdoor class models mean lower overhead than yoga studios. The downside: dance careers have high physical demands and shorter peak performance windows, so the ladder transition to content/membership/certification is not optional, it is a career longevity strategy.",
+    "platform_economics": "Dance platforms take significant cuts or pay nothing. 1MILLION Dance Studio earns $0 from YouTube because music rights go to audio owners, not choreographers. STEEZY pays instructors per-class fees, not royalties. Drop-in studios (Millennium, Movement Lifestyle) typically pay $50-150 per class taught. The economics flip when you own the platform: STEEZY does $19M/yr, CLI Studios charges $199/yr consumer or $800/yr studio. Matt Steffanina's DNCR Academy generates seven figures. The lesson: teaching ON someone else's platform is rung 0-1 money. Teaching on YOUR platform is rung 4-6 money.",
+    "choreography_as_side_channel": "Choreography commissions exist at every rung and accelerate the climb. Music video dancers earn $175-550/day. Choreographers for indie artists earn $500-2,000 per video. Choreographers for major artists (Kyle Hanagami for BLACKPINK, Charm La'Donna for Dua Lipa) earn $5,000-50,000+ per project. This income is separate from the teaching ladder but builds the reputation that makes higher rungs accessible faster."
+  },
+  "pricing_benchmarks": {
+    "studio_employment": "$20-50/class taught (new: $20-30, experienced: $35-50, senior/specialist: $55-75)",
+    "drop_in_class_rate": "$15-25/student per class (urban markets $20-25, suburban $12-18)",
+    "private_lesson": "$60-150/hr general, $80-250/hr competition prep (ballroom/Latin highest)",
+    "group_workshop": "$35-75/person for 90-min to 2-hr session",
+    "weekend_intensive": "$150-400/person for 2-day intensive",
+    "week_long_retreat": "$750-2,500/person (includes lodging and meals at destination retreats)",
+    "online_membership": "$10-30/month (STEEZY $20/mo, DNCR $23/mo, DancePlug $20/mo, Dance101 $6/mo)",
+    "competition_coaching_package": "$1,500-5,000 for 3-6 month prep cycle",
+    "certification_programs": "$400-6,200 (Zumba $225 basic, DEA $750, CiDE $5,500-6,200)",
+    "music_video_dancer": "$175-550/day (union: $510-614 for 10-12hr day)",
+    "choreography_commission": "$500-2,000 indie, $5,000-50,000+ major artist"
+  },
+  "rung_transitions": {
+    "0_to_1": {
+      "rung_from": "employed",
+      "rung_to": "per_session",
+      "actions": [
+        "Pick one style and one audience. 'Hip hop for adult beginners' or 'Contemporary for teen competition dancers' or 'Bachata for couples.' Style specialisation determines your ceiling, your content potential, and your competition coaching pipeline. Hip hop has the largest social media upside. Ballroom/Latin has the highest per-session rates. Cultural styles have the most loyal communities.",
+        "Rent studio space for one weekly class. Studio rental runs $30-60/hr in most cities. Start with one class per week at a time slot the studio does not use (Sunday morning, weekday lunch). Some studios offer 50/50 revenue splits with no upfront rental fee if you bring 5+ students. This is lower risk than a fixed rental.",
+        "Price your class at $15-25/person drop-in, $60-100/month unlimited (4 classes). Check local competitors. In LA/NYC, $20-25/class is standard. In smaller markets, $12-18 works. Offer a founding member rate for the first 20 sign-ups to build momentum.",
+        "Film every class. Post 30-60 second clips to Instagram Reels and TikTok. Dance is the most viral content category on short-form platforms. One clip can fill your next class. 1MILLION Dance Studio built 26M YouTube subscribers from choreography clips. You do not need their production value, just a phone on a tripod and good music.",
+        "Tell every dancer, friend, and former studio colleague you now teach your own class. Dance communities are tight. Word of mouth is the highest-converting channel. Ask your first 10 students to bring a friend for a free first class.",
+        "Keep your studio teaching job while building your own classes. The studio job pays the bills and provides a student pipeline. Students who like your style at the studio become your first independent class attendees. Do not burn the bridge.",
+        "Get liability insurance ($200-400/year). Studios usually cover their employees but not freelance teachers renting space. You need your own policy the moment you teach independently."
+      ],
+      "time_estimate": "4-12 weeks to launch your first independent class. 3-6 months to build to 15-25 regular students across 2-3 weekly classes ($1,500-3,000/month from your own classes). Most dance instructors maintain studio employment for 6-12 months while building independent classes.",
+      "common_mistakes": [
+        "Teaching every style instead of owning one. The instructor who teaches 'hip hop, jazz, contemporary, and ballet' is competing with every other generalist. The instructor who teaches 'adult beginner hip hop' owns a niche. Specialise first, expand later.",
+        "Renting expensive studio space before you have students. Start with community centres, church halls, fitness studio off-hours, or outdoor spaces. One instructor built a following teaching pop-up classes in parks before ever renting a studio.",
+        "Not filming classes. Dance is inherently visual. Every class you teach without filming is a missed content opportunity. A single viral clip can bring more students than months of flyers.",
+        "Pricing too low because 'nobody knows me yet.' If your class is good, $15-20/person is reasonable from day one. Free or $5 classes attract people who do not value the experience and will not convert to regulars.",
+        "Quitting your studio job too early. The studio provides stable income, student pipeline, and credibility. The transition to fully independent should happen when your own classes consistently earn more than your studio pay."
+      ],
+      "acquisition": "Dance communities are relationship-driven. Your first students come from: (1) students at the studio where you currently teach who want more of your style, (2) social media clips that showcase your teaching energy and choreography, (3) word of mouth within the local dance scene. Post consistently on Instagram and TikTok. Dance content is algorithmic gold: short, visual, emotional, shareable. Tag your location. Use trending songs. Film student reactions and progress. One strong clip can fill a class overnight in ways that flyers and ads cannot match.",
+      "pricing": {
+        "drop_in": "$15-25/person per class",
+        "monthly_unlimited": "$60-100/month (4 classes/week)",
+        "class_pack": "$50-80 for 5-class pack, $90-150 for 10-class pack",
+        "studio_rental_cost": "$30-60/hr or 50/50 split with min 5 students",
+        "first_month_target": "$800-2,000 from 2-3 weekly classes"
+      },
+      "unique_to_career": "Dance has a content advantage no other experience career matches. A yoga instructor's Instagram clip shows a pose. A PT's clip shows an exercise. A dance instructor's clip shows choreography set to trending music that people want to learn and share. This makes social media the primary acquisition channel from rung 1, not just rung 4. Also, pop-up and outdoor classes are viable in dance (parks, rooftops, beach) in ways they are not for most experience careers, keeping overhead near zero while building a following."
+    },
+    "1_to_2": {
+      "rung_from": "per_session",
+      "rung_to": "coaching_package",
+      "actions": [
+        "Identify which students want more than a group class. Competition dancers preparing for events, couples preparing for a wedding first dance, performers auditioning for music videos or shows, adults who want intensive skill-building. These students will pay 3-5x your group class rate for personalised attention.",
+        "Create named packages around outcomes, not hours. 'Competition Ready: 12-Week Prep Package' (12 privates + choreography + performance review, $1,500-3,000). 'Wedding First Dance: 6-Session Package' ($500-1,000). 'Audition Prep: 4-Session Intensive' ($400-800). The name signals transformation, not time.",
+        "Build a diagnostic process for new private students. Film them dancing, assess their strengths and gaps, create a personalised training plan. This positions you as a coach who prescribes a path, not just a teacher who runs through moves. Charge for the assessment ($50-100) or include it in the package.",
+        "Offer choreography as a premium add-on. Custom choreography for competition routines, showcases, or performances is high-value intellectual property. Charge $200-500 for a solo routine, $500-1,500 for a group piece. This is revenue that does not exist in tutoring or yoga.",
+        "Require upfront payment or 50% deposits for all packages. Package buyers are more committed, show up consistently, and get better results. Better results generate better testimonials. Better testimonials attract more package buyers.",
+        "Keep running group classes as your volume play and student pipeline. Group classes feed the coaching funnel: students who love your group class and want to go deeper become private coaching clients. Never abandon group for private; they are complementary."
+      ],
+      "time_estimate": "3-6 months after establishing consistent group classes. The trigger is when students start asking for private lessons or competition prep. Most dance instructors can build to 5-10 private clients within 3 months of offering packages, adding $2,000-5,000/month on top of group class income.",
+      "common_mistakes": [
+        "Selling private lessons by the hour instead of packaging them. A single $80 private lesson is forgettable. A '12-Week Competition Prep Package' at $2,400 is a commitment that gets results. Package the transformation.",
+        "Undercharging for choreography. Custom choreography is intellectual property. A competition solo routine that you choreograph, teach, clean, and prepare for performance is worth $300-500 minimum. Do not give it away as part of a regular private lesson.",
+        "Not specialising your coaching niche. 'I do private lessons in anything' is weak positioning. 'I prepare competition dancers for regional and national events' or 'I coach adults preparing for dance performances' is specific and premium.",
+        "Neglecting video documentation of student progress. Film students at the start and end of every package. The before-and-after transformation video is your most powerful marketing asset and justifies premium pricing.",
+        "Taking on too many private clients and burning out. Private coaching is higher-margin but physically demanding. Cap at 15-20 private sessions per week. The goal is to transition some of this energy into group programs (rung 3), not to fill every hour with 1:1 work."
+      ],
+      "acquisition": "Your best coaching clients come from three sources: (1) your existing group class students who want to go deeper, (2) competition dance parents seeking an edge for their child, (3) referrals from other dance teachers who do not offer privates. For competition prep specifically, attend local dance competitions as an audience member, network with parents and studio owners, and offer a free workshop at competition events. Wedding first dance packages are found through wedding planners, venues, and wedding expos. The competition circuit is the single richest source of high-ticket coaching clients in dance.",
+      "pricing": {
+        "single_private": "$60-150/hr (general), $80-250/hr (competition prep, ballroom/Latin highest)",
+        "competition_prep_package": "$1,500-3,000 for 12-week cycle (12-16 sessions + choreography)",
+        "wedding_first_dance": "$500-1,000 for 4-6 session package",
+        "audition_prep": "$400-800 for 4-session intensive",
+        "custom_choreography": "$200-500 solo, $500-1,500 group piece",
+        "monthly_coaching_retainer": "$800-2,000/month for weekly privates + ongoing support"
+      },
+      "unique_to_career": "Dance coaching has a revenue stream that no other experience career has: choreography commissions. When you create a competition routine, a showcase piece, or a wedding dance, you are selling intellectual property on top of teaching. This is pure creative work that commands premium pricing. Additionally, the competition circuit creates recurring demand: competition dancers need new routines every season, prep for regionals, nationals, and worlds. This built-in calendar of events drives repeat package purchases in a way that yoga or PT coaching does not naturally produce."
+    },
+    "2_to_3": {
+      "rung_from": "coaching_package",
+      "rung_to": "group_program",
+      "actions": [
+        "Take your proven coaching curriculum and design intensive group experiences. 'Hip Hop Intensive: 4-Week Workshop Series' (8 sessions, 10-20 dancers, $197-397/person). 'Summer Dance Camp' (5 days, $300-500/person). 'Competition Prep Boot Camp' (weekend intensive, $150-300/person). Group intensives earn 3-5x more per teaching hour than 1:1 coaching.",
+        "Run your first intensive as a beta at 50% price with 8-12 dancers. Film everything. The footage becomes promotional material for future intensives AND seed content for your online platform (rung 4-5). 1MILLION Dance Studio built their global brand from workshop footage.",
+        "Partner with studios in other cities for guest workshops. The touring workshop model is proven: Matt Steffanina, Kyle Hanagami, and Velocity Dance Convention all tour globally teaching workshops at $35-75/person with 50-200+ attendees. Contact studio owners and offer a revenue-share workshop (typically 60/40 or 70/30 in your favour).",
+        "Create themed experiences that go beyond regular classes. 'Choreography Night' where students learn and film a full routine in one session. 'Style Battles' where students compete in friendly face-offs. 'Music Video Experience' where you film a professional-looking dance video with participants. These are events, not classes, and command event pricing.",
+        "Build a retreat offering. Dance retreats ($750-2,500/person for 3-7 days) combine intensive training with travel and community. Partner with accommodation providers in desirable locations. The retreat model works especially well for cultural dance styles (salsa in Cuba, flamenco in Spain, K-pop in Seoul).",
+        "Create a WhatsApp or Discord community for intensive participants. Post practice videos, give feedback, share behind-the-scenes content. The community extends the experience beyond the intensive dates and creates demand for the next one."
+      ],
+      "time_estimate": "2-4 months to design and launch your first intensive. Build to 4-6 intensives per year (local monthly workshops + 2 touring workshops + 1 retreat). A single weekend intensive with 30 dancers at $200/head generates $6,000. Four per year at that scale is $24,000 on top of regular classes and coaching.",
+      "common_mistakes": [
+        "Running intensives that are just longer regular classes. An intensive needs a clear outcome: 'Learn this full choreography,' 'Prepare for competition season,' 'Master this style.' The outcome justifies the premium pricing.",
+        "Not filming intensive workshops. Every workshop you run without filming is content you will never get back. Film from multiple angles. The workshop footage is promotional material, course content, and social proof all in one.",
+        "Pricing workshops like classes. A regular class is $15-25. A workshop intensive is $35-75/session or $150-400/weekend. The intensive format, the exclusivity, and the outcome justify 2-4x class pricing. Do not anchor to your drop-in rate.",
+        "Only running intensives locally. The touring workshop model scales your reach without scaling your overhead. One weekend in a new city can generate $3,000-6,000 and build an audience for future visits and your online content.",
+        "Trying to run retreats before you have a loyal community. A retreat requires 15-30 committed people willing to travel and pay $1,000+. Build the community through local intensives and online engagement first. Retreats are a rung 3 capstone, not a starting point."
+      ],
+      "acquisition": "Existing coaching clients and group class students are your first intensive attendees. For touring workshops, partner with studio owners in target cities who handle local promotion in exchange for venue and a revenue share. Social media drives workshop sign-ups more than any other channel in dance: post clips of past workshop energy, student transformations, and choreography highlights. Instagram stories and TikTok behind-the-scenes content create FOMO that fills workshops. For retreats, your email list and existing community are the primary channels. The competition circuit also drives intensive demand: 'Pre-Nationals Boot Camp' sells itself to competition families.",
+      "pricing": {
+        "single_workshop": "$35-75/person for 90-min to 2-hr session",
+        "weekend_intensive": "$150-400/person for 2-day program",
+        "week_long_camp": "$300-500/person (day camp), $1,200-2,000 (residential)",
+        "touring_workshop": "$35-75/person, 50-200+ attendees, 60/40 or 70/30 revenue share with host studio",
+        "dance_retreat": "$750-2,500/person for 3-7 days (destination, lodging included)",
+        "themed_experience": "$50-100/person (music video night, style battle, choreography showcase)"
+      },
+      "unique_to_career": "Dance intensives have two advantages over yoga/PT group programs: (1) the performance element. Every intensive can culminate in a filmed performance or showcase, which creates shareable content and emotional payoff that a 'yoga retreat' cannot match. (2) the touring model. Dance workshops travel naturally. Studio owners in every city want to bring in guest choreographers. This creates a circuit that scales your reach without overhead. 1MILLION has held workshops in 22 countries. Kyle Hanagami tours with Velocity Dance Convention reaching thousands of young dancers annually. No yoga teacher or PT has an equivalent touring infrastructure."
+    },
+    "3_to_4": {
+      "rung_from": "group_program",
+      "rung_to": "content",
+      "actions": [
+        "Pick YouTube and one short-form platform (TikTok or Instagram Reels). YouTube is for full tutorials and choreography breakdowns. Short-form is for viral clips and audience building. Dance is the single most viral content category on TikTok. Matt Steffanina built 15M+ YouTube subscribers from dance tutorials and choreography videos.",
+        "Post 3-5 short-form clips per week from your classes and workshops. Film choreography highlights, student reactions, before/after progress, behind-the-scenes, and style breakdowns. You already have the content from teaching; editing is the only additional work. Use trending songs for maximum algorithmic reach.",
+        "Create a lead magnet for your email list: a free beginner choreography tutorial, a '7-Day Dance Challenge,' or a practice playlist. Email is the channel you own. Social media followers are rented. Every piece of content should drive people to your email list.",
+        "Repurpose workshop and intensive footage into polished content. That 2-hour workshop you filmed at rung 3 contains 10+ short clips, 3-4 tutorial segments, and 1-2 full choreography videos. One workshop filmed well generates a month of content.",
+        "Collaborate with other dance creators and musicians. Dance challenges created with artists drive massive reach. Choreographers who create viral dance challenges (like the 'Renegade' or 'Levitating' challenge) gain millions of followers overnight. Even at a smaller scale, collaborating with local musicians and dancers cross-pollinates audiences.",
+        "Be aware of music rights. 1MILLION Dance Studio earns $0 from YouTube because music rights go to audio owners, not choreographers. For YouTube revenue, use royalty-free music or original compositions for some content. For viral reach, use popular songs on TikTok and Instagram where the platform handles licensing."
+      ],
+      "time_estimate": "6-12 months of consistent posting to build a meaningful audience (5,000-50,000 followers). Dance content can go viral faster than any other experience career; a single choreography clip can reach millions. But sustainable audience growth takes consistency. Matt Steffanina posted for years before reaching mainstream success. Kyle Hanagami attributes his career start to YouTube and built to 1 billion views over many years of consistent posting.",
+      "common_mistakes": [
+        "Stopping teaching to focus on content. Content generates $0 directly for months (and potentially $0 from YouTube if using copyrighted music). Keep running classes, coaching, and intensives while building your content audience. Content is the audience engine, not the revenue engine.",
+        "Only posting polished choreography videos. Behind-the-scenes content, teaching moments, student progress stories, and raw freestyle clips all perform well. Variety keeps the algorithm and audience engaged. Perfection is the enemy of consistency.",
+        "Ignoring the music rights reality. If you post choreography to copyrighted music on YouTube, the revenue goes to the music rights holder. 1MILLION's 26M-subscriber channel generates $0 in ad revenue from their viral dance videos. Plan your monetisation around this reality.",
+        "Not building an email list. Social media reach is volatile. Algorithm changes can halve your views overnight. Your email list is the only audience you truly own. Drive every piece of content toward email capture.",
+        "Trying to create a viral dance challenge before having an audience. Viral challenges work when you already have reach or when a musician promotes it. Focus on consistent, valuable content first. Virality is a bonus, not a strategy."
+      ],
+      "acquisition": "Content flips your acquisition from outbound to inbound. Instead of finding students, students find you. Dance content on TikTok and Instagram Reels reaches people who would never walk into your local studio. YouTube tutorials rank in search for years ('how to dance hip hop beginner' gets searched constantly). Your content audience is global, which matters because it feeds the online membership at rung 5. At this stage, your in-person classes, workshops, and touring intensives benefit from content-driven demand. Students travel to attend workshops with creators they follow online.",
+      "pricing": {
+        "youtube_ad_revenue": "$0-3 per 1,000 views (often $0 due to music rights claims on dance videos)",
+        "brand_sponsorships": "$500-5,000 per video at 10K-100K subscribers, $5,000-50,000+ at 500K+",
+        "dancewear_brand_deals": "$1,000-10,000 per partnership (Nike, Adidas, dance-specific brands)",
+        "platform_teaching_fees": "STEEZY, CLI Studios pay per-class fees to instructors for recorded content",
+        "content_as_leverage": "Content is not primarily the revenue at this rung. It is the audience-building engine that makes rung 5 (membership) and rung 6 (certification) possible and fills rung 1-3 offerings with demand."
+      },
+      "unique_to_career": "Dance has the single biggest content advantage of any experience career. Dance is inherently visual, emotional, set to music, and shareable. A dance clip can go viral in ways that a yoga flow, a tutoring explanation, or a PT exercise demonstration simply cannot. TikTok was literally built on dance challenges. This means: (1) the content rung can arrive earlier in the dance ladder than in any other experience career, (2) content and teaching are almost the same activity (film your class, post clips), (3) collaboration with musicians creates unique cross-promotion opportunities, (4) the viral ceiling is orders of magnitude higher than other experience careers. The tradeoff: music rights mean YouTube ad revenue is often $0, so the content rung is about audience building, not direct ad revenue."
+    },
+    "4_to_5": {
+      "rung_from": "content",
+      "rung_to": "membership",
+      "actions": [
+        "Build an online dance class platform or community ($20-30/month membership). Use Circle, Mighty Networks, Skool, or build on Teachable/Kajabi. STEEZY charges $20/month. DNCR Academy charges $23/month. CLI Studios charges $199/year ($17/month). Price in this range for a library of on-demand classes with live elements.",
+        "Seed the membership with content you already have. Your workshop recordings (rung 3), tutorial content (rung 4), and choreography breakdowns can form the initial class library. You need 30-50 classes across skill levels to launch. Add 4-8 new classes per month to keep the library growing.",
+        "Include live weekly classes or Q&A sessions as the retention hook. On-demand libraries alone have high churn. The live element (a weekly Zoom class, a monthly choreography drop with live walkthrough, or community practice sessions) creates recurring value that keeps members subscribed.",
+        "Create structured learning paths within the membership: 'Beginner to Intermediate Hip Hop' (20 classes in sequence), 'Competition Prep Fundamentals' (12-class series), 'Freestyle and Improvisation Mastery' (8-class series). Structure prevents the overwhelm that causes membership churn.",
+        "Launch to your email list and social media audience. Even 2,000 email subscribers can produce 50-100 founding members at $20-25/month = $1,000-2,500/month recurring from day one. Matt Steffanina's DNCR Academy generates seven-figure revenue from his 15M+ subscriber base.",
+        "Offer annual plans at a discount (2 months free) to lock in commitment and reduce churn. A $20/month membership becomes $200/year. Annual members have dramatically lower churn than monthly."
+      ],
+      "time_estimate": "3-6 months to launch after building a content audience of 5,000+ email subscribers or 50,000+ social followers. Reaching $5,000/month recurring typically takes 6-12 months of active membership building. STEEZY grew from $3.5M to $19M revenue over 3 years, showing the compounding power of subscriptions at scale.",
+      "common_mistakes": [
+        "Launching a membership before building an audience. Without at least 2,000 email subscribers or a highly engaged social following, you will not have enough founding members to create community momentum. Build the audience first at rung 4.",
+        "Making the platform purely on-demand with no live interaction. A library of dance videos competes with free YouTube content. The live classes, community feedback, and personal interaction from YOU are what justify the subscription. STEEZY works because it has 150+ instructors and 1,500+ classes. As a solo instructor, your personal presence is the differentiator.",
+        "Trying to build custom technology. Use existing platforms (Circle, Mighty Networks, Teachable, Kajabi, Skool). The tech is solved. Your unique value is the teaching, the choreography, and the community. Do not spend months building an app when you could spend that time creating classes.",
+        "Pricing too low. At $5-10/month you need massive volume to make meaningful revenue. At $20-30/month you need 200-500 members for a solid income. STEEZY, DNCR, and DancePlug all price at $20-25/month. This is the proven range for dance education memberships.",
+        "Neglecting the community element. Dance is social. Dancers want to share progress, get feedback, and connect with other dancers. Build community features (challenges, progress sharing, member spotlights, practice partners) into the membership. This is what keeps members beyond the first month."
+      ],
+      "acquisition": "Your content audience (rung 4) is the primary funnel. Social media followers become email subscribers via free class or challenge. Email subscribers become membership trial users. Trial users who experience a live class and community convert to paying members. Additionally, your in-person workshop and intensive attendees (rung 3) become online members who want to continue learning between live events. The funnel works both ways: online members travel to attend your in-person workshops, and workshop attendees join the online community. This creates a flywheel that STEEZY and 1MILLION both leverage: online platform awareness drives in-person workshop attendance, and vice versa.",
+      "pricing": {
+        "monthly_membership": "$20-30/month for class library + live weekly classes + community",
+        "annual_plan": "$180-300/year (2 months free incentive)",
+        "premium_tier": "$50-75/month for membership + monthly private feedback or small group",
+        "standalone_course": "$97-297 one-time (entry product that feeds the membership)",
+        "revenue_at_scale": "200 members at $25/month = $5,000/month. 1,000 members = $25,000/month. STEEZY at $19M/yr with 150+ instructors shows the platform ceiling."
+      },
+      "unique_to_career": "Dance memberships have a retention advantage: dance is a practice, not a destination. Unlike tutoring (where you pass the exam and leave) or PT (where the injury heals), dance practice is lifelong. Members who love dancing will stay for years, not months. Additionally, dance memberships can serve multiple demographics simultaneously: teens learning choreography, adults doing dance fitness, competition dancers drilling technique, and hobbyists learning social dances. This breadth of audience is wider than yoga or PT memberships. The challenge is filming high-quality dance content (you need good mirrors, lighting, sound, and camera angles), but the production investment pays off across hundreds or thousands of members."
+    },
+    "5_to_6": {
+      "rung_from": "membership",
+      "rung_to": "certification",
+      "actions": [
+        "Document your teaching methodology into a replicable system. What is YOUR warm-up sequence? YOUR method for breaking down choreography? YOUR approach to building musicality? YOUR system for managing a class of mixed levels? This is your intellectual property. It is what makes your classes different from every other dance instructor's.",
+        "Build a 'Train the Instructor' certification program ($2,000-5,000 per trainee). Include your teaching methodology, class management framework, choreography creation process, music selection principles, marketing and business templates, and a practicum where trainees teach observed classes. Zumba charges $225-400 for basic training plus $40-50/month for the instructor network. Your specialised method certification should command $2,000-5,000.",
+        "Start with a beta cohort of 5-8 trainees at 50% price. Certify them, have them teach classes using your method, and document their student outcomes. Use those results to market the full-price program. Zumba built 100,000+ certified instructors globally using this model.",
+        "Create a recurring revenue component: a monthly instructor network ($40-75/month) that provides new choreography, music playlists, class plans, marketing materials, and community support. Zumba's ZIN generates $50M+ annually in recurring revenue from this model alone. This is where the real scale happens.",
+        "Consider licensing your method to studios. Studio licensing ($1,000-5,000/year per studio) allows studios to offer 'Your Method' branded classes. This scales without you teaching. Zumba licenses to fitness facilities worldwide. 305 Fitness licenses its dance cardio format to other cities.",
+        "Build quality control into the certification. Require annual renewal, continuing education, and periodic observation. If certified instructors deliver poor experiences, your brand suffers. The certification must maintain standards to maintain value."
+      ],
+      "time_estimate": "12-24 months to design, beta, and launch the certification program. Building to 50+ certified instructors typically takes 2-3 years. Zumba took over a decade to reach 100,000+ instructors globally. Building the instructor network to meaningful recurring revenue ($10K+/month) takes 2-4 years of consistent certification cohorts and community building.",
+      "common_mistakes": [
+        "Trying to certify others before you have a documented, proven method. If you cannot articulate what makes your teaching approach distinct and show results from students trained in your method, you are not ready to certify. The method must exist as a system, not just 'how I teach.'",
+        "Copying the Zumba model without understanding why it works. Zumba's $225 price point works because of massive brand awareness and volume (100K+ instructors). Your niche certification at $2,000-5,000 works because of depth, specialisation, and community. These are different models for different scales.",
+        "Not including business training in the certification. Dance instructors who get certified in your method also need to know how to find students, price classes, and market themselves. The business component is what makes your certification valuable beyond just dance technique.",
+        "Skipping the ongoing support and community. A one-time certification without continued support produces instructors who gradually drift from your method and eventually stop identifying with your brand. The monthly network (new choreography, music, class plans) is what maintains the relationship and recurring revenue.",
+        "Pricing too low because you feel unqualified to train other teachers. If you have 5+ years of teaching experience, a proven methodology, and documented student outcomes, your certification has genuine value. The AMA Train the Trainer charges $2,895. Zumba generates billions from their ecosystem. Your specialised method certification at $2,000-5,000 is fair."
+      ],
+      "acquisition": "Your membership community (rung 5) is the primary source of certification candidates. Members who love your method and want to teach it are your first cohort. Your content audience includes aspiring dance instructors who want to replicate your success. Studio owners looking for structured class formats are institutional buyers. Dance conventions and conferences (Dance Teacher Summit, DancerPalooza, World of Dance) are channels for reaching prospective trainees. Social media content showing certified instructors teaching and succeeding is the strongest long-term marketing. Zumba's model proves the ceiling: $225 certification + $40-50/month network x 100,000+ instructors = billions in ecosystem revenue.",
+      "pricing": {
+        "individual_certification": "$2,000-5,000 per trainee for 4-8 week training program",
+        "instructor_network_monthly": "$40-75/month for new choreography, music, class plans, community",
+        "annual_renewal": "$200-500/year for continued certification and updated materials",
+        "studio_licensing": "$1,000-5,000/year per studio to offer branded classes",
+        "certification_cohort": "8 trainees at $3,000 each = $24,000 per cohort, 3-4 cohorts per year",
+        "franchise_model": "$10,000-50,000 per territory (Zumba-style full brand licensing)"
+      },
+      "unique_to_career": "Dance certification has the clearest franchise precedent of any experience career. Zumba built a global empire: $225 certification + $40-50/month instructor network x 100,000+ instructors. 305 Fitness licenses its format to other cities. Jazzercise operates as a franchise model. No yoga certification, PT certification, or tutoring certification has achieved this scale of recurring revenue from an instructor network. The key insight: in dance, the choreography and music refresh constantly (new songs, new moves, new trends), which creates natural demand for ongoing instructor support. Yoga poses do not change. SAT math does not change. But dance trends change every month, which means your certified instructors NEED your monthly content to stay current. This built-in obsolescence of choreography is the engine that drives certification recurring revenue in dance."
+    }
+  },
+  "unique_vs_other_careers": "Dance is uniquely visual and viral in a way tutoring, yoga, and PT are not. A 60-second choreography clip can reach millions overnight, which no other experience career can match. This means: (1) the content rung can arrive earlier and faster than the ladder suggests, (2) performance and choreography are separate revenue streams that exist alongside teaching, (3) the competition circuit creates a prestige economy that drives private coaching demand, (4) music industry connections (backup dancing, music videos, artist tours) provide income that feeds back into teaching credibility, (5) studio rental vs pop-up vs outdoor class models mean lower overhead than yoga studios. The downside: dance careers have high physical demands and shorter peak performance windows, so the ladder transition to content/membership/certification is not optional, it is a career longevity strategy."
+}

@@ -1,0 +1,219 @@
+{
+  "career_id": "game-designer",
+  "ladder_type": "service",
+  "ladder_note": "Classified as service ladder but fundamentally PRODUCT-FIRST. Rungs 0-2 are survival mechanisms while building toward Rung 3 (ship your own game). Revenue is feast-or-famine, not linear. The service ladder is inverted: you build speculatively and sell second. Most indie devs treat contract work as runway, not a career destination.",
+  "sources": [
+    "Thomas Brush (YouTube 500K+, Pinstripe/Neversong, Full Time Game Dev course — 4,500 students, ~$2-3.5M gross course revenue)",
+    "Pirate Software / Thor (YouTube/Twitch 1M+, ex-Blizzard/Amazon/DOE, Heartbound — Kickstarter 385% funded)",
+    "Jonas Tyroller (YouTube, Thronefall 1M+ copies sold, ISLANDERS ~750K units, Grizzly Games 2-person studio)",
+    "Chris Zukowski (howtomarketagame.com, Steam wishlist conversion research, 160-game sales survey dataset)",
+    "Extra Credits (YouTube 3.5M+, game design education)",
+    "Brackeys (YouTube 5M+, retired — free tutorial model, ad-revenue funded)",
+    "GDC 2025 Game Industry Salary Report (median $129K across game roles, $104K game designer)",
+    "Valve GDC 2026 Presentation (5,863 games earned $100K+ in 2025, indie = 25% of Steam revenue)",
+    "IndieGuild 2026 Hiring Guide (freelance rates by engine and specialization)",
+    "Generalist Programmer 2026 (Unity Asset Store revenue guide, freelance rate surveys)"
+  ],
+  "source_urls": [
+    "https://howtomarketagame.com/2024/10/07/what-jonas-tyrollers-games-reveal-about-the-steam-algorithm/",
+    "https://gamemaker.io/en/blog/pirate-software-indie-game-development-heartbound",
+    "https://www.gamedeveloper.com/business/thor-pirate-software-leaving-aaa-to-go-indie",
+    "https://medium.com/@only.facts/thomas-brush-and-the-full-time-game-dev-bcd9a5753469",
+    "https://courseflix.net/course/full-time-game-dev",
+    "https://indiemakerlist.com/p/jonas-tyroller/",
+    "https://indiemakerlist.com/revenue/thronefall/",
+    "https://newsletter.pragmaticengineer.com/p/thronefall",
+    "https://www.steampageanalyzer.com/blog/how-much-do-indie-game-developers-make",
+    "https://www.steampageanalyzer.com/blog/indie-game-revenue-data",
+    "https://www.steampageanalyzer.com/blog/how-many-wishlists-before-launch",
+    "https://www.steampageanalyzer.com/blog/indie-game-development-costs",
+    "https://gamedevreports.substack.com/p/how-to-market-a-game-steam-wishlists",
+    "https://flockbay.com/blog/wishlist-conversion-rate/",
+    "https://flockbay.com/blog/steam-next-fest-wishlists/",
+    "https://indieguild.dev/guides/how-much-does-it-cost-to-hire-a-game-programmer/",
+    "https://generalistprogrammer.com/tutorials/unity-asset-store-selling-guide-revenue",
+    "https://generalistprogrammer.com/freelance-game-development",
+    "https://www.gameindustrycareerguide.com/video-game-designer-salary/",
+    "https://indiegamepublishing.com/",
+    "https://practicalmedia.io/article/what-revenue-share-models-work-best-for-indie-game-publishing",
+    "https://voxbooster.com/blog/steam-next-fest-demo-statistics-2026/",
+    "https://voxbooster.com/blog/steam-wishlist-conversion-statistics-2026/",
+    "https://app.cinevva.com/guides/kickstarter-for-indie-games",
+    "https://beacondigitalpr.com/indie-game-statistics-2026",
+    "https://notebookcheck.net/Indie-games-accounted-for-25-of-Steam-s-revenue-in-2025.1189429.0.html",
+    "https://www.strayspark.studio/blog/fab-marketplace-12-month-retrospective-seller-2026",
+    "https://andrewvish.com/sell-3d-assets-on-fab/"
+  ],
+  "unique_vs_other_careers": "Game design is the only service-ladder career where the service rungs exist to fund a speculative product. In every other service career (copywriter, web dev, designer), the client work IS the business. In game design, client work is runway for the real goal: shipping your own game. This creates four structural differences no other career shares. First, revenue follows an extreme power law: the mean-to-median gap on Steam is 410:1, with the top 1% of paid games capturing 85% of all estimated revenue. The median Steam release earns ~$1,136 lifetime gross; the top 4% exceed $1M. No other career has this distribution. Second, the product is speculative: you invest 1-5 years of full-time work before seeing a single dollar, with no guarantee of return. A copywriter gets paid per project; a game designer builds the whole product first, then hopes someone buys it. Third, genre selection determines ~90% of commercial outcome (Jonas Tyroller's analysis): a mediocre game in a popular, underserved genre outearns a brilliant game in an oversaturated one. Marketing skill matters, but picking what to build matters more. Fourth, the employed-to-indie income gap is the largest of any creative field: salaried game developers earn a median $129K/yr (GDC 2025), while the median solo indie dev earns effectively nothing from their games, and even successful full-time solo devs average ~$33K/yr after deductions on a 2.5-year project cycle.",
+  "revenue_reality": {
+    "median_steam_first_year": "$249 (Gamalytic 2025), $1,728 (WeLoveIt 2026 — methodological differences)",
+    "median_lifetime_gross": "$1,136 (2019 cohort tracked forward), $3,482 (2026 model, games with 1+ review)",
+    "average_gross_skewed_by_hits": "$358,900 (mean-to-median ratio ~410:1)",
+    "top_1_pct_captures": "85% of all estimated Steam revenue",
+    "top_4_pct_threshold": "$1M+ lifetime gross",
+    "games_earning_100k_plus_2025": 5863,
+    "games_earning_1m_plus_2025": "~300",
+    "total_indie_steam_2025": "$4.4B (25% of platform revenue — highest indie share ever recorded)",
+    "steam_cut": "30% (drops to 25% after $10M, 20% after $50M)",
+    "revenue_to_income_waterfall": "For a $100K gross game: minus 12% refunds ($88K) → minus Steam 30% ($61.6K) → minus $10K direct costs ($51.6K) → minus 25-30% taxes (~$37K). Over a 2-year project: ~$18,500/yr personal income.",
+    "wishlist_conversion_decline": "2023-2025 games convert at 0.22 sales per wishlist in month one, down from 0.45 for 2020-2022 games (Chris Zukowski, 160-game dataset). Wishlists have become bookmarks, not purchase intent.",
+    "second_game_advantage": "A studio's second game sells ~40% better on average. Studios reinvesting 40%+ of first-game profits see 2.5x revenue uplift on title two."
+  },
+  "pricing_benchmarks": {
+    "hourly_rates": "Unity junior: $20-40/hr. Unity mid: $40-70/hr. Unity senior: $70-120+/hr. Unreal junior (Blueprint): $30-50/hr. Unreal mid (C++/Blueprint): $50-90/hr. Unreal senior: $90-160+/hr. Godot: 10-20% below Unity rates. Multiplayer/netcode specialist: $60-150+/hr. Console optimization: $120-250/hr. Tools/pipeline engineering: $70-140/hr. US custom code median: $135/hr (IndieGuild 2026). Marketplace rates (Fiverr/Upwork) run 40-60% lower: $15-75/hr. Eastern Europe/LATAM: 30-50% below US rates for equivalent skill.",
+    "project_rates": "Prototype/game jam polish: $5,200-24,000. Vertical slice: $16,250-60,000. Full indie game (outsourced): $50K-500K depending on scope. Port to Nintendo Switch (small 2D): $15-40K, 6-10 weeks. Port to Switch (mid-size Unity/Unreal): $80-150K, 3-5 months plus 4-8 weeks certification. Port PC to PS5/Xbox: high five to six figures, 3-4 months.",
+    "retainer_rates": "Ongoing dev contract: $3-10K/mo. Senior specialist retainer: $8-15K/mo. Port specialist: $5-15K per port. Studio-on-call (10-20 hrs/month guaranteed): $2-5K/mo. Publisher-funded ongoing: varies by deal, typically milestone-based.",
+    "productized_services": "Game shipping is the product. Bottom 50% of Steam releases: under $1K lifetime. Median: $1,136-3,482. Top 25%: $10K-100K. Top 10%: $100K-1M (enough for one modest salary across development). Top 4%: $1M+. Top 1%: $7M+. Kickstarter average funded indie game (2025): ~$58K from 443 funded projects. Publisher advance average (2026): $602K (median $300K), with 57.9% developer revenue share.",
+    "digital_products": "Unity Asset Store assets: hobbyist $50-200/mo (1-3 assets), active publisher $200-1K/mo (5-15 assets), part-time pro $1-5K/mo (10-30 assets), full-time $5-15K/mo (20-50+ assets), top publisher $15-50K+/mo (50+ assets or flagship tools). Fab/Unreal Marketplace: 88/12 split (seller favor), top-tier sellers see 40-80% revenue lift vs old Unreal Marketplace, new sellers take 3-6 months to gain traction. Asset pricing: editor tools $15-80+ (highest margin), 3D models $5-50, shaders/VFX $10-40, game templates $20-100+. Publishers with 10+ assets earn 3.7x more than those with under 5. Game dev courses: $200-800 (self-paced), Thomas Brush Full Time Game Dev: $497-797, 4,500 students.",
+    "content_income": "YouTube ad revenue for game dev channels: $500-2K/mo at 50-100K subscribers. Patreon/Ko-fi for devlog supporters: $200-5K/mo (median game dev Patreon creator: ~$96/mo; top 500-2000 patron creators: $2.5-20K/mo). TikTok devlogs: zero direct income but most reliable free wishlist channel in 2026 (50K views at 1% conversion = 500 wishlists per video). Twitch game dev streaming: $200-2K/mo at 100-500 average viewers.",
+    "agency_benchmarks": "Indie studio (2-5 people): typical revenue ~$1M per shipped title if successful. 6-person US team costs $60-80K/month in salaries alone. Studio survival: only 2.99% of 2025 Steam releases reached 1,000 reviews. Publisher deals: Devolver-style 50/50 split until recoup then 70/30 dev-favored; average publisher advance $300K-600K with 6-7 year terms. Multi-platform (Steam + Switch + PS + Xbox) adds 30-80% revenue vs Steam-only. Studio second game averages 40% better sales than first."
+  },
+  "rung_transitions": {
+    "0_to_1": {
+      "rung_from": "employed",
+      "rung_to": "freelance_project",
+      "actions": [
+        "Build a portfolio of 3-5 shipped game jam games (Ludum Dare, GMTK Jam, Global Game Jam). Thor (Pirate Software): 'Make something small first to learn how to make a game, how to launch a game, what works, and how to run a community, which can all happen in about a month with a small title.'",
+        "Pick ONE specialization for contract work: Unity programmer, Unreal C++ developer, 2D artist, level designer, audio designer, shader/VFX artist. Generalist 'game designer' freelancers get hired last. Specialists get hired first.",
+        "Ship at least one small finished game on itch.io. Completeness beats ambition every time. Thor's first game, Champions of Breakfast, wasn't a financial success but taught him everything about running a studio.",
+        "Join game dev Discord servers, IndieGuild, Hitmarker, and /r/gameDevClassifieds for contract opportunities. Network at game jams, not job boards. Former studio colleagues are your warmest leads.",
+        "Start a devlog from day one, even before you have a 'real' project. Jonas Tyroller started his YouTube channel in 2018 around ISLANDERS and it became his permanent audience-building infrastructure.",
+        "If currently employed at a studio: use the salary as runway. Thomas Brush worked at a marketing agency for 3 years while building Pinstripe in lunch hours and evenings. The overlap method works in game dev just as it does in every other service career.",
+        "Learn Git, CI/CD, and professional project management. Studios hiring contractors need people who slot into existing pipelines, not solo cowboys who keep everything on their desktop."
+      ],
+      "time_estimate": "2-6 weeks to first contract with a strong portfolio and specialization. 2-4 months from scratch if you have transferable programming/art skills. 6-18 months to get hired at a studio if going the employed route first. The GDC 2025 survey shows junior game designers start at $45-75K employed, so the employed path provides stable runway while you build toward indie.",
+      "common_mistakes": [
+        "Applying with unfinished projects. One shipped game beats three impressive prototypes. Studios and clients hire people who finish things.",
+        "Trying to be a 'full-stack game dev' as a freelancer. Specialize to get hired. 'Unity gameplay programmer' converts; 'game developer' does not.",
+        "Working for rev-share on someone else's game. Almost always pays zero. If someone can't pay upfront, their project likely won't ship or sell.",
+        "Thinking you need a game design degree. Portfolio beats credentials. Thor went from QA to game dev to founding Pirate Software without a game design degree. Jonas Tyroller studied media informatics, not game design.",
+        "Starting with Unreal when Unity has 3x the freelance market volume. Unless you specifically want AAA-adjacent work, Unity opens more doors for contract work.",
+        "Ignoring the employed path entirely. 85% of AAA staff earn over $100K vs ~50% at indie studios (GDC 2025). A studio job teaches you production, teamwork, and ships product on your resume."
+      ],
+      "acquisition": "IndieGuild job board, Hitmarker, game dev Discord servers (Unity, Godot, Unreal communities), /r/gameDevClassifieds, game jam networking (Ludum Dare connects you to people who ship). Former studio colleagues if you have AAA/AA experience. Avoid Fiverr for primary acquisition (rates bottom out at $8-15/hr) but it can work for asset-specific gigs if priced appropriately.",
+      "pricing": "Unity dev junior: $20-40/hr. Mid: $40-70/hr. Senior: $70-120+/hr. Unreal junior: $30-50/hr. Mid: $50-90/hr. Senior: $90-160+/hr. Multiplayer/netcode (specialist premium): $60-150+/hr. First projects: take $30-50/hr to build portfolio, then raise once you have shipped references. Project-based: prototype $5-24K, vertical slice $16-60K. Never charge hourly for large scopes; estimate hours, add 30% buffer, quote fixed.",
+      "unique_to_career": "Most indie devs skip this rung or treat it as temporary. The goal is Rung 3 (your own game), not building a client book. Contract work is runway, not the destination. This makes game design fundamentally different from web development or copywriting where the freelance client work IS the career. Here, every contract dollar is measured against one question: does this buy me more months to work on my own game?"
+    },
+    "1_to_2": {
+      "rung_from": "freelance_project",
+      "rung_to": "retainer",
+      "actions": [
+        "Become indispensable to one studio by developing a rare specialization: porting, optimization, shader work, procedural generation, multiplayer netcode, or console certification expertise. These skills are hard to replace and justify a retainer.",
+        "Build relationships with indie publishers (Devolver, Annapurna, Team17, Raw Fury) who regularly use contract developers for porting, QA, and supplementary development across their roster.",
+        "Negotiate monthly hour guarantees rather than per-project pricing. A retainer of $3-10K/month with 15-20 guaranteed hours gives you income predictability AND protected time for your own game.",
+        "START YOUR OWN GAME ON THE SIDE. This is the whole point of having retainer stability. Thomas Brush built Pinstripe in lunch hours over 3 years while employed. The retainer buys you the same stability with more flexibility.",
+        "Cap retainer hours explicitly (e.g., 60-80 hrs/month max) to prevent scope creep from consuming all your creative energy. The retainer funds the game; it must not replace the game."
+      ],
+      "time_estimate": "3-6 months from Rung 1 if you deliver well and specialize. Console porting specialists can reach retainer status in 2-3 months due to scarcity. Generic Unity developers take longer because supply is high.",
+      "common_mistakes": [
+        "Getting comfortable in the retainer and never starting your own game. This is the trap. The retainer is a tool, not a destination.",
+        "Letting the retainer eat all your creative energy so your own project stalls. Thomas Brush explicitly warns that the majority of his indie career was 'just scraping by' because balancing paid work and personal projects is genuinely hard.",
+        "Not negotiating scope limits. Retainer clients expand demands over time. Document hours monthly and enforce boundaries.",
+        "Thinking you need to quit the retainer before starting your game. You don't. The overlapping period is the whole strategy.",
+        "Taking publisher retainers with terms that claim IP rights over your personal projects. Read every contract. Some publishers include clauses covering 'work created during the term' that could trap your side project."
+      ],
+      "acquisition": "Referrals from Rung 1 clients who don't want to lose you. Becoming the specialist nobody else can replace (console porting, Unreal optimization, procedural generation). Publisher networks (Devolver, Annapurna, Team17 all use contract devs across their roster). Studio-side contacts from game jams and industry events. The game dev industry is small enough that reputation compounds quickly.",
+      "pricing": "Ongoing contract: $3-10K/mo (15-40 hrs). Senior specialist retainer: $8-15K/mo. Port specialist: $5-15K per port (small 2D to Switch: $15-40K; mid-size Unity/Unreal: $80-150K). Console optimization specialist: $120-250/hr. Multiplayer netcode: $60-150/hr. The key metric is effective hourly rate after accounting for guaranteed minimums vs actual hours worked.",
+      "unique_to_career": "The retainer IS your game development runway. Unlike service careers where the retainer is the goal, here the retainer funds the real goal: Rung 3. This creates a psychological tension unique to game design: every hour on retainer work is an hour not spent on your game, but every dollar from the retainer buys freedom to work on your game. Managing this tension without burning out is the core skill of this rung."
+    },
+    "2_to_3": {
+      "rung_from": "retainer",
+      "rung_to": "productized",
+      "actions": [
+        "SCOPE RUTHLESSLY. Your first commercial game should be small enough to finish in 6-12 months alongside retainer work. Jonas Tyroller: 'Do NOT turn your game into building a game engine.' ISLANDERS was built in 6 months by 3 people and sold ~750K units. Thronefall was 2 people over 3 years and hit 1M+ copies.",
+        "Choose your genre strategically. Jonas Tyroller's analysis: genre selection determines ~90% of commercial outcome. Discovery Queue drives over 50% of store page views, and Steam's algorithm rewards audience fit more than marketing spend. A mediocre game in an underserved genre outearns a brilliant game in an oversaturated one.",
+        "Put your Steam page up 6-12 months before launch and start collecting wishlists immediately. You need 7,000-10,000 wishlists for a viable launch, 50,000+ for a strong one. But wishlists now convert at 0.22 sales/wishlist in month one (down from 0.45 pre-2023), so aim higher than historical benchmarks suggest.",
+        "Enter Steam Next Fest with a polished demo. Median game gains 806 wishlists during the week; top 10% gain 28,400. The rule of thumb: Next Fest roughly doubles your existing wishlist count. The '2,000 wishlist cliff' means you need at least 2,000 wishlists before the fest starts working for you.",
+        "Build a Discord community of 500+ people who will playtest, give feedback, and champion your game before launch. This community becomes your launch-day signal boost and ongoing word-of-mouth engine.",
+        "Have 6+ months of living expenses saved OR maintain part-time retainer work through launch. The revenue waterfall is brutal: a $100K gross game yields only ~$37K after refunds, Steam's cut, costs, and taxes.",
+        "Use the itch.io-first pipeline if applicable: jam game prototype on itch.io, validate interest, expand to Steam. Vampire Survivors had a development budget estimated under $1,500 and generated tens of millions.",
+        "Consider Kickstarter for funding and audience validation. Average funded indie game Kickstarter in 2025: ~$58K across 443 funded projects. Thor's Heartbound Kickstarter hit 385% of goal. But only ~32% of video game Kickstarters historically succeed."
+      ],
+      "time_estimate": "1-5 years. Small focused game (solo, full-time): 3-9 months. Average indie: 18 months. Ambitious solo: 3-5 years. Part-time alongside retainer: double all estimates. Jonas Tyroller's ISLANDERS: 6 months (3 people). Thronefall: 3 years (2 people). Thomas Brush's Pinstripe: 5 years part-time. The distribution of outcomes is what matters: top 10% of Steam releases gross enough for one modest salary across development; bottom 50% earn under $1K lifetime.",
+      "common_mistakes": [
+        "SCOPE CREEP IS THE #1 KILLER. Jonas Tyroller lost 4 years on Will You Snail? (solo, platformer, technically impressive) which sold ~115K units. Thronefall (2 people, 3 years, strategy/builder) sold 1M+. The difference was genre fit and scope discipline, not quality.",
+        "Not marketing until the game is done. Thomas Brush: 'Marketing and promotion are more than half of the equation.' Chris Zukowski's data shows wishlist accumulation needs 6-12 months of runway before launch.",
+        "Picking a genre based on personal passion without checking commercial viability. Platformers and narrative adventure games are oversaturated. Strategy, roguelike, and simulation genres have better median outcomes per release.",
+        "Building in a vacuum with no playtesting or community feedback until launch day. The Discord community exists for feedback, not just hype.",
+        "Spending 3 years on the game and 3 hours on the Steam page. Your store page is a sales page. Screenshots, trailer, description, and tags determine whether Steam's algorithm shows you to anyone.",
+        "Launching without sending keys to 200+ relevant YouTubers and streamers. Influencer coverage drives 35%+ of indie wishlists.",
+        "Ignoring the revenue waterfall. $100K gross = ~$18.5K/yr personal income on a 2-year project. Plan your runway accordingly.",
+        "Not entering Steam Next Fest. It is the single highest-ROI marketing event for indie devs with a demo ready."
+      ],
+      "acquisition": "TikTok devlogs (most reliable free wishlist channel in 2026 — 50K views at 1% conversion = 500 wishlists from a single video). YouTube devlogs (long-term compounding, 35%+ of indie wishlists from creator coverage). Steam Next Fest demos (median 806 wishlists, top 10% 28,400). Reddit genre communities (/r/roguelikes, /r/IndieGaming, /r/BaseBuildingGames). Discord community as launch amplifier. Twitter/X #indiedev #screenshotsaturday. Press/influencer key distribution (200+ keys minimum). Steam Discovery Queue (drives 50%+ of store page views for well-tagged games). Wishlist conversion at launch: 0.22 sales per wishlist month one (2023-2025 data).",
+      "pricing": "Bottom 50% of Steam releases: under $1K lifetime. Median: $1,136-3,482. 80th percentile: ~$34K. 90th percentile: ~$198K. 96th+: $1M+. Top 1%: $7M+. Price your game at $10-20 for typical indie scope. Games under $5 are hard to market; games over $20 need substantial content to justify. Early Access launch at a lower price with planned increase works (Thronefall used this). Publisher deals: average advance $300-600K, 57.9% developer revenue share post-recoup, 6-7 year terms.",
+      "unique_to_career": "This is NOT like getting a new client. This is a speculative product launch with 1-5 years of uncompensated labor at risk. No other service ladder career has this risk profile. A web developer's worst case is a bad project that still pays $5K. A game designer's worst case is 3 years of work that earns $200 lifetime. The upside is equally disproportionate: a hit game generates years of passive revenue from catalog sales, and your second game sells 40% better on average because you have an audience and Steam algorithm history."
+    },
+    "3_to_4": {
+      "rung_from": "productized",
+      "rung_to": "content",
+      "actions": [
+        "Document your game development journey on YouTube with storytelling-driven devlogs, not just technical tutorials. Jonas Tyroller started documenting in 2018 and by the time Thronefall shipped, 'the channel had already paid for itself through ad revenue while building the audience that would buy the game.'",
+        "Post TikTok/Shorts clips of satisfying game mechanics. This is the most reliable free marketing channel in 2026: short 30-90 second clips regularly drive 5,000-50,000 views with zero ad spend. Even modest viral clips convert to Steam wishlists.",
+        "Stream development on Twitch. Builds parasocial connection with future players and generates modest income ($200-2K/mo at 100-500 average viewers). Thor (Pirate Software) built his entire community through Twitch before YouTube exploded.",
+        "Post game dev GIFs on Twitter/X with #indiedev #gamedev #screenshotsaturday. The indie dev Twitter community is tight-knit and amplifies good work.",
+        "Build a Patreon/Ko-fi for devlog supporters. Realistic range: $200-5K/mo. Median game dev Patreon creator earns ~$96/mo, but established creators with 500-2,000 patrons at $5-10/tier earn $2.5-20K/mo. Ko-fi takes 5% vs Patreon's 10%.",
+        "Use the content to build wishlists for your NEXT game while your current one sells on catalog. The devlog is simultaneously entertainment, wishlist-building machine, and income stream."
+      ],
+      "time_estimate": "6-14 months to meaningful income ($200-800/mo). 2+ years to a channel that materially impacts game sales. Jonas Tyroller's channel took 4+ years to become a significant wishlist contributor. Best practice: start the devlog from day one of Rung 3 so by the time the game ships, you have 2+ years of content history. Thomas Brush posted near-daily for years before his Full Time Game Dev course became the actual revenue engine.",
+      "common_mistakes": [
+        "Making content only other game devs watch. Too-technical devlogs attract developers, not players. Show the GAME being fun, not the code being clever.",
+        "Devlogging a game that never ships. Audience loses faith after year 2 without a release. Thor warns: ship something small and real rather than documenting an eternal work-in-progress.",
+        "Prioritizing content polish over game development. The game IS the content's reason to exist. If the game stalls, the content loses its soul.",
+        "Not showing the game early enough out of fear of showing unfinished work. Early, ugly gameplay clips often perform better than polished trailers because they feel authentic.",
+        "Overestimating YouTube's direct wishlist contribution. Chris Zukowski's analysis of Jonas Tyroller's data: 'Can a YouTube channel ensure a reasonable baseline of wishlists? Yes. Is it the most efficient way? Hell, no.' YouTube builds brand, not launch spikes."
+      ],
+      "acquisition": "TikTok (viral potential for satisfying game clips, strongest free wishlist channel). YouTube algorithm (devlogs, tutorials, postmortems — long compounding tail). Twitter/X #indiedev community (tight-knit, amplifies authentic work). Reddit /r/gamedev, /r/IndieGaming, genre-specific subreddits. Twitch game dev streaming (smaller but highly engaged audience). Steam Discovery Queue continues driving sales on shipped games while content builds audience for the next one.",
+      "pricing": "YouTube ad revenue: $500-2K/mo at 50-100K subscribers for game dev content. Sponsorships from game tools (Unity, engine middleware, hosting): $500-3K/episode at scale. Patreon/Ko-fi: $200-5K/mo (varies enormously with audience size). Twitch: $200-2K/mo at 100-500 avg viewers. The real value is not content income itself but the audience that purchases your next game and future digital products. Jonas Tyroller's YouTube channel paid for itself through ad revenue, but the real ROI was 200K+ wishlists on Thronefall.",
+      "unique_to_career": "In game dev, content builds your LAUNCH INFRASTRUCTURE. The devlog is simultaneously entertainment and a wishlist-building machine for your next game. Every other service career's content strategy sells services. Game dev content sells a future product that doesn't exist yet. Additionally, game dev content has an inherent visual advantage: satisfying mechanics, before/after comparisons, and time-lapse builds are inherently watchable in a way that 'writing copy' or 'doing consulting' never will be."
+    },
+    "4_to_5": {
+      "rung_from": "content",
+      "rung_to": "digital_product",
+      "actions": [
+        "Package tools and systems you built for your own game as Unity Asset Store or Fab (Unreal) marketplace products. The Asset Store generates $100M+/yr for creators. Publishers with 10+ assets earn 3.7x more revenue than those with under 5 — build a catalog, not a single product.",
+        "Create game dev courses on your own platform (Teachable, Kajabi) rather than Udemy. Thomas Brush's Full Time Game Dev course: $497-797 per student, 4,500 students, estimated $2-3.5M gross from one flagship course. Credibility requires shipped games — you must have Rung 3 behind you before anyone trusts your course.",
+        "Sell game asset packs on itch.io, Unity Asset Store, or Fab. Pricing sweet spots: editor tools $15-80+ (highest margin), 3D models $5-50, shaders/VFX $10-40, game templates $20-100+. Fab's 88/12 split (seller favor) beats Unity's 70/30.",
+        "Build game design templates, GDD templates, production planning tools, or shader packs. Sell tools that solve problems you personally encountered — that authenticity creates the best products.",
+        "Target $1-5K/mo in asset income as a base. Realistic path: 10-30 assets at $200-800/mo each in the first year, scaling to $1-5K/mo as the catalog compounds. Full-time asset publishers with 20-50+ assets reach $5-15K/mo.",
+        "Price assets appropriately. $5 assets attract low-quality buyers with endless support requests. $30-50 assets attract serious developers who value their time. Editor tools and comprehensive systems at $40-80+ have the best margin-to-support ratio."
+      ],
+      "time_estimate": "3-6 months to create first asset pack or course. 12-18 months to reach $3-5K/mo passive income with an established audience. The audience from Rung 4 is critical: Thomas Brush's course revenue dwarfs his game revenue, but the course only works because the games provided credibility and the YouTube channel provided the audience.",
+      "common_mistakes": [
+        "Creating assets nobody needs. Build what YOU needed and couldn't find during your own game development. That is the validation.",
+        "Underestimating support burden. Asset buyers ask questions endlessly. Budget 5-10 hrs/month per popular asset for support, documentation updates, and engine version compatibility.",
+        "Not maintaining assets across engine version updates. Unity and Unreal update regularly; abandoned assets get negative reviews and die.",
+        "Trying to sell a course before you've shipped a game. No credibility without shipped titles. Thomas Brush's course succeeded because Pinstripe and Neversong proved he could ship.",
+        "Selling on Udemy where the race to the bottom means $12.99 courses competing on volume. Udemy keeps 63% of organic sales. Self-hosted courses at $200-800 with smaller audiences generate more revenue and attract more committed students.",
+        "Ignoring Fab (Unreal Marketplace successor). The 88/12 revenue split and cross-engine audience (Unreal, Unity, UEFN, web) make it increasingly competitive with Unity's Asset Store."
+      ],
+      "acquisition": "Unity Asset Store / Fab marketplace (built-in discovery — the marketplace IS the acquisition channel). YouTube channel drives course sales more reliably than any paid advertising. itch.io community for lower-priced assets and experimental tools. Email list built from Rung 4 content is the primary course launch channel. SEO for specific game dev problems ('Unity 2D platformer controller', 'Unreal procedural generation tutorial') drives long-tail discovery. Game jam communities where your tools solve real problems.",
+      "pricing": "Unity Asset Store: 70/30 split. Fab: 88/12 split. Asset pricing: editor tools $15-80+, 3D models $5-50, shaders $10-40, templates $20-100+. Courses: $200-800 self-paced (Thomas Brush: $497-797). Course bundles: $1,000-2,000. Low-ticket entry products: $15-50 as trust builders. Realistic monthly income by tier: hobbyist $50-200/mo, active publisher $200-1K/mo, part-time pro $1-5K/mo, full-time publisher $5-15K/mo, top publisher $15-50K+/mo.",
+      "unique_to_career": "Game dev assets are PHYSICAL TOOLS other developers use in production. A copywriter can't sell their writing process as a product someone else plugs into their workflow. A game developer can sell a '2D platformer controller' or a 'procedural dungeon generator' that another developer drops into their project and ships with. This is genuinely passive income in a way few other creative careers achieve. Additionally, the dual marketplace (Unity Asset Store + Fab) with built-in discovery means you don't need to drive all your own traffic — the platform does acquisition for you."
+    },
+    "5_to_6": {
+      "rung_from": "digital_product",
+      "rung_to": "agency",
+      "actions": [
+        "Start with contractors for specialized skills you lack (audio, art, specific programming needs). A team of 2-5 covers core disciplines for a small studio. Thor (Pirate Software) learned that the studio needs to cover programming, art, audio, and community management at minimum.",
+        "Use revenue from first successful game(s) as runway. Do NOT hire with only one game's revenue. A 6-person US indie team costs $60-80K/month. You need 18-24 months of runway before the next title ships.",
+        "Build a production pipeline before scaling. Small teams (2-3) can operate informally; 5+ people need documented processes, sprint planning, and clear role ownership. Thor: his first game Champions of Breakfast taught him 'everything about running a studio' because it forced him to build processes.",
+        "Pursue publisher deals for marketing support and funding. Devolver-style deal: 50/50 split until recoup, then 70/30 dev-favored. Average publisher advance: $300-600K. This can fund 12-18 months of a small team. But read terms carefully: some publishers claim sequel negotiation rights and 6-7 year terms.",
+        "Launch on multiple platforms (Steam + Switch + PlayStation + Xbox) for revenue diversification. Multi-platform releases add 30-80% revenue vs Steam-only. Console porting costs ($15-150K per platform) are justified by the revenue uplift.",
+        "Keep the team small and ship 1-2 year projects. Studios that survive ship frequently. Studios that die take 4+ years on ambitious titles with no revenue between releases."
+      ],
+      "time_estimate": "2-5 years from first shipped game to sustainable studio. Most studios don't survive to game #3. The survival pattern: studio second game sells ~40% better on average, and studios reinvesting 40%+ of first-game profits into production quality see 2.5x revenue uplift. Typical revenue for a small team (3-15 people) with a successful title: ~$1M. Only 300 games crossed $1M on Steam in 2025.",
+      "common_mistakes": [
+        "Hiring before you have runway. One game's revenue is not enough to fund a team. The revenue waterfall means a $500K gross game yields ~$185K after all deductions over its lifetime. That funds one person for 2-3 years, not a team.",
+        "Hiring too fast during a hit. Revenue tails drop off. The worst time to make permanent hires is during a launch spike when everything feels abundant.",
+        "Losing creative vision when you become 'the manager' instead of 'the creator'. Many successful solo devs are miserable as studio leads because the work changes entirely.",
+        "Taking publisher deals with bad terms out of desperation. 6-7 year terms, sequel rights, and unfavorable recoup structures can trap a studio for a decade.",
+        "Thinking 'studio' means 'bigger games.' Many of the most successful indie studios (Supergiant, Toby Fox/deltarune, ConcernedApe/Stardew Valley) stay small deliberately. Scale the revenue, not the headcount.",
+        "Not planning for the gap between games. With an 18-month development cycle, you need 18 months of runway before any new revenue. Catalog sales from previous titles help but rarely cover a full team's costs."
+      ],
+      "acquisition": "Publisher deals provide marketing infrastructure (Devolver, Annapurna, Team17 handle PR, event presence, influencer outreach for 30-50% revenue). Multi-platform launches (Steam + console) expand addressable market by 30-80%. Event presence (GDC, PAX, Tokyo Game Show, gamescom) for publisher networking and press coverage. Catalog sales from previous titles provide baseline revenue. IP licensing (merch, adaptations) for breakout hits. Your content audience from Rung 4 provides built-in demand for each new release.",
+      "pricing": "Studio revenue targets: 2-5 person studio should target $500K-2M per title to sustain operations. Publisher deals: advance $300-600K, dev share 57.9% average post-recoup. Multi-platform premium: 30-80% revenue uplift for console ports. Team costs: $60-80K/month for a 6-person US team. Break-even: a $1M gross game after the full waterfall (refunds, platform cut, publisher share, costs, taxes) might net the studio $200-400K depending on deal structure. The math only works if you ship consistently every 18-24 months.",
+      "unique_to_career": "Studio = hiring people to build speculative products together. The risk is MUCH higher than a service agency because you pay salaries for months or years before any revenue. A web development agency bills clients monthly and grows linearly. A game studio hemorrhages cash for 18 months and then either hits or misses on launch day. This is why most successful indie studios stay small: a 3-person team can survive a moderate hit, but a 15-person team needs a genuine commercial success every 2 years to stay alive. The studios that thrive treat each game as a portfolio bet, not an all-in gamble."
+    }
+  }
+}

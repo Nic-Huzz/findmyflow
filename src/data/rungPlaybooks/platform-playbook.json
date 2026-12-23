@@ -1,0 +1,246 @@
+{
+  "_description": "Platform-specific content strategy per career type and rung. Complements content-landscape.json (YouTube-focused). This covers Instagram, TikTok, and LinkedIn.",
+
+  "platform_per_rung": {
+    "0_to_1": {
+      "best_platform": "TikTok",
+      "why": "Algorithm distributes based on content quality, not audience size. You can get clients at 24 followers. Each video = one proof of competence.",
+      "action": "Post 1 video/day for 30 days showing your process and results. CTA: DM me or link to free audit.",
+      "evidence": "Chloe Barnes (copywriter) got first client at 24 followers. Video editor built 4 retainers from ~400 followers in 5 months."
+    },
+    "1_to_2": {
+      "best_platform": "Instagram Stories + DMs",
+      "why": "Stories nurture warm audiences. Comment-to-DM flow converts at 5-8%. Too intimate for TikTok's public broadcast model.",
+      "action": "Post behind-the-scenes of client work (with permission), share results, use polls. Stories are where project clients see ongoing value and upgrade to retainers.",
+      "evidence": "Over 90 days, weekly Story arcs create warm audience pipeline. Instagram's DM infrastructure handles the conversion."
+    },
+    "2_to_3": {
+      "best_platform": "Instagram (Carousels + Stories)",
+      "why": "Carousels teach frameworks and processes that justify productized pricing. Stories handle the relationship side.",
+      "action": "Publish productized package details as carousels. Use Stories for client success proof.",
+      "evidence": "Carousels get 9x more saves than single images. Saves are the strongest intent signal on Instagram."
+    },
+    "3_to_4": {
+      "best_platform": "Instagram Carousels + Reels combo (or YouTube for long-form depth)",
+      "why": "Reels bring new people (30.81% reach rate). Carousels convert them into engaged followers (6.8% sales conversion vs Reels 4.2%).",
+      "action": "2 Reels + 1 carousel + 2-3 Story days per week. Three pillars: educational Reels (attract), analytical carousels (prove), raw Stories (connect).",
+      "evidence": "Chris Do gains 10K followers/week at peak via carousels. Dan Koe hit 1.2M followers with carousel-first approach."
+    },
+    "4_to_5": {
+      "best_platform": "TikTok for reach, Instagram for conversion",
+      "why": "TikTok builds audiences fast (Miss Excel: 100K followers rapidly). Instagram converts to purchases (6.8% carousel conversion, link-in-bio tools).",
+      "action": "Build audience on TikTok, convert on Instagram. Launch to email list (built from both platforms).",
+      "evidence": "Kat Norton (Miss Excel) built $2M course business on TikTok. First six-figure month: $105K."
+    },
+    "5_to_6": {
+      "best_platform": "LinkedIn (B2B) + Instagram (social proof)",
+      "why": "Agency clients come from professional networks. LinkedIn for enterprise leads. Instagram as living portfolio.",
+      "action": "LinkedIn thought leadership + case study posts. Instagram shows team, process, results.",
+      "evidence": "Thought leadership posts on LinkedIn generate 6x more engagement than job-related content."
+    }
+  },
+
+  "platform_per_ladder_type": {
+    "service": {
+      "primary": "LinkedIn (B2B clients) + TikTok (early discovery)",
+      "secondary": "Instagram Carousels (authority building)",
+      "conversion_format": "Teardown — fix someone's real problem on camera in 30-60 seconds. Highest-converting format for service freelancers.",
+      "key_stat": "Instagram carousels: 6.8% direct sales conversion vs Reels at 4.2% (62% higher). Carousels get 9x more saves than single images.",
+      "platform_trap": "Posting relatable freelancer memes attracts other freelancers, not clients. The algorithm shows your content to more designers instead of potential clients."
+    },
+    "experience": {
+      "primary": "Instagram Reels (local discovery) + TikTok (viral reach)",
+      "secondary": "Instagram Stories (nurture + booking)",
+      "conversion_format": "30-second vibe check — not 'can I learn from this person?' but 'do I want to be in a room with this person?'",
+      "key_stat": "1,000-5,000 engaged LOCAL followers fills client rosters. Rebecca Faria: 75K followers, 2,300-person waitlist, $480/session.",
+      "platform_trap": "Global viral reach means nothing for local in-person businesses. 847 local followers who live within 10km beats 84,700 random followers.",
+      "special_format": "ASMR content for bodywork is one of the most naturally viral formats on TikTok. The content IS the product preview."
+    },
+    "event": {
+      "primary": "Instagram (conversion engine) + TikTok (discovery engine)",
+      "secondary": "Instagram Stories (urgency + FOMO)",
+      "conversion_format": "Past event footage creates FOMO. UGC from attendees is 10x more persuasive than produced content. The 'remove headphones' reveal for silent disco.",
+      "key_stat": "Instagram Stories: 6-12% ticket conversion rate. Reels: 4-8%. Stories beat Reels for event conversion because ephemeral format creates urgency.",
+      "platform_trap": "Static flyer graphics and 'come to our event' posts don't work. Events sell on atmosphere and FOMO, not features.",
+      "special_format": "Scarcity updates with real numbers ('200 of 300 tickets sold') outperform any sales copy."
+    },
+    "creator": {
+      "primary": "TikTok (audience building) + YouTube (long-form depth)",
+      "secondary": "Instagram (community + monetization)",
+      "conversion_format": "Trending audio + niche expertise. Miss Excel formula: take boring skill, add music/personality, make it 30 seconds.",
+      "key_stat": "TikTok engagement rate 17.96% vs Instagram Reels 8.94%. But Instagram users have 1.7x higher purchase intent.",
+      "platform_trap": "Building audience without conversion infrastructure. A great video with a bio that says 'coffee enthusiast | DM for collabs' converts nothing."
+    }
+  },
+
+  "short_form_breakout_formats": {
+    "teardown": {
+      "description": "Fix someone's real problem on camera in 30-60 seconds. Be kind, be specific, never punch down.",
+      "works_for": ["service"],
+      "platform": "TikTok",
+      "evidence": "Highest-converting format for service freelancers. A copywriter's email teardown (22K views) led to a $3,000 project via DM."
+    },
+    "vibe_check": {
+      "description": "30-second clip showing your energy, coaching style, and personality. The viewer decides 'do I want to be in a room with this person?'",
+      "works_for": ["experience"],
+      "platform": "Instagram Reels",
+      "evidence": "How-to Reels get 2.4x more engagement than promotional posts for yoga/fitness accounts."
+    },
+    "asmr_preview": {
+      "description": "Sensory product preview — the sounds and visuals of bodywork, massage, chiropractic. The viewer almost FEELS the treatment.",
+      "works_for": ["experience"],
+      "platform": "TikTok",
+      "evidence": "#lymphaticdrainage has 425M+ TikTok views. Global searches up 500% in 4 years. Created demand for services people didn't know existed."
+    },
+    "fomo_footage": {
+      "description": "Past event footage showing atmosphere, crowd energy, sold-out moments. UGC from attendees > produced content.",
+      "works_for": ["event"],
+      "platform": "Instagram Stories + Reels",
+      "evidence": "Instagram Stories: 6-12% ticket conversion. Real-time Stories from events drive massive FOMO for next event."
+    },
+    "speed_process": {
+      "description": "Time-lapse of your process compressed to 15-60 seconds. Design, editing, cooking, building.",
+      "works_for": ["service", "event"],
+      "platform": "TikTok + Instagram Reels",
+      "evidence": "Robert Nowland (144K TikTok) gets direct design clients from process time-lapses. The process IS the proof."
+    },
+    "carousel_framework": {
+      "description": "Bold hook slide 1, framework slides 2-7, CTA final slide. One idea per slide.",
+      "works_for": ["service"],
+      "platform": "Instagram",
+      "evidence": "6.8% direct sales conversion (62% higher than Reels). 9x more saves than single images. Chris Do: 10K followers/week at peak."
+    },
+    "domestic_contrast": {
+      "description": "Professional skill in an unexpected domestic setting. The Fish56Octagon format: rave vinyl in a dressing gown at breakfast.",
+      "works_for": ["event", "experience"],
+      "platform": "TikTok",
+      "evidence": "Fish56Octagon: 634K IG + 443K TikTok in 8 months. Quit day job. Now plays Glastonbury and Creamfields."
+    },
+    "scarcity_update": {
+      "description": "Real ticket/availability numbers. '200 of 300 tickets sold' is factual and creates urgency.",
+      "works_for": ["event", "experience"],
+      "platform": "Instagram Stories",
+      "evidence": "Concrete numbers create more urgency than any copy. Sales cluster in 48 hours after a scarcity post."
+    }
+  },
+
+  "the_real_pattern": {
+    "insight": "Short-form content works for getting clients early (Rung 0-2), but almost everyone who builds a large audience eventually pivots to selling courses/products (Rung 4-5). The platforms themselves are a rung-climbing mechanism.",
+    "early_stage": "TikTok/IG → first clients. Rational: each video is a proof of competence. 24 followers can convert.",
+    "growth_stage": "TikTok/IG → audience → courses. Rational: once you have 100K+ followers, $500 course to 2% of audience beats $3K client projects.",
+    "implication": "TikTok/IG short-form is a legitimate Financial Security Path (get clients now), but its natural trajectory is toward the Passion Path (build product business). The platform pushes you up the ladder."
+  },
+
+  "experience_career_practitioners": {
+    "yoga": [
+      {"name": "Kino MacGregor", "handle": "@kinoyoga", "platform": "Instagram", "followers": "1M+", "model": "Omstars streaming platform (4,000+ classes, 220+ instructors)"},
+      {"name": "Sjana Elise", "handle": "@sjanaelise", "platform": "Instagram", "followers": "1.3M", "model": "Retreat bookings ($2-5K) + SWEAT App"},
+      {"name": "Allie Van Fossen", "handle": "@thejourneyjunkie", "platform": "Instagram", "followers": "~100K", "model": "Monthly membership community (The Studio)"}
+    ],
+    "personal_trainer": [
+      {"name": "Kayla Itsines", "handle": "@kaaborsfitness", "platform": "Instagram", "followers": "15M+", "model": "Sweat app (sold for reported $400M)"},
+      {"name": "Emily Skye", "handle": "@emilyskyefit", "platform": "Instagram", "followers": "3M+", "model": "Emily Skye FIT app ($36M estimated net worth)"},
+      {"name": "James Smith", "handle": "@jamessmithpt", "platform": "TikTok", "followers": "1.7M", "model": "James Smith Academy ($70/mo, 100K+ trained)"}
+    ],
+    "dance": [
+      {"name": "Matt Steffanina", "handle": "@mattssteffanina", "platform": "Instagram/TikTok", "followers": "15M+ across", "model": "DNCR Academy (subscription, 7-figure)"},
+      {"name": "Natasha Gregory", "handle": "@natashagregory_", "platform": "TikTok", "followers": "250K+", "model": "Online classes (30+ countries) → physical studio"},
+      {"name": "305 Fitness / Sadie Kurzban", "handle": "@305fitness", "platform": "Instagram", "followers": "varies", "model": "Multi-location studios + train-the-trainer"}
+    ],
+    "massage": [
+      {"name": "Rebecca Faria", "handle": "@detoxbyrebecca", "platform": "Instagram", "followers": "~75K", "model": "$480/session, 2,300-person waitlist"},
+      {"name": "ASMR massage accounts", "handle": "various", "platform": "TikTok", "followers": "varies", "model": "#lymphaticdrainage 425M+ views, demand up 500%"},
+      {"name": "Scratcher Girls", "handle": "@scratchergirls", "platform": "TikTok", "followers": "hundreds of thousands", "model": "Created entirely new service category ($75-130/session)"}
+    ],
+    "sports_coach": [
+      {"name": "Ben Patrick", "handle": "@kneesovertoesguy", "platform": "Instagram", "followers": "2.7M", "model": "ATG subscription ($50/mo, est $600K/mo recurring)"},
+      {"name": "Javeno McLean", "handle": "@javenofit", "platform": "TikTok", "followers": "1.4M+", "model": "J7 Community Health Center (Manchester), one TikTok hit 23.4M views"}
+    ],
+    "retreat": [
+      {"name": "Sjana Elise", "handle": "@sjanaelise", "platform": "Instagram", "followers": "1.3M", "model": "Wild & Free Retreats (Bali, Greece, Australia)"},
+      {"name": "Ella Dawn Burgess", "handle": "@elladawnburgess", "platform": "Instagram", "followers": "modest", "model": "10-person retreats filled with ~200 followers. Answers every DM like a person."}
+    ]
+  },
+
+  "event_career_practitioners": {
+    "event_promoter": [
+      {"name": "softest.hard", "handle": "@softest.hard", "platform": "Instagram", "followers": "174K", "model": "Miami nightlife lifestyle brand"},
+      {"name": "The Coffee Party", "handle": "@thecoffeeparty", "platform": "Instagram/TikTok", "followers": "growing", "model": "Sober morning rave. Toronto → Miami/Barcelona/NYC in under a year."}
+    ],
+    "dj": [
+      {"name": "Fish56Octagon", "handle": "@fish56octagon", "platform": "Instagram/TikTok", "followers": "634K IG + 443K TikTok", "model": "8 months daily TikTok in dressing gown → Glastonbury, Creamfields, Parklife. Quit day job."},
+      {"name": "Riordan", "handle": "@riordan_", "platform": "TikTok", "followers": "75M+ views in one year", "model": "Studied viral trends professionally, applied to DJ content. Got Coachella booking via TikTok DM."}
+    ],
+    "private_chef": [
+      {"name": "Rob Li", "handle": "@broccoliraab", "platform": "TikTok", "followers": "massive", "model": "Day in the Life as Private Chef for Billionaire — 700K+ likes per video"},
+      {"name": "Chef Justin Jennings", "handle": "@chefjustinjennings", "platform": "Instagram", "followers": "moderate", "model": "First 10 clients all from Instagram. Hashtag discovery (#privatechef + city) is primary acquisition."}
+    ],
+    "silent_disco": [
+      {"name": "Quiet Events", "handle": "@quietevents", "platform": "Instagram", "followers": "17K, 5,098 posts", "model": "30K+ headphones, weekly parties across cities. Sheer posting volume = omnipresence."},
+      {"name": "The Silent Disco Company", "handle": "@thesilentdiscocompany", "platform": "Instagram", "followers": "UK", "model": "B2B hire + direct events. Instagram = living portfolio for event planners."}
+    ]
+  },
+
+  "linkedin_for_service_careers": {
+    "conversion_stats": {
+      "inbound_lead_conversion": "14.6% vs cold outreach 1.7% (8-9x better)",
+      "referred_leads_close_rate": "30-50%",
+      "cold_leads_close_rate": "1-3%",
+      "avg_project_value": "$5,000-$25,000 (vs Upwork/Fiverr much lower)",
+      "inbound_dm_response_rate": "70%+",
+      "carousel_engagement": "5.85-6.60% (3.5x more reach than text)",
+      "saves_vs_likes": "Saves drive 5x more reach than likes in algorithm",
+      "time_to_first_client": "30-60 days consistent posting",
+      "time_to_steady_pipeline": "90 days",
+      "time_to_full_pipeline": "6 months (3-10 qualified leads/month)",
+      "avg_b2b_buying_cycle": "10 months (post read in March gets acted on in December)"
+    },
+    "the_engagement_trap": {
+      "problem": "Posts with 100+ likes had 70-85% of engagement from PEERS (other freelancers), not buyers. Only 3-4% of your network are potential buyers.",
+      "symptom": "10K+ followers, lots of engagement, zero clients",
+      "fix": "Track saves, DM conversations, and profile views from target industries. Not likes.",
+      "key_stat": "11 comments from domain-relevant people + 4 DMs from qualified prospects outperforms 500 likes with zero pipeline."
+    },
+    "best_content_mix": {
+      "proof_posts": "40% — Client results, case studies, before/after metrics. #1 converter.",
+      "process_posts": "30% — Teach your methodology. Demonstrates expertise.",
+      "client_education": "20% — Help prospects make smarter buying decisions.",
+      "personal_story": "10% — Origin stories, lessons. Builds connection but rarely converts directly."
+    },
+    "best_format": {
+      "carousels": "Highest engagement (24.42% vs 6.67% plain text). Best for education and saving. Shared with colleagues.",
+      "text_posts": "Highest reach (4-7% impression rate). The workhorse format.",
+      "native_video": "Best for trust-building in high-consideration services.",
+      "recommended_mix": "50% carousel/video, 30% text, 20% document/image"
+    },
+    "dm_pipeline": {
+      "stage_1": "POST → visibility. Speak to a specific buyer pain.",
+      "stage_2": "COMMENT → relationship. Comment on prospects' posts. Jasmin Alic: 'Comment for everyone reading, not just the author.' This is higher leverage than posting.",
+      "stage_3": "ENGAGE → DM. After public comment exchange, send short DM referencing the conversation. Never pitch in first DM.",
+      "stage_4": "DM → CALL. Move off LinkedIn within 3-5 messages. Offer '15-minute chat' not 'strategy call'.",
+      "stage_5": "CALL → CLIENT. Inbound leads close at 30-50%. LinkedIn-sourced projects avg $5-25K."
+    },
+    "practitioners": [
+      {"name": "Justin Welsh", "followers": "750K+", "revenue": "$10M+ total (5.75 years)", "model": "Products $6.75M, consulting $1.17M, sponsorships $795K. 86-90% margins, zero employees. Treats LinkedIn as a landing page, not a resume."},
+      {"name": "Jasmin Alic", "followers": "363K+", "model": "Built following primarily through COMMENTING (4-5 hrs/day in growth phase). Fortune 500 clients (Microsoft, Marriott). Each comment is an audition."},
+      {"name": "Lara Acosta", "followers": "400K+", "model": "Started unemployed Dec 2021, $500 in bank, zero followers. Now multi-seven-figure. SLAY framework. Vulnerability + contrarian mindset shifts."},
+      {"name": "Sam Browne", "followers": "114K+", "model": "'Forever 50' concept — 50 core content ideas you rotate and remix. Grew to 50K in first year. Case studies 1 in 10 posts = 'my single favorite way to sell'."}
+    ],
+    "per_career_notes": {
+      "web_developer": "30% of clients from LinkedIn. Mini case studies with business metrics convert best. 'Client signup page went from 1.9% to 4.7% conversion.'",
+      "copywriter": "LinkedIn IS the platform. Your content IS your portfolio. Comments on target clients' posts = auditions. 6-10 weeks to first client.",
+      "ux_designer": "UX teardowns and case study breakdowns. One UX writer: 11 inquiries in 3 months from content alone, 3 converted to $22K in projects.",
+      "automation_consultant": "Answer questions prospects type into ChatGPT. 'We automated follow-up for a 4-location dental group. Before: 12 hrs/week, 28% conversion. After: 1.5 hrs/week, 41%.'",
+      "bookkeeper": "Client testimonial videos carry more weight than any written copy. 2-3 weeks to first engagement with structured strategy.",
+      "social_media_manager": "Your LinkedIn growth IS proof of expertise. The meta-play: your results demonstrate exactly what you'd do for a client."
+    }
+  },
+
+  "service_career_practitioners_shortform": [
+    {"name": "Robert Nowland", "handle": "@robertnowland", "platform": "TikTok", "followers": "144.5K", "model": "Process time-lapses → direct freelance clients. Perth, Australia. One of clearest TikTok → client examples."},
+    {"name": "Chloe Barnes", "handle": "@thewritechloe", "platform": "TikTok", "followers": "small-medium", "model": "Got first copywriting client at 24 followers. Went viral twice, booked out both times."},
+    {"name": "Chris Do", "handle": "@thechrisdo", "platform": "Instagram", "followers": "1M+", "model": "Carousels build authority → course sales ($997-5,000). 10K followers/week at peak."},
+    {"name": "Kat Norton / Miss Excel", "handle": "@miss.excel", "platform": "TikTok", "followers": "800K+", "model": "$2M+ course business. First viral video: 3.6M views in 24 hours. TikTok → course pipeline."},
+    {"name": "Dan Koe", "handle": "@thedankoe", "platform": "Instagram", "followers": "700K+", "model": "Carousel-first. Newsletter → carousel repurposing. Multi-million dollar creator business."}
+  ]
+}

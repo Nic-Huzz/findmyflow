@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "description": "Many-to-many bridge: dome experience → career paths. Each dome_id maps to 1+ career paths (from career_paths.json). career_type mirrors the type on the career path record. strength: primary = best match, secondary = viable alternative.",
+    "description": "Many-to-many bridge: dome experience \u2192 career paths. Each dome_id maps to 1+ career paths (from career_paths.json). career_type mirrors the type on the career path record. strength: primary = best match, secondary = viable alternative.",
     "version": "1.0",
     "created": "2026-12-20",
     "coverage": "95 dome nodes + 4 new experience nodes. Every node has at least 1 career path.",
@@ -284,6 +284,11 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "permaculture-farmer",
+      "career_type": "direct",
+      "strength": "secondary"
     }
   ],
   "sub-strength-2000": [
@@ -563,6 +568,11 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "permaculture-farmer",
+      "career_type": "direct",
+      "strength": "primary"
     }
   ],
   "exp-farmers-market": [
@@ -575,6 +585,11 @@
       "career_id": "chef-caterer",
       "career_type": "direct",
       "strength": "secondary"
+    },
+    {
+      "career_id": "permaculture-farmer",
+      "career_type": "direct",
+      "strength": "primary"
     }
   ],
   "exp-thrill": [
@@ -805,6 +820,11 @@
       "career_id": "general-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "ecommerce-maker",
+      "career_type": "direct",
+      "strength": "secondary"
     }
   ],
   "exp-making": [
@@ -839,6 +859,11 @@
     },
     {
       "career_id": "retreat-facilitator",
+      "career_type": "direct",
+      "strength": "secondary"
+    },
+    {
+      "career_id": "permaculture-farmer",
       "career_type": "direct",
       "strength": "secondary"
     }
@@ -884,6 +909,11 @@
       "career_id": "general-content-creator",
       "career_type": "content",
       "strength": "primary"
+    },
+    {
+      "career_id": "ecommerce-maker",
+      "career_type": "direct",
+      "strength": "secondary"
     }
   ],
   "exp-choosing-style": [
@@ -916,6 +946,11 @@
     {
       "career_id": "general-content-creator",
       "career_type": "content",
+      "strength": "primary"
+    },
+    {
+      "career_id": "ecommerce-maker",
+      "career_type": "direct",
       "strength": "primary"
     }
   ],
@@ -1061,6 +1096,11 @@
     {
       "career_id": "general-content-creator",
       "career_type": "content",
+      "strength": "primary"
+    },
+    {
+      "career_id": "ecommerce-maker",
+      "career_type": "direct",
       "strength": "primary"
     }
   ],
@@ -1271,6 +1311,11 @@
     },
     {
       "career_id": "social-media-manager",
+      "career_type": "direct",
+      "strength": "secondary"
+    },
+    {
+      "career_id": "ecommerce-maker",
       "career_type": "direct",
       "strength": "secondary"
     }

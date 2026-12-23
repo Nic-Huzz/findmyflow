@@ -4,8 +4,8 @@
     "version": "1.0",
     "created": "2026-12-20",
     "career_types": {
-      "direct": "Do this for money — the experience maps to this as a paying role",
-      "content": "Make content about this — the experience becomes the subject of a content business"
+      "direct": "Do this for money \u2014 the experience maps to this as a paying role",
+      "content": "Make content about this \u2014 the experience becomes the subject of a content business"
     },
     "monetisation_quadrant": {
       "gold": "High demand, low barrier, remote + AI-accelerated. Start here.",
@@ -20,13 +20,19 @@
       "hard": "Legal requirement (license, registration, degree to practice)."
     },
     "data_sources": {
-      "bls_median_wage": "BLS OEWS May 2025 — employed median annual wage",
-      "soi_avg_net": "IRS Statistics of Income 2023 — sole proprietor average net income by NAICS",
-      "ai_exposure": "Anthropic Economic Index 2026 — observed Claude usage exposure (0-1)",
-      "remote_deliverable": "Dingel-Neiman 2020 — binary teleworkability score",
+      "bls_median_wage": "BLS OEWS May 2025 \u2014 employed median annual wage",
+      "soi_avg_net": "IRS Statistics of Income 2023 \u2014 sole proprietor average net income by NAICS",
+      "ai_exposure": "Anthropic Economic Index 2026 \u2014 observed Claude usage exposure (0-1)",
+      "remote_deliverable": "Dingel-Neiman 2020 \u2014 binary teleworkability score",
       "note_on_ai_proxy": "Fields marked proxy use the closest available SOC code when exact match not in dataset"
     },
-    "ranking_formula": "ease = demand_score / (barrier_score + 0.1) where demand = normalize(bls,0,200k)*0.4 + normalize(soi,0,50k)*0.3 + ai*0.3 and barrier = education_weight*0.4 + (license?0.3:0)*0.3 + (remote?0:0.3)*0.3"
+    "ranking_formula": "ease = demand_score / (barrier_score + 0.1) where demand = normalize(bls,0,200k)*0.4 + normalize(soi,0,50k)*0.3 + ai*0.3 and barrier = education_weight*0.4 + (license?0.3:0)*0.3 + (remote?0:0.3)*0.3",
+    "speed_to_rung_2": {
+      "fast": "3-6 months to $3-10K/mo with transferable experience. 6-12 months without. Service ladder, project/retainer revenue.",
+      "medium": "6-18 months. Needs certification, local presence, portfolio proof, or session volume.",
+      "slow": "12-36 months. Audience-gated (content/ad revenue) or product-gated (ship first, sell second)."
+    },
+    "experience_context": "Speed estimates assume 3+ years transferable career experience. For true beginners (no prior career), multiply time estimates by 2-3x. Prior career relevance is the strongest speed predictor \u2014 sales\u2192copywriting is 'fast', fresh grad\u2192copywriting is 'medium'."
   },
   "careers": [
     {
@@ -35,8 +41,9 @@
       "soc_code": "15-1252.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.6894,
-      "ai_exposure_note": "Software Developers — Anthropic Economic Index",
+      "ai_exposure_note": "Software Developers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -57,7 +64,15 @@
       "automation_pct": 0.337,
       "augmentation_note": "avg of 15- computer occupation codes",
       "telework_pct": 77.2,
-      "telework_source": "BLS ORS Wave 3 (2025)"
+      "telework_source": "BLS ORS Wave 3 (2025)",
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 15-1252 Software Developers maps well to web dev freelancers.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 54 Computer Systems Design is close but includes large consultancies.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "freelance-copywriter",
@@ -65,8 +80,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -84,7 +100,15 @@
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-3043 Writers and Authors is broad \u2014 includes novelists, technical writers, not just copywriters.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 54 Advertising/PR services is adjacent but includes agencies.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "social-media-manager",
@@ -92,8 +116,9 @@
       "soc_code": "27-3031.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.5242,
-      "ai_exposure_note": "Public Relations Specialists — Anthropic Economic Index",
+      "ai_exposure_note": "Public Relations Specialists \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -111,7 +136,15 @@
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.669,
-      "automation_pct": 0.331
+      "automation_pct": 0.331,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-3031 Public Relations Specialists is a rough proxy for social media managers.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 covers all professional services. No SMM-specific SOI data exists.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "content-strategist",
@@ -119,8 +152,9 @@
       "soc_code": "27-3031.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.5242,
-      "ai_exposure_note": "Public Relations Specialists (closest SOC) — Anthropic Economic Index",
+      "ai_exposure_note": "Public Relations Specialists (closest SOC) \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -138,7 +172,15 @@
       "soi_naics_label": "Advertising and related services (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.669,
-      "automation_pct": 0.331
+      "automation_pct": 0.331,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-3042 Technical Writers is adjacent but content strategy is broader.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 too broad. No content-strategy-specific sole prop data.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "video-editor",
@@ -146,8 +188,9 @@
       "soc_code": "27-4032.00",
       "naics_code": "51",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.2234,
-      "ai_exposure_note": "Film and Video Editors — Anthropic Economic Index",
+      "ai_exposure_note": "Film and Video Editors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -164,7 +207,15 @@
       "soi_naics_label": "Motion picture and sound recording (NAICS 51)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.333,
-      "automation_pct": 0.667
+      "automation_pct": 0.667,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 27-4032 Film and Video Editors maps directly.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Motion Picture industry includes studios and distributors. Meaningless for freelance editors.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "virtual-bookkeeper",
@@ -172,8 +223,9 @@
       "soc_code": "43-3031.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.4858,
-      "ai_exposure_note": "Spreadsheets/data proxy (bookkeeper SOC not in Anthropic dataset) — Anthropic Economic Index",
+      "ai_exposure_note": "Spreadsheets/data proxy (bookkeeper SOC not in Anthropic dataset) \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -190,7 +242,15 @@
       "soi_naics_label": "Other accounting services (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.458,
-      "automation_pct": 0.542
+      "automation_pct": 0.542,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 43-3031 Bookkeeping Clerks maps directly.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 54 Accounting Services is close but includes CPA firms.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "data-analyst",
@@ -198,8 +258,9 @@
       "soc_code": "15-2051.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.4605,
-      "ai_exposure_note": "Data Scientists — Anthropic Economic Index",
+      "ai_exposure_note": "Data Scientists \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -218,7 +279,15 @@
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.877,
       "automation_pct": 0.124,
-      "augmentation_note": "proxy from 15-2011 Actuaries (closest data science SOC)"
+      "augmentation_note": "proxy from 15-2011 Actuaries (closest data science SOC)",
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 15-2051 Data Scientists maps well to freelance data analysts.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Computer Systems Design is too broad for data analysis sole props.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "graphic-designer",
@@ -226,8 +295,9 @@
       "soc_code": "27-1024.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.3672,
-      "ai_exposure_note": "Graphic Designers — Anthropic Economic Index",
+      "ai_exposure_note": "Graphic Designers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -245,7 +315,15 @@
       "soi_naics_label": "Specialized design services (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.431,
-      "automation_pct": 0.569
+      "automation_pct": 0.569,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 27-1024 Graphic Designers maps directly.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Specialized Design covers all design disciplines. Freelance graphic designers vary wildly ($5 Fiverr to $50K brand identity).",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "ux-ui-designer",
@@ -253,8 +331,9 @@
       "soc_code": "15-1255.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.249,
-      "ai_exposure_note": "Web and Digital Interface Designers — Anthropic Economic Index",
+      "ai_exposure_note": "Web and Digital Interface Designers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -272,7 +351,15 @@
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.663,
       "automation_pct": 0.337,
-      "augmentation_note": "avg of 15- computer occupation codes"
+      "augmentation_note": "avg of 15- computer occupation codes",
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 15-1255 Web Developers and Digital Interface Designers maps well.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Specialized Design too broad. Most UX designers are employed, not sole props.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "market-research-analyst",
@@ -280,8 +367,9 @@
       "soc_code": "13-1161.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.6483,
-      "ai_exposure_note": "Market Research Analysts and Marketing Specialists — Anthropic Economic Index",
+      "ai_exposure_note": "Market Research Analysts and Marketing Specialists \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -298,7 +386,15 @@
       "soi_naics_label": "Market research and public opinion polling (NAICS 54)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.568,
-      "automation_pct": 0.432
+      "automation_pct": 0.432,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 19-3021 Market Research Analysts maps directly.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Market Research includes large firms like Nielsen. Freelance sole props are a small fraction.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "online-tutor",
@@ -306,8 +402,9 @@
       "soc_code": "25-3099.00",
       "naics_code": "61",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.2435,
-      "ai_exposure_note": "Teachers and Instructors All Other (25-3099) not in Anthropic dataset. Value 0.2435 proxied from Management Analysts — likely understates real AI usage for online tutoring in 2026.",
+      "ai_exposure_note": "Teachers and Instructors All Other (25-3099) not in Anthropic dataset. Value 0.2435 proxied from Management Analysts \u2014 likely understates real AI usage for online tutoring in 2026.",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -325,7 +422,15 @@
       "soi_naics_label": "Educational services (NAICS 61)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.498,
-      "automation_pct": 0.502
+      "automation_pct": 0.502,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 25-3041 Tutors maps directly but BLS data covers in-person tutors too.",
+        "soi_income": "low",
+        "soi_note": "NAICS 61 Educational Services includes schools and universities. Online tutor sole props are a niche.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "automation-consultant",
@@ -333,8 +438,9 @@
       "soc_code": "15-1252.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "fast",
       "ai_exposure": 0.6894,
-      "ai_exposure_note": "Software Developers (closest SOC for no-code/automation work) — Anthropic Economic Index",
+      "ai_exposure_note": "Software Developers (closest SOC for no-code/automation work) \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -355,7 +461,15 @@
       "automation_pct": 0.337,
       "augmentation_note": "avg of 15- computer occupation codes",
       "telework_pct": 77.2,
-      "telework_source": "BLS ORS Wave 3 (2025)"
+      "telework_source": "BLS ORS Wave 3 (2025)",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC code. Mapped to Management Analysts which includes all consultants.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Management Consulting is too broad. AI automation consulting barely existed before 2023.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "game-designer",
@@ -363,8 +477,9 @@
       "soc_code": "15-1255.01",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.249,
-      "ai_exposure_note": "Video Game Designers — Anthropic Economic Index",
+      "ai_exposure_note": "Video Game Designers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -383,7 +498,15 @@
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.663,
       "automation_pct": 0.337,
-      "augmentation_note": "avg of 15- computer occupation codes"
+      "augmentation_note": "avg of 15- computer occupation codes",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC. Mapped to Software Developers but indie game design is fundamentally product-first, not service.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry includes publishers. Indie game revenue is extreme power law \u2014 median $249/yr on Steam.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "self-published-author",
@@ -391,8 +514,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -410,7 +534,15 @@
       "soi_naics_label": "Publishing industries (NAICS 51)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "SOC 27-3043 Writers is broad. Self-published authors have fundamentally different economics than employed writers.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Publishing includes traditional publishers. Self-pub sole props are a tiny slice.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "financial-analyst",
@@ -418,8 +550,9 @@
       "soc_code": "13-2051.00",
       "naics_code": "52",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.5716,
-      "ai_exposure_note": "Financial and Investment Analysts — Anthropic Economic Index",
+      "ai_exposure_note": "Financial and Investment Analysts \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "soft",
       "barrier_education": "bachelors",
@@ -437,7 +570,15 @@
       "soi_naics_label": "Finance and insurance (NAICS 52)",
       "monetisation_quadrant": "gold",
       "augmentation_pct": 0.663,
-      "automation_pct": 0.337
+      "automation_pct": 0.337,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 13-2051 Financial Analysts maps well to fractional CFO/finance consultants.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 52 Finance & Insurance is broad but closer than most sectors.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "interior-designer",
@@ -445,8 +586,9 @@
       "soc_code": "27-1025.00",
       "naics_code": "54",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0,
-      "ai_exposure_note": "Interior Designers — Anthropic Economic Index (0% observed exposure)",
+      "ai_exposure_note": "Interior Designers \u2014 Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": true,
       "barrier_gate": "soft",
       "barrier_education": "bachelors",
@@ -465,7 +607,15 @@
       "monetisation_quadrant": "quick_but_limited",
       "augmentation_pct": 0.622,
       "automation_pct": 0.378,
-      "monetisation_quadrant_note": "0% AI exposure means no AI acceleration. Remote-possible but typically requires site visits. Decent BLS median but slow to build client base."
+      "monetisation_quadrant_note": "0% AI exposure means no AI acceleration. Remote-possible but typically requires site visits. Decent BLS median but slow to build client base.",
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 27-1025 Interior Designers maps directly.",
+        "soi_income": "low",
+        "soi_note": "NAICS 54 Specialized Design too broad. Interior designers have hidden revenue from trade discounts not captured in SOI.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "music-producer",
@@ -473,8 +623,9 @@
       "soc_code": "27-2041.00",
       "naics_code": "51",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.0368,
-      "ai_exposure_note": "Music Directors and Composers — Anthropic Economic Index",
+      "ai_exposure_note": "Music Directors and Composers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -493,7 +644,15 @@
       "monetisation_quadrant": "quick_but_limited",
       "augmentation_pct": 0.487,
       "automation_pct": 0.513,
-      "monetisation_quadrant_note": "Remote and no barrier, but only 3.7% AI exposure, low sole prop earnings ($7.8K avg), and highly competitive. Accessible but hard to earn consistently."
+      "monetisation_quadrant_note": "Remote and no barrier, but only 3.7% AI exposure, low sole prop earnings ($7.8K avg), and highly competitive. Accessible but hard to earn consistently.",
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-2041 Music Directors includes producers but also conductors and arrangers.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Sound Recording includes labels. Independent producers are a niche.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "sports-coach",
@@ -501,8 +660,9 @@
       "soc_code": "27-2022.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Coaches and Scouts — Anthropic Economic Index (0% observed exposure)",
+      "ai_exposure_note": "Coaches and Scouts \u2014 Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -521,7 +681,15 @@
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 1,
       "automation_pct": 0,
-      "monetisation_quadrant_note": "Most sports coaching requires physical presence. Online coaching exists but is niche. 0% AI exposure."
+      "monetisation_quadrant_note": "Most sports coaching requires physical presence. Online coaching exists but is niche. 0% AI exposure.",
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-2022 Coaches and Scouts maps reasonably but includes volunteer and school coaches.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared. Does not distinguish private coaching from recreation employment.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "photographer",
@@ -529,8 +697,9 @@
       "soc_code": "27-4021.00",
       "naics_code": "51",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.195,
-      "ai_exposure_note": "Photographers — Anthropic Economic Index",
+      "ai_exposure_note": "Photographers \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -549,7 +718,15 @@
       "monetisation_quadrant": "quick_but_limited",
       "monetisation_quadrant_note": "Market saturated; accessible but hard to earn above median without a niche",
       "augmentation_pct": 0.446,
-      "automation_pct": 0.554
+      "automation_pct": 0.554,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 27-4021 Photographers maps directly.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 54 Photography Studios is close. SOI captures sole prop photographers reasonably well.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "yoga-instructor",
@@ -557,8 +734,9 @@
       "soc_code": "39-9031.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors — Anthropic Economic Index (0% observed exposure)",
+      "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors \u2014 Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -576,7 +754,15 @@
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 1,
-      "automation_pct": 0
+      "automation_pct": 0,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 39-9031 Fitness Trainers is close but includes all group fitness instructors.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 Arts/Entertainment/Recreation shared across 8 careers. $7,865 avg is meaningless for yoga.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "personal-trainer",
@@ -584,8 +770,9 @@
       "soc_code": "39-9031.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors — Anthropic Economic Index (0% observed exposure)",
+      "ai_exposure_note": "Exercise Trainers and Group Fitness Instructors \u2014 Anthropic Economic Index (0% observed exposure)",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -603,7 +790,15 @@
       "soi_naics_label": "Performing arts, spectator sports (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 1,
-      "automation_pct": 0
+      "automation_pct": 0,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 39-9031 Fitness Trainers maps well but includes group instructors.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared across 8 careers. Does not distinguish PT from other recreation sole props.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "event-producer",
@@ -611,8 +806,9 @@
       "soc_code": "13-1121.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.1808,
-      "ai_exposure_note": "Social and Community Service Managers proxy — Anthropic Economic Index",
+      "ai_exposure_note": "Social and Community Service Managers proxy \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -630,7 +826,15 @@
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.611,
-      "automation_pct": 0.389
+      "automation_pct": 0.389,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 13-1121 Meeting/Event Planners maps reasonably.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared. Event producers have feast-or-famine revenue not captured in annual averages.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "retreat-facilitator",
@@ -638,8 +842,9 @@
       "soc_code": "39-9032.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0,
-      "ai_exposure_note": "Recreation Workers — Anthropic Economic Index",
+      "ai_exposure_note": "Recreation Workers \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -659,7 +864,15 @@
       "monetisation_quadrant_note": "SOI underestimates high-end retreat facilitators; BLS reflects recreation workers, not 5-day immersive retreat leaders",
       "augmentation_pct": null,
       "automation_pct": null,
-      "augmentation_note": "N/A — 0% AI exposure, no augmentation/automation split applicable"
+      "augmentation_note": "N/A \u2014 0% AI exposure, no augmentation/automation split applicable",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "SOC 39-9032 Recreation Workers includes lifeguards, camp counselors. Does not reflect retreat leaders.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared across 8 careers. Median retreat facilitator likely earns more via high-ticket events.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "dance-instructor",
@@ -667,8 +880,9 @@
       "soc_code": "27-2032.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.0801,
-      "ai_exposure_note": "Choreographers — Anthropic Economic Index",
+      "ai_exposure_note": "Choreographers \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -686,7 +900,15 @@
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.652,
-      "automation_pct": 0.348
+      "automation_pct": 0.348,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 27-2031 Dancers and Choreographers is adjacent but includes performers, not just instructors.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared. No dance-instruction-specific sole prop data.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "chef-caterer",
@@ -694,8 +916,9 @@
       "soc_code": "35-1011.00",
       "naics_code": "72",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Chefs and Head Cooks — Anthropic Economic Index",
+      "ai_exposure_note": "Chefs and Head Cooks \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -710,11 +933,19 @@
       "bls_median_wage": 62470,
       "soi_avg_net": 3995,
       "soi_pct_profitable": 68.8,
-      "soi_naics_label": "Restaurants and drinking places (NAICS 72) — private catering earns above this average",
+      "soi_naics_label": "Restaurants and drinking places (NAICS 72) \u2014 private catering earns above this average",
       "monetisation_quadrant": "gold_local",
       "monetisation_quadrant_note": "SOI reflects restaurants; private chefs/caterers earn significantly more as sole props",
       "augmentation_pct": 0.747,
-      "automation_pct": 0.253
+      "automation_pct": 0.253,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 35-1011 Chefs is close but includes restaurant employees, not just independent caterers.",
+        "soi_income": "low",
+        "soi_note": "NAICS 72 Restaurants includes all food service. Private chef/catering sole props are a niche.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "massage-therapist",
@@ -722,8 +953,9 @@
       "soc_code": "31-9011.00",
       "naics_code": "62",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Massage Therapists — Anthropic Economic Index",
+      "ai_exposure_note": "Massage Therapists \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "soft",
       "barrier_education": "certificate",
@@ -741,7 +973,15 @@
       "soi_naics_label": "Other ambulatory health care services (NAICS 62)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.936,
-      "automation_pct": 0.064
+      "automation_pct": 0.064,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 31-9011 Massage Therapists maps directly.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 62 Ambulatory Health Care is broad but massage sole props are a meaningful portion.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "dj",
@@ -749,8 +989,9 @@
       "soc_code": "27-3011.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.0634,
-      "ai_exposure_note": "Broadcast Announcers and Radio Disc Jockeys — Anthropic Economic Index (closest SOC)",
+      "ai_exposure_note": "Broadcast Announcers and Radio Disc Jockeys \u2014 Anthropic Economic Index (closest SOC)",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -768,7 +1009,15 @@
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.478,
-      "automation_pct": 0.522
+      "automation_pct": 0.522,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "SOC 27-2042 Musicians includes all musicians. DJ economics are fundamentally different (gig-based + production).",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared. DJ income ranges from $0 to $1M+ per gig. No useful median.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "animal-trainer",
@@ -776,8 +1025,9 @@
       "soc_code": "39-2011.00",
       "naics_code": "81",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Animal Trainers — Anthropic Economic Index",
+      "ai_exposure_note": "Animal Trainers \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -795,7 +1045,15 @@
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": null,
       "automation_pct": null,
-      "augmentation_note": "N/A — 0% AI exposure, no augmentation/automation split applicable"
+      "augmentation_note": "N/A \u2014 0% AI exposure, no augmentation/automation split applicable",
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 39-2011 Animal Trainers maps directly but includes zoo and marine trainers.",
+        "soi_income": "low",
+        "soi_note": "NAICS 81 Other Services is very broad. Dog training sole props are a small slice.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "travel-guide",
@@ -803,6 +1061,7 @@
       "soc_code": "39-7012.00",
       "naics_code": "71",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
       "ai_exposure_note": "Travel Guides (39-7012) not in Anthropic dataset. Value 0.0 reflects traditional in-person guiding. Modern travel hosts using AI for itineraries, translations, and marketing likely have higher real exposure.",
       "remote_deliverable": false,
@@ -822,7 +1081,15 @@
       "soi_naics_label": "Arts, entertainment, and recreation (NAICS 71)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.523,
-      "automation_pct": 0.477
+      "automation_pct": 0.477,
+      "data_confidence": {
+        "bls_wage": "medium",
+        "bls_note": "SOC 39-7012 Travel Guides maps directly but includes museum docents.",
+        "soi_income": "low",
+        "soi_note": "NAICS 71 shared. Tour operators have seasonal and destination-dependent income.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "carpenter-builder",
@@ -830,8 +1097,9 @@
       "soc_code": "47-2031.00",
       "naics_code": "23",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0,
-      "ai_exposure_note": "Carpenters — Anthropic Economic Index",
+      "ai_exposure_note": "Carpenters \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -848,7 +1116,15 @@
       "soi_naics_label": "Other services (NAICS 81, closest for trades sole props)",
       "monetisation_quadrant": "gold_local",
       "augmentation_pct": 0.605,
-      "automation_pct": 0.395
+      "automation_pct": 0.395,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 47-2031 Carpenters maps directly.",
+        "soi_income": "low",
+        "soi_note": "NAICS 23 Construction is dominated by general contractors. Custom furniture makers are a different business.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "childcare-provider",
@@ -856,8 +1132,9 @@
       "soc_code": "39-9011.00",
       "naics_code": "62",
       "career_type": "direct",
+      "speed_to_rung_2": "medium",
       "ai_exposure": 0.0122,
-      "ai_exposure_note": "Childcare Workers — Anthropic Economic Index",
+      "ai_exposure_note": "Childcare Workers \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -874,7 +1151,15 @@
       "monetisation_quadrant": "quick_but_limited",
       "monetisation_quadrant_note": "Low income ceiling. Accessible but hard to earn above $35K without scaling to a home daycare or centre.",
       "augmentation_pct": 0.503,
-      "automation_pct": 0.497
+      "automation_pct": 0.497,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 39-9011 Childcare Workers maps directly.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 62 Social Assistance includes childcare centers. Home daycare sole props are a subset.",
+        "playbook_pricing": "low",
+        "best_source": "government"
+      }
     },
     {
       "id": "talk-therapist",
@@ -882,8 +1167,9 @@
       "soc_code": "21-1014.00",
       "naics_code": "62",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0,
-      "ai_exposure_note": "Mental Health Counselors — Anthropic Economic Index (not in dataset; human relationship-dependent role)",
+      "ai_exposure_note": "Mental Health Counselors \u2014 Anthropic Economic Index (not in dataset; human relationship-dependent role)",
       "remote_deliverable": true,
       "barrier_gate": "hard",
       "barrier_education": "masters",
@@ -901,7 +1187,15 @@
       "monetisation_quadrant": "worth_investing",
       "monetisation_quadrant_note": "Masters + license = 4-6 year commitment before first paying client. High demand when qualified.",
       "augmentation_pct": 0.664,
-      "automation_pct": 0.336
+      "automation_pct": 0.336,
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 21-1014 Mental Health Counselors maps well.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 62 Ambulatory Health Care includes clinics. Private practice therapists are well represented in SOI.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "clinical-psychologist",
@@ -909,8 +1203,9 @@
       "soc_code": "19-3033.00",
       "naics_code": "62",
       "career_type": "direct",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.0648,
-      "ai_exposure_note": "Clinical and Counseling Psychologists — Anthropic Economic Index",
+      "ai_exposure_note": "Clinical and Counseling Psychologists \u2014 Anthropic Economic Index",
       "remote_deliverable": false,
       "barrier_gate": "hard",
       "barrier_education": "doctoral",
@@ -928,7 +1223,15 @@
       "monetisation_quadrant_note": "Doctoral + license = 8-10 year path. High pay when qualified.",
       "augmentation_pct": null,
       "automation_pct": null,
-      "augmentation_note": "N/A — no matching occupation family in Anthropic dataset. Therapy is fundamentally human-relationship work with near-zero AI exposure."
+      "augmentation_note": "N/A \u2014 no matching occupation family in Anthropic dataset. Therapy is fundamentally human-relationship work with near-zero AI exposure.",
+      "data_confidence": {
+        "bls_wage": "high",
+        "bls_note": "SOC 19-3031 Clinical Psychologists maps directly.",
+        "soi_income": "medium",
+        "soi_note": "NAICS 62 covers health care broadly but psychologists in private practice are a reasonable SOI match.",
+        "playbook_pricing": "high",
+        "best_source": "both"
+      }
     },
     {
       "id": "general-content-creator",
@@ -936,8 +1239,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -955,9 +1259,17 @@
       "soi_pct_profitable": 68.8,
       "soi_naics_label": "Broadcasting and content providers (NAICS 51)",
       "monetisation_quadrant": "gold",
-      "content_about": "Any experience or passion — this is the universal content career",
+      "content_about": "Any experience or passion \u2014 this is the universal content career",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC. Mapped to Producers/Directors which is a poor proxy for independent content creators.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry includes broadcasters and publishers. Content creator sole props are a totally different business.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "sleep-content-creator",
@@ -965,8 +1277,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -985,7 +1298,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Sleep, rest, recovery, nervous system regulation",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "film-movie-content-creator",
@@ -993,8 +1314,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1013,7 +1335,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Cinema, film reviews, movie commentary",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "food-nutrition-content-creator",
@@ -1021,8 +1351,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1041,7 +1372,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Food reviews, recipes, nutrition, farmers markets",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "dating-advice-content-creator",
@@ -1049,8 +1388,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1069,7 +1409,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Dating advice, relationships, social dynamics",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "book-literary-content-creator",
@@ -1077,8 +1425,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1097,7 +1446,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Book reviews, literary criticism, reading lists",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "sports-commentary-creator",
@@ -1105,6 +1462,7 @@
       "soc_code": "27-3023.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
       "ai_exposure_note": "Writers and Authors proxy (sports commentary SOC not in Anthropic dataset)",
       "remote_deliverable": true,
@@ -1126,7 +1484,15 @@
       "content_about": "Sports commentary, analysis, fantasy sports, fan content",
       "augmentation_pct": 0.478,
       "automation_pct": 0.522,
-      "augmentation_note": "proxy from 27-3011 Broadcast Announcers"
+      "augmentation_note": "proxy from 27-3011 Broadcast Announcers",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "nature-wellness-content-creator",
@@ -1134,8 +1500,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1154,7 +1521,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Nature, outdoor life, wellness, sauna culture, biohacking",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "travel-nomad-content-creator",
@@ -1162,8 +1537,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1182,7 +1558,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Travel, van life, nomad culture, expat life, road trips",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "family-parenting-content-creator",
@@ -1190,8 +1574,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1210,7 +1595,15 @@
       "monetisation_quadrant": "gold",
       "content_about": "Family outings, parenting, quality time, activity reviews",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     },
     {
       "id": "social-skills-content-creator",
@@ -1218,8 +1611,9 @@
       "soc_code": "27-3043.00",
       "naics_code": "51",
       "career_type": "content",
+      "speed_to_rung_2": "slow",
       "ai_exposure": 0.3958,
-      "ai_exposure_note": "Writers and Authors — Anthropic Economic Index",
+      "ai_exposure_note": "Writers and Authors \u2014 Anthropic Economic Index",
       "remote_deliverable": true,
       "barrier_gate": "none",
       "barrier_education": "none",
@@ -1238,7 +1632,91 @@
       "monetisation_quadrant": "gold",
       "content_about": "Social skills, making friends as an adult, building community, vulnerable conversations",
       "augmentation_pct": 0.56,
-      "automation_pct": 0.44
+      "automation_pct": 0.44,
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No direct SOC for niche content creators. BLS data reflects employed media professionals.",
+        "soi_income": "low",
+        "soi_note": "NAICS 51 Information Industry lumps niche creators with broadcasters and publishers. SOI is meaningless.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
+    },
+    {
+      "id": "permaculture-farmer",
+      "label": "Permaculture / Regenerative Farmer",
+      "soc_code": "45-2093.00",
+      "naics_code": "11",
+      "career_type": "direct",
+      "speed_to_rung_2": "slow",
+      "ai_exposure": 0.02,
+      "ai_exposure_note": "Farmworkers \u2014 Anthropic Economic Index (near-zero AI exposure, physical labor)",
+      "remote_deliverable": false,
+      "barrier_gate": "soft",
+      "barrier_education": "none",
+      "barrier_license": false,
+      "time_to_first_dollar": "months",
+      "revenue_models": [
+        "product_sales",
+        "ticket_sales",
+        "membership",
+        "coaching_packages"
+      ],
+      "business_type": "experience",
+      "bls_median_wage": 36060,
+      "soi_avg_net": 11234,
+      "soi_pct_profitable": 52.3,
+      "soi_naics_label": "Crop production (NAICS 111)",
+      "monetisation_quadrant": "gold_local",
+      "monetisation_quadrant_note": "BLS reflects all farmworkers, not regenerative/permaculture practitioners who command premium via CSA, workshops, and agritourism. SOI includes commodity farmers with razor margins.",
+      "augmentation_pct": null,
+      "automation_pct": null,
+      "augmentation_note": "N/A \u2014 near-zero AI exposure, physical/ecological knowledge work",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "SOC 45-2093 Farmworkers reflects labor, not regenerative farm entrepreneurs.",
+        "soi_income": "low",
+        "soi_note": "NAICS 11 Crop Production includes commodity farmers with razor margins. Permaculture/regen is a premium niche.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
+    },
+    {
+      "id": "ecommerce-maker",
+      "label": "Handmade / Ecommerce Maker",
+      "soc_code": "27-1024.00",
+      "naics_code": "45",
+      "career_type": "direct",
+      "speed_to_rung_2": "medium",
+      "ai_exposure": 0.15,
+      "ai_exposure_note": "Craft Artists \u2014 Anthropic Economic Index (low AI exposure, physical creation)",
+      "remote_deliverable": true,
+      "barrier_gate": "none",
+      "barrier_education": "none",
+      "barrier_license": false,
+      "time_to_first_dollar": "weeks",
+      "revenue_models": [
+        "product_sales",
+        "commission"
+      ],
+      "business_type": "service",
+      "bls_median_wage": 39110,
+      "soi_avg_net": 8456,
+      "soi_pct_profitable": 61.2,
+      "soi_naics_label": "Electronic shopping and mail-order houses (NAICS 4541)",
+      "monetisation_quadrant": "gold",
+      "monetisation_quadrant_note": "BLS reflects craft artists broadly. Etsy top sellers earn $50-500K+/yr but median is under $5K. SOI includes all ecommerce sole props.",
+      "augmentation_pct": null,
+      "automation_pct": null,
+      "augmentation_note": "AI assists with product photography, SEO listings, and marketing copy but not physical creation",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "SOC 27-1024 Craft Artists is adjacent but Etsy/ecommerce makers have different economics than gallery artists.",
+        "soi_income": "low",
+        "soi_note": "NAICS 45 Electronic Shopping is dominated by resellers, not handmade makers.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     }
   ]
 }

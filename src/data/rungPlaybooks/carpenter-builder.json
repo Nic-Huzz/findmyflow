@@ -1,0 +1,185 @@
+{
+  "career_id": "carpenter-builder",
+  "ladder_type": "service",
+  "sources": [
+    "Steve Ramsey (Woodworking for Mere Mortals, 1.8M YouTube subscribers, Weekend Woodworker course)",
+    "Bourbon Moth Woodworking (Jason Hibbs, 1.24M YouTube subscribers, custom furniture + content monetisation)",
+    "Starter Story (woodworking business case studies, 20+ profiles of furniture makers earning $50K-500K/yr)",
+    "Tradify (trades business management platform, carpentry business growth guides)",
+    "Angi/HomeAdvisor (custom furniture cost data, 2026 pricing benchmarks)",
+    "CraftsTrack (woodworking pricing guide, materials + labor cost formulas)",
+    "Skilled Trades IQ (carpenter apprenticeship, licensing, and pay data 2026)",
+    "Monarch Carpenters (custom furniture cost guide 2026, project pricing by type)"
+  ],
+  "source_urls": [
+    "https://www.youtube.com/@stevinramsey",
+    "https://theweekendwoodworker.com/",
+    "https://www.youtube.com/@BourbonMothWoodworking",
+    "https://www.starterstory.com/woodworking-business-ideas",
+    "https://www.tradifyhq.com/blog/how-to-grow-a-carpentry-construction-business",
+    "https://www.angi.com/articles/custom-furniture-cost.htm",
+    "https://craftstrack.app/blog/how-to-price-woodworking-projects",
+    "https://customwoodquote.com/custom-furniture-cost/",
+    "https://www.monarchcarpenters.com/post/custom-furniture-cost",
+    "https://skilledtradesiq.com/trades/how-to-become-carpenter/",
+    "https://www.zarla.com/guides/how-to-become-a-carpenter",
+    "https://passivemarketeer.com/side-hustles-for-carpenters/",
+    "https://www.dontworkanotherday.com/make-money-woodworking",
+    "https://www.viralfinder.ai/blog/how-to-monetize-a-woodworking-youtube-channel"
+  ],
+  "unique_vs_other_careers": "Carpentry has the sharpest fork of any service career: the contractor path (construction, renovation, volume work) and the craftsman path (custom furniture, fine woodworking, one-of-a-kind pieces). These paths share foundational skills but diverge completely in pricing, acquisition, and lifestyle. Contractors bill $35-75/hr and scale through crews and subcontractors, capping at $500K-2M+ in revenue but requiring jobsite management and licensing. Craftsmen price per piece ($500-10,000+) and scale through content and digital products, often earning less initially but with higher margins and location independence. The apprenticeship model is unique: a 4-year apprenticeship pays $18-26/hr while training, meaning you earn from day one unlike designers or therapists who pay for their education. The physical nature of the work creates a natural ceiling on personal billable hours that makes the content and digital product rungs particularly important for long-term income growth.",
+  "pricing_benchmarks": {
+    "hourly_rates": "Apprentice: $18-26/hr. Journeyman carpenter: $30-50/hr. Experienced self-employed: $50-100/hr. Specialist (fine cabinetry, timber framing): $75-150/hr. BLS median employed: $56,350/yr ($27.09/hr). Self-employed median: $60,000-150,000/yr depending on specialisation and volume.",
+    "project_rates": "Small items (cutting boards, shelves): $50-300. Custom coffee table: $500-2,500. Custom dining table: $2,000-8,000. Custom desk: $1,500-10,000. Built-in cabinetry: $3,000-15,000. Kitchen renovation (carpentry scope): $5,000-25,000. Custom furniture uses 1.5-2x materials cost as pricing floor.",
+    "retainer_rates": "Property management retainer (ongoing repairs, maintenance): $1,000-3,000/mo. Restaurant/hospitality retainer (fixtures, furniture, seasonal builds): $2,000-5,000/mo. Developer retainer (finish carpentry across multiple projects): $3,000-8,000/mo. Retail/commercial retainer (fixtures, displays, seasonal builds): $2,000-4,000/mo.",
+    "productized_services": "Signature furniture line (standardised designs, fixed pricing): $500-5,000 per piece, batch produced. Kitchen cabinet package (fixed scope, measured, built, installed): $8,000-25,000. Built-in shelving package: $2,000-6,000. Deck build package (by sqft, fixed price): $5,000-15,000. Custom closet system: $3,000-8,000.",
+    "digital_products": "Woodworking plans (PDF): $5-30 per plan. Plan bundles: $29-97. Online courses (beginner to intermediate): $49-299. Premium masterclass courses: $197-997. CNC/template files: $5-50 each. Steve Ramsey's Weekend Woodworker course (beginner) reportedly generates 6-figure annual revenue. Etsy plan bundles: $3-20 each, top sellers report $500-3,000/mo.",
+    "agency_benchmarks": "Solo with helpers: $100K-250K revenue. Small crew (2-3 carpenters): $250K-500K revenue. Contracting business (5-10 crew): $500K-2M+ revenue. Custom furniture workshop with employees: $300K-1M revenue. Profit margins: 20-40% for carpentry businesses, 30-50% for custom furniture studios."
+  },
+  "rung_transitions": {
+    "0_to_1": {
+      "rung_from": "employed",
+      "rung_to": "freelance_project",
+      "actions": [
+        "Choose your path: contractor (construction, renovation, installation) or craftsman (custom furniture, fine woodworking, artistic pieces). This fork determines your entire trajectory. Contractors need licensing and insurance first. Craftsmen need a portfolio and direct-to-consumer sales channels. Both paths are valid but they require different first steps.",
+        "Build a portfolio of 5-10 completed projects with professional photos. If you lack paid projects, build spec pieces: a custom dining table, a set of shelves, a live-edge coffee table. Document the build process with photos and video for future content. For contractors, before/after photos of renovation projects serve the same purpose.",
+        "Start selling small items (cutting boards, shelves, picture frames) at local markets, through Facebook Marketplace, or on Etsy to build cash flow and reviews while still employed. Starter Story profiles show furniture makers who started with $100-500 in materials and grew to $50K+ in year one selling small items.",
+        "Get proper insurance and licensing. Most US states require a contractor's license for work above $500 in value. General liability insurance ($400-1,200/yr) is mandatory for any jobsite work. For custom furniture makers, product liability insurance ($300-600/yr) covers delivered pieces.",
+        "Set up a basic workshop space. A single-car garage with $2,000-5,000 in essential tools (table saw, planer, router, drill press, hand tools) is sufficient for custom furniture. Construction carpenters need a vehicle, trailer, and jobsite tools ($5,000-15,000 initial investment).",
+        "Price using the 1.5-2x materials multiplier as a floor, then adjust for complexity and your time. A walnut dining table with $600 in materials prices at $1,200-2,400 minimum using this formula. For construction work, calculate your desired hourly rate ($50-75/hr minimum) plus materials markup (15-25%) plus overhead.",
+        "Network with interior designers, architects, and general contractors who can feed you custom work. For furniture makers, interior designers are the highest-value referral source because they need unique pieces for client projects and can send 5-10 commissions per year."
+      ],
+      "time_estimate": "3-6 months to build a portfolio and land first paid projects if you have trade skills. 12-18 months if learning woodworking from scratch. The apprenticeship path (4 years, earning $18-26/hr while training) provides the most thorough foundation. About 25% of carpenters are self-employed, making the freelance transition common and well-understood in the trade.",
+      "common_mistakes": [
+        "Skipping insurance and licensing. One injury on a jobsite or one defective piece of furniture can bankrupt an uninsured carpenter. This is non-negotiable for the trades.",
+        "Underpricing custom work by calculating materials only and forgetting shop time, overhead, finishing, and delivery. A custom table that takes 40 hours of shop time at $0/hr for your labor is a hobby, not a business. CraftsTrack recommends tracking every hour and pricing at minimum $40-60/hr for your time.",
+        "Trying to sell on Etsy or online marketplaces without understanding shipping costs. A $500 coffee table with $200 in freight shipping destroys your margin. Sell locally first, or price shipping transparently.",
+        "Not choosing between the contractor and craftsman paths. Trying to do renovation work and custom furniture simultaneously splits your marketing, tools, and skills in opposite directions.",
+        "Buying expensive tools before having clients. Start with essential tools and upgrade as revenue allows. The best carpenters produce exceptional work with modest tools.",
+        "Not documenting builds with photos and video. Every project you complete without documentation is a lost content and portfolio opportunity."
+      ],
+      "acquisition": "For custom furniture: local craft markets, Facebook Marketplace, Instagram (process videos and finished pieces), and word of mouth. For construction: relationships with general contractors, real estate agents, property managers, and direct outreach to homeowners via neighborhood apps (Nextdoor). Interior designers are the highest-value referral source for furniture makers because they need unique pieces for client projects. For both paths, ask every satisfied customer for a Google review and a referral.",
+      "pricing": "Custom furniture: use 1.5-2x materials cost as the floor, adjust upward for complexity. Small items (cutting boards, shelves): $50-300. Mid-range furniture (coffee tables, desks): $500-2,500. High-end custom (dining tables, built-ins): $2,000-10,000+. Construction carpentry: $50-75/hr plus 15-25% materials markup. First projects should be priced at a slight discount to build portfolio and testimonials, but never below materials cost plus $30/hr for your time.",
+      "unique_to_career": "Carpentry is the only service career where the apprenticeship model provides paid training from day one. While interior designers pay for design school and therapists pay for graduate degrees, carpenters earn $18-26/hr during their 4-year apprenticeship. This means zero student debt and four years of on-the-job experience before going freelance. The trade-off is that the work is physically demanding, creating a natural ceiling on billable hours that makes diversifying into content and digital products important for long-term career sustainability."
+    },
+    "1_to_2": {
+      "rung_from": "freelance_project",
+      "rung_to": "retainer",
+      "actions": [
+        "Target clients with recurring carpentry needs: property management companies (ongoing repairs and maintenance), restaurants and hospitality businesses (fixture repairs, seasonal builds, furniture replacement), retail stores (displays, fixtures, seasonal refreshes), and real estate developers (finish carpentry across multiple projects).",
+        "After completing 2-3 successful projects for a client, propose a monthly retainer: 'Instead of calling me for each repair at emergency rates, a $2,000/month retainer gives you priority scheduling, reduced rates, and guaranteed availability. You are currently spending $3,000-4,000/quarter on ad-hoc work.'",
+        "For custom furniture makers, build a retainer relationship with 2-3 interior designers: a fixed monthly retainer ($2,000-5,000) guaranteeing priority production capacity for their client projects, with a 2-3 week turnaround instead of 6-8 weeks. Designers need reliable makers and will pay for guaranteed capacity.",
+        "Offer a maintenance retainer to commercial clients: monthly walkthroughs, preventive maintenance, and priority emergency repairs. Hotels, restaurants, and retail spaces need ongoing carpentry maintenance that is cheaper on retainer than ad-hoc emergency rates.",
+        "Build a preferred contractor relationship with 2-3 general contractors. While not a formal retainer, being a GC's go-to finish carpenter provides steady, predictable work flow. GCs value reliability and quality over lowest price.",
+        "Include clear scope definitions: what is covered under the retainer versus billable extras. For property management, the retainer might cover routine repairs and 2 scheduled maintenance visits per month, with renovations billed separately."
+      ],
+      "time_estimate": "3-6 months after establishing a client base of 10+ completed projects. The goal is 2-4 retainer clients generating $4,000-15,000/month in predictable base income, with project work on top. Property management companies and hospitality clients convert to retainers fastest because their carpentry needs are ongoing and predictable.",
+      "common_mistakes": [
+        "Trying to get retainers from residential homeowners who only need carpentry work once every few years. Retainers work for clients with ongoing, recurring needs: property managers, restaurants, developers, and designers.",
+        "Not defining scope clearly enough. A $2,000/month retainer that covers 'all carpentry needs' will be abused. Define hours, visit frequency, and what constitutes extra-scope work.",
+        "Dropping marketing when retainer income feels stable. Construction and furniture work is cyclical. Always maintain referral relationships and marketing channels even when booked solid.",
+        "Undercharging retainers relative to your project rates. The retainer should provide a slight discount (10-15%) in exchange for guaranteed volume, not a 50% discount.",
+        "Not tracking actual hours against retainer contracts. If your $2,000/month retainer consistently requires 60+ hours of work, the retainer is underpriced.",
+        "Ignoring the designer-to-maker retainer model. Interior designers are the highest-value retainer clients for custom furniture makers, often providing $30,000-80,000/year in commissions per relationship."
+      ],
+      "acquisition": "Convert your best project clients into retainer clients by showing the cost comparison: ad-hoc emergency rates versus predictable monthly budgets. For property management retainers, attend local property management association meetings. For designer retainers, build relationships with mid-to-high-end interior designers through trade shows, local ASID chapters, and direct outreach with a portfolio of custom work. For GC relationships, deliver exceptional quality and reliability on the first 2-3 subcontract jobs.",
+      "pricing": "Property management retainer: $1,000-3,000/mo covering routine repairs and scheduled maintenance. Restaurant/hospitality retainer: $2,000-5,000/mo covering fixture maintenance, seasonal builds, and emergency repairs. Developer retainer: $3,000-8,000/mo covering finish carpentry across multiple active projects. Interior designer retainer: $2,000-5,000/mo guaranteeing priority production capacity for custom furniture commissions. All retainers should include an overage rate (your standard hourly rate) for work beyond the agreed scope.",
+      "unique_to_career": "Unlike service careers where retainers are purely time-based, carpentry retainers can include materials markup as an additional revenue stream. A property management retainer covering $1,000/month in labor often includes $500-2,000/month in materials purchases at 15-25% markup. The materials margin provides additional profit that does not exist in purely service-based retainer relationships."
+    },
+    "2_to_3": {
+      "rung_from": "retainer",
+      "rung_to": "productized",
+      "actions": [
+        "Create a signature furniture line with standardised designs and fixed pricing. Pick 5-10 pieces you can batch produce efficiently: a dining table, coffee table, desk, bookshelf, and bench in your signature style. Fixed pricing ($800-5,000 per piece) with 2-3 wood species options and 2-3 finish options. Batch production reduces per-unit cost by 20-30%.",
+        "Package construction services with fixed scope and fixed pricing. Kitchen cabinet packages (measured, built, installed): $8,000-25,000 based on linear footage. Built-in shelving packages: $2,000-6,000 based on dimensions. Deck build packages: $5,000-15,000 based on square footage. Fixed pricing eliminates the quoting friction that slows sales.",
+        "Build an Etsy or Shopify storefront for your signature furniture line. Custom furniture on Etsy averages $500-5,000 per piece. The key is offering standardised designs with customisation options (wood species, dimensions, finish) rather than fully bespoke work. This allows you to quote instantly instead of spending hours on custom estimates.",
+        "Create a CNC or template-based production system for your most popular items. If you make the same style coffee table frequently, a CNC program or jig system reduces production time by 30-50%, increasing your effective hourly rate without raising prices.",
+        "Document your build process for each productized offering with detailed SOPs. When you are ready to hire (Rung 6), these SOPs become your training manual. Without documented processes, you cannot delegate production without quality loss.",
+        "Offer a 'Furniture Subscription' for hospitality clients: a fixed monthly fee covering furniture replacement and repair for restaurants, hotels, or co-working spaces. Commercial furniture has a 3-5 year replacement cycle, making this naturally recurring."
+      ],
+      "time_estimate": "3-6 months to develop a signature line of 5-10 pieces with fixed pricing and efficient production systems. The key prerequisite is having built the same type of piece 10+ times so you can accurately estimate materials, time, and pricing. Batch production typically reaches profitable efficiency after the third or fourth batch.",
+      "common_mistakes": [
+        "Trying to productize fully custom work. Productization requires standardisation. Offer customisation within constraints (choice of 3 wood species, 3 sizes, 3 finishes) rather than fully bespoke design for each customer.",
+        "Not accounting for material price fluctuations in fixed pricing. Hardwood prices can swing 10-30% seasonally. Build a 10-15% materials buffer into your fixed prices or include a materials adjustment clause.",
+        "Pricing productized packages below custom rates. The package should be priced for the client's convenience and your efficiency, not discounted. A $3,500 fixed-price dining table that takes you 25 hours to produce earns $140/hr; a custom-quoted equivalent at $4,000 that takes 45 hours earns $89/hr.",
+        "Over-customising each productized order. If every 'standard' table requires a unique design conversation, you have not productized. True productization means the client selects from options and you build from your documented system.",
+        "Ignoring the online marketplace opportunity. Etsy sellers specialising in handmade furniture report $2,000-10,000/mo in sales. The marketplace provides discovery that your personal website cannot match initially."
+      ],
+      "acquisition": "Your Etsy or Shopify storefront provides online discovery for the signature furniture line. Existing retainer and project clients become productized package buyers when they see clear, fixed pricing for common needs. Construction packages sell through real estate agent and property manager referral networks. Instagram and Pinterest drive traffic to furniture listings. The fixed pricing on your website eliminates the quoting friction: clients can see what they will pay before contacting you, which attracts more serious buyers.",
+      "pricing": "Signature furniture line: $500-5,000 per piece depending on size and materials. Kitchen cabinet packages: $8,000-25,000 (by linear footage). Built-in shelving: $2,000-6,000. Deck builds: $5,000-15,000 (by square footage). Custom closet systems: $3,000-8,000. Furniture subscription (hospitality): $1,000-3,000/mo. All prices are fixed with defined scope, materials options, and delivery timeline. Batch production of 3-5 identical items reduces per-unit cost by 20-30%.",
+      "unique_to_career": "Carpentry is the only service career where the productized offering is a physical product that can be batch produced. While a copywriter productizes by defining scope (6 emails for $2,497), a carpenter productizes by designing a specific table that can be built repeatedly with optimised jigs, templates, and material orders. This batch production efficiency creates a margin advantage that is unique to physical-product service careers."
+    },
+    "3_to_4": {
+      "rung_from": "productized",
+      "rung_to": "content",
+      "actions": [
+        "Start a YouTube channel documenting your build process. Woodworking is one of the most popular DIY content categories. Steve Ramsey built 1.8M subscribers teaching beginner woodworking. Bourbon Moth (Jason Hibbs) built 1.24M subscribers with custom furniture builds. The woodworking YouTube RPM (revenue per thousand views) averages $8.50, higher than most niches.",
+        "Post consistently (weekly minimum) for 6+ months before expecting meaningful returns. Focus on ONE content type: full build videos, quick tips, or project breakdowns. Steve Ramsey succeeded by staying exclusively in the beginner space. Bourbon Moth succeeded by showing high-end custom builds with personality and storytelling.",
+        "Show the entire process from raw lumber to finished piece. The transformation from rough boards to a beautiful table is inherently compelling. Include mistakes, problem-solving, and design decisions. Process content builds more trust than polished final-product photos alone.",
+        "Build an email list by offering free plans as a lead magnet. Steve Ramsey's Weekend Woodworker newsletter converts free plan downloads into course sales. Every video should mention the free plan download to drive email list growth.",
+        "Use Instagram and TikTok for short-form content: 30-60 second build clips, satisfying woodworking moments (planing, sanding, finish reveals), and workshop tours. These platforms drive awareness that feeds YouTube subscriptions and email list growth.",
+        "Partner with tool brands for sponsorships once you reach 10,000+ subscribers. Woodworking tool companies (Festool, DeWalt, Rockler, Woodcraft) actively sponsor content creators. Brand deals can add $500-3,000 per video depending on audience size."
+      ],
+      "time_estimate": "6-12 months of consistent weekly content before generating meaningful revenue or inbound leads. Steve Ramsey built his audience over many years before it became his primary income. Bourbon Moth generates an estimated $55,000-75,000/yr from YouTube ads alone, with sponsorships and products on top. The woodworking content space rewards consistency and personality over production quality.",
+      "common_mistakes": [
+        "Over-investing in production quality before finding your content voice. Viewers watch woodworking content for the builds and the personality, not for cinematic production values. Steve Ramsey built 1.8M subscribers with relatively simple video production.",
+        "Trying to appeal to everyone instead of picking a niche within woodworking. Beginner projects (Steve Ramsey), high-end custom (Bourbon Moth), hand tools only (Paul Sellers), and power tool projects (Tamar from 3x3 Custom) each serve different audiences.",
+        "Stopping client and productized work too early. Content generates $0-500/mo for the first 6-12 months. Maintain your workshop revenue while building the audience.",
+        "Not building an email list from day one. YouTube subscribers are rented audience; your email list is owned. The email list is what you monetise at the digital product rung.",
+        "Ignoring the sponsorship opportunity. Woodworking tool companies have dedicated creator sponsorship budgets. At 25,000+ views per video, you can command $500-2,000 per sponsored integration."
+      ],
+      "acquisition": "Content IS the acquisition strategy at this rung. YouTube videos attract subscribers, free plans convert subscribers to email list, and the email list feeds both custom commission inquiries and future digital product sales. The woodworking YouTube audience is massive and engaged: the niche generates billions of views annually. Tool brand sponsorships add revenue while your audience grows. Instagram and TikTok short-form content drives awareness that feeds the YouTube long-form funnel.",
+      "pricing": "YouTube ad revenue: $4-12 per 1,000 views (woodworking RPM averages $8.50). At 100K monthly views, that is $850/mo in ad revenue alone. Tool brand sponsorships: $500-3,000 per video at 25K+ views per upload. Affiliate links (tool recommendations): $200-1,000/mo at 50K+ monthly views. The real value of content is not direct monetisation; it is the audience that buys digital products (Rung 5) and commissions custom work at premium rates because they trust your expertise.",
+      "unique_to_career": "Woodworking content has a structural advantage: the transformation from raw materials to finished product is inherently satisfying and shareable. The sound of hand planing, the reveal of wood grain under finish, the time-lapse of a build from lumber to table: these moments are visceral in a way that copywriting or web development content can never be. Woodworking videos achieve above-average RPMs because viewers watch longer (better ad revenue) and tool companies pay premium sponsorship rates for access to an audience of active buyers."
+    },
+    "4_to_5": {
+      "rung_from": "content",
+      "rung_to": "digital_product",
+      "actions": [
+        "Start with woodworking plans (PDF downloads) priced at $5-30 each. Create plans for your most popular builds and offer them through your website, Etsy, or Gumroad. Plans have near-100% profit margin after creation and require minimal maintenance. Steve Ramsey offers free plans as lead magnets, then sells his Weekend Woodworker course as the premium product.",
+        "Create a plan bundle ($29-97) packaging 10-20 of your most popular project plans. Bundles increase average order value and feel like better value than individual plans. Etsy sellers report $500-3,000/mo from plan bundles alone.",
+        "Build an online course teaching your specialty. Steve Ramsey's Weekend Woodworker course (beginner furniture building) reportedly generates 6-figure annual revenue. Structure it as project-based: students build real items as they progress through the course. Price tiers: self-paced ($49-197), with community ($197-497), with live Q&A ($297-997).",
+        "Sell CNC files, jig templates, and router templates as digital downloads ($5-50 each). These serve the growing CNC woodworker market and have zero marginal cost after creation. CNC files for popular items (signs, toys, furniture joints) sell steadily on Etsy.",
+        "Create a workshop safety and setup guide for beginners ($29-97). Many woodworking enthusiasts want to start but are overwhelmed by tool selection and shop setup. A comprehensive guide covering tools, layout, safety, and first projects serves this large entry-level market.",
+        "Use your content audience as the launch channel. Announce new products in your YouTube videos, email newsletter, and social media. The build-in-public approach (filming yourself creating the product, then selling it) is natural for woodworking and builds anticipation."
+      ],
+      "time_estimate": "1-2 weeks to create first plan set. 2-3 months to build a comprehensive course. 6-12 months to reach $1,000-5,000/mo in digital product income. Steve Ramsey and Bourbon Moth both demonstrate that woodworking digital products can eventually match or exceed workshop revenue with far less physical effort.",
+      "common_mistakes": [
+        "Creating plans without clear measurements, materials lists, and step-by-step instructions. Woodworking plans need precision. A plan that leads to a failed build generates refund requests and negative reviews.",
+        "Pricing plans too low ($1-3 each). At $3 per plan, you need to sell 1,000 plans per month to generate $3,000 in revenue. At $15 per plan, you need 200. Price for the value (a plan that saves someone 10 hours of figuring it out) not the cost (a PDF file).",
+        "Building a course before having an audience to sell it to. Use free plans and YouTube content to build your email list to 1,000+ before launching a paid course.",
+        "Not including video content with plans. Modern woodworking plan buyers expect video walkthroughs alongside PDF plans. This is where your YouTube content can double as course material.",
+        "Ignoring the Etsy marketplace. Etsy provides built-in discovery for woodworking plans and templates, though with 15% fees. Use Etsy for discovery and your own website for direct sales with higher margins."
+      ],
+      "acquisition": "Your email list (built from free plans and YouTube subscribers) is the primary sales channel. Etsy provides marketplace discovery for plans and templates. Pinterest drives passive traffic to plan listings (woodworking plans are a popular Pinterest search category). YouTube videos that demonstrate the build from your plans are the highest-converting sales tool: 'Want to build this exact table? Plans are in the description.' Affiliate partnerships with tool companies can cross-promote your plans and courses.",
+      "pricing": "Individual plans: $5-30. Plan bundles (10-20 plans): $29-97. CNC files and templates: $5-50. Self-paced courses: $49-197. Courses with community: $197-497. Premium courses with live access: $297-997. Combined digital product income potential: $1,000-5,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience). Top woodworking educators generate 6-figure annual digital product revenue.",
+      "unique_to_career": "Woodworking digital products have a unique advantage: every physical build you do generates digital product content. When you build a dining table, you can simultaneously create: a YouTube build video, a downloadable PDF plan, a CNC file for any jig used, and course module content. No other service career generates digital products as a natural byproduct of doing the core work. This means your digital product library grows automatically as you continue building."
+    },
+    "5_to_6": {
+      "rung_from": "digital_product",
+      "rung_to": "agency",
+      "actions": [
+        "Only scale to a crew or workshop team when you consistently turn away more work than you can handle and your production systems are documented. For carpentry, this typically means your waitlist exceeds 2-3 months for custom work or you are declining construction projects weekly.",
+        "Your first hire should follow the apprenticeship model: a junior carpenter or workshop assistant who learns your systems and handles production under your quality oversight. The 4-year apprenticeship tradition provides a natural, low-cost training framework. Apprentices earn $18-26/hr and produce revenue-generating work from week one.",
+        "For the contractor path: build a crew of 2-5 carpenters, bid on larger projects (commercial fit-outs, multi-unit developments, restaurant build-outs), and manage rather than produce. Obtain your general contractor license if your state requires it for the project sizes you are targeting.",
+        "For the craftsman path: build a workshop team of 2-3 makers, standardise your signature furniture line for batch production, and focus on design, client relationships, and content. Your team handles production while you handle everything that is not sawdust.",
+        "Document every production process: cutting lists, assembly sequences, finish specifications, quality checklists, and delivery protocols. Without SOPs, your first hire will produce inconsistent quality and you will spend more time correcting mistakes than you saved.",
+        "Set minimum project sizes to match your team overhead. A solo carpenter can profitably take a $1,500 project. A 3-person crew needs $5,000+ minimum to cover the overhead of coordination, transport, and management. At 5+ crew, minimums should be $10,000-25,000.",
+        "Maintain your digital product and content arms as independent revenue streams. Workshop revenue fluctuates seasonally (construction slows in winter, furniture orders spike before holidays). Digital products provide stable baseline income regardless of workshop utilisation.",
+        "Build relationships with architects, developers, and commercial clients who need ongoing carpentry services. At scale, your biggest contracts come through professional networks, not individual homeowner referrals."
+      ],
+      "time_estimate": "12-24 months from solo to functioning team of 3-5. Revenue benchmarks: Solo with helpers ($100K-250K), small crew of 2-3 ($250K-500K), contracting business of 5-10 ($500K-2M+), custom furniture workshop ($300K-1M). The apprenticeship model provides a natural, cost-effective path to building a team because apprentices earn below journeyman rates while developing skills.",
+      "common_mistakes": [
+        "Hiring full-time employees before having 3+ months of backlog to justify their salary. The trades are cyclical. Start with subcontractors and apprentices to maintain flexibility.",
+        "Not obtaining proper licensing as you scale. Many states require a general contractor license for projects above certain dollar thresholds. Operating unlicensed exposes you to fines and liability.",
+        "Continuing to do production work yourself instead of managing. If you are still on the tools 8 hours a day with a team of 3, you are not running a business, you are a carpenter with employees.",
+        "Scaling the construction path without job-costing systems. Every project needs cost tracking (materials, labor hours, overhead) or you will not know which jobs are profitable until it is too late.",
+        "Neglecting quality control as you delegate production. Your reputation is built on your quality. Every piece that leaves your workshop or every project your crew completes carries your name. Build quality checkpoints into your SOPs.",
+        "Not maintaining the content and digital product business alongside the workshop. The content arm generates leads for the workshop, and digital products provide stable income during construction slow seasons."
+      ],
+      "acquisition": "At crew or workshop scale, inbound from content and professional referral networks are the primary channels. Build relationships with architects, interior designers, and commercial developers for large project referrals. Bid on commercial fit-out contracts through contractor networks. Maintain your YouTube and social media presence to generate inbound custom furniture inquiries. At this scale, your workshop brand and your personal content brand can operate in parallel, reinforcing each other.",
+      "pricing": "Small crew project minimums: $5,000-15,000. Commercial fit-out contracts: $25,000-100,000+. Custom furniture workshop production: $3,000-15,000 per piece at premium positioning. Monthly retainers: $3,000-10,000 for commercial clients. Profit margins: 20-40% for contracting businesses, 30-50% for custom furniture workshops. At 3-5 crew members with $400K-1M revenue, the owner's take should be 20-30% after all costs if systems are well-managed.",
+      "unique_to_career": "Carpentry has the most natural apprenticeship scaling model of any service career. The 4-year trade apprenticeship means you can hire learners who earn below journeyman rates ($18-26/hr vs $30-50/hr) while they develop skills, reducing your labor cost while training your future team. No other service career has an equivalent: you cannot hire an 'apprentice copywriter' or 'apprentice therapist' at a discounted rate while they train. This built-in scaling mechanism makes the transition from solo to team smoother and more affordable in carpentry than in any other service career."
+    }
+  }
+}
