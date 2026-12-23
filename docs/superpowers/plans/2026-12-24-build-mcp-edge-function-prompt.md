@@ -1,6 +1,6 @@
 # Agent Prompt: Build the Unified MCP Edge Function
 
-**Purpose:** Rewrite `supabase/functions/mcp-server/index.ts` from scratch with 5 tools that serve as the business co-pilot for experience creators. The old 12-tool MCP is backed up at `index.v1-backup.ts`.
+**Purpose:** Rewrite `supabase/functions/mcp-server/index.ts` from scratch with 4 tools that serve as the business co-pilot for experience creators. The old 12-tool MCP is backed up at `index.v1-backup.ts`.
 
 **Spec:** Read the full design spec FIRST: `docs/superpowers/specs/2026-12-21-unified-mcp-design.md`. It contains tool definitions, response shapes, routing logic, table dependencies, and server instructions.
 
@@ -16,7 +16,9 @@ This MCP bridges three products: FindMyFlow (phone app with game), Scale (creato
 
 ---
 
-## The 5 Tools
+## The 4 Tools (V1)
+
+**Deferred to V2:** `get_path_economics` — earning band, benchmark data, pricing comparisons. Requires `benchmarks` table (not yet seeded) and `earningLookup.json` bundling. Observe-only data that enriches but doesn't block the action loop.
 
 ### 1. `get_next_step` — The Execution Dashboard
 
@@ -99,15 +101,7 @@ Group results by `challenge_category` (setup/build/test/system/measure). Tasks w
 
 **Key reads:** See spec section 4.3. Includes `acquisition` section with channel mix, referral rate, revenue, super-referrers from `acquisition_events` table.
 
-### 3. `get_path_economics`
-
-**What it does:** Returns earning band, benchmark data, career pricing, and channel recommendations.
-
-**Key reads:** See spec section 4.2. Bundle `earningLookup.json` (111KB) in the edge function for the earning band lookup. Query `benchmarks` table for channel-specific markdown sections.
-
-**Note:** The `benchmarks` table may not exist yet (migration written but possibly not applied). If the table doesn't exist, return `benchmarks: null` gracefully — don't crash.
-
-### 4. `get_guru_context`
+### 3. `get_guru_context`
 
 **What it does:** Packages the user's data for Guru Stack skill handoff.
 
@@ -115,7 +109,7 @@ Group results by `challenge_category` (setup/build/test/system/measure). Tasks w
 
 **Agent-context JSONs:** These are at `public/agent-context/flows/*.json` (attraction-offer, upsell, downsell, continuity, leads-strategy, lead-magnet). Include the relevant one in `diagnostic_context` based on the current sell out step. Fetch from the site URL at runtime: `${SITE_URL}/agent-context/flows/${flowName}.json`.
 
-### 5. `log_progress`
+### 4. `log_progress`
 
 **What it does:** Single write endpoint with 6 action types.
 
@@ -170,20 +164,6 @@ import { authenticateRequest, corsHeaders, type AuthResult } from '../_shared/au
 // 7. Main Deno.serve handler
 ```
 
-### Bundling earningLookup.json
-
-Copy `src/data/earningLookup.json` (114KB) to `supabase/functions/mcp-server/earningLookup.json`.
-
-**No existing edge function in this project imports JSON.** Deno import assertions (`assert { type: 'json' }`) may not work in Supabase's edge function runtime. Use `Deno.readTextFileSync` instead:
-
-```typescript
-const earningLookup = JSON.parse(
-  Deno.readTextFileSync(new URL('./earningLookup.json', import.meta.url))
-)
-```
-
-If `readTextFileSync` fails in the deployed environment (Supabase edge functions run in a restricted sandbox), fall back to inlining the lookup as a TypeScript constant or fetching from the site at runtime: `fetch('${SITE_URL}/data/earningLookup.json')`. The site URL is `Deno.env.get('SITE_URL') || 'https://viberise.nichuzz.com'` (see V1 backup line 18).
-
 ### Sell Out config
 
 Bundle the SELLOUT_PHASES config from spec section 6.1 as a static TypeScript constant in the edge function. It's 18 steps across 4 phases.
@@ -237,7 +217,7 @@ Test each tool:
 After building:
 1. `supabase functions serve mcp-server` — should start without errors
 2. Send an `initialize` request — should return protocol version + capabilities
-3. Send `tools/list` — should return 5 tools
+3. Send `tools/list` — should return 4 tools (get_next_step, get_game_state, get_guru_context, log_progress)
 4. Send `tools/call` with `get_game_state` — should return milestone data for the test user
 5. `npm run build` on the main app — should still pass (we didn't change app code)
 
@@ -248,7 +228,6 @@ After building:
 | File | Action |
 |---|---|
 | `supabase/functions/mcp-server/index.ts` | REWRITE (replace V1 with 5 new tools) |
-| `supabase/functions/mcp-server/earningLookup.json` | COPY from `src/data/earningLookup.json` |
 | `supabase/functions/_shared/auth.ts` | KEEP (no changes) |
 | `supabase/functions/_shared/flowConfig.ts` | DELETE (after deploy confirmed) |
 | `supabase/functions/_shared/scoring.ts` | DELETE (after deploy confirmed) |
