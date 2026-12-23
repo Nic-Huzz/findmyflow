@@ -39,12 +39,30 @@
       "rung_from": "employed",
       "rung_to": "ticket_event",
       "actions": [
-        "Get ServSafe Food Handler certification (or your country's equivalent). This is non-negotiable for any public food service. Most health departments require it. The exam costs $15-$36 and takes a few hours of study. Do this before anything else.",
-        "Secure access to a commercial kitchen. Options: rent time at a shared/commissary kitchen ($15-$30/hr), negotiate off-hours use at a restaurant you work in, or use a church/community kitchen with health department approval. Home kitchens are a legal grey zone. Start legal.",
-        "Host your first supper club or pop-up for 8-12 people. Keep it small. Use a friend's space, a gallery, a brewery, or your own home (check local cottage food laws). Charge $60-$120 per person including drinks. Your first event will lose money on time. That is fine. You are buying proof.",
-        "Sign up on private chef platforms (Take a Chef, Hire a Chef, CuisinR) to fill gaps between your own events. Platform bookings pay $100-$200 per guest and handle marketing for you. Use them as training wheels while building your own brand.",
-        "Build an Instagram account documenting your food. Not 'restaurant food', YOUR food. Post the dish, the process, and the plating. This is your portfolio. Event bookers check Instagram before anything else. Even 500 followers with beautiful food photography gets you booked.",
-        "Tell everyone you know that you do private dining and pop-ups. Word of mouth fills 80% of early events. One dinner party for friends-of-friends who each bring two people is 20 future clients in your network."
+        {
+          "text": "Get ServSafe Food Handler certification (or your country's equivalent). This is non-negotiable for any public food service. Most health departments require it. The exam costs $15-$36 and takes a few hours of study. Do this before anything else.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Secure access to a commercial kitchen. Options: rent time at a shared/commissary kitchen ($15-$30/hr), negotiate off-hours use at a restaurant you work in, or use a church/community kitchen with health department approval. Home kitchens are a legal grey zone. Start legal.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Host your first supper club or pop-up for 8-12 people. Keep it small. Use a friend's space, a gallery, a brewery, or your own home (check local cottage food laws). Charge $60-$120 per person including drinks. Your first event will lose money on time. That is fine. You are buying proof.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Sign up on private chef platforms (Take a Chef, Hire a Chef, CuisinR) to fill gaps between your own events. Platform bookings pay $100-$200 per guest and handle marketing for you. Use them as training wheels while building your own brand.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build an Instagram account documenting your food. Not 'restaurant food', YOUR food. Post the dish, the process, and the plating. This is your portfolio. Event bookers check Instagram before anything else. Even 500 followers with beautiful food photography gets you booked.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Tell everyone you know that you do private dining and pop-ups. Word of mouth fills 80% of early events. One dinner party for friends-of-friends who each bring two people is 20 future clients in your network.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 0 }
+        }
       ],
       "time_estimate": "2-8 weeks from employed chef to first pop-up event. 2-4 months to run 3-5 events and build momentum. Getting listed on private chef platforms takes 1-2 weeks.",
       "common_mistakes": [
@@ -154,12 +172,30 @@
       "rung_from": "ticket_event",
       "rung_to": "venue_series",
       "actions": [
-        "Lock in a regular pop-up residency. Approach a bar, brewery, or cafe that does not serve food (or closes their kitchen early) and offer to run a weekly or monthly dinner service. The venue gets food revenue and foot traffic. You get a built-in audience and zero rent. Chef Maz Naba ran a weekly residency at Buddy wine bar in San Francisco before opening his permanent restaurant Ilna.",
-        "Build a catering business alongside your pop-ups. Register as a business, get liability insurance ($500-$2,000/yr), and create packages for weddings, corporate events, and private parties. Wedding catering averages $80-$150/head. Corporate catering averages $30-$100/head. These high-volume events are where real revenue lives.",
-        "Develop 3-4 signature menus that you can execute consistently. One for intimate dinners (6-12 people), one for mid-size events (20-40), one for large events (50+), and one drop-off/buffet option. Consistency and reliability get you repeat bookings and referrals.",
-        "Get on preferred vendor lists at 5-10 local event venues. Contact wedding planners, corporate event coordinators, and venue managers. Bring a tasting sample. Being on the venue's recommended list is the highest-converting lead source in catering.",
-        "Hire your first prep cook or kitchen assistant ($15-$25/hr). You cannot scale past 2-3 events per week solo. Start with one part-time helper for event prep days. Train them to your standards. This is the first step from solo chef to catering operation.",
-        "Build a professional website with menus, pricing tiers, event photos, and a booking form. Move off Instagram DMs as your primary booking channel. A website with real event photography converts 3-5x better than a social media profile."
+        {
+          "text": "Lock in a regular pop-up residency. Approach a bar, brewery, or cafe that does not serve food (or closes their kitchen early) and offer to run a weekly or monthly dinner service. The venue gets food revenue and foot traffic. You get a built-in audience and zero rent. Chef Maz Naba ran a weekly residency at Buddy wine bar in San Francisco before opening his permanent restaurant Ilna.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a catering business alongside your pop-ups. Register as a business, get liability insurance ($500-$2,000/yr), and create packages for weddings, corporate events, and private parties. Wedding catering averages $80-$150/head. Corporate catering averages $30-$100/head. These high-volume events are where real revenue lives.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Develop 3-4 signature menus that you can execute consistently. One for intimate dinners (6-12 people), one for mid-size events (20-40), one for large events (50+), and one drop-off/buffet option. Consistency and reliability get you repeat bookings and referrals.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Get on preferred vendor lists at 5-10 local event venues. Contact wedding planners, corporate event coordinators, and venue managers. Bring a tasting sample. Being on the venue's recommended list is the highest-converting lead source in catering.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Hire your first prep cook or kitchen assistant ($15-$25/hr). You cannot scale past 2-3 events per week solo. Start with one part-time helper for event prep days. Train them to your standards. This is the first step from solo chef to catering operation.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a professional website with menus, pricing tiers, event photos, and a booking form. Move off Instagram DMs as your primary booking channel. A website with real event photography converts 3-5x better than a social media profile.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-8 months from first pop-ups to a regular residency or established catering business. Getting on venue preferred vendor lists takes 2-4 months of relationship building. Securing a residency can happen in 1-2 months if you bring a following.",
       "common_mistakes": [
@@ -271,12 +307,30 @@
       "rung_from": "venue_series",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel or TikTok account focused on ONE content angle. Options: recipe tutorials (highest search volume), behind-the-scenes of catering events (highest authenticity), 'restaurant quality at home' (highest mass appeal), or food science and technique (highest CPM). Joshua Weissman built 9M+ subscribers with 'But Better'. Pick your version of that hook.",
-        "Film your pop-up and catering events. The behind-the-scenes footage of a chef prepping 200 wedding plates or running a supper club kitchen is inherently compelling content. This is not extra work. You are documenting what you already do.",
-        "Publish 2-3 short-form videos per week (TikTok, YouTube Shorts, Instagram Reels) showing satisfying food prep, plating, or technique. Food content is one of the highest-performing categories on short-form platforms. A 30-second clip of perfect knife work or a sauce coming together can go viral with zero ad spend.",
-        "Build an email list from day one. Create a free downloadable recipe collection (your 10 best supper club dishes) that requires email signup. Your email list is the asset that makes Rung 4 and 5 work. Every video should drive people to it.",
-        "Pursue sponsorships once you hit 10K-50K subscribers. Food channels attract cookware, knife, appliance, and ingredient brands. Sponsorships pay $1,800-$3,000 per integration on a 100K-view video, 8-13x more than ad revenue alone.",
-        "Write and self-publish a cookbook. This is the natural digital product for a chef, not a course. A cookbook based on your supper club menus or signature dishes at $20-$35 sells to your existing audience and positions you as an authority. 10,000 copies at $20 profit = $200,000."
+        {
+          "text": "Start a YouTube channel or TikTok account focused on ONE content angle. Options: recipe tutorials (highest search volume), behind-the-scenes of catering events (highest authenticity), 'restaurant quality at home' (highest mass appeal), or food science and technique (highest CPM). Joshua Weissman built 9M+ subscribers with 'But Better'. Pick your version of that hook.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Film your pop-up and catering events. The behind-the-scenes footage of a chef prepping 200 wedding plates or running a supper club kitchen is inherently compelling content. This is not extra work. You are documenting what you already do.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Publish 2-3 short-form videos per week (TikTok, YouTube Shorts, Instagram Reels) showing satisfying food prep, plating, or technique. Food content is one of the highest-performing categories on short-form platforms. A 30-second clip of perfect knife work or a sauce coming together can go viral with zero ad spend.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list from day one. Create a free downloadable recipe collection (your 10 best supper club dishes) that requires email signup. Your email list is the asset that makes Rung 4 and 5 work. Every video should drive people to it.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Pursue sponsorships once you hit 10K-50K subscribers. Food channels attract cookware, knife, appliance, and ingredient brands. Sponsorships pay $1,800-$3,000 per integration on a 100K-view video, 8-13x more than ad revenue alone.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Write and self-publish a cookbook. This is the natural digital product for a chef, not a course. A cookbook based on your supper club menus or signature dishes at $20-$35 sells to your existing audience and positions you as an authority. 10,000 copies at $20 profit = $200,000.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 5K-10K subscribers and meaningful inbound leads. 12-24 months to build a channel that drives significant cookbook sales or sponsorship revenue. Food channels grow steadily because recipe content is evergreen and searchable.",
       "common_mistakes": [
@@ -379,12 +433,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Launch a meal plan subscription ($9.99-$19.99/month). Weekly menus, grocery lists, prep instructions, and video walkthroughs. This is the digital product that scales infinitely. 500 members at $14.99/month = $7,495/month recurring. Platforms: Stovoo, MemberKitchens, Circle, or your own site with Memberful.",
-        "Create a cooking community with live elements. Monthly live cook-along sessions, weekly Q&A, member recipe challenges, and a private forum. The community is what prevents cancellation. A static recipe library is a cookbook. A living community with live support is a membership.",
-        "Package your best content into a structured course or cooking program. '30 Days to Confident Home Cooking' or 'Master French Technique in 8 Weeks' at $97-$297. This becomes the entry point to the membership. The course is the one-time sale. The membership is the recurring revenue.",
-        "Offer a premium tier ($49-$97/month) with exclusive recipes, 1:1 cooking consultations, early cookbook access, and behind-the-scenes content from your events and pop-ups. Let members self-select into the tier that matches their commitment.",
-        "Use your email list (built in Rung 3) to launch. Even 2,000 email subscribers at a 3% conversion rate gives you 60 founding members. Launch with a founding member discount (30% off for the first 100 members) to build momentum and social proof.",
-        "Add a physical product layer: curated spice kits, sauce subscriptions, or seasonal ingredient boxes shipped monthly ($29-$59/month). Physical products increase perceived value and reduce churn. This is unique to food. A yoga instructor cannot ship their product."
+        {
+          "text": "Launch a meal plan subscription ($9.99-$19.99/month). Weekly menus, grocery lists, prep instructions, and video walkthroughs. This is the digital product that scales infinitely. 500 members at $14.99/month = $7,495/month recurring. Platforms: Stovoo, MemberKitchens, Circle, or your own site with Memberful.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a cooking community with live elements. Monthly live cook-along sessions, weekly Q&A, member recipe challenges, and a private forum. The community is what prevents cancellation. A static recipe library is a cookbook. A living community with live support is a membership.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Package your best content into a structured course or cooking program. '30 Days to Confident Home Cooking' or 'Master French Technique in 8 Weeks' at $97-$297. This becomes the entry point to the membership. The course is the one-time sale. The membership is the recurring revenue.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer a premium tier ($49-$97/month) with exclusive recipes, 1:1 cooking consultations, early cookbook access, and behind-the-scenes content from your events and pop-ups. Let members self-select into the tier that matches their commitment.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your email list (built in Rung 3) to launch. Even 2,000 email subscribers at a 3% conversion rate gives you 60 founding members. Launch with a founding member discount (30% off for the first 100 members) to build momentum and social proof.",
+          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Add a physical product layer: curated spice kits, sauce subscriptions, or seasonal ingredient boxes shipped monthly ($29-$59/month). Physical products increase perceived value and reduce churn. This is unique to food. A yoga instructor cannot ship their product.",
+          "courage": { "people": 5, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to design and launch after building an audience of 2,000+ email subscribers. 6-12 months to reach $5K/month recurring. Sorted Food's Sidekick app proves the model at scale for food communities.",
       "common_mistakes": [
@@ -487,12 +559,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your culinary method into a teachable system. What is YOUR framework for menu development? YOUR approach to flavour pairing? YOUR system for running a supper club or catering operation? This is your intellectual property. It should cover both culinary technique AND the business of food.",
-        "Build a 'Chef Business Accelerator' program ($2,000-$5,000 per trainee) that teaches aspiring chefs how to go from employed to running their own pop-ups and catering business. Include: menu costing templates, event planning frameworks, food safety certification guidance, pricing calculators, marketing templates, and business setup checklists. Tiffany Thomas (Prepped For Profit) and Chef Robin ($1,999 program) prove this market exists.",
-        "Start with a beta cohort of 5-10 trainees at 50% price. Walk them through launching their first supper club or private chef service. Document their results. Use those results to market the full-price program. 'My student went from line cook to $8K/month private chef in 90 days' is the testimonial that sells.",
-        "Create ongoing support for certified graduates: a private community, quarterly masterclasses on seasonal menus, supplier relationships, and access to your recipe library and event templates. Charge an annual renewal fee ($200-$500/year) for continued access and updated materials.",
-        "Consider the franchise or licensing play. If your pop-up brand has recognition, license the concept to chefs in other cities. They use your name, menus, and systems. You receive a licensing fee ($5,000-$20,000 upfront) plus ongoing royalties (5-10% of revenue). Secret Food Tours scaled to 140+ cities with this model.",
-        "Alternatively, partner with culinary schools or hospitality programs to integrate your business methodology into their curriculum. Institutional licensing ($10K-$50K/year) can provide steady revenue while reaching more aspiring chefs."
+        {
+          "text": "Document your culinary method into a teachable system. What is YOUR framework for menu development? YOUR approach to flavour pairing? YOUR system for running a supper club or catering operation? This is your intellectual property. It should cover both culinary technique AND the business of food.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a 'Chef Business Accelerator' program ($2,000-$5,000 per trainee) that teaches aspiring chefs how to go from employed to running their own pop-ups and catering business. Include: menu costing templates, event planning frameworks, food safety certification guidance, pricing calculators, marketing templates, and business setup checklists. Tiffany Thomas (Prepped For Profit) and Chef Robin ($1,999 program) prove this market exists.",
+          "courage": { "people": 5, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Start with a beta cohort of 5-10 trainees at 50% price. Walk them through launching their first supper club or private chef service. Document their results. Use those results to market the full-price program. 'My student went from line cook to $8K/month private chef in 90 days' is the testimonial that sells.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create ongoing support for certified graduates: a private community, quarterly masterclasses on seasonal menus, supplier relationships, and access to your recipe library and event templates. Charge an annual renewal fee ($200-$500/year) for continued access and updated materials.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the franchise or licensing play. If your pop-up brand has recognition, license the concept to chefs in other cities. They use your name, menus, and systems. You receive a licensing fee ($5,000-$20,000 upfront) plus ongoing royalties (5-10% of revenue). Secret Food Tours scaled to 140+ cities with this model.",
+          "courage": { "people": 4, "money": 4, "business_commitment": 5 }
+        },
+        {
+          "text": "Alternatively, partner with culinary schools or hospitality programs to integrate your business methodology into their curriculum. Institutional licensing ($10K-$50K/year) can provide steady revenue while reaching more aspiring chefs.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification or accelerator program. Building to 50+ graduates typically takes 2-3 years. The licensing or franchise model can take 3-5 years to prove and scale.",
       "common_mistakes": [

@@ -43,12 +43,30 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Pick your specialisation before you leave the spa. Sports massage, deep tissue, prenatal, myofascial release, or medical massage. The generalist who does 'everything' competes on price with Massage Envy ($70-100/session). The specialist who does 'sports recovery for runners' has pricing power. Decide now.",
-        "Get your independent licensing and insurance sorted. Professional liability insurance costs $150-300/year (ABMP membership includes it). Register your business, get an EIN, and check your state's specific requirements for independent practice. This is not optional.",
-        "Start building your client base while still employed. Tell every client you like working with: 'I am opening my own practice soon. I would love to keep working with you directly.' Most spa clients follow the therapist, not the brand. Begin collecting email addresses and phone numbers (check your employment contract for non-compete clauses first).",
-        "Choose your practice model: home studio ($5-15K setup), shared suite rental ($500-1,500/month at a Sola Salons or similar), or mobile/outcall ($500-2K in portable equipment). Home-based has the lowest overhead. Shared suite looks most professional. Mobile charges the highest per-session rate (20-40% premium) but adds travel time.",
-        "Set your independent rates 20-50% above your spa's client price. If the spa charges clients $120 and pays you $42-60 (35-50% commission), you can charge $100-130 direct and the client still pays less while you earn 2-3x more. This is the core economic argument for going independent.",
-        "Book your first 10 independent clients in weeks 1-4. Use your existing spa relationships, local Facebook groups, Nextdoor, and Google Business Profile. Word of mouth is the dominant acquisition channel in massage therapy. Ask every satisfied client for one referral."
+        {
+          "text": "Pick your specialisation before you leave the spa. Sports massage, deep tissue, prenatal, myofascial release, or medical massage. The generalist who does 'everything' competes on price with Massage Envy ($70-100/session). The specialist who does 'sports recovery for runners' has pricing power. Decide now.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Get your independent licensing and insurance sorted. Professional liability insurance costs $150-300/year (ABMP membership includes it). Register your business, get an EIN, and check your state's specific requirements for independent practice. This is not optional.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Start building your client base while still employed. Tell every client you like working with: 'I am opening my own practice soon. I would love to keep working with you directly.' Most spa clients follow the therapist, not the brand. Begin collecting email addresses and phone numbers (check your employment contract for non-compete clauses first).",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Choose your practice model: home studio ($5-15K setup), shared suite rental ($500-1,500/month at a Sola Salons or similar), or mobile/outcall ($500-2K in portable equipment). Home-based has the lowest overhead. Shared suite looks most professional. Mobile charges the highest per-session rate (20-40% premium) but adds travel time.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Set your independent rates 20-50% above your spa's client price. If the spa charges clients $120 and pays you $42-60 (35-50% commission), you can charge $100-130 direct and the client still pays less while you earn 2-3x more. This is the core economic argument for going independent.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Book your first 10 independent clients in weeks 1-4. Use your existing spa relationships, local Facebook groups, Nextdoor, and Google Business Profile. Word of mouth is the dominant acquisition channel in massage therapy. Ask every satisfied client for one referral.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "4-12 weeks to first independent clients; 3-6 months to fill 15-20 weekly sessions ($50-80K/year). The break-even point for a home-based or shared-suite practice is typically 3-6 months given startup costs of only $5-15K.",
       "common_mistakes": [
@@ -97,12 +115,30 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Stop selling 60-minute sessions and start selling outcomes. Package 6-12 sessions into a named treatment plan: 'Chronic Pain Recovery Protocol' (8 sessions, $960), 'Runner's Recovery Package' (6 sessions, $720), 'Prenatal Comfort Series' (10 sessions across trimesters, $1,200). The name signals a result, not a time block.",
-        "Build an intake and assessment process that positions you as a clinical expert, not a relaxation provider. Postural assessment, range-of-motion testing, pain history questionnaire, and a written treatment plan. This professionalism justifies premium pricing and separates you from walk-in spas.",
-        "Include take-home components in every package: stretching routines, self-massage techniques with foam rollers or tennis balls, ergonomic recommendations, and progress tracking. This extends your value between sessions and makes the package feel comprehensive.",
-        "Require upfront payment or a 50% deposit. Package buyers get better outcomes because they commit to the full protocol instead of dropping out after 3 sessions when the acute pain subsides. Frame it as: 'The full protocol is what gets lasting results, not a few sessions.'",
-        "If you have the credentials, add medical massage billing to your packages. A physician-referred treatment plan for chronic back pain, billed to insurance at $100-160/session, can be packaged alongside cash-pay wellness sessions. The hybrid model maximises revenue per client.",
-        "Create a 'maintenance plan' add-on for package completers: 1-2 sessions per month at a discounted rate ($90-120 vs $130-150 drop-in) to prevent regression. This converts one-time package buyers into recurring clients and feeds the membership rung."
+        {
+          "text": "Stop selling 60-minute sessions and start selling outcomes. Package 6-12 sessions into a named treatment plan: 'Chronic Pain Recovery Protocol' (8 sessions, $960), 'Runner's Recovery Package' (6 sessions, $720), 'Prenatal Comfort Series' (10 sessions across trimesters, $1,200). The name signals a result, not a time block.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an intake and assessment process that positions you as a clinical expert, not a relaxation provider. Postural assessment, range-of-motion testing, pain history questionnaire, and a written treatment plan. This professionalism justifies premium pricing and separates you from walk-in spas.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Include take-home components in every package: stretching routines, self-massage techniques with foam rollers or tennis balls, ergonomic recommendations, and progress tracking. This extends your value between sessions and makes the package feel comprehensive.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Require upfront payment or a 50% deposit. Package buyers get better outcomes because they commit to the full protocol instead of dropping out after 3 sessions when the acute pain subsides. Frame it as: 'The full protocol is what gets lasting results, not a few sessions.'",
+          "courage": { "people": 2, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "If you have the credentials, add medical massage billing to your packages. A physician-referred treatment plan for chronic back pain, billed to insurance at $100-160/session, can be packaged alongside cash-pay wellness sessions. The hybrid model maximises revenue per client.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a 'maintenance plan' add-on for package completers: 1-2 sessions per month at a discounted rate ($90-120 vs $130-150 drop-in) to prevent regression. This converts one-time package buyers into recurring clients and feeds the membership rung.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you are running the same sequence of techniques across multiple clients with similar issues. That repeated protocol IS your package.",
       "common_mistakes": [
@@ -149,12 +185,30 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Design a wellness workshop that teaches what you do between sessions: self-massage techniques, foam rolling protocols, stretching routines, ergonomic setups, and stress management practices. A 2-hour 'Office Worker Back Pain Workshop' for 10-20 people at $50-100/head is $500-2,000 per event and zero hands-on toll on your body.",
-        "Approach corporate wellness coordinators. Chair massage at corporate offices is the entry point ($325-1,000 per booking for 2-4 hours), but the real revenue is recurring wellness programs: monthly chair massage days plus quarterly workshops. 5-10 corporate contracts at $1,500-8,000/month each sustains a full business.",
-        "Create a 4-6 week group wellness program: 'Stress-Free in Six Weeks' or 'Athletes Recovery Lab.' Combine group education sessions (posture, movement, self-care) with optional discounted 1:1 treatments. Charge $200-500 per participant for the program, then convert graduates to 1:1 packages.",
-        "Partner with yoga studios, gyms, and CrossFit boxes to run workshops in their space for their members. You provide the expertise; they provide the audience. Split revenue 70/30 or pay a flat room rental. This is zero-risk client acquisition.",
-        "Run your first group program as a beta at 50% price to validate the format. Record it. These recordings become the seed for your online content (Rung 4) and self-paced courses (Rung 5).",
-        "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for clients who want personalised treatment. The group program becomes your volume play and body-preservation strategy; 1:1 becomes your premium play."
+        {
+          "text": "Design a wellness workshop that teaches what you do between sessions: self-massage techniques, foam rolling protocols, stretching routines, ergonomic setups, and stress management practices. A 2-hour 'Office Worker Back Pain Workshop' for 10-20 people at $50-100/head is $500-2,000 per event and zero hands-on toll on your body.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Approach corporate wellness coordinators. Chair massage at corporate offices is the entry point ($325-1,000 per booking for 2-4 hours), but the real revenue is recurring wellness programs: monthly chair massage days plus quarterly workshops. 5-10 corporate contracts at $1,500-8,000/month each sustains a full business.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a 4-6 week group wellness program: 'Stress-Free in Six Weeks' or 'Athletes Recovery Lab.' Combine group education sessions (posture, movement, self-care) with optional discounted 1:1 treatments. Charge $200-500 per participant for the program, then convert graduates to 1:1 packages.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Partner with yoga studios, gyms, and CrossFit boxes to run workshops in their space for their members. You provide the expertise; they provide the audience. Split revenue 70/30 or pay a flat room rental. This is zero-risk client acquisition.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Run your first group program as a beta at 50% price to validate the format. Record it. These recordings become the seed for your online content (Rung 4) and self-paced courses (Rung 5).",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for clients who want personalised treatment. The group program becomes your volume play and body-preservation strategy; 1:1 becomes your premium play.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 months to design and pilot first workshop. Corporate wellness contracts take 3-6 months to close but provide recurring revenue. Most therapists can run 2-4 workshops per month alongside their 1:1 practice.",
       "common_mistakes": [
@@ -203,12 +257,30 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Pick YouTube as your primary platform and publish 2-3 videos per week demonstrating self-massage techniques, explaining pain conditions, and showing stretching routines. Every question a client asks in a session is a video topic. Massage Sloth built 342K subscribers and Rebel Massage built 400K subscribers with exactly this approach.",
-        "Turn your workshop recordings (Rung 3) into polished content. You already have the material. Edit the best demonstrations and explanations into 5-10 minute standalone videos. This is repurposing, not extra work.",
-        "Create a lead magnet: a free PDF guide ('5 Self-Massage Techniques for Desk Workers' or 'The Runner's Recovery Toolkit') that requires email signup. Build your email list from day one. This list becomes the sales channel for your membership and courses.",
-        "Focus on searchable, evergreen content: 'How to release a tight psoas', 'Self-massage for plantar fasciitis', 'Best stretches for lower back pain.' People search for pain solutions. Educational health content gets high YouTube CPMs ($3-8 per 1,000 views) because health advertisers pay premium rates.",
-        "Post short-form clips on Instagram Reels and TikTok showing quick techniques. These platforms drive discovery; YouTube drives depth and trust. Use short-form to capture attention, then funnel viewers to your YouTube channel and email list.",
-        "Collaborate with adjacent professionals: chiropractors, physical therapists, fitness coaches, and yoga teachers. Guest on health podcasts. Cross-promote with complementary creators. The massage therapy content niche is underserved relative to demand."
+        {
+          "text": "Pick YouTube as your primary platform and publish 2-3 videos per week demonstrating self-massage techniques, explaining pain conditions, and showing stretching routines. Every question a client asks in a session is a video topic. Massage Sloth built 342K subscribers and Rebel Massage built 400K subscribers with exactly this approach.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Turn your workshop recordings (Rung 3) into polished content. You already have the material. Edit the best demonstrations and explanations into 5-10 minute standalone videos. This is repurposing, not extra work.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a lead magnet: a free PDF guide ('5 Self-Massage Techniques for Desk Workers' or 'The Runner's Recovery Toolkit') that requires email signup. Build your email list from day one. This list becomes the sales channel for your membership and courses.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Focus on searchable, evergreen content: 'How to release a tight psoas', 'Self-massage for plantar fasciitis', 'Best stretches for lower back pain.' People search for pain solutions. Educational health content gets high YouTube CPMs ($3-8 per 1,000 views) because health advertisers pay premium rates.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Post short-form clips on Instagram Reels and TikTok showing quick techniques. These platforms drive discovery; YouTube drives depth and trust. Use short-form to capture attention, then funnel viewers to your YouTube channel and email list.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Collaborate with adjacent professionals: chiropractors, physical therapists, fitness coaches, and yoga teachers. Guest on health podcasts. Cross-promote with complementary creators. The massage therapy content niche is underserved relative to demand.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000-5,000 YouTube subscribers and meaningful inbound leads. Education and health channels grow slower but more sustainably than entertainment, and the audience is high-intent (people searching for pain solutions are ready to buy). Rebel Massage and Massage Sloth both took several years of consistent posting to reach 300K+ subscribers.",
       "common_mistakes": [
@@ -256,12 +328,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Create a membership community ($29-97/month) that combines your self-care video library, live monthly Q&A sessions, and a wellness community. Platforms like Circle, Mighty Networks, or Skool handle the infrastructure. Seed it with your workshop recordings (Rung 3) and content library (Rung 4).",
-        "Offer tiered access: $29/month for self-care video library only, $67/month for library plus live monthly group sessions plus community, $97/month for everything plus a monthly 15-minute virtual check-in. Let members self-select their commitment level.",
-        "Build a self-paced online course as the entry product: 'The Complete Self-Massage Toolkit' or 'Pain-Free Office Worker in 30 Days' priced at $97-297. Host on Teachable, Thinkific, or Kajabi. This one-time purchase becomes the gateway to the monthly membership.",
-        "For massage therapists specifically: create an ongoing care plan membership where local clients pay $99-149/month for one monthly massage plus unlimited access to your online self-care library and community. Massage membership programs increase annual income by up to 30% and retain clients for an average of 2.4 years. 30 members at $99/month is $2,970/month recurring before any additional bookings.",
-        "If you hold CE-eligible credentials, create continuing education courses for other therapists. NCBTMB-approved CE courses ($50-200 per course) have a built-in market because every therapist needs 12-24 CE hours every renewal cycle. This is recurring demand by regulation.",
-        "Launch to your email list first. Even 500 subscribers can produce 20-40 founding members. Add a monthly content drop (new technique videos, updated routines, guest expert sessions) to reduce churn. The membership must feel alive, not static."
+        {
+          "text": "Create a membership community ($29-97/month) that combines your self-care video library, live monthly Q&A sessions, and a wellness community. Platforms like Circle, Mighty Networks, or Skool handle the infrastructure. Seed it with your workshop recordings (Rung 3) and content library (Rung 4).",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer tiered access: $29/month for self-care video library only, $67/month for library plus live monthly group sessions plus community, $97/month for everything plus a monthly 15-minute virtual check-in. Let members self-select their commitment level.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a self-paced online course as the entry product: 'The Complete Self-Massage Toolkit' or 'Pain-Free Office Worker in 30 Days' priced at $97-297. Host on Teachable, Thinkific, or Kajabi. This one-time purchase becomes the gateway to the monthly membership.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "For massage therapists specifically: create an ongoing care plan membership where local clients pay $99-149/month for one monthly massage plus unlimited access to your online self-care library and community. Massage membership programs increase annual income by up to 30% and retain clients for an average of 2.4 years. 30 members at $99/month is $2,970/month recurring before any additional bookings.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "If you hold CE-eligible credentials, create continuing education courses for other therapists. NCBTMB-approved CE courses ($50-200 per course) have a built-in market because every therapist needs 12-24 CE hours every renewal cycle. This is recurring demand by regulation.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Launch to your email list first. Even 500 subscribers can produce 20-40 founding members. Add a monthly content drop (new technique videos, updated routines, guest expert sessions) to reduce churn. The membership must feel alive, not static.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 1,000+ email subscribers. Reaching $5K/month recurring typically takes 6-12 months of active membership building. The hybrid model (local hands-on membership + online self-care membership) can reach $5-10K/month faster because local members pay higher rates.",
       "common_mistakes": [
@@ -310,12 +400,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your treatment methodology into a replicable system. What is YOUR protocol for assessing clients? YOUR sequence of techniques for chronic pain? YOUR approach to combining modalities? This intellectual property is what you certify others in. Tom Myers did this with Structural Integration. Til Luchau did this with Advanced Myofascial Techniques.",
-        "Build a certification program ($2,000-5,000 per trainee) that teaches other therapists your method. Include: assessment framework, treatment protocols, session scripts, business setup guide, and marketing templates. The program should produce competent practitioners, not just informed students.",
-        "Get NCBTMB approval for your program so graduates earn CE credits. Becoming an NCBTMB Approved Provider requires 5+ years of professional experience OR completion of an NCBTMB-approved teacher-training program. The approval gives your certification credibility and regulatory value.",
-        "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their client outcomes, and use those results to market the full-price program. Quality control matters: if your certified therapists deliver poor results, your brand suffers.",
-        "Create ongoing support for certified therapists: a private community, quarterly training updates, case supervision sessions, and access to your treatment protocols and marketing materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated resources.",
-        "Consider the clinic ownership or franchise route as an alternative or complement: open a multi-therapist practice ($25-75K startup for a 2-room studio) where your certified therapists deliver your method under your brand. A healthy multi-therapist studio nets 10-20% on $300-500K+ revenue. Massage Envy proves the model at $1.2M avg unit revenue, but independent multi-therapist practices keep far more margin without franchise fees."
+        {
+          "text": "Document your treatment methodology into a replicable system. What is YOUR protocol for assessing clients? YOUR sequence of techniques for chronic pain? YOUR approach to combining modalities? This intellectual property is what you certify others in. Tom Myers did this with Structural Integration. Til Luchau did this with Advanced Myofascial Techniques.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a certification program ($2,000-5,000 per trainee) that teaches other therapists your method. Include: assessment framework, treatment protocols, session scripts, business setup guide, and marketing templates. The program should produce competent practitioners, not just informed students.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Get NCBTMB approval for your program so graduates earn CE credits. Becoming an NCBTMB Approved Provider requires 5+ years of professional experience OR completion of an NCBTMB-approved teacher-training program. The approval gives your certification credibility and regulatory value.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their client outcomes, and use those results to market the full-price program. Quality control matters: if your certified therapists deliver poor results, your brand suffers.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create ongoing support for certified therapists: a private community, quarterly training updates, case supervision sessions, and access to your treatment protocols and marketing materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated resources.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the clinic ownership or franchise route as an alternative or complement: open a multi-therapist practice ($25-75K startup for a 2-room studio) where your certified therapists deliver your method under your brand. A healthy multi-therapist studio nets 10-20% on $300-500K+ revenue. Massage Envy proves the model at $1.2M avg unit revenue, but independent multi-therapist practices keep far more margin without franchise fees.",
+          "courage": { "people": 3, "money": 5, "business_commitment": 5 }
+        }
       ],
       "time_estimate": "12-24 months to design, get NCBTMB approval, beta test, and launch a certification program. Building to 50+ certified practitioners typically takes 2-3 years. Tom Myers and Til Luchau both took 10+ years to build global training empires, but they started before online education existed. With a content audience (Rung 4) and membership community (Rung 5), you can accelerate significantly.",
       "common_mistakes": [

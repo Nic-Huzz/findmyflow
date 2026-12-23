@@ -48,13 +48,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Build 3-4 portfolio projects that look like REAL BUSINESS PROBLEMS, not Kaggle competitions or toy datasets. A weekly KPI dashboard for a local business, a spreadsheet-to-BI migration case study, a marketing performance audit with before/after metrics. Alex The Analyst: the portfolio should demonstrate business thinking, not just technical skill.",
-        "Position yourself around a BUSINESS PROBLEM, not a tool. 'I help finance teams automate weekly KPI reporting' beats 'I know SQL and Python.' Avery Smith's entire Data Career Jumpstart methodology centres on framing data skills as business solutions, not technical capabilities.",
-        "Start with your existing network: list 50 people who know your corporate work. Your former colleagues, managers, and cross-functional partners ARE your first pipeline. Alex The Analyst's biggest advice: look within your current company first. Many first freelance clients are former employers who need ad hoc analytics support after you leave.",
-        "Take 2-3 small side projects ($500-2K) while still employed. Dashboard builds, data cleanups, reporting audits for small businesses. These micro-projects build confidence and testimonials without the risk of going full-time too early.",
-        "Set up on Upwork with a NICHE profile ('ecommerce analytics specialist' not 'data analyst'). The Upwork median for data analysts is $30/hr (commoditised generalists). Niche profiles command $65-120/hr. Send 5-10 personalised proposals per week showing specific portfolio projects relevant to each client's industry.",
-        "Target startups that just raised Series A/B funding. They have data but no analytics team. Founders and marketing leads are drowning in spreadsheets and need someone to build their first real reporting infrastructure. This is the highest-probability first client type.",
-        "Create a one-page 'Data Audit' document you can run for any prospect in 30 minutes: what tools they use, what data they collect, what questions they cannot answer, and what a first dashboard would look like. This becomes your free consultation and your foot in the door."
+        {
+          "text": "Build 3-4 portfolio projects that look like REAL BUSINESS PROBLEMS, not Kaggle competitions or toy datasets. A weekly KPI dashboard for a local business, a spreadsheet-to-BI migration case study, a marketing performance audit with before/after metrics. Alex The Analyst: the portfolio should demonstrate business thinking, not just technical skill.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        },
+        {
+          "text": "Position yourself around a BUSINESS PROBLEM, not a tool. 'I help finance teams automate weekly KPI reporting' beats 'I know SQL and Python.' Avery Smith's entire Data Career Jumpstart methodology centres on framing data skills as business solutions, not technical capabilities.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        },
+        {
+          "text": "Start with your existing network: list 50 people who know your corporate work. Your former colleagues, managers, and cross-functional partners ARE your first pipeline. Alex The Analyst's biggest advice: look within your current company first. Many first freelance clients are former employers who need ad hoc analytics support after you leave.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Take 2-3 small side projects ($500-2K) while still employed. Dashboard builds, data cleanups, reporting audits for small businesses. These micro-projects build confidence and testimonials without the risk of going full-time too early.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Set up on Upwork with a NICHE profile ('ecommerce analytics specialist' not 'data analyst'). The Upwork median for data analysts is $30/hr (commoditised generalists). Niche profiles command $65-120/hr. Send 5-10 personalised proposals per week showing specific portfolio projects relevant to each client's industry.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Target startups that just raised Series A/B funding. They have data but no analytics team. Founders and marketing leads are drowning in spreadsheets and need someone to build their first real reporting infrastructure. This is the highest-probability first client type.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a one-page 'Data Audit' document you can run for any prospect in 30 minutes: what tools they use, what data they collect, what questions they cannot answer, and what a first dashboard would look like. This becomes your free consultation and your foot in the door.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        }
       ],
       "time_estimate": "4-8 weeks leveraging corporate network. 2-4 months via cold Upwork proposals. With 3+ years corporate experience, first paying client typically within 60 days. The timeline compresses dramatically if you start side projects while still employed, since you already have proof of work from your corporate role.",
       "common_mistakes": [
@@ -101,12 +122,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "CONVERT EVERY BUILD CLIENT INTO A REPORTING RETAINER. After delivering a dashboard, propose: 'I will maintain this monthly: refresh data, verify quality, write a 1-page KPI summary, flag anomalies, and give you one 30-minute review call. $2,000/mo.' The dashboard NEEDS ongoing care. The maintenance IS the business.",
-        "Niche into ONE VERTICAL (ecommerce, SaaS, healthcare, fintech, real estate). Domain expertise commands a 20-80% rate premium because you stop asking 'what metrics matter?' and start telling clients what metrics they should track. Seattle Data Guy emphasises that vertical specialisation is the single biggest rate lever in data consulting.",
-        "Build a DISCOVERY FRAMEWORK you run before proposing solutions. Current State (what tools, what data, what reports exist) to Desired State (what questions need answering, what decisions need data) to Gap (what is missing) to Bridge (your proposal). This prevents selling dashboards when the actual problem is data quality or pipeline architecture.",
-        "Transition from hourly to fixed monthly scope. Define a Tier 1 analytics retainer: dashboard maintenance + weekly automated data quality checks + one reporting narrative per month + one 30-minute strategy call + ad hoc question support (capped at 2 hours). Price at $2,000-4,000/mo depending on data complexity.",
-        "Target 2-3 retainer clients at $3-5K/mo each for $6-15K/mo in predictable revenue. This is the magic number: enough income to be comfortable, few enough clients that you learn each business deeply and become indispensable.",
-        "Create a 'What Breaks Without Me' email to send 2 weeks after delivering any project. Show what happens when dashboards are not maintained: data pipelines fail silently, metrics drift, reports show stale numbers, decisions get made on bad data. This is your retainer sales pitch, and it is not manufactured fear, it is the reality of data infrastructure."
+        {
+          "text": "CONVERT EVERY BUILD CLIENT INTO A REPORTING RETAINER. After delivering a dashboard, propose: 'I will maintain this monthly: refresh data, verify quality, write a 1-page KPI summary, flag anomalies, and give you one 30-minute review call. $2,000/mo.' The dashboard NEEDS ongoing care. The maintenance IS the business.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Niche into ONE VERTICAL (ecommerce, SaaS, healthcare, fintech, real estate). Domain expertise commands a 20-80% rate premium because you stop asking 'what metrics matter?' and start telling clients what metrics they should track. Seattle Data Guy emphasises that vertical specialisation is the single biggest rate lever in data consulting.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a DISCOVERY FRAMEWORK you run before proposing solutions. Current State (what tools, what data, what reports exist) to Desired State (what questions need answering, what decisions need data) to Gap (what is missing) to Bridge (your proposal). This prevents selling dashboards when the actual problem is data quality or pipeline architecture.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Transition from hourly to fixed monthly scope. Define a Tier 1 analytics retainer: dashboard maintenance + weekly automated data quality checks + one reporting narrative per month + one 30-minute strategy call + ad hoc question support (capped at 2 hours). Price at $2,000-4,000/mo depending on data complexity.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Target 2-3 retainer clients at $3-5K/mo each for $6-15K/mo in predictable revenue. This is the magic number: enough income to be comfortable, few enough clients that you learn each business deeply and become indispensable.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a 'What Breaks Without Me' email to send 2 weeks after delivering any project. Show what happens when dashboards are not maintained: data pipelines fail silently, metrics drift, reports show stale numbers, decisions get made on bad data. This is your retainer sales pitch, and it is not manufactured fear, it is the reality of data infrastructure.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "3-6 months from first project client to first retainer conversion. Natural retainer conversion rate is HIGHER for data analysts than for most freelancers because data work is inherently ongoing. Dashboards need refreshing, pipelines break, schemas change, new questions arise monthly. A copywriter has to manufacture retainer work. A data analyst's retainer work IS the core deliverable. Target: 2-3 retainer clients within 6-9 months of starting freelance.",
       "common_mistakes": [
@@ -150,12 +189,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Identify your most repeated deliverable and standardise it. If 4 out of 5 clients get the same monthly analytics package (dashboard + narrative + call), that IS your productised service. Seattle Data Guy's 7 essential consulting templates start with proposals and SOWs, then extend to audit templates and recommendation frameworks that make every engagement predictable.",
-        "Build AUTOMATED REPORTING INFRASTRUCTURE. Connect Looker Studio or Power BI to GA4/BigQuery/Shopify with auto-refresh schedules. Initial setup: 3-6 hours per client. Monthly production time: 15-30 minutes per client. This is where data analysts unlock the near-zero marginal cost advantage: same template, different data source, automated refresh.",
-        "Create THREE TIERS: Template Kit $49-97 (self-serve dashboard templates on Gumroad), One-Off Audit $299-499 (data audit + findings report + dashboard build + action plan), Monthly Analytics Package $297-497/mo (auto-refreshed dashboard + narrative summary + recommendations + monthly strategy call). The audit is the gateway drug that naturally converts to monthly packages.",
-        "Package around a DEFINED INTAKE PROCESS. Standardised onboarding questionnaire, checklist of required data source connections, templated dashboard shells with variable slots, automated data quality validation scripts. Without this process, every client feels custom. With it, every client IS the same product with different data.",
-        "Host dashboards on YOUR OWN DOMAIN or branded portal, not shared Looker Studio links scattered across Google accounts. Use embedded reporting (Looker Studio embed, Power BI embedded, Retool) to create a branded client analytics portal. This increases perceived value and prevents clients from thinking 'I could just do this myself in Looker Studio.'",
-        "Target 15-25 monthly package clients at $397/mo for $6-10K/mo in recurring revenue with under 2 hours of work per client per month. At 20 clients, that is ~$95K/yr at 40 hours/month of actual delivery work, leaving significant time for Rung 4 content creation."
+        {
+          "text": "Identify your most repeated deliverable and standardise it. If 4 out of 5 clients get the same monthly analytics package (dashboard + narrative + call), that IS your productised service. Seattle Data Guy's 7 essential consulting templates start with proposals and SOWs, then extend to audit templates and recommendation frameworks that make every engagement predictable.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build AUTOMATED REPORTING INFRASTRUCTURE. Connect Looker Studio or Power BI to GA4/BigQuery/Shopify with auto-refresh schedules. Initial setup: 3-6 hours per client. Monthly production time: 15-30 minutes per client. This is where data analysts unlock the near-zero marginal cost advantage: same template, different data source, automated refresh.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create THREE TIERS: Template Kit $49-97 (self-serve dashboard templates on Gumroad), One-Off Audit $299-499 (data audit + findings report + dashboard build + action plan), Monthly Analytics Package $297-497/mo (auto-refreshed dashboard + narrative summary + recommendations + monthly strategy call). The audit is the gateway drug that naturally converts to monthly packages.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Package around a DEFINED INTAKE PROCESS. Standardised onboarding questionnaire, checklist of required data source connections, templated dashboard shells with variable slots, automated data quality validation scripts. Without this process, every client feels custom. With it, every client IS the same product with different data.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Host dashboards on YOUR OWN DOMAIN or branded portal, not shared Looker Studio links scattered across Google accounts. Use embedded reporting (Looker Studio embed, Power BI embedded, Retool) to create a branded client analytics portal. This increases perceived value and prevents clients from thinking 'I could just do this myself in Looker Studio.'",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Target 15-25 monthly package clients at $397/mo for $6-10K/mo in recurring revenue with under 2 hours of work per client per month. At 20 clients, that is ~$95K/yr at 40 hours/month of actual delivery work, leaving significant time for Rung 4 content creation.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to systematise existing retainer work into standardised packages. The key milestone is when onboarding a new client takes a checklist, not a discovery process. At $397/mo with 20 clients: ~$95K/yr in recurring revenue. At $497/mo with 25 clients: ~$149K/yr. The productised model scales because data infrastructure is inherently reusable.",
       "common_mistakes": [
@@ -199,12 +256,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel or newsletter teaching what you have learned from real client work. Data analyst education on YouTube is massive and proven: Chandoo 891K subscribers (20+ years), Alex The Analyst 900K+ subscribers, Luke Barousse 600K+ subscribers. The market is large because millions of employed professionals want to learn data skills for career advancement.",
-        "TEACH THE TOOL + THE BUSINESS CONTEXT. Alex The Analyst teaches SQL through the lens of 'how to get hired.' Chandoo teaches Excel through 'make your boss love your reports.' Luke Barousse teaches Python through real data projects. Pure tool tutorials commoditise fast against free documentation and AI coding assistants. What is scarce is 'SQL for finance analysts who need to automate monthly close reporting' or 'Power BI for marketing teams tracking attribution.'",
-        "Pick ONE PLATFORM and go deep for 12+ months before expanding. Alex The Analyst dominates YouTube. Avery Smith dominates podcast + LinkedIn. Chandoo dominates blog + courses (since 2004). Seattle Data Guy dominates Substack + consulting content. Each owns a specific platform-angle combination.",
-        "Document your productised service experience as content. Every client pattern, every common data quality issue, every 'aha moment' when a client finally understood their metrics is content. Your Rung 3 experience IS your content source, anonymised and repackaged as education.",
-        "Build an email list from day one, even if YouTube is your primary platform. YouTube ad revenue for data channels is modest ($500-4K/mo even for large channels; Luke Barousse estimated at ~$3,700/mo with 600K+ subs). The real monetisation is courses and templates sold to your email list. Email subscribers are owned attention; YouTube views are rented.",
-        "Create a unique content angle that separates you from the existing data education landscape. Chandoo = Excel mastery. Alex = SQL career path for beginners. Luke = data science with Python + job market data. Avery = career transitions into data. Find the gap: 'data analytics for small business owners,' 'analytics for non-technical marketing teams,' 'freelance data analyst playbook.' Your productised service niche IS your content niche."
+        {
+          "text": "Start a YouTube channel or newsletter teaching what you have learned from real client work. Data analyst education on YouTube is massive and proven: Chandoo 891K subscribers (20+ years), Alex The Analyst 900K+ subscribers, Luke Barousse 600K+ subscribers. The market is large because millions of employed professionals want to learn data skills for career advancement.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "TEACH THE TOOL + THE BUSINESS CONTEXT. Alex The Analyst teaches SQL through the lens of 'how to get hired.' Chandoo teaches Excel through 'make your boss love your reports.' Luke Barousse teaches Python through real data projects. Pure tool tutorials commoditise fast against free documentation and AI coding assistants. What is scarce is 'SQL for finance analysts who need to automate monthly close reporting' or 'Power BI for marketing teams tracking attribution.'",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Pick ONE PLATFORM and go deep for 12+ months before expanding. Alex The Analyst dominates YouTube. Avery Smith dominates podcast + LinkedIn. Chandoo dominates blog + courses (since 2004). Seattle Data Guy dominates Substack + consulting content. Each owns a specific platform-angle combination.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Document your productised service experience as content. Every client pattern, every common data quality issue, every 'aha moment' when a client finally understood their metrics is content. Your Rung 3 experience IS your content source, anonymised and repackaged as education.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list from day one, even if YouTube is your primary platform. YouTube ad revenue for data channels is modest ($500-4K/mo even for large channels; Luke Barousse estimated at ~$3,700/mo with 600K+ subs). The real monetisation is courses and templates sold to your email list. Email subscribers are owned attention; YouTube views are rented.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a unique content angle that separates you from the existing data education landscape. Chandoo = Excel mastery. Alex = SQL career path for beginners. Luke = data science with Python + job market data. Avery = career transitions into data. Find the gap: 'data analytics for small business owners,' 'analytics for non-technical marketing teams,' 'freelance data analyst playbook.' Your productised service niche IS your content niche.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months to meaningful audience (1,000+ email subscribers, 10K+ YouTube subscribers). Luke Barousse went from zero to full-time YouTube in roughly 1 year. Chandoo has been building since 2004 (20+ years compounding). Alex The Analyst took approximately 3 years to 900K subscribers. Avery Smith built to ~$500K/yr education revenue over several years. Newsletter monetisation typically begins at 1,000+ subscribers via sponsorships and 5,000+ for meaningful revenue.",
       "common_mistakes": [
@@ -249,12 +324,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Create a flagship course teaching your specific analytical system or career transition methodology. Chandoo's Modern Data Analyst Course sells for $699. Chandoo's Excel School sells for $247. Avery Smith's Data Career Jumpstart generates ~$500K/yr on Kajabi. Alex The Analyst's Analyst Builder sells lifetime access for $226 (promotional) or $249/yr.",
-        "Sell template packs as low-ticket entry products. Excel dashboard templates ($15-97), SQL query libraries, Power BI template packs, data audit checklists on Gumroad or Etsy. These are uniquely high-margin for data analysts because templates deliver value on day one with zero interpretation needed. A SQL query template works immediately; a copywriting template still requires creative judgment.",
-        "Build a community or cohort model around your course. Live cohorts command a premium ($497-997 vs $97-197 self-paced) because data skills are practice-based: learners need feedback on their actual queries, dashboards, and analyses. Avery Smith runs his Data Analytics Accelerator bootcamp as a cohort on Kajabi.",
-        "Use your productised service data to inform product creation. Patterns from 20+ clients (most common data quality issues, most requested dashboard types, most valuable KPI frameworks) become the templates, checklists, and course modules you sell. Your Rung 3 experience is the raw material for Rung 5 products.",
-        "PLATFORM CHOICE MATTERS. Avery Smith tested Podia, Teachable, HighLevel, ClickFunnels before settling on Kajabi. Alex The Analyst built his own platform (Analyst Builder). Chandoo self-hosts. Direct-to-audience platforms (Kajabi, Teachable, self-hosted) are 10-50x more profitable than marketplaces (Udemy, DataCamp). Median Udemy instructor earns <$1K total.",
-        "Build the upsell ladder: Free content (YouTube/newsletter) attracts leads. Template pack ($49) converts browsers to buyers. Mini-course ($97-197) builds trust. Flagship course ($497-699) is the core product. Live cohort ($997) is the premium tier. Consulting/coaching ($2,000+/session) is the top of funnel for high-touch clients."
+        {
+          "text": "Create a flagship course teaching your specific analytical system or career transition methodology. Chandoo's Modern Data Analyst Course sells for $699. Chandoo's Excel School sells for $247. Avery Smith's Data Career Jumpstart generates ~$500K/yr on Kajabi. Alex The Analyst's Analyst Builder sells lifetime access for $226 (promotional) or $249/yr.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Sell template packs as low-ticket entry products. Excel dashboard templates ($15-97), SQL query libraries, Power BI template packs, data audit checklists on Gumroad or Etsy. These are uniquely high-margin for data analysts because templates deliver value on day one with zero interpretation needed. A SQL query template works immediately; a copywriting template still requires creative judgment.",
+          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a community or cohort model around your course. Live cohorts command a premium ($497-997 vs $97-197 self-paced) because data skills are practice-based: learners need feedback on their actual queries, dashboards, and analyses. Avery Smith runs his Data Analytics Accelerator bootcamp as a cohort on Kajabi.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Use your productised service data to inform product creation. Patterns from 20+ clients (most common data quality issues, most requested dashboard types, most valuable KPI frameworks) become the templates, checklists, and course modules you sell. Your Rung 3 experience is the raw material for Rung 5 products.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "PLATFORM CHOICE MATTERS. Avery Smith tested Podia, Teachable, HighLevel, ClickFunnels before settling on Kajabi. Alex The Analyst built his own platform (Analyst Builder). Chandoo self-hosts. Direct-to-audience platforms (Kajabi, Teachable, self-hosted) are 10-50x more profitable than marketplaces (Udemy, DataCamp). Median Udemy instructor earns <$1K total.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build the upsell ladder: Free content (YouTube/newsletter) attracts leads. Template pack ($49) converts browsers to buyers. Mini-course ($97-197) builds trust. Flagship course ($497-699) is the core product. Live cohort ($997) is the premium tier. Consulting/coaching ($2,000+/session) is the top of funnel for high-touch clients.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to create and launch first digital product after building 1,000+ engaged email subscribers. Template packs can be created in 1-2 weeks. Comprehensive courses take 2-4 months. Revenue varies enormously by distribution: median Udemy instructor earns <$1K total lifetime. Avery Smith at ~$500K/yr selling directly to his audience. Chandoo has been selling courses for 15+ years with consistent revenue. Direct-to-audience is 10-50x more profitable than marketplace.",
       "common_mistakes": [
@@ -299,12 +392,30 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Hire 1-2 junior data analysts as subcontractors to handle dashboard maintenance, data quality checks, and routine reporting. You handle insights, strategy, client relationships, and the content/product arm. Accept 85% of your quality but 100% capacity without you. Seattle Data Guy built his consulting team with this exact model: senior strategy + junior execution.",
-        "Document your delivery process into comprehensive SOPs. Seattle Data Guy's 7 essential consulting templates cover proposals, SOWs, audit frameworks, recommendation templates, and delivery checklists. Without documented processes, every new team member requires your direct supervision on every task, defeating the purpose of hiring.",
-        "Specialise the agency into ONE VERTICAL. Vertical focus enables standardised data warehouse templates, standardised KPI definitions, standardised dashboard shells, and standardised recommendation frameworks across all clients. 'Ecommerce analytics for Shopify brands doing $1-10M' means every client gets the same infrastructure with different data.",
-        "Build a centralised data infrastructure template. Standard data warehouse schema, standard ETL pipelines, standard dashboard templates that every client plugs into. This reduces per-client setup from days to hours and is the core scaling mechanism. Seattle Data Guy emphasises building sustainable, standardised data models early so analysts do not spend 80% of their time remodelling data.",
-        "TARGET $300-750K revenue at Solo + Subcontractors stage. Many data consultants run $500K-$1M on the subcontractor model without full-time hires. The key is blended agency rates of $150-250/hr minimum, with junior delivery at $40-65/hr creating healthy margins.",
-        "Keep your digital product and content arm running as a separate revenue stream. The personal brand generates leads that feed the agency pipeline, the digital products generate passive income that de-risks agency payroll, and the content establishes thought leadership that justifies premium agency pricing. These three revenue streams (agency + products + content) reinforce each other."
+        {
+          "text": "Hire 1-2 junior data analysts as subcontractors to handle dashboard maintenance, data quality checks, and routine reporting. You handle insights, strategy, client relationships, and the content/product arm. Accept 85% of your quality but 100% capacity without you. Seattle Data Guy built his consulting team with this exact model: senior strategy + junior execution.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Document your delivery process into comprehensive SOPs. Seattle Data Guy's 7 essential consulting templates cover proposals, SOWs, audit frameworks, recommendation templates, and delivery checklists. Without documented processes, every new team member requires your direct supervision on every task, defeating the purpose of hiring.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Specialise the agency into ONE VERTICAL. Vertical focus enables standardised data warehouse templates, standardised KPI definitions, standardised dashboard shells, and standardised recommendation frameworks across all clients. 'Ecommerce analytics for Shopify brands doing $1-10M' means every client gets the same infrastructure with different data.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a centralised data infrastructure template. Standard data warehouse schema, standard ETL pipelines, standard dashboard templates that every client plugs into. This reduces per-client setup from days to hours and is the core scaling mechanism. Seattle Data Guy emphasises building sustainable, standardised data models early so analysts do not spend 80% of their time remodelling data.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "TARGET $300-750K revenue at Solo + Subcontractors stage. Many data consultants run $500K-$1M on the subcontractor model without full-time hires. The key is blended agency rates of $150-250/hr minimum, with junior delivery at $40-65/hr creating healthy margins.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Keep your digital product and content arm running as a separate revenue stream. The personal brand generates leads that feed the agency pipeline, the digital products generate passive income that de-risks agency payroll, and the content establishes thought leadership that justifies premium agency pricing. These three revenue streams (agency + products + content) reinforce each other.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months from first subcontractor to stable agency operation. Revenue target: $300-750K at Solo + Subcontractors stage. The key milestone is when agency revenue exceeds what you could earn solo, typically around 3-5 active retainer clients with a 2-3 person team. Full agency with 5-10 team members: 12-24 months, targeting $750K-2M.",
       "common_mistakes": [

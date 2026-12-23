@@ -46,13 +46,13 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Build 3 portfolio projects solving real business problems in your chosen niche, not generic 'practice' sites. Ran Segall: 'You don't need a $10K project. You need a $100 project' to start.",
-        "Pick a niche combining a platform (WordPress, Webflow, Shopify, Framer) with an industry (restaurants, SaaS, coaches, real estate). Kyle Prinsloo: weigh interest, experience, opportunity, and time required when choosing.",
-        "Contact 10 businesses in your immediate network with a one-line pitch about what you solve. Josh Hall and Brad Hussey both confirm: your first clients come from people who already trust you.",
-        "Visit local businesses with obviously broken or outdated websites and offer a specific fix, not a vague redesign. Show them what's broken on mobile, what their competitors look like, and what you'd change.",
-        "Price by project outcome, never by the hour. Ran Segall switched to value-based pricing and scaled to $250K/year: 'I wasn't selling time, I was selling results.' If the site generates $100K, charging $5-10K is rational.",
-        "Use Triple Threat Pricing: offer three packages (Starter/Core/Premium) so clients self-select, anchoring most on the middle option. Brad Hussey and Neville Medhora both teach three-tier models.",
-        "Send proposals within 24-48 hours of a discovery call and always collect a 50% deposit before starting work. Have a contract template ready before you pitch."
+        { "text": "Build 3 portfolio projects solving real business problems in your chosen niche, not generic 'practice' sites. Ran Segall: 'You don't need a $10K project. You need a $100 project' to start.", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Pick a niche combining a platform (WordPress, Webflow, Shopify, Framer) with an industry (restaurants, SaaS, coaches, real estate). Kyle Prinsloo: weigh interest, experience, opportunity, and time required when choosing.", "courage": { "people": 0, "money": 0, "business_commitment": 1 } },
+        { "text": "Contact 10 businesses in your immediate network with a one-line pitch about what you solve. Josh Hall and Brad Hussey both confirm: your first clients come from people who already trust you.", "courage": { "people": 2, "money": 0, "business_commitment": 1 } },
+        { "text": "Visit local businesses with obviously broken or outdated websites and offer a specific fix, not a vague redesign. Show them what's broken on mobile, what their competitors look like, and what you'd change.", "courage": { "people": 1, "money": 0, "business_commitment": 1 } },
+        { "text": "Price by project outcome, never by the hour. Ran Segall switched to value-based pricing and scaled to $250K/year: 'I wasn't selling time, I was selling results.' If the site generates $100K, charging $5-10K is rational.", "courage": { "people": 1, "money": 3, "business_commitment": 2 } },
+        { "text": "Use Triple Threat Pricing: offer three packages (Starter/Core/Premium) so clients self-select, anchoring most on the middle option. Brad Hussey and Neville Medhora both teach three-tier models.", "courage": { "people": 1, "money": 2, "business_commitment": 2 } },
+        { "text": "Send proposals within 24-48 hours of a discovery call and always collect a 50% deposit before starting work. Have a contract template ready before you pitch.", "courage": { "people": 1, "money": 2, "business_commitment": 1 } }
       ],
       "time_estimate": "4-12 weeks from first outreach to first paid project, assuming you can already build a website. Ran Segall emphasises starting with a $100 project if needed just to break the seal. Marc Hyde (Josh Hall Ep. 440) was stuck at $70K/year until he niched down and systematized.",
       "common_mistakes": [
@@ -95,12 +95,12 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "After delivering a website, immediately pitch a hosting and maintenance plan at $99-150/month. Josh Hall (Ep. 446): this is the single most important revenue decision for web designers. He built $3,500-5,000/month from maintenance plans alone.",
-        "Define exactly what your maintenance plan includes: hosting, security updates, monthly backups, SSL management, X hours of support, and minor content edits. Josh Hall (Ep. 447): the most common tier among Web Designer Pro members is $80-99/month.",
-        "Create a 'What Happens Next' email to send 2 weeks after launch, showing what breaks without ongoing care: plugin vulnerabilities, expired SSL, SEO decay, broken contact forms. This is your retainer sales pitch.",
-        "Target 4 retainer clients as your base. Troy Dean (Agency Mavericks): recurring revenue from care plans eliminates the feast-or-famine cycle and is the foundation of every successful web design business.",
-        "Use ongoing hourly retainers ($100-200/hr, 5-10 hrs/month) for existing clients who need regular updates, design refreshes, and new page builds beyond basic maintenance.",
-        "Add a 10% markup on all project quotes when you start thinking about team scaling. Josh Hall (Ep. 309): this margin buffer funds your first subcontractor."
+        { "text": "After delivering a website, immediately pitch a hosting and maintenance plan at $99-150/month. Josh Hall (Ep. 446): this is the single most important revenue decision for web designers. He built $3,500-5,000/month from maintenance plans alone.", "courage": { "people": 1, "money": 1, "business_commitment": 2 } },
+        { "text": "Define exactly what your maintenance plan includes: hosting, security updates, monthly backups, SSL management, X hours of support, and minor content edits. Josh Hall (Ep. 447): the most common tier among Web Designer Pro members is $80-99/month.", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Create a 'What Happens Next' email to send 2 weeks after launch, showing what breaks without ongoing care: plugin vulnerabilities, expired SSL, SEO decay, broken contact forms. This is your retainer sales pitch.", "courage": { "people": 1, "money": 0, "business_commitment": 1 } },
+        { "text": "Target 4 retainer clients as your base. Troy Dean (Agency Mavericks): recurring revenue from care plans eliminates the feast-or-famine cycle and is the foundation of every successful web design business.", "courage": { "people": 1, "money": 0, "business_commitment": 2 } },
+        { "text": "Use ongoing hourly retainers ($100-200/hr, 5-10 hrs/month) for existing clients who need regular updates, design refreshes, and new page builds beyond basic maintenance.", "courage": { "people": 1, "money": 2, "business_commitment": 2 } },
+        { "text": "Add a 10% markup on all project quotes when you start thinking about team scaling. Josh Hall (Ep. 309): this margin buffer funds your first subcontractor.", "courage": { "people": 0, "money": 1, "business_commitment": 1 } }
       ],
       "time_estimate": "3-6 months after first project clients. Josh Hall grew his maintenance plan revenue gradually over 2 years to $5K/month. Troy Dean's members typically convert 40-60% of project clients to care plans when pitched at project delivery.",
       "common_mistakes": [
@@ -141,12 +141,12 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Identify the repeating pattern in your client work: the service you deliver most often with the most predictable scope, timeline, and outcome. Brad Hussey: a productized service must be fixed in price, timeline, and outcome.",
-        "Package that repeating service into a fixed-price offer with a specific niche. Example: 'I build Webflow sites for SaaS companies in 5 days for $3,500' instead of 'I build websites.'",
-        "Apply Brad Hussey's clarity test across 8 dimensions: process, pricing, booking, delegation, client dependency, outcome definition, niche tightness, and timeline predictability. Take his free quiz at bradhussey.kit.com to score yourself.",
-        "Make the offer clear enough that someone can buy without talking to you. Brad Hussey: if you need a discovery call to explain what you do, your service isn't productized yet.",
-        "Build a standardized operating procedure with checklist templates so you can deliver consistently every time. This SOP becomes your agency training manual later (Josh Hall, Ep. 309).",
-        "Price based on client value delivered, not your hours. Brad Hussey's example: a one-day ConvertKit setup for creators at $2,500 fixed price. Ran Segall: 4 productized clients/month at $2,500-5,000 each = $10-20K/month."
+        { "text": "Identify the repeating pattern in your client work: the service you deliver most often with the most predictable scope, timeline, and outcome. Brad Hussey: a productized service must be fixed in price, timeline, and outcome.", "courage": { "people": 0, "money": 0, "business_commitment": 1 } },
+        { "text": "Package that repeating service into a fixed-price offer with a specific niche. Example: 'I build Webflow sites for SaaS companies in 5 days for $3,500' instead of 'I build websites.'", "courage": { "people": 0, "money": 2, "business_commitment": 3 } },
+        { "text": "Apply Brad Hussey's clarity test across 8 dimensions: process, pricing, booking, delegation, client dependency, outcome definition, niche tightness, and timeline predictability. Take his free quiz at bradhussey.kit.com to score yourself.", "courage": { "people": 0, "money": 0, "business_commitment": 1 } },
+        { "text": "Make the offer clear enough that someone can buy without talking to you. Brad Hussey: if you need a discovery call to explain what you do, your service isn't productized yet.", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Build a standardized operating procedure with checklist templates so you can deliver consistently every time. This SOP becomes your agency training manual later (Josh Hall, Ep. 309).", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Price based on client value delivered, not your hours. Brad Hussey's example: a one-day ConvertKit setup for creators at $2,500 fixed price. Ran Segall: 4 productized clients/month at $2,500-5,000 each = $10-20K/month.", "courage": { "people": 1, "money": 3, "business_commitment": 2 } }
       ],
       "time_estimate": "6-12 months of custom freelancing before you see the repeatable pattern clearly enough to productize. Brad Hussey: you need at least 10-15 similar projects before the pattern emerges. 2-4 weeks to package and launch the productized offer once you see it.",
       "common_mistakes": [
@@ -187,11 +187,11 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Start documenting your design and development process publicly on YouTube. Ran Segall posted near-daily for 5 years starting November 2015 before Flux became a standalone business. The compounding effect only works with years, not months.",
-        "Share insights, not lifestyle. Ran Segall pivoted from daily vlogs to office-based design education after viewers told him 'skip to 1:38 for the actual value.' Process breakdowns and project walkthroughs outperform 'day in my life' content.",
-        "Pick ONE platform (YouTube recommended for web designers by Segall, Hall, and Prinsloo) and post consistently for 12+ months before expecting meaningful results. Josh Hall started his podcast in 2019 and now has 450+ episodes.",
-        "Let your audience tell you what they want. Ran Segall: viewer comments and questions reveal course/product ideas. His most successful courses came directly from repeated YouTube questions.",
-        "Build an email list from day one. Josh Hall: a free 5-7 day email course converts YouTube viewers into subscribers who eventually buy courses. Ran Segall built 20,000+ email subscribers before launching paid courses."
+        { "text": "Start documenting your design and development process publicly on YouTube. Ran Segall posted near-daily for 5 years starting November 2015 before Flux became a standalone business. The compounding effect only works with years, not months.", "courage": { "people": 5, "money": 0, "business_commitment": 3 } },
+        { "text": "Share insights, not lifestyle. Ran Segall pivoted from daily vlogs to office-based design education after viewers told him 'skip to 1:38 for the actual value.' Process breakdowns and project walkthroughs outperform 'day in my life' content.", "courage": { "people": 5, "money": 0, "business_commitment": 1 } },
+        { "text": "Pick ONE platform (YouTube recommended for web designers by Segall, Hall, and Prinsloo) and post consistently for 12+ months before expecting meaningful results. Josh Hall started his podcast in 2019 and now has 450+ episodes.", "courage": { "people": 5, "money": 0, "business_commitment": 3 } },
+        { "text": "Let your audience tell you what they want. Ran Segall: viewer comments and questions reveal course/product ideas. His most successful courses came directly from repeated YouTube questions.", "courage": { "people": 2, "money": 0, "business_commitment": 0 } },
+        { "text": "Build an email list from day one. Josh Hall: a free 5-7 day email course converts YouTube viewers into subscribers who eventually buy courses. Ran Segall built 20,000+ email subscribers before launching paid courses.", "courage": { "people": 0, "money": 1, "business_commitment": 2 } }
       ],
       "time_estimate": "12-24 months of consistent weekly content before your audience is large enough to monetize. Ran Segall: 5 years of near-daily YouTube before Flux Academy became a real business with 2,500+ students. Josh Hall: 2+ years of weekly podcasting before Web Designer Pro membership launched. This is the longest rung transition on the ladder.",
       "common_mistakes": [
@@ -233,12 +233,12 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Pre-sell your first course to your existing audience before building it. Validate demand with a waitlist or early-bird offer. Ran Segall tested course ideas through YouTube comments before creating Flux Academy courses.",
-        "Package your repeatable process (the same one from your productized service) as a course teaching others to do what you do. Your SOPs from rung 3 become your course curriculum.",
-        "Start with one focused course, not a platform. Ran Segall's first courses were individual offerings at $695 each before bundling into the $1,785 Freelance Web Designer Bundle.",
-        "Self-host on Teachable or Kajabi instead of Udemy. On Udemy you keep $24 of a $97 course (63% revenue share on organic sales). Self-hosted, you keep $88-97 of that same $97. Ran Segall uses Teachable for all Flux Academy courses.",
-        "Create low-ticket digital products ($27-97) as trust builders: Webflow/Framer templates ($49-299), Figma UI kits ($29-99), website audit checklists, proposal templates. These serve as entry points to your premium course.",
-        "Price comprehensive courses at $200-700 for self-paced, or create a membership community at $49-100/month. Josh Hall's Web Designer Pro: $49/month includes all courses, community, and coaching. Ran Segall's Flux membership tiers: $197-$1,667/year."
+        { "text": "Pre-sell your first course to your existing audience before building it. Validate demand with a waitlist or early-bird offer. Ran Segall tested course ideas through YouTube comments before creating Flux Academy courses.", "courage": { "people": 3, "money": 2, "business_commitment": 2 } },
+        { "text": "Package your repeatable process (the same one from your productized service) as a course teaching others to do what you do. Your SOPs from rung 3 become your course curriculum.", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Start with one focused course, not a platform. Ran Segall's first courses were individual offerings at $695 each before bundling into the $1,785 Freelance Web Designer Bundle.", "courage": { "people": 0, "money": 1, "business_commitment": 2 } },
+        { "text": "Self-host on Teachable or Kajabi instead of Udemy. On Udemy you keep $24 of a $97 course (63% revenue share on organic sales). Self-hosted, you keep $88-97 of that same $97. Ran Segall uses Teachable for all Flux Academy courses.", "courage": { "people": 0, "money": 1, "business_commitment": 2 } },
+        { "text": "Create low-ticket digital products ($27-97) as trust builders: Webflow/Framer templates ($49-299), Figma UI kits ($29-99), website audit checklists, proposal templates. These serve as entry points to your premium course.", "courage": { "people": 0, "money": 0, "business_commitment": 1 } },
+        { "text": "Price comprehensive courses at $200-700 for self-paced, or create a membership community at $49-100/month. Josh Hall's Web Designer Pro: $49/month includes all courses, community, and coaching. Ran Segall's Flux membership tiers: $197-$1,667/year.", "courage": { "people": 2, "money": 3, "business_commitment": 3 } }
       ],
       "time_estimate": "3-6 months to create and launch your first course after your audience is established. Ran Segall spent years building audience before Flux Academy courses launched. The creation itself takes 4-8 weeks of focused work, but the audience must already exist. Brad Hussey's Productize Bootcamp runs as a 4-week live cohort, a format that validates while delivering.",
       "common_mistakes": [
@@ -279,12 +279,12 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Start by subcontracting the task you do most often to a freelancer on your existing projects. Josh Hall (Ep. 309, 'From Me to We'): his first hire handled development work so he could focus on design and client relationships.",
-        "Hire for personality fit and willingness to learn first, technical skill second. Troy Dean: hire someone who doesn't want to be a business owner but wants the security of employment. Your first hire manages care plans following your documented systems.",
-        "Wait until revenue hits $120-180K before making your first hire. Below $100K there isn't enough margin. The first hire should cost no more than 50% of the additional revenue they enable. Add a 10% markup on all project quotes when you start delegating.",
-        "Build the agency as a 'lifestyle business with agency systems' (Josh Hall). Team leverage without losing freelancer freedom. Marc Hyde (Ep. 440) went from stuck at $70K to multi-6-figure agency with a lean team by systematizing, not by hiring 20 people.",
-        "Create documented processes for every repeatable task before hiring. Your productized service SOPs from rung 3 become your agency's training manual. Troy Dean: the breakthrough is putting all clients on recurring care plans and hiring someone to manage them.",
-        "Scale gradually: add one person, stabilize for 60-90 days, then add the next. Josh Hall and Brad Hussey (Ep. 332) both advocate slow, deliberate scaling."
+        { "text": "Start by subcontracting the task you do most often to a freelancer on your existing projects. Josh Hall (Ep. 309, 'From Me to We'): his first hire handled development work so he could focus on design and client relationships.", "courage": { "people": 1, "money": 2, "business_commitment": 2 } },
+        { "text": "Hire for personality fit and willingness to learn first, technical skill second. Troy Dean: hire someone who doesn't want to be a business owner but wants the security of employment. Your first hire manages care plans following your documented systems.", "courage": { "people": 1, "money": 3, "business_commitment": 3 } },
+        { "text": "Wait until revenue hits $120-180K before making your first hire. Below $100K there isn't enough margin. The first hire should cost no more than 50% of the additional revenue they enable. Add a 10% markup on all project quotes when you start delegating.", "courage": { "people": 0, "money": 3, "business_commitment": 2 } },
+        { "text": "Build the agency as a 'lifestyle business with agency systems' (Josh Hall). Team leverage without losing freelancer freedom. Marc Hyde (Ep. 440) went from stuck at $70K to multi-6-figure agency with a lean team by systematizing, not by hiring 20 people.", "courage": { "people": 0, "money": 0, "business_commitment": 3 } },
+        { "text": "Create documented processes for every repeatable task before hiring. Your productized service SOPs from rung 3 become your agency's training manual. Troy Dean: the breakthrough is putting all clients on recurring care plans and hiring someone to manage them.", "courage": { "people": 0, "money": 0, "business_commitment": 2 } },
+        { "text": "Scale gradually: add one person, stabilize for 60-90 days, then add the next. Josh Hall and Brad Hussey (Ep. 332) both advocate slow, deliberate scaling.", "courage": { "people": 1, "money": 3, "business_commitment": 4 } }
       ],
       "time_estimate": "6-18 months from first subcontractor to a functioning small agency (2-5 people). Marc Hyde (Josh Hall Ep. 440): 5 years from $70K solo to multi-6-figure agency, though the actual scaling phase was about 18 months once he had systems in place. Troy Dean's Agency Mavericks members typically reach a stable 3-person team within 12 months of their first hire.",
       "common_mistakes": [

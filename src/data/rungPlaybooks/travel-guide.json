@@ -44,12 +44,30 @@
       "rung_from": "employed",
       "rung_to": "ticket_event",
       "actions": [
-        "Pick one tour type and one niche: walking tour (history, street art, architecture), food tour (street food, fine dining, market), adventure (hiking, kayaking, cycling), or cultural (neighbourhood deep-dive, craft workshop). Niche selection determines your pricing ceiling. Food tours command $65-150/person; general walking tours compete at $20-40/person.",
-        "List on 2-3 platforms simultaneously: Airbnb Experiences (20% commission, lowest barrier), GetYourGuide (25-30%), and Viator (20-30%). Set initial pricing 10-15% below comparable tours in your city to attract first bookings and build reviews.",
-        "Run your first 20 tours and collect 5-star reviews obsessively. Ask every guest at the tour's emotional peak (not at the end when they are tired). One guide built $600K revenue in under 3 years starting from zero by prioritising review velocity above all else.",
-        "Create a 'signature moment' in every tour that guests will photograph and share. The Instagram-worthy stop, the hidden door, the surprise tasting, the rooftop view nobody knows about. This is your unpaid marketing engine.",
-        "Build a simple direct booking website (Squarespace or Regiondo) from day one, even while most bookings come from platforms. After 20+ five-star reviews, start telling guests: 'Book direct next time for 10% off.' This begins your migration off 20-30% platform commissions.",
-        "Register your business on Google Business Profile and TripAdvisor immediately. Google reviews are the highest-converting acquisition channel for tour operators. 95% of travellers read reviews before booking, and Google contributes 57.5% of all online reviews. Every guest should leave a Google review before they leave a platform review."
+        {
+          "text": "Pick one tour type and one niche: walking tour (history, street art, architecture), food tour (street food, fine dining, market), adventure (hiking, kayaking, cycling), or cultural (neighbourhood deep-dive, craft workshop). Niche selection determines your pricing ceiling. Food tours command $65-150/person; general walking tours compete at $20-40/person.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        },
+        {
+          "text": "List on 2-3 platforms simultaneously: Airbnb Experiences (20% commission, lowest barrier), GetYourGuide (25-30%), and Viator (20-30%). Set initial pricing 10-15% below comparable tours in your city to attract first bookings and build reviews.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Run your first 20 tours and collect 5-star reviews obsessively. Ask every guest at the tour's emotional peak (not at the end when they are tired). One guide built $600K revenue in under 3 years starting from zero by prioritising review velocity above all else.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a 'signature moment' in every tour that guests will photograph and share. The Instagram-worthy stop, the hidden door, the surprise tasting, the rooftop view nobody knows about. This is your unpaid marketing engine.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a simple direct booking website (Squarespace or Regiondo) from day one, even while most bookings come from platforms. After 20+ five-star reviews, start telling guests: 'Book direct next time for 10% off.' This begins your migration off 20-30% platform commissions.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Register your business on Google Business Profile and TripAdvisor immediately. Google reviews are the highest-converting acquisition channel for tour operators. 95% of travellers read reviews before booking, and Google contributes 57.5% of all online reviews. Every guest should leave a Google review before they leave a platform review.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 weeks to first paying guests on Airbnb Experiences; 3-6 months to 20+ reviews and $1-3K/month. Paul Whitten reached $600K total revenue in under 3 years from a side hustle start.",
       "common_mistakes": [
@@ -100,12 +118,30 @@
       "rung_from": "ticket_event",
       "rung_to": "venue_series",
       "actions": [
-        "Become THE guide for a specific destination or theme. Not 'a guide in Rome' but 'THE Trastevere food guide' or 'THE secret Bangkok street food guy.' Mark Wiens became synonymous with Bangkok street food before expanding to 7 countries. Specialisation creates word-of-mouth that generic guiding never will.",
-        "Secure exclusive venue partnerships: a restaurant that opens early just for your group, a rooftop that only your tours access, a workshop space where guests make something. These exclusives make your tour un-replicable. When a competitor tries to copy your route, they cannot copy your relationships.",
-        "Build a recurring schedule: 'Every Tuesday and Saturday at 10am.' Hotel concierges, Airbnb hosts, and OTA algorithms all reward consistency. A predictable schedule lets partners confidently recommend you. Run at least 4-6 tours per week in peak season.",
-        "Expand from single tours to half-day and full-day experiences. A 2-hour walking tour at $40/person becomes a 6-hour 'ultimate food crawl' at $120/person. Same guide, same destination knowledge, 3x revenue per guest. Add transportation (van, boat, bicycle) to access spots walking tours cannot reach.",
-        "Negotiate bulk venue deals. If you are bringing 10 guests to a restaurant 4 times a week, you should be paying wholesale for tastings, not retail. These margins compound: a $5/person saving across 40 guests/week = $10K/year back in your pocket.",
-        "Build hotel and accommodation partnerships beyond concierge cards. Offer hotels a branded 'Guest Experiences' menu for their lobby. Become the preferred tour provider for 5-10 properties in your area. Ana at Fat Tire Tours scaled by becoming the default recommendation at dozens of hotels and hostels across European cities."
+        {
+          "text": "Become THE guide for a specific destination or theme. Not 'a guide in Rome' but 'THE Trastevere food guide' or 'THE secret Bangkok street food guy.' Mark Wiens became synonymous with Bangkok street food before expanding to 7 countries. Specialisation creates word-of-mouth that generic guiding never will.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Secure exclusive venue partnerships: a restaurant that opens early just for your group, a rooftop that only your tours access, a workshop space where guests make something. These exclusives make your tour un-replicable. When a competitor tries to copy your route, they cannot copy your relationships.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a recurring schedule: 'Every Tuesday and Saturday at 10am.' Hotel concierges, Airbnb hosts, and OTA algorithms all reward consistency. A predictable schedule lets partners confidently recommend you. Run at least 4-6 tours per week in peak season.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Expand from single tours to half-day and full-day experiences. A 2-hour walking tour at $40/person becomes a 6-hour 'ultimate food crawl' at $120/person. Same guide, same destination knowledge, 3x revenue per guest. Add transportation (van, boat, bicycle) to access spots walking tours cannot reach.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Negotiate bulk venue deals. If you are bringing 10 guests to a restaurant 4 times a week, you should be paying wholesale for tastings, not retail. These margins compound: a $5/person saving across 40 guests/week = $10K/year back in your pocket.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Build hotel and accommodation partnerships beyond concierge cards. Offer hotels a branded 'Guest Experiences' menu for their lobby. Become the preferred tour provider for 5-10 properties in your area. Ana at Fat Tire Tours scaled by becoming the default recommendation at dozens of hotels and hostels across European cities.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-18 months of consistent operation at Rung 1. The trigger is when you have 100+ five-star reviews, a recognisable name in your destination, and are running 4+ tours per week. Becoming THE guide for a destination typically takes 1-2 full tourism seasons.",
       "common_mistakes": [
@@ -156,12 +192,30 @@
       "rung_from": "venue_series",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel or TikTok documenting your tours, your destination, and the stories you tell. Travel content is the third-largest category on YouTube. Your advantage over travel influencers: you live there, you know the locals, you have footage of real guest reactions. Authenticity beats production value.",
-        "Film 30-second clips of the best moments from every tour: the surprise reveal, the guest's face when they taste something extraordinary, the hidden alley you ducked into. Post 3-5 clips per week on TikTok/Reels/Shorts. Travel clips with genuine reactions go viral more reliably than polished vlogs.",
-        "Write a destination guide (blog or downloadable PDF) that captures email addresses. 'The 47 Things Only Locals Know About [Your City]' or 'The Real [City] Food Map (Not the Tourist Version).' This becomes your lead magnet. Every email subscriber is a future direct booking or tour referral.",
-        "Collaborate with travel content creators who visit your destination. Offer them a free tour in exchange for content. One YouTube video from a creator with 100K subscribers can generate more bookings than 6 months of paid ads. Mark Wiens' content drove thousands of bookings for local restaurants and guides he featured.",
-        "Create 'virtual tour' content on YouTube: full 20-40 minute walking tours that serve as previews of the real experience. These rank in search ('best food tour Bangkok', 'hidden gems Lisbon') and convert viewers into bookers. The content proves competence; the real tour delivers the magic.",
-        "Build your content around the stories, not the logistics. Nobody searches 'tour guide schedule.' They search 'best street food Bangkok' or 'hidden gems in Rome.' Your content should answer travel questions, with your tour as the solution."
+        {
+          "text": "Start a YouTube channel or TikTok documenting your tours, your destination, and the stories you tell. Travel content is the third-largest category on YouTube. Your advantage over travel influencers: you live there, you know the locals, you have footage of real guest reactions. Authenticity beats production value.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Film 30-second clips of the best moments from every tour: the surprise reveal, the guest's face when they taste something extraordinary, the hidden alley you ducked into. Post 3-5 clips per week on TikTok/Reels/Shorts. Travel clips with genuine reactions go viral more reliably than polished vlogs.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Write a destination guide (blog or downloadable PDF) that captures email addresses. 'The 47 Things Only Locals Know About [Your City]' or 'The Real [City] Food Map (Not the Tourist Version).' This becomes your lead magnet. Every email subscriber is a future direct booking or tour referral.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Collaborate with travel content creators who visit your destination. Offer them a free tour in exchange for content. One YouTube video from a creator with 100K subscribers can generate more bookings than 6 months of paid ads. Mark Wiens' content drove thousands of bookings for local restaurants and guides he featured.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create 'virtual tour' content on YouTube: full 20-40 minute walking tours that serve as previews of the real experience. These rank in search ('best food tour Bangkok', 'hidden gems Lisbon') and convert viewers into bookers. The content proves competence; the real tour delivers the magic.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build your content around the stories, not the logistics. Nobody searches 'tour guide schedule.' They search 'best street food Bangkok' or 'hidden gems in Rome.' Your content should answer travel questions, with your tour as the solution.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000+ followers and meaningful inbound enquiries. Travel content grows slower on YouTube (high competition) but faster on TikTok (travel clips are algorithmically favoured). Nomadic Matt built to 1M+ monthly pageviews over several years of consistent blogging. Mark Wiens grew to 10M+ subscribers by filming food experiences daily for years.",
       "common_mistakes": [
@@ -211,12 +265,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Create a travel community membership ($15-49/month) for people who love your destination or travel style. Platforms: Circle, Mighty Networks, Skool, or Patreon. Include: exclusive destination guides, monthly live Q&As, trip planning support, member-only tour discounts, and a community forum. Scott Keyes (Going/Scott's Cheap Flights) built 5M+ members on a $49-199/year flight deals membership.",
-        "Build a trip planning concierge service as the premium tier ($97-197/month or per-trip fee). You know the destination better than any AI or guidebook. Package your local knowledge into personalised itineraries: 'Tell me your dates, budget, and interests. I will build your perfect 7-day [destination] trip with reservations, timing, and insider tips.' Charge $200-500 per custom itinerary.",
-        "Launch a self-paced destination course ($47-147) as the entry product. Record your best destination knowledge into a structured guide: 'The Complete [Destination] Masterclass: 30 Videos, Every Neighbourhood, Every Season, Every Budget.' This becomes the gateway product that feeds the membership.",
-        "Offer group trips as the premium community experience. Take 8-15 members on curated multi-day trips 2-4 times per year at $1,500-5,000/person. This is where the community bond deepens and the highest revenue per member occurs. Lost LeBlanc and many travel creators monetise heavily through group trips.",
-        "Create a 'locals network' within your membership: connect members with local contacts, restaurant owners, activity providers, and accommodation hosts you have vetted. This network effect is the retention engine. Members stay because the community knows things Google does not.",
-        "Add seasonal content drops to reduce churn: 'December update: new restaurant openings, festival calendar, weather tips, what to pack.' The membership must feel alive and current, not like a static guidebook."
+        {
+          "text": "Create a travel community membership ($15-49/month) for people who love your destination or travel style. Platforms: Circle, Mighty Networks, Skool, or Patreon. Include: exclusive destination guides, monthly live Q&As, trip planning support, member-only tour discounts, and a community forum. Scott Keyes (Going/Scott's Cheap Flights) built 5M+ members on a $49-199/year flight deals membership.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a trip planning concierge service as the premium tier ($97-197/month or per-trip fee). You know the destination better than any AI or guidebook. Package your local knowledge into personalised itineraries: 'Tell me your dates, budget, and interests. I will build your perfect 7-day [destination] trip with reservations, timing, and insider tips.' Charge $200-500 per custom itinerary.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Launch a self-paced destination course ($47-147) as the entry product. Record your best destination knowledge into a structured guide: 'The Complete [Destination] Masterclass: 30 Videos, Every Neighbourhood, Every Season, Every Budget.' This becomes the gateway product that feeds the membership.",
+          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer group trips as the premium community experience. Take 8-15 members on curated multi-day trips 2-4 times per year at $1,500-5,000/person. This is where the community bond deepens and the highest revenue per member occurs. Lost LeBlanc and many travel creators monetise heavily through group trips.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a 'locals network' within your membership: connect members with local contacts, restaurant owners, activity providers, and accommodation hosts you have vetted. This network effect is the retention engine. Members stay because the community knows things Google does not.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Add seasonal content drops to reduce churn: 'December update: new restaurant openings, festival calendar, weather tips, what to pack.' The membership must feel alive and current, not like a static guidebook.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 2,000+ email subscribers or 5,000+ social followers. Reaching $3-5K/month recurring typically takes 6-12 months of active community building. Going (Scott's Cheap Flights) took several years to reach millions of members, but started generating meaningful revenue within the first year at a much smaller scale.",
       "common_mistakes": [
@@ -269,12 +341,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your guiding methodology into a replicable training system. What is YOUR framework for: reading a group's energy, pacing a tour, building suspense before a reveal, handling difficult questions, managing venue transitions, upselling private experiences? This is your intellectual property. The stories and routes can be copied; your method for delivering them cannot.",
-        "Build a 'Train the Guide' certification program ($1,500-5,000 per trainee) that teaches other aspiring guides your method. Include: storytelling frameworks, group management, venue partnership negotiation, platform listing optimisation, review generation systems, seasonal tour design, and business setup. Intrepid and G Adventures train thousands of local guides; your program trains independent guides.",
-        "Start with a beta cohort of 5-8 trainees at 50% price in your home destination. Certify them, have them shadow your tours, then run their own under your brand. Track their review scores and booking rates. Use those results to market the full-price program. Urban Adventures built 100+ tours across 39 cities using a franchise model with locally trained guides.",
-        "License your tour format and brand to guides in other destinations. A 'Secret Food Tour' format that works in Bangkok can work in Lisbon, Oaxaca, and Osaka with a trained local guide running it. Charge $2,000-5,000 for the initial license + $200-500/year for continued use of your brand, booking systems, and updated training materials.",
-        "Consider the destination management company (DMC) route: partner with travel agencies, corporate clients, and luxury concierge services who need reliable local guides in your destination. You become the operator that sources, trains, and quality-controls the guides. Intrepid's DMC network across 20+ countries shows the ceiling of this model.",
-        "Create ongoing quality assurance for certified guides: mystery guest audits, quarterly training updates, review score minimums, and a private community for peer learning. Your brand is only as strong as your worst certified guide. WFTGA's Trainer-to-Trainer program charges EUR 2,940 for a reason: certification without quality control destroys the brand."
+        {
+          "text": "Document your guiding methodology into a replicable training system. What is YOUR framework for: reading a group's energy, pacing a tour, building suspense before a reveal, handling difficult questions, managing venue transitions, upselling private experiences? This is your intellectual property. The stories and routes can be copied; your method for delivering them cannot.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a 'Train the Guide' certification program ($1,500-5,000 per trainee) that teaches other aspiring guides your method. Include: storytelling frameworks, group management, venue partnership negotiation, platform listing optimisation, review generation systems, seasonal tour design, and business setup. Intrepid and G Adventures train thousands of local guides; your program trains independent guides.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Start with a beta cohort of 5-8 trainees at 50% price in your home destination. Certify them, have them shadow your tours, then run their own under your brand. Track their review scores and booking rates. Use those results to market the full-price program. Urban Adventures built 100+ tours across 39 cities using a franchise model with locally trained guides.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "License your tour format and brand to guides in other destinations. A 'Secret Food Tour' format that works in Bangkok can work in Lisbon, Oaxaca, and Osaka with a trained local guide running it. Charge $2,000-5,000 for the initial license + $200-500/year for continued use of your brand, booking systems, and updated training materials.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Consider the destination management company (DMC) route: partner with travel agencies, corporate clients, and luxury concierge services who need reliable local guides in your destination. You become the operator that sources, trains, and quality-controls the guides. Intrepid's DMC network across 20+ countries shows the ceiling of this model.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Create ongoing quality assurance for certified guides: mystery guest audits, quarterly training updates, review score minimums, and a private community for peer learning. Your brand is only as strong as your worst certified guide. WFTGA's Trainer-to-Trainer program charges EUR 2,940 for a reason: certification without quality control destroys the brand.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 20+ certified guides across 3-5 destinations typically takes 2-3 years. Urban Adventures took over a decade to reach 39 cities. Intrepid Group built 20+ DMCs over 30+ years. The solo-guide-to-multi-destination-operator transition is the longest leap on the ladder.",
       "common_mistakes": [

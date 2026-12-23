@@ -50,12 +50,30 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Assist at 3-5 established retreats in your modality before running your own. Volunteer or take paid assistant facilitator roles ($200-450/day). This is non-negotiable: you need to see how experienced facilitators hold space, manage logistics, handle emotional crises, and orchestrate multi-day containers before attempting it solo. Every successful retreat leader started by assisting.",
-        "Pick a specific modality AND a specific person. 'Wellness retreat' is a category, not a niche. 'Burnout recovery retreat for women in tech' is a niche. 'Breathwork and cold exposure retreat for men going through divorce' is a niche. The more specific your transformation promise, the easier it is to find your first 8-12 people.",
-        "Run your first event as a local day retreat or single-overnight workshop, not a multi-day destination retreat. A Saturday workshop at a rented Airbnb or community space ($200-500 venue cost) with 8-12 people at $75-200/person tests your facilitation skills with minimal financial risk. Total cost: under $1,000. Total revenue at 10 people and $150/head: $1,500.",
-        "Build your first retreat around one signature experience you can deliver confidently, not a packed schedule of activities. If you are a breathwork practitioner, your first retreat is a breathwork intensive. If you are a yoga teacher, it is a yoga immersion. Stack modalities later after you have proven the core container works.",
-        "Create a simple booking page on WeTravel (1% fee) or SquadTrip and collect deposits before committing to any venue costs. The number one reason retreat leaders lose money is paying venue deposits before confirming enough attendees. Reverse the order: sell first, book second.",
-        "Tell your existing community (yoga students, coaching clients, workshop attendees, social media followers) that you are running a retreat. Your first 8-12 participants come from people who already trust you. Word of mouth from an existing practice is the highest-converting acquisition channel for first retreats."
+        {
+          "text": "Assist at 3-5 established retreats in your modality before running your own. Volunteer or take paid assistant facilitator roles ($200-450/day). This is non-negotiable: you need to see how experienced facilitators hold space, manage logistics, handle emotional crises, and orchestrate multi-day containers before attempting it solo. Every successful retreat leader started by assisting.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick a specific modality AND a specific person. 'Wellness retreat' is a category, not a niche. 'Burnout recovery retreat for women in tech' is a niche. 'Breathwork and cold exposure retreat for men going through divorce' is a niche. The more specific your transformation promise, the easier it is to find your first 8-12 people.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Run your first event as a local day retreat or single-overnight workshop, not a multi-day destination retreat. A Saturday workshop at a rented Airbnb or community space ($200-500 venue cost) with 8-12 people at $75-200/person tests your facilitation skills with minimal financial risk. Total cost: under $1,000. Total revenue at 10 people and $150/head: $1,500.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build your first retreat around one signature experience you can deliver confidently, not a packed schedule of activities. If you are a breathwork practitioner, your first retreat is a breathwork intensive. If you are a yoga teacher, it is a yoga immersion. Stack modalities later after you have proven the core container works.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a simple booking page on WeTravel (1% fee) or SquadTrip and collect deposits before committing to any venue costs. The number one reason retreat leaders lose money is paying venue deposits before confirming enough attendees. Reverse the order: sell first, book second.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Tell your existing community (yoga students, coaching clients, workshop attendees, social media followers) that you are running a retreat. Your first 8-12 participants come from people who already trust you. Word of mouth from an existing practice is the highest-converting acquisition channel for first retreats.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months assisting at other retreats; 2-4 months to plan and fill your first day retreat or weekend workshop. First year revenue from self-run events: $3-15K across 2-4 small events. Many facilitators run their first retreat within 6 months of deciding to, but Sheri Rosenthal emphasises that rushing without proper planning is the number one cause of financial loss.",
       "common_mistakes": [
@@ -106,12 +124,30 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Create a VIP retreat package: a 2-3 day private or small-group (2-4 people) intensive where participants get deep, personalised facilitation. Price at $2,500-5,000 per person for a weekend VIP experience. This is the retreat equivalent of a coaching package: fewer people, higher price, deeper transformation.",
-        "Add pre-retreat and post-retreat coaching sessions to your group retreats as a premium tier. Standard retreat ticket: $1,500. Premium package with 2 pre-retreat calls, priority seating, and 3 post-retreat integration calls: $3,000-5,000. The integration support is where the real transformation sticks, and it justifies the premium.",
-        "Develop a signature retreat framework with a name and structure. Not 'wellness retreat' but 'The Rewild Method 3-Day Intensive' or 'The Courage Container.' A named method positions you as the creator of a process, not a generic facilitator. This framework becomes your intellectual property and the foundation for Rung 6 (certification).",
-        "Build a results portfolio from your day retreats and workshops: before/after testimonials, participant transformation stories, and specific outcomes. 'Sarah came in burnt out and left with a 90-day action plan she is now executing' is more compelling than 'beautiful retreat in Bali.'",
-        "Offer a '1:1 Retreat Day' as your highest-ticket entry: a full day dedicated to one client, held at a beautiful local venue, combining your modality with personalised coaching. Price at $1,500-5,000 for the day. This eliminates the minimum group size risk entirely and attracts high-budget clients who value privacy.",
-        "Create packages that bundle multiple retreats or retreats with ongoing coaching. A '6-Month Transformation Journey' might include one VIP retreat weekend, bi-weekly coaching calls, and a spot at your next group retreat. Price at $5,000-10,000. The bundle increases lifetime value and locks in future attendance."
+        {
+          "text": "Create a VIP retreat package: a 2-3 day private or small-group (2-4 people) intensive where participants get deep, personalised facilitation. Price at $2,500-5,000 per person for a weekend VIP experience. This is the retreat equivalent of a coaching package: fewer people, higher price, deeper transformation.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Add pre-retreat and post-retreat coaching sessions to your group retreats as a premium tier. Standard retreat ticket: $1,500. Premium package with 2 pre-retreat calls, priority seating, and 3 post-retreat integration calls: $3,000-5,000. The integration support is where the real transformation sticks, and it justifies the premium.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Develop a signature retreat framework with a name and structure. Not 'wellness retreat' but 'The Rewild Method 3-Day Intensive' or 'The Courage Container.' A named method positions you as the creator of a process, not a generic facilitator. This framework becomes your intellectual property and the foundation for Rung 6 (certification).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a results portfolio from your day retreats and workshops: before/after testimonials, participant transformation stories, and specific outcomes. 'Sarah came in burnt out and left with a 90-day action plan she is now executing' is more compelling than 'beautiful retreat in Bali.'",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Offer a '1:1 Retreat Day' as your highest-ticket entry: a full day dedicated to one client, held at a beautiful local venue, combining your modality with personalised coaching. Price at $1,500-5,000 for the day. This eliminates the minimum group size risk entirely and attracts high-budget clients who value privacy.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create packages that bundle multiple retreats or retreats with ongoing coaching. A '6-Month Transformation Journey' might include one VIP retreat weekend, bi-weekly coaching calls, and a spot at your next group retreat. Price at $5,000-10,000. The bundle increases lifetime value and locks in future attendance.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months after establishing consistent day retreats and workshops. The trigger is when you have run 3-5 successful events and have testimonials from 20+ participants. VIP packages typically develop within your first year of independent facilitation.",
       "common_mistakes": [
@@ -161,12 +197,30 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Graduate from local weekends to multi-day destination retreats (4-7 nights). This is the defining transition for retreat facilitators: moving from your home city to a destination venue where participants travel to you. A 5-day retreat in Bali, Costa Rica, or Portugal with 10-15 participants at $2,000-5,000/person generates $20,000-75,000 gross revenue per event.",
-        "Secure 2-3 preferred venue relationships with retreat centres in desirable destinations. Negotiate repeat-host rates, flexible deposit schedules, and revenue-share arrangements. Venue relationships are your competitive moat. A facilitator with a standing relationship at a beautiful Bali retreat centre can fill seats more easily than one scrambling for new venues every time.",
-        "Build your destination retreat around a transformational arc: arrival and opening ceremony (Day 1), deepening into the work (Days 2-3), breakthrough and integration (Days 4-5), closing ceremony and re-entry planning (Day 5-6). The multi-day format allows emotional and somatic processes that single-day events cannot achieve.",
-        "Price for the transformation, not the accommodation. A 5-day retreat at a Bali venue that costs you $150/person/night should not be priced at '$800 for accommodation plus $200 facilitation.' Price the full experience at $2,500-5,000/person inclusive. The venue is a production cost, not the product. The transformation is the product.",
-        "Bring a co-facilitator and at least one assistant. Multi-day retreats with 10+ participants require support: someone to manage logistics while you facilitate, a second facilitator for breakout sessions, and someone to handle emergencies. Budget $1,500-3,000 for support staff per retreat.",
-        "Create a retreat calendar: 2-4 destination retreats per year, strategically timed around seasons and your audience's availability. Most retreat facilitators find that spring and autumn are peak booking seasons. Running too many retreats causes burnout and reduces quality; too few creates income volatility."
+        {
+          "text": "Graduate from local weekends to multi-day destination retreats (4-7 nights). This is the defining transition for retreat facilitators: moving from your home city to a destination venue where participants travel to you. A 5-day retreat in Bali, Costa Rica, or Portugal with 10-15 participants at $2,000-5,000/person generates $20,000-75,000 gross revenue per event.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Secure 2-3 preferred venue relationships with retreat centres in desirable destinations. Negotiate repeat-host rates, flexible deposit schedules, and revenue-share arrangements. Venue relationships are your competitive moat. A facilitator with a standing relationship at a beautiful Bali retreat centre can fill seats more easily than one scrambling for new venues every time.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build your destination retreat around a transformational arc: arrival and opening ceremony (Day 1), deepening into the work (Days 2-3), breakthrough and integration (Days 4-5), closing ceremony and re-entry planning (Day 5-6). The multi-day format allows emotional and somatic processes that single-day events cannot achieve.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Price for the transformation, not the accommodation. A 5-day retreat at a Bali venue that costs you $150/person/night should not be priced at '$800 for accommodation plus $200 facilitation.' Price the full experience at $2,500-5,000/person inclusive. The venue is a production cost, not the product. The transformation is the product.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Bring a co-facilitator and at least one assistant. Multi-day retreats with 10+ participants require support: someone to manage logistics while you facilitate, a second facilitator for breakout sessions, and someone to handle emergencies. Budget $1,500-3,000 for support staff per retreat.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a retreat calendar: 2-4 destination retreats per year, strategically timed around seasons and your audience's availability. Most retreat facilitators find that spring and autumn are peak booking seasons. Running too many retreats causes burnout and reduces quality; too few creates income volatility.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months to plan and fill your first destination retreat after establishing local events and VIP packages. The venue scouting trip, logistics planning, and marketing campaign typically require 4-6 months lead time. At scale, established retreat leaders run 2-6 destination retreats per year generating $40,000-200,000+ annually from retreats alone.",
       "common_mistakes": [
@@ -220,12 +274,30 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Start documenting your retreat process and transformation stories on YouTube, Instagram, or a podcast. Behind-the-scenes retreat content (morning breathwork with ocean views, participants sharing breakthroughs, venue walkthroughs) performs exceptionally well on visual platforms. Every retreat you run is a content production opportunity.",
-        "Launch a podcast or YouTube channel focused on your modality and transformation framework. 'The Courage Container Podcast' or 'Rewilding with [Your Name]' positions you as a thought leader, not just an event organiser. Interview past retreat participants, fellow facilitators, and experts in your modality.",
-        "Hire a content creator or social media correspondent for your retreats. Having someone dedicated to capturing high-quality photos and short-form video while you facilitate means you get professional content without breaking your facilitation flow. Budget $500-1,500 per retreat for content production.",
-        "Create a lead magnet tied to your retreat methodology: a free guided meditation, a 'Retreat Planning Checklist', a '5-Day At-Home Mini Retreat' PDF, or a sample breathwork session. Build your email list from every piece of content. Your email list becomes the primary sales channel for future retreats.",
-        "Repurpose retreat content into educational content: 'What actually happens at a breathwork retreat,' 'How I designed a 5-day transformation container,' 'The 3 biggest mistakes first-time retreat leaders make.' This content attracts both future retreat participants AND aspiring retreat leaders (who become your Rung 6 certification students).",
-        "Use your content to shift from outbound to inbound marketing. At Rungs 1-3, you fill retreats by emailing your list and posting on social media. At Rung 4, people discover you through content and come to you. This reduces your per-retreat marketing spend and increases the quality of attendees."
+        {
+          "text": "Start documenting your retreat process and transformation stories on YouTube, Instagram, or a podcast. Behind-the-scenes retreat content (morning breathwork with ocean views, participants sharing breakthroughs, venue walkthroughs) performs exceptionally well on visual platforms. Every retreat you run is a content production opportunity.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch a podcast or YouTube channel focused on your modality and transformation framework. 'The Courage Container Podcast' or 'Rewilding with [Your Name]' positions you as a thought leader, not just an event organiser. Interview past retreat participants, fellow facilitators, and experts in your modality.",
+          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Hire a content creator or social media correspondent for your retreats. Having someone dedicated to capturing high-quality photos and short-form video while you facilitate means you get professional content without breaking your facilitation flow. Budget $500-1,500 per retreat for content production.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a lead magnet tied to your retreat methodology: a free guided meditation, a 'Retreat Planning Checklist', a '5-Day At-Home Mini Retreat' PDF, or a sample breathwork session. Build your email list from every piece of content. Your email list becomes the primary sales channel for future retreats.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Repurpose retreat content into educational content: 'What actually happens at a breathwork retreat,' 'How I designed a 5-day transformation container,' 'The 3 biggest mistakes first-time retreat leaders make.' This content attracts both future retreat participants AND aspiring retreat leaders (who become your Rung 6 certification students).",
+          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Use your content to shift from outbound to inbound marketing. At Rungs 1-3, you fill retreats by emailing your list and posting on social media. At Rung 4, people discover you through content and come to you. This reduces your per-retreat marketing spend and increases the quality of attendees.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months of consistent content creation to build a meaningful audience (1,000+ email subscribers, 5,000+ social media followers). Retreat content is inherently shareable (beautiful locations, emotional transformations, aspirational lifestyle), so growth can be faster than in more mundane niches. The Retreat Leaders Podcast grew to top 2% globally by consistently serving this audience.",
       "common_mistakes": [
@@ -274,12 +346,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Create an alumni community for past retreat participants. After your very first retreat, you have alumni. A private community (Circle, Mighty Networks, or Skool at $79-99/month platform cost) keeps the transformation alive between retreats and generates recurring revenue. Price at $47-197/month depending on what is included.",
-        "Structure the membership around ongoing transformation, not just community access. Include: monthly live group calls or virtual practice sessions, a resource library of your guided meditations and practices, an integration support forum, early access and alumni pricing for future retreats, and guest expert sessions quarterly.",
-        "Layer a mastermind or high-ticket group coaching program on top of the base membership. The retreat feeds the mastermind, the mastermind feeds the next retreat. Example: Base membership $67/month, Mastermind $297/month. With 50 base members and 10 mastermind members, that is $6,320/month recurring ($75,840/year) before running a single retreat.",
-        "Offer annual memberships at a discount (2 months free) to reduce churn and lock in recurring revenue. Annual members are more committed, attend more calls, and are more likely to book retreats.",
-        "Announce the membership at your retreats while the magic is fresh. The highest conversion moment for membership sales is the last day of a retreat when participants do not want the experience to end. Have a simple offer ready: 'Stay connected, keep the transformation going, join the alumni circle.'",
-        "Create a 'next step' pathway for different member segments: advanced retreat alumni who want to deepen, newcomers who have not attended a retreat yet (use the community as the top-of-funnel that converts them into retreat attendees), and aspiring facilitators who want to learn your method (future Rung 6 students)."
+        {
+          "text": "Create an alumni community for past retreat participants. After your very first retreat, you have alumni. A private community (Circle, Mighty Networks, or Skool at $79-99/month platform cost) keeps the transformation alive between retreats and generates recurring revenue. Price at $47-197/month depending on what is included.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Structure the membership around ongoing transformation, not just community access. Include: monthly live group calls or virtual practice sessions, a resource library of your guided meditations and practices, an integration support forum, early access and alumni pricing for future retreats, and guest expert sessions quarterly.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Layer a mastermind or high-ticket group coaching program on top of the base membership. The retreat feeds the mastermind, the mastermind feeds the next retreat. Example: Base membership $67/month, Mastermind $297/month. With 50 base members and 10 mastermind members, that is $6,320/month recurring ($75,840/year) before running a single retreat.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer annual memberships at a discount (2 months free) to reduce churn and lock in recurring revenue. Annual members are more committed, attend more calls, and are more likely to book retreats.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Announce the membership at your retreats while the magic is fresh. The highest conversion moment for membership sales is the last day of a retreat when participants do not want the experience to end. Have a simple offer ready: 'Stay connected, keep the transformation going, join the alumni circle.'",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a 'next step' pathway for different member segments: advanced retreat alumni who want to deepen, newcomers who have not attended a retreat yet (use the community as the top-of-funnel that converts them into retreat attendees), and aspiring facilitators who want to learn your method (future Rung 6 students).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 500+ email subscribers and 30+ retreat alumni. Reaching $5K/month recurring typically takes 6-12 months of active community building. The Retreat Leaders Playbook reports that retreat leaders with 150 members paying $200/month generate $30,000/month ($360,000/year) in recurring revenue.",
       "common_mistakes": [
@@ -327,12 +417,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your signature retreat methodology into a teachable, replicable system. What is YOUR framework for opening a container? YOUR process for facilitating breakthrough moments? YOUR method for group facilitation safety? YOUR approach to post-retreat integration? This intellectual property is what you certify others in.",
-        "Build a 'Train the Facilitator' certification program ($2,000-5,000 per trainee) that teaches your complete method. Include: your retreat design framework, facilitation techniques, venue selection and negotiation, logistics management, marketing and pricing strategy, and safety protocols. Catherine Kontos' RetreatBoss Mastering Retreats certification charges $3,997 and is ICF-approved.",
-        "Run your first certification as a retreat itself: a 5-7 day immersive training retreat where trainees learn your method by experiencing it. Charge $3,000-5,000 per trainee for 10-15 trainees ($30,000-75,000 per cohort). This is the most natural format for retreat facilitator certification because the medium IS the message.",
-        "Create a licensing structure for certified facilitators: they can run retreats using your method and brand in exchange for an annual license fee ($500-1,500/year) and optionally a revenue share (5-15% of retreat revenue). The We Breathe Success model offers 40% revenue share plus licensed facilitator status.",
-        "Build quality control into the certification: require a supervised practicum (certified trainees co-facilitate at one of YOUR retreats before running their own), ongoing continuing education, and annual recertification. Without quality control, your brand dilutes when certified facilitators deliver poor experiences.",
-        "Consider the institutional licensing route alongside individual certification. Corporate retreat centres, wellness resorts, and hospitality companies pay $10,000-45,000+ for a Train-the-Trainer license to implement your method internally. This is higher-ticket and more scalable than individual certifications. Sheri Rosenthal's Wanderlust Entrepreneur has trained 25,000+ retreat leaders, demonstrating the ceiling of this model."
+        {
+          "text": "Document your signature retreat methodology into a teachable, replicable system. What is YOUR framework for opening a container? YOUR process for facilitating breakthrough moments? YOUR method for group facilitation safety? YOUR approach to post-retreat integration? This intellectual property is what you certify others in.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a 'Train the Facilitator' certification program ($2,000-5,000 per trainee) that teaches your complete method. Include: your retreat design framework, facilitation techniques, venue selection and negotiation, logistics management, marketing and pricing strategy, and safety protocols. Catherine Kontos' RetreatBoss Mastering Retreats certification charges $3,997 and is ICF-approved.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 4 }
+        },
+        {
+          "text": "Run your first certification as a retreat itself: a 5-7 day immersive training retreat where trainees learn your method by experiencing it. Charge $3,000-5,000 per trainee for 10-15 trainees ($30,000-75,000 per cohort). This is the most natural format for retreat facilitator certification because the medium IS the message.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Create a licensing structure for certified facilitators: they can run retreats using your method and brand in exchange for an annual license fee ($500-1,500/year) and optionally a revenue share (5-15% of retreat revenue). The We Breathe Success model offers 40% revenue share plus licensed facilitator status.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 4 }
+        },
+        {
+          "text": "Build quality control into the certification: require a supervised practicum (certified trainees co-facilitate at one of YOUR retreats before running their own), ongoing continuing education, and annual recertification. Without quality control, your brand dilutes when certified facilitators deliver poor experiences.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the institutional licensing route alongside individual certification. Corporate retreat centres, wellness resorts, and hospitality companies pay $10,000-45,000+ for a Train-the-Trainer license to implement your method internally. This is higher-ticket and more scalable than individual certifications. Sheri Rosenthal's Wanderlust Entrepreneur has trained 25,000+ retreat leaders, demonstrating the ceiling of this model.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 50+ certified facilitators typically takes 2-3 years. The beta cohort (5-10 trainees at 50% price) validates the curriculum and produces your first success stories. Catherine Kontos built RetreatBoss into an ICF-recognised global program. Sheri Rosenthal scaled to 25,000+ trained retreat leaders over two decades.",
       "common_mistakes": [

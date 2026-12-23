@@ -45,13 +45,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Pick ONE niche (SaaS emails, health supplements, coach funnels) and ONE deliverable type. Specialisation is the #1 income lever in copywriting: a 7-year SaaS conversion specialist out-earns a 12-year generalist by 30-50% (Rob Palmer, 2026 Copywriter Salary Data).",
-        "Write 3-5 'spec rewrites' for real brands you admire. Alex Cattoni calls this solving the 'Copywriter Catch-22': you cannot get hired without a portfolio, so rewrite existing copy for companies you want to work with and show before/after improvements.",
-        "Organise your portfolio by Niche, then Brand, then Campaign, then individual assets. Cattoni emphasises clients prefer to see work in the context of an entire funnel, not isolated pieces.",
-        "Choose direct response OR brand copywriting now. This fork determines your entire trajectory. DR copywriters tie their work to revenue and earn 2-3x more ($150K vs $70K at mid-level), but require measurable funnels and A/B testing fluency. Brand copywriters work on voice, positioning, and storytelling, often at agencies with more stable income.",
-        "Get your first client through warm outreach: tell friends, former colleagues, and social contacts you now write copy. Alex Cattoni reports a Copy Posse student landed a 6-figure annual client through a community job board, not cold outreach.",
-        "Offer a small test project at $200-500 to get your foot in the door and earn a testimonial. Jacob McMillen started at $15/article and was earning $15K/month within 3 years by systematically raising rates after each successful project.",
-        "Join communities where your target clients hang out (SaaS Slack groups, coaching communities, industry forums) and contribute genuinely before pitching. The Copywriter Club community has 400+ episodes of practitioners sharing exactly which communities convert."
+        {
+          "text": "Pick ONE niche (SaaS emails, health supplements, coach funnels) and ONE deliverable type. Specialisation is the #1 income lever in copywriting: a 7-year SaaS conversion specialist out-earns a 12-year generalist by 30-50% (Rob Palmer, 2026 Copywriter Salary Data).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Write 3-5 'spec rewrites' for real brands you admire. Alex Cattoni calls this solving the 'Copywriter Catch-22': you cannot get hired without a portfolio, so rewrite existing copy for companies you want to work with and show before/after improvements.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Organise your portfolio by Niche, then Brand, then Campaign, then individual assets. Cattoni emphasises clients prefer to see work in the context of an entire funnel, not isolated pieces.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Choose direct response OR brand copywriting now. This fork determines your entire trajectory. DR copywriters tie their work to revenue and earn 2-3x more ($150K vs $70K at mid-level), but require measurable funnels and A/B testing fluency. Brand copywriters work on voice, positioning, and storytelling, often at agencies with more stable income.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Get your first client through warm outreach: tell friends, former colleagues, and social contacts you now write copy. Alex Cattoni reports a Copy Posse student landed a 6-figure annual client through a community job board, not cold outreach.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Offer a small test project at $200-500 to get your foot in the door and earn a testimonial. Jacob McMillen started at $15/article and was earning $15K/month within 3 years by systematically raising rates after each successful project.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Join communities where your target clients hang out (SaaS Slack groups, coaching communities, industry forums) and contribute genuinely before pitching. The Copywriter Club community has 400+ episodes of practitioners sharing exactly which communities convert.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "4-12 weeks to land first paying client. Jacob McMillen replaced his full-time income within 3 months using systematic outreach. Alex Cattoni went from zero clients to $300K/yr within her first few years. Copyhackers reports many graduates charge $100+/hr within 6 months of their first project.",
       "common_mistakes": [
@@ -96,13 +117,34 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Overdeliver on every project so clients want to keep working with you. Referrals and repeat work are the fastest path to retainers. Cattoni reports that most retainer relationships start from project clients who loved the work.",
-        "After 2-3 successful projects for a client, propose a monthly retainer with defined scope (e.g., 4 emails + 1 landing page/month at $2,500-5,000). The mid-level retainer benchmark is $2,500-5,000/month per the 2026 rate surveys.",
-        "Use Neville Medhora's three-tier pricing on every proposal: Basic ($500), Advanced ($1,200), and Professional ($5,550). Clients self-select upward, and the middle option becomes the anchor. This technique is unique to copywriting because deliverables scale cleanly by scope depth.",
-        "Require non-refundable deposits (33-50%) before starting any work and limit revision rounds to one cycle. Unlimited revisions signal that you do not trust your own process.",
-        "Build deep brand knowledge for each retainer client so you become irreplaceable. Buy and use their product. Read their customer reviews. Join their community. The best copywriters know the customer better than the client does.",
-        "Negotiate a hybrid retainer for high-trust DR clients: base fee + 2-5% commission on attributed sales. This is unique to copywriting and can double effective income. For info-products and launches, royalties of 5-10% of gross revenue are standard (Jeremy Mac, Performance-Based Copywriting Models).",
-        "Mandate A/B testing and the right to publish results in every retainer contract. Build case studies into the agreement, not as an afterthought."
+        {
+          "text": "Overdeliver on every project so clients want to keep working with you. Referrals and repeat work are the fastest path to retainers. Cattoni reports that most retainer relationships start from project clients who loved the work.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "After 2-3 successful projects for a client, propose a monthly retainer with defined scope (e.g., 4 emails + 1 landing page/month at $2,500-5,000). The mid-level retainer benchmark is $2,500-5,000/month per the 2026 rate surveys.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Use Neville Medhora's three-tier pricing on every proposal: Basic ($500), Advanced ($1,200), and Professional ($5,550). Clients self-select upward, and the middle option becomes the anchor. This technique is unique to copywriting because deliverables scale cleanly by scope depth.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Require non-refundable deposits (33-50%) before starting any work and limit revision rounds to one cycle. Unlimited revisions signal that you do not trust your own process.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build deep brand knowledge for each retainer client so you become irreplaceable. Buy and use their product. Read their customer reviews. Join their community. The best copywriters know the customer better than the client does.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Negotiate a hybrid retainer for high-trust DR clients: base fee + 2-5% commission on attributed sales. This is unique to copywriting and can double effective income. For info-products and launches, royalties of 5-10% of gross revenue are standard (Jeremy Mac, Performance-Based Copywriting Models).",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Mandate A/B testing and the right to publish results in every retainer contract. Build case studies into the agreement, not as an afterthought.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months of consistent project work before landing first retainer. Alex Cattoni's pricing ladder places retainer-ready copywriters at $3,000-7,500 per campaign with performance bonuses. The Copywriter Club reports that most members who reach $5K/month do so within 12-18 months of starting freelance.",
       "common_mistakes": [
@@ -145,12 +187,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Identify the ONE deliverable you produce repeatedly for retainer clients. For most copywriters, this is email sequences -- the highest-margin, most repeatable deliverable in copywriting because the structure is predictable but the strategy is high-value.",
-        "Package that deliverable with fixed scope, fixed price, and fixed timeline. Example: '6-email welcome sequence with subject lines, A/B variants, and one revision round for $2,497, delivered in 10 business days.'",
-        "Price your productized service HIGHER than the retainer equivalent, not lower. You are selling a defined outcome with predictable quality, which is worth more than ad-hoc retainer hours.",
-        "Create a standardised onboarding questionnaire and delivery process. Document your research method, your brief template, your draft review process, and your delivery checklist. Without SOPs, you cannot delegate at Rung 5-6.",
-        "Keep existing retainer clients on their current terms while selling all new clients on productized packages. Transition existing clients gradually by showing them the improved process.",
-        "Build a waitlist to create urgency. When demand exceeds your capacity, it validates your pricing and creates natural scarcity."
+        {
+          "text": "Identify the ONE deliverable you produce repeatedly for retainer clients. For most copywriters, this is email sequences -- the highest-margin, most repeatable deliverable in copywriting because the structure is predictable but the strategy is high-value.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Package that deliverable with fixed scope, fixed price, and fixed timeline. Example: '6-email welcome sequence with subject lines, A/B variants, and one revision round for $2,497, delivered in 10 business days.'",
+          "courage": { "people": 0, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Price your productized service HIGHER than the retainer equivalent, not lower. You are selling a defined outcome with predictable quality, which is worth more than ad-hoc retainer hours.",
+          "courage": { "people": 0, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a standardised onboarding questionnaire and delivery process. Document your research method, your brief template, your draft review process, and your delivery checklist. Without SOPs, you cannot delegate at Rung 5-6.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Keep existing retainer clients on their current terms while selling all new clients on productized packages. Transition existing clients gradually by showing them the improved process.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a waitlist to create urgency. When demand exceeds your capacity, it validates your pricing and creates natural scarcity.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months to transition from custom retainers to standardised packages. The productized model works best after you have delivered the same type of deliverable at least 10-15 times and can predict scope, timeline, and outcome with confidence.",
       "common_mistakes": [
@@ -192,12 +252,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Start a newsletter sharing copywriting breakdowns, before/after rewrites, and results from client work. Harry Dry's Marketing Examples grew to 130K subscribers by showing real examples with the principle worked backwards, not generic advice.",
-        "Pick ONE platform and publish consistently for 6+ months before expanding. For copywriters, newsletters are the natural fit because your skill IS writing. Harry Dry built Marketing Examples entirely on email and Twitter.",
-        "Apply your own copywriting principles to your content. Harry Dry's three rules: Can I visualise it? Can I falsify it? Could nobody else say it? If your content passes these tests, it will grow.",
-        "Share your actual work publicly: blog about every project worth talking about with real metrics (conversion rates, revenue generated, open rates). Evidence is more persuasive than advice.",
-        "Build to 1,000 engaged email subscribers before monetising. Alex Cattoni grew Copy Posse to 500K+ YouTube subscribers, but the email list is what drives course sales.",
-        "Guest on podcasts and collaborate with other creators. The Copywriter Club podcast (400+ episodes) demonstrates how guest appearances build authority and cross-pollinate audiences."
+        {
+          "text": "Start a newsletter sharing copywriting breakdowns, before/after rewrites, and results from client work. Harry Dry's Marketing Examples grew to 130K subscribers by showing real examples with the principle worked backwards, not generic advice.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Pick ONE platform and publish consistently for 6+ months before expanding. For copywriters, newsletters are the natural fit because your skill IS writing. Harry Dry built Marketing Examples entirely on email and Twitter.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Apply your own copywriting principles to your content. Harry Dry's three rules: Can I visualise it? Can I falsify it? Could nobody else say it? If your content passes these tests, it will grow.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Share your actual work publicly: blog about every project worth talking about with real metrics (conversion rates, revenue generated, open rates). Evidence is more persuasive than advice.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build to 1,000 engaged email subscribers before monetising. Alex Cattoni grew Copy Posse to 500K+ YouTube subscribers, but the email list is what drives course sales.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Guest on podcasts and collaborate with other creators. The Copywriter Club podcast (400+ episodes) demonstrates how guest appearances build authority and cross-pollinate audiences.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000+ engaged subscribers. Harry Dry grew Marketing Examples to 130K over several years of near-daily publishing. Alex Cattoni posted consistently for years before Copy Posse became a 7-figure education business. Newsletter monetisation typically begins at 1,000+ subscribers via sponsorships and 5,000+ for meaningful revenue.",
       "common_mistakes": [
@@ -239,12 +317,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Create one digital product that solves a specific, recurring problem your audience has. Start with a swipe file or template pack ($19-97) to test demand before building a course. Swipe files have 95-99% profit margins and can generate $500-3,000/month from a mid-size audience.",
-        "Use your newsletter and content audience to validate before building. Ask what they struggle with and build exactly that. Pre-sell before you create.",
-        "Launch to your existing email list first. Copyhackers launched individual courses at $997-1,997 each to their list. Alex Cattoni's Write & Ignite Challenge sells at $97 as a low-ticket entry point to her $2,997 Launch Pad program.",
-        "Package your most-requested advice into a self-paced course or toolkit. Neville Medhora's Kopywriting Kourse sells at approximately $300 one-time. Copyhackers' full Copy School membership is $997/year with 20+ courses included.",
-        "Price entry products at $19-97 for templates/swipe files and $197-997 for comprehensive courses. The price ladder: swipe file ($29) to mini-course ($97) to full course ($497-997) to premium program ($1,997-2,997).",
-        "Use your own copywriting skills on your product sales pages. This is your ultimate proof of competence. If your sales page does not convert, neither will your course about writing sales pages."
+        {
+          "text": "Create one digital product that solves a specific, recurring problem your audience has. Start with a swipe file or template pack ($19-97) to test demand before building a course. Swipe files have 95-99% profit margins and can generate $500-3,000/month from a mid-size audience.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your newsletter and content audience to validate before building. Ask what they struggle with and build exactly that. Pre-sell before you create.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Launch to your existing email list first. Copyhackers launched individual courses at $997-1,997 each to their list. Alex Cattoni's Write & Ignite Challenge sells at $97 as a low-ticket entry point to her $2,997 Launch Pad program.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Package your most-requested advice into a self-paced course or toolkit. Neville Medhora's Kopywriting Kourse sells at approximately $300 one-time. Copyhackers' full Copy School membership is $997/year with 20+ courses included.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Price entry products at $19-97 for templates/swipe files and $197-997 for comprehensive courses. The price ladder: swipe file ($29) to mini-course ($97) to full course ($497-997) to premium program ($1,997-2,997).",
+          "courage": { "people": 0, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your own copywriting skills on your product sales pages. This is your ultimate proof of competence. If your sales page does not convert, neither will your course about writing sales pages.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to create and launch first digital product after building 1,000+ engaged subscribers. Template packs and swipe files can be created in 1-2 weeks. Comprehensive courses take 2-4 months. Alex Cattoni's Copy Posse grew into a 7-figure education business; Copyhackers' Copy School is priced as a premium annual membership at $997/year.",
       "common_mistakes": [
@@ -287,13 +383,34 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Document your delivery process for the 3-4 deliverables you produce most often as written SOPs. Your productized service processes (Rung 3) become your agency training manual.",
-        "Your first hire should be a junior copywriter who takes over core writing production. Accept 85% of your quality but 100% capacity without you. In copywriting agencies, $6,000-10,500 of a $30,000 sales page project goes to the actual writer.",
-        "Take on a retainer client large enough to justify a team member before actually hiring. You need revenue certainty before headcount.",
-        "Change all language from 'I' to 'we' across your website, proposals, and emails. Position the agency brand separately from your personal content brand.",
-        "Price based on agency benchmarks, not freelance rates. Boutique copy agencies charge $120-200/hr effective rate with $4,000-10,000/month retainers. Mid-tier agencies charge $175-275/hr with $8,000-20,000/month retainers. Your pricing must be 2-3x your freelance rates to cover team overhead.",
-        "Build a roster of specialist contractors (email specialist, sales page writer, ad copy writer) you can deploy for different project types. Not every writer needs to be full-time.",
-        "Keep your digital product and content arm running. The personal brand generates leads that feed the agency pipeline, and the digital products generate passive revenue that de-risks the agency payroll."
+        {
+          "text": "Document your delivery process for the 3-4 deliverables you produce most often as written SOPs. Your productized service processes (Rung 3) become your agency training manual.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Your first hire should be a junior copywriter who takes over core writing production. Accept 85% of your quality but 100% capacity without you. In copywriting agencies, $6,000-10,500 of a $30,000 sales page project goes to the actual writer.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Take on a retainer client large enough to justify a team member before actually hiring. You need revenue certainty before headcount.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Change all language from 'I' to 'we' across your website, proposals, and emails. Position the agency brand separately from your personal content brand.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Price based on agency benchmarks, not freelance rates. Boutique copy agencies charge $120-200/hr effective rate with $4,000-10,000/month retainers. Mid-tier agencies charge $175-275/hr with $8,000-20,000/month retainers. Your pricing must be 2-3x your freelance rates to cover team overhead.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a roster of specialist contractors (email specialist, sales page writer, ad copy writer) you can deploy for different project types. Not every writer needs to be full-time.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Keep your digital product and content arm running. The personal brand generates leads that feed the agency pipeline, and the digital products generate passive revenue that de-risks the agency payroll.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months from solo freelancer to functioning agency with 2-3 team members. Mid-tier agencies land at $8,000-20,000/month retainers. Top-tier specialist copy agencies reach $18,000-50,000/month retainers. The key milestone is when agency revenue exceeds what you could earn solo, typically around 3-4 active retainer clients with a 2-3 person team.",
       "common_mistakes": [

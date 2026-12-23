@@ -46,13 +46,34 @@
       "rung_from": "employed",
       "rung_to": "ticket_event",
       "actions": [
-        "Start your own monthly night at a small venue (100-200 capacity) where the crowd already aligns with your sound. This makes you the resident by definition and gives you a platform to build on. A smaller room with a loyal audience beats a large empty one every time.",
-        "Come with a concept, not just a playlist. Venues book nights, not DJs. Name your night, define the sound, design the visual identity. Carl Cox's early residencies succeeded because they were branded experiences, not just 'Carl Cox plays records.'",
-        "Bring your own base crowd of 20-30 people to the first few events. A resident is expected to pull people. Your personal network IS your first marketing channel. Tell every friend, use group chats, hand out flyers at other events you attend.",
-        "Structure the venue deal to limit your financial risk. Negotiate a bar split or low room hire over a big upfront fee. Get everything in writing before the first date: who provides sound, security, bar staff, and who handles promotion and the door money.",
-        "Book one or two support DJs to play warm-up and closing sets. This builds community, shares the promotion load (each DJ brings their own crowd), and positions you as the headliner of your own night from day one.",
-        "Decide early: club/underground track or wedding/corporate track. They are different ladders with different economics. Wedding DJs earn $1,000-2,500/event but build zero brand equity toward headlining. Club DJs earn $150-500/night but are on the path to $50,000/night. This playbook follows the club-to-headliner pipeline.",
-        "Invest in learning music production alongside DJing. The DJing/production dual track is what separates DJs who plateau at $500/night from those who reach $5,000+. Peggy Gou moved to Berlin, worked at a record store by day, immersed herself in techno by night, and was making her own music by 2016. Original tracks on Beatport change your booking tier."
+        {
+          "text": "Start your own monthly night at a small venue (100-200 capacity) where the crowd already aligns with your sound. This makes you the resident by definition and gives you a platform to build on. A smaller room with a loyal audience beats a large empty one every time.",
+          "courage": {"people": 3, "money": 2, "business_commitment": 2}
+        },
+        {
+          "text": "Come with a concept, not just a playlist. Venues book nights, not DJs. Name your night, define the sound, design the visual identity. Carl Cox's early residencies succeeded because they were branded experiences, not just 'Carl Cox plays records.'",
+          "courage": {"people": 0, "money": 0, "business_commitment": 1}
+        },
+        {
+          "text": "Bring your own base crowd of 20-30 people to the first few events. A resident is expected to pull people. Your personal network IS your first marketing channel. Tell every friend, use group chats, hand out flyers at other events you attend.",
+          "courage": {"people": 2, "money": 0, "business_commitment": 1}
+        },
+        {
+          "text": "Structure the venue deal to limit your financial risk. Negotiate a bar split or low room hire over a big upfront fee. Get everything in writing before the first date: who provides sound, security, bar staff, and who handles promotion and the door money.",
+          "courage": {"people": 1, "money": 2, "business_commitment": 2}
+        },
+        {
+          "text": "Book one or two support DJs to play warm-up and closing sets. This builds community, shares the promotion load (each DJ brings their own crowd), and positions you as the headliner of your own night from day one.",
+          "courage": {"people": 1, "money": 1, "business_commitment": 1}
+        },
+        {
+          "text": "Decide early: club/underground track or wedding/corporate track. They are different ladders with different economics. Wedding DJs earn $1,000-2,500/event but build zero brand equity toward headlining. Club DJs earn $150-500/night but are on the path to $50,000/night. This playbook follows the club-to-headliner pipeline.",
+          "courage": {"people": 0, "money": 0, "business_commitment": 2}
+        },
+        {
+          "text": "Invest in learning music production alongside DJing. The DJing/production dual track is what separates DJs who plateau at $500/night from those who reach $5,000+. Peggy Gou moved to Berlin, worked at a record store by day, immersed herself in techno by night, and was making her own music by 2016. Original tracks on Beatport change your booking tier.",
+          "courage": {"people": 0, "money": 2, "business_commitment": 2}
+        }
       ],
       "time_estimate": "3-6 months from first own event to a consistent monthly night with growing attendance. Getting a venue residency playing someone else's night is faster (4-8 weeks of networking and demo mixes), but running your own night builds promoter skills you need at every later rung. Fisher went from pro surfer to DJ sensation, but the transition took years of immersion in the scene before bookings materialized.",
       "common_mistakes": [
@@ -98,12 +119,30 @@
       "rung_from": "ticket_event",
       "rung_to": "venue_series",
       "actions": [
-        "Transform your monthly night into a branded weekly or bi-weekly series. Consistency is what turns a party into a brand. The smartest DJs in America are betting on the residency model because a weekly slot in one room builds deeper loyalty than sporadic one-off events across different venues.",
-        "Negotiate a guaranteed fee plus door/bar split instead of pure door deals. Once your night consistently fills, you have leverage. Move from 'I'll promote and hope for the best' to 'I guarantee 150 people, you guarantee me $2,000 plus 20% of door over 200.'",
-        "Build a recognizable visual and sonic identity for your series. Peggy Gou's early career in Berlin was defined by a self-curated aesthetic that made her events feel like worlds, not just parties. Create consistent flyer design, social media templates, and a signature sound that people associate with your brand.",
-        "Start bringing in guest DJs from outside your city. This positions your night as a destination, not just a local party. Book one touring DJ per month as a headliner while you play the support slot. The guest brings their audience, your night gets exposure, and you get association with bigger names.",
-        "Develop a relationship with one venue as a partnership, not a rental. The venue should see your night as THEIR brand asset. Carl Cox's Ibiza residencies worked because the club invested in promoting his nights as flagship events. When the venue markets your night, you've crossed from renter to resident.",
-        "Release original tracks or edits on Beatport, Bandcamp, or your own label. Music releases are your currency in the club world. Peggy Gou launched Gudu Records in 2019 to control her releases. Even a few well-received tracks on a respected label change how promoters and venues see you."
+        {
+          "text": "Transform your monthly night into a branded weekly or bi-weekly series. Consistency is what turns a party into a brand. The smartest DJs in America are betting on the residency model because a weekly slot in one room builds deeper loyalty than sporadic one-off events across different venues.",
+          "courage": {"people": 3, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Negotiate a guaranteed fee plus door/bar split instead of pure door deals. Once your night consistently fills, you have leverage. Move from 'I'll promote and hope for the best' to 'I guarantee 150 people, you guarantee me $2,000 plus 20% of door over 200.'",
+          "courage": {"people": 1, "money": 3, "business_commitment": 2}
+        },
+        {
+          "text": "Build a recognizable visual and sonic identity for your series. Peggy Gou's early career in Berlin was defined by a self-curated aesthetic that made her events feel like worlds, not just parties. Create consistent flyer design, social media templates, and a signature sound that people associate with your brand.",
+          "courage": {"people": 0, "money": 1, "business_commitment": 2}
+        },
+        {
+          "text": "Start bringing in guest DJs from outside your city. This positions your night as a destination, not just a local party. Book one touring DJ per month as a headliner while you play the support slot. The guest brings their audience, your night gets exposure, and you get association with bigger names.",
+          "courage": {"people": 2, "money": 3, "business_commitment": 2}
+        },
+        {
+          "text": "Develop a relationship with one venue as a partnership, not a rental. The venue should see your night as THEIR brand asset. Carl Cox's Ibiza residencies worked because the club invested in promoting his nights as flagship events. When the venue markets your night, you've crossed from renter to resident.",
+          "courage": {"people": 1, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Release original tracks or edits on Beatport, Bandcamp, or your own label. Music releases are your currency in the club world. Peggy Gou launched Gudu Records in 2019 to control her releases. Even a few well-received tracks on a respected label change how promoters and venues see you.",
+          "courage": {"people": 4, "money": 2, "business_commitment": 3}
+        }
       ],
       "time_estimate": "6-18 months from a consistent monthly night to an established branded series with a guaranteed fee. The transition depends heavily on market size: in a major city (London, Berlin, NYC, LA), competition is fiercer but the ceiling is higher. In smaller markets, you can become THE brand faster but the revenue cap is lower. Carl Cox spent years as a resident before his name became synonymous with specific venues.",
       "common_mistakes": [
@@ -147,12 +186,30 @@
       "rung_from": "venue_series",
       "rung_to": "content",
       "actions": [
-        "Film your DJ sets professionally and post full-length mixes on YouTube and Mixcloud. Boiler Room built 7 million subscribers and 283 million monthly viewers with one format: DJ in foreground, crowd behind, intimate setting. You can replicate this with a single camera operator and decent audio feed from the mixer.",
-        "Post 15-60 second clips from every set on Instagram Reels and TikTok. Fisher built millions of followers not from polished music videos but from raw, funny, high-energy clips of his actual performances. The content that works for DJs is the REAL moment, not the produced version.",
-        "Start a YouTube channel focused on one of three proven formats: (1) full DJ sets with tracklists, (2) production tutorials and studio sessions, (3) behind-the-scenes of the DJ life and event promotion. Pick one and commit to weekly uploads for 12+ months before expecting meaningful results.",
-        "Build an email list by offering a free mix download, exclusive tracklist, or early event ticket access. Phil Morse (Digital DJ Tips) built 30,000+ students on the back of free content that funneled into an email list. Your email list is the only audience channel you own.",
-        "Release music consistently on Beatport, Spotify, and your own label. Each release is content AND a booking credential. Disclosure went from bedroom producers to global headliners by releasing tracks that crossed over from underground to mainstream Spotify playlists. Production is the content that pays you twice: once in royalties, again in higher booking fees.",
-        "Collaborate with other DJs and producers for cross-audience exposure. Peggy Gou's friendship with Virgil Abloh opened doors in fashion that amplified her music career. Cross-genre and cross-industry collaborations reach audiences who would never find your Beatport page."
+        {
+          "text": "Film your DJ sets professionally and post full-length mixes on YouTube and Mixcloud. Boiler Room built 7 million subscribers and 283 million monthly viewers with one format: DJ in foreground, crowd behind, intimate setting. You can replicate this with a single camera operator and decent audio feed from the mixer.",
+          "courage": {"people": 4, "money": 2, "business_commitment": 2}
+        },
+        {
+          "text": "Post 15-60 second clips from every set on Instagram Reels and TikTok. Fisher built millions of followers not from polished music videos but from raw, funny, high-energy clips of his actual performances. The content that works for DJs is the REAL moment, not the produced version.",
+          "courage": {"people": 5, "money": 0, "business_commitment": 1}
+        },
+        {
+          "text": "Start a YouTube channel focused on one of three proven formats: (1) full DJ sets with tracklists, (2) production tutorials and studio sessions, (3) behind-the-scenes of the DJ life and event promotion. Pick one and commit to weekly uploads for 12+ months before expecting meaningful results.",
+          "courage": {"people": 5, "money": 1, "business_commitment": 3}
+        },
+        {
+          "text": "Build an email list by offering a free mix download, exclusive tracklist, or early event ticket access. Phil Morse (Digital DJ Tips) built 30,000+ students on the back of free content that funneled into an email list. Your email list is the only audience channel you own.",
+          "courage": {"people": 3, "money": 0, "business_commitment": 2}
+        },
+        {
+          "text": "Release music consistently on Beatport, Spotify, and your own label. Each release is content AND a booking credential. Disclosure went from bedroom producers to global headliners by releasing tracks that crossed over from underground to mainstream Spotify playlists. Production is the content that pays you twice: once in royalties, again in higher booking fees.",
+          "courage": {"people": 5, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Collaborate with other DJs and producers for cross-audience exposure. Peggy Gou's friendship with Virgil Abloh opened doors in fashion that amplified her music career. Cross-genre and cross-industry collaborations reach audiences who would never find your Beatport page.",
+          "courage": {"people": 2, "money": 0, "business_commitment": 1}
+        }
       ],
       "time_estimate": "12-24 months of consistent weekly content before your online audience is large enough to materially impact booking fees. This is the longest transition on the event ladder. Peggy Gou spent years in Berlin building her sound before social media amplified it. Fisher's overnight success was built on years of guerrilla marketing and scene immersion. Phil Morse posted DJ tips content for years before Digital DJ Tips became a business with 30,000 students. The compounding only works with years, not months.",
       "common_mistakes": [
@@ -198,12 +255,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Launch a Patreon or membership platform offering exclusive DJ edits, unreleased tracks, early access to new releases, and behind-the-scenes content. A $10/month tier with 200 subscribers generates $2,000/month recurring. A $50/month tier with 100 fans generates $5,000/month. Patreon takes ~12-14% (10% platform + payment processing).",
-        "Create and sell sample packs on Splice, Loopmasters, or your own site. A popular sample pack on Splice at $0.035/download with 10,000 monthly downloads earns $350/month passively. Successful packs earn $5,000-50,000+ lifetime. Your production style IS your niche: pack your signature sounds into downloadable products.",
-        "Build a private community (Discord, Telegram, or Circle) around your music brand. This is not a DJ school (that is the certification rung). This is a fan community where members get exclusive mixes, event presales, track previews, and direct access to you. The community becomes your most loyal ticket buyers and your street marketing team.",
-        "Develop a merchandise line tied to your DJ brand identity. Peggy Gou launched Peggy Goods and Kirin, turning her fashion-forward DJ persona into a clothing brand with 4.5 million Instagram followers. Your merch does not need to be fashion-forward. Even simple branded tees sold at events and online create a recurring touchpoint with fans.",
-        "Offer exclusive DJ edit packs, remix stems, or producer toolkits as monthly subscription content. DJs editing other DJs' tracks for club play is a massive underground economy. Formalise it as a subscription: 4 exclusive edits per month for $15/month. Patreon now supports one-time digital product sales alongside subscriptions.",
-        "Create a 'fan club' tier that bundles event perks with digital content. Example: $20/month gets you 2 exclusive edits, one unreleased track, priority ticket access, and a monthly behind-the-scenes video. The events drive membership sign-ups, and the membership drives event attendance. Circular flywheel."
+        {
+          "text": "Launch a Patreon or membership platform offering exclusive DJ edits, unreleased tracks, early access to new releases, and behind-the-scenes content. A $10/month tier with 200 subscribers generates $2,000/month recurring. A $50/month tier with 100 fans generates $5,000/month. Patreon takes ~12-14% (10% platform + payment processing).",
+          "courage": {"people": 4, "money": 1, "business_commitment": 3}
+        },
+        {
+          "text": "Create and sell sample packs on Splice, Loopmasters, or your own site. A popular sample pack on Splice at $0.035/download with 10,000 monthly downloads earns $350/month passively. Successful packs earn $5,000-50,000+ lifetime. Your production style IS your niche: pack your signature sounds into downloadable products.",
+          "courage": {"people": 5, "money": 1, "business_commitment": 2}
+        },
+        {
+          "text": "Build a private community (Discord, Telegram, or Circle) around your music brand. This is not a DJ school (that is the certification rung). This is a fan community where members get exclusive mixes, event presales, track previews, and direct access to you. The community becomes your most loyal ticket buyers and your street marketing team.",
+          "courage": {"people": 3, "money": 0, "business_commitment": 2}
+        },
+        {
+          "text": "Develop a merchandise line tied to your DJ brand identity. Peggy Gou launched Peggy Goods and Kirin, turning her fashion-forward DJ persona into a clothing brand with 4.5 million Instagram followers. Your merch does not need to be fashion-forward. Even simple branded tees sold at events and online create a recurring touchpoint with fans.",
+          "courage": {"people": 4, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Offer exclusive DJ edit packs, remix stems, or producer toolkits as monthly subscription content. DJs editing other DJs' tracks for club play is a massive underground economy. Formalise it as a subscription: 4 exclusive edits per month for $15/month. Patreon now supports one-time digital product sales alongside subscriptions.",
+          "courage": {"people": 4, "money": 1, "business_commitment": 2}
+        },
+        {
+          "text": "Create a 'fan club' tier that bundles event perks with digital content. Example: $20/month gets you 2 exclusive edits, one unreleased track, priority ticket access, and a monthly behind-the-scenes video. The events drive membership sign-ups, and the membership drives event attendance. Circular flywheel.",
+          "courage": {"people": 4, "money": 1, "business_commitment": 3}
+        }
       ],
       "time_estimate": "3-6 months to launch and stabilize a membership offering if you already have an engaged content audience (5,000+ email subscribers, 10,000+ social followers). The first 100 members are the hardest. Announce the membership during a live event or in a popular piece of content for maximum conversion. Expect 1-3% of your audience to convert to paid members. Sample packs can be created in 2-4 weeks and generate passive income indefinitely.",
       "common_mistakes": [
@@ -248,12 +323,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Create a structured DJ course teaching your complete method: from track selection and beatmatching through reading a room, building sets, and getting booked. Phil Morse's Digital DJ Tips offers 25+ courses at $197-497 each and an all-access lifetime membership. Andrew Duffield's Club Ready DJ School runs 45 lessons across 15 hours with 'getting booked' baked into the curriculum. The model is proven.",
-        "Package your event promotion knowledge as a separate course or module. You have something most DJ educators do not: real experience filling rooms consistently. 'How to run your own DJ night and profit' is a gap in the market that pure mixing courses do not fill.",
-        "Launch a mentorship program with cohort-based or 1-on-1 elements. The DJ Coach runs a 4-month Pro DJ Certification with 8 levels, coach check-ins, and real contract templates. Pricing: $500-2,000 per student. This is higher-touch than self-paced courses but commands premium pricing and delivers better outcomes.",
-        "Consider a DJ school franchise or partnership model for physical locations. The DJ Institute franchise program operates on a small footprint (250 sq.ft). Crossfader partnered with Pirate Studios to offer structured DJ training in rehearsal spaces. Physical presence adds credibility and creates a local flywheel: students become your event attendees and future support DJs.",
-        "Develop a certification that covers both DJing AND music production. The dual-track nature of modern DJing means a 'Complete DJ-Producer Certification' fills a gap that pure DJ courses (mixing only) and pure production courses (DAW only) both miss. Disclosure's crossover success from bedroom production to global headlining demonstrates why production skills are essential for modern DJs.",
-        "Build an alumni network that feeds back into your events and community. Certified students become support DJs at your nights, creating a talent pipeline. They promote your events to their own networks. The certification becomes a feeder system for your entire ecosystem, not just a standalone product."
+        {
+          "text": "Create a structured DJ course teaching your complete method: from track selection and beatmatching through reading a room, building sets, and getting booked. Phil Morse's Digital DJ Tips offers 25+ courses at $197-497 each and an all-access lifetime membership. Andrew Duffield's Club Ready DJ School runs 45 lessons across 15 hours with 'getting booked' baked into the curriculum. The model is proven.",
+          "courage": {"people": 5, "money": 3, "business_commitment": 3}
+        },
+        {
+          "text": "Package your event promotion knowledge as a separate course or module. You have something most DJ educators do not: real experience filling rooms consistently. 'How to run your own DJ night and profit' is a gap in the market that pure mixing courses do not fill.",
+          "courage": {"people": 5, "money": 1, "business_commitment": 2}
+        },
+        {
+          "text": "Launch a mentorship program with cohort-based or 1-on-1 elements. The DJ Coach runs a 4-month Pro DJ Certification with 8 levels, coach check-ins, and real contract templates. Pricing: $500-2,000 per student. This is higher-touch than self-paced courses but commands premium pricing and delivers better outcomes.",
+          "courage": {"people": 3, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Consider a DJ school franchise or partnership model for physical locations. The DJ Institute franchise program operates on a small footprint (250 sq.ft). Crossfader partnered with Pirate Studios to offer structured DJ training in rehearsal spaces. Physical presence adds credibility and creates a local flywheel: students become your event attendees and future support DJs.",
+          "courage": {"people": 3, "money": 4, "business_commitment": 4}
+        },
+        {
+          "text": "Develop a certification that covers both DJing AND music production. The dual-track nature of modern DJing means a 'Complete DJ-Producer Certification' fills a gap that pure DJ courses (mixing only) and pure production courses (DAW only) both miss. Disclosure's crossover success from bedroom production to global headlining demonstrates why production skills are essential for modern DJs.",
+          "courage": {"people": 5, "money": 2, "business_commitment": 3}
+        },
+        {
+          "text": "Build an alumni network that feeds back into your events and community. Certified students become support DJs at your nights, creating a talent pipeline. They promote your events to their own networks. The certification becomes a feeder system for your entire ecosystem, not just a standalone product.",
+          "courage": {"people": 3, "money": 0, "business_commitment": 3}
+        }
       ],
       "time_estimate": "3-6 months to create and launch a structured DJ course if you have existing content and teaching experience. The first cohort of a mentorship program can launch in 4-8 weeks with a small group of 5-10 students at premium pricing. Phil Morse spent years building free content (Digital DJ Tips launched in 2010) before the paid course ecosystem was fully developed. The course creation itself takes 4-8 weeks of focused work, but your authority and audience must already exist from Rungs 2-4.",
       "common_mistakes": [

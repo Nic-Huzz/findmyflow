@@ -51,13 +51,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Pick ONE genre and become known for it before diversifying. The portrait vs wedding vs commercial fork determines your entire business trajectory. Wedding photography is the volume business ($3,000-8,000 per event) but locks you into weekends. Portrait photography gives calendar control but requires consistent client flow. Commercial photography pays the highest day rates ($1,500-10,000) but requires corporate sales skills. Sue Bryce built her entire empire on portrait photography alone.",
-        "Build a starter kit for $3,000-6,000: a used full-frame body ($1,000-2,000), a 50mm f/1.8 prime ($200-400), a 24-70mm zoom ($500-1,500), one speedlight ($150-300), and a reflector ($30). Buy used from KEH or MPB to save 30%. Do NOT buy more gear until you have paying clients. The gear treadmill is the number one financial trap for new photographers.",
-        "Second-shoot for 5-10 established photographers before going solo. This is the photography-specific apprenticeship that does not exist in other service careers. You learn client management, posing, lighting under pressure, and build a portfolio of real work. Second shooters earn $200-500 per event while learning. Jasmine Star: 'Assist, second shoot, and learn the business side before you book your own.'",
-        "Create 5 portfolio case studies from real shoots (second-shooting work, styled shoots, or discounted portfolio-building sessions). Show the moment, not just the final edit. Include behind-the-scenes lighting setups and the story behind each image. Never fill your portfolio with self-portraits or stock-looking images.",
-        "Set a minimum session fee of $300 for portraits and $1,500 for weddings from day one. Jasmine Star on pricing: charge based on the value and transformation you create for the customer, not what you think you are worth as a human being. A $50 portrait session attracts clients who will never pay $500, and you cannot raise prices on clients who hired you at $50.",
-        "Use Instagram as your primary portfolio platform. Photography is the most visual service career, making Instagram the natural discovery engine. Post one image per day with behind-the-scenes stories. Tag locations, vendors, and venues. Jasmine Star built her entire client base through Instagram before expanding to business coaching.",
-        "Outsource editing from day one using AI tools (Aftershoot for culling, Imagen AI for editing) or freelance editors ($0.10-0.25 per image). Post-production is the biggest time trap for photographers. If you spend 10 hours editing a $500 portrait session, your effective rate is under $50/hr. Outsource to protect your hourly value."
+        {
+          "text": "Pick ONE genre and become known for it before diversifying. The portrait vs wedding vs commercial fork determines your entire business trajectory. Wedding photography is the volume business ($3,000-8,000 per event) but locks you into weekends. Portrait photography gives calendar control but requires consistent client flow. Commercial photography pays the highest day rates ($1,500-10,000) but requires corporate sales skills. Sue Bryce built her entire empire on portrait photography alone.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a starter kit for $3,000-6,000: a used full-frame body ($1,000-2,000), a 50mm f/1.8 prime ($200-400), a 24-70mm zoom ($500-1,500), one speedlight ($150-300), and a reflector ($30). Buy used from KEH or MPB to save 30%. Do NOT buy more gear until you have paying clients. The gear treadmill is the number one financial trap for new photographers.",
+          "courage": { "people": 0, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Second-shoot for 5-10 established photographers before going solo. This is the photography-specific apprenticeship that does not exist in other service careers. You learn client management, posing, lighting under pressure, and build a portfolio of real work. Second shooters earn $200-500 per event while learning. Jasmine Star: 'Assist, second shoot, and learn the business side before you book your own.'",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create 5 portfolio case studies from real shoots (second-shooting work, styled shoots, or discounted portfolio-building sessions). Show the moment, not just the final edit. Include behind-the-scenes lighting setups and the story behind each image. Never fill your portfolio with self-portraits or stock-looking images.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Set a minimum session fee of $300 for portraits and $1,500 for weddings from day one. Jasmine Star on pricing: charge based on the value and transformation you create for the customer, not what you think you are worth as a human being. A $50 portrait session attracts clients who will never pay $500, and you cannot raise prices on clients who hired you at $50.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Use Instagram as your primary portfolio platform. Photography is the most visual service career, making Instagram the natural discovery engine. Post one image per day with behind-the-scenes stories. Tag locations, vendors, and venues. Jasmine Star built her entire client base through Instagram before expanding to business coaching.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Outsource editing from day one using AI tools (Aftershoot for culling, Imagen AI for editing) or freelance editors ($0.10-0.25 per image). Post-production is the biggest time trap for photographers. If you spend 10 hours editing a $500 portrait session, your effective rate is under $50/hr. Outsource to protect your hourly value.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "3-6 months if you have solid technical skills and can second-shoot to build a portfolio fast. 6-12 months if starting from scratch with no photography experience. The second-shooting pipeline is unique to photography: you can earn $200-500 per event while building your portfolio, which no other service career offers. Jenna Kutcher went from buying a $300 camera on Craigslist to booking six figures in wedding photography within a few years.",
       "common_mistakes": [
@@ -100,13 +121,34 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Target businesses that need ongoing visual content: restaurants (seasonal menus, social media), real estate agents (property listings), e-commerce brands (product shots), fitness studios (class photos, trainer headshots), and corporate offices (team headshots, event coverage). These clients need photography every month, not once.",
-        "After every successful commercial or business shoot, pitch a monthly content package: 'You mentioned needing new social media images every month. A monthly shoot day would give you 20-30 fresh images for $1,500/mo instead of $500 per one-off session.' Frame the retainer as their benefit (consistent brand imagery, priority scheduling, lower per-image cost).",
-        "Create a Social Media Content Retainer: one half-day shoot per month producing 15-30 images optimised for Instagram, LinkedIn, and website use. Price at $1,000-3,000/mo depending on scope. Include basic image sizing for different platforms. This is the fastest-growing retainer type for photographers because every business now needs constant visual content.",
-        "Build a Corporate Headshot Program: offer companies ongoing headshot coverage as new employees join, at $500-1,500/mo for a set number of sessions. Peter Hurley built Headshot Crew ($6.2M revenue) by recognising that corporate headshot demand is continuous, not one-time.",
-        "Offer a Product Photography Retainer for e-commerce brands: a set number of SKUs photographed per month at $2,500-10,000/mo depending on volume. E-commerce product photography is the most retainer-friendly photography niche because inventory changes constantly.",
-        "Include a cancellation clause (30-60 day notice), usage rights clarity (specify web use, print use, exclusivity), and an overage rate for shoots beyond the agreed scope. Photography usage rights are more complex than any other service career because images can be licensed, sublicensed, and resold.",
-        "Maintain at least 2-3 active lead generation channels (Instagram content, vendor referrals, one outbound channel) so losing one retainer client never crashes your income. The feast-or-famine cycle is especially brutal in photography because of seasonal demand patterns."
+        {
+          "text": "Target businesses that need ongoing visual content: restaurants (seasonal menus, social media), real estate agents (property listings), e-commerce brands (product shots), fitness studios (class photos, trainer headshots), and corporate offices (team headshots, event coverage). These clients need photography every month, not once.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "After every successful commercial or business shoot, pitch a monthly content package: 'You mentioned needing new social media images every month. A monthly shoot day would give you 20-30 fresh images for $1,500/mo instead of $500 per one-off session.' Frame the retainer as their benefit (consistent brand imagery, priority scheduling, lower per-image cost).",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a Social Media Content Retainer: one half-day shoot per month producing 15-30 images optimised for Instagram, LinkedIn, and website use. Price at $1,000-3,000/mo depending on scope. Include basic image sizing for different platforms. This is the fastest-growing retainer type for photographers because every business now needs constant visual content.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a Corporate Headshot Program: offer companies ongoing headshot coverage as new employees join, at $500-1,500/mo for a set number of sessions. Peter Hurley built Headshot Crew ($6.2M revenue) by recognising that corporate headshot demand is continuous, not one-time.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a Product Photography Retainer for e-commerce brands: a set number of SKUs photographed per month at $2,500-10,000/mo depending on volume. E-commerce product photography is the most retainer-friendly photography niche because inventory changes constantly.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Include a cancellation clause (30-60 day notice), usage rights clarity (specify web use, print use, exclusivity), and an overage rate for shoots beyond the agreed scope. Photography usage rights are more complex than any other service career because images can be licensed, sublicensed, and resold.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Maintain at least 2-3 active lead generation channels (Instagram content, vendor referrals, one outbound channel) so losing one retainer client never crashes your income. The feast-or-famine cycle is especially brutal in photography because of seasonal demand patterns.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months after establishing project-based clients. Aim for 2-4 retainer clients providing $3,000-10,000/mo combined. Photographers with 40-60% of revenue from recurring retainer clients report significantly more income stability than those relying solely on per-event bookings. The transition is faster for commercial and product photographers (clients need ongoing content) than for wedding photographers (inherently one-time events).",
       "common_mistakes": [
@@ -148,12 +190,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Launch seasonal Mini Sessions as your first productized offer: a fixed time (15-20 minutes), fixed location, fixed price ($150-350), fixed deliverable (5-10 edited images). Book 20-50 clients in a single day for $3,000-13,000 in revenue. Fall, holiday, Valentine's Day, Easter, and back-to-school are proven seasonal windows. Maddie Peschong: 'Mini sessions are not your end product, they are your entry product.'",
-        "Create a Brand Photography Day package: a full-day shoot ($2,000-5,000) for entrepreneurs and small businesses that includes headshots, lifestyle images, product shots, and social media content. Fixed scope, fixed price, fixed timeline. This is the portrait photographer's equivalent of the graphic designer's brand identity package.",
-        "Build a Headshot Day model for corporate clients: travel to their office, set up a portable studio, photograph 15-30 employees in a single day at $150-250 per person. Minimum booking of $2,500. Peter Hurley's Headshot Crew scaled this model into a $6.2M network. The per-person pricing makes the value obvious to HR departments.",
-        "Package your most-requested wedding services into 3 fixed-price collections instead of custom quotes. Example: Collection A ($3,000): 6 hours, 1 photographer, 300+ images. Collection B ($5,000): 8 hours, 2 photographers, engagement session, 500+ images. Collection C ($8,000): 10 hours, 2 photographers, engagement session, album, 700+ images. Fixed collections close faster than custom quotes because clients can compare and choose.",
-        "Create a Mini Session Membership: families pay $400-800/year for quarterly 15-minute sessions (fall, holiday, spring, summer). This locks in recurring revenue from portrait clients who would otherwise book ad hoc. Tografy: mini session memberships convert one-time buyers into annual subscribers.",
-        "Systemise your editing workflow with presets, AI culling (Aftershoot), AI editing (Imagen AI), and outsourced retouching. Your productized offer only works at scale if delivery is repeatable without you touching every image. Document the process so an editor could follow it and produce 90% of your output quality."
+        {
+          "text": "Launch seasonal Mini Sessions as your first productized offer: a fixed time (15-20 minutes), fixed location, fixed price ($150-350), fixed deliverable (5-10 edited images). Book 20-50 clients in a single day for $3,000-13,000 in revenue. Fall, holiday, Valentine's Day, Easter, and back-to-school are proven seasonal windows. Maddie Peschong: 'Mini sessions are not your end product, they are your entry product.'",
+          "courage": { "people": 4, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a Brand Photography Day package: a full-day shoot ($2,000-5,000) for entrepreneurs and small businesses that includes headshots, lifestyle images, product shots, and social media content. Fixed scope, fixed price, fixed timeline. This is the portrait photographer's equivalent of the graphic designer's brand identity package.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a Headshot Day model for corporate clients: travel to their office, set up a portable studio, photograph 15-30 employees in a single day at $150-250 per person. Minimum booking of $2,500. Peter Hurley's Headshot Crew scaled this model into a $6.2M network. The per-person pricing makes the value obvious to HR departments.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Package your most-requested wedding services into 3 fixed-price collections instead of custom quotes. Example: Collection A ($3,000): 6 hours, 1 photographer, 300+ images. Collection B ($5,000): 8 hours, 2 photographers, engagement session, 500+ images. Collection C ($8,000): 10 hours, 2 photographers, engagement session, album, 700+ images. Fixed collections close faster than custom quotes because clients can compare and choose.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a Mini Session Membership: families pay $400-800/year for quarterly 15-minute sessions (fall, holiday, spring, summer). This locks in recurring revenue from portrait clients who would otherwise book ad hoc. Tografy: mini session memberships convert one-time buyers into annual subscribers.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Systemise your editing workflow with presets, AI culling (Aftershoot), AI editing (Imagen AI), and outsourced retouching. Your productized offer only works at scale if delivery is repeatable without you touching every image. Document the process so an editor could follow it and produce 90% of your output quality.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "2-4 months to package and launch your first productized offer. Mini sessions can be launched in 2-3 weeks with a single Instagram announcement. Brand Photography Days take 4-6 weeks to package with templates, shot lists, and onboarding materials. The key is having shot the same type of session 10+ times before packaging it. Wedding collections can be productized immediately once you have 5+ weddings under your belt.",
       "common_mistakes": [
@@ -195,12 +255,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Pick ONE platform and commit for 12+ months. YouTube is the highest-leverage platform for photographers because it supports both tutorial content (how to light, pose, edit) and cinematic showcase content (behind-the-scenes shoots, client reveals). Peter McKinnon hit 1 million YouTube subscribers in 9 months by posting daily photography and filmmaking content. Instagram works for portfolio-style content but has lower discovery potential.",
-        "Create behind-the-scenes content from every client shoot. Show lighting setups, posing direction, before-and-after edits, and the final reveal moment. Photography is one of the most visually engaging content categories because the transformation from raw to finished is immediately compelling. Peter McKinnon: his breakthrough came from '8 Camera Hacks in 90 Seconds,' which went viral because it was visual, specific, and immediately useful.",
-        "Build an email list from day one with a lead magnet: a free posing guide, lighting cheat sheet, or Lightroom preset sample pack. These are zero-cost to create from your existing knowledge and convert social followers into subscribers you own. Jenna Kutcher built her email list to tens of thousands before launching her first digital course.",
-        "Share your pricing journey, business lessons, and client management experiences. Jasmine Star built her entire second career (from wedding photographer to business coach) by openly sharing what she learned about marketing and pricing. The business-of-photography content niche is massive because every photographer struggles with the same problems: pricing, client acquisition, and burnout.",
-        "Dedicate 10-20% of your time to content creation. Use content to establish authority in your niche genre, not to showcase random skills. 'How I lit this $8,000 wedding reception with one speedlight' outperforms 'Watch me edit a photo in Lightroom' because it demonstrates high-value expertise rather than commodity skills.",
-        "Cross-promote with other photographers and complementary creators (videographers, wedding planners, makeup artists). Photography has one of the most collaborative content communities online. Guest appearances on photography podcasts and YouTube channels build audience faster than growing alone."
+        {
+          "text": "Pick ONE platform and commit for 12+ months. YouTube is the highest-leverage platform for photographers because it supports both tutorial content (how to light, pose, edit) and cinematic showcase content (behind-the-scenes shoots, client reveals). Peter McKinnon hit 1 million YouTube subscribers in 9 months by posting daily photography and filmmaking content. Instagram works for portfolio-style content but has lower discovery potential.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create behind-the-scenes content from every client shoot. Show lighting setups, posing direction, before-and-after edits, and the final reveal moment. Photography is one of the most visually engaging content categories because the transformation from raw to finished is immediately compelling. Peter McKinnon: his breakthrough came from '8 Camera Hacks in 90 Seconds,' which went viral because it was visual, specific, and immediately useful.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list from day one with a lead magnet: a free posing guide, lighting cheat sheet, or Lightroom preset sample pack. These are zero-cost to create from your existing knowledge and convert social followers into subscribers you own. Jenna Kutcher built her email list to tens of thousands before launching her first digital course.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Share your pricing journey, business lessons, and client management experiences. Jasmine Star built her entire second career (from wedding photographer to business coach) by openly sharing what she learned about marketing and pricing. The business-of-photography content niche is massive because every photographer struggles with the same problems: pricing, client acquisition, and burnout.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Dedicate 10-20% of your time to content creation. Use content to establish authority in your niche genre, not to showcase random skills. 'How I lit this $8,000 wedding reception with one speedlight' outperforms 'Watch me edit a photo in Lightroom' because it demonstrates high-value expertise rather than commodity skills.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Cross-promote with other photographers and complementary creators (videographers, wedding planners, makeup artists). Photography has one of the most collaborative content communities online. Guest appearances on photography podcasts and YouTube channels build audience faster than growing alone.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-12 months of consistent weekly posting before content generates meaningful inbound leads or audience revenue. Peter McKinnon posted daily for 9 months to hit 1M subscribers, but he was an outlier. Most photography YouTubers take 2-3 years to reach 50-100K subscribers. Jenna Kutcher built her audience over several years before her first course launch generated $25,000 in sales. Jasmine Star spent years documenting her photography business journey before pivoting to business coaching.",
       "common_mistakes": [
@@ -242,12 +320,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Start with Lightroom presets. They are the number one digital product for photographers because every photographer already creates custom presets in their editing workflow. Package 10-20 presets into a niche-specific pack (wedding, moody portraits, bright and airy, film emulation) and sell for $27-97. Oliur earned $200,000+ selling Lightroom presets. The marginal cost of each additional sale is zero.",
-        "Create a niche-specific photography course teaching your signature process. Jenna Kutcher's first course launch generated $25,000 at a $2,500 price point (10 students with mentorship). She has since generated $5M+ in digital course revenue. Start with one focused transformation: 'How to book your first 10 wedding clients' or 'Natural light portrait photography for beginners.' Package your existing knowledge, not new research.",
-        "Build a workshop or in-person intensive as a premium product ($500-2,000). Photography workshops combine education with portfolio-building (attendees shoot real models with real lighting setups). Sue Bryce pioneered this with her CreativeLive series, with individual courses priced at $99-299. In-person workshops are the premium tier because the hands-on element justifies higher pricing.",
-        "Sell educational templates and business tools: client questionnaires, proposal templates, pricing guides, shot lists, contract templates, timeline planners, and posing guides. These solve the business-of-photography problem that every photographer faces. Price at $27-97 per template or $97-197 for a bundle.",
-        "Use your email list as the primary launch channel. Jenna Kutcher: 'Your email list is the only platform you own.' Launch sequence: tease the product to your list (3-5 emails over 2 weeks), launch with a time-limited bonus or early-bird price, collect testimonials from first buyers, then optimise the sales page for evergreen organic traffic.",
-        "Avoid stock photography as a primary passive income strategy. Per-download payments ($0.33-3.50) have declined significantly due to AI-generated imagery flooding platforms. Stock photography works as supplementary income for established portfolios but has diminishing returns for new contributors. Focus on products that leverage your brand and audience (presets, courses, workshops) rather than commodity marketplaces."
+        {
+          "text": "Start with Lightroom presets. They are the number one digital product for photographers because every photographer already creates custom presets in their editing workflow. Package 10-20 presets into a niche-specific pack (wedding, moody portraits, bright and airy, film emulation) and sell for $27-97. Oliur earned $200,000+ selling Lightroom presets. The marginal cost of each additional sale is zero.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a niche-specific photography course teaching your signature process. Jenna Kutcher's first course launch generated $25,000 at a $2,500 price point (10 students with mentorship). She has since generated $5M+ in digital course revenue. Start with one focused transformation: 'How to book your first 10 wedding clients' or 'Natural light portrait photography for beginners.' Package your existing knowledge, not new research.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a workshop or in-person intensive as a premium product ($500-2,000). Photography workshops combine education with portfolio-building (attendees shoot real models with real lighting setups). Sue Bryce pioneered this with her CreativeLive series, with individual courses priced at $99-299. In-person workshops are the premium tier because the hands-on element justifies higher pricing.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Sell educational templates and business tools: client questionnaires, proposal templates, pricing guides, shot lists, contract templates, timeline planners, and posing guides. These solve the business-of-photography problem that every photographer faces. Price at $27-97 per template or $97-197 for a bundle.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your email list as the primary launch channel. Jenna Kutcher: 'Your email list is the only platform you own.' Launch sequence: tease the product to your list (3-5 emails over 2 weeks), launch with a time-limited bonus or early-bird price, collect testimonials from first buyers, then optimise the sales page for evergreen organic traffic.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Avoid stock photography as a primary passive income strategy. Per-download payments ($0.33-3.50) have declined significantly due to AI-generated imagery flooding platforms. Stock photography works as supplementary income for established portfolios but has diminishing returns for new contributors. Focus on products that leverage your brand and audience (presets, courses, workshops) rather than commodity marketplaces.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "1-2 weeks to create a Lightroom preset pack. 4-8 weeks to build a comprehensive course. 2-3 months to plan and sell out an in-person workshop. 6-12 months to reach $2,000-5,000/mo in combined digital product income. Jenna Kutcher transitioned from wedding photography to digital products over approximately 2 years, eventually making seven figures in the year she shot half her usual number of weddings. The key is that your audience must already exist from rung 4 before products launch successfully.",
       "common_mistakes": [
@@ -288,13 +384,34 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Start with the Associate Photographer Model: hire photographers you trust (usually former second-shooters) to shoot under your brand name. Charge clients your standard rate ($3,000-6,000 per wedding) and pay associates $800-2,000 per event, keeping $1,200-4,000 margin. This lets you accept multiple bookings on the same day without being present at each one. The associate model is unique to photography and does not exist in other service careers.",
-        "Build the hiring pipeline through your second-shooter relationships. The photography apprenticeship pipeline feeds directly into agency staffing: second-shooter earns trust over 5-10 events, becomes an associate who leads shoots independently, and eventually may become a full partner or leave to start their own business. Start by looking at photographers who have worked with you as second shooters and whose work you already trust.",
-        "Hire a freelance photo editor before hiring another photographer. Editing is the first bottleneck that breaks at scale. Outsource to editors ($0.10-0.25 per image) or use AI editing tools (Aftershoot, Imagen AI) so your team can focus on shooting. The recommended scaling sequence is: freelance editor first, then second shooter, then associate photographer, then studio manager.",
-        "Document every process before bringing on team members: shot lists, lighting setups, posing guides, editing style guides, client communication templates, and delivery workflows. Associates must produce work that is indistinguishable from your own brand style. Adding a second shooter multiplies chaos, not revenue, if your workflow is not documented.",
-        "Set a minimum client revenue threshold. At agency scale, you need $3,000+ per booking to maintain margin after paying associates, editors, and overhead. Decline $500 portrait sessions and $1,500 weddings. Peter Hurley's Headshot Crew operates at $6.2M revenue by maintaining premium pricing across their entire photographer network.",
-        "Consider the network model (Headshot Crew) as an alternative to the traditional studio model. Rather than hiring employees, build a curated directory of vetted photographers under your brand. You provide marketing, booking, training, and quality standards. They provide the shooting. This scales geographically without the overhead of a physical studio.",
-        "Build retainers as the agency's financial foundation. Project work (weddings, events) funds growth but is seasonal and unpredictable. Commercial retainers (product photography, corporate content) fund stability. Aim for 40-50% of agency revenue from recurring retainer clients."
+        {
+          "text": "Start with the Associate Photographer Model: hire photographers you trust (usually former second-shooters) to shoot under your brand name. Charge clients your standard rate ($3,000-6,000 per wedding) and pay associates $800-2,000 per event, keeping $1,200-4,000 margin. This lets you accept multiple bookings on the same day without being present at each one. The associate model is unique to photography and does not exist in other service careers.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Build the hiring pipeline through your second-shooter relationships. The photography apprenticeship pipeline feeds directly into agency staffing: second-shooter earns trust over 5-10 events, becomes an associate who leads shoots independently, and eventually may become a full partner or leave to start their own business. Start by looking at photographers who have worked with you as second shooters and whose work you already trust.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Hire a freelance photo editor before hiring another photographer. Editing is the first bottleneck that breaks at scale. Outsource to editors ($0.10-0.25 per image) or use AI editing tools (Aftershoot, Imagen AI) so your team can focus on shooting. The recommended scaling sequence is: freelance editor first, then second shooter, then associate photographer, then studio manager.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Document every process before bringing on team members: shot lists, lighting setups, posing guides, editing style guides, client communication templates, and delivery workflows. Associates must produce work that is indistinguishable from your own brand style. Adding a second shooter multiplies chaos, not revenue, if your workflow is not documented.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Set a minimum client revenue threshold. At agency scale, you need $3,000+ per booking to maintain margin after paying associates, editors, and overhead. Decline $500 portrait sessions and $1,500 weddings. Peter Hurley's Headshot Crew operates at $6.2M revenue by maintaining premium pricing across their entire photographer network.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the network model (Headshot Crew) as an alternative to the traditional studio model. Rather than hiring employees, build a curated directory of vetted photographers under your brand. You provide marketing, booking, training, and quality standards. They provide the shooting. This scales geographically without the overhead of a physical studio.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Build retainers as the agency's financial foundation. Project work (weddings, events) funds growth but is seasonal and unpredictable. Commercial retainers (product photography, corporate content) fund stability. Aim for 40-50% of agency revenue from recurring retainer clients.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months from first associate to a functioning studio with 3-5 photographers. The solo photographer to studio jump typically happens around $150,000 in annual revenue. Year 3 studios with associates typically reach $120,000-190,000/yr with 25-35 weddings per year. Well-run boutique studios with 3-5 photographers can reach $300K-500K/yr. Peter Hurley chose the network model and reached $6.2M by scaling the brand rather than a physical studio.",
       "common_mistakes": [

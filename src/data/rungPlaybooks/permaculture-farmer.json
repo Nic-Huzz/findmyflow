@@ -51,13 +51,62 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Start by working on established farms for 1-2 growing seasons before trying to sell anything yourself. The three paths are: WWOOF volunteering (free room and board in exchange for 4-6 hours/day of farm work, available in 130+ countries), paid farm apprenticeships ($800-$2,000/month plus housing at established permaculture or organic farms), or employment at a commercial farm ($15-$22/hr). Ben Falk, Mark Shepard, and Joel Salatin all started by working other people's land before establishing their own operations.",
-        "Get your Permaculture Design Certificate (PDC) during or after your farm apprenticeship. A 72-hour course costing $400-$2,500 depending on format: Geoff Lawton's online PDC is $1,947, in-person intensives run $1,500-$3,100 for 10-14 days, and community-taught courses start around $400-$800. The PDC is not legally required to farm, but it is the credential that opens consulting and teaching doors at Rungs 2 and 6.",
-        "Secure land access through the cheapest means available. Options in order of cost: use your own backyard or balcony for starts and seedlings ($0), farm a neighbour's unused yard (Curtis Stone model, $0-$200/season), lease a small plot ($50-$200/acre/year), join a community garden with market-selling rights, or use an incubator farm program (many offer subsidised land plus mentorship for beginning farmers). Do NOT buy land at this stage.",
-        "Start selling at one farmers market per week. Market booth fees run $20-$84 per market day. New vendors typically gross $200-$800 per market day, with established vendors reaching $1,500-$3,000+. Focus on high-value, quick-turnover crops first: salad mix ($8-$14/lb), microgreens ($15-$30/lb), herbs ($2-$4/bunch), and specialty items that big farms do not grow. Jean-Martin Fortier built a $150K/year operation on just 1.5 acres by focusing on high-value market crops.",
-        "Launch a small CSA in your first or second season. Start with 10-20 members at $400-$700 per season ($20-$35/week for 20-24 weeks). A 20-member CSA at $500/season generates $10,000 in pre-season cash, covering seed, soil amendments, and equipment costs before you harvest anything. List on LocalHarvest and promote through your farmers market customers. CSA members who already buy from you at market are your warmest leads.",
-        "Build a farm stand or on-farm sales channel. Even a simple roadside table with an honour box can add $50-$200/week in sales during peak season with zero market fees. If your land is on a road with foot or car traffic, farm-gate sales have the highest margin of any sales channel because there is no booth fee, no transport cost, and no market hours to attend.",
-        "Document everything from day one with photos and social media. Your farm's establishment journey IS content that builds your audience for Rungs 4-6. Even 500 Instagram followers who watch your garden grow become future CSA members, workshop attendees, and course students. Curtis Stone's YouTube documentation of urban farming built an audience of 600K+ subscribers that now drives book sales, speaking fees, and course revenue."
+        {
+          "text": "Start by working on established farms for 1-2 growing seasons before trying to sell anything yourself. The three paths are: WWOOF volunteering (free room and board in exchange for 4-6 hours/day of farm work, available in 130+ countries), paid farm apprenticeships ($800-$2,000/month plus housing at established permaculture or organic farms), or employment at a commercial farm ($15-$22/hr). Ben Falk, Mark Shepard, and Joel Salatin all started by working other people's land before establishing their own operations.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Get your Permaculture Design Certificate (PDC) during or after your farm apprenticeship. A 72-hour course costing $400-$2,500 depending on format: Geoff Lawton's online PDC is $1,947, in-person intensives run $1,500-$3,100 for 10-14 days, and community-taught courses start around $400-$800. The PDC is not legally required to farm, but it is the credential that opens consulting and teaching doors at Rungs 2 and 6.",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Secure land access through the cheapest means available. Options in order of cost: use your own backyard or balcony for starts and seedlings ($0), farm a neighbour's unused yard (Curtis Stone model, $0-$200/season), lease a small plot ($50-$200/acre/year), join a community garden with market-selling rights, or use an incubator farm program (many offer subsidised land plus mentorship for beginning farmers). Do NOT buy land at this stage.",
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Start selling at one farmers market per week. Market booth fees run $20-$84 per market day. New vendors typically gross $200-$800 per market day, with established vendors reaching $1,500-$3,000+. Focus on high-value, quick-turnover crops first: salad mix ($8-$14/lb), microgreens ($15-$30/lb), herbs ($2-$4/bunch), and specialty items that big farms do not grow. Jean-Martin Fortier built a $150K/year operation on just 1.5 acres by focusing on high-value market crops.",
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Launch a small CSA in your first or second season. Start with 10-20 members at $400-$700 per season ($20-$35/week for 20-24 weeks). A 20-member CSA at $500/season generates $10,000 in pre-season cash, covering seed, soil amendments, and equipment costs before you harvest anything. List on LocalHarvest and promote through your farmers market customers. CSA members who already buy from you at market are your warmest leads.",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build a farm stand or on-farm sales channel. Even a simple roadside table with an honour box can add $50-$200/week in sales during peak season with zero market fees. If your land is on a road with foot or car traffic, farm-gate sales have the highest margin of any sales channel because there is no booth fee, no transport cost, and no market hours to attend.",
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Document everything from day one with photos and social media. Your farm's establishment journey IS content that builds your audience for Rungs 4-6. Even 500 Instagram followers who watch your garden grow become future CSA members, workshop attendees, and course students. Curtis Stone's YouTube documentation of urban farming built an audience of 600K+ subscribers that now drives book sales, speaking fees, and course revenue.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
+        }
       ],
       "time_estimate": "1-2 seasons of apprenticeship or farm work (6-18 months), then 1-2 seasons to establish your own growing operation and secure 1-2 sales channels. First year revenue from your own sales: $5,000-$30,000 depending on scale and location. Curtis Stone reached $100K CAD/year within 3 years on borrowed land. Jean-Martin Fortier generates $150K/year on 1.5 acres but took several years to optimise. SARE data shows market gardens gross $15,623/acre, meaning even a half-acre garden can generate $7,000-$8,000 gross.",
       "common_mistakes": [
@@ -80,23 +129,83 @@
       "unique_to_career": "Unlike yoga instructors or personal trainers who start with a certification and immediately sell sessions, permaculture farmers must access land and build soil fertility before earning a cent. The startup timeline includes a biological establishment period (1-3 years for annual gardens, 7-15 years for tree crops) that no other experience career faces. The flip side is the CSA model: no yoga instructor can collect $10,000-$30,000 in pre-season payments from 20-50 members before delivering a single session. The CSA pre-payment model is unique to farming and solves the capital problem that stops most people from starting. Additionally, the WWOOF network provides a zero-cost apprenticeship path that does not exist in yoga, PT, or retreat facilitation. You can learn to farm for free while being fed and housed.",
       "pricing": "Farmers Market Gross: $200-$800/day for new vendors, $1,500-$3,000+ for established vendors. Booth Fees: $20-$84 per market day, or 6% of sales at some markets. CSA Share Price: $400-$1,100 per season (20-26 weeks), typically $20-$35/week. High Value Crops: Microgreens $15-$30/lb, salad mix $8-$14/lb, herbs $2-$4/bunch, garlic $8-$15/lb. Market Garden Gross Per Acre: $15,000-$25,000 (SARE average $15,623, top performers $50K+). First Year Revenue: $5,000-$30,000 depending on scale and market access",
       "tools": [
-        {"name": "Broadfork", "purpose": "Deep soil aeration without destroying soil structure — replaces rototillers on small-scale regenerative farms", "cost": "$150-$300", "when": "Before first planting season, used weekly during bed prep"},
-        {"name": "Wheel hoe with attachments", "purpose": "Fast shallow cultivation for weed management across bed rows — saves 60-80% of hand weeding time", "cost": "$200-$500", "when": "Within first month of growing, used 2-3x per week during season"},
-        {"name": "Quick-cut greens harvester", "purpose": "Harvest salad mix and baby greens 10x faster than hand-cutting — essential for profitable market garden scale", "cost": "$500-$800", "when": "Once you are selling 10+ lbs of greens per week at market"},
-        {"name": "Pop-up canopy and market display", "purpose": "Professional farmers market booth setup — first impression drives repeat customers", "cost": "$300-$600 for canopy, $200-$400 for tables and display crates", "when": "Before your first market day"},
-        {"name": "Soil test kit or lab account", "purpose": "Baseline soil analysis for pH, nutrients, organic matter — guides amendments instead of guessing", "cost": "$20-$50 per home kit, $25-$75 per professional lab test", "when": "Before planting anything, then annually"},
-        {"name": "Farm bookkeeping software (Tend or QuickBooks)", "purpose": "Track revenue per crop, cost per market day, and seasonal cash flow — most new farmers have no idea which crops make money", "cost": "$0-$30/month", "when": "From day one of selling"}
+        {
+          "name": "Broadfork",
+          "purpose": "Deep soil aeration without destroying soil structure \u2014 replaces rototillers on small-scale regenerative farms",
+          "cost": "$150-$300",
+          "when": "Before first planting season, used weekly during bed prep"
+        },
+        {
+          "name": "Wheel hoe with attachments",
+          "purpose": "Fast shallow cultivation for weed management across bed rows \u2014 saves 60-80% of hand weeding time",
+          "cost": "$200-$500",
+          "when": "Within first month of growing, used 2-3x per week during season"
+        },
+        {
+          "name": "Quick-cut greens harvester",
+          "purpose": "Harvest salad mix and baby greens 10x faster than hand-cutting \u2014 essential for profitable market garden scale",
+          "cost": "$500-$800",
+          "when": "Once you are selling 10+ lbs of greens per week at market"
+        },
+        {
+          "name": "Pop-up canopy and market display",
+          "purpose": "Professional farmers market booth setup \u2014 first impression drives repeat customers",
+          "cost": "$300-$600 for canopy, $200-$400 for tables and display crates",
+          "when": "Before your first market day"
+        },
+        {
+          "name": "Soil test kit or lab account",
+          "purpose": "Baseline soil analysis for pH, nutrients, organic matter \u2014 guides amendments instead of guessing",
+          "cost": "$20-$50 per home kit, $25-$75 per professional lab test",
+          "when": "Before planting anything, then annually"
+        },
+        {
+          "name": "Farm bookkeeping software (Tend or QuickBooks)",
+          "purpose": "Track revenue per crop, cost per market day, and seasonal cash flow \u2014 most new farmers have no idea which crops make money",
+          "cost": "$0-$30/month",
+          "when": "From day one of selling"
+        }
       ],
       "education": [
-        {"name": "Permaculture Design Certificate (PDC)", "type": "certification", "cost": "$400-$2,500", "time": "72 hours (10-14 day intensive or 6-month online)", "note": "Not legally required to farm but opens consulting and teaching doors at later rungs. Geoff Lawton online: $1,947. Community-taught: $400-$800."},
-        {"name": "WWOOF volunteering or farm apprenticeship", "type": "hands-on", "cost": "$0 (WWOOF is free room and board) or paid $800-$2,000/month", "time": "1-2 growing seasons (6-18 months)", "note": "The single most important education step. No amount of coursework replaces a full season of daily farm work under an experienced grower."},
-        {"name": "Market Gardener Masterclass (Jean-Martin Fortier)", "type": "online course", "cost": "$1,997", "time": "Self-paced, ~40 hours", "note": "Specific to profitable small-scale vegetable production. Best ROI if you are going the market garden route rather than food forest."},
-        {"name": "Local extension service workshops", "type": "workshop", "cost": "$0-$50 per session", "time": "Half-day to full-day, ongoing", "note": "USDA Cooperative Extension offers free or low-cost workshops on soil health, pest management, food safety, and business planning specific to your region."},
-        {"name": "ServSafe Food Handler Certification", "type": "certification", "cost": "$15-$36", "time": "2-4 hours online", "note": "Required in most US states for selling prepared food or at farmers markets. Some states require it for CSA. Cheap insurance against liability."}
+        {
+          "name": "Permaculture Design Certificate (PDC)",
+          "type": "certification",
+          "cost": "$400-$2,500",
+          "time": "72 hours (10-14 day intensive or 6-month online)",
+          "note": "Not legally required to farm but opens consulting and teaching doors at later rungs. Geoff Lawton online: $1,947. Community-taught: $400-$800."
+        },
+        {
+          "name": "WWOOF volunteering or farm apprenticeship",
+          "type": "hands-on",
+          "cost": "$0 (WWOOF is free room and board) or paid $800-$2,000/month",
+          "time": "1-2 growing seasons (6-18 months)",
+          "note": "The single most important education step. No amount of coursework replaces a full season of daily farm work under an experienced grower."
+        },
+        {
+          "name": "Market Gardener Masterclass (Jean-Martin Fortier)",
+          "type": "online course",
+          "cost": "$1,997",
+          "time": "Self-paced, ~40 hours",
+          "note": "Specific to profitable small-scale vegetable production. Best ROI if you are going the market garden route rather than food forest."
+        },
+        {
+          "name": "Local extension service workshops",
+          "type": "workshop",
+          "cost": "$0-$50 per session",
+          "time": "Half-day to full-day, ongoing",
+          "note": "USDA Cooperative Extension offers free or low-cost workshops on soil health, pest management, food safety, and business planning specific to your region."
+        },
+        {
+          "name": "ServSafe Food Handler Certification",
+          "type": "certification",
+          "cost": "$15-$36",
+          "time": "2-4 hours online",
+          "note": "Required in most US states for selling prepared food or at farmers markets. Some states require it for CSA. Cheap insurance against liability."
+        }
       ],
       "startup_costs": "$2,000-$15,000 for a leased market garden (seeds $200-$500, soil amendments $300-$800, basic tools $500-$2,000, irrigation $300-$1,500, season extension $500-$3,000, market setup $500-$1,000, insurance $500-$1,500). Curtis Stone started on borrowed land for under $7,000. Buying land changes everything: $50,000-$500,000+ depending on location and acreage, plus $5,000-$20,000 in first-year infrastructure. The smart move is to lease or borrow land until you have proven you can grow and sell profitably. Land comes after income, not before.",
       "hours_per_week": "40-70 hours/week during peak growing season (May-October in temperate climates), dropping to 15-25 hours/week in winter. The seasonal swing is extreme: July might be 60-hour weeks of planting, harvesting, weeding, and market days, while January is seed ordering, planning, and equipment maintenance. Market days alone consume 8-12 hours each (loading, travel, selling, unloading). CSA packing adds 4-8 hours/week during delivery season. Most first-year farmers underestimate how physical and time-intensive the work is.",
-      "risk_profile": "Weather is the existential risk — a single late frost, hailstorm, or drought can destroy an entire season's income in one night. Crop failure from pests, disease, or soil problems can wipe out individual high-value crops. Cash flow risk is severe: 60-80% of income arrives in 5-6 months, but expenses (land lease, loan payments, insurance) are year-round. Market risk: if your one farmers market closes or your CSA membership drops, you may lose your primary sales channel overnight. Physical injury risk is real — back injuries, repetitive strain, and heat exhaustion are common. The CSA pre-payment model partially mitigates cash flow risk, and crop diversification (8-12 crops minimum) reduces single-crop failure exposure.",
+      "risk_profile": "Weather is the existential risk \u2014 a single late frost, hailstorm, or drought can destroy an entire season's income in one night. Crop failure from pests, disease, or soil problems can wipe out individual high-value crops. Cash flow risk is severe: 60-80% of income arrives in 5-6 months, but expenses (land lease, loan payments, insurance) are year-round. Market risk: if your one farmers market closes or your CSA membership drops, you may lose your primary sales channel overnight. Physical injury risk is real \u2014 back injuries, repetitive strain, and heat exhaustion are common. The CSA pre-payment model partially mitigates cash flow risk, and crop diversification (8-12 crops minimum) reduces single-crop failure exposure.",
       "failure_patterns": [
         "Bought 10 acres before growing a single tomato successfully. Spent $180K on land and $40K on a tractor, then realised I hate the daily physical labour and my soil is clay that needs 3 years of amendment before it produces well. Now I have a mortgage on land I cannot farm profitably. (Pattern: Premature land purchase)",
         "Grew 35 varieties my first year because I was excited about everything. Could not keep up with succession planting, pest management, or harvest timing for any of them. Half the crops bolted or rotted in the field because I was always behind. Made $3,000 on what should have been a $15,000 season. (Pattern: Over-diversification paralysis)",
@@ -109,12 +218,54 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Start offering permaculture site consultations using your established farm as proof of concept. Initial consultations at $100-$300/hour for residential clients who want edible landscapes, food forests, or regenerative garden designs. Ben Falk charges $225/hr with online consultations starting at $525. You do not need to match his rates immediately but his pricing shows the ceiling for experienced designers.",
-        "Create 2-3 consulting packages at different price points. A Basic Site Assessment ($250-$600) includes a 2-hour site visit, written recommendations, and a plant list. A Full Permaculture Design ($1,500-$5,000) includes survey, zone mapping, water management plan, planting schedule, and implementation timeline. A Premium Implementation Package ($5,000-$10,000+) includes the full design plus project management of the installation. Package-based pricing anchors your value to the outcome, not the hour.",
-        "Specialise in one design niche that matches your farm's strengths. If your farm has exceptional water management, become the rainwater harvesting and swale design expert. If you grow the best food forest in your region, specialise in edible forest garden design. Mark Shepard specialised in restoration agriculture (tree crop systems). Ben Falk specialised in cold-climate resilience design. Niche expertise commands 2-3x generalist rates.",
-        "Build a portfolio of 5-10 completed designs with before/after documentation. Photograph every consultation site before you start and 6-12 months after implementation. 'This barren suburban yard became a 200+ species food forest producing 100lbs of fruit per year' is the case study that sells your next 10 clients. No portfolio means no premium pricing.",
-        "Offer garden coaching as a lower-ticket entry point ($75-$150/session). Monthly garden coaching packages ($200-$500/month for 2-4 sessions) help existing gardeners troubleshoot problems, plan seasonal rotations, and transition to permaculture methods. This recurring revenue bridges the gap between one-off design projects.",
-        "Partner with landscape contractors, nurseries, and garden centres who can refer clients needing design services. The landscaper installs; you design. This referral pipeline is worth more than any advertising because the landscaper's client already has budget and intent. Offer a 10-15% referral fee or reciprocal referrals."
+        {
+          "text": "Start offering permaculture site consultations using your established farm as proof of concept. Initial consultations at $100-$300/hour for residential clients who want edible landscapes, food forests, or regenerative garden designs. Ben Falk charges $225/hr with online consultations starting at $525. You do not need to match his rates immediately but his pricing shows the ceiling for experienced designers.",
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Create 2-3 consulting packages at different price points. A Basic Site Assessment ($250-$600) includes a 2-hour site visit, written recommendations, and a plant list. A Full Permaculture Design ($1,500-$5,000) includes survey, zone mapping, water management plan, planting schedule, and implementation timeline. A Premium Implementation Package ($5,000-$10,000+) includes the full design plus project management of the installation. Package-based pricing anchors your value to the outcome, not the hour.",
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Specialise in one design niche that matches your farm's strengths. If your farm has exceptional water management, become the rainwater harvesting and swale design expert. If you grow the best food forest in your region, specialise in edible forest garden design. Mark Shepard specialised in restoration agriculture (tree crop systems). Ben Falk specialised in cold-climate resilience design. Niche expertise commands 2-3x generalist rates.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build a portfolio of 5-10 completed designs with before/after documentation. Photograph every consultation site before you start and 6-12 months after implementation. 'This barren suburban yard became a 200+ species food forest producing 100lbs of fruit per year' is the case study that sells your next 10 clients. No portfolio means no premium pricing.",
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Offer garden coaching as a lower-ticket entry point ($75-$150/session). Monthly garden coaching packages ($200-$500/month for 2-4 sessions) help existing gardeners troubleshoot problems, plan seasonal rotations, and transition to permaculture methods. This recurring revenue bridges the gap between one-off design projects.",
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Partner with landscape contractors, nurseries, and garden centres who can refer clients needing design services. The landscaper installs; you design. This referral pipeline is worth more than any advertising because the landscaper's client already has budget and intent. Offer a 10-15% referral fee or reciprocal referrals.",
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
+        }
       ],
       "time_estimate": "3-6 months after establishing a productive farm that demonstrates your design competence. Building to 5-10 paying consulting clients typically takes 6-12 months. Ben Falk completed 750+ consultations over his career. At $1,500-$5,000 per full design and 2-4 projects per month, annual consulting revenue reaches $36,000-$120,000. Most permaculture designers start with $20,000-$50,000/year from consulting alongside their farm production income.",
       "common_mistakes": [
@@ -137,21 +288,70 @@
       "unique_to_career": "Permaculture consulting is unique because your farm IS the showroom. A web developer shows a portfolio website. A permaculture consultant walks clients through a living, producing ecosystem that they can taste, touch, and smell. This tangible proof creates higher trust and conversion than any digital portfolio. Additionally, permaculture design is inherently site-specific: every property has unique soil, water, sun exposure, and microclimates. This means every design is custom work, which prevents commoditisation and supports premium pricing. No two designs are alike, so clients cannot price-shop against templates or DIY kits the way they can with graphic design or web development.",
       "pricing": "Hourly Consultation: $100-$300/hr (Ben Falk: $225/hr, beginners: $75-$150/hr). Online Consultation: $525-$1,000 for a 60-90 minute virtual session with prep and follow-up. Basic Site Assessment: $250-$600 for a 2-hour site visit with written recommendations. Full Permaculture Design: $1,500-$10,000 depending on property size and complexity. Garden Coaching Package: $200-$500/month for 2-4 sessions (recurring revenue). Farm Tour Private: $3,000 for private groups up to 6 people (Ben Falk), $200+ per additional person",
       "tools": [
-        {"name": "Design software (Google Earth Pro + QGIS or CAD)", "purpose": "Create professional site maps, zone overlays, and water flow analysis for client properties", "cost": "$0 (Google Earth Pro and QGIS are free), $50-$200/month for CAD alternatives", "when": "Before your first paid consultation — clients expect visual deliverables"},
-        {"name": "A-frame level or laser level", "purpose": "Map contour lines and water flow on client sites — essential for swale design, earthworks, and water harvesting plans", "cost": "$20-$40 for A-frame (DIY), $100-$400 for laser level", "when": "Any site assessment involving water management or earthworks"},
-        {"name": "Soil probe and pH meter", "purpose": "Quick on-site soil assessment during consultations — shows clients their soil profile in real time and builds trust", "cost": "$30-$80 for probe, $15-$50 for pH meter", "when": "Every site visit"},
-        {"name": "Canva Pro or design templates", "purpose": "Create professional-looking consultation reports, plant lists, and design proposals that justify premium pricing", "cost": "$13/month", "when": "From your first paid consultation — the PDF deliverable is what clients show friends and refer from"},
-        {"name": "Calendly or booking software", "purpose": "Automate consultation scheduling, intake forms, and payment collection — eliminates back-and-forth emails", "cost": "$0-$12/month", "when": "Once you have more than 2-3 consultation requests per month"}
+        {
+          "name": "Design software (Google Earth Pro + QGIS or CAD)",
+          "purpose": "Create professional site maps, zone overlays, and water flow analysis for client properties",
+          "cost": "$0 (Google Earth Pro and QGIS are free), $50-$200/month for CAD alternatives",
+          "when": "Before your first paid consultation \u2014 clients expect visual deliverables"
+        },
+        {
+          "name": "A-frame level or laser level",
+          "purpose": "Map contour lines and water flow on client sites \u2014 essential for swale design, earthworks, and water harvesting plans",
+          "cost": "$20-$40 for A-frame (DIY), $100-$400 for laser level",
+          "when": "Any site assessment involving water management or earthworks"
+        },
+        {
+          "name": "Soil probe and pH meter",
+          "purpose": "Quick on-site soil assessment during consultations \u2014 shows clients their soil profile in real time and builds trust",
+          "cost": "$30-$80 for probe, $15-$50 for pH meter",
+          "when": "Every site visit"
+        },
+        {
+          "name": "Canva Pro or design templates",
+          "purpose": "Create professional-looking consultation reports, plant lists, and design proposals that justify premium pricing",
+          "cost": "$13/month",
+          "when": "From your first paid consultation \u2014 the PDF deliverable is what clients show friends and refer from"
+        },
+        {
+          "name": "Calendly or booking software",
+          "purpose": "Automate consultation scheduling, intake forms, and payment collection \u2014 eliminates back-and-forth emails",
+          "cost": "$0-$12/month",
+          "when": "Once you have more than 2-3 consultation requests per month"
+        }
       ],
       "education": [
-        {"name": "Advanced Permaculture Design or Diploma", "type": "certification", "cost": "$2,000-$5,000", "time": "1-2 years part-time", "note": "The Permaculture Diploma (via Permaculture Institute) is the advanced credential above the PDC. Requires 2+ years of documented design work. Not required to consult, but signals serious expertise."},
-        {"name": "Landscape design or horticulture short course", "type": "course", "cost": "$200-$1,500", "time": "6-12 weeks online or evening classes", "note": "Fills gaps in plant ID, drainage engineering, and professional design conventions that the PDC covers only lightly. Community colleges offer affordable options."},
-        {"name": "Soil science fundamentals (online)", "type": "course", "cost": "$0-$300", "time": "4-8 weeks", "note": "Understanding soil biology, chemistry, and the soil food web at a deeper level than the PDC covers. Elaine Ingham's Soil Food Web courses ($300) or free university courses on Coursera."},
-        {"name": "Business coaching or consulting skills", "type": "coaching", "cost": "$500-$3,000", "time": "3-6 months", "note": "Most permaculture designers are excellent at ecology but terrible at pricing, proposals, and client management. A business coach or consulting skills course pays for itself in 2-3 properly priced projects."}
+        {
+          "name": "Advanced Permaculture Design or Diploma",
+          "type": "certification",
+          "cost": "$2,000-$5,000",
+          "time": "1-2 years part-time",
+          "note": "The Permaculture Diploma (via Permaculture Institute) is the advanced credential above the PDC. Requires 2+ years of documented design work. Not required to consult, but signals serious expertise."
+        },
+        {
+          "name": "Landscape design or horticulture short course",
+          "type": "course",
+          "cost": "$200-$1,500",
+          "time": "6-12 weeks online or evening classes",
+          "note": "Fills gaps in plant ID, drainage engineering, and professional design conventions that the PDC covers only lightly. Community colleges offer affordable options."
+        },
+        {
+          "name": "Soil science fundamentals (online)",
+          "type": "course",
+          "cost": "$0-$300",
+          "time": "4-8 weeks",
+          "note": "Understanding soil biology, chemistry, and the soil food web at a deeper level than the PDC covers. Elaine Ingham's Soil Food Web courses ($300) or free university courses on Coursera."
+        },
+        {
+          "name": "Business coaching or consulting skills",
+          "type": "coaching",
+          "cost": "$500-$3,000",
+          "time": "3-6 months",
+          "note": "Most permaculture designers are excellent at ecology but terrible at pricing, proposals, and client management. A business coach or consulting skills course pays for itself in 2-3 properly priced projects."
+        }
       ],
-      "startup_costs": "$500-$3,000 beyond your existing farm operation. Design software is free (Google Earth Pro, QGIS). The main costs are professional liability insurance ($500-$1,500/year for consulting coverage), site assessment tools ($200-$500), report design setup ($100-$200), and a professional website with portfolio ($0-$500 on Squarespace or similar). The low startup cost is why consulting is the natural second rung — you are monetising expertise you already have from running your farm. Your farm itself is the biggest 'investment' but you have already made it at Rung 0-1.",
+      "startup_costs": "$500-$3,000 beyond your existing farm operation. Design software is free (Google Earth Pro, QGIS). The main costs are professional liability insurance ($500-$1,500/year for consulting coverage), site assessment tools ($200-$500), report design setup ($100-$200), and a professional website with portfolio ($0-$500 on Squarespace or similar). The low startup cost is why consulting is the natural second rung \u2014 you are monetising expertise you already have from running your farm. Your farm itself is the biggest 'investment' but you have already made it at Rung 0-1.",
       "hours_per_week": "5-15 hours/week alongside farm production, scaling to 20-30 hours/week if consulting becomes your primary income. Each consultation takes 2-4 hours on-site plus 4-8 hours of design work and report writing. A full permaculture design can take 20-40 hours total. The natural rhythm is: farm in the morning, consult in the afternoon, write reports in the evening or during winter. Winter is prime consulting season because farmers have more time and homeowners are planning spring projects.",
-      "risk_profile": "Low financial risk because startup costs are minimal and you are selling time and expertise rather than physical products. The main risk is reputation — a bad design that fails (wrong plant species, poor water management, failed earthworks) damages your credibility in a small local market where word of mouth is everything. Seasonality risk is inverted from farming: demand peaks in spring (planning) and autumn (planting), dips in summer (people are gardening, not hiring designers) and winter (some planning but less urgency). Income is lumpy — you might land three $3,000 designs in one month and nothing the next. Diversifying into garden coaching ($200-$500/month recurring) smooths the revenue curve.",
+      "risk_profile": "Low financial risk because startup costs are minimal and you are selling time and expertise rather than physical products. The main risk is reputation \u2014 a bad design that fails (wrong plant species, poor water management, failed earthworks) damages your credibility in a small local market where word of mouth is everything. Seasonality risk is inverted from farming: demand peaks in spring (planning) and autumn (planting), dips in summer (people are gardening, not hiring designers) and winter (some planning but less urgency). Income is lumpy \u2014 you might land three $3,000 designs in one month and nothing the next. Diversifying into garden coaching ($200-$500/month recurring) smooths the revenue curve.",
       "failure_patterns": [
         "Spent 40 hours on a full property design for a client who paid me $800. I was so excited to get a real consulting client that I underpriced massively and then overdelivered with a 30-page PDF, 3D renders, and a detailed plant list of 200 species. My effective hourly rate was $20. The client loved it but I burned out and stopped consulting for 6 months. (Pattern: Underpricing and overdelivering)",
         "Designed a food forest for a client in my climate zone but on a south-facing slope with totally different microclimates than my own north-facing property. Half the plants I recommended were wrong for the site conditions. The client called me 8 months later when their fruit trees were dying. I had designed from my experience, not from their site. (Pattern: Projecting your site onto clients)",
@@ -163,12 +363,54 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Host your first on-farm workshop: a half-day or full-day hands-on permaculture experience for 10-20 participants. Topics that sell: 'Build a Food Forest in a Day' ($85-$150/person), 'Regenerative Soil Workshop' ($45-$85/person), 'Introduction to Permaculture Design' ($95-$150/person), or seasonal workshops like seed saving, fermentation, or mushroom cultivation. Your farm is the classroom. The incremental cost of one more student is near zero.",
-        "Develop an agritourism experience layer on your farm. Farm tours ($15-$30/person for standard, $40-$75 for extended tours with a meal) can generate $15,000-$50,000/year. Farm-to-table dinners on your property ($65-$125/person for 20-30 guests) are the highest-margin single events. U-pick days for berries, herbs, or vegetables ($2-$4/lb) require almost no labour beyond what you already do. USDA data shows the average agritourism operation earns $44,000/year from these activities alone.",
-        "Create a multi-week group course or cohort program. An '8-Week Market Gardening Intensive' or '12-Week Permaculture Foundations' course for 10-15 students at $300-$800/person generates $3,000-$12,000 per cohort. Run it twice a year (spring and autumn). Include weekly on-farm sessions with hands-on practice. This bridges between one-off workshops and the full PDC at Rung 6.",
-        "Build seasonal workshop calendars that align with the farming year. Spring: seed starting, garden planning, soil preparation. Summer: food forest management, irrigation, pest management. Autumn: harvest preservation, seed saving, cover cropping. Winter: design courses, planning workshops, online masterclasses. The farming calendar IS the curriculum calendar.",
-        "Partner with local schools, corporate wellness programs, and community organisations to fill workshops. School field trips ($10-$15/student, 20-30 students per trip) provide volume. Corporate team-building farm days ($3,000-$10,000 per group) provide premium revenue. Community garden partnerships provide ongoing teaching contracts. Joel Salatin's Polyface Farm hosts 2-day seminars limited to 30 people for hardcore how-to instruction.",
-        "Use WWOOF volunteers and farm interns to help manage the increased activity. Hosting 2-4 WWOOFers (4-6 hours/day of work in exchange for room and board) gives you the labour capacity to run workshops and tours while maintaining farm production. Many WWOOFers become your strongest advocates and future course students."
+        {
+          "text": "Host your first on-farm workshop: a half-day or full-day hands-on permaculture experience for 10-20 participants. Topics that sell: 'Build a Food Forest in a Day' ($85-$150/person), 'Regenerative Soil Workshop' ($45-$85/person), 'Introduction to Permaculture Design' ($95-$150/person), or seasonal workshops like seed saving, fermentation, or mushroom cultivation. Your farm is the classroom. The incremental cost of one more student is near zero.",
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Develop an agritourism experience layer on your farm. Farm tours ($15-$30/person for standard, $40-$75 for extended tours with a meal) can generate $15,000-$50,000/year. Farm-to-table dinners on your property ($65-$125/person for 20-30 guests) are the highest-margin single events. U-pick days for berries, herbs, or vegetables ($2-$4/lb) require almost no labour beyond what you already do. USDA data shows the average agritourism operation earns $44,000/year from these activities alone.",
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Create a multi-week group course or cohort program. An '8-Week Market Gardening Intensive' or '12-Week Permaculture Foundations' course for 10-15 students at $300-$800/person generates $3,000-$12,000 per cohort. Run it twice a year (spring and autumn). Include weekly on-farm sessions with hands-on practice. This bridges between one-off workshops and the full PDC at Rung 6.",
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build seasonal workshop calendars that align with the farming year. Spring: seed starting, garden planning, soil preparation. Summer: food forest management, irrigation, pest management. Autumn: harvest preservation, seed saving, cover cropping. Winter: design courses, planning workshops, online masterclasses. The farming calendar IS the curriculum calendar.",
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Partner with local schools, corporate wellness programs, and community organisations to fill workshops. School field trips ($10-$15/student, 20-30 students per trip) provide volume. Corporate team-building farm days ($3,000-$10,000 per group) provide premium revenue. Community garden partnerships provide ongoing teaching contracts. Joel Salatin's Polyface Farm hosts 2-day seminars limited to 30 people for hardcore how-to instruction.",
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Use WWOOF volunteers and farm interns to help manage the increased activity. Hosting 2-4 WWOOFers (4-6 hours/day of work in exchange for room and board) gives you the labour capacity to run workshops and tours while maintaining farm production. Many WWOOFers become your strongest advocates and future course students.",
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 2
+          }
+        }
       ],
       "time_estimate": "3-6 months to plan and host your first workshop series after establishing consulting credibility. Building to consistent workshop revenue takes 6-12 months. Agritourism operations average $44,000/year (USDA) with top counties averaging $161,000. At scale, workshops and farm experiences can generate $50,000-$150,000+/year. The Food Forest in South Australia earns 47% of total income from education and tours, and Ben Falk earns 30% from education alone.",
       "common_mistakes": [
@@ -193,27 +435,81 @@
       "unique_to_career": "Permaculture farm workshops have a structural advantage that no other experience career can match: the farm changes with every season, so your 'classroom' is literally different every time someone visits. A spring workshop on seed starting, a summer workshop on food forest management, and an autumn workshop on harvest preservation are three completely different products on the same land. This seasonal variety means you never run out of workshop topics. Additionally, the farm-to-table dinner model combines agritourism with food production in a way unique to farming. You grow the food, cook the food, and serve the food in the place it was grown. No retreat facilitator, yoga instructor, or personal trainer can offer this vertically integrated experience.",
       "pricing": "Half Day Workshop: $45-$85 per person for 3-4 hour workshops. Full Day Workshop: $95-$150 per person for 6-8 hour intensive workshops. Farm Tour Standard: $15-$30 per person, group tours (15+) $12-$18/person. Farm Tour With Meal: $40-$75 per person for extended tour with farm-to-table lunch. Farm Dinner: $65-$125 per person for 20-30 guests. Multi Week Course: $300-$800 per person for 8-12 week group programs. Corporate Farm Day: $3,000-$10,000 per group for team-building experiences. Agritourism Annual Revenue: $44,000 average (USDA), $50K-$150K+ for established operations",
       "tools": [
-        {"name": "Portable PA system or Bluetooth speaker", "purpose": "Project your voice to 15-30 people outdoors on a farm where there are no walls to reflect sound — essential for workshops over 10 people", "cost": "$100-$400", "when": "Before your first workshop with more than 10 participants"},
-        {"name": "Outdoor whiteboard or flip chart with easel", "purpose": "Visual teaching aid for design principles, zone mapping, and group exercises during on-farm workshops", "cost": "$50-$150", "when": "First workshop that includes any design or planning component"},
-        {"name": "Event registration platform (Eventbrite or Humanitix)", "purpose": "Handle workshop bookings, payments, waitlists, and attendee communication — avoids manual email chaos", "cost": "$0 + 3-6% per ticket (Eventbrite) or 0% (Humanitix is free for event creators)", "when": "From your first public workshop"},
-        {"name": "Liability insurance (agritourism rider)", "purpose": "Covers public visitors on a working farm with tools, water features, uneven terrain, and potentially animals — one slip-and-fall without it can end your business", "cost": "$1,000-$3,000/year for agritourism coverage", "when": "Before hosting your first public event of any kind"},
-        {"name": "Commercial kitchen or food handler setup", "purpose": "Required for farm-to-table dinners and any event where you serve food — even farm-to-fork states need basic food safety infrastructure", "cost": "$2,000-$15,000 for basic commercial kitchen, $500-$2,000 for portable setup", "when": "Before your first paid farm dinner event"},
-        {"name": "Email marketing platform (Mailchimp or MailerLite)", "purpose": "Build and nurture the attendee list that becomes your CSA, membership, and course pipeline — every workshop attendee should leave on your list", "cost": "$0-$30/month", "when": "Before your first workshop — capture emails from day one"}
+        {
+          "name": "Portable PA system or Bluetooth speaker",
+          "purpose": "Project your voice to 15-30 people outdoors on a farm where there are no walls to reflect sound \u2014 essential for workshops over 10 people",
+          "cost": "$100-$400",
+          "when": "Before your first workshop with more than 10 participants"
+        },
+        {
+          "name": "Outdoor whiteboard or flip chart with easel",
+          "purpose": "Visual teaching aid for design principles, zone mapping, and group exercises during on-farm workshops",
+          "cost": "$50-$150",
+          "when": "First workshop that includes any design or planning component"
+        },
+        {
+          "name": "Event registration platform (Eventbrite or Humanitix)",
+          "purpose": "Handle workshop bookings, payments, waitlists, and attendee communication \u2014 avoids manual email chaos",
+          "cost": "$0 + 3-6% per ticket (Eventbrite) or 0% (Humanitix is free for event creators)",
+          "when": "From your first public workshop"
+        },
+        {
+          "name": "Liability insurance (agritourism rider)",
+          "purpose": "Covers public visitors on a working farm with tools, water features, uneven terrain, and potentially animals \u2014 one slip-and-fall without it can end your business",
+          "cost": "$1,000-$3,000/year for agritourism coverage",
+          "when": "Before hosting your first public event of any kind"
+        },
+        {
+          "name": "Commercial kitchen or food handler setup",
+          "purpose": "Required for farm-to-table dinners and any event where you serve food \u2014 even farm-to-fork states need basic food safety infrastructure",
+          "cost": "$2,000-$15,000 for basic commercial kitchen, $500-$2,000 for portable setup",
+          "when": "Before your first paid farm dinner event"
+        },
+        {
+          "name": "Email marketing platform (Mailchimp or MailerLite)",
+          "purpose": "Build and nurture the attendee list that becomes your CSA, membership, and course pipeline \u2014 every workshop attendee should leave on your list",
+          "cost": "$0-$30/month",
+          "when": "Before your first workshop \u2014 capture emails from day one"
+        }
       ],
       "education": [
-        {"name": "Facilitation skills training", "type": "workshop", "cost": "$200-$1,000", "time": "2-5 days", "note": "Teaching 20 people on a farm in variable weather is a different skill than growing food. Group facilitation, managing diverse learners, and experiential education techniques make or break your workshop reviews."},
-        {"name": "ServSafe Food Manager Certification", "type": "certification", "cost": "$36-$80", "time": "8-12 hours study + exam", "note": "Required for farm dinners in most jurisdictions. The Manager cert (not just Handler) lets you supervise food service and covers liability. Many farm dinner operators skip this and get shut down."},
-        {"name": "First aid and CPR certification", "type": "certification", "cost": "$50-$100", "time": "4-8 hours", "note": "Essential when hosting the public on a working farm. If someone has a reaction to a bee sting or cuts themselves on a garden tool, you need to respond. Some insurance policies require it."},
-        {"name": "Event management or hospitality short course", "type": "course", "cost": "$0-$500", "time": "2-4 weeks online", "note": "The business of running events is different from the business of farming. Pricing, logistics, customer experience design, and repeat booking systems are learnable skills that most farmers figure out the hard way."}
+        {
+          "name": "Facilitation skills training",
+          "type": "workshop",
+          "cost": "$200-$1,000",
+          "time": "2-5 days",
+          "note": "Teaching 20 people on a farm in variable weather is a different skill than growing food. Group facilitation, managing diverse learners, and experiential education techniques make or break your workshop reviews."
+        },
+        {
+          "name": "ServSafe Food Manager Certification",
+          "type": "certification",
+          "cost": "$36-$80",
+          "time": "8-12 hours study + exam",
+          "note": "Required for farm dinners in most jurisdictions. The Manager cert (not just Handler) lets you supervise food service and covers liability. Many farm dinner operators skip this and get shut down."
+        },
+        {
+          "name": "First aid and CPR certification",
+          "type": "certification",
+          "cost": "$50-$100",
+          "time": "4-8 hours",
+          "note": "Essential when hosting the public on a working farm. If someone has a reaction to a bee sting or cuts themselves on a garden tool, you need to respond. Some insurance policies require it."
+        },
+        {
+          "name": "Event management or hospitality short course",
+          "type": "course",
+          "cost": "$0-$500",
+          "time": "2-4 weeks online",
+          "note": "The business of running events is different from the business of farming. Pricing, logistics, customer experience design, and repeat booking systems are learnable skills that most farmers figure out the hard way."
+        }
       ],
       "startup_costs": "$3,000-$20,000 depending on scope. Basic workshop infrastructure: outdoor teaching area improvements ($500-$2,000), portable toilets or compost toilets ($500-$3,000), parking area ($200-$1,000), signage ($100-$500), liability insurance ($1,000-$3,000/year). Farm dinners add: commercial kitchen or permitted prep area ($2,000-$15,000), dining furniture ($500-$2,000), lighting and ambiance ($200-$1,000). The critical insight: you do NOT need a purpose-built classroom. Your farm IS the classroom. Most costs are about making the farm safe and comfortable for visitors, not about building new structures.",
       "hours_per_week": "10-20 hours/week on top of farm production and consulting work, heavily concentrated around event days. A single workshop takes 20-30 hours total: 5-8 hours of planning and marketing, 2-4 hours of site prep the day before, 4-8 hours for the event itself, and 2-4 hours of follow-up (emails, photos, feedback). Farm dinners are more intensive: 10-15 hours of food prep, cooking, setup, and cleanup for a single evening event. The leverage is that one workshop serves 15-25 people simultaneously versus consulting which serves one client at a time.",
-      "risk_profile": "Weather is the primary risk since workshops happen outdoors on a farm. A rained-out workshop with 20 pre-paid attendees requires either a rain date (logistically painful), a covered backup space, or refunds. Seasonal demand concentration: 70-80% of workshop bookings happen in spring and autumn, leaving winter underutilised unless you offer indoor courses or online alternatives. Food safety liability is real for farm dinners — one foodborne illness incident can destroy your agritourism business and farm brand simultaneously. Low financial risk per event since most costs are pre-paid by attendees, but cancellation risk means you need clear terms. Reputation risk is amplified: a bad workshop experience gets shared in local gardening groups and permaculture networks where your future customers are.",
+      "risk_profile": "Weather is the primary risk since workshops happen outdoors on a farm. A rained-out workshop with 20 pre-paid attendees requires either a rain date (logistically painful), a covered backup space, or refunds. Seasonal demand concentration: 70-80% of workshop bookings happen in spring and autumn, leaving winter underutilised unless you offer indoor courses or online alternatives. Food safety liability is real for farm dinners \u2014 one foodborne illness incident can destroy your agritourism business and farm brand simultaneously. Low financial risk per event since most costs are pre-paid by attendees, but cancellation risk means you need clear terms. Reputation risk is amplified: a bad workshop experience gets shared in local gardening groups and permaculture networks where your future customers are.",
       "failure_patterns": [
         "Hosted a 'Build a Food Forest' workshop for 25 people but only had tools for 8. Most participants stood around watching while a few people did the work. The reviews said 'felt like a demonstration, not a workshop.' I charged $85/person for a hands-on experience but delivered a lecture with awkward standing. Next time I capped at 12 and had a tool for every pair of hands. (Pattern: Under-equipping for group size)",
         "Ran farm-to-table dinners without any food handler cert or commercial kitchen permit. Served 30 people on a gorgeous evening, got incredible reviews, then a neighbour reported me to the health department. Got a $2,000 fine and a cease-and-desist that shut down my dinner program for 4 months while I got permitted. The irony is the permit only cost $200. (Pattern: Skipping permits until enforcement finds you)",
         "Tried to run workshops, farm tours, CSA deliveries, and market days all in the same week. By August I was sleeping 5 hours a night, my marriage was suffering, and my workshop quality was visibly declining. A participant said 'you seem exhausted and distracted' in a review. I had to cancel the last 3 workshops of the season. The farm was fine but I was broken. (Pattern: Stacking too many revenue streams simultaneously)",
-        "Marketed my workshops only to the permaculture community on permies.com and local permaculture guilds. Got the same 15-20 people rotating through my workshops. The much bigger market — suburban homeowners who want a beautiful productive garden but have never heard the word permaculture — never knew I existed because I was not on Eventbrite, Facebook Events, or the local tourism board. (Pattern: Marketing to the converted instead of the curious)",
+        "Marketed my workshops only to the permaculture community on permies.com and local permaculture guilds. Got the same 15-20 people rotating through my workshops. The much bigger market \u2014 suburban homeowners who want a beautiful productive garden but have never heard the word permaculture \u2014 never knew I existed because I was not on Eventbrite, Facebook Events, or the local tourism board. (Pattern: Marketing to the converted instead of the curious)",
         "Priced my farm dinner at $35/person because I compared it to restaurant prices. After food costs ($12/person), setup and cleanup labour (6 hours), cooking (4 hours), and insurance, I netted $8/person for 20 guests. That is $160 for 15+ hours of work. The restaurant down the road charges $80/plate and does not grow any of the food. I was giving away the experience that makes farm dining magical. (Pattern: Restaurant pricing for a premium experience)"
       ]
     },
@@ -221,12 +517,54 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel documenting your farm's seasons, design principles, and practical techniques. Permaculture and regenerative farming content performs well because it is visually rich (time-lapses of food forests growing, before/after transformations, harvest abundance shots) and answers searchable questions ('how to build a food forest', 'permaculture garden design', 'no-dig gardening'). Richard Perkins grew to 185K subscribers. Morag Gamble reached 130K subscribers with 7M+ views. Curtis Stone built 600K+ subscribers documenting urban farming.",
-        "Pick ONE content format and platform to master first. YouTube for long-form tutorials and farm walkthroughs (highest search longevity, permaculture content is searched year-round). Instagram for visual farm content and community building. A podcast for in-depth conversations about regenerative agriculture. TikTok for quick tips and satisfying growing clips. Do not spread across all platforms. Pick one and commit for 12 months.",
-        "Publish a book or comprehensive digital guide. Jean-Martin Fortier's 'The Market Gardener' became the definitive small-farm reference and drives course sales. Ben Falk's 'The Resilient Farm and Homestead' is the cold-climate permaculture bible. Curtis Stone's 'The Urban Farmer' launched his content empire. A book positions you as THE authority in your niche and generates passive royalties for decades. Self-publishing through Chelsea Green or New Society (permaculture-focused publishers) is the natural path.",
-        "Create a free lead magnet that captures emails from your content audience. A 'Seasonal Planting Calendar for Your Zone', '10-Step Food Forest Design Template', or 'Permaculture Starter Kit PDF' converts YouTube viewers and blog readers into email subscribers. Your email list is the asset that makes Rungs 5 and 6 work. Every video should mention it.",
-        "Monetise content through sponsorships from gardening tool companies, seed companies, soil amendment brands, and sustainable living products. At 10K-50K subscribers, sponsorships pay $500-$3,000 per video or podcast episode. Gardening content attracts brands with high CPMs because the audience has purchasing intent (they buy tools, seeds, soil, books).",
-        "Repurpose your workshop and farm tour content. Film your in-person workshops (Rung 3) and edit them into online course modules or YouTube tutorials. A 2-hour workshop becomes 4-6 short videos. This is not extra work. You are documenting what you already teach. The content builds your audience while advertising your in-person experiences."
+        {
+          "text": "Start a YouTube channel documenting your farm's seasons, design principles, and practical techniques. Permaculture and regenerative farming content performs well because it is visually rich (time-lapses of food forests growing, before/after transformations, harvest abundance shots) and answers searchable questions ('how to build a food forest', 'permaculture garden design', 'no-dig gardening'). Richard Perkins grew to 185K subscribers. Morag Gamble reached 130K subscribers with 7M+ views. Curtis Stone built 600K+ subscribers documenting urban farming.",
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Pick ONE content format and platform to master first. YouTube for long-form tutorials and farm walkthroughs (highest search longevity, permaculture content is searched year-round). Instagram for visual farm content and community building. A podcast for in-depth conversations about regenerative agriculture. TikTok for quick tips and satisfying growing clips. Do not spread across all platforms. Pick one and commit for 12 months.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Publish a book or comprehensive digital guide. Jean-Martin Fortier's 'The Market Gardener' became the definitive small-farm reference and drives course sales. Ben Falk's 'The Resilient Farm and Homestead' is the cold-climate permaculture bible. Curtis Stone's 'The Urban Farmer' launched his content empire. A book positions you as THE authority in your niche and generates passive royalties for decades. Self-publishing through Chelsea Green or New Society (permaculture-focused publishers) is the natural path.",
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Create a free lead magnet that captures emails from your content audience. A 'Seasonal Planting Calendar for Your Zone', '10-Step Food Forest Design Template', or 'Permaculture Starter Kit PDF' converts YouTube viewers and blog readers into email subscribers. Your email list is the asset that makes Rungs 5 and 6 work. Every video should mention it.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Monetise content through sponsorships from gardening tool companies, seed companies, soil amendment brands, and sustainable living products. At 10K-50K subscribers, sponsorships pay $500-$3,000 per video or podcast episode. Gardening content attracts brands with high CPMs because the audience has purchasing intent (they buy tools, seeds, soil, books).",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Repurpose your workshop and farm tour content. Film your in-person workshops (Rung 3) and edit them into online course modules or YouTube tutorials. A 2-hour workshop becomes 4-6 short videos. This is not extra work. You are documenting what you already teach. The content builds your audience while advertising your in-person experiences.",
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 2,000-5,000 subscribers and meaningful inbound leads. 12-24 months to build an audience that drives significant book sales, sponsorship revenue, or course enrollment. Richard Perkins grew to 185K subscribers over 15+ years. Morag Gamble reached 130K over a decade of consistent content. Curtis Stone grew faster (600K) because he combined farming content with business content, reaching both farmers and aspiring entrepreneurs. Permaculture content is evergreen and grows steadily because garden questions are searched year-round.",
       "common_mistakes": [
@@ -248,24 +586,72 @@
       "unique_to_career": "Permaculture content has two structural advantages over other experience career content. First, farming content is inherently time-lapse content. A food forest transforming from bare ground to abundant production over 3-5 years is a visual narrative that viewers follow for years, creating long-term audience retention. Second, farming content serves an unusually wide audience: homeowners wanting to grow food, aspiring farmers wanting to start a business, environmentalists interested in regenerative land use, preppers focused on food security, and families wanting healthier eating. This multi-audience reach is broader than yoga (mostly health-focused) or retreat facilitation (mostly transformation-focused). Curtis Stone captures both the 'grow food' and 'make money farming' audiences with the same farm, which is why his channel grew to 600K+ subscribers.",
       "pricing": "Youtube Ad Revenue: $2-$8 CPM for gardening and permaculture content. Sponsorships: $500-$3,000 per video at 10K-50K subscribers (seed, tool, and soil brands). Book Royalties: $2-$5/unit for traditional publishing, $10-$20/unit for self-publishing, 5,000-50,000 units realistic with an audience. Online Course Sales: $97-$497 per course, with $1,997 for comprehensive programs (Jean-Martin Fortier Masterclass). Content As Leverage: Content is not the primary revenue. It is the audience-building engine that fills CSA memberships, workshops, consulting, and feeds the PDC certification pipeline at Rung 6. Monthly Content Revenue: $500-$3,000/month from ads + sponsors at 10K-50K subscribers, rising to $5,000-$15,000/month at 100K+",
       "tools": [
-        {"name": "Camera setup (Sony ZV-E10 or iPhone 15/16 Pro)", "purpose": "Record farm walkthroughs, tutorials, and time-lapses — farming content is inherently visual and benefits from good image quality in outdoor light", "cost": "$0 (phone you already own) to $800-$1,200 for dedicated camera + lens", "when": "Start with your phone immediately, upgrade after 20-30 videos when you know what you need"},
-        {"name": "Wireless lapel microphone (Rode Wireless Go or DJI Mic)", "purpose": "Clean audio outdoors where wind, birds, and machinery make on-camera mics useless — bad audio kills farming videos faster than bad video", "cost": "$80-$300", "when": "Before your first video — this is non-negotiable for outdoor content"},
-        {"name": "Time-lapse rig (GoPro or phone mount)", "purpose": "Capture seasonal transformation, seed-to-harvest sequences, and food forest establishment over months and years — this is the content format unique to farming", "cost": "$50-$400", "when": "Set up at least one permanent time-lapse position at the start of each growing season"},
-        {"name": "Video editing software (DaVinci Resolve or CapCut)", "purpose": "Edit farm footage into tutorials, vlogs, and shorts — DaVinci Resolve is free and professional-grade", "cost": "$0 (DaVinci Resolve free) to $300/year (Final Cut Pro, Adobe Premiere)", "when": "Before publishing your first video"},
-        {"name": "Email platform with lead magnet delivery (ConvertKit or MailerLite)", "purpose": "Convert viewers into email subscribers via free planting guides and seasonal calendars — your email list is the asset that makes Rungs 5 and 6 work", "cost": "$0-$30/month", "when": "Before your first video goes live — every video should mention the lead magnet"},
-        {"name": "Canva Pro for thumbnails and graphics", "purpose": "Create clickable YouTube thumbnails and social media graphics — thumbnail quality directly correlates with click-through rate", "cost": "$13/month", "when": "From your first video — a bad thumbnail means nobody watches regardless of content quality"}
+        {
+          "name": "Camera setup (Sony ZV-E10 or iPhone 15/16 Pro)",
+          "purpose": "Record farm walkthroughs, tutorials, and time-lapses \u2014 farming content is inherently visual and benefits from good image quality in outdoor light",
+          "cost": "$0 (phone you already own) to $800-$1,200 for dedicated camera + lens",
+          "when": "Start with your phone immediately, upgrade after 20-30 videos when you know what you need"
+        },
+        {
+          "name": "Wireless lapel microphone (Rode Wireless Go or DJI Mic)",
+          "purpose": "Clean audio outdoors where wind, birds, and machinery make on-camera mics useless \u2014 bad audio kills farming videos faster than bad video",
+          "cost": "$80-$300",
+          "when": "Before your first video \u2014 this is non-negotiable for outdoor content"
+        },
+        {
+          "name": "Time-lapse rig (GoPro or phone mount)",
+          "purpose": "Capture seasonal transformation, seed-to-harvest sequences, and food forest establishment over months and years \u2014 this is the content format unique to farming",
+          "cost": "$50-$400",
+          "when": "Set up at least one permanent time-lapse position at the start of each growing season"
+        },
+        {
+          "name": "Video editing software (DaVinci Resolve or CapCut)",
+          "purpose": "Edit farm footage into tutorials, vlogs, and shorts \u2014 DaVinci Resolve is free and professional-grade",
+          "cost": "$0 (DaVinci Resolve free) to $300/year (Final Cut Pro, Adobe Premiere)",
+          "when": "Before publishing your first video"
+        },
+        {
+          "name": "Email platform with lead magnet delivery (ConvertKit or MailerLite)",
+          "purpose": "Convert viewers into email subscribers via free planting guides and seasonal calendars \u2014 your email list is the asset that makes Rungs 5 and 6 work",
+          "cost": "$0-$30/month",
+          "when": "Before your first video goes live \u2014 every video should mention the lead magnet"
+        },
+        {
+          "name": "Canva Pro for thumbnails and graphics",
+          "purpose": "Create clickable YouTube thumbnails and social media graphics \u2014 thumbnail quality directly correlates with click-through rate",
+          "cost": "$13/month",
+          "when": "From your first video \u2014 a bad thumbnail means nobody watches regardless of content quality"
+        }
       ],
       "education": [
-        {"name": "YouTube strategy course (Ali Abdaal or Thomas Frank)", "type": "online course", "cost": "$0-$500", "time": "10-20 hours", "note": "Understanding titles, thumbnails, retention, and the YouTube algorithm is a different skill from farming. The farmers who grow audiences fastest (Curtis Stone, Richard Perkins) learned content strategy, not just farming."},
-        {"name": "Writing for publication (self-publishing or proposal writing)", "type": "self-study or course", "cost": "$0-$300", "time": "Ongoing", "note": "If you are pursuing a book, learn proposal writing for Chelsea Green or New Society Publishers (permaculture-focused publishers), or study KDP self-publishing. A poorly formatted self-published book hurts credibility."},
-        {"name": "SEO fundamentals for blog content", "type": "online course", "cost": "$0-$200", "time": "5-10 hours", "note": "Permaculture blog posts rank in Google for years. Learning basic keyword research and on-page SEO means your written content drives organic traffic to your email list and courses indefinitely."}
+        {
+          "name": "YouTube strategy course (Ali Abdaal or Thomas Frank)",
+          "type": "online course",
+          "cost": "$0-$500",
+          "time": "10-20 hours",
+          "note": "Understanding titles, thumbnails, retention, and the YouTube algorithm is a different skill from farming. The farmers who grow audiences fastest (Curtis Stone, Richard Perkins) learned content strategy, not just farming."
+        },
+        {
+          "name": "Writing for publication (self-publishing or proposal writing)",
+          "type": "self-study or course",
+          "cost": "$0-$300",
+          "time": "Ongoing",
+          "note": "If you are pursuing a book, learn proposal writing for Chelsea Green or New Society Publishers (permaculture-focused publishers), or study KDP self-publishing. A poorly formatted self-published book hurts credibility."
+        },
+        {
+          "name": "SEO fundamentals for blog content",
+          "type": "online course",
+          "cost": "$0-$200",
+          "time": "5-10 hours",
+          "note": "Permaculture blog posts rank in Google for years. Learning basic keyword research and on-page SEO means your written content drives organic traffic to your email list and courses indefinitely."
+        }
       ],
       "startup_costs": "$200-$2,000 for content creation setup. A phone you already own plus a $80 wireless mic gets you started. A dedicated camera ($800-$1,200), better audio ($200-$300), and basic lighting for indoor shots ($100-$200) are the realistic year-one investment. The most expensive item is time, not money: each video takes 3-8 hours of filming, editing, and publishing. Book publishing costs $0-$5,000 depending on path: a traditional publishing deal through Chelsea Green pays YOU an advance, while self-publishing requires cover design ($300-$1,000), editing ($500-$2,000), and formatting ($200-$500). Content has the lowest financial barrier of any rung because the farm you already operate IS the content.",
-      "hours_per_week": "8-15 hours/week for consistent content production alongside farming, consulting, and workshops. One YouTube video per week takes 3-5 hours filming on the farm (often during work you would do anyway) plus 3-6 hours editing and publishing. A weekly blog post takes 2-4 hours. Social media repurposing (cutting long videos into shorts, posting photos) takes 2-3 hours. The key insight is that content documents work you already do — you are not creating separate 'content time,' you are narrating your farming, consulting, and teaching. Winter is the natural time for intensive content production (online courses, book writing) when farm work slows.",
-      "risk_profile": "Very low financial risk since startup costs are minimal and content creation supplements rather than replaces your existing income streams. Platform risk is the main concern: YouTube algorithm changes, social media reach decline, or platform policy changes can reduce visibility overnight. Mitigate by owning your email list (no algorithm can take that away) and diversifying across 2-3 platforms. Time risk is real: content production can consume 15+ hours/week that would otherwise go to farm production or consulting. If content does not convert to CSA signups, workshop registrations, or consulting leads within 6-12 months, you are losing money on the opportunity cost. Reputation risk from poorly received content is low — permaculture audiences are supportive, but factual errors about plant care or soil science get called out publicly.",
+      "hours_per_week": "8-15 hours/week for consistent content production alongside farming, consulting, and workshops. One YouTube video per week takes 3-5 hours filming on the farm (often during work you would do anyway) plus 3-6 hours editing and publishing. A weekly blog post takes 2-4 hours. Social media repurposing (cutting long videos into shorts, posting photos) takes 2-3 hours. The key insight is that content documents work you already do \u2014 you are not creating separate 'content time,' you are narrating your farming, consulting, and teaching. Winter is the natural time for intensive content production (online courses, book writing) when farm work slows.",
+      "risk_profile": "Very low financial risk since startup costs are minimal and content creation supplements rather than replaces your existing income streams. Platform risk is the main concern: YouTube algorithm changes, social media reach decline, or platform policy changes can reduce visibility overnight. Mitigate by owning your email list (no algorithm can take that away) and diversifying across 2-3 platforms. Time risk is real: content production can consume 15+ hours/week that would otherwise go to farm production or consulting. If content does not convert to CSA signups, workshop registrations, or consulting leads within 6-12 months, you are losing money on the opportunity cost. Reputation risk from poorly received content is low \u2014 permaculture audiences are supportive, but factual errors about plant care or soil science get called out publicly.",
       "failure_patterns": [
         "Published 50 YouTube videos in my first year with beautiful cinematography and professional editing but terrible titles and thumbnails. My average view count was 87. Meanwhile a competitor with an iPhone and no editing skills was getting 10,000+ views because his titles answered questions people were actually searching for ('How to Build a Raised Bed in 1 Hour' vs my artistic 'Morning Light on the Food Forest'). I was making films. He was making answers. (Pattern: Prioritising production value over searchability)",
-        "Stopped farming for 3 months to write a book because I wanted to 'do it properly.' My CSA members got neglected, my market garden was overrun with weeds, and my farm — the living proof of everything in the book — looked abandoned. When the book finally came out with photos of a beautiful farm, visitors arrived to find something very different. The book sold well but my local reputation took a hit. (Pattern: Letting content consume the thing the content is about)",
+        "Stopped farming for 3 months to write a book because I wanted to 'do it properly.' My CSA members got neglected, my market garden was overrun with weeds, and my farm \u2014 the living proof of everything in the book \u2014 looked abandoned. When the book finally came out with photos of a beautiful farm, visitors arrived to find something very different. The book sold well but my local reputation took a hit. (Pattern: Letting content consume the thing the content is about)",
         "Built my entire audience on Instagram (12K followers) but never collected email addresses. When Instagram suppressed reach for small accounts in 2024, my engagement dropped 70% overnight. I had no way to contact my audience directly. My workshop announcements that used to get 30 signups now got 3. It took me a year to rebuild on email what I had lost on Instagram. (Pattern: Building on rented land instead of owned land)",
         "Created an online course for $497 after 6 months of filming and editing, then launched it to my 800 YouTube subscribers with zero email list. Sold 4 copies in the first month. The course was excellent but I had no warm audience to sell it to. I should have spent 12 more months building my email list to 2,000+ subscribers before creating the course. The order matters: audience first, product second. (Pattern: Building the product before the audience)"
       ]
@@ -274,12 +660,54 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Launch an online permaculture community on Mighty Networks, Circle, Skool, or Patreon. Tiered pricing: a base tier at $5-$15/month for community access, educational content library, and monthly Q&A calls, and a premium tier at $25-$50/month for personalised garden coaching, design feedback, and seasonal planning support. P3 Permaculture uses a 3-tier Patreon model from $2.50-$12/month. At scale, 200 members at $15/month generates $3,000/month recurring ($36,000/year).",
-        "Create a seed subscription or seasonal garden box as a physical product layer. Monthly seed packs curated for the season ($15-$30/month), quarterly seedling boxes ($40-$75/quarter), or annual seed libraries with planting guides ($50-$100/year). Physical products increase perceived value and reduce churn. Farming is one of the few experience careers where you can literally ship your product to members.",
-        "Build seasonal planning guides delivered monthly to members. Each month, members receive: what to plant this month in their climate zone, harvest and preservation guides, soil management tasks, and design principles to implement. This 'permaculture almanac' format turns your expertise into a year-round subscription that members renew because the content is always timely and actionable.",
-        "Offer a Mastermind or intensive group coaching tier ($97-$297/month) for members who are starting their own farms or market gardens. Weekly group calls, design reviews, business planning support, and access to your network of suppliers and mentors. With 10-20 mastermind members, this tier alone generates $970-$5,940/month.",
-        "Use your CSA membership model (Rung 1) as a template for the digital membership. CSA members already pre-pay seasonally for ongoing value. Your online membership is the digital CSA: members pre-pay monthly for ongoing knowledge, community, and support. The mental model is familiar to your audience. Frame it as 'CSA for your gardening brain.'",
-        "Announce the membership at every workshop, farm tour, and in every piece of content. The highest conversion moment for membership sales is immediately after a powerful in-person experience or a particularly helpful video. 'Want year-round support like this? Join the community.' Your existing audience (CSA members, workshop alumni, YouTube subscribers, email list) seeds the membership at launch."
+        {
+          "text": "Launch an online permaculture community on Mighty Networks, Circle, Skool, or Patreon. Tiered pricing: a base tier at $5-$15/month for community access, educational content library, and monthly Q&A calls, and a premium tier at $25-$50/month for personalised garden coaching, design feedback, and seasonal planning support. P3 Permaculture uses a 3-tier Patreon model from $2.50-$12/month. At scale, 200 members at $15/month generates $3,000/month recurring ($36,000/year).",
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Create a seed subscription or seasonal garden box as a physical product layer. Monthly seed packs curated for the season ($15-$30/month), quarterly seedling boxes ($40-$75/quarter), or annual seed libraries with planting guides ($50-$100/year). Physical products increase perceived value and reduce churn. Farming is one of the few experience careers where you can literally ship your product to members.",
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build seasonal planning guides delivered monthly to members. Each month, members receive: what to plant this month in their climate zone, harvest and preservation guides, soil management tasks, and design principles to implement. This 'permaculture almanac' format turns your expertise into a year-round subscription that members renew because the content is always timely and actionable.",
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Offer a Mastermind or intensive group coaching tier ($97-$297/month) for members who are starting their own farms or market gardens. Weekly group calls, design reviews, business planning support, and access to your network of suppliers and mentors. With 10-20 mastermind members, this tier alone generates $970-$5,940/month.",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Use your CSA membership model (Rung 1) as a template for the digital membership. CSA members already pre-pay seasonally for ongoing value. Your online membership is the digital CSA: members pre-pay monthly for ongoing knowledge, community, and support. The mental model is familiar to your audience. Frame it as 'CSA for your gardening brain.'",
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Announce the membership at every workshop, farm tour, and in every piece of content. The highest conversion moment for membership sales is immediately after a powerful in-person experience or a particularly helpful video. 'Want year-round support like this? Join the community.' Your existing audience (CSA members, workshop alumni, YouTube subscribers, email list) seeds the membership at launch.",
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
+        }
       ],
       "time_estimate": "3-6 months to design and launch after building an audience of 1,000+ email subscribers or 5,000+ YouTube subscribers. Reaching $3,000/month recurring typically takes 6-12 months of active community building. Morag Gamble has generated 'almost her entire income from permaculture-related education' for nearly three decades. The combination of digital membership + physical seed subscriptions creates a defensible recurring revenue model unique to farming.",
       "common_mistakes": [
@@ -301,20 +729,63 @@
       "unique_to_career": "Permaculture membership has a unique retention advantage: gardening is seasonal and recurring. Members do not 'finish' learning to garden the way they might 'finish' a yoga course. Every month brings new planting, harvesting, and management tasks that require guidance. This annual cycle means well-designed permaculture memberships have lower churn than most knowledge-based communities because the content is always immediately relevant to what the member is doing in their garden THIS WEEK. Additionally, the physical product layer (seed subscriptions, seedling boxes) creates switching costs that pure digital memberships lack. If your seeds are in a member's garden, they are unlikely to cancel.",
       "pricing": "Base Community Membership: $5-$15/month for community access, monthly calls, and content library. Premium Membership: $25-$50/month for personalised coaching, design feedback, and seasonal planning. Mastermind Tier: $97-$297/month for intensive group coaching for aspiring farmers. Seed Subscription Addon: $15-$30/month for curated seasonal seed packs. Annual Membership: $120-$500/year for base tier (offer 2 months free for annual commitment). Revenue At Scale: 200 members at $15/month = $3,000/month. 500 members at $20/month = $10,000/month. 100 base + 20 mastermind at $200/month = $5,500/month.",
       "tools": [
-        {"name": "Community platform (Circle, Mighty Networks, or Skool)", "purpose": "Host discussions, course content, member profiles, events calendar, and direct messaging in one place — avoids the fragmentation of using Discord + email + Zoom separately", "cost": "$39-$99/month (Circle), $41-$119/month (Mighty Networks), $99/month (Skool)", "when": "Before launching the membership — the platform IS the product"},
-        {"name": "Zoom or Google Meet (for live calls)", "purpose": "Monthly Q&A calls, seasonal planning sessions, and design reviews are the live elements that justify recurring payments and prevent cancellation", "cost": "$0-$16/month", "when": "From launch — schedule the first monthly call before you have members to create urgency"},
-        {"name": "Loom or screen recording tool", "purpose": "Record personalised design feedback, garden coaching responses, and tutorial walkthroughs for premium members asynchronously — scales your coaching without requiring live time", "cost": "$0-$15/month", "when": "When you launch a premium tier that includes personalised feedback"},
-        {"name": "Seed packaging and shipping supplies", "purpose": "Fulfill physical seed subscription add-ons — small seed envelopes, labels, insulated mailers for live plants, and shipping account", "cost": "$200-$500 initial setup, $2-$5 per package ongoing", "when": "Only if you offer a physical product layer — test with 20 members before scaling"},
-        {"name": "Stripe or payment processor", "purpose": "Handle recurring subscription billing, failed payment recovery, and refunds — integrates with most community platforms", "cost": "2.9% + $0.30 per transaction", "when": "Before launch — most community platforms integrate Stripe directly"}
+        {
+          "name": "Community platform (Circle, Mighty Networks, or Skool)",
+          "purpose": "Host discussions, course content, member profiles, events calendar, and direct messaging in one place \u2014 avoids the fragmentation of using Discord + email + Zoom separately",
+          "cost": "$39-$99/month (Circle), $41-$119/month (Mighty Networks), $99/month (Skool)",
+          "when": "Before launching the membership \u2014 the platform IS the product"
+        },
+        {
+          "name": "Zoom or Google Meet (for live calls)",
+          "purpose": "Monthly Q&A calls, seasonal planning sessions, and design reviews are the live elements that justify recurring payments and prevent cancellation",
+          "cost": "$0-$16/month",
+          "when": "From launch \u2014 schedule the first monthly call before you have members to create urgency"
+        },
+        {
+          "name": "Loom or screen recording tool",
+          "purpose": "Record personalised design feedback, garden coaching responses, and tutorial walkthroughs for premium members asynchronously \u2014 scales your coaching without requiring live time",
+          "cost": "$0-$15/month",
+          "when": "When you launch a premium tier that includes personalised feedback"
+        },
+        {
+          "name": "Seed packaging and shipping supplies",
+          "purpose": "Fulfill physical seed subscription add-ons \u2014 small seed envelopes, labels, insulated mailers for live plants, and shipping account",
+          "cost": "$200-$500 initial setup, $2-$5 per package ongoing",
+          "when": "Only if you offer a physical product layer \u2014 test with 20 members before scaling"
+        },
+        {
+          "name": "Stripe or payment processor",
+          "purpose": "Handle recurring subscription billing, failed payment recovery, and refunds \u2014 integrates with most community platforms",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "Before launch \u2014 most community platforms integrate Stripe directly"
+        }
       ],
       "education": [
-        {"name": "Community building course (CMX or Mighty Networks Creator courses)", "type": "online course", "cost": "$0-$500", "time": "5-15 hours", "note": "Running a thriving online community is a distinct skill from farming or teaching. Understanding engagement loops, onboarding sequences, member retention, and community moderation prevents the 'ghost town' problem that kills most memberships in months 2-4."},
-        {"name": "Subscription business fundamentals", "type": "book or course", "cost": "$0-$200", "time": "5-10 hours", "note": "Understanding churn rate, lifetime value, monthly recurring revenue, and the math of subscription businesses. 'The Membership Economy' by Robbie Kellman Baxter or similar. Most farmers launch memberships without understanding the unit economics."},
-        {"name": "Product photography and packaging design (for seed subscriptions)", "type": "self-study", "cost": "$0-$100", "time": "5-10 hours", "note": "If you offer physical products, the unboxing experience matters. A seed pack with a hand-drawn label, planting instructions, and a personal note from the farmer retains members longer than a plain envelope. YouTube tutorials on product photography are free."}
+        {
+          "name": "Community building course (CMX or Mighty Networks Creator courses)",
+          "type": "online course",
+          "cost": "$0-$500",
+          "time": "5-15 hours",
+          "note": "Running a thriving online community is a distinct skill from farming or teaching. Understanding engagement loops, onboarding sequences, member retention, and community moderation prevents the 'ghost town' problem that kills most memberships in months 2-4."
+        },
+        {
+          "name": "Subscription business fundamentals",
+          "type": "book or course",
+          "cost": "$0-$200",
+          "time": "5-10 hours",
+          "note": "Understanding churn rate, lifetime value, monthly recurring revenue, and the math of subscription businesses. 'The Membership Economy' by Robbie Kellman Baxter or similar. Most farmers launch memberships without understanding the unit economics."
+        },
+        {
+          "name": "Product photography and packaging design (for seed subscriptions)",
+          "type": "self-study",
+          "cost": "$0-$100",
+          "time": "5-10 hours",
+          "note": "If you offer physical products, the unboxing experience matters. A seed pack with a hand-drawn label, planting instructions, and a personal note from the farmer retains members longer than a plain envelope. YouTube tutorials on product photography are free."
+        }
       ],
       "startup_costs": "$500-$2,000 for digital membership launch. Community platform ($39-$99/month), initial content library creation (10-20 hours of your time recording welcome content, seasonal guides, and design templates), and marketing materials for launch. If adding a physical seed subscription layer, add $500-$1,500 for seed inventory, packaging supplies, and shipping setup. The critical cost is not money but content: you need enough existing material (from your YouTube, workshops, and consulting) to populate the membership at launch so new members see immediate value. Do not launch empty.",
       "hours_per_week": "5-10 hours/week for a base community, scaling to 15-20 hours/week if you run a mastermind tier and seed subscription. Weekly breakdown: community engagement and responding to posts (3-5 hours), monthly live call prep and delivery (3-4 hours), content creation for the membership library (2-4 hours), and seed subscription fulfillment if applicable (2-4 hours/month around shipping dates). The leverage is that one piece of content (a seasonal planting video, a design walkthrough) serves all members simultaneously, unlike consulting which serves one client at a time.",
-      "risk_profile": "Medium risk centred on churn and community engagement. The biggest danger is launching to fewer than 30-50 founding members — a community with 10 quiet members feels dead, members leave, and it enters a death spiral. Churn risk is moderated by the seasonal nature of gardening (members renew because next month brings new tasks), but spikes in winter when gardening pauses in cold climates. Physical product fulfillment adds logistical risk: a seed shipment that arrives damaged or late undermines the trust that the digital relationship built. Platform risk exists if your community platform shuts down or raises prices dramatically — always export your member email list monthly. The upside is that recurring revenue from 100+ members creates the first predictable monthly income in a career defined by seasonal volatility.",
+      "risk_profile": "Medium risk centred on churn and community engagement. The biggest danger is launching to fewer than 30-50 founding members \u2014 a community with 10 quiet members feels dead, members leave, and it enters a death spiral. Churn risk is moderated by the seasonal nature of gardening (members renew because next month brings new tasks), but spikes in winter when gardening pauses in cold climates. Physical product fulfillment adds logistical risk: a seed shipment that arrives damaged or late undermines the trust that the digital relationship built. Platform risk exists if your community platform shuts down or raises prices dramatically \u2014 always export your member email list monthly. The upside is that recurring revenue from 100+ members creates the first predictable monthly income in a career defined by seasonal volatility.",
       "failure_patterns": [
         "Launched my membership to 200 email subscribers and got 12 founding members. The community forum had maybe 2-3 posts per week, all from me. Members logged in, saw an empty feed, and did not come back. By month 3, 8 of the 12 had cancelled. I had a community platform but not a community. Should have waited until I had 500+ subscribers and pre-sold 40+ founding memberships before launching. (Pattern: Launching before critical mass)",
         "Created a $10/month membership that was basically a library of my old YouTube videos behind a paywall. Members quickly realised they were paying for content that was 80% available for free on my channel. The 20% that was exclusive was not enough to justify the monthly charge. Within 6 months I had 15 members and was spending more on the platform than I earned. The membership needed to offer something my free content could not: live interaction, personalised feedback, and community. (Pattern: Paywalling free content instead of creating new value)",
@@ -326,12 +797,54 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Teach the Permaculture Design Certificate (PDC), the globally recognised 72-hour certification originally created by Bill Mollison. To teach a PDC, you need your own PDC plus a Permaculture Teacher Training certificate ($625-$1,200), plus substantial design and teaching experience (realistically 5-10 years). Geoff Lawton charges $1,947 for his online PDC. In-person PDCs run $1,500-$3,100 for 10-14 day intensives. With 15-25 students per course, a single PDC generates $22,500-$77,500 gross revenue.",
-        "Complete a Permaculture Teacher Training (PTT) if you have not already. This is the traditional prerequisite for issuing your own PDC certificates. Midwest Permaculture, Cascadia Permaculture, and the Permaculture Education Institute all offer PTT programs at $625-$1,200. Morag Gamble's Permaculture Educators Program is the only program offering both PDC and teaching certificates simultaneously at $1,990.",
-        "Start with an on-farm PDC that uses your established permaculture site as the living classroom. Your farm IS the textbook. Students design real projects on real land during the course. This experiential format commands premium pricing ($2,000-$3,100 for residential courses) and produces better-trained designers because they work with actual soil, water, and ecosystems rather than hypothetical scenarios.",
-        "Create your own proprietary certification alongside the PDC. A 'Regenerative Market Gardening Certificate' or 'Food Forest Design Intensive' that is specific to your method and niche. This can run as a shorter course (3-5 days, $800-$1,500) and feeds into the full PDC for students who want the complete credential. Jean-Martin Fortier's $1,997 Market Gardener Masterclass is essentially this model: a specialised certification in his method.",
-        "Build a Train-the-Trainer program for experienced PDC graduates who want to teach. Charge $2,000-$5,000 for a 5-7 day intensive that trains certified designers to deliver your curriculum. Include a licensing agreement for them to use your materials and framework. This creates a network of teachers who amplify your brand. Geoff Lawton has certified thousands of PDC teachers globally through the Permaculture Research Institute. Morag Gamble trains permaculture teachers on 6 continents.",
-        "Offer institutional licensing to schools, community organisations, and governments. Universities, agricultural colleges, and community development programs pay $5,000-$25,000 for curriculum licensing. Municipal governments and NGOs hire permaculture educators for community resilience programs. This institutional channel can be more stable and scalable than individual student enrollments."
+        {
+          "text": "Teach the Permaculture Design Certificate (PDC), the globally recognised 72-hour certification originally created by Bill Mollison. To teach a PDC, you need your own PDC plus a Permaculture Teacher Training certificate ($625-$1,200), plus substantial design and teaching experience (realistically 5-10 years). Geoff Lawton charges $1,947 for his online PDC. In-person PDCs run $1,500-$3,100 for 10-14 day intensives. With 15-25 students per course, a single PDC generates $22,500-$77,500 gross revenue.",
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Complete a Permaculture Teacher Training (PTT) if you have not already. This is the traditional prerequisite for issuing your own PDC certificates. Midwest Permaculture, Cascadia Permaculture, and the Permaculture Education Institute all offer PTT programs at $625-$1,200. Morag Gamble's Permaculture Educators Program is the only program offering both PDC and teaching certificates simultaneously at $1,990.",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Start with an on-farm PDC that uses your established permaculture site as the living classroom. Your farm IS the textbook. Students design real projects on real land during the course. This experiential format commands premium pricing ($2,000-$3,100 for residential courses) and produces better-trained designers because they work with actual soil, water, and ecosystems rather than hypothetical scenarios.",
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Create your own proprietary certification alongside the PDC. A 'Regenerative Market Gardening Certificate' or 'Food Forest Design Intensive' that is specific to your method and niche. This can run as a shorter course (3-5 days, $800-$1,500) and feeds into the full PDC for students who want the complete credential. Jean-Martin Fortier's $1,997 Market Gardener Masterclass is essentially this model: a specialised certification in his method.",
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Build a Train-the-Trainer program for experienced PDC graduates who want to teach. Charge $2,000-$5,000 for a 5-7 day intensive that trains certified designers to deliver your curriculum. Include a licensing agreement for them to use your materials and framework. This creates a network of teachers who amplify your brand. Geoff Lawton has certified thousands of PDC teachers globally through the Permaculture Research Institute. Morag Gamble trains permaculture teachers on 6 continents.",
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Offer institutional licensing to schools, community organisations, and governments. Universities, agricultural colleges, and community development programs pay $5,000-$25,000 for curriculum licensing. Municipal governments and NGOs hire permaculture educators for community resilience programs. This institutional channel can be more stable and scalable than individual student enrollments.",
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 5
+          }
+        }
       ],
       "time_estimate": "12-24 months to design and beta-test your certification program after completing your own PDC and Teacher Training. Building to 50+ certified graduates typically takes 2-3 years. The PDC teaching pipeline has a realistic 7-10 year pathway from initial certification to independent teaching. Geoff Lawton has been teaching PDCs since the 1990s and now runs courses on every continent. Morag Gamble has built permaculture education into her primary income for nearly 30 years. At 2-4 PDCs per year with 15-20 students at $1,500-$2,500 each, annual certification revenue reaches $45,000-$200,000.",
       "common_mistakes": [
@@ -356,21 +869,70 @@
       "unique_to_career": "The PDC is the most established certification in the experience career landscape. Created by Bill Mollison in 1974, it has been taught in over 140 countries to hundreds of thousands of students over 50 years. This means: (1) the certification has global recognition and credibility that you inherit when you teach it, (2) there is an established curriculum framework you can build on rather than inventing from scratch, (3) a global network of PDC teachers and graduates creates referral pathways that do not exist in other certifications, and (4) the 72-hour format is standardised, so students can compare your offering against others on value and specialisation, not just price. The downside of this structure is that anyone with a PDC and teaching certificate can technically offer a PDC, so differentiation through your farm, your niche, your results, and your teaching quality is essential. The best PDC teachers are not just teachers. They are farmers with productive land who can say 'everything I am teaching you is growing in the field behind this classroom.'",
       "pricing": "Online PDC: $497-$1,947 (Geoff Lawton online: $1,947, self-paced video libraries: $497-$597). In Person PDC Residential: $1,500-$3,100 for 10-14 day intensive with meals and accommodation. In Person PDC Non Residential: $800-$1,500 for weekend-format courses over 8-10 weekends. Specialised Certification: $800-$1,997 for niche courses (Jean-Martin Fortier Masterclass: $1,997). Teacher Training: $625-$1,200 for Permaculture Teacher Training programs. PDC Cohort Revenue: 20 students at $2,000 each = $40,000 per cohort, 2-4 cohorts per year = $80,000-$160,000. Institutional Licensing: $5,000-$25,000 per institution for curriculum licensing. Annual Alumni Renewal: $200-$500/year for continued access to community, resources, and directory listing",
       "tools": [
-        {"name": "Learning management system (Teachable, Thinkific, or Kajabi)", "purpose": "Host online PDC modules, track student progress, deliver quizzes and assignments, and issue certificates — essential for hybrid or fully online PDC delivery", "cost": "$39-$149/month", "when": "Before launching any online course component, even if your PDC is primarily in-person"},
-        {"name": "Professional printing for certificates and course materials", "purpose": "PDC certificates are a globally recognised credential — they need to look professional with your name, the student's name, the 72-hour requirement, and proper formatting", "cost": "$5-$15 per certificate, $20-$50 per printed course manual", "when": "Before your first PDC graduation"},
-        {"name": "Projector and portable screen", "purpose": "Present design theory, case studies, and site analysis to groups of 15-25 in indoor or covered outdoor settings during the PDC's classroom sessions", "cost": "$300-$800", "when": "Before your first PDC — 72 hours of content requires visual teaching aids"},
-        {"name": "Survey and mapping tools (drone, GPS, clinometer)", "purpose": "Teach professional site survey techniques during the PDC practicum — students need hands-on experience with the tools they will use as designers", "cost": "$300-$1,500 for entry-level drone, $50-$200 for GPS and clinometer", "when": "Before your first PDC that includes a design practicum component"},
-        {"name": "CRM or student management system", "purpose": "Track student applications, enrollment, payment plans, alumni directory, and continuing education — managing 50-200+ graduates across multiple cohorts requires a system", "cost": "$0-$50/month", "when": "Before your second PDC cohort — the first cohort you can manage manually, but it does not scale"}
+        {
+          "name": "Learning management system (Teachable, Thinkific, or Kajabi)",
+          "purpose": "Host online PDC modules, track student progress, deliver quizzes and assignments, and issue certificates \u2014 essential for hybrid or fully online PDC delivery",
+          "cost": "$39-$149/month",
+          "when": "Before launching any online course component, even if your PDC is primarily in-person"
+        },
+        {
+          "name": "Professional printing for certificates and course materials",
+          "purpose": "PDC certificates are a globally recognised credential \u2014 they need to look professional with your name, the student's name, the 72-hour requirement, and proper formatting",
+          "cost": "$5-$15 per certificate, $20-$50 per printed course manual",
+          "when": "Before your first PDC graduation"
+        },
+        {
+          "name": "Projector and portable screen",
+          "purpose": "Present design theory, case studies, and site analysis to groups of 15-25 in indoor or covered outdoor settings during the PDC's classroom sessions",
+          "cost": "$300-$800",
+          "when": "Before your first PDC \u2014 72 hours of content requires visual teaching aids"
+        },
+        {
+          "name": "Survey and mapping tools (drone, GPS, clinometer)",
+          "purpose": "Teach professional site survey techniques during the PDC practicum \u2014 students need hands-on experience with the tools they will use as designers",
+          "cost": "$300-$1,500 for entry-level drone, $50-$200 for GPS and clinometer",
+          "when": "Before your first PDC that includes a design practicum component"
+        },
+        {
+          "name": "CRM or student management system",
+          "purpose": "Track student applications, enrollment, payment plans, alumni directory, and continuing education \u2014 managing 50-200+ graduates across multiple cohorts requires a system",
+          "cost": "$0-$50/month",
+          "when": "Before your second PDC cohort \u2014 the first cohort you can manage manually, but it does not scale"
+        }
       ],
       "education": [
-        {"name": "Permaculture Teacher Training (PTT)", "type": "certification", "cost": "$625-$1,200", "time": "5-10 days intensive", "note": "The traditional prerequisite for issuing your own PDC certificates. Midwest Permaculture, Cascadia Permaculture, and Permaculture Education Institute all offer PTT. Morag Gamble's program ($1,990) combines PDC refresher with teaching certification."},
-        {"name": "Curriculum design and instructional design", "type": "course or self-study", "cost": "$0-$500", "time": "10-20 hours", "note": "Designing a 72-hour course that progresses logically, balances theory with practice, and assesses student competence is a professional skill. Most PDC teachers inherit a curriculum outline but do not know how to structure learning objectives, assessments, or feedback loops."},
-        {"name": "Advanced permaculture specialisation (earthworks, agroforestry, or water harvesting)", "type": "intensive workshop", "cost": "$500-$2,000", "time": "3-7 days", "note": "Teaching a PDC that stands out requires deep expertise in at least one area beyond the standard curriculum. Ben Falk's cold-climate specialty and Mark Shepard's restoration agriculture focus are what differentiate their PDCs from generic ones."},
-        {"name": "Business and licensing legal basics", "type": "consultation or course", "cost": "$200-$1,000", "time": "5-10 hours", "note": "If you create a Train-the-Trainer program or license your curriculum to institutions, you need basic IP protection, licensing agreements, and terms of service. A one-time consultation with a business attorney prevents expensive mistakes later."}
+        {
+          "name": "Permaculture Teacher Training (PTT)",
+          "type": "certification",
+          "cost": "$625-$1,200",
+          "time": "5-10 days intensive",
+          "note": "The traditional prerequisite for issuing your own PDC certificates. Midwest Permaculture, Cascadia Permaculture, and Permaculture Education Institute all offer PTT. Morag Gamble's program ($1,990) combines PDC refresher with teaching certification."
+        },
+        {
+          "name": "Curriculum design and instructional design",
+          "type": "course or self-study",
+          "cost": "$0-$500",
+          "time": "10-20 hours",
+          "note": "Designing a 72-hour course that progresses logically, balances theory with practice, and assesses student competence is a professional skill. Most PDC teachers inherit a curriculum outline but do not know how to structure learning objectives, assessments, or feedback loops."
+        },
+        {
+          "name": "Advanced permaculture specialisation (earthworks, agroforestry, or water harvesting)",
+          "type": "intensive workshop",
+          "cost": "$500-$2,000",
+          "time": "3-7 days",
+          "note": "Teaching a PDC that stands out requires deep expertise in at least one area beyond the standard curriculum. Ben Falk's cold-climate specialty and Mark Shepard's restoration agriculture focus are what differentiate their PDCs from generic ones."
+        },
+        {
+          "name": "Business and licensing legal basics",
+          "type": "consultation or course",
+          "cost": "$200-$1,000",
+          "time": "5-10 hours",
+          "note": "If you create a Train-the-Trainer program or license your curriculum to institutions, you need basic IP protection, licensing agreements, and terms of service. A one-time consultation with a business attorney prevents expensive mistakes later."
+        }
       ],
-      "startup_costs": "$5,000-$20,000 for a full PDC operation. Teacher Training certification ($625-$1,200), course development time (100-200 hours of curriculum creation, materials writing, and practicum design), teaching equipment ($1,000-$3,000 for projector, printed materials, mapping tools), student accommodation infrastructure if residential ($2,000-$10,000 for camping platforms, shared kitchen upgrades, or partner accommodation arrangements), LMS setup for online components ($500-$1,500 first year), and marketing materials ($500-$1,000). The biggest 'cost' is the 5-10 years of farming and teaching experience required before you are ready to teach a PDC credibly. That experience is not a cost — it is the foundation that makes everything at this rung possible.",
-      "hours_per_week": "Highly variable — concentrated around course delivery periods. A 10-14 day residential PDC requires 80-100 hours of delivery (8-10 hours/day teaching, mentoring, and site management), plus 40-60 hours of preparation in the months before (curriculum updates, site prep, materials printing, student communications). Between cohorts: 5-10 hours/week on marketing, applications, alumni engagement, and curriculum refinement. If running 2-4 PDCs per year, the teaching periods consume 2-4 months total, leaving 8-10 months for farm production, consulting, content, and membership — which is why the diversified model works. Many PDC teachers run courses seasonally: spring and autumn PDCs, summer for farming, winter for online courses and content.",
-      "risk_profile": "Moderate financial risk due to higher upfront costs and the need to fill cohorts of 15-25 students to be profitable. A PDC with 8 students at $2,000 each ($16,000) may barely cover costs if you are paying for a venue, catering, guest instructors, and materials. A cancelled PDC due to insufficient enrollment after spending $3,000-$5,000 on marketing and preparation is a real loss. Reputation risk is the highest of any rung: a poorly taught PDC produces graduates who fail in the field and blame your program. In the tight-knit permaculture community, one bad cohort's reviews can follow you for years. Quality control across licensed teachers in a Train-the-Trainer model is an ongoing challenge — a licensee who teaches poorly reflects on your brand. The upside is that a well-run PDC with 20 students at $2,000 each generates $40,000 gross in 2 weeks, making it the highest revenue-per-day activity in the entire career ladder.",
+      "startup_costs": "$5,000-$20,000 for a full PDC operation. Teacher Training certification ($625-$1,200), course development time (100-200 hours of curriculum creation, materials writing, and practicum design), teaching equipment ($1,000-$3,000 for projector, printed materials, mapping tools), student accommodation infrastructure if residential ($2,000-$10,000 for camping platforms, shared kitchen upgrades, or partner accommodation arrangements), LMS setup for online components ($500-$1,500 first year), and marketing materials ($500-$1,000). The biggest 'cost' is the 5-10 years of farming and teaching experience required before you are ready to teach a PDC credibly. That experience is not a cost \u2014 it is the foundation that makes everything at this rung possible.",
+      "hours_per_week": "Highly variable \u2014 concentrated around course delivery periods. A 10-14 day residential PDC requires 80-100 hours of delivery (8-10 hours/day teaching, mentoring, and site management), plus 40-60 hours of preparation in the months before (curriculum updates, site prep, materials printing, student communications). Between cohorts: 5-10 hours/week on marketing, applications, alumni engagement, and curriculum refinement. If running 2-4 PDCs per year, the teaching periods consume 2-4 months total, leaving 8-10 months for farm production, consulting, content, and membership \u2014 which is why the diversified model works. Many PDC teachers run courses seasonally: spring and autumn PDCs, summer for farming, winter for online courses and content.",
+      "risk_profile": "Moderate financial risk due to higher upfront costs and the need to fill cohorts of 15-25 students to be profitable. A PDC with 8 students at $2,000 each ($16,000) may barely cover costs if you are paying for a venue, catering, guest instructors, and materials. A cancelled PDC due to insufficient enrollment after spending $3,000-$5,000 on marketing and preparation is a real loss. Reputation risk is the highest of any rung: a poorly taught PDC produces graduates who fail in the field and blame your program. In the tight-knit permaculture community, one bad cohort's reviews can follow you for years. Quality control across licensed teachers in a Train-the-Trainer model is an ongoing challenge \u2014 a licensee who teaches poorly reflects on your brand. The upside is that a well-run PDC with 20 students at $2,000 each generates $40,000 gross in 2 weeks, making it the highest revenue-per-day activity in the entire career ladder.",
       "failure_patterns": [
         "Taught my first PDC after only 3 years of permaculture experience because I was eager to reach the certification rung. Students quickly realised I was teaching from textbook knowledge, not lived experience. When someone asked 'how long did it take your food forest to produce?' I had to admit mine was only 2 years old and not producing yet. Lost credibility on day 2 and the remaining 12 days were an uphill battle to regain trust. The reviews mentioned 'theoretical knowledge without practical depth.' (Pattern: Teaching before you have enough lived results)",
         "Priced my PDC at $800 for a 10-day residential course to 'make permaculture accessible.' Attracted 25 students but after food ($150/person), accommodation costs ($100/person), printed materials ($40/person), guest instructor fees ($2,000), and venue rental ($1,500), I netted $1,750 for 100+ hours of teaching. That is $17.50/hour for the highest-skill work in my career. Meanwhile Geoff Lawton charges $1,947 for his online-only course. I was subsidising my students' education with my own unpaid labour. (Pattern: Accessibility pricing that is actually self-exploitation)",

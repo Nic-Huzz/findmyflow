@@ -47,13 +47,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Master one automation platform deeply (n8n for technical depth and self-hosting, Make for visual building and cost efficiency, Zapier for simplicity and partner ecosystem) by building 3-4 real-world automations over 2-4 weeks. Alfaz Mahmud Rizve recommends learning one platform deeply rather than five shallowly.",
-        "Pick ONE niche and ONE costly visible problem (missed leads, manual data entry, slow response times). IdeaProof's top 5 niches with pricing anchors: home services ($3-8K setup), e-commerce ($4-10K), real estate ($3-8K), agencies ($5-15K), professional services ($6-20K).",
-        "Build a working proof-of-concept demo that solves that specific problem, documented with before/after metrics. Calculate the ROI: hours saved per month x client's loaded hourly rate = annual value. A workflow saving 15 hrs/mo at $75/hr = $13,500/yr value.",
-        "Send 5-10 highly tailored pitches per week to your existing network describing the specific problem you solve, with a short demo video. FutureWarns data: targeted outreach converts far better than 50 generic applications on job boards.",
-        "Offer a small PAID pilot ($500-2,500). Free work attracts non-serious clients and anchors your price at $0. Liam Ottley's replicable starting model: $7,500 per install + $500/mo maintenance.",
-        "Keep your day job until you have 2-3 paying clients. Entry-level freelance automation market share collapsed to 9% in 2025 due to supply flooding. Consistent daily outreach (10-15 requests/day) lands first client in 6-10 weeks.",
-        "Add one AI API integration (OpenAI, Claude, or Gemini) to your toolkit. AI-enhanced automation commands 2-3x the rate of basic Zapier work, and this is where the premium sits in 2026."
+        {
+          "text": "Master one automation platform deeply (n8n for technical depth and self-hosting, Make for visual building and cost efficiency, Zapier for simplicity and partner ecosystem) by building 3-4 real-world automations over 2-4 weeks. Alfaz Mahmud Rizve recommends learning one platform deeply rather than five shallowly.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick ONE niche and ONE costly visible problem (missed leads, manual data entry, slow response times). IdeaProof's top 5 niches with pricing anchors: home services ($3-8K setup), e-commerce ($4-10K), real estate ($3-8K), agencies ($5-15K), professional services ($6-20K).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a working proof-of-concept demo that solves that specific problem, documented with before/after metrics. Calculate the ROI: hours saved per month x client's loaded hourly rate = annual value. A workflow saving 15 hrs/mo at $75/hr = $13,500/yr value.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Send 5-10 highly tailored pitches per week to your existing network describing the specific problem you solve, with a short demo video. FutureWarns data: targeted outreach converts far better than 50 generic applications on job boards.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Offer a small PAID pilot ($500-2,500). Free work attracts non-serious clients and anchors your price at $0. Liam Ottley's replicable starting model: $7,500 per install + $500/mo maintenance.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Keep your day job until you have 2-3 paying clients. Entry-level freelance automation market share collapsed to 9% in 2025 due to supply flooding. Consistent daily outreach (10-15 requests/day) lands first client in 6-10 weeks.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Add one AI API integration (OpenAI, Claude, or Gemini) to your toolkit. AI-enhanced automation commands 2-3x the rate of basic Zapier work, and this is where the premium sits in 2026.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-10 weeks to first paid client with consistent daily outreach. 3-5 months from zero knowledge to reliable freelance income. Ciela.ai data: practitioners with active outreach land first paying client within 30-60 days. One documented case: $600 fixed-price first project within 5 weeks of starting from scratch. Side-hustle phase requires ~10-15 hrs/week (2 hrs/day weekdays + weekend block).",
       "common_mistakes": [
@@ -95,12 +116,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Deliver first projects excellently and document everything for case studies with concrete metrics (hours saved, error reduction, revenue impact). Every completed project should produce a one-page case study with before/after numbers.",
-        "Structure every project with a natural retainer conversion built in. At project completion, explain that automations need ongoing maintenance because APIs change, platforms update, and business processes evolve. This is structurally true, not a sales tactic.",
-        "Introduce the three-tier pricing model: Paid Audit ($1,500-3,000) as entry, Single-Workflow Build ($2,000-8,000) as core, Monthly Retainer ($500-2,500/mo) for monitoring, maintenance, and optimisation. IdeaProof anchors: 50% upfront, 50% on delivery for setup; retainers billed 1st of month.",
-        "Write retainer contracts with explicit scope: monthly change allowance (e.g. 2 workflow modifications), response time SLAs, API cost ownership (client pays platform costs, you charge for management), monitoring as baseline deliverable.",
-        "Stack 3-5 retainer clients to reach full-time income ($5-15K/month). FluxGrowth's key distinction: maintenance retainers ($500-1,500/mo, keeping existing workflows alive) vs managed automation retainers ($1,500-4,000/mo, continuously expanding the system).",
-        "Start value-based pricing using measured outcomes. Ishchuk.eu's heuristic from 18 months of real invoices: price at ~20% of the monthly value you generate. Generating $15,000/mo of value should bill around $3,000/mo."
+        {
+          "text": "Deliver first projects excellently and document everything for case studies with concrete metrics (hours saved, error reduction, revenue impact). Every completed project should produce a one-page case study with before/after numbers.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Structure every project with a natural retainer conversion built in. At project completion, explain that automations need ongoing maintenance because APIs change, platforms update, and business processes evolve. This is structurally true, not a sales tactic.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Introduce the three-tier pricing model: Paid Audit ($1,500-3,000) as entry, Single-Workflow Build ($2,000-8,000) as core, Monthly Retainer ($500-2,500/mo) for monitoring, maintenance, and optimisation. IdeaProof anchors: 50% upfront, 50% on delivery for setup; retainers billed 1st of month.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Write retainer contracts with explicit scope: monthly change allowance (e.g. 2 workflow modifications), response time SLAs, API cost ownership (client pays platform costs, you charge for management), monitoring as baseline deliverable.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Stack 3-5 retainer clients to reach full-time income ($5-15K/month). FluxGrowth's key distinction: maintenance retainers ($500-1,500/mo, keeping existing workflows alive) vs managed automation retainers ($1,500-4,000/mo, continuously expanding the system).",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Start value-based pricing using measured outcomes. Ishchuk.eu's heuristic from 18 months of real invoices: price at ~20% of the monthly value you generate. Generating $15,000/mo of value should bill around $3,000/mo.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months from first project to 3-5 stable retainer clients. The retainer conversion happens naturally in automation because maintenance is a real, ongoing need. BetOnAI survey: solo consultants at this stage report $4K-12K/month in year 1.",
       "common_mistakes": [
@@ -142,12 +181,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Identify which retainer deliverables are most repeatable across clients. After 5-10 completed projects in a niche, you will find that 70-80% of the work follows the same pattern. The 5th client in a niche takes 1/3 the time of the first.",
-        "Build the automation audit as your signature productized offer. Riverborn's model: $2,000 fixed scope, 1-2 week delivery, 6 artifacts (workflow map, automation opportunity inventory, ROI projection model with NPV/payback/IRR, integration-pattern fit, risk review, implementation roadmap).",
-        "Create the 4-tier catalog: Discovery Audit ($1,500-3,000), Implementation Package ($5,000-15,000), Operations Retainer ($1,000-3,000/mo), Hybrid Licensing ($5K-12K setup + $500-2K/mo license for pre-built vertical templates).",
-        "Build reusable template libraries and component modules that let you deliver in days what used to take weeks. Each niche should have a 'starter kit' of 3-5 workflow templates you deploy and customise.",
-        "Price at 20-40% of client's first year value, not based on build time. Ciela.ai recommends three-tier pricing: entry ($497-997/mo for 1 core automation), growth ($1,497-2,997/mo for 2-3 automations), enterprise ($3,500-7,000+/mo for full suite with reporting).",
-        "Define clear acceptance criteria, deliverables, timeline, and scope boundaries for each package. The productized model converts better because prospects evaluate a known package rather than an ambiguous proposal."
+        {
+          "text": "Identify which retainer deliverables are most repeatable across clients. After 5-10 completed projects in a niche, you will find that 70-80% of the work follows the same pattern. The 5th client in a niche takes 1/3 the time of the first.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build the automation audit as your signature productized offer. Riverborn's model: $2,000 fixed scope, 1-2 week delivery, 6 artifacts (workflow map, automation opportunity inventory, ROI projection model with NPV/payback/IRR, integration-pattern fit, risk review, implementation roadmap).",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create the 4-tier catalog: Discovery Audit ($1,500-3,000), Implementation Package ($5,000-15,000), Operations Retainer ($1,000-3,000/mo), Hybrid Licensing ($5K-12K setup + $500-2K/mo license for pre-built vertical templates).",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Build reusable template libraries and component modules that let you deliver in days what used to take weeks. Each niche should have a 'starter kit' of 3-5 workflow templates you deploy and customise.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Price at 20-40% of client's first year value, not based on build time. Ciela.ai recommends three-tier pricing: entry ($497-997/mo for 1 core automation), growth ($1,497-2,997/mo for 2-3 automations), enterprise ($3,500-7,000+/mo for full suite with reporting).",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Define clear acceptance criteria, deliverables, timeline, and scope boundaries for each package. The productized model converts better because prospects evaluate a known package rather than an ambiguous proposal.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months after establishing a retainer base. Requires 5-10 completed projects in your niche to identify the repeatable patterns. Consultants who template their deliverables can deliver a $10,000 engagement in 25 hours of billable work.",
       "common_mistakes": [
@@ -188,11 +245,26 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Document your delivery process and case studies as content. Every client project has 3-5 pieces of content inside it: the problem discovered, the solution architected, the ROI measured, the mistake avoided, the tool trick learned.",
-        "Start a YouTube channel or newsletter focused on your niche's specific problems, not generic 'AI tips'. Build in public by sharing real project walkthroughs, pricing breakdowns, and honest results. Authenticity stands out in a hype-flooded space.",
-        "Pick ONE platform and post consistently for 6-12 months before expecting meaningful inbound. Liam Ottley built to 901K YouTube subscribers but started content alongside his agency, not before it.",
-        "Create live build demos and post them. These serve double duty: 60% close rate when repurposed as sales collateral, and educational content that builds audience trust simultaneously.",
-        "Build an email list from day one using a lead magnet (free automation audit checklist, ROI calculator template, or workflow template). Your newsletter becomes the owned distribution channel that survives algorithm changes."
+        {
+          "text": "Document your delivery process and case studies as content. Every client project has 3-5 pieces of content inside it: the problem discovered, the solution architected, the ROI measured, the mistake avoided, the tool trick learned.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start a YouTube channel or newsletter focused on your niche's specific problems, not generic 'AI tips'. Build in public by sharing real project walkthroughs, pricing breakdowns, and honest results. Authenticity stands out in a hype-flooded space.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Pick ONE platform and post consistently for 6-12 months before expecting meaningful inbound. Liam Ottley built to 901K YouTube subscribers but started content alongside his agency, not before it.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create live build demos and post them. These serve double duty: 60% close rate when repurposed as sales collateral, and educational content that builds audience trust simultaneously.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list from day one using a lead magnet (free automation audit checklist, ROI calculator template, or workflow template). Your newsletter becomes the owned distribution channel that survives algorithm changes.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "Start alongside productized service (month 6-12 of your practice). 3-6 months of consistent output before meaningful inbound traffic. Liam Ottley's progression: started content while running agency, grew to 901K subscribers and 336K+ Skool community members over ~30 months. AI newsletters on Substack report profitability at 2,000-5,000 subscribers with the right niche.",
       "common_mistakes": [
@@ -234,11 +306,26 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Package your proven delivery process into sellable digital products. Start with template packs from your productised delivery: workflow templates, audit templates, proposal frameworks, SOPs ($49-199 each on Gumroad or LemonSqueezy).",
-        "Build a community (Skool or Circle) at $97-197/month. This creates recurring revenue, a referral flywheel, and a testing ground for new product ideas. Liam Ottley's AAA Hub demonstrates the model at scale.",
-        "Develop a signature course teaching your methodology ($497-1,395). LearnForge's n8n course at $97 is the low end; Liam Ottley's AAA Accelerator at $5,000-7,150 is the high end. Price based on the outcome you deliver, not hours of content.",
-        "Sell workflow templates on platform-native marketplaces (n8n community templates, Make template directory) and standalone marketplaces (Gumroad, LemonSqueezy). Five specialised templates with consistent traffic produce $1,000-3,000/mo.",
-        "Use your content audience as the distribution channel. Pre-sell to your email list before building. A free webinar or live build session is the highest-converting launch event."
+        {
+          "text": "Package your proven delivery process into sellable digital products. Start with template packs from your productised delivery: workflow templates, audit templates, proposal frameworks, SOPs ($49-199 each on Gumroad or LemonSqueezy).",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a community (Skool or Circle) at $97-197/month. This creates recurring revenue, a referral flywheel, and a testing ground for new product ideas. Liam Ottley's AAA Hub demonstrates the model at scale.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Develop a signature course teaching your methodology ($497-1,395). LearnForge's n8n course at $97 is the low end; Liam Ottley's AAA Accelerator at $5,000-7,150 is the high end. Price based on the outcome you deliver, not hours of content.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Sell workflow templates on platform-native marketplaces (n8n community templates, Make template directory) and standalone marketplaces (Gumroad, LemonSqueezy). Five specialised templates with consistent traffic produce $1,000-3,000/mo.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your content audience as the distribution channel. Pre-sell to your email list before building. A free webinar or live build session is the highest-converting launch event.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months after content is generating consistent inbound. Top template sellers earn $1,000-3,000/mo passive; top course creators earn $5K-15K/mo. Liam Ottley and Nick Saraev took 12-18 months from agency start to course launch. Nick Saraev's course revenue ($330K/mo) now exceeds his agency revenue ($160K/mo), illustrating the leverage shift.",
       "common_mistakes": [
@@ -279,12 +366,30 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Hire delivery specialists only after consistently filling your own calendar. Solo ceiling is approximately $40K/month at 25 billable hours/week. Hire when you are turning away work, not when you are hoping for it.",
-        "Build the team around your productised packages so delivery is systematic, not dependent on you. Your productized service SOPs become the agency's training manual. First hire: a part-time platform specialist at ~$1,200/mo to handle repeatable builds.",
-        "Hire platform specialists per tool (n8n specialist, Make specialist, Zapier specialist) while you handle architecture, sales, and quality control. A fully loaded US automation engineer runs $13,500-15,000/mo; offshore specialists are significantly cheaper.",
-        "Structure agency pricing at higher tiers: Implementation ($15,000-75,000+), Full Department Rollout ($45,000-85,000), Fractional AI Lead retainer ($8,000-25,000/month). Liam Ottley's AITP model: $60K audit leading to $250K+ development deals.",
-        "Evolve the service offering upstream. Nick Saraev's honest warning: pure automation installation is a race to the bottom with infinite supply. Money moves upstream to strategy, process discovery, and transformation consulting. Agencies still selling $5K chatbot builds are being commoditised.",
-        "Consider building toward owned assets alongside the agency: SaaS products, template marketplaces, or community platforms. Brett Malinowski pivoted to app-building, Liam Ottley built Agentive as SaaS. The agency funds the product; the product creates the exit."
+        {
+          "text": "Hire delivery specialists only after consistently filling your own calendar. Solo ceiling is approximately $40K/month at 25 billable hours/week. Hire when you are turning away work, not when you are hoping for it.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Build the team around your productised packages so delivery is systematic, not dependent on you. Your productized service SOPs become the agency's training manual. First hire: a part-time platform specialist at ~$1,200/mo to handle repeatable builds.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Hire platform specialists per tool (n8n specialist, Make specialist, Zapier specialist) while you handle architecture, sales, and quality control. A fully loaded US automation engineer runs $13,500-15,000/mo; offshore specialists are significantly cheaper.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Structure agency pricing at higher tiers: Implementation ($15,000-75,000+), Full Department Rollout ($45,000-85,000), Fractional AI Lead retainer ($8,000-25,000/month). Liam Ottley's AITP model: $60K audit leading to $250K+ development deals.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Evolve the service offering upstream. Nick Saraev's honest warning: pure automation installation is a race to the bottom with infinite supply. Money moves upstream to strategy, process discovery, and transformation consulting. Agencies still selling $5K chatbot builds are being commoditised.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider building toward owned assets alongside the agency: SaaS products, template marketplaces, or community platforms. Brett Malinowski pivoted to app-building, Liam Ottley built Agentive as SaaS. The agency funds the product; the product creates the exit.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 5 }
+        }
       ],
       "time_estimate": "12-24 months from solo to functioning team. Typical progression: Solo to $10K/mo in months 1-4, first hire to $30K/mo in months 5-8, team to $100K/mo in months 9-18. Liam Ottley's trajectory: from $5K chatbots to $60K audits to $250K+ development deals over ~30 months. An agency with documented processes and recurring revenue is a sellable asset; a freelance practice is not.",
       "common_mistakes": [

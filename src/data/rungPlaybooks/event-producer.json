@@ -31,13 +31,13 @@
       "rung_from": "employed",
       "rung_to": "ticket_event",
       "actions": [
-        "Work someone else's events for 3-6 months minimum. Learn venue operations, sound/AV setup, vendor management, and crowd dynamics from the inside before risking your own money.",
-        "Pick a NICHE and a SCENE, not just 'events.' Silent disco, coffee raves, supper clubs, comedy nights, themed markets, wellness mornings. The more specific, the easier to find your first 50 people.",
-        "Start with a venue capacity of 50-100 people maximum. Going too big too soon is the #1 killer. Fill a small room before renting a big one.",
-        "Build a comprehensive budget BEFORE committing. Know your breakeven ticket count. Ticket revenue should cover at least 60-70% of total costs. Factor in: venue, sound, talent, insurance, marketing, staff, contingency (15-20%).",
-        "Build an owned audience from day one: email list + SMS list + WhatsApp group. Social followers are rented, your list is owned. Start collecting contacts at every event you work, not just the ones you produce.",
-        "Approach 3-5 local sponsors for your first event. Even small events can land $500-2K in sponsorship from local businesses who want to reach your audience. This is a PARALLEL revenue stream, not a later-stage add-on.",
-        "Document everything. Hire a friend with an iPhone to shoot content. Your attendees' Instagram Stories are your most powerful marketing for the next event. Create a branded hashtag and encourage UGC."
+        {"text": "Work someone else's events for 3-6 months minimum. Learn venue operations, sound/AV setup, vendor management, and crowd dynamics from the inside before risking your own money.", "courage": {"people": 2, "money": 0, "business_commitment": 1}},
+        {"text": "Pick a NICHE and a SCENE, not just 'events.' Silent disco, coffee raves, supper clubs, comedy nights, themed markets, wellness mornings. The more specific, the easier to find your first 50 people.", "courage": {"people": 0, "money": 0, "business_commitment": 1}},
+        {"text": "Start with a venue capacity of 50-100 people maximum. Going too big too soon is the #1 killer. Fill a small room before renting a big one.", "courage": {"people": 3, "money": 2, "business_commitment": 2}},
+        {"text": "Build a comprehensive budget BEFORE committing. Know your breakeven ticket count. Ticket revenue should cover at least 60-70% of total costs. Factor in: venue, sound, talent, insurance, marketing, staff, contingency (15-20%).", "courage": {"people": 0, "money": 0, "business_commitment": 1}},
+        {"text": "Build an owned audience from day one: email list + SMS list + WhatsApp group. Social followers are rented, your list is owned. Start collecting contacts at every event you work, not just the ones you produce.", "courage": {"people": 2, "money": 0, "business_commitment": 1}},
+        {"text": "Approach 3-5 local sponsors for your first event. Even small events can land $500-2K in sponsorship from local businesses who want to reach your audience. This is a PARALLEL revenue stream, not a later-stage add-on.", "courage": {"people": 1, "money": 0, "business_commitment": 2}},
+        {"text": "Document everything. Hire a friend with an iPhone to shoot content. Your attendees' Instagram Stories are your most powerful marketing for the next event. Create a branded hashtag and encourage UGC.", "courage": {"people": 1, "money": 1, "business_commitment": 1}}
       ],
       "time_estimate": "3-6 months working someone else's events, then 2-4 weeks to plan and execute your first solo event. First profitable event: 2-6 months of iteration. Most promoters need 3-5 events to break even consistently. Eventbrite data shows 850K active creators running events, but the median small organizer averages only $19/ticket.",
       "common_mistakes": [
@@ -81,12 +81,12 @@
       "rung_from": "ticket_event",
       "rung_to": "venue_series",
       "actions": [
-        "Lock in a recurring night at one venue. Same night, same format, same keyword. Weekly or monthly. Recurring events with the same promoter outperform booking a different one-off every weekend because the audience builds calendar habit.",
-        "Negotiate your venue deal structure as you prove draw. Start with door split (50/50 or 60/40 in your favor), graduate to flat rental once you can reliably fill the room. The goal: keep 100% of ticket revenue and own the brand.",
-        "Treat your recurring night like its own mini-brand. It needs its own name, visual identity, social accounts, and vibe distinct from both you personally and the venue. The brand should be portable (you can take it to another venue if needed).",
-        "Build the bar/F&B relationship. Many venues make their real money on drinks, not door. If your events drive high bar spend, you have massive leverage in venue negotiations. Track and report bar revenue to the venue manager.",
-        "Develop 2-3 venue relationships simultaneously. Never be dependent on one venue. If your primary venue closes, raises rates, or changes management, your business survives because the BRAND has the audience, not the room.",
-        "Create a 'reason that changes each week' within a consistent format. The format is the same (e.g., 'Sunday Supper Club') but the theme, chef, DJ, or featured act rotates. This gives people a reason to come back."
+        {"text": "Lock in a recurring night at one venue. Same night, same format, same keyword. Weekly or monthly. Recurring events with the same promoter outperform booking a different one-off every weekend because the audience builds calendar habit.", "courage": {"people": 1, "money": 3, "business_commitment": 3}},
+        {"text": "Negotiate your venue deal structure as you prove draw. Start with door split (50/50 or 60/40 in your favor), graduate to flat rental once you can reliably fill the room. The goal: keep 100% of ticket revenue and own the brand.", "courage": {"people": 1, "money": 2, "business_commitment": 2}},
+        {"text": "Treat your recurring night like its own mini-brand. It needs its own name, visual identity, social accounts, and vibe distinct from both you personally and the venue. The brand should be portable (you can take it to another venue if needed).", "courage": {"people": 0, "money": 1, "business_commitment": 3}},
+        {"text": "Build the bar/F&B relationship. Many venues make their real money on drinks, not door. If your events drive high bar spend, you have massive leverage in venue negotiations. Track and report bar revenue to the venue manager.", "courage": {"people": 1, "money": 0, "business_commitment": 1}},
+        {"text": "Develop 2-3 venue relationships simultaneously. Never be dependent on one venue. If your primary venue closes, raises rates, or changes management, your business survives because the BRAND has the audience, not the room.", "courage": {"people": 1, "money": 2, "business_commitment": 2}},
+        {"text": "Create a 'reason that changes each week' within a consistent format. The format is the same (e.g., 'Sunday Supper Club') but the theme, chef, DJ, or featured act rotates. This gives people a reason to come back.", "courage": {"people": 2, "money": 1, "business_commitment": 2}}
       ],
       "time_estimate": "3-6 months from first successful one-off to a locked-in residency. 6-12 months to establish the recurring night as a recognized brand in your local scene. Venues actively seek promoters who can fill slow nights (typically Tuesday-Thursday, or Sunday daytime).",
       "common_mistakes": [
@@ -130,12 +130,12 @@
       "rung_from": "venue_series",
       "rung_to": "content",
       "actions": [
-        "Hire a dedicated content creator (not just a photographer) for every event. Budget $200-500 per event for someone who shoots specifically for social: Stories, Reels, TikToks, not just portfolio shots. This is a business expense, not a luxury.",
-        "Build the FOMO flywheel systematically. Post event recap within 24 hours. Use countdown stickers, poll stickers, and link stickers in Stories. Repost the best attendee UGC (always with credit). Create a branded hashtag and incentivize its use (free drink for tagged Stories).",
-        "Start a podcast or YouTube series about your scene, not just your events. Interview DJs, chefs, venue owners, artists in your niche. This positions you as the curator of the scene, not just another promoter.",
-        "Build an email newsletter that's worth reading even when you're not promoting an event. Scene news, artist spotlights, behind-the-scenes of event production. The newsletter IS the community between events.",
-        "Create aftermovies for every major event. 60-90 second highlight reels optimized for social sharing. These are your most valuable marketing assets. Instagram Reels and TikTok aftermovies have the highest organic reach for event content.",
-        "Document the journey of building the event brand. 'How I went from working bar to running a 500-person monthly' is compelling content that attracts both attendees AND aspiring promoters (future Rung 5 customers)."
+        {"text": "Hire a dedicated content creator (not just a photographer) for every event. Budget $200-500 per event for someone who shoots specifically for social: Stories, Reels, TikToks, not just portfolio shots. This is a business expense, not a luxury.", "courage": {"people": 1, "money": 2, "business_commitment": 2}},
+        {"text": "Build the FOMO flywheel systematically. Post event recap within 24 hours. Use countdown stickers, poll stickers, and link stickers in Stories. Repost the best attendee UGC (always with credit). Create a branded hashtag and incentivize its use (free drink for tagged Stories).", "courage": {"people": 3, "money": 0, "business_commitment": 2}},
+        {"text": "Start a podcast or YouTube series about your scene, not just your events. Interview DJs, chefs, venue owners, artists in your niche. This positions you as the curator of the scene, not just another promoter.", "courage": {"people": 2, "money": 1, "business_commitment": 3}},
+        {"text": "Build an email newsletter that's worth reading even when you're not promoting an event. Scene news, artist spotlights, behind-the-scenes of event production. The newsletter IS the community between events.", "courage": {"people": 3, "money": 0, "business_commitment": 2}},
+        {"text": "Create aftermovies for every major event. 60-90 second highlight reels optimized for social sharing. These are your most valuable marketing assets. Instagram Reels and TikTok aftermovies have the highest organic reach for event content.", "courage": {"people": 0, "money": 1, "business_commitment": 2}},
+        {"text": "Document the journey of building the event brand. 'How I went from working bar to running a 500-person monthly' is compelling content that attracts both attendees AND aspiring promoters (future Rung 5 customers).", "courage": {"people": 4, "money": 0, "business_commitment": 3}}
       ],
       "time_estimate": "Start content from day one (Rung 1), but this transition is about making content a STRATEGIC pillar, not just event marketing. 6-12 months to build a content audience beyond your event attendees. 12-24 months to have content that independently drives ticket sales and attracts sponsorship.",
       "common_mistakes": [
@@ -177,12 +177,12 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Launch a tiered membership around your event brand. Free tier (email list, public content). Paid tier ($10-30/month): early access to tickets, members-only pre-parties, exclusive merch drops, behind-the-scenes content. VIP tier ($50-100/month): guaranteed entry, plus-one privileges, meet-and-greets, input on event programming.",
-        "Create year-round value beyond the events themselves. Members need a reason to pay between events. Discord/WhatsApp community, weekly content, member meetups, curated playlists, scene guides, exclusive interviews.",
-        "Build a 'season pass' or annual membership that bundles event access. This smooths your feast-or-famine cash flow into predictable recurring revenue. Daybreaker+ charges $29.99/month or $299/year.",
-        "Use membership data to demonstrate audience value to sponsors. 'We have 500 paying members who attend 4+ events per year' is a more powerful sponsorship pitch than '1,000 people came to our last event.'",
-        "Create members-only events. Intimate 30-50 person experiences that can't be bought with just a ticket. Exclusivity drives membership sign-ups from your general audience.",
-        "Build the community identity. Members should feel like they belong to something, not just subscribe to a service. Rituals, inside jokes, shared language, member spotlights. Daybreaker built 800K+ community members by making the morning rave feel like a movement, not just a party."
+        {"text": "Launch a tiered membership around your event brand. Free tier (email list, public content). Paid tier ($10-30/month): early access to tickets, members-only pre-parties, exclusive merch drops, behind-the-scenes content. VIP tier ($50-100/month): guaranteed entry, plus-one privileges, meet-and-greets, input on event programming.", "courage": {"people": 4, "money": 2, "business_commitment": 3}},
+        {"text": "Create year-round value beyond the events themselves. Members need a reason to pay between events. Discord/WhatsApp community, weekly content, member meetups, curated playlists, scene guides, exclusive interviews.", "courage": {"people": 3, "money": 1, "business_commitment": 3}},
+        {"text": "Build a 'season pass' or annual membership that bundles event access. This smooths your feast-or-famine cash flow into predictable recurring revenue. Daybreaker+ charges $29.99/month or $299/year.", "courage": {"people": 4, "money": 2, "business_commitment": 3}},
+        {"text": "Use membership data to demonstrate audience value to sponsors. 'We have 500 paying members who attend 4+ events per year' is a more powerful sponsorship pitch than '1,000 people came to our last event.'", "courage": {"people": 1, "money": 0, "business_commitment": 1}},
+        {"text": "Create members-only events. Intimate 30-50 person experiences that can't be bought with just a ticket. Exclusivity drives membership sign-ups from your general audience.", "courage": {"people": 2, "money": 2, "business_commitment": 2}},
+        {"text": "Build the community identity. Members should feel like they belong to something, not just subscribe to a service. Rituals, inside jokes, shared language, member spotlights. Daybreaker built 800K+ community members by making the morning rave feel like a movement, not just a party.", "courage": {"people": 4, "money": 1, "business_commitment": 3}}
       ],
       "time_estimate": "6-12 months from content flywheel to launching a paid membership. 12-24 months to reach 200-500 paying members at $20-30/month ($4K-15K/month recurring). The key threshold: when membership revenue covers your fixed monthly costs (venue deposits, staff retainers, insurance), you've eliminated the feast-or-famine risk.",
       "common_mistakes": [
@@ -224,12 +224,12 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your event production methodology into a teachable system. What makes YOUR events consistently successful? The venue selection framework, the marketing timeline, the sponsorship pitch template, the team structure, the vibe curation process. Package it.",
-        "Start with a high-touch cohort model. Take 10-15 aspiring event producers through your system over 8-12 weeks. Charge $2K-5K per person. Use their results to validate and refine the methodology before scaling.",
-        "Build a licensing/franchise model for your event brand in other cities. Secret Food Tours scaled to 140+ cities and $55M revenue by licensing their format, guides, and brand to local operators. Your recurring event format could work the same way.",
-        "Create certification tiers: (1) Attend a workshop ($500-1K), (2) Complete the full program ($2K-5K), (3) Become a licensed operator of your event brand in a new city ($5K-25K initial + 10-20% ongoing royalty).",
-        "Develop speaking and consulting as a revenue stream. Established event methodology creators command $10K-50K+ per keynote. Priya Parker built Thrive Labs consulting from her 'Art of Gathering' methodology. Conference speaking leads to consulting leads to certification enrollments.",
-        "Build the proof stack: case studies of events you've produced, revenue numbers, attendee growth curves, sponsor retention rates, membership metrics. This is what gives your certification credibility. No one buys a course from someone who can't show results."
+        {"text": "Document your event production methodology into a teachable system. What makes YOUR events consistently successful? The venue selection framework, the marketing timeline, the sponsorship pitch template, the team structure, the vibe curation process. Package it.", "courage": {"people": 0, "money": 0, "business_commitment": 3}},
+        {"text": "Start with a high-touch cohort model. Take 10-15 aspiring event producers through your system over 8-12 weeks. Charge $2K-5K per person. Use their results to validate and refine the methodology before scaling.", "courage": {"people": 2, "money": 3, "business_commitment": 3}},
+        {"text": "Build a licensing/franchise model for your event brand in other cities. Secret Food Tours scaled to 140+ cities and $55M revenue by licensing their format, guides, and brand to local operators. Your recurring event format could work the same way.", "courage": {"people": 3, "money": 4, "business_commitment": 5}},
+        {"text": "Create certification tiers: (1) Attend a workshop ($500-1K), (2) Complete the full program ($2K-5K), (3) Become a licensed operator of your event brand in a new city ($5K-25K initial + 10-20% ongoing royalty).", "courage": {"people": 3, "money": 3, "business_commitment": 4}},
+        {"text": "Develop speaking and consulting as a revenue stream. Established event methodology creators command $10K-50K+ per keynote. Priya Parker built Thrive Labs consulting from her 'Art of Gathering' methodology. Conference speaking leads to consulting leads to certification enrollments.", "courage": {"people": 4, "money": 1, "business_commitment": 3}},
+        {"text": "Build the proof stack: case studies of events you've produced, revenue numbers, attendee growth curves, sponsor retention rates, membership metrics. This is what gives your certification credibility. No one buys a course from someone who can't show results.", "courage": {"people": 0, "money": 0, "business_commitment": 2}}
       ],
       "time_estimate": "12-24 months from established membership to launching a certification program. First cohort: 2-3 months to develop curriculum, 2-3 months to deliver. Franchise model: 6-12 months to build the systems, playbooks, and legal framework. Secret Food Tours took ~4 years to go from single-city operation to 140+ cities.",
       "common_mistakes": [

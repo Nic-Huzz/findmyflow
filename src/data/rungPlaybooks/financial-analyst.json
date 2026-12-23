@@ -102,12 +102,30 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "While still employed, build a portfolio of 3-5 anonymised case studies from your corporate work: financial models, board decks, cash flow forecasts, turnaround analyses. These are your spec samples.",
-        "Pick a niche based on your corporate experience. SaaS metrics, e-commerce, real estate, healthcare, or manufacturing. Industry-specific knowledge is your moat — generalist financial analysts compete on price.",
-        "Take your first project as a one-off financial model, budget build, or investor deck on Toptal, Paro, or Upwork. A clean 3-statement model or 12-month cash flow forecast is the ideal first deliverable ($500-2,500).",
-        "Check your employment agreement for non-compete and outside work clauses before taking any side projects. Finance roles often have stricter restrictions than creative roles.",
-        "Set up your LLC or sole proprietorship, professional liability insurance (E&O insurance is non-negotiable in finance), and a secure file-sharing system for sensitive client documents.",
-        "Get a QuickBooks ProAdvisor or Xero certification if you plan to work with small businesses. It signals you can work in their ecosystem, not just build spreadsheets."
+        {
+          "text": "While still employed, build a portfolio of 3-5 anonymised case studies from your corporate work: financial models, board decks, cash flow forecasts, turnaround analyses. These are your spec samples.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick a niche based on your corporate experience. SaaS metrics, e-commerce, real estate, healthcare, or manufacturing. Industry-specific knowledge is your moat — generalist financial analysts compete on price.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Take your first project as a one-off financial model, budget build, or investor deck on Toptal, Paro, or Upwork. A clean 3-statement model or 12-month cash flow forecast is the ideal first deliverable ($500-2,500).",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Check your employment agreement for non-compete and outside work clauses before taking any side projects. Finance roles often have stricter restrictions than creative roles.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        },
+        {
+          "text": "Set up your LLC or sole proprietorship, professional liability insurance (E&O insurance is non-negotiable in finance), and a secure file-sharing system for sensitive client documents.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Get a QuickBooks ProAdvisor or Xero certification if you plan to work with small businesses. It signals you can work in their ecosystem, not just build spreadsheets.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "1-3 months to first paid project if you have 5+ years corporate finance experience. 6-12 months if transitioning from adjacent roles (accounting, banking, consulting). Financial analysts rarely go independent before having significant corporate tenure.",
       "common_mistakes": [
@@ -150,12 +168,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "After delivering a project (financial model, budget, investor deck), propose a monthly engagement: 'Your books need attention every month. Let me close the books, build a monthly reporting package, and do a 60-minute review call with you. $3-5K/month.'",
-        "Create a standard monthly deliverable package: financial statements with written commentary, rolling 13-week cash flow forecast, KPI dashboard, and a monthly review call. This becomes your productized retainer.",
-        "Set up a proper engagement letter that defines scope, deliverables, meeting cadence, and what counts as out-of-scope work. This is your single most important document for preventing scope creep.",
-        "Build a monthly close calendar and onboarding checklist so every client follows the same process. Standardise your first 30 days: discovery, system access, historical data review, baseline reporting.",
-        "Charge an onboarding fee separate from the monthly retainer ($2-5K) for the initial 30-60 day setup and discovery phase. This covers the heaviest work and anchors the relationship correctly.",
-        "Target 3-5 retainer clients in your first year. A solo fractional CFO comfortably serves 4-8 clients. At $3-5K/month each, 4 clients is $144-240K/year."
+        {
+          "text": "After delivering a project (financial model, budget, investor deck), propose a monthly engagement: 'Your books need attention every month. Let me close the books, build a monthly reporting package, and do a 60-minute review call with you. $3-5K/month.'",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a standard monthly deliverable package: financial statements with written commentary, rolling 13-week cash flow forecast, KPI dashboard, and a monthly review call. This becomes your productized retainer.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Set up a proper engagement letter that defines scope, deliverables, meeting cadence, and what counts as out-of-scope work. This is your single most important document for preventing scope creep.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a monthly close calendar and onboarding checklist so every client follows the same process. Standardise your first 30 days: discovery, system access, historical data review, baseline reporting.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Charge an onboarding fee separate from the monthly retainer ($2-5K) for the initial 30-60 day setup and discovery phase. This covers the heaviest work and anchors the relationship correctly.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Target 3-5 retainer clients in your first year. A solo fractional CFO comfortably serves 4-8 clients. At $3-5K/month each, 4 clients is $144-240K/year.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months from first project to first retainer. 6-12 months to reach 3-5 retainer clients. The natural finance calendar (monthly close, quarterly reporting) makes retainers feel obvious to clients, not pushy.",
       "common_mistakes": [
@@ -199,12 +235,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Define 2-3 tiered service packages with fixed scope and fixed price. Example: Tier 1 'Financial Foundations' ($2,500-4,500/mo) = monthly close + reporting + KPI dashboard + monthly call. Tier 2 'Strategic Partnership' ($4,500-8,500/mo) = adds budgeting, margin analysis, scenario modeling, lender reporting, bi-weekly calls. Tier 3 'CFO Plus' ($8,500-15,000/mo or project-based) = capital raises, M&A prep, turnarounds.",
-        "Niche by company size (revenue band) AND industry. 'Fractional CFO for SaaS companies doing $1-10M ARR' is 10x more marketable than 'fractional CFO for small businesses'.",
-        "Build your tech stack into a repeatable delivery machine: standardised chart of accounts templates, automated bank feeds, pre-built reporting dashboards, cash flow forecast templates. Every client gets the same system.",
-        "Publish your packages and approximate pricing on your website so prospects self-qualify before the discovery call. This filters out clients who cannot afford you and signals confidence.",
-        "Create a formal onboarding process document (first 30 days) with milestones, deliverables, and system access requirements so setup is identical for every new client.",
-        "Implement annual price reviews tied to client revenue milestones. As the client grows, your engagement should grow with them. Adjust scope, never discount."
+        {
+          "text": "Define 2-3 tiered service packages with fixed scope and fixed price. Example: Tier 1 'Financial Foundations' ($2,500-4,500/mo) = monthly close + reporting + KPI dashboard + monthly call. Tier 2 'Strategic Partnership' ($4,500-8,500/mo) = adds budgeting, margin analysis, scenario modeling, lender reporting, bi-weekly calls. Tier 3 'CFO Plus' ($8,500-15,000/mo or project-based) = capital raises, M&A prep, turnarounds.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Niche by company size (revenue band) AND industry. 'Fractional CFO for SaaS companies doing $1-10M ARR' is 10x more marketable than 'fractional CFO for small businesses'.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build your tech stack into a repeatable delivery machine: standardised chart of accounts templates, automated bank feeds, pre-built reporting dashboards, cash flow forecast templates. Every client gets the same system.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Publish your packages and approximate pricing on your website so prospects self-qualify before the discovery call. This filters out clients who cannot afford you and signals confidence.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a formal onboarding process document (first 30 days) with milestones, deliverables, and system access requirements so setup is identical for every new client.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Implement annual price reviews tied to client revenue milestones. As the client grows, your engagement should grow with them. Adjust scope, never discount.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months after establishing retainer clients. You need enough client data to know your true cost per engagement before you can fix prices accurately. Rushing productization before understanding your delivery costs leads to underpricing.",
       "common_mistakes": [
@@ -233,7 +287,7 @@
         {"name": "Industry-specific deep dive (SaaS Metrics, E-commerce Finance, Real Estate)", "type": "self-study", "cost": "$200-1,000 (courses, books, conferences)", "time": "40-80 hours", "note": "Your niche knowledge is the moat. Invest 5+ hours/month in learning the specific financial dynamics, benchmarks, and investor expectations of your chosen industry."}
       ],
       "startup_costs": "$4,000-10,000 annually. Practice management software ($700-950/yr), reporting automation ($468-1,200/yr), proposal/billing automation ($1,200-2,400/yr), E&O insurance ($1,000-2,000/yr at higher coverage), professional website with package pages ($1,000-3,000 one-time), coaching program ($3,000-15,000 one-time). The investment shifts from tools to systems and education. ROI is clear: one additional client at $5K/month covers the entire annual tool cost in the first month.",
-      "hours_per_week": "30-45 hours/week. At 5-8 clients with productized delivery, each client requires 8-15 hours/month (down from 10-20 at retainer stage because templates and automation reduce production time). Add 8-12 hours/week for business development, content, referral partner maintenance, and practice improvement. The efficiency gain from productization is the entire point: same revenue, fewer hours per client, capacity to add 2-3 more clients.",
+      "hours_per_week": "30-45 hours/week. At 5-8 clients with productized delivery, each client requires 8-15 hours/month (down from 10-20 at retainer stage because templates and automation reduce production time). Add 8-12 hours/week for business development, content, referral partner maintenance, and practice improvement. Total workweek: 35-50 hours. Content is not a separate job — it is the marketing function of your consulting practice.",
       "risk_profile": "Low-Medium. Productized pricing de-risks revenue by making it predictable and scope-bounded. The engagement letter defines exactly what is included, reducing scope creep disputes. Main risks: (1) pricing tiers too low because you set them based on current costs, not value to client, (2) technology dependence — if Fathom or your reporting tool has an outage during month-end close, you need a manual fallback, (3) commoditization — if your packages look identical to every other fractional CFO, you compete on price. Niche specialization is the antidote.",
       "failure_patterns": [
         "Built three beautiful tiers on my website. Tier 1 at $2,500, Tier 2 at $5,000, Tier 3 at $10,000. Every single prospect chose Tier 1 and then asked for Tier 2 deliverables. I had not made the value difference between tiers obvious enough. The packages described activities (monthly close, reporting) instead of outcomes (know your cash position, make confident hiring decisions, be board-ready). Reframed around outcomes and Tier 2 became the default choice. (Pattern: activity-based packaging — tiers must sell outcomes, not task lists)",
@@ -247,12 +301,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Post on LinkedIn 2-3 times per week sharing plain-language financial insights for founders and business owners. Best content: anonymised case studies of financial mistakes, cash flow breakdowns, and 'what I learned closing the books for X type of company'.",
-        "Anchor content to the natural finance calendar: month-end close tips in week 4, quarterly planning in the last month of each quarter, year-end tax planning in October-November, budgeting season in Q4. This makes your content timely and urgent.",
-        "Start an email newsletter targeting your niche. 'Monthly CFO Insights for SaaS Founders' or 'The $1-10M Finance Playbook'. Build a list from LinkedIn connections and website visitors.",
-        "Create educational content that answers the exact questions prospects ask on discovery calls. If every prospect asks 'when do I need a CFO vs a bookkeeper?', write that post.",
-        "Speak at industry events, startup meetups, and accelerator programs. Financial literacy education for founders is severely undersupplied. One talk to 50 founders can fill your pipeline for 6 months.",
-        "Build referral partner content: write guides that CPAs and accountants can share with their clients ('5 Signs Your Business Has Outgrown Your Bookkeeper')."
+        {
+          "text": "Post on LinkedIn 2-3 times per week sharing plain-language financial insights for founders and business owners. Best content: anonymised case studies of financial mistakes, cash flow breakdowns, and 'what I learned closing the books for X type of company'.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Anchor content to the natural finance calendar: month-end close tips in week 4, quarterly planning in the last month of each quarter, year-end tax planning in October-November, budgeting season in Q4. This makes your content timely and urgent.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start an email newsletter targeting your niche. 'Monthly CFO Insights for SaaS Founders' or 'The $1-10M Finance Playbook'. Build a list from LinkedIn connections and website visitors.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create educational content that answers the exact questions prospects ask on discovery calls. If every prospect asks 'when do I need a CFO vs a bookkeeper?', write that post.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Speak at industry events, startup meetups, and accelerator programs. Financial literacy education for founders is severely undersupplied. One talk to 50 founders can fill your pipeline for 6 months.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build referral partner content: write guides that CPAs and accountants can share with their clients ('5 Signs Your Business Has Outgrown Your Bookkeeper').",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "Start alongside retainer work. Allow 6-12 months of consistent LinkedIn posting before content drives meaningful inbound leads. The B2B buying cycle in finance is long — a post read in March may convert in December. Posts with 100+ likes often have 70-85% engagement from peers, not buyers. Track saves, DMs, and profile views, not likes.",
       "common_mistakes": [
@@ -295,12 +367,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Package your most-repeated client frameworks into template bundles: financial model templates, cash flow forecast spreadsheets, board deck templates, KPI dashboard templates, investor data room checklists. Price at $47-197 per template or $297-497 for bundles.",
-        "Create an online course teaching founders financial literacy: 'Read Your Own P&L', 'Build a 13-Week Cash Flow Forecast', or 'Prepare for Your Series A'. Price at $197-997.",
-        "Build a 'Fractional CFO Starter Kit' for other finance professionals wanting to go independent: engagement letter templates, pricing calculators, onboarding checklists, proposal templates. This is the meta-product — teaching others to do what you do. Price at $297-1,497.",
-        "Use your email list and LinkedIn audience to launch. Pre-sell before building. If 50 people on your list say they would buy a cash flow template for $97, build it. If not, do not.",
-        "Create a free lead magnet (CFO Readiness Assessment, Financial Health Scorecard) that captures emails and qualifies prospects for either your services or your products.",
-        "Sell on Gumroad, Etsy, or your own site. Financial templates sell well on Etsy ($25-150 range) but higher-value products belong on your own platform."
+        {
+          "text": "Package your most-repeated client frameworks into template bundles: financial model templates, cash flow forecast spreadsheets, board deck templates, KPI dashboard templates, investor data room checklists. Price at $47-197 per template or $297-497 for bundles.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create an online course teaching founders financial literacy: 'Read Your Own P&L', 'Build a 13-Week Cash Flow Forecast', or 'Prepare for Your Series A'. Price at $197-997.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a 'Fractional CFO Starter Kit' for other finance professionals wanting to go independent: engagement letter templates, pricing calculators, onboarding checklists, proposal templates. This is the meta-product — teaching others to do what you do. Price at $297-1,497.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Use your email list and LinkedIn audience to launch. Pre-sell before building. If 50 people on your list say they would buy a cash flow template for $97, build it. If not, do not.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a free lead magnet (CFO Readiness Assessment, Financial Health Scorecard) that captures emails and qualifies prospects for either your services or your products.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Sell on Gumroad, Etsy, or your own site. Financial templates sell well on Etsy ($25-150 range) but higher-value products belong on your own platform.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "1-3 months to create first digital product once you have an audience of 1,000+ email subscribers or 5,000+ LinkedIn followers. The Noble CFO charges $597-2,497 for practice-building packages. Fractional CFO School charges $297-1,497. These are proven price points.",
       "common_mistakes": [
@@ -342,12 +432,30 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "First hire: an executive assistant or virtual assistant to handle scheduling, data cleanup, report assembly, and client communication logistics. This frees 10-15 hours per week immediately.",
-        "Second hire: a junior financial analyst or staff accountant who can prepare monthly reports, build draft models, and handle data entry under your review. This lets you serve more clients at higher value without doing the production work.",
-        "Third hire: a second CFO-level professional who can own a segment of clients or a service line (e.g., one handles SaaS clients, the other handles e-commerce). This is where you become a firm instead of a solo practitioner.",
-        "Document every process before hiring. Monthly close checklist, onboarding steps, reporting templates, QA review workflow. You cannot delegate what is undocumented.",
-        "Build the firm around leverage: analysts and controllers handle production while CFOs focus on judgment, client relationships, and business development. Price agency services at $7-20K/month per client by bundling bookkeeping, reporting, forecasting, and strategic advisory.",
-        "Implement project management (Karbon, Jetpack Workflow) with task assignments and deadline tracking. Weekly file reviews replace daily hands-on work."
+        {
+          "text": "First hire: an executive assistant or virtual assistant to handle scheduling, data cleanup, report assembly, and client communication logistics. This frees 10-15 hours per week immediately.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Second hire: a junior financial analyst or staff accountant who can prepare monthly reports, build draft models, and handle data entry under your review. This lets you serve more clients at higher value without doing the production work.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Third hire: a second CFO-level professional who can own a segment of clients or a service line (e.g., one handles SaaS clients, the other handles e-commerce). This is where you become a firm instead of a solo practitioner.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Document every process before hiring. Monthly close checklist, onboarding steps, reporting templates, QA review workflow. You cannot delegate what is undocumented.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build the firm around leverage: analysts and controllers handle production while CFOs focus on judgment, client relationships, and business development. Price agency services at $7-20K/month per client by bundling bookkeeping, reporting, forecasting, and strategic advisory.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 5 }
+        },
+        {
+          "text": "Implement project management (Karbon, Jetpack Workflow) with task assignments and deadline tracking. Weekly file reviews replace daily hands-on work.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "12-24 months to build a team of 3-5 people handling 10-20 clients. A solo fractional CFO comfortably handles 4-8 clients. You need a team to go beyond that. Revenue target: $500K-1.5M+ at agency scale. Back-office support can scale a solo practice from 4 to 15 retainers.",
       "common_mistakes": [

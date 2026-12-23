@@ -43,13 +43,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Complete postdoctoral supervised hours (1,500-2,000 hours in most states) and obtain independent licensure before starting private practice. Unlike talk therapists who can practice after a master's degree, clinical psychologists need a doctorate plus 1-2 years of postdoctoral supervision. Use this time to develop your testing specialty and referral network.",
-        "Choose your practice model: therapy-focused, testing-focused, or hybrid. Testing-focused practices have higher per-hour revenue ($225-350/hr all-inclusive for assessment) but require $5,000-15,000 in testing materials (WAIS-V, MMPI-3, Rorschach, PAI, specific neuropsych batteries). Therapy-focused practices have lower startup costs but compete directly with master's-level therapists who charge less.",
-        "Invest in your testing toolkit. A comprehensive assessment battery (intelligence, personality, achievement, neuropsychological screening) costs $5,000-10,000 in materials. This investment creates a premium service that master's-level therapists legally cannot provide, which is your competitive moat.",
-        "Budget for higher startup costs than a talk therapist: $10,000-30,000 for a testing-focused practice (materials, dedicated testing room, office furniture, professional liability insurance at higher limits for assessment). A lean therapy-only practice can start at $3,000-5,000.",
-        "Get credentialed with insurance panels if you plan to accept insurance for therapy. For testing, many psychologists work private-pay only because insurance reimbursement for evaluations ($500-1,500) is significantly below private-pay rates ($1,500-5,000). The administrative burden of insurance pre-authorisation for testing often makes panel participation uneconomical for assessment work.",
-        "Build referral relationships with psychiatrists, paediatricians, neurologists, school counsellors, and attorneys. For testing referrals, physician offices and schools are the primary sources. For forensic work, attorney relationships are essential. Send introduction letters to 20+ potential referral sources within your first month.",
-        "Consider forensic psychology as a specialty from the start. Forensic evaluations ($2,000-10,000+) and expert witness testimony ($350-600/hr standard, $900-3,000+/hr for established experts) are the highest-paying work available to clinical psychologists. Building forensic competence early creates a premium revenue stream."
+        {
+          "text": "Complete postdoctoral supervised hours (1,500-2,000 hours in most states) and obtain independent licensure before starting private practice. Unlike talk therapists who can practice after a master's degree, clinical psychologists need a doctorate plus 1-2 years of postdoctoral supervision. Use this time to develop your testing specialty and referral network.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 5 }
+        },
+        {
+          "text": "Choose your practice model: therapy-focused, testing-focused, or hybrid. Testing-focused practices have higher per-hour revenue ($225-350/hr all-inclusive for assessment) but require $5,000-15,000 in testing materials (WAIS-V, MMPI-3, Rorschach, PAI, specific neuropsych batteries). Therapy-focused practices have lower startup costs but compete directly with master's-level therapists who charge less.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Invest in your testing toolkit. A comprehensive assessment battery (intelligence, personality, achievement, neuropsychological screening) costs $5,000-10,000 in materials. This investment creates a premium service that master's-level therapists legally cannot provide, which is your competitive moat.",
+          "courage": { "people": 0, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Budget for higher startup costs than a talk therapist: $10,000-30,000 for a testing-focused practice (materials, dedicated testing room, office furniture, professional liability insurance at higher limits for assessment). A lean therapy-only practice can start at $3,000-5,000.",
+          "courage": { "people": 0, "money": 5, "business_commitment": 4 }
+        },
+        {
+          "text": "Get credentialed with insurance panels if you plan to accept insurance for therapy. For testing, many psychologists work private-pay only because insurance reimbursement for evaluations ($500-1,500) is significantly below private-pay rates ($1,500-5,000). The administrative burden of insurance pre-authorisation for testing often makes panel participation uneconomical for assessment work.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build referral relationships with psychiatrists, paediatricians, neurologists, school counsellors, and attorneys. For testing referrals, physician offices and schools are the primary sources. For forensic work, attorney relationships are essential. Send introduction letters to 20+ potential referral sources within your first month.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Consider forensic psychology as a specialty from the start. Forensic evaluations ($2,000-10,000+) and expert witness testimony ($350-600/hr standard, $900-3,000+/hr for established experts) are the highest-paying work available to clinical psychologists. Building forensic competence early creates a premium revenue stream.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "1-2 years of postdoctoral supervision before independent licensure. After licensure, 3-6 months to launch practice and begin seeing private clients. Testing-focused practices take longer to build (referral networks for evaluations develop over 6-12 months) but generate higher per-client revenue from the start. A psychologist completing 3-4 evaluations per month at $2,500 each generates $7,500-10,000/month from testing alone.",
       "common_mistakes": [
@@ -94,12 +115,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Pursue school district contracts for psychoeducational testing. Schools need evaluations for special education eligibility determinations, gifted identification, and 504 plans. A single district contract covering 3-5 evaluations per month at $1,500-2,500 each generates $4,500-12,500/month in predictable testing revenue.",
-        "Build attorney retainer relationships for ongoing forensic consultation. Family law firms handling custody cases, criminal defence attorneys needing competency evaluations, and personal injury firms needing psychological damage assessments all have recurring needs. A retainer of $3,000-8,000/month guarantees your availability and provides case consultation between formal evaluations.",
-        "Secure independent medical evaluation (IME) contracts with insurance companies and workers' compensation carriers. IMEs pay $1,500-4,000 per evaluation with minimal report-writing compared to full clinical evaluations. These are typically one-time assessments that require 2-4 hours total.",
-        "Offer corporate psychological assessment retainers: pre-employment screening for law enforcement and security agencies ($300-800 per candidate), executive assessment for leadership teams ($2,000-5,000 per assessment), and fitness-for-duty evaluations ($1,500-3,500 per evaluation).",
-        "Develop a retainer relationship with 2-3 psychiatric practices for overflow testing referrals. Psychiatrists frequently need comprehensive evaluations for complex diagnostic cases but do not have testing capability. A retainer guaranteeing 2-week turnaround on evaluations with priority scheduling commands premium pricing.",
-        "Build an EAP-style corporate wellness retainer supplementing your testing income with therapy sessions for employer-referred clients at $100-150/session."
+        {
+          "text": "Pursue school district contracts for psychoeducational testing. Schools need evaluations for special education eligibility determinations, gifted identification, and 504 plans. A single district contract covering 3-5 evaluations per month at $1,500-2,500 each generates $4,500-12,500/month in predictable testing revenue.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Build attorney retainer relationships for ongoing forensic consultation. Family law firms handling custody cases, criminal defence attorneys needing competency evaluations, and personal injury firms needing psychological damage assessments all have recurring needs. A retainer of $3,000-8,000/month guarantees your availability and provides case consultation between formal evaluations.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Secure independent medical evaluation (IME) contracts with insurance companies and workers' compensation carriers. IMEs pay $1,500-4,000 per evaluation with minimal report-writing compared to full clinical evaluations. These are typically one-time assessments that require 2-4 hours total.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer corporate psychological assessment retainers: pre-employment screening for law enforcement and security agencies ($300-800 per candidate), executive assessment for leadership teams ($2,000-5,000 per assessment), and fitness-for-duty evaluations ($1,500-3,500 per evaluation).",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Develop a retainer relationship with 2-3 psychiatric practices for overflow testing referrals. Psychiatrists frequently need comprehensive evaluations for complex diagnostic cases but do not have testing capability. A retainer guaranteeing 2-week turnaround on evaluations with priority scheduling commands premium pricing.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build an EAP-style corporate wellness retainer supplementing your testing income with therapy sessions for employer-referred clients at $100-150/session.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months after establishing independent practice. School district contracts often follow the academic calendar (proposals due in spring for fall implementation). Attorney and forensic retainers develop through 2-3 successful evaluations that build trust. The goal is $5,000-15,000/month in retainer or contract income supplementing per-evaluation and therapy revenue.",
       "common_mistakes": [
@@ -142,12 +181,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Create standardised evaluation packages with fixed pricing. An ADHD Evaluation Package ($1,500-2,500) includes: intake interview (1 hr), cognitive testing (2 hrs), attention/executive function measures (1.5 hrs), written report (4-6 hrs), and feedback session (1 hr). Fixed pricing eliminates the uncertainty that makes clients delay scheduling.",
-        "Package a learning disability assessment ($1,500-3,500), autism spectrum evaluation ($2,000-5,000), gifted identification evaluation ($1,000-2,000), and bariatric surgery psychological evaluation ($500-1,000) as separate fixed-price products. Each has a defined scope, standardised battery, and predictable time investment.",
-        "Build evaluation report templates that reduce report-writing time by 40-60%. The highest time cost in psychological assessment is report writing (4-8 hours per evaluation). Templated report structures with pre-written sections for test descriptions, standard disclaimers, and formatting reduce this to 2-4 hours without sacrificing clinical quality.",
-        "Offer a therapy intensive model: 3-5 hours of compressed therapy in a single day for specific issues (phobia treatment, trauma processing via prolonged exposure, couples crisis intervention). Intensives command $500-2,000/day and attract clients who travel to see specialists.",
-        "Create productised group programs for specific populations: 8-week social skills groups for adolescents ($300-500/person), DBT skills groups ($250-500/person for 12 weeks), anxiety management workshops ($200-400/person). Groups leverage your time while providing evidence-based treatment.",
-        "Develop a postdoctoral supervision package: structured weekly supervision ($200-300/hr), didactic training, and case consultation for 1-2 years. At $250/hr for 1 hr/week, each postdoc supervisee generates $1,000/month. This is the bridge to the agency rung, where postdocs become your testing staff."
+        {
+          "text": "Create standardised evaluation packages with fixed pricing. An ADHD Evaluation Package ($1,500-2,500) includes: intake interview (1 hr), cognitive testing (2 hrs), attention/executive function measures (1.5 hrs), written report (4-6 hrs), and feedback session (1 hr). Fixed pricing eliminates the uncertainty that makes clients delay scheduling.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Package a learning disability assessment ($1,500-3,500), autism spectrum evaluation ($2,000-5,000), gifted identification evaluation ($1,000-2,000), and bariatric surgery psychological evaluation ($500-1,000) as separate fixed-price products. Each has a defined scope, standardised battery, and predictable time investment.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build evaluation report templates that reduce report-writing time by 40-60%. The highest time cost in psychological assessment is report writing (4-8 hours per evaluation). Templated report structures with pre-written sections for test descriptions, standard disclaimers, and formatting reduce this to 2-4 hours without sacrificing clinical quality.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a therapy intensive model: 3-5 hours of compressed therapy in a single day for specific issues (phobia treatment, trauma processing via prolonged exposure, couples crisis intervention). Intensives command $500-2,000/day and attract clients who travel to see specialists.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create productised group programs for specific populations: 8-week social skills groups for adolescents ($300-500/person), DBT skills groups ($250-500/person for 12 weeks), anxiety management workshops ($200-400/person). Groups leverage your time while providing evidence-based treatment.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Develop a postdoctoral supervision package: structured weekly supervision ($200-300/hr), didactic training, and case consultation for 1-2 years. At $250/hr for 1 hr/week, each postdoc supervisee generates $1,000/month. This is the bridge to the agency rung, where postdocs become your testing staff.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "2-4 months to standardise your most common evaluation types with fixed pricing and templated reports. The key prerequisite is having completed 20+ evaluations of each type so you can accurately predict the time investment and price accordingly. Report templates alone can save 10-20 hours per month if you conduct 5+ evaluations monthly.",
       "common_mistakes": [
@@ -188,12 +245,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Create content explaining psychological concepts that your target clients search for: 'What does an ADHD evaluation involve?', 'Signs your child might need testing', 'What is a neuropsychological evaluation?', 'How forensic psychology works in custody cases.' These long-tail keywords have low competition and high conversion because searchers are actively considering the service.",
-        "Start a YouTube channel or podcast discussing assessment findings, clinical insights, and psychoeducation. Psychological testing is fascinating to general audiences when explained accessibly: 'What your IQ score actually means', 'How psychologists detect malingering', 'The science behind personality tests.'",
-        "Write for professional audiences: clinical training articles, assessment technique guides, and forensic psychology case analyses. This builds referral relationships with other professionals and positions you as a thought leader in your specialty.",
-        "Build an email list with a free resource: 'Parent's Guide to Psychological Testing', 'Is It ADHD or Something Else? Self-Screening Checklist', or 'What to Expect in a Forensic Evaluation.' These lead magnets attract people who are actively considering evaluation services.",
-        "Present at professional conferences and continuing education events. Clinical psychologists have a built-in professional speaking circuit through state psychological associations, forensic psychology conferences, and medical grand rounds. Speaking builds referral relationships while establishing expertise.",
-        "Publish in professional journals or practice-focused publications. Even a single published article on a clinical topic positions you as an expert in that area, which enhances both referral generation and expert witness credibility."
+        {
+          "text": "Create content explaining psychological concepts that your target clients search for: 'What does an ADHD evaluation involve?', 'Signs your child might need testing', 'What is a neuropsychological evaluation?', 'How forensic psychology works in custody cases.' These long-tail keywords have low competition and high conversion because searchers are actively considering the service.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start a YouTube channel or podcast discussing assessment findings, clinical insights, and psychoeducation. Psychological testing is fascinating to general audiences when explained accessibly: 'What your IQ score actually means', 'How psychologists detect malingering', 'The science behind personality tests.'",
+          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Write for professional audiences: clinical training articles, assessment technique guides, and forensic psychology case analyses. This builds referral relationships with other professionals and positions you as a thought leader in your specialty.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list with a free resource: 'Parent's Guide to Psychological Testing', 'Is It ADHD or Something Else? Self-Screening Checklist', or 'What to Expect in a Forensic Evaluation.' These lead magnets attract people who are actively considering evaluation services.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Present at professional conferences and continuing education events. Clinical psychologists have a built-in professional speaking circuit through state psychological associations, forensic psychology conferences, and medical grand rounds. Speaking builds referral relationships while establishing expertise.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Publish in professional journals or practice-focused publications. Even a single published article on a clinical topic positions you as an expert in that area, which enhances both referral generation and expert witness credibility.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months of consistent content creation before generating meaningful inbound inquiries. Assessment-focused content tends to rank quickly in local SEO because few psychologists create content. A blog post on 'ADHD testing in [city]' can rank on the first page of Google within 3-6 months. Professional speaking generates referrals more immediately (1-3 months after a presentation).",
       "common_mistakes": [
@@ -234,12 +309,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Create assessment report templates and scoring guides for other psychologists ($47-297). Report writing is the most time-consuming part of evaluation work. Templates that reduce writing time by 2-4 hours per evaluation have immediate, quantifiable value to other psychologists.",
-        "Build continuing education (CE) courses for psychologists ($49-199 per course). Psychologists need 20-40 CE hours per licensing cycle (every 1-2 years). Online CE courses in assessment techniques, forensic evaluation methods, and evidence-based treatments have steady demand. Approval through APA or state boards adds credibility.",
-        "Create psychoeducation courses for the public on topics related to your specialty ($97-497). 'Understanding Your Child's ADHD: A Parent's Complete Guide', 'Managing Anxiety with Evidence-Based Strategies', or 'What Your Psychological Evaluation Results Mean.' These serve people who cannot access your clinical services directly.",
-        "Package your clinical training protocols into professional development workshops ($200-500/participant). Assessment training workshops for graduate students and early-career psychologists fill a gap that academic programs often leave. Live workshops can be recorded and sold as on-demand courses.",
-        "Develop a therapy worksheet library or clinical toolkit for other mental health professionals ($29-97). CBT worksheets, DBT handouts, treatment plan templates, and clinical documentation tools are practical products that sell to therapists at all levels.",
-        "Create a forensic psychology training course for psychologists entering the specialty ($497-1,997). Forensic evaluation is high-paying but requires specialised training that many graduate programs do not provide. A comprehensive course covering evaluation methods, report writing, and testimony preparation serves a clear market need."
+        {
+          "text": "Create assessment report templates and scoring guides for other psychologists ($47-297). Report writing is the most time-consuming part of evaluation work. Templates that reduce writing time by 2-4 hours per evaluation have immediate, quantifiable value to other psychologists.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build continuing education (CE) courses for psychologists ($49-199 per course). Psychologists need 20-40 CE hours per licensing cycle (every 1-2 years). Online CE courses in assessment techniques, forensic evaluation methods, and evidence-based treatments have steady demand. Approval through APA or state boards adds credibility.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create psychoeducation courses for the public on topics related to your specialty ($97-497). 'Understanding Your Child's ADHD: A Parent's Complete Guide', 'Managing Anxiety with Evidence-Based Strategies', or 'What Your Psychological Evaluation Results Mean.' These serve people who cannot access your clinical services directly.",
+          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Package your clinical training protocols into professional development workshops ($200-500/participant). Assessment training workshops for graduate students and early-career psychologists fill a gap that academic programs often leave. Live workshops can be recorded and sold as on-demand courses.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Develop a therapy worksheet library or clinical toolkit for other mental health professionals ($29-97). CBT worksheets, DBT handouts, treatment plan templates, and clinical documentation tools are practical products that sell to therapists at all levels.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a forensic psychology training course for psychologists entering the specialty ($497-1,997). Forensic evaluation is high-paying but requires specialised training that many graduate programs do not provide. A comprehensive course covering evaluation methods, report writing, and testimony preparation serves a clear market need.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "2-4 weeks to create report templates or worksheet packs. 2-3 months to build a CE course or professional training program. 6-12 months to reach $2,000-10,000/mo in digital product income. CE courses have especially predictable demand because psychologists are required to complete continuing education for licensure renewal.",
       "common_mistakes": [
@@ -280,14 +373,38 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Build a group psychology practice centred on testing and assessment services, the highest-margin clinical work. Hire postdoctoral residents (pre-independently-licensed psychologists completing supervised hours) who conduct evaluations under your supervision. Postdocs earn $50,000-70,000/yr while generating $150,000-250,000/yr in evaluation revenue, creating significant margin for the practice.",
-        "Structure the practice around the supervision pipeline: postdoctoral residents conduct evaluations, you provide supervision (legally required) and quality oversight, the practice bills at full psychologist rates under your license. Each resident completes 25-30 evaluations per year while training toward independent licensure.",
-        "Hire 1-2 postdoctoral residents first, prove the model, then scale to 3-5. A testing-focused practice with 3 residents generating 75-90 evaluations per year at $2,000-4,000 each produces $150,000-360,000 in evaluation revenue with $150,000-210,000 in resident compensation, leaving $100,000-150,000 in practice margin before overhead.",
-        "Add master's-level therapists for therapy services. While you and your postdocs handle evaluations (the premium service), associate therapists handle therapy referrals at standard 60/40 or 70/30 splits. This creates a full-service practice that captures both testing and therapy revenue from the same referral sources.",
-        "Build a multi-site model if demand warrants. A testing centre with satellite offices in 2-3 locations can serve multiple school districts, physician networks, and legal markets simultaneously. Each location needs a supervising psychologist, testing rooms, and administrative support.",
-        "Consider a forensic psychology specialty practice. A group forensic practice conducting custody evaluations, competency assessments, and expert witness testimony can charge premium rates ($5,000-60,000+ per case) with higher profit margins than therapy-focused practices.",
-        "Maintain your digital product and content arms independently. The practice generates variable clinical revenue. Digital products (CE courses, templates, training programs) provide stable baseline income. Content and professional presentations generate referrals for the practice.",
-        "Build operational systems: multi-clinician EHR, standardised testing batteries per evaluation type, report templates, quality control review processes, and billing infrastructure. The administrative complexity of a multi-psychologist practice with testing services is significant."
+        {
+          "text": "Build a group psychology practice centred on testing and assessment services, the highest-margin clinical work. Hire postdoctoral residents (pre-independently-licensed psychologists completing supervised hours) who conduct evaluations under your supervision. Postdocs earn $50,000-70,000/yr while generating $150,000-250,000/yr in evaluation revenue, creating significant margin for the practice.",
+          "courage": { "people": 2, "money": 5, "business_commitment": 5 }
+        },
+        {
+          "text": "Structure the practice around the supervision pipeline: postdoctoral residents conduct evaluations, you provide supervision (legally required) and quality oversight, the practice bills at full psychologist rates under your license. Each resident completes 25-30 evaluations per year while training toward independent licensure.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Hire 1-2 postdoctoral residents first, prove the model, then scale to 3-5. A testing-focused practice with 3 residents generating 75-90 evaluations per year at $2,000-4,000 each produces $150,000-360,000 in evaluation revenue with $150,000-210,000 in resident compensation, leaving $100,000-150,000 in practice margin before overhead.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Add master's-level therapists for therapy services. While you and your postdocs handle evaluations (the premium service), associate therapists handle therapy referrals at standard 60/40 or 70/30 splits. This creates a full-service practice that captures both testing and therapy revenue from the same referral sources.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Build a multi-site model if demand warrants. A testing centre with satellite offices in 2-3 locations can serve multiple school districts, physician networks, and legal markets simultaneously. Each location needs a supervising psychologist, testing rooms, and administrative support.",
+          "courage": { "people": 3, "money": 5, "business_commitment": 5 }
+        },
+        {
+          "text": "Consider a forensic psychology specialty practice. A group forensic practice conducting custody evaluations, competency assessments, and expert witness testimony can charge premium rates ($5,000-60,000+ per case) with higher profit margins than therapy-focused practices.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Maintain your digital product and content arms independently. The practice generates variable clinical revenue. Digital products (CE courses, templates, training programs) provide stable baseline income. Content and professional presentations generate referrals for the practice.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build operational systems: multi-clinician EHR, standardised testing batteries per evaluation type, report templates, quality control review processes, and billing infrastructure. The administrative complexity of a multi-psychologist practice with testing services is significant.",
+          "courage": { "people": 0, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months from solo to functioning group practice with 2-4 psychologists or postdoctoral residents. Revenue benchmarks: solo practice ($150K-300K), 1-2 residents added ($250K-500K), 3-5 clinicians ($500K-1.5M), multi-site testing centre ($1M-5M+). Profit margins of 20-35% for therapy-focused practices, 30-45% for testing-focused practices.",
       "common_mistakes": [

@@ -41,13 +41,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Build 3-5 polished portfolio case studies targeting ONE specific industry, each showing problem-process-solution. If you have no paid clients yet, create spec redesigns of real brands (pick a local business with bad branding and redesign their identity as if hired). These double as portfolio pieces and content.",
-        "Set a minimum project fee of $2,500 and never negotiate below it. Chris Do: 'Reframe as how can we meet my minimum and give you what you want.' Jessica Hische notes logo pricing ranges from $1,000 to $60,000+, so the floor matters more than the ceiling.",
-        "Use the Overlap Method (Will Paterson): build freelance clients while still employed, quit only when side income consistently exceeds your salary for 3+ months. Aaron Draplin made more freelancing alongside his agency job at Cinco Design before going full-time solo.",
-        "Engage with 5 target companies on social media for 30+ days before sliding into DMs with a trial-basis offer. Post process work on Instagram/Behance to attract inbound. Ask every happy client: 'Do you know one person like you who would need something like what I did for you?'",
-        "Build a website on Squarespace or Webflow with curated case studies. Never use Fiverr or Upwork, where clients expect bottom-dollar pricing. A $5 Fiverr logo nets the seller $2.67/hr and businesses that start with Fiverr logos typically rebrand within 1-2 years at $800-5,000.",
-        "Learn contracts, NDAs, and how to scope a brief properly before taking paid work. Start invoice numbers at #00201, not #001, to avoid signalling inexperience (The Futur).",
-        "Integrate AI tools (Midjourney, Adobe Firefly, DALL-E) into your ideation workflow. AI-specialized freelancers command 25-60% higher rates (Upwork 2025-2026 data). Use AI for rapid concepting (20-30 concepts in the time it used to take for 3-4), but position yourself as the strategic thinker, not the production hand."
+        {
+          "text": "Build 3-5 polished portfolio case studies targeting ONE specific industry, each showing problem-process-solution. If you have no paid clients yet, create spec redesigns of real brands (pick a local business with bad branding and redesign their identity as if hired). These double as portfolio pieces and content.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Set a minimum project fee of $2,500 and never negotiate below it. Chris Do: 'Reframe as how can we meet my minimum and give you what you want.' Jessica Hische notes logo pricing ranges from $1,000 to $60,000+, so the floor matters more than the ceiling.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Use the Overlap Method (Will Paterson): build freelance clients while still employed, quit only when side income consistently exceeds your salary for 3+ months. Aaron Draplin made more freelancing alongside his agency job at Cinco Design before going full-time solo.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Engage with 5 target companies on social media for 30+ days before sliding into DMs with a trial-basis offer. Post process work on Instagram/Behance to attract inbound. Ask every happy client: 'Do you know one person like you who would need something like what I did for you?'",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a website on Squarespace or Webflow with curated case studies. Never use Fiverr or Upwork, where clients expect bottom-dollar pricing. A $5 Fiverr logo nets the seller $2.67/hr and businesses that start with Fiverr logos typically rebrand within 1-2 years at $800-5,000.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Learn contracts, NDAs, and how to scope a brief properly before taking paid work. Start invoice numbers at #00201, not #001, to avoid signalling inexperience (The Futur).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Integrate AI tools (Midjourney, Adobe Firefly, DALL-E) into your ideation workflow. AI-specialized freelancers command 25-60% higher rates (Upwork 2025-2026 data). Use AI for rapid concepting (20-30 concepts in the time it used to take for 3-4), but position yourself as the strategic thinker, not the production hand.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-6 months if you have solid design skills and a niche picked; 6-12 months if building skills from scratch. Will Paterson spent over a decade building craft before his agency. Aaron Draplin freelanced alongside his day job for years before going independent. Chris Do emphasizes that the first $100K comes from pricing discipline, not more hours.",
       "common_mistakes": [
@@ -89,13 +110,34 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Never pitch a retainer to a brand-new client. Wait until after a successful project when they are happiest with your work (Millo, Aventive Academy). The retainer conversation should feel like a natural next step, not a sales pitch.",
-        "Show clients a side-by-side comparison of what they spend on one-off projects vs what a retainer would cost. Millo: 'Frame it as their benefit, not yours.' A client spending $2,000/quarter on ad-hoc design work is better served by a $1,500/mo retainer with priority scheduling.",
-        "Define specific deliverables: '4 social media graphics, 2 email headers, and 1 landing page update per month' not 'ongoing design work'. Include value-adds like priority scheduling, 24-hour response times, and guaranteed availability (Resourceful Designer podcast).",
-        "Offer a design system subscription ($2,000-5,000/mo) as the modern retainer. Manage the client's brand system, templates, and asset library so their in-house team stays on-brand without needing you for every small request. This is higher-margin than hourly retainer work.",
-        "Start with a 3-month trial retainer at a small discount to reduce commitment anxiety. Build milestone-based invoicing for projects: 50% upfront, 25% at milestone, 25% on delivery.",
-        "Maintain 3+ lead generation channels simultaneously (referrals, social content, one outbound channel) so losing one retainer client never crashes your income.",
-        "Include a cancellation notice clause (30-60 days) and an overage rate for work beyond the agreed scope. Review the agreement every 3-6 months to adjust for added capabilities like motion graphics or web animations."
+        {
+          "text": "Never pitch a retainer to a brand-new client. Wait until after a successful project when they are happiest with your work (Millo, Aventive Academy). The retainer conversation should feel like a natural next step, not a sales pitch.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Show clients a side-by-side comparison of what they spend on one-off projects vs what a retainer would cost. Millo: 'Frame it as their benefit, not yours.' A client spending $2,000/quarter on ad-hoc design work is better served by a $1,500/mo retainer with priority scheduling.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Define specific deliverables: '4 social media graphics, 2 email headers, and 1 landing page update per month' not 'ongoing design work'. Include value-adds like priority scheduling, 24-hour response times, and guaranteed availability (Resourceful Designer podcast).",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer a design system subscription ($2,000-5,000/mo) as the modern retainer. Manage the client's brand system, templates, and asset library so their in-house team stays on-brand without needing you for every small request. This is higher-margin than hourly retainer work.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Start with a 3-month trial retainer at a small discount to reduce commitment anxiety. Build milestone-based invoicing for projects: 50% upfront, 25% at milestone, 25% on delivery.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Maintain 3+ lead generation channels simultaneously (referrals, social content, one outbound channel) so losing one retainer client never crashes your income.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Include a cancellation notice clause (30-60 days) and an overage rate for work beyond the agreed scope. Review the agreement every 3-6 months to adjust for added capabilities like motion graphics or web animations.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months after landing first project clients. Aim for 2-3 retainer clients providing $3,000-8,000/mo combined. Designers maintaining 40-60% of revenue from repeat clients experience significantly more predictable income (ManyRequests 2026 data).",
       "common_mistakes": [
@@ -137,12 +179,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Identify your most-requested service and package it with fixed scope, fixed price, and fixed timeline. For graphic designers, the natural productized offer is the Brand Identity Package: logo + brand guide + 3 collateral pieces for a fixed price ($3,497-10,000). Chris Do: 'The brand identity package is the most systematizable high-value design service.'",
-        "Shift from pricing your time to pricing the client's outcome. Use Chris Do's five-step value conversation: (1) Desired Outcome, (2) Success Metrics, (3) Quantify Value, (4) Price Anchor at 10-20% of projected value, (5) Verbal Confirmation. A rebrand for a company doing $500K/yr that expects 15% revenue lift from better positioning = $75K value = $7,500-15,000 anchor.",
-        "Create standardised onboarding docs, pre-built brand guide templates, mockup systems, and presentation frameworks so delivery is repeatable. Build it so a junior designer could follow the system and produce 80% of the output.",
-        "Offer a Brand-in-a-Day intensive ($3,000-7,500): a full-day working session that produces a complete brand direction (strategy + 2-3 logo concepts + color/type system). Fabian Geyrhalter (featured on The Futur) teaches this 24-hour brand build framework.",
-        "Build project management systems (Notion/Trello) with clear milestones so clients self-serve status updates. Document every process so you could hand the delivery process to a contractor and it would still work.",
-        "Consider the DesignJoy subscription model: unlimited design requests, one active job at a time, fixed monthly fee ($2,500-5,000/mo). Brett Williams generates $1M ARR solo with this model, managing 20-25 clients while working 6 hours/day."
+        {
+          "text": "Identify your most-requested service and package it with fixed scope, fixed price, and fixed timeline. For graphic designers, the natural productized offer is the Brand Identity Package: logo + brand guide + 3 collateral pieces for a fixed price ($3,497-10,000). Chris Do: 'The brand identity package is the most systematizable high-value design service.'",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Shift from pricing your time to pricing the client's outcome. Use Chris Do's five-step value conversation: (1) Desired Outcome, (2) Success Metrics, (3) Quantify Value, (4) Price Anchor at 10-20% of projected value, (5) Verbal Confirmation. A rebrand for a company doing $500K/yr that expects 15% revenue lift from better positioning = $75K value = $7,500-15,000 anchor.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Create standardised onboarding docs, pre-built brand guide templates, mockup systems, and presentation frameworks so delivery is repeatable. Build it so a junior designer could follow the system and produce 80% of the output.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a Brand-in-a-Day intensive ($3,000-7,500): a full-day working session that produces a complete brand direction (strategy + 2-3 logo concepts + color/type system). Fabian Geyrhalter (featured on The Futur) teaches this 24-hour brand build framework.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Build project management systems (Notion/Trello) with clear milestones so clients self-serve status updates. Document every process so you could hand the delivery process to a contractor and it would still work.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Consider the DesignJoy subscription model: unlimited design requests, one active job at a time, fixed monthly fee ($2,500-5,000/mo). Brett Williams generates $1M ARR solo with this model, managing 20-25 clients while working 6 hours/day.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to systematise your most popular service into a repeatable package. Brett Williams built DesignJoy's subscription model after years of custom client work. The key is having delivered the same type of project 10+ times before packaging it.",
       "common_mistakes": [
@@ -184,12 +244,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Pick ONE platform and post consistently for 6+ months before adding a second. Will Paterson built 851K YouTube subscribers by focusing exclusively on logo design process videos, critiques, and tutorials before expanding.",
-        "Create spec redesigns and before/after case studies as content. These double as portfolio pieces, lead magnets, and trust-builders. Show the strategic thinking behind design decisions, not just the final output.",
-        "Share behind-the-scenes process videos, design breakdowns, and client case studies. Will Paterson on the Aventive Academy podcast: 'Business owners can leverage content creation to attract premium clients, increase rates, and supercharge their businesses.'",
-        "Dedicate 10-20% of your time to consistent content creation. Chris Do built The Futur (2.5M subscribers) by giving away his pricing and business knowledge for free, which became a bigger business than his $80M design agency.",
-        "Use content to establish expertise in your niche vertical, not to showcase random skills. A video titled 'How I redesigned a brewery's brand identity and helped them increase shelf sales 30%' outperforms 'Watch me design a logo in Illustrator.'",
-        "Build an email list from day one with a lead magnet (free brand checklist, design audit template, or brand strategy worksheet). Premium clients who consume 10+ pieces of your content arrive pre-sold."
+        {
+          "text": "Pick ONE platform and post consistently for 6+ months before adding a second. Will Paterson built 851K YouTube subscribers by focusing exclusively on logo design process videos, critiques, and tutorials before expanding.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create spec redesigns and before/after case studies as content. These double as portfolio pieces, lead magnets, and trust-builders. Show the strategic thinking behind design decisions, not just the final output.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Share behind-the-scenes process videos, design breakdowns, and client case studies. Will Paterson on the Aventive Academy podcast: 'Business owners can leverage content creation to attract premium clients, increase rates, and supercharge their businesses.'",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Dedicate 10-20% of your time to consistent content creation. Chris Do built The Futur (2.5M subscribers) by giving away his pricing and business knowledge for free, which became a bigger business than his $80M design agency.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Use content to establish expertise in your niche vertical, not to showcase random skills. A video titled 'How I redesigned a brewery's brand identity and helped them increase shelf sales 30%' outperforms 'Watch me design a logo in Illustrator.'",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build an email list from day one with a lead magnet (free brand checklist, design audit template, or brand strategy worksheet). Premium clients who consume 10+ pieces of your content arrive pre-sold.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months of consistent weekly posting before content generates meaningful inbound leads. Will Paterson grew for years before his channel became a primary client acquisition channel. Chris Do posted educational content for 3+ years before The Futur overtook Blind agency revenue.",
       "common_mistakes": [
@@ -230,12 +308,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Start with ONE small digital product: a Canva template pack, brand guide template, or social media template kit priced at $27-97. Sell on Creative Market, Etsy, or Gumroad first to access existing buyer traffic, then migrate to your own site.",
-        "Package the frameworks and templates you already use in client work into sellable products. Your brand questionnaire template, your presentation framework, your social media template system: these are products waiting to be packaged.",
-        "Create a course teaching your design process or niche skill on Skillshare or Teachable. Design courses with practical, project-based content get 240% more enrollments than theory-heavy courses. Price tiered: $97-197 (self-paced), $270-500 (with community), $500-800 (with live access).",
-        "Build font families if you have lettering skills. Fonts sell for $20-200+ per license and generate $200-2,000/mo per product with minimal ongoing effort. Jessica Hische and Aaron Draplin both generate significant passive revenue from type design.",
-        "Use your content audience as the distribution channel. Launch to your email list first, collect testimonials, then optimise the sales page for organic/SEO traffic. Pinterest drives significant passive traffic for design templates.",
-        "Price with intention: $5 templates attract bargain hunters, $27-97 templates attract serious buyers. Social media template packs ($17-47), brand guide templates ($47-97), comprehensive design courses ($197-800). Top Canva template sellers report $1,000-10,000/mo."
+        {
+          "text": "Start with ONE small digital product: a Canva template pack, brand guide template, or social media template kit priced at $27-97. Sell on Creative Market, Etsy, or Gumroad first to access existing buyer traffic, then migrate to your own site.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Package the frameworks and templates you already use in client work into sellable products. Your brand questionnaire template, your presentation framework, your social media template system: these are products waiting to be packaged.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a course teaching your design process or niche skill on Skillshare or Teachable. Design courses with practical, project-based content get 240% more enrollments than theory-heavy courses. Price tiered: $97-197 (self-paced), $270-500 (with community), $500-800 (with live access).",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build font families if you have lettering skills. Fonts sell for $20-200+ per license and generate $200-2,000/mo per product with minimal ongoing effort. Jessica Hische and Aaron Draplin both generate significant passive revenue from type design.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Use your content audience as the distribution channel. Launch to your email list first, collect testimonials, then optimise the sales page for organic/SEO traffic. Pinterest drives significant passive traffic for design templates.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Price with intention: $5 templates attract bargain hunters, $27-97 templates attract serious buyers. Social media template packs ($17-47), brand guide templates ($47-97), comprehensive design courses ($197-800). Top Canva template sellers report $1,000-10,000/mo.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "2-4 weeks to create first template product. 2-3 months to build a course. 6-12 months to reach $1,000-3,000/mo in passive digital product income. Creator Katya Varbanova built a seven-figure template business. Aaron Draplin's Field Notes (co-founded 2007) grew from a self-initiated side project into a standalone product company.",
       "common_mistakes": [
@@ -276,14 +372,38 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Only consider agency when you have several core clients on contract AND plenty of incoming leads you are turning away. Aventive Academy: 'The best way to grow is to start hiring for a few hours here and there, and gradually increase as your business grows.'",
-        "Start with a 'floating agency' model: build a roster of 20+ vetted freelance contractors before you need them. Bring in contractors only when demand requires it. Most designers start by hiring a virtual assistant first, then a production designer (Aventive Academy).",
-        "Your first design hire should be a production designer who executes within your systems, not a creative equal. Keep creative direction yourself. Chris Do ran Blind with this model: he sold and directed, the team executed. Document every process so work can execute without you.",
-        "Shift language from 'I' to 'we' across all platforms before hiring anyone. This positions you as a studio from day one and makes the transition seamless for clients.",
-        "Treat every project as a 'hot potato' (The Futur). Outsource delivery immediately, focus only on sales, strategy, creative direction, and quality control. If you are still doing production work at agency scale, you have a job, not a business.",
-        "Build retainers as the agency's financial foundation. Project work funds growth, retainers fund stability. Aim for 50-60% of revenue from recurring retainer clients.",
-        "Set a minimum client revenue threshold ($5,000+ per project or $2,000+/mo retainer) to filter prospects. At agency scale, saying no to small projects is essential for profitability.",
-        "Build at least 3 diversified lead channels: referrals (existing clients), organic (content/SEO), and one outbound channel (LinkedIn, partnerships, or strategic alliances with complementary agencies)."
+        {
+          "text": "Only consider agency when you have several core clients on contract AND plenty of incoming leads you are turning away. Aventive Academy: 'The best way to grow is to start hiring for a few hours here and there, and gradually increase as your business grows.'",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Start with a 'floating agency' model: build a roster of 20+ vetted freelance contractors before you need them. Bring in contractors only when demand requires it. Most designers start by hiring a virtual assistant first, then a production designer (Aventive Academy).",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Your first design hire should be a production designer who executes within your systems, not a creative equal. Keep creative direction yourself. Chris Do ran Blind with this model: he sold and directed, the team executed. Document every process so work can execute without you.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Shift language from 'I' to 'we' across all platforms before hiring anyone. This positions you as a studio from day one and makes the transition seamless for clients.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Treat every project as a 'hot potato' (The Futur). Outsource delivery immediately, focus only on sales, strategy, creative direction, and quality control. If you are still doing production work at agency scale, you have a job, not a business.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Build retainers as the agency's financial foundation. Project work funds growth, retainers fund stability. Aim for 50-60% of revenue from recurring retainer clients.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Set a minimum client revenue threshold ($5,000+ per project or $2,000+/mo retainer) to filter prospects. At agency scale, saying no to small projects is essential for profitability.",
+          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Build at least 3 diversified lead channels: referrals (existing clients), organic (content/SEO), and one outbound channel (LinkedIn, partnerships, or strategic alliances with complementary agencies).",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months from solo-with-contractors to a functioning agency with 3-5 team members. Aventive Academy documents designers running 6-figure agencies working only 15 hours/week once systems are in place. Chris Do built Blind over 23 years into an $80M billing operation. Brett Williams chose the opposite path: solo with DesignJoy at $1M ARR, proving agency is a choice, not a requirement.",
       "common_mistakes": [

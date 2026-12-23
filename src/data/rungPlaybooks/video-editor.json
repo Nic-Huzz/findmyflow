@@ -125,13 +125,34 @@
         "Bought Premiere Pro, After Effects, Audition, and 4 plugin packs before my first client. Spent $2K on tools I barely used. DaVinci Resolve free would have covered everything for the first year. (Pattern: gear acquisition syndrome)"
       ],
       "actions": [
-        "Pick one format niche (short-form social, YouTube long-form, corporate/brand, music videos, wedding) instead of positioning as a generalist. Specialisation commands 30-50% higher rates than generalists (Pixflow 2026 rate survey).",
-        "Build a 60-90 second showreel leading with your strongest 6-8 seconds, your niche headline, and turnaround time. The reel is your trailer; individual project pages are the full episodes (Vimeo portfolio guide).",
-        "Create 3-5 spec portfolio pieces by re-editing existing creator or brand content. Parker Walbeck's 'free-to-fee' method: shoot/edit for free until the work attracts paying clients, then charge between your 'very happy' and 'extremely happy' price range.",
-        "Execute the Free Edit Audition: find a mid-sized creator (10K-100K subscribers) whose content is good but editing is weak, re-edit a 60-second clip from their latest video with dynamic captions, sound effects, and clean cuts, and send it directly. Conversion rate is 40-60% after 4-6 free edits (EditBuddy 2026).",
-        "Run the 10-a-day outreach system: find 10 businesses or creators daily posting weak video, send personalised pitch with one specific observation about how their editing could improve.",
-        "Set up niche-specific profiles on Upwork, Fiverr, and Contra. Expect 20-40 tailored proposals before landing the first paid client. Simultaneously join creator Discord servers and r/NewTubers for warm leads.",
-        "Build a focused 3-4 tool AI stack (e.g. Descript for transcripts, CapCut for quick social cuts, Frame.io for review) and name it in your pitch. Clients hire editors who articulate their tools, not generalists who list everything (BeGig 2026)."
+        {
+          "text": "Pick one format niche (short-form social, YouTube long-form, corporate/brand, music videos, wedding) instead of positioning as a generalist. Specialisation commands 30-50% higher rates than generalists (Pixflow 2026 rate survey).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a 60-90 second showreel leading with your strongest 6-8 seconds, your niche headline, and turnaround time. The reel is your trailer; individual project pages are the full episodes (Vimeo portfolio guide).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create 3-5 spec portfolio pieces by re-editing existing creator or brand content. Parker Walbeck's 'free-to-fee' method: shoot/edit for free until the work attracts paying clients, then charge between your 'very happy' and 'extremely happy' price range.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Execute the Free Edit Audition: find a mid-sized creator (10K-100K subscribers) whose content is good but editing is weak, re-edit a 60-second clip from their latest video with dynamic captions, sound effects, and clean cuts, and send it directly. Conversion rate is 40-60% after 4-6 free edits (EditBuddy 2026).",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Run the 10-a-day outreach system: find 10 businesses or creators daily posting weak video, send personalised pitch with one specific observation about how their editing could improve.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Set up niche-specific profiles on Upwork, Fiverr, and Contra. Expect 20-40 tailored proposals before landing the first paid client. Simultaneously join creator Discord servers and r/NewTubers for warm leads.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a focused 3-4 tool AI stack (e.g. Descript for transcripts, CapCut for quick social cuts, Frame.io for review) and name it in your pitch. Clients hire editors who articulate their tools, not generalists who list everything (BeGig 2026).",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-6 weeks with daily outreach. Parker Walbeck's students report first paid client within 2-4 weeks of consistent daily outreach. The free edit audition strategy typically converts in 4-6 attempts.",
       "common_mistakes": [
@@ -215,12 +236,30 @@
         "Spent hours on email and Slack threads about revisions because I didn't use Frame.io. When I switched to timecoded review links, revision cycles dropped from 4 rounds average to 1.5. The client said 'why didn't we start with this?' (Pattern: manual revision chaos)"
       ],
       "actions": [
-        "After delivering 2-3 successful videos for a creator, propose a named monthly package: 'The Content Engine: 4 long-form videos + 8 social cutdowns/month for $2,500' beats 'I can keep editing for you'.",
-        "Quote packages not hours. Frame as outcomes: '4 retention-edited YouTube videos/month' not '20 hours of editing'. Include 2 revision rounds per deliverable and charge for additional rounds.",
-        "Target YouTube creators uploading weekly. The YouTube retainer is the gold standard for video editors: a single creator paying $1,500-$3,500/month for consistent weekly edits creates predictable recurring income.",
-        "Build a branded delivery workflow using Frame.io for timecoded client feedback. Export rough cuts directly from Premiere Pro, send review links, and import client comments as timeline markers. This cuts revision cycles by 50% and becomes a retention moat.",
-        "Raise rates every 3-5 clients. If prospects consistently say yes, you are underpriced. Established YouTube editors report $5,000-$8,000/month per channel for full-time editing (Ireland Boys YouTube channel benchmark).",
-        "Target 3 retainer clients at $1,500-$3,500/month to create a stable $4,500-$10,500/month baseline. Request referrals at peak client happiness right after delivering a video that performs well."
+        {
+          "text": "After delivering 2-3 successful videos for a creator, propose a named monthly package: 'The Content Engine: 4 long-form videos + 8 social cutdowns/month for $2,500' beats 'I can keep editing for you'.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Quote packages not hours. Frame as outcomes: '4 retention-edited YouTube videos/month' not '20 hours of editing'. Include 2 revision rounds per deliverable and charge for additional rounds.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Target YouTube creators uploading weekly. The YouTube retainer is the gold standard for video editors: a single creator paying $1,500-$3,500/month for consistent weekly edits creates predictable recurring income.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a branded delivery workflow using Frame.io for timecoded client feedback. Export rough cuts directly from Premiere Pro, send review links, and import client comments as timeline markers. This cuts revision cycles by 50% and becomes a retention moat.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Raise rates every 3-5 clients. If prospects consistently say yes, you are underpriced. Established YouTube editors report $5,000-$8,000/month per channel for full-time editing (Ireland Boys YouTube channel benchmark).",
+          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+        },
+        {
+          "text": "Target 3 retainer clients at $1,500-$3,500/month to create a stable $4,500-$10,500/month baseline. Request referrals at peak client happiness right after delivering a video that performs well.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months from first freelance project to 3 stable retainers. YouTube editors with strong free edit auditions often convert their first retainer within 4-8 weeks of project work. The key inflection point is landing your second retainer, which typically comes via referral from client number one.",
       "common_mistakes": [
@@ -309,12 +348,30 @@
         "Spent 4 months building the 'perfect' intake system with 12 Zapier automations and a custom Notion dashboard. Meanwhile, revenue was flat because I did zero sales during the build phase. A Google Form + Trello board would have worked for the first 10 clients. (Pattern: systems over-engineering before product-market fit)"
       ],
       "actions": [
-        "Create named, published packages with fixed scope, fixed price, and defined turnaround. Use a 3-tier structure: e.g. Starter (4 short-form clips/month, $495), Growth (4 long-form + 8 shorts, $1,995), Scale (8 long-form + 16 shorts + thumbnails, $3,995). Position the middle tier as the obvious choice.",
-        "Build a standardised pipeline: single upload link (Google Drive or Dropbox with folder templates), reusable brand kit per client (intro/outro, fonts, colour palette, music library), defined delivery cadence, 2-revision policy. Use Frame.io for all client reviews.",
-        "Price on client outcomes and value delivered, not production hours. As AI tools make you more efficient (Descript for rough cuts, CapCut for social cutdowns), retain efficiency gains as profit margin. Never pass AI-driven speed gains to the client as discounts.",
-        "Offer annual prepayment option (10-15% discount) to smooth cash flow and reduce churn. This is the productized service playbook from companies like Vidchops ($495-$995/mo) and Video Husky ($549-$2,749/mo across 4 tiers).",
-        "Cap at 4-5 clients per editor seat to maintain quality. Build SOPs for every recurring deliverable so the system works without you being the bottleneck on every edit.",
-        "Separate short-form and long-form packages rather than mixing them. Short-form productized services (Tasty Edits model: $80-$95 per clip, 2-day turnaround) are fundamentally different from long-form retainer packages."
+        {
+          "text": "Create named, published packages with fixed scope, fixed price, and defined turnaround. Use a 3-tier structure: e.g. Starter (4 short-form clips/month, $495), Growth (4 long-form + 8 shorts, $1,995), Scale (8 long-form + 16 shorts + thumbnails, $3,995). Position the middle tier as the obvious choice.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a standardised pipeline: single upload link (Google Drive or Dropbox with folder templates), reusable brand kit per client (intro/outro, fonts, colour palette, music library), defined delivery cadence, 2-revision policy. Use Frame.io for all client reviews.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Price on client outcomes and value delivered, not production hours. As AI tools make you more efficient (Descript for rough cuts, CapCut for social cutdowns), retain efficiency gains as profit margin. Never pass AI-driven speed gains to the client as discounts.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer annual prepayment option (10-15% discount) to smooth cash flow and reduce churn. This is the productized service playbook from companies like Vidchops ($495-$995/mo) and Video Husky ($549-$2,749/mo across 4 tiers).",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Cap at 4-5 clients per editor seat to maintain quality. Build SOPs for every recurring deliverable so the system works without you being the bottleneck on every edit.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Separate short-form and long-form packages rather than mixing them. Short-form productized services (Tasty Edits model: $80-$95 per clip, 2-day turnaround) are fundamentally different from long-form retainer packages.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months to systematise delivery after establishing retainers. The key milestone is documenting every step of your editing workflow into an SOP that someone else could follow. Vidchops, Video Husky, and similar productized services took 12-18 months to reach stable recurring revenue after launch.",
       "common_mistakes": [
@@ -397,11 +454,26 @@
         "Had 50K subscribers but only 200 email subscribers because I never mentioned a lead magnet or newsletter. When I launched my course, I had almost no one to launch to because YouTube subscribers don't get your emails. (Pattern: audience without owned distribution)"
       ],
       "actions": [
-        "Start a YouTube channel breaking down your editing process, creative decisions, and the psychology behind cuts. Hayden Hillier-Smith's approach: 'Really love the art for the art, not because you can make money.' Share genuine craft passion, not just tutorials.",
-        "Let client work directly inform educational content. Hayden's rule: 'For me to talk about editing on YouTube, I should still be editing on projects.' Before-after breakdowns, case studies, and decision-making walkthroughs from real client work are the highest-value content.",
-        "Pick one platform (YouTube is the natural home for video editors) and publish consistently for 6+ months before expanding. Jordan Orme built to 1.2M subscribers by combining editing tutorials with behind-the-scenes content from real projects.",
-        "Create content that demonstrates your unique editing philosophy, not just software tutorials. Hayden teaches the Kuleshov Effect, Harmon Circle, and 'Pope in the Pool' storytelling devices. Jordan teaches retention editing and emotional pacing. The philosophy differentiates you from thousands of 'how to use Premiere Pro' channels.",
-        "Build an email list from day one using lead magnets: free LUT packs, sample project files, preset packs, or editing checklists. The email list is the asset that monetises at Rung 5; YouTube subscribers alone are not enough."
+        {
+          "text": "Start a YouTube channel breaking down your editing process, creative decisions, and the psychology behind cuts. Hayden Hillier-Smith's approach: 'Really love the art for the art, not because you can make money.' Share genuine craft passion, not just tutorials.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Let client work directly inform educational content. Hayden's rule: 'For me to talk about editing on YouTube, I should still be editing on projects.' Before-after breakdowns, case studies, and decision-making walkthroughs from real client work are the highest-value content.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Pick one platform (YouTube is the natural home for video editors) and publish consistently for 6+ months before expanding. Jordan Orme built to 1.2M subscribers by combining editing tutorials with behind-the-scenes content from real projects.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create content that demonstrates your unique editing philosophy, not just software tutorials. Hayden teaches the Kuleshov Effect, Harmon Circle, and 'Pope in the Pool' storytelling devices. Jordan teaches retention editing and emotional pacing. The philosophy differentiates you from thousands of 'how to use Premiere Pro' channels.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an email list from day one using lead magnets: free LUT packs, sample project files, preset packs, or editing checklists. The email list is the asset that monetises at Rung 5; YouTube subscribers alone are not enough.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-18 months to build a meaningful audience. Jordan Orme grew to 1.2M subscribers over several years of consistent publishing. Hayden built his audience alongside his editing career with Logan Paul, then leveraged it for his own channel. The minimum viable audience for launching a digital product is approximately 5,000-10,000 engaged YouTube subscribers and 1,000+ email subscribers.",
       "common_mistakes": [
@@ -490,12 +562,30 @@
         "Launched on a random Tuesday with no email sequence, no countdown, no social proof. Sold 11 copies. Second launch with a 2-week email runway, 3 student testimonials, and a 48-hour early-bird window sold 87 copies. Same product, completely different result. (Pattern: launch without campaign infrastructure)"
       ],
       "actions": [
-        "Survey your audience for specific pain points before building anything. The highest-converting products solve problems your free content diagnoses but does not fully resolve.",
-        "Start with low-ticket digital assets ($15-$50): LUT packs, colour grading presets, transition packs, sound effect libraries, motion graphics templates. Peter McKinnon sells LUT packs at $15-$20 and Lightroom presets from $20-$40, with a master bundle at $115. All one-time purchases, no subscription.",
-        "Sell on marketplaces (Envato, Motion Array at 70% royalty, Gumroad) alongside your own store. With 20-50 template files, Motion Array creators average $410/month vs Envato's $290/month.",
-        "Create a comprehensive course teaching your editing methodology and decision-making psychology ($297-$997). Include raw footage and project files for students to practice with. Hayden's Edit Like An Artist is $400, Parker's Full-Time Filmmaker is $997, Jordan's Editing Formula is premium-priced. Choose lifetime access over subscription for primary course.",
-        "Build a private community (Discord, Circle) for students as a value-add and feedback loop. The community becomes a source of testimonials, case studies, and future product ideas.",
-        "Layer revenue streams: low-ticket presets/LUTs ($15-$50) for volume, mid-ticket courses ($297-$997) for core revenue, high-ticket cohort/mentorship ($1,500-$3,000) for premium. Peter McKinnon runs 16 products with $0 recurring, proving the one-time purchase model works at scale with audience."
+        {
+          "text": "Survey your audience for specific pain points before building anything. The highest-converting products solve problems your free content diagnoses but does not fully resolve.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Start with low-ticket digital assets ($15-$50): LUT packs, colour grading presets, transition packs, sound effect libraries, motion graphics templates. Peter McKinnon sells LUT packs at $15-$20 and Lightroom presets from $20-$40, with a master bundle at $115. All one-time purchases, no subscription.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Sell on marketplaces (Envato, Motion Array at 70% royalty, Gumroad) alongside your own store. With 20-50 template files, Motion Array creators average $410/month vs Envato's $290/month.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a comprehensive course teaching your editing methodology and decision-making psychology ($297-$997). Include raw footage and project files for students to practice with. Hayden's Edit Like An Artist is $400, Parker's Full-Time Filmmaker is $997, Jordan's Editing Formula is premium-priced. Choose lifetime access over subscription for primary course.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a private community (Discord, Circle) for students as a value-add and feedback loop. The community becomes a source of testimonials, case studies, and future product ideas.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Layer revenue streams: low-ticket presets/LUTs ($15-$50) for volume, mid-ticket courses ($297-$997) for core revenue, high-ticket cohort/mentorship ($1,500-$3,000) for premium. Peter McKinnon runs 16 products with $0 recurring, proving the one-time purchase model works at scale with audience.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to create and launch first digital product after audience is established. LUT packs and preset packs can be created in 1-2 weeks. A comprehensive course takes 2-4 months of production. The critical prerequisite is an engaged audience (minimum 5,000 YouTube subscribers and 1,000 email subscribers) to launch to.",
       "common_mistakes": [
@@ -591,13 +681,34 @@
         "Tried to run the agency, the YouTube channel, the course community, AND the template marketplace all at once. Revenue grew 20% but I worked 2x the hours and was miserable. Paused the channel and templates for 6 months to focus purely on agency operations. Revenue grew 40% with less total work. (Pattern: simultaneous growth engines)"
       ],
       "actions": [
-        "Document every step of your editing workflow into a written SOP before hiring anyone. A 50-page editor SOP makes editors interchangeable on any account. Without documented processes, adding people multiplies chaos.",
-        "First hire: a junior editor to handle rough cuts, primary assembly, and high-volume versioning while you manage clients, creative direction, and QC review. Junior editors are the engine room; senior editors build the story from their assembled pieces.",
-        "Cap at no more than 4 clients per editor to maintain quality and prevent burnout. Scale by adding editor seats, not by overloading existing ones.",
-        "Charge agency rates at 2-3x freelance rates because you sell a team, accountability, QC layers, and project management, not one person's time. A single editor + PM retainer runs $5,000-$10,000/month; senior + junior + PM runs $9,000-$16,000/month.",
-        "Build dedicated QC review into every delivery. At well-run agencies, every video passes through a QC reviewer who checks timeline errors, audio sync, colour consistency, caption accuracy, branding compliance, and pacing before the client sees it.",
-        "Use AI-assisted tools (auto-captioning, Opus Clip for long-to-short repurposing, Descript for transcript-based rough cuts) to multiply per-editor capacity without adding headcount. This is where AI becomes pure leverage.",
-        "White-label additional services (thumbnails, motion graphics, YouTube strategy, podcast editing) to increase deal size per client without building all capabilities in-house."
+        {
+          "text": "Document every step of your editing workflow into a written SOP before hiring anyone. A 50-page editor SOP makes editors interchangeable on any account. Without documented processes, adding people multiplies chaos.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "First hire: a junior editor to handle rough cuts, primary assembly, and high-volume versioning while you manage clients, creative direction, and QC review. Junior editors are the engine room; senior editors build the story from their assembled pieces.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Cap at no more than 4 clients per editor to maintain quality and prevent burnout. Scale by adding editor seats, not by overloading existing ones.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Charge agency rates at 2-3x freelance rates because you sell a team, accountability, QC layers, and project management, not one person's time. A single editor + PM retainer runs $5,000-$10,000/month; senior + junior + PM runs $9,000-$16,000/month.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Build dedicated QC review into every delivery. At well-run agencies, every video passes through a QC reviewer who checks timeline errors, audio sync, colour consistency, caption accuracy, branding compliance, and pacing before the client sees it.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Use AI-assisted tools (auto-captioning, Opus Clip for long-to-short repurposing, Descript for transcript-based rough cuts) to multiply per-editor capacity without adding headcount. This is where AI becomes pure leverage.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "White-label additional services (thumbnails, motion graphics, YouTube strategy, podcast editing) to increase deal size per client without building all capabilities in-house.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months to transition from solo productised service to a functioning agency with 2-3 editors. First hire should follow having at least 2-3 retainer clients generating $8,000+/month. The critical milestone is your first successful client delivery where you did zero editing yourself, only creative direction and QC.",
       "common_mistakes": [

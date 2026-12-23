@@ -44,12 +44,30 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Pick your species and niche. Dog training is 90% of the market, but within it: puppy basics, reactive/aggressive behaviour, sport/agility, service dog prep, or breed-specific. Reactive dog specialists charge 2-3x standard rates. Puppy trainers have the most consistent pipeline (new puppies every day, every year).",
-        "Get one credential that proves competence. CPDT-KA ($425 exam, 300 hours experience required) is the industry gold standard. If you lack hours, start with Karen Pryor Academy Dog Trainer Comprehensive ($999) or QC Pet Studies online. Certification is not legally required, but it is the trust signal that separates you from every person who 'grew up with dogs.'",
-        "Start filming every session from day one. Before/after transformation videos are the single most powerful marketing asset in animal training. Film the reactive dog lunging on Day 1, then the calm loose-leash walk on Day 30. This portfolio sells better than any ad. Use consistent camera angles and lighting.",
-        "Set up your Google Business Profile immediately. 'Dog trainer near me' is how most clients find you. Add your training methods, service area, photos of real sessions, and start collecting reviews. 50+ Google reviews with specific behaviour mentions and city names outranks every competitor without them.",
-        "Post your first 5 clients on social media. Instagram Reels and TikTok of reactive dog transformations generate the highest inbound DMs in this niche. One compelling before/after video can book you out for weeks. Post 3-5 times per week consistently.",
-        "Tell every veterinary clinic, pet store, dog walker, and groomer within 10 miles that you are taking private clients. Vet referrals are the highest-trust acquisition channel in animal training. Leave business cards and offer a free 15-minute consult for any referral."
+        {
+          "text": "Pick your species and niche. Dog training is 90% of the market, but within it: puppy basics, reactive/aggressive behaviour, sport/agility, service dog prep, or breed-specific. Reactive dog specialists charge 2-3x standard rates. Puppy trainers have the most consistent pipeline (new puppies every day, every year).",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Get one credential that proves competence. CPDT-KA ($425 exam, 300 hours experience required) is the industry gold standard. If you lack hours, start with Karen Pryor Academy Dog Trainer Comprehensive ($999) or QC Pet Studies online. Certification is not legally required, but it is the trust signal that separates you from every person who 'grew up with dogs.'",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Start filming every session from day one. Before/after transformation videos are the single most powerful marketing asset in animal training. Film the reactive dog lunging on Day 1, then the calm loose-leash walk on Day 30. This portfolio sells better than any ad. Use consistent camera angles and lighting.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Set up your Google Business Profile immediately. 'Dog trainer near me' is how most clients find you. Add your training methods, service area, photos of real sessions, and start collecting reviews. 50+ Google reviews with specific behaviour mentions and city names outranks every competitor without them.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Post your first 5 clients on social media. Instagram Reels and TikTok of reactive dog transformations generate the highest inbound DMs in this niche. One compelling before/after video can book you out for weeks. Post 3-5 times per week consistently.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Tell every veterinary clinic, pet store, dog walker, and groomer within 10 miles that you are taking private clients. Vet referrals are the highest-trust acquisition channel in animal training. Leave business cards and offer a free 15-minute consult for any referral.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "4-12 weeks to first paying private clients. 3-6 months to fill a weekly schedule of 15-20 sessions ($3-6K/month). The trigger for leaving employed work: when your waitlist for private sessions exceeds 2 weeks.",
       "common_mistakes": [
@@ -97,12 +115,30 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Stop selling individual sessions. Start selling named outcomes. Package 4-8 sessions into a structured program: 'Puppy Foundations' (6 sessions, $600), 'Reactive Dog Reset' (8 sessions, $1,200), 'Off-Leash Freedom' (10 sessions, $1,500). The name signals the result, not the time.",
-        "Build a structured intake assessment. Every new client fills out a behaviour questionnaire, then you do a 30-minute evaluation. This positions you as a diagnostician who prescribes a training plan, not a session-by-session worker. Charge $75-150 for the evaluation and apply it toward the package price.",
-        "Add board-and-train as your high-ticket offer. The dog stays with you for 2-6 weeks while you train foundational behaviours. This is the unique high-ticket model in animal training: $1,500-5,000 per dog in suburban markets, $2,500-8,000 in urban. Even two board-and-train clients per month adds $36-96K/year.",
-        "Include homework and owner coaching in every package. The dog learns the behaviour with you; the owner must learn to maintain it at home. Package a handover session, written instructions, and a 2-week follow-up call. This solves the biggest complaint about board-and-train: 'The dog was great when it came back, then went back to old habits.'",
-        "Require upfront payment or 50% deposit for all packages. Session-by-session clients cancel, postpone, and get inconsistent results. Package buyers commit, follow through, and generate better transformation stories for your portfolio.",
-        "Create a 'graduation video' for every package completion. Film the dog performing the trained behaviours at the final session. Send it to the owner (they share it on social media) and ask permission to use it in your marketing. This turns every happy client into a referral engine."
+        {
+          "text": "Stop selling individual sessions. Start selling named outcomes. Package 4-8 sessions into a structured program: 'Puppy Foundations' (6 sessions, $600), 'Reactive Dog Reset' (8 sessions, $1,200), 'Off-Leash Freedom' (10 sessions, $1,500). The name signals the result, not the time.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a structured intake assessment. Every new client fills out a behaviour questionnaire, then you do a 30-minute evaluation. This positions you as a diagnostician who prescribes a training plan, not a session-by-session worker. Charge $75-150 for the evaluation and apply it toward the package price.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Add board-and-train as your high-ticket offer. The dog stays with you for 2-6 weeks while you train foundational behaviours. This is the unique high-ticket model in animal training: $1,500-5,000 per dog in suburban markets, $2,500-8,000 in urban. Even two board-and-train clients per month adds $36-96K/year.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Include homework and owner coaching in every package. The dog learns the behaviour with you; the owner must learn to maintain it at home. Package a handover session, written instructions, and a 2-week follow-up call. This solves the biggest complaint about board-and-train: 'The dog was great when it came back, then went back to old habits.'",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Require upfront payment or 50% deposit for all packages. Session-by-session clients cancel, postpone, and get inconsistent results. Package buyers commit, follow through, and generate better transformation stories for your portfolio.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a 'graduation video' for every package completion. Film the dog performing the trained behaviours at the final session. Send it to the owner (they share it on social media) and ask permission to use it in your marketing. This turns every happy client into a referral engine.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger: when you notice you repeat the same first 3-4 sessions with every new puppy or reactive dog. That repeating structure IS your package.",
       "common_mistakes": [
@@ -152,12 +188,30 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Take your proven puppy package curriculum and run it as a group class: 6 dogs and their owners, once a week for 6 weeks. 'Puppy School' at $200/dog x 6 dogs = $1,200 per cohort vs $600 for one private package. Same material, 2x the revenue in the same time.",
-        "Find a venue. Dog training group classes need indoor space (bad weather, distractions) with enough room for 6-10 dogs. Rent from a community hall, church basement, pet store, or dog daycare during off-hours. Some trainers run outdoor classes in parks during good weather for zero venue cost.",
-        "Create a class calendar tied to demand cycles. Puppy classes fill fastest in January-February (holiday puppies) and May-June (spring puppies). Reactive dog classes sell year-round. Run 2-4 cohorts at a time, staggered starts, so there is always a class enrolling.",
-        "Structure each class: 15 min demonstration, 20 min guided practice (each owner works with their dog), 10 min socialisation, 15 min Q&A. The peer learning effect is real: owners learn from watching other dogs and from each other's questions. Dog socialisation IS part of the product.",
-        "Keep offering private packages and board-and-train at premium rates (2-3x the per-head group price). Group classes become your volume play that builds your brand and feeds referrals. Private and board-and-train remain your premium play for serious behaviour cases.",
-        "Run a free 'Puppy Social Hour' once a month at a local park or pet store. This is not a class; it is a lead generation event. Puppy owners come for free socialisation, see your expertise, and sign up for the paid 6-week program. One free event can fill your next 2-3 cohorts."
+        {
+          "text": "Take your proven puppy package curriculum and run it as a group class: 6 dogs and their owners, once a week for 6 weeks. 'Puppy School' at $200/dog x 6 dogs = $1,200 per cohort vs $600 for one private package. Same material, 2x the revenue in the same time.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Find a venue. Dog training group classes need indoor space (bad weather, distractions) with enough room for 6-10 dogs. Rent from a community hall, church basement, pet store, or dog daycare during off-hours. Some trainers run outdoor classes in parks during good weather for zero venue cost.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a class calendar tied to demand cycles. Puppy classes fill fastest in January-February (holiday puppies) and May-June (spring puppies). Reactive dog classes sell year-round. Run 2-4 cohorts at a time, staggered starts, so there is always a class enrolling.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Structure each class: 15 min demonstration, 20 min guided practice (each owner works with their dog), 10 min socialisation, 15 min Q&A. The peer learning effect is real: owners learn from watching other dogs and from each other's questions. Dog socialisation IS part of the product.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Keep offering private packages and board-and-train at premium rates (2-3x the per-head group price). Group classes become your volume play that builds your brand and feeds referrals. Private and board-and-train remain your premium play for serious behaviour cases.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Run a free 'Puppy Social Hour' once a month at a local park or pet store. This is not a class; it is a lead generation event. Puppy owners come for free socialisation, see your expertise, and sign up for the paid 6-week program. One free event can fill your next 2-3 cohorts.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 months to design, find a venue, and launch first group cohort. Most trainers can run 3-6 cohorts simultaneously once established. 8 dogs at $200 each, 4 cohorts running = $6,400/month from group classes alone, with private packages and board-and-train on top.",
       "common_mistakes": [
@@ -206,12 +260,30 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Pick YouTube as your primary platform. Dog training content is searcher-friendly and evergreen: 'how to stop puppy biting', 'leash reactive dog training', 'how to teach recall.' Zak George built 3.7M subscribers by solving these exact problems. McCann Dogs built 1.65M subscribers and drives 90% of their $2.4M revenue through YouTube.",
-        "Film one video per week solving the exact problems your clients ask about. Every question a client asks in a session is a video topic. 'My puppy bites my hands' becomes 'How to Stop Puppy Biting in 5 Days.' Your clients are your content calendar.",
-        "Use your before/after transformation videos as the hook. Open every video with the dramatic 'before' clip (lunging, barking, pulling), then show the calm 'after.' This is the most compelling content format in animal training and it converts viewers to clients.",
-        "Create a lead magnet: a free 'Puppy Survival Guide' PDF or '5-Day Reactive Dog Challenge' email sequence that requires email signup. Build your email list from day one. This list is what makes Rung 5 (membership) and Rung 6 (certification) possible.",
-        "Cross-post short clips to Instagram Reels and TikTok. The same training demonstration that is a 10-minute YouTube tutorial becomes a 30-second Reel showing the transformation. TikTok and Reels drive discovery; YouTube drives depth and trust.",
-        "Keep running in-person services while building content. Content generates zero revenue for months but builds the audience that makes everything else scale. McCann Dogs ran in-person classes for 30+ years before YouTube made them a global brand."
+        {
+          "text": "Pick YouTube as your primary platform. Dog training content is searcher-friendly and evergreen: 'how to stop puppy biting', 'leash reactive dog training', 'how to teach recall.' Zak George built 3.7M subscribers by solving these exact problems. McCann Dogs built 1.65M subscribers and drives 90% of their $2.4M revenue through YouTube.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Film one video per week solving the exact problems your clients ask about. Every question a client asks in a session is a video topic. 'My puppy bites my hands' becomes 'How to Stop Puppy Biting in 5 Days.' Your clients are your content calendar.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your before/after transformation videos as the hook. Open every video with the dramatic 'before' clip (lunging, barking, pulling), then show the calm 'after.' This is the most compelling content format in animal training and it converts viewers to clients.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create a lead magnet: a free 'Puppy Survival Guide' PDF or '5-Day Reactive Dog Challenge' email sequence that requires email signup. Build your email list from day one. This list is what makes Rung 5 (membership) and Rung 6 (certification) possible.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Cross-post short clips to Instagram Reels and TikTok. The same training demonstration that is a 10-minute YouTube tutorial becomes a 30-second Reel showing the transformation. TikTok and Reels drive discovery; YouTube drives depth and trust.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Keep running in-person services while building content. Content generates zero revenue for months but builds the audience that makes everything else scale. McCann Dogs ran in-person classes for 30+ years before YouTube made them a global brand.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000+ subscribers and meaningful inbound leads. YouTube education channels grow slower but more sustainably than entertainment. Zak George started in 2006 and built over years. McCann Dogs leveraged 40 years of in-person expertise to accelerate their YouTube growth. The payoff: once your content ranks, it generates leads 24/7 without additional effort.",
       "common_mistakes": [
@@ -260,12 +332,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Create an online training membership ($27-97/month) that combines self-paced video courses, live weekly Q&A sessions, and a community of dog owners. Fenzi Dog Sports Academy proves the model: $3.5-6M revenue, 45,000-80,000 active subscribers, with a tiered gold/silver/bronze access system.",
-        "Seed the membership with your existing curriculum. Your group class recordings (Rung 3) and YouTube content (Rung 4) form the library. Package them into structured courses: 'Puppy Foundations Course', 'Reactive Dog Recovery Program', 'Off-Leash Mastery.' Add live weekly Q&A as the differentiator from free YouTube content.",
-        "Use Fenzi's proven tiered model: Gold ($260/course, submit videos for personalised feedback from you), Silver ($130/course, ask questions in community forum), Bronze ($65/course, watch-only access to all materials including Gold and Silver discussions). This scales your time while serving different price points.",
-        "Launch to your email list first. Susan Garrett launched Recallers in 2008 and has run it continuously since, building thousands of graduates. Even 500 email subscribers can produce 25-50 founding members. The founding cohort provides testimonials and feedback to improve the product.",
-        "Add a self-paced flagship course as the entry point. Record your best group program as a polished online course (Teachable, Thinkific, Kajabi) priced at $97-497. Susan Garrett's Home School the Dog program is $297 for four months. This becomes the gateway to the membership.",
-        "Create monthly content drops and seasonal challenges ('January Recall Challenge', 'Summer Socialisation Series') to keep the membership feeling alive and reduce churn. Dog training has natural seasonal hooks that other niches lack."
+        {
+          "text": "Create an online training membership ($27-97/month) that combines self-paced video courses, live weekly Q&A sessions, and a community of dog owners. Fenzi Dog Sports Academy proves the model: $3.5-6M revenue, 45,000-80,000 active subscribers, with a tiered gold/silver/bronze access system.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Seed the membership with your existing curriculum. Your group class recordings (Rung 3) and YouTube content (Rung 4) form the library. Package them into structured courses: 'Puppy Foundations Course', 'Reactive Dog Recovery Program', 'Off-Leash Mastery.' Add live weekly Q&A as the differentiator from free YouTube content.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Use Fenzi's proven tiered model: Gold ($260/course, submit videos for personalised feedback from you), Silver ($130/course, ask questions in community forum), Bronze ($65/course, watch-only access to all materials including Gold and Silver discussions). This scales your time while serving different price points.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch to your email list first. Susan Garrett launched Recallers in 2008 and has run it continuously since, building thousands of graduates. Even 500 email subscribers can produce 25-50 founding members. The founding cohort provides testimonials and feedback to improve the product.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Add a self-paced flagship course as the entry point. Record your best group program as a polished online course (Teachable, Thinkific, Kajabi) priced at $97-497. Susan Garrett's Home School the Dog program is $297 for four months. This becomes the gateway to the membership.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create monthly content drops and seasonal challenges ('January Recall Challenge', 'Summer Socialisation Series') to keep the membership feeling alive and reduce churn. Dog training has natural seasonal hooks that other niches lack.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 1,000+ email subscribers. Reaching $5K/month recurring typically takes 6-12 months of active membership building. Susan Garrett built DogsThat over 15+ years into a multi-program ecosystem. Fenzi Dog Sports Academy scaled to $3.5-6M by serving the dog sports niche specifically. The key is consistency and community, not perfection at launch.",
       "common_mistakes": [
@@ -316,12 +406,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your training methodology into a replicable system. What is YOUR method for diagnosing behaviour? YOUR framework for building a training plan? YOUR process for the owner handover? This is your intellectual property. Victoria Stilwell built the Victoria Stilwell Academy around her positive reinforcement methodology. Karen Pryor built an empire around clicker training.",
-        "Build a 'Train the Trainer' certification program ($2,000-6,600 per trainee) that teaches other trainers your method. Include: behaviour assessment framework, session delivery scripts, owner communication templates, business setup guide, and marketing playbook. Karen Pryor Academy charges $5,600-6,600 for their Dog Trainer Professional program.",
-        "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their client outcomes, and use those results to market the full-price program. Victoria Stilwell's VSA graduates gain access to the VSPDT brand and the global trainer search engine, which drives clients to them.",
-        "Create a branded trainer network. Victoria Stilwell's VSPDT model licenses her brand to certified graduates, who tap into the Victoria Stilwell name for credibility, reach, and client referrals. This creates ongoing value beyond the initial certification and justifies annual renewal fees.",
-        "Consider the franchise model for maximum scale. Tip Top K9 averages $612K gross revenue per franchise location. Zoom Room, Bark Busters, and others have proven the dog training franchise model. Your curriculum, brand, and systems become the franchise package.",
-        "Alternatively, license your curriculum to existing dog training facilities, shelters, and pet stores. Institutional licensing ($5K-50K/year) can be more scalable than individual certifications. Shelters that want to offer training classes will pay for a proven curriculum rather than developing their own."
+        {
+          "text": "Document your training methodology into a replicable system. What is YOUR method for diagnosing behaviour? YOUR framework for building a training plan? YOUR process for the owner handover? This is your intellectual property. Victoria Stilwell built the Victoria Stilwell Academy around her positive reinforcement methodology. Karen Pryor built an empire around clicker training.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a 'Train the Trainer' certification program ($2,000-6,600 per trainee) that teaches other trainers your method. Include: behaviour assessment framework, session delivery scripts, owner communication templates, business setup guide, and marketing playbook. Karen Pryor Academy charges $5,600-6,600 for their Dog Trainer Professional program.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their client outcomes, and use those results to market the full-price program. Victoria Stilwell's VSA graduates gain access to the VSPDT brand and the global trainer search engine, which drives clients to them.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a branded trainer network. Victoria Stilwell's VSPDT model licenses her brand to certified graduates, who tap into the Victoria Stilwell name for credibility, reach, and client referrals. This creates ongoing value beyond the initial certification and justifies annual renewal fees.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Consider the franchise model for maximum scale. Tip Top K9 averages $612K gross revenue per franchise location. Zoom Room, Bark Busters, and others have proven the dog training franchise model. Your curriculum, brand, and systems become the franchise package.",
+          "courage": { "people": 4, "money": 5, "business_commitment": 5 }
+        },
+        {
+          "text": "Alternatively, license your curriculum to existing dog training facilities, shelters, and pet stores. Institutional licensing ($5K-50K/year) can be more scalable than individual certifications. Shelters that want to offer training classes will pay for a proven curriculum rather than developing their own.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 50+ certified trainers typically takes 2-3 years. Karen Pryor Academy has been running for decades. Victoria Stilwell's academy and trainer network took years to build. Tip Top K9 grew to 19+ franchise locations averaging $612K each. The franchise route is faster to scale but requires more infrastructure.",
       "common_mistakes": [

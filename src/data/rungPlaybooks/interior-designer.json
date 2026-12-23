@@ -42,12 +42,30 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Build 3-5 portfolio case studies showing before/after transformations with the design rationale behind each decision. If you lack paid projects, offer to redesign a friend's room for free or create detailed concept boards for real spaces you photograph. Include floor plans, mood boards, and the final result in every case study.",
-        "Set up trade accounts immediately. Manufacturers like Arteriors, Visual Comfort, Four Hands, and Surya offer 30-50% off list price to credentialed designers. Apply through Procurist or directly with manufacturers. The 2023 ASID report shows the most common designer markup band is 20-35% over net trade. This is your hidden revenue engine from day one.",
-        "Start with e-design to build volume and cash flow while employed. A flat-fee e-design package ($399-800 per room) includes a mood board, floor plan, and curated shopping list. At $500 per room, 10 rooms per month generates $5,000 in design fees alone, before any procurement markup. Use Roomwork, DesignFiles, or Morpholio to deliver remotely.",
-        "Build relationships with 3-5 real estate agents for staging referrals. Home staging pays $1,500-5,000/month per property and uses the same design skills. Stagers working with just 2-3 agents can generate $40,000-80,000/year in staging income alone (Home Staging Institute data).",
-        "Pick a niche: residential mid-market, luxury, commercial, hospitality, or staging. Specialists command 20-40% higher rates than generalists. A designer known as 'the person who makes 1,200-sqft apartments feel like 2,000 sqft' wins over 'I do interior design.'",
-        "Create an Instagram portfolio and post process content (not just finished rooms). Show fabric selection decisions, before/after reveals, floor plan sketches, and trade show finds. Interior design is inherently visual, making Instagram and Pinterest the natural acquisition channels."
+        {
+          "text": "Build 3-5 portfolio case studies showing before/after transformations with the design rationale behind each decision. If you lack paid projects, offer to redesign a friend's room for free or create detailed concept boards for real spaces you photograph. Include floor plans, mood boards, and the final result in every case study.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Set up trade accounts immediately. Manufacturers like Arteriors, Visual Comfort, Four Hands, and Surya offer 30-50% off list price to credentialed designers. Apply through Procurist or directly with manufacturers. The 2023 ASID report shows the most common designer markup band is 20-35% over net trade. This is your hidden revenue engine from day one.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Start with e-design to build volume and cash flow while employed. A flat-fee e-design package ($399-800 per room) includes a mood board, floor plan, and curated shopping list. At $500 per room, 10 rooms per month generates $5,000 in design fees alone, before any procurement markup. Use Roomwork, DesignFiles, or Morpholio to deliver remotely.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Build relationships with 3-5 real estate agents for staging referrals. Home staging pays $1,500-5,000/month per property and uses the same design skills. Stagers working with just 2-3 agents can generate $40,000-80,000/year in staging income alone (Home Staging Institute data).",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick a niche: residential mid-market, luxury, commercial, hospitality, or staging. Specialists command 20-40% higher rates than generalists. A designer known as 'the person who makes 1,200-sqft apartments feel like 2,000 sqft' wins over 'I do interior design.'",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create an Instagram portfolio and post process content (not just finished rooms). Show fabric selection decisions, before/after reveals, floor plan sketches, and trade show finds. Interior design is inherently visual, making Instagram and Pinterest the natural acquisition channels.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "3-6 months if starting with e-design alongside employment. 6-12 months to replace employed income through a mix of e-design clients, staging, and in-person projects. The overlap method (freelancing while employed) is critical because interior design projects have long lead times of 2-6 months from engagement to completion.",
       "common_mistakes": [
@@ -90,13 +108,34 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "After completing a successful room or home project, propose an ongoing retainer to manage seasonal refreshes, new purchases, and design oversight. Frame it as: 'Most of my clients find they need design guidance 3-4 times per year for new spaces, holiday styling, or furniture replacements. A monthly retainer gives you priority access and prevents expensive mistakes.'",
-        "Offer a retainer-plus-procurement model: a fixed monthly design fee ($1,500-3,000) plus a 10-15% procurement fee on all purchases made through your trade accounts. This aligns your incentive to find great products (you earn more when clients buy through you) while giving clients predictable design costs.",
-        "Target property developers, Airbnb hosts with multiple properties, and real estate investors for retainer relationships. A developer with 3-4 projects per year needs a designer on call. Airbnb hosts need seasonal refreshes and damage replacement. These clients have ongoing needs that naturally suit retainers.",
-        "Build a staging retainer with 2-3 real estate agents. Instead of per-property pricing, offer a monthly retainer covering a set number of stagings. An agent listing 3-4 homes per month at $1,500 per staging generates a predictable $4,500-6,000/month retainer.",
-        "Create a VIP client program with perks: priority scheduling, exclusive trade access, annual design reviews, and first access to sample sales and trade events. Position the retainer as membership in an exclusive service tier.",
-        "Maintain your e-design pipeline alongside retainer clients. E-design provides volume and cash flow stability. Retainer income provides predictability. The combination protects against the feast-or-famine cycle that destroys most interior design businesses.",
-        "Include a 60-day cancellation clause and quarterly scope reviews. Interior design needs fluctuate seasonally, and transparent scope management prevents resentment on both sides."
+        {
+          "text": "After completing a successful room or home project, propose an ongoing retainer to manage seasonal refreshes, new purchases, and design oversight. Frame it as: 'Most of my clients find they need design guidance 3-4 times per year for new spaces, holiday styling, or furniture replacements. A monthly retainer gives you priority access and prevents expensive mistakes.'",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a retainer-plus-procurement model: a fixed monthly design fee ($1,500-3,000) plus a 10-15% procurement fee on all purchases made through your trade accounts. This aligns your incentive to find great products (you earn more when clients buy through you) while giving clients predictable design costs.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Target property developers, Airbnb hosts with multiple properties, and real estate investors for retainer relationships. A developer with 3-4 projects per year needs a designer on call. Airbnb hosts need seasonal refreshes and damage replacement. These clients have ongoing needs that naturally suit retainers.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build a staging retainer with 2-3 real estate agents. Instead of per-property pricing, offer a monthly retainer covering a set number of stagings. An agent listing 3-4 homes per month at $1,500 per staging generates a predictable $4,500-6,000/month retainer.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a VIP client program with perks: priority scheduling, exclusive trade access, annual design reviews, and first access to sample sales and trade events. Position the retainer as membership in an exclusive service tier.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Maintain your e-design pipeline alongside retainer clients. E-design provides volume and cash flow stability. Retainer income provides predictability. The combination protects against the feast-or-famine cycle that destroys most interior design businesses.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Include a 60-day cancellation clause and quarterly scope reviews. Interior design needs fluctuate seasonally, and transparent scope management prevents resentment on both sides.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months after completing 5-10 successful projects. The goal is 2-4 retainer clients generating $4,000-12,000/month in combined retainer fees, plus procurement revenue on top. Property developers and staging agents convert to retainers fastest because they have recurring, predictable design needs.",
       "common_mistakes": [
@@ -136,12 +175,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Package your most-requested service into a fixed-scope, fixed-price offering. The natural productized offer for interior designers is the E-Design Package: mood board + floor plan + 3D rendering + curated shopping list for a fixed price ($799-1,999 per room), delivered in 10-14 business days. This is the same deliverable set Havenly sells at $159-499 but positioned as premium with your personal brand.",
-        "Create a Design-in-a-Day intensive ($3,500-7,500): spend a full day with the client, make all major design decisions on-site, leave with a complete design plan and shopping list. This compresses a 4-6 week process into one high-energy day and commands premium pricing for the speed and decisiveness.",
-        "Build a standardised onboarding system: client questionnaire, style quiz, room measurement template, budget worksheet, and design brief template. Document every step so a junior designer could follow the system. Without SOPs, you cannot delegate at the agency rung.",
-        "Offer a Home Staging Package with fixed pricing tied to property size: studio/1BR ($1,500), 2BR ($2,500), 3BR ($3,500), 4BR+ ($5,000). Include consultation, furniture plan, procurement, and installation. Fixed staging pricing is easier for real estate agents to approve than hourly billing.",
-        "Launch a virtual design subscription modeled on DesignJoy: unlimited design requests, one active room at a time, fixed monthly fee ($1,500-3,000/mo). This works for clients with ongoing needs (Airbnb hosts, small developers) who want on-demand design access without per-project scoping.",
-        "Price for the client's outcome, not your hours. A $1,200 e-design package that generates $40,000 in furniture purchases through your trade account earns you $1,200 + $12,000 (at 30% markup) = $13,200 total. The design fee is the door opener; procurement is the profit engine."
+        {
+          "text": "Package your most-requested service into a fixed-scope, fixed-price offering. The natural productized offer for interior designers is the E-Design Package: mood board + floor plan + 3D rendering + curated shopping list for a fixed price ($799-1,999 per room), delivered in 10-14 business days. This is the same deliverable set Havenly sells at $159-499 but positioned as premium with your personal brand.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a Design-in-a-Day intensive ($3,500-7,500): spend a full day with the client, make all major design decisions on-site, leave with a complete design plan and shopping list. This compresses a 4-6 week process into one high-energy day and commands premium pricing for the speed and decisiveness.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a standardised onboarding system: client questionnaire, style quiz, room measurement template, budget worksheet, and design brief template. Document every step so a junior designer could follow the system. Without SOPs, you cannot delegate at the agency rung.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a Home Staging Package with fixed pricing tied to property size: studio/1BR ($1,500), 2BR ($2,500), 3BR ($3,500), 4BR+ ($5,000). Include consultation, furniture plan, procurement, and installation. Fixed staging pricing is easier for real estate agents to approve than hourly billing.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch a virtual design subscription modeled on DesignJoy: unlimited design requests, one active room at a time, fixed monthly fee ($1,500-3,000/mo). This works for clients with ongoing needs (Airbnb hosts, small developers) who want on-demand design access without per-project scoping.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Price for the client's outcome, not your hours. A $1,200 e-design package that generates $40,000 in furniture purchases through your trade account earns you $1,200 + $12,000 (at 30% markup) = $13,200 total. The design fee is the door opener; procurement is the profit engine.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 months to systematise your most popular service. E-design packages are the fastest to productize because the deliverables are naturally bounded. Design-in-a-Day intensives require having completed at least 20+ projects to develop the decisive speed that justifies the premium.",
       "common_mistakes": [
@@ -181,12 +238,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Pick Instagram or YouTube as your primary platform and post consistently for 6+ months. Interior design is one of the most visual content-friendly careers. Before/after room reveals, design decision breakdowns, and trade show tours are inherently engaging. Amber Lewis (Amber Interiors, 1.4M Instagram) built a media empire from design content.",
-        "Create before/after reveal content from every project. Show the empty or outdated room, then the transformation. Include the design rationale: why you chose that sofa, why the rug anchors the space, what the colour palette communicates. This educates potential clients while showcasing your work.",
-        "Share trade secrets that demonstrate expertise without giving away your competitive advantage: how to mix high and low price points, the 60-30-10 colour rule, common layout mistakes in open floor plans. Bobby Berk built mainstream recognition by making design accessible on Queer Eye, then monetised that audience through product lines and his design firm.",
-        "Build an email list with a lead magnet: free room planning checklist, design style quiz, or seasonal trend report. Interior design email lists convert exceptionally well because subscribers are actively planning a project and self-selecting into your style.",
-        "Document your process, not just your results. 'Watch me design a living room from blank walls' videos outperform 'look at this finished room' posts because they demonstrate the thinking that justifies premium pricing. Process content positions you as an expert; portfolio content positions you as a vendor.",
-        "Use Pinterest strategically. Interior design Pinterest pins have a 6-12 month content lifespan versus Instagram's 24-48 hours. Create boards organised by room type, style, and colour palette. Pinterest drives significant passive traffic to design services and digital products."
+        {
+          "text": "Pick Instagram or YouTube as your primary platform and post consistently for 6+ months. Interior design is one of the most visual content-friendly careers. Before/after room reveals, design decision breakdowns, and trade show tours are inherently engaging. Amber Lewis (Amber Interiors, 1.4M Instagram) built a media empire from design content.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Create before/after reveal content from every project. Show the empty or outdated room, then the transformation. Include the design rationale: why you chose that sofa, why the rug anchors the space, what the colour palette communicates. This educates potential clients while showcasing your work.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Share trade secrets that demonstrate expertise without giving away your competitive advantage: how to mix high and low price points, the 60-30-10 colour rule, common layout mistakes in open floor plans. Bobby Berk built mainstream recognition by making design accessible on Queer Eye, then monetised that audience through product lines and his design firm.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build an email list with a lead magnet: free room planning checklist, design style quiz, or seasonal trend report. Interior design email lists convert exceptionally well because subscribers are actively planning a project and self-selecting into your style.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Document your process, not just your results. 'Watch me design a living room from blank walls' videos outperform 'look at this finished room' posts because they demonstrate the thinking that justifies premium pricing. Process content positions you as an expert; portfolio content positions you as a vendor.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Use Pinterest strategically. Interior design Pinterest pins have a 6-12 month content lifespan versus Instagram's 24-48 hours. Create boards organised by room type, style, and colour palette. Pinterest drives significant passive traffic to design services and digital products.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-12 months of consistent posting before content generates meaningful inbound leads. Amber Lewis posted consistently for years before Amber Interiors became a household name. Interior design content compounds because project timelines are long: a follower who discovers you today may not need a designer for 6-18 months, but when they do, you are top of mind.",
       "common_mistakes": [
@@ -226,12 +301,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Start with a low-ticket digital product: room planning templates, style guide PDFs, or mood board kits priced at $19-97. These can be created in 1-2 weeks using tools you already use (Canva, SketchUp, Morpholio) and sold on your website or Etsy. Interior design templates are evergreen products with minimal maintenance.",
-        "Create an e-design DIY course teaching homeowners to design their own rooms ($97-497). Structure it as: style discovery, space planning, colour palette, furniture selection, accessorising, and common mistakes. This is the productized version of your e-design service for clients who cannot afford custom design.",
-        "Package your business knowledge into courses for aspiring designers: how to set up trade accounts, pricing strategies, client onboarding systems, and procurement management. Amber Interiors offers online courses teaching design skills. The designer-to-designer education market is smaller but higher-margin.",
-        "Create a digital staging toolkit for real estate agents: printable checklists, pre-made mood boards by property type, virtual staging templates, and a furniture sourcing guide ($97-297). Agents are a large, identifiable audience with a clear pain point and willingness to pay.",
-        "Launch to your email list first, then optimise for evergreen organic traffic. Pinterest and SEO drive significant passive traffic for interior design digital products. A well-optimised pin linking to a $47 room planning template can generate $200-500/month in passive sales.",
-        "Price with intention. $5 templates attract bargain hunters. $47-197 templates attract serious buyers who will also hire you for custom work. Your digital products should function as the entry point to your service ecosystem: template buyer becomes e-design client becomes full-service client."
+        {
+          "text": "Start with a low-ticket digital product: room planning templates, style guide PDFs, or mood board kits priced at $19-97. These can be created in 1-2 weeks using tools you already use (Canva, SketchUp, Morpholio) and sold on your website or Etsy. Interior design templates are evergreen products with minimal maintenance.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Create an e-design DIY course teaching homeowners to design their own rooms ($97-497). Structure it as: style discovery, space planning, colour palette, furniture selection, accessorising, and common mistakes. This is the productized version of your e-design service for clients who cannot afford custom design.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Package your business knowledge into courses for aspiring designers: how to set up trade accounts, pricing strategies, client onboarding systems, and procurement management. Amber Interiors offers online courses teaching design skills. The designer-to-designer education market is smaller but higher-margin.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a digital staging toolkit for real estate agents: printable checklists, pre-made mood boards by property type, virtual staging templates, and a furniture sourcing guide ($97-297). Agents are a large, identifiable audience with a clear pain point and willingness to pay.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch to your email list first, then optimise for evergreen organic traffic. Pinterest and SEO drive significant passive traffic for interior design digital products. A well-optimised pin linking to a $47 room planning template can generate $200-500/month in passive sales.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Price with intention. $5 templates attract bargain hunters. $47-197 templates attract serious buyers who will also hire you for custom work. Your digital products should function as the entry point to your service ecosystem: template buyer becomes e-design client becomes full-service client.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 weeks to create first template product. 2-3 months to build a comprehensive course. 6-12 months to reach $1,000-5,000/mo in digital product income. The timeline compresses significantly if you already have an email list of 1,000+ subscribers from the content rung.",
       "common_mistakes": [
@@ -271,14 +364,38 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Only scale to a studio or agency when you have more project inquiries than you can serve and your productized systems are documented. Melissa Galt recommends tying hiring to 80% utilisation: when you are consistently turning away work, it is time to hire, not before.",
-        "Your first hire should be a junior designer or design assistant who executes within your systems, not a creative equal. Keep creative direction and client relationships yourself. Document your mood board process, vendor lists, procurement workflow, and installation coordination so the junior can follow the system.",
-        "Start with a 'floating studio' model: a roster of 3-5 vetted freelance contractors (junior designer, 3D renderer, procurement coordinator, installer) you deploy per project. Only convert to employees when project volume justifies the overhead.",
-        "Build the studio brand separately from your personal content brand. The studio handles client delivery. Your personal brand powers content, digital products, and lead generation. Bobby Berk maintained his personal brand while building Bobby Berk Interiors & Design as a separate entity with its own team.",
-        "Shift to procurement-heavy projects at the agency level. A studio managing $500,000 in annual furnishing procurement at 30% markup generates $150,000 in procurement profit alone, before any design fees. This is why the most profitable interior design firms are procurement machines with design talent, not design firms that happen to buy furniture.",
-        "Set minimum project sizes ($15,000+ design fee or $50,000+ total project value) to filter prospects. At studio scale, small projects consume disproportionate management overhead.",
-        "Maintain your digital product and content arms as independent revenue streams. The studio model has variable revenue tied to project cycles. Digital products provide stable baseline income. Content generates the leads that feed the studio pipeline.",
-        "Build relationships with contractors, architects, and developers for referral partnerships. At the agency level, your highest-value clients come through professional referral networks, not Instagram."
+        {
+          "text": "Only scale to a studio or agency when you have more project inquiries than you can serve and your productized systems are documented. Melissa Galt recommends tying hiring to 80% utilisation: when you are consistently turning away work, it is time to hire, not before.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Your first hire should be a junior designer or design assistant who executes within your systems, not a creative equal. Keep creative direction and client relationships yourself. Document your mood board process, vendor lists, procurement workflow, and installation coordination so the junior can follow the system.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Start with a 'floating studio' model: a roster of 3-5 vetted freelance contractors (junior designer, 3D renderer, procurement coordinator, installer) you deploy per project. Only convert to employees when project volume justifies the overhead.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build the studio brand separately from your personal content brand. The studio handles client delivery. Your personal brand powers content, digital products, and lead generation. Bobby Berk maintained his personal brand while building Bobby Berk Interiors & Design as a separate entity with its own team.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 4 }
+        },
+        {
+          "text": "Shift to procurement-heavy projects at the agency level. A studio managing $500,000 in annual furnishing procurement at 30% markup generates $150,000 in procurement profit alone, before any design fees. This is why the most profitable interior design firms are procurement machines with design talent, not design firms that happen to buy furniture.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Set minimum project sizes ($15,000+ design fee or $50,000+ total project value) to filter prospects. At studio scale, small projects consume disproportionate management overhead.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Maintain your digital product and content arms as independent revenue streams. The studio model has variable revenue tied to project cycles. Digital products provide stable baseline income. Content generates the leads that feed the studio pipeline.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Build relationships with contractors, architects, and developers for referral partnerships. At the agency level, your highest-value clients come through professional referral networks, not Instagram.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "12-24 months from solo to functioning studio with 2-4 team members. Revenue benchmarks: Tier 1 (Solo + Assistant) $100K-250K, Tier 2 (Studio with junior + PM) $400K-900K, Tier 3 (Full design firm) $1.5M-4M+. Profit margins of 15-30% net are achievable at the studio level with disciplined procurement management.",
       "common_mistakes": [

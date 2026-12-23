@@ -36,12 +36,30 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Pick one subject and one student type (e.g. 'SAT math for high schoolers' or 'conversational Spanish for adults'). Niche selection determines your ceiling. Test prep pays 2-5x general subjects.",
-        "Sign up on 2-3 tutoring platforms (Wyzant, Preply, Tutor.com, Outschool, or italki for languages). Set initial rates 10-20% below market average to attract first students and build reviews.",
-        "Complete your first 10 sessions and collect 5-star reviews. Reviews are your storefront on platforms. One tutor built 14 regular weekly students in 5 months starting from zero.",
-        "Create a one-page 'results document' showing what students can expect: 'I helped 8 students raise their SAT math score by 80+ points in 3 months.' This becomes your positioning.",
-        "After 10+ platform sessions with strong reviews, begin taking direct bookings. Tell satisfied students: 'I also work directly at a better rate for both of us.' This avoids the 25-33% platform commission.",
-        "Tell every parent, friend, and former colleague you now tutor. Parent word-of-mouth is the highest-converting acquisition channel in tutoring. Ask your first 5 happy clients for referrals explicitly."
+        {
+          "text": "Pick one subject and one student type (e.g. 'SAT math for high schoolers' or 'conversational Spanish for adults'). Niche selection determines your ceiling. Test prep pays 2-5x general subjects.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+        },
+        {
+          "text": "Sign up on 2-3 tutoring platforms (Wyzant, Preply, Tutor.com, Outschool, or italki for languages). Set initial rates 10-20% below market average to attract first students and build reviews.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Complete your first 10 sessions and collect 5-star reviews. Reviews are your storefront on platforms. One tutor built 14 regular weekly students in 5 months starting from zero.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a one-page 'results document' showing what students can expect: 'I helped 8 students raise their SAT math score by 80+ points in 3 months.' This becomes your positioning.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "After 10+ platform sessions with strong reviews, begin taking direct bookings. Tell satisfied students: 'I also work directly at a better rate for both of us.' This avoids the 25-33% platform commission.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Tell every parent, friend, and former colleague you now tutor. Parent word-of-mouth is the highest-converting acquisition channel in tutoring. Ask your first 5 happy clients for referrals explicitly.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "4-12 weeks to first paying student on a platform; 3-5 months to 10+ regular weekly students ($2-5K/month)",
       "common_mistakes": [
@@ -89,12 +107,30 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Stop selling individual sessions and start selling outcomes. Package 10-20 sessions into a named program: 'SAT 200-Point Jump' (20 sessions, $2,500) or '90-Day Conversational Fluency' (24 sessions, $1,800). The name signals a result, not a time block.",
-        "Build a diagnostic assessment that identifies exactly where each student needs work. This positions you as an expert who prescribes a learning path, not a tutor who follows the student's homework.",
-        "Include supplementary materials in every package: practice worksheets, video explanations of common mistakes, progress trackers. This increases perceived value and makes students feel supported between sessions.",
-        "Raise rates and require upfront payment or deposits (50% upfront, 50% at midpoint). Package buyers are more committed and get better results, which generates better testimonials.",
-        "Create a simple intake form and onboarding process. When a new student signs up, they complete a diagnostic, receive a personalised learning plan, and know exactly what to expect. This professionalism justifies premium pricing.",
-        "Target parents of high-stakes students (exam years, college applications, struggling learners). These clients have urgency and budget. Premium test prep packages ($2-8K) exist because the stakes justify the investment."
+        {
+          "text": "Stop selling individual sessions and start selling outcomes. Package 10-20 sessions into a named program: 'SAT 200-Point Jump' (20 sessions, $2,500) or '90-Day Conversational Fluency' (24 sessions, $1,800). The name signals a result, not a time block.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a diagnostic assessment that identifies exactly where each student needs work. This positions you as an expert who prescribes a learning path, not a tutor who follows the student's homework.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Include supplementary materials in every package: practice worksheets, video explanations of common mistakes, progress trackers. This increases perceived value and makes students feel supported between sessions.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Raise rates and require upfront payment or deposits (50% upfront, 50% at midpoint). Package buyers are more committed and get better results, which generates better testimonials.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a simple intake form and onboarding process. When a new student signs up, they complete a diagnostic, receive a personalised learning plan, and know exactly what to expect. This professionalism justifies premium pricing.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Target parents of high-stakes students (exam years, college applications, struggling learners). These clients have urgency and budget. Premium test prep packages ($2-8K) exist because the stakes justify the investment.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you are repeating the same 'first 5 sessions' structure with every student. That is your package.",
       "common_mistakes": [
@@ -144,12 +180,30 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Take your proven 1:1 package curriculum and adapt it for small groups of 4-8 students. The content stays the same; the delivery shifts from personalised to cohort-based. 'SAT Boot Camp: 6 Weeks, 12 Sessions, 8 Students' at $497/head = $3,976 per cohort vs $2,500 for one 1:1 package.",
-        "Run your first group as a beta at 50% price to validate the format. Record it. Use recordings as proof for future cohorts and as the seed for your self-paced course (Rung 4).",
-        "Structure each group session with teaching (30 min), practice (15 min), and Q&A (15 min). The peer learning effect is real: students learn from each other's questions, which is a genuine advantage over 1:1.",
-        "Create a cohort calendar tied to external deadlines: 'January SAT Prep Cohort' starts 8 weeks before the exam. The deadline creates natural urgency and repeat demand (new exam dates = new cohorts).",
-        "Add a community component between sessions: a WhatsApp or Discord group where students can ask questions and share progress. This increases completion rates and justifies the price.",
-        "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for students who want personalised attention. The group program becomes your volume play; 1:1 becomes your premium play."
+        {
+          "text": "Take your proven 1:1 package curriculum and adapt it for small groups of 4-8 students. The content stays the same; the delivery shifts from personalised to cohort-based. 'SAT Boot Camp: 6 Weeks, 12 Sessions, 8 Students' at $497/head = $3,976 per cohort vs $2,500 for one 1:1 package.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Run your first group as a beta at 50% price to validate the format. Record it. Use recordings as proof for future cohorts and as the seed for your self-paced course (Rung 4).",
+          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Structure each group session with teaching (30 min), practice (15 min), and Q&A (15 min). The peer learning effect is real: students learn from each other's questions, which is a genuine advantage over 1:1.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a cohort calendar tied to external deadlines: 'January SAT Prep Cohort' starts 8 weeks before the exam. The deadline creates natural urgency and repeat demand (new exam dates = new cohorts).",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Add a community component between sessions: a WhatsApp or Discord group where students can ask questions and share progress. This increases completion rates and justifies the price.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for students who want personalised attention. The group program becomes your volume play; 1:1 becomes your premium play.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "2-4 months to design, beta test, and launch first group cohort. Most tutors can run 2-4 cohorts per year per subject, with each cohort lasting 4-8 weeks.",
       "common_mistakes": [
@@ -197,12 +251,30 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Pick one platform (YouTube or TikTok) and publish 3+ videos per week solving the exact problems your students ask about. Every question a student asks in a session is a video topic. Sal Khan started by recording tutoring sessions for his cousin and posting them on YouTube in 2006.",
-        "Turn your group program recordings into polished content. You already have the material from Rung 3. Edit the best 5-minute explanations into standalone videos. This is not extra work; it is repurposing.",
-        "Create a lead magnet: a free PDF study guide, practice test, or 'Top 10 Mistakes' checklist that requires email signup. Build your email list from day one. Ali Abdaal's email list became the primary sales channel for his $6M+ course business.",
-        "Focus on searchable, evergreen content: 'How to solve quadratic equations', 'SAT math: systems of equations walkthrough', 'Spanish subjunctive explained simply.' Educational content gets searched more than discovered on feeds.",
-        "Collaborate with other educators in adjacent niches. If you teach SAT math, partner with an SAT verbal tutor for cross-promotion. Guest on education podcasts and parenting shows.",
-        "Use your content to build authority, not to give everything away. Free content shows you CAN teach. Paid products show you can get RESULTS. The content proves competence; the course/membership delivers transformation."
+        {
+          "text": "Pick one platform (YouTube or TikTok) and publish 3+ videos per week solving the exact problems your students ask about. Every question a student asks in a session is a video topic. Sal Khan started by recording tutoring sessions for his cousin and posting them on YouTube in 2006.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Turn your group program recordings into polished content. You already have the material from Rung 3. Edit the best 5-minute explanations into standalone videos. This is not extra work; it is repurposing.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a lead magnet: a free PDF study guide, practice test, or 'Top 10 Mistakes' checklist that requires email signup. Build your email list from day one. Ali Abdaal's email list became the primary sales channel for his $6M+ course business.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Focus on searchable, evergreen content: 'How to solve quadratic equations', 'SAT math: systems of equations walkthrough', 'Spanish subjunctive explained simply.' Educational content gets searched more than discovered on feeds.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Collaborate with other educators in adjacent niches. If you teach SAT math, partner with an SAT verbal tutor for cross-promotion. Guest on education podcasts and parenting shows.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Use your content to build authority, not to give everything away. Free content shows you CAN teach. Paid products show you can get RESULTS. The content proves competence; the course/membership delivers transformation.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000+ subscribers and meaningful inbound leads. YouTube education channels grow slower but more sustainably than entertainment. Jose Portilla built to 3M+ students on Udemy over several years. Ali Abdaal grew his channel while working as a junior doctor for 2+ years before going full-time.",
       "common_mistakes": [
@@ -250,12 +322,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Create a membership community ($27-97/month) that combines your self-paced course library, live weekly Q&A sessions, and a student community. Platforms like Circle ($89/month), Mighty Networks ($79/month), or Skool ($99/month) handle the infrastructure.",
-        "Seed the membership with your existing group program curriculum (Rung 3 recordings) and content library (Rung 4 videos). You already have the material. Package it behind a paywall with live support as the differentiator.",
-        "Offer tiered access: $27/month for self-paced content only, $67/month for content + weekly group Q&A, $97/month for content + Q&A + monthly 1:1 check-in. Let members self-select.",
-        "Launch to your email list first. Even 500 subscribers can produce 25-50 founding members at $47/month = $1,175-2,350/month recurring. Ali Abdaal launched his Part-Time YouTuber Academy to his email list and hit $250K in the first cohort.",
-        "Add a self-paced course as the entry point. Record your best group program as a polished course (Teachable, Thinkific, Kajabi) priced at $97-497. This becomes the gateway to the membership. Greg Smith built Thinkific literally because he wanted to sell his LSAT prep course.",
-        "Create monthly content drops (new lessons, updated practice materials, guest expert sessions) to reduce churn. The membership must feel alive, not static."
+        {
+          "text": "Create a membership community ($27-97/month) that combines your self-paced course library, live weekly Q&A sessions, and a student community. Platforms like Circle ($89/month), Mighty Networks ($79/month), or Skool ($99/month) handle the infrastructure.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Seed the membership with your existing group program curriculum (Rung 3 recordings) and content library (Rung 4 videos). You already have the material. Package it behind a paywall with live support as the differentiator.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer tiered access: $27/month for self-paced content only, $67/month for content + weekly group Q&A, $97/month for content + Q&A + monthly 1:1 check-in. Let members self-select.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Launch to your email list first. Even 500 subscribers can produce 25-50 founding members at $47/month = $1,175-2,350/month recurring. Ali Abdaal launched his Part-Time YouTuber Academy to his email list and hit $250K in the first cohort.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Add a self-paced course as the entry point. Record your best group program as a polished course (Teachable, Thinkific, Kajabi) priced at $97-497. This becomes the gateway to the membership. Greg Smith built Thinkific literally because he wanted to sell his LSAT prep course.",
+          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create monthly content drops (new lessons, updated practice materials, guest expert sessions) to reduce churn. The membership must feel alive, not static.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 1,000+ email subscribers. Reaching $5K/month recurring typically takes 6-12 months of active membership building. Amy Porterfield took several years to build to $85M+ in course revenue, but she started when the market was less mature.",
       "common_mistakes": [
@@ -304,12 +394,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document your teaching methodology into a replicable system. What is YOUR method for diagnosing student gaps? YOUR framework for explaining concepts? YOUR process for preparing students for exams? This is your intellectual property.",
-        "Build a 'Train the Tutor' certification program ($2,000-5,000 per trainee) that teaches other tutors your method. Include: your diagnostic framework, lesson planning templates, session delivery scripts, and business setup guide.",
-        "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their student outcomes, and use those results to market the full-price program. Kumon built 25,689 centers worldwide by licensing its method to franchisees.",
-        "Create ongoing support for certified tutors: a private community, quarterly training updates, and access to your curriculum materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated materials.",
-        "Consider the platform play: if enough tutors want your method, build or license a tutoring marketplace that connects your certified tutors with students. Thinkific started as Greg Smith's LSAT course; now it powers $3.7B in creator sales.",
-        "Alternatively, license your curriculum to schools, tutoring centres, or education companies. Corporate and institutional licensing ($10K-100K/year) can dwarf individual certification revenue."
+        {
+          "text": "Document your teaching methodology into a replicable system. What is YOUR method for diagnosing student gaps? YOUR framework for explaining concepts? YOUR process for preparing students for exams? This is your intellectual property.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a 'Train the Tutor' certification program ($2,000-5,000 per trainee) that teaches other tutors your method. Include: your diagnostic framework, lesson planning templates, session delivery scripts, and business setup guide.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their student outcomes, and use those results to market the full-price program. Kumon built 25,689 centers worldwide by licensing its method to franchisees.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+        },
+        {
+          "text": "Create ongoing support for certified tutors: a private community, quarterly training updates, and access to your curriculum materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated materials.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the platform play: if enough tutors want your method, build or license a tutoring marketplace that connects your certified tutors with students. Thinkific started as Greg Smith's LSAT course; now it powers $3.7B in creator sales.",
+          "courage": { "people": 4, "money": 5, "business_commitment": 5 }
+        },
+        {
+          "text": "Alternatively, license your curriculum to schools, tutoring centres, or education companies. Corporate and institutional licensing ($10K-100K/year) can dwarf individual certification revenue.",
+          "courage": { "people": 3, "money": 5, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 50+ certified tutors typically takes 2-3 years. Kumon took decades to reach 25,000+ centres; Crimson Education scaled to $100M+ revenue in under 10 years by targeting premium positioning from day one.",
       "common_mistakes": [

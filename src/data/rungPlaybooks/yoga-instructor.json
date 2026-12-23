@@ -45,12 +45,30 @@
       "rung_from": "employed",
       "rung_to": "per_session",
       "actions": [
-        "Complete your 200-hour Yoga Teacher Training (RYT-200) with a Yoga Alliance registered school if you have not already. This is non-negotiable: no studio will hire you without it, and students expect it. Budget $2,000-5,000 for in-person or $1,500-2,850 for online (Brett Larkin's Uplifted is $2,850 for the leading online program). Register with Yoga Alliance as an RYT-200 ($50 initial + $65/year).",
-        "Teach 2-4 classes per week at studios or gyms to build experience and a student following. Apply to 5-10 studios in your area. Accept the $25-50/class studio rate as your apprenticeship. Equinox, CorePower, and local independents all hire new RYT-200s. The goal is reps, not revenue.",
-        "Start teaching one weekly community class in a park, community centre, or rented space ($0-50/session venue cost). Charge $10-20/person or donation-based. This is YOUR class with YOUR students, not the studio's. Promote it on Instagram and local Facebook groups. This becomes the seed of your independent practice.",
-        "Offer your first 5 private sessions at a reduced rate ($50-75/session) to friends, studio regulars, or anyone who asks for personalised attention. Private sessions pay $75-200/hour at market rate and are the fastest path to replacing studio income. One teacher went from $250/month studio teaching to six figures by pivoting to premium privates.",
-        "Build an email list from day one, even if it starts with 20 people. Collect emails at every class, community event, and social media interaction. Use a simple landing page (Mailchimp free tier or OfferingTree). Your email list is the only asset that follows you when you leave a studio.",
-        "Pick a niche within yoga: Vinyasa for athletes, Yin for stress relief, prenatal, yoga for back pain, yoga for seniors. The yoga market is saturated with generalists. Kassandra Reinhardt built 2.4M subscribers by owning the Yin Yoga niche. Your niche determines your ceiling."
+        {
+          "text": "Complete your 200-hour Yoga Teacher Training (RYT-200) with a Yoga Alliance registered school if you have not already. This is non-negotiable: no studio will hire you without it, and students expect it. Budget $2,000-5,000 for in-person or $1,500-2,850 for online (Brett Larkin's Uplifted is $2,850 for the leading online program). Register with Yoga Alliance as an RYT-200 ($50 initial + $65/year).",
+          "courage": { "people": 2, "money": 4, "business_commitment": 5 }
+        },
+        {
+          "text": "Teach 2-4 classes per week at studios or gyms to build experience and a student following. Apply to 5-10 studios in your area. Accept the $25-50/class studio rate as your apprenticeship. Equinox, CorePower, and local independents all hire new RYT-200s. The goal is reps, not revenue.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start teaching one weekly community class in a park, community centre, or rented space ($0-50/session venue cost). Charge $10-20/person or donation-based. This is YOUR class with YOUR students, not the studio's. Promote it on Instagram and local Facebook groups. This becomes the seed of your independent practice.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer your first 5 private sessions at a reduced rate ($50-75/session) to friends, studio regulars, or anyone who asks for personalised attention. Private sessions pay $75-200/hour at market rate and are the fastest path to replacing studio income. One teacher went from $250/month studio teaching to six figures by pivoting to premium privates.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Build an email list from day one, even if it starts with 20 people. Collect emails at every class, community event, and social media interaction. Use a simple landing page (Mailchimp free tier or OfferingTree). Your email list is the only asset that follows you when you leave a studio.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick a niche within yoga: Vinyasa for athletes, Yin for stress relief, prenatal, yoga for back pain, yoga for seniors. The yoga market is saturated with generalists. Kassandra Reinhardt built 2.4M subscribers by owning the Yin Yoga niche. Your niche determines your ceiling.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months from RYT-200 completion to a stable roster of 4-6 weekly classes (mix of studio and independent) plus 2-4 private clients. Brett Larkin reports that 68% of her YTT graduates see increased yoga revenue before finishing their training. Full transition off studio dependency typically takes 6-12 months of building private clients and community classes.",
       "common_mistakes": [
@@ -92,12 +110,30 @@
       "rung_from": "per_session",
       "rung_to": "coaching_package",
       "actions": [
-        "Package your private sessions into outcome-based programs: '8-Week Back Pain Recovery' (8 sessions, $800-1,200), '12-Week Flexibility Transformation' (12 sessions, $1,500-2,500), or 'Pre-Race Yoga for Runners' (6 sessions, $600-900). The name signals a result, not a time block. Milena Nguyen went from $250/month selling individual sessions to $20,000 coaching packages by packaging outcomes.",
-        "Create an intake process: health questionnaire, movement assessment, goal-setting conversation. This positions you as a practitioner who prescribes a program, not a teacher who leads a class. Build a simple intake form (Google Forms works) and a personalised practice plan template.",
-        "Develop supplementary materials for each package: home practice sequences (video or PDF), breathing exercises, lifestyle recommendations, progress tracking sheets. These increase perceived value and keep clients engaged between sessions. Record 5-10 minute 'homework' videos on your phone.",
-        "Introduce small group coaching (2-4 people) at $40-80/person/session for clients who want personalised attention but cannot afford full private rates. Groups of 3 at $60/person earn $180/hour versus $125/hour for a single private. This is your first taste of leverage.",
-        "Require package commitment with upfront or deposit payment (50% upfront, 50% at midpoint). Package buyers are more committed, attend more consistently, get better results, and generate better testimonials. Stop selling single sessions to new clients entirely.",
-        "Target high-value niches where yoga solves an expensive problem: corporate executives (stress management), athletes (injury prevention and recovery), prenatal (preparing for birth), chronic pain sufferers (alternative to medication). These clients have both urgency and budget."
+        {
+          "text": "Package your private sessions into outcome-based programs: '8-Week Back Pain Recovery' (8 sessions, $800-1,200), '12-Week Flexibility Transformation' (12 sessions, $1,500-2,500), or 'Pre-Race Yoga for Runners' (6 sessions, $600-900). The name signals a result, not a time block. Milena Nguyen went from $250/month selling individual sessions to $20,000 coaching packages by packaging outcomes.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create an intake process: health questionnaire, movement assessment, goal-setting conversation. This positions you as a practitioner who prescribes a program, not a teacher who leads a class. Build a simple intake form (Google Forms works) and a personalised practice plan template.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Develop supplementary materials for each package: home practice sequences (video or PDF), breathing exercises, lifestyle recommendations, progress tracking sheets. These increase perceived value and keep clients engaged between sessions. Record 5-10 minute 'homework' videos on your phone.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Introduce small group coaching (2-4 people) at $40-80/person/session for clients who want personalised attention but cannot afford full private rates. Groups of 3 at $60/person earn $180/hour versus $125/hour for a single private. This is your first taste of leverage.",
+          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Require package commitment with upfront or deposit payment (50% upfront, 50% at midpoint). Package buyers are more committed, attend more consistently, get better results, and generate better testimonials. Stop selling single sessions to new clients entirely.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Target high-value niches where yoga solves an expensive problem: corporate executives (stress management), athletes (injury prevention and recovery), prenatal (preparing for birth), chronic pain sufferers (alternative to medication). These clients have both urgency and budget.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months of consistent private teaching before packaging. The trigger is when you notice you are repeating the same first 3-4 sessions with every new client: that is your package. Brett Larkin notes that the shift from per-session to packages is where most yoga teachers either plateau or break through. Milena Nguyen made this transition over approximately 12 months with business coaching support.",
       "common_mistakes": [
@@ -137,12 +173,30 @@
       "rung_from": "coaching_package",
       "rung_to": "group_program",
       "actions": [
-        "Design a signature group program from your proven 1:1 package: '6-Week Yoga for Stress Relief' (12 sessions, 8-15 participants, $197-497/person). The content stays the same; the delivery shifts from personalised to cohort-based. 12 participants at $297 = $3,564 per cohort versus $1,200 for one 1:1 package.",
-        "Run workshops as your testing ground: 2-3 hour specialty workshops ($35-75/person) on topics like 'Yoga for Better Sleep,' 'Hip Opening Intensive,' or 'Breathwork for Anxiety.' Workshops require less commitment from students and let you test which topics sell before building full programs. Brett Larkin recommends workshops as the bridge between privates and programs.",
-        "Launch a retreat as your premium group offering. Weekend retreats ($700-1,500/person) or week-long destination retreats ($1,500-5,000/person) are the highest-margin group product in yoga. Rachel Brathen built her entire brand around destination retreats in Aruba. A single 20-person retreat at $1,500/person generates $30,000 gross revenue. Start with a local weekend retreat to test format before investing in destination logistics.",
-        "Create a 30-day yoga challenge as a low-ticket group product ($27-67/person). Daily practice videos (pre-recorded or live), a community group (WhatsApp, Facebook, or Circle), and weekly live Q&A. Adriene Mishler's annual '30 Days of Yoga' challenge on YouTube is the most famous example, though hers is free. Your paid version includes personalised feedback and community.",
-        "Build an online group program to remove geographic limits. Use Zoom for live classes, a community platform (Circle, Mighty Networks, Skool) for discussion, and pre-recorded content for self-paced elements. Online group programs can run 2-4 times per year with participants from anywhere.",
-        "Keep offering 1:1 packages at a 2-3x premium over the per-head group rate. The group program becomes your volume play; 1:1 becomes your premium play for clients who want personalised attention. This two-tier structure maximises revenue across both segments."
+        {
+          "text": "Design a signature group program from your proven 1:1 package: '6-Week Yoga for Stress Relief' (12 sessions, 8-15 participants, $197-497/person). The content stays the same; the delivery shifts from personalised to cohort-based. 12 participants at $297 = $3,564 per cohort versus $1,200 for one 1:1 package.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Run workshops as your testing ground: 2-3 hour specialty workshops ($35-75/person) on topics like 'Yoga for Better Sleep,' 'Hip Opening Intensive,' or 'Breathwork for Anxiety.' Workshops require less commitment from students and let you test which topics sell before building full programs. Brett Larkin recommends workshops as the bridge between privates and programs.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Launch a retreat as your premium group offering. Weekend retreats ($700-1,500/person) or week-long destination retreats ($1,500-5,000/person) are the highest-margin group product in yoga. Rachel Brathen built her entire brand around destination retreats in Aruba. A single 20-person retreat at $1,500/person generates $30,000 gross revenue. Start with a local weekend retreat to test format before investing in destination logistics.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a 30-day yoga challenge as a low-ticket group product ($27-67/person). Daily practice videos (pre-recorded or live), a community group (WhatsApp, Facebook, or Circle), and weekly live Q&A. Adriene Mishler's annual '30 Days of Yoga' challenge on YouTube is the most famous example, though hers is free. Your paid version includes personalised feedback and community.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an online group program to remove geographic limits. Use Zoom for live classes, a community platform (Circle, Mighty Networks, Skool) for discussion, and pre-recorded content for self-paced elements. Online group programs can run 2-4 times per year with participants from anywhere.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Keep offering 1:1 packages at a 2-3x premium over the per-head group rate. The group program becomes your volume play; 1:1 becomes your premium play for clients who want personalised attention. This two-tier structure maximises revenue across both segments.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 months to design, beta test, and launch your first group program or workshop series. Most yoga teachers can run 2-4 program cohorts and 1-2 retreats per year. Rachel Brathen built a retreat-centric business over approximately 3 years. Brett Larkin transitioned from group programs to teacher training over 2-3 years. First retreat can be planned and executed in 3-6 months.",
       "common_mistakes": [
@@ -183,12 +237,30 @@
       "rung_from": "group_program",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel and publish 2-3 follow-along yoga classes per week. YouTube is THE dominant platform for yoga content. Adriene Mishler (13.4M subscribers) and Kassandra Reinhardt (2.4M subscribers) both built empires on free YouTube classes. The format is simple: film yourself teaching a full class with clear cues. Phone camera on a tripod is enough to start.",
-        "Repurpose your workshop and retreat recordings into polished YouTube content. You already have the material from Rung 3. A 3-hour workshop contains 4-6 standalone 20-30 minute classes. Edit and publish them. This is not extra work; it is repurposing.",
-        "Build an email list aggressively. Create a free lead magnet: a '7-Day Morning Yoga' PDF sequence, a 'Yoga for Back Pain' guide, or a '30-Day Challenge Calendar' that requires email signup. Adriene Mishler built FWFG (her paid platform) on the back of an email list grown from free YouTube content. Your email list is your bridge to the membership rung.",
-        "Post short-form content (Instagram Reels, TikTok, YouTube Shorts) daily: 30-60 second yoga tips, pose breakdowns, flexibility tests, and 'yoga myths debunked' clips. Short-form drives discovery; long-form (full classes) drives loyalty and watch time.",
-        "Create themed content series that build audience habit: 'Morning Yoga Monday,' 'Yin Wednesday,' 'Flow Friday.' Adriene's annual '30 Days of Yoga' series in January brings millions of new subscribers each year. Consistency and structure outperform sporadic posting.",
-        "Collaborate with other yoga creators and wellness influencers. Guest on podcasts, do joint Instagram Lives, create collab videos. Kassandra Reinhardt grew partly through the yoga YouTube community cross-promoting each other's channels."
+        {
+          "text": "Start a YouTube channel and publish 2-3 follow-along yoga classes per week. YouTube is THE dominant platform for yoga content. Adriene Mishler (13.4M subscribers) and Kassandra Reinhardt (2.4M subscribers) both built empires on free YouTube classes. The format is simple: film yourself teaching a full class with clear cues. Phone camera on a tripod is enough to start.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Repurpose your workshop and retreat recordings into polished YouTube content. You already have the material from Rung 3. A 3-hour workshop contains 4-6 standalone 20-30 minute classes. Edit and publish them. This is not extra work; it is repurposing.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build an email list aggressively. Create a free lead magnet: a '7-Day Morning Yoga' PDF sequence, a 'Yoga for Back Pain' guide, or a '30-Day Challenge Calendar' that requires email signup. Adriene Mishler built FWFG (her paid platform) on the back of an email list grown from free YouTube content. Your email list is your bridge to the membership rung.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Post short-form content (Instagram Reels, TikTok, YouTube Shorts) daily: 30-60 second yoga tips, pose breakdowns, flexibility tests, and 'yoga myths debunked' clips. Short-form drives discovery; long-form (full classes) drives loyalty and watch time.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create themed content series that build audience habit: 'Morning Yoga Monday,' 'Yin Wednesday,' 'Flow Friday.' Adriene's annual '30 Days of Yoga' series in January brings millions of new subscribers each year. Consistency and structure outperform sporadic posting.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Collaborate with other yoga creators and wellness influencers. Guest on podcasts, do joint Instagram Lives, create collab videos. Kassandra Reinhardt grew partly through the yoga YouTube community cross-promoting each other's channels.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-18 months of consistent publishing to reach 5,000-10,000 YouTube subscribers and meaningful inbound leads. Adriene Mishler started her channel in September 2012 and it took until 2015 to become the most-searched yoga channel on Google. Kassandra Reinhardt grew to 2.4M subscribers over approximately 7 years. YouTube education and wellness channels grow slower but more sustainably than entertainment. Expect 12-24 months before content meaningfully replaces teaching income.",
       "common_mistakes": [
@@ -229,12 +301,30 @@
       "rung_from": "content",
       "rung_to": "membership",
       "actions": [
-        "Launch an online membership platform ($10-47/month) that combines your class library, live weekly classes, and a community space. Use a platform like Uscreen, Mighty Networks, Circle, or build a custom app. Adriene Mishler's FWFG charges $12.99/month ($129.99/year) with 900+ exclusive videos. Kassandra Reinhardt launched her own app as an ad-free, better-organised alternative to YouTube.",
-        "Seed your membership with content you already have. Your YouTube back-catalogue is your free tier. Your workshops (Rung 3), course recordings, and exclusive sequences become your paid tier. You already have hundreds of hours of content. Organise it into structured programmes: '30-Day Beginner Journey,' '8-Week Flexibility Programme,' 'Meditation Foundations.' Organisation and curation are the value, not just more videos.",
-        "Offer tiered access: a basic tier ($10-15/month) for the video library only, a standard tier ($20-30/month) for library plus live weekly classes, and a premium tier ($47-97/month) for library plus live classes plus monthly 1:1 check-in or small group coaching. Let members self-select their commitment level.",
-        "Launch to your email list first with a founding member offer (20-30% off the first year for the first 100 members). Even 2,000 email subscribers at a 5% conversion rate gives you 100 founding members. At $15/month, that is $1,500/month recurring from day one. FWFG launched with Adriene's YouTube audience and even at 1% conversion of 13.4M subscribers represents massive revenue.",
-        "Create a monthly content calendar with new classes, themed challenges, and member-only workshops to reduce churn. The membership must feel alive, not static. Add 4-8 new classes per month. Host a monthly live event exclusively for members. Feature member spotlights and progress stories.",
-        "Build the mobile app when membership exceeds 500 members. Before that, a responsive web platform is sufficient. Dylan Werner and Kassandra Reinhardt both offer app-based memberships. The app improves retention because members can practice anywhere without opening a browser."
+        {
+          "text": "Launch an online membership platform ($10-47/month) that combines your class library, live weekly classes, and a community space. Use a platform like Uscreen, Mighty Networks, Circle, or build a custom app. Adriene Mishler's FWFG charges $12.99/month ($129.99/year) with 900+ exclusive videos. Kassandra Reinhardt launched her own app as an ad-free, better-organised alternative to YouTube.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Seed your membership with content you already have. Your YouTube back-catalogue is your free tier. Your workshops (Rung 3), course recordings, and exclusive sequences become your paid tier. You already have hundreds of hours of content. Organise it into structured programmes: '30-Day Beginner Journey,' '8-Week Flexibility Programme,' 'Meditation Foundations.' Organisation and curation are the value, not just more videos.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer tiered access: a basic tier ($10-15/month) for the video library only, a standard tier ($20-30/month) for library plus live weekly classes, and a premium tier ($47-97/month) for library plus live classes plus monthly 1:1 check-in or small group coaching. Let members self-select their commitment level.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch to your email list first with a founding member offer (20-30% off the first year for the first 100 members). Even 2,000 email subscribers at a 5% conversion rate gives you 100 founding members. At $15/month, that is $1,500/month recurring from day one. FWFG launched with Adriene's YouTube audience and even at 1% conversion of 13.4M subscribers represents massive revenue.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a monthly content calendar with new classes, themed challenges, and member-only workshops to reduce churn. The membership must feel alive, not static. Add 4-8 new classes per month. Host a monthly live event exclusively for members. Feature member spotlights and progress stories.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build the mobile app when membership exceeds 500 members. Before that, a responsive web platform is sufficient. Dylan Werner and Kassandra Reinhardt both offer app-based memberships. The app improves retention because members can practice anywhere without opening a browser.",
+          "courage": { "people": 0, "money": 4, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 2,000+ email subscribers or 10,000+ YouTube subscribers. Reaching $5,000/month recurring typically takes 6-12 months of active membership building. Adriene Mishler launched FWFG in 2015 (3 years after starting YouTube) and grew it alongside her channel. Reaching sustainable $10,000+/month recurring revenue typically takes 12-24 months of focused membership growth.",
       "common_mistakes": [
@@ -274,12 +364,30 @@
       "rung_from": "membership",
       "rung_to": "certification",
       "actions": [
-        "Document YOUR method into a teachable system. What is YOUR sequencing philosophy? YOUR approach to cueing? YOUR method for holding space? This is your intellectual property. Dylan Werner created 'Myofascial Integrated Alignment (MIA).' Patrick Beach created 'Awakening Yoga.' Brett Larkin created the Uplifted methodology. Your method must have a name, a framework, and documented principles that another teacher can learn and replicate.",
-        "Build a Yoga Teacher Training (YTT) programme: 200-hour ($2,000-5,000/trainee) or 300-hour ($3,400-5,000/trainee) certified by Yoga Alliance. This is the highest-margin product in the yoga economy. Brett Larkin charges $2,850 per 200-hour trainee and has certified 4,000+ teachers across 30+ countries. At 20 trainees per cohort, that is $57,000 per cohort. With 4-6 cohorts per year, YTT alone generates $228,000-342,000 annually.",
-        "Start with a beta cohort of 8-12 trainees at 30-50% discount to refine the curriculum and generate testimonials. Record everything. Use trainee feedback to improve the programme before launching at full price. Brett Larkin's first online YTT cohort was much smaller than her current scale.",
-        "Offer the YTT both online and in-person (or hybrid). Online YTT removes geographic limits and dramatically reduces costs (no venue, no accommodation logistics). Brett Larkin's fully online model reaches 30+ countries. In-person intensive YTTs (usually 3-4 weeks residential) command premium pricing ($3,500-5,000+) and create transformative bonding experiences. Patrick Beach offers both formats through Awakening Yoga Academy.",
-        "Create specialty certifications ($500-2,500) as stepping stones and upsells: Yin Yoga certification (50hr), Prenatal Yoga certification (85hr), Yoga for Athletes (50hr), Breathwork certification, Meditation Teacher Training. These are faster to develop, easier to sell, and serve as feeders into your full YTT programme.",
-        "Build an ongoing alumni network for certified graduates: annual continuing education, a private community, referral system for teaching opportunities, and business mentorship. Charge an annual renewal fee ($100-300/year) for continued use of your certification credentials and access to updated materials. Brett Larkin includes 10+ hours of business training in her YTT specifically because new teachers fail at the business, not the yoga."
+        {
+          "text": "Document YOUR method into a teachable system. What is YOUR sequencing philosophy? YOUR approach to cueing? YOUR method for holding space? This is your intellectual property. Dylan Werner created 'Myofascial Integrated Alignment (MIA).' Patrick Beach created 'Awakening Yoga.' Brett Larkin created the Uplifted methodology. Your method must have a name, a framework, and documented principles that another teacher can learn and replicate.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a Yoga Teacher Training (YTT) programme: 200-hour ($2,000-5,000/trainee) or 300-hour ($3,400-5,000/trainee) certified by Yoga Alliance. This is the highest-margin product in the yoga economy. Brett Larkin charges $2,850 per 200-hour trainee and has certified 4,000+ teachers across 30+ countries. At 20 trainees per cohort, that is $57,000 per cohort. With 4-6 cohorts per year, YTT alone generates $228,000-342,000 annually.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 5 }
+        },
+        {
+          "text": "Start with a beta cohort of 8-12 trainees at 30-50% discount to refine the curriculum and generate testimonials. Record everything. Use trainee feedback to improve the programme before launching at full price. Brett Larkin's first online YTT cohort was much smaller than her current scale.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Offer the YTT both online and in-person (or hybrid). Online YTT removes geographic limits and dramatically reduces costs (no venue, no accommodation logistics). Brett Larkin's fully online model reaches 30+ countries. In-person intensive YTTs (usually 3-4 weeks residential) command premium pricing ($3,500-5,000+) and create transformative bonding experiences. Patrick Beach offers both formats through Awakening Yoga Academy.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Create specialty certifications ($500-2,500) as stepping stones and upsells: Yin Yoga certification (50hr), Prenatal Yoga certification (85hr), Yoga for Athletes (50hr), Breathwork certification, Meditation Teacher Training. These are faster to develop, easier to sell, and serve as feeders into your full YTT programme.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build an ongoing alumni network for certified graduates: annual continuing education, a private community, referral system for teaching opportunities, and business mentorship. Charge an annual renewal fee ($100-300/year) for continued use of your certification credentials and access to updated materials. Brett Larkin includes 10+ hours of business training in her YTT specifically because new teachers fail at the business, not the yoga.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months to design, get Yoga Alliance approval, beta test, and launch a full YTT programme. Building to 100+ certified teachers typically takes 2-3 years. Brett Larkin launched her online YTT in 2015 and reached 4,000+ graduates by 2026 (approximately 11 years). The first 2-3 cohorts are the hardest; after that, graduate testimonials drive organic enrolment. Dylan Werner and Patrick Beach both developed their training programmes over multiple years of teaching and method refinement.",
       "common_mistakes": [

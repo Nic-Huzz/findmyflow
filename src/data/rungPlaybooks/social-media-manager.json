@@ -44,13 +44,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Pick ONE platform you already use daily (Instagram, TikTok, or LinkedIn) and offer management for that single platform only. Platform specialists command 15-20% premium over generalists (Hootsuite 2026 report) because they know the algorithm deeply.",
-        "Build 2-3 proof-of-work case studies by managing accounts for free for 30 days: a friend's small business, a local cafe, or your own personal brand. Document follower growth, engagement rate changes, and content performance with screenshots.",
-        "Create a 2-minute Loom video audit of a prospect's social media presence and send it via Instagram DM or email. Personalized video audits achieve 35-49% reply rates vs 7-10% for text-only cold outreach (Biztoolkit 2026 data).",
-        "Send 20-30 targeted outreach messages per week to businesses with obviously weak social media: inconsistent posting, no Stories/Reels, low engagement, stock photo content. Focus on businesses already paying for ads but neglecting organic.",
-        "Price your first month at $500-1,000 per platform to get in the door. Frame it as a 30-day trial with a specific KPI target (e.g., 'I'll increase your engagement rate from 1.2% to 3%+ in 30 days').",
-        "Set up your own social media as a living portfolio. Post content about social media tips, behind-the-scenes of managing accounts, and results breakdowns. Your own account IS your resume in this career.",
-        "Use AI tools (ChatGPT, Canva AI) for content drafts and scheduling tools (Buffer at $6/channel/mo, Metricool free tier) to demonstrate you can deliver volume efficiently from day one."
+        {
+          "text": "Pick ONE platform you already use daily (Instagram, TikTok, or LinkedIn) and offer management for that single platform only. Platform specialists command 15-20% premium over generalists (Hootsuite 2026 report) because they know the algorithm deeply.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build 2-3 proof-of-work case studies by managing accounts for free for 30 days: a friend's small business, a local cafe, or your own personal brand. Document follower growth, engagement rate changes, and content performance with screenshots.",
+          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a 2-minute Loom video audit of a prospect's social media presence and send it via Instagram DM or email. Personalized video audits achieve 35-49% reply rates vs 7-10% for text-only cold outreach (Biztoolkit 2026 data).",
+          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Send 20-30 targeted outreach messages per week to businesses with obviously weak social media: inconsistent posting, no Stories/Reels, low engagement, stock photo content. Focus on businesses already paying for ads but neglecting organic.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Price your first month at $500-1,000 per platform to get in the door. Frame it as a 30-day trial with a specific KPI target (e.g., 'I'll increase your engagement rate from 1.2% to 3%+ in 30 days').",
+          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Set up your own social media as a living portfolio. Post content about social media tips, behind-the-scenes of managing accounts, and results breakdowns. Your own account IS your resume in this career.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Use AI tools (ChatGPT, Canva AI) for content drafts and scheduling tools (Buffer at $6/channel/mo, Metricool free tier) to demonstrate you can deliver volume efficiently from day one.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "4-8 weeks to land first paying client. Rachel Pedersen sent 30-50 proposals before landing her first $600/month client. The Loom audit approach typically converts within 15-25 sends for a motivated beginner.",
       "common_mistakes": [
@@ -93,12 +114,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "After delivering measurable results on your first 2-3 project clients (engagement rate increase, follower growth, DM inquiries generated), pitch them onto monthly retainers at $1,000-2,000/month per platform with a defined scope.",
-        "Build a standard monthly deliverables package: X posts/month, X Stories/Reels, community management (respond to comments/DMs within X hours), one monthly analytics report with KPIs. Social media is inherently ongoing, so retainers are the natural model, not an upsell.",
-        "Set up automated recurring billing via Stripe, PayPal, or your invoicing tool. Never send manual invoices monthly. Automated billing reduces late payments from ~40% to under 10% and eliminates awkward chasing conversations.",
-        "Create a KPI dashboard for each client using a tool like AgencyAnalytics, Sprout Social, or even a Google Sheet template. Clients who can SEE their metrics improving are 3x more likely to stay. Without a dashboard, they can't tell if you're good, so they question every invoice.",
-        "Implement content batching: dedicate one day per week to creating all content for all clients, then schedule it. With scheduling tools (Buffer, Later, Metricool), one person can reliably manage 5-8 retainer accounts at $1,000-2,000 each.",
-        "Set clear communication boundaries: one check-in call per month, Slack/email for async approvals, 24-48 hour response time on non-urgent requests. Without boundaries, every client will treat you like an on-call employee."
+        {
+          "text": "After delivering measurable results on your first 2-3 project clients (engagement rate increase, follower growth, DM inquiries generated), pitch them onto monthly retainers at $1,000-2,000/month per platform with a defined scope.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a standard monthly deliverables package: X posts/month, X Stories/Reels, community management (respond to comments/DMs within X hours), one monthly analytics report with KPIs. Social media is inherently ongoing, so retainers are the natural model, not an upsell.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Set up automated recurring billing via Stripe, PayPal, or your invoicing tool. Never send manual invoices monthly. Automated billing reduces late payments from ~40% to under 10% and eliminates awkward chasing conversations.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a KPI dashboard for each client using a tool like AgencyAnalytics, Sprout Social, or even a Google Sheet template. Clients who can SEE their metrics improving are 3x more likely to stay. Without a dashboard, they can't tell if you're good, so they question every invoice.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Implement content batching: dedicate one day per week to creating all content for all clients, then schedule it. With scheduling tools (Buffer, Later, Metricool), one person can reliably manage 5-8 retainer accounts at $1,000-2,000 each.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Set clear communication boundaries: one check-in call per month, Slack/email for async approvals, 24-48 hour response time on non-urgent requests. Without boundaries, every client will treat you like an on-call employee.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "2-4 months after first project clients. Rachel Pedersen scaled from $500 inconsistent months to fully booked retainer clients within her first year. The key inflection point is usually client 3-4, when referrals start compounding.",
       "common_mistakes": [
@@ -139,12 +178,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Document every repeatable process into SOPs: content creation workflow, client onboarding questionnaire, monthly reporting template, communication cadence, and content approval process. These SOPs are what make productization possible.",
-        "Create 2-3 fixed-scope packages at clear price points. Example: Starter ($997/mo for 12 posts + 8 Stories on one platform), Growth ($1,997/mo for 20 posts + 16 Stories + Reels on 2 platforms), Pro ($3,497/mo for 30 posts + daily Stories + Reels + community management on 3 platforms).",
-        "Remove custom proposals entirely. Build a pricing page on your website where clients choose a package from a menu. No negotiation on scope, no discovery calls for scope definition (only for fit).",
-        "Build content templates, caption frameworks, and design templates in Canva that can be adapted across clients. A library of 50+ reusable templates means a new client's first month of content takes 40% less time than it used to.",
-        "Standardize your tech stack: one scheduling tool, one analytics tool, one design tool, one communication channel. Every client gets the same tools and same workflow. Buffer/Later/Metricool for scheduling ($6-25/channel/mo), Canva Pro ($13/mo) for design, Google Sheets or AgencyAnalytics for reporting.",
-        "Transition existing retainer clients to your new packages at their current rate or slightly above. All new clients buy packages only. Grandfather loyals for 3-6 months, then migrate them."
+        {
+          "text": "Document every repeatable process into SOPs: content creation workflow, client onboarding questionnaire, monthly reporting template, communication cadence, and content approval process. These SOPs are what make productization possible.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create 2-3 fixed-scope packages at clear price points. Example: Starter ($997/mo for 12 posts + 8 Stories on one platform), Growth ($1,997/mo for 20 posts + 16 Stories + Reels on 2 platforms), Pro ($3,497/mo for 30 posts + daily Stories + Reels + community management on 3 platforms).",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Remove custom proposals entirely. Build a pricing page on your website where clients choose a package from a menu. No negotiation on scope, no discovery calls for scope definition (only for fit).",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build content templates, caption frameworks, and design templates in Canva that can be adapted across clients. A library of 50+ reusable templates means a new client's first month of content takes 40% less time than it used to.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Standardize your tech stack: one scheduling tool, one analytics tool, one design tool, one communication channel. Every client gets the same tools and same workflow. Buffer/Later/Metricool for scheduling ($6-25/channel/mo), Canva Pro ($13/mo) for design, Google Sheets or AgencyAnalytics for reporting.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Transition existing retainer clients to your new packages at their current rate or slightly above. All new clients buy packages only. Grandfather loyals for 3-6 months, then migrate them.",
+          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months after establishing steady retainer income with 4-6 active clients. You need enough data from diverse clients to know what standard scope actually works before you can productize it. Trying to productize from 2 clients means you'll get the scope wrong.",
       "common_mistakes": [
@@ -187,12 +244,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Start a YouTube channel or podcast sharing social media strategy tips, platform algorithm breakdowns, behind-the-scenes of managing client accounts, and results case studies. Vanessa Lau built 100K YouTube subscribers in her first year by focusing exclusively on social media education content.",
-        "Pick ONE content platform and publish 2-3 times per week consistently for 6+ months before adding a second. The irony of social media managers is they often neglect their own social media. Your own account must be the proof that you know what you're doing.",
-        "Build an email list by offering a free resource with every piece of content: a social media audit template, content calendar spreadsheet, caption formula guide, or monthly trending audio list. Email is the asset you own when platforms change algorithms.",
-        "Document your client management journey honestly, including algorithm changes that tanked results, difficult clients, and pricing mistakes. Transparency and vulnerability outperform polished 'guru' content in the SMM education space.",
-        "Create a free community (Facebook group, Discord, or Skool) around your niche. 'Social media managers who specialize in [platform/industry]' is specific enough to attract engaged members who become future course buyers.",
-        "Repurpose your long-form content (YouTube/podcast) into short-form clips for the platforms you specialize in. Practice what you preach. If you teach Instagram Reels strategy, your Reels should demonstrate that strategy."
+        {
+          "text": "Start a YouTube channel or podcast sharing social media strategy tips, platform algorithm breakdowns, behind-the-scenes of managing client accounts, and results case studies. Vanessa Lau built 100K YouTube subscribers in her first year by focusing exclusively on social media education content.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Pick ONE content platform and publish 2-3 times per week consistently for 6+ months before adding a second. The irony of social media managers is they often neglect their own social media. Your own account must be the proof that you know what you're doing.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Build an email list by offering a free resource with every piece of content: a social media audit template, content calendar spreadsheet, caption formula guide, or monthly trending audio list. Email is the asset you own when platforms change algorithms.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Document your client management journey honestly, including algorithm changes that tanked results, difficult clients, and pricing mistakes. Transparency and vulnerability outperform polished 'guru' content in the SMM education space.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a free community (Facebook group, Discord, or Skool) around your niche. 'Social media managers who specialize in [platform/industry]' is specific enough to attract engaged members who become future course buyers.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+        },
+        {
+          "text": "Repurpose your long-form content (YouTube/podcast) into short-form clips for the platforms you specialize in. Practice what you preach. If you teach Instagram Reels strategy, your Reels should demonstrate that strategy.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-18 months of consistent content creation before the audience is large enough to monetize. Vanessa Lau posted consistently for about 12 months before BOSSGRAM Academy launched. Latasha James built her Freelance Friday Podcast audience over 2+ years before her course ecosystem took off.",
       "common_mistakes": [
@@ -233,12 +308,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Identify patterns from your client work and community: what questions do aspiring SMMs ask repeatedly? Package those answers into a course, template bundle, or toolkit. Latasha James's $55 SMM Toolbox (15+ Notion templates for client management) sells consistently because it solves a specific, recurring operational pain.",
-        "Start with a low-ticket template pack ($27-55) or mini-course ($47-97) to validate demand before building a flagship. Latasha James's Freelance SMM Roadmap at $97 (53 lessons, 5.5 hours) is a good model for a first substantial product.",
-        "Pre-sell your flagship course before building it. Run a free 3-5 day challenge or masterclass series that teaches real value, then pitch the paid course at the end. Vanessa Lau enrolled 400 students in BOSSGRAM Academy's first launch at $500-700 per student.",
-        "Price your flagship course at $297-997. Vanessa Lau priced BOSSGRAM Academy at $997/year. Latasha James prices her SMM Accelerator at $497. If retainer clients pay $1,500-3,000/month for your work, a $497-997 course delivering the same knowledge is a bargain.",
-        "Build a product ladder: free audit template (lead magnet) -> $27-55 template pack (trust builder) -> $97-197 mini-course (skill builder) -> $497-997 flagship course (transformation). Each product graduates buyers to the next level.",
-        "Include community access with your flagship course. A private Slack, Discord, or Skool community where students can ask questions, share wins, and get feedback dramatically increases completion rates and creates social proof for future launches."
+        {
+          "text": "Identify patterns from your client work and community: what questions do aspiring SMMs ask repeatedly? Package those answers into a course, template bundle, or toolkit. Latasha James's $55 SMM Toolbox (15+ Notion templates for client management) sells consistently because it solves a specific, recurring operational pain.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start with a low-ticket template pack ($27-55) or mini-course ($47-97) to validate demand before building a flagship. Latasha James's Freelance SMM Roadmap at $97 (53 lessons, 5.5 hours) is a good model for a first substantial product.",
+          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Pre-sell your flagship course before building it. Run a free 3-5 day challenge or masterclass series that teaches real value, then pitch the paid course at the end. Vanessa Lau enrolled 400 students in BOSSGRAM Academy's first launch at $500-700 per student.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Price your flagship course at $297-997. Vanessa Lau priced BOSSGRAM Academy at $997/year. Latasha James prices her SMM Accelerator at $497. If retainer clients pay $1,500-3,000/month for your work, a $497-997 course delivering the same knowledge is a bargain.",
+          "courage": { "people": 0, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a product ladder: free audit template (lead magnet) -> $27-55 template pack (trust builder) -> $97-197 mini-course (skill builder) -> $497-997 flagship course (transformation). Each product graduates buyers to the next level.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Include community access with your flagship course. A private Slack, Discord, or Skool community where students can ask questions, share wins, and get feedback dramatically increases completion rates and creates social proof for future launches.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "1-3 months to create and launch first digital product once you have 1,000+ email subscribers or an engaged community. Pre-selling can happen with as few as 500 subscribers if the audience is highly targeted. Vanessa Lau went from first YouTube video to first course launch in roughly 12-18 months total.",
       "common_mistakes": [
@@ -280,13 +373,34 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Hire your first contractor to handle content CREATION (graphic design, copywriting, video editing), not strategy. You remain the strategist and client relationship owner. First hires should remove the most repetitive production work from your plate (CloudCampaign agency scaling guide).",
-        "Pay contractors $500-800/month per client while charging clients $1,500-3,000/month, targeting 50-70% margins initially. This is tighter than other service agencies because SMM requires more oversight and revision cycles on creative work.",
-        "Create a client delivery system that any team member can follow from your productized service SOPs: content brief templates, approval workflows, posting schedules, reporting templates, and escalation protocols for negative comments or PR issues.",
-        "Move yourself from content creation to sales, strategy, and quality assurance. Your job becomes: close new clients, run monthly strategy calls, review content before posting, and ensure team output meets your quality standard.",
-        "Scale to 3-5 contractors handling 10-20 clients before considering any full-time hires. Use project management tools (Asana, ClickUp, or Notion) to coordinate team workflows across all accounts.",
-        "Add a dedicated strategist hire when you reach 15-25 accounts. Before that threshold, you are the strategist for all accounts. After that, you need someone who can own client relationships and strategy for a pod of 8-12 accounts.",
-        "Build a niche focus for the agency. Agencies that serve restaurants AND SaaS AND e-commerce cannot systematize their content approach. Pick 2-3 related industries where your team can reuse frameworks, trending formats, and content templates across clients."
+        {
+          "text": "Hire your first contractor to handle content CREATION (graphic design, copywriting, video editing), not strategy. You remain the strategist and client relationship owner. First hires should remove the most repetitive production work from your plate (CloudCampaign agency scaling guide).",
+          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Pay contractors $500-800/month per client while charging clients $1,500-3,000/month, targeting 50-70% margins initially. This is tighter than other service agencies because SMM requires more oversight and revision cycles on creative work.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a client delivery system that any team member can follow from your productized service SOPs: content brief templates, approval workflows, posting schedules, reporting templates, and escalation protocols for negative comments or PR issues.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Move yourself from content creation to sales, strategy, and quality assurance. Your job becomes: close new clients, run monthly strategy calls, review content before posting, and ensure team output meets your quality standard.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Scale to 3-5 contractors handling 10-20 clients before considering any full-time hires. Use project management tools (Asana, ClickUp, or Notion) to coordinate team workflows across all accounts.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Add a dedicated strategist hire when you reach 15-25 accounts. Before that threshold, you are the strategist for all accounts. After that, you need someone who can own client relationships and strategy for a pod of 8-12 accounts.",
+          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Build a niche focus for the agency. Agencies that serve restaurants AND SaaS AND e-commerce cannot systematize their content approach. Pick 2-3 related industries where your team can reuse frameworks, trending formats, and content templates across clients.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        }
       ],
       "time_estimate": "3-6 months to hire first contractor and transition 3-5 clients to team delivery. Full agency build (10-20 clients, 3-5 team members) takes 12-24 months. HeyOrca's 2026 survey shows 80% of SMM agencies charge under $2,500/client/month, which means you need 8-15 clients to reach $20K/month in revenue before team costs.",
       "common_mistakes": [

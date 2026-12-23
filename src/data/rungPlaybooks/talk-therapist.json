@@ -44,13 +44,34 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        "Make the insurance vs private pay decision before launching. This is the most consequential business decision for a therapist. Insurance-based: steady referrals through panel networks, lower per-session income ($80-150), significant admin overhead (credentialing, billing, claim denials). Private pay: higher per-session income ($120-250), you must generate your own clients, faster to launch (no 60-180 day credentialing wait). Most practice coaches recommend starting private-pay and adding insurance panels selectively later.",
-        "Start lean: a virtual practice needs only $1,000-3,000 in startup costs. Confirm license is active, form an LLC, get malpractice insurance ($500-1,500/yr), sign up for a HIPAA-compliant EHR (SimplePractice $49-99/mo), build a basic website, and list on Psychology Today ($29.95/mo). You can see clients from home via telehealth from day one.",
-        "List on Psychology Today immediately. It is the largest therapist directory with 160,000+ listings, and many therapists report it as their primary client acquisition channel in the first 1-2 years. Optimise your profile with a warm photo, specific specialisations, and a clear description of who you help and how.",
-        "Pick a clinical specialisation that aligns with your training and attracts private-pay clients: anxiety, trauma/PTSD, couples, perinatal, ADHD, grief, or relationship issues. Specialists fill their caseloads faster and can charge 15-30% more than generalists.",
-        "Start seeing 4-8 private-pay clients while still employed. The economics shift in favour of full-time private practice once you have 12-15 reliable weekly clients. At $150/session and 15 clients seeing you weekly, that is $9,000/month gross before overhead.",
-        "If choosing insurance: begin the credentialing process 3-6 months before you want to see insured clients. Each payer (Aetna, BlueCross, UnitedHealthcare, Cigna) requires separate credentialing through CAQH ProView. Wait times are 60-180 days per payer.",
-        "Avoid BetterHelp and similar platforms. Therapists report earning $30-80 per session on platforms versus $120-250 in private practice. BetterHelp generated $950M in revenue in 2025 while paying therapists a fraction of market rates. Use that time to build your own practice instead."
+        {
+          "text": "Make the insurance vs private pay decision before launching. This is the most consequential business decision for a therapist. Insurance-based: steady referrals through panel networks, lower per-session income ($80-150), significant admin overhead (credentialing, billing, claim denials). Private pay: higher per-session income ($120-250), you must generate your own clients, faster to launch (no 60-180 day credentialing wait). Most practice coaches recommend starting private-pay and adding insurance panels selectively later.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Start lean: a virtual practice needs only $1,000-3,000 in startup costs. Confirm license is active, form an LLC, get malpractice insurance ($500-1,500/yr), sign up for a HIPAA-compliant EHR (SimplePractice $49-99/mo), build a basic website, and list on Psychology Today ($29.95/mo). You can see clients from home via telehealth from day one.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "List on Psychology Today immediately. It is the largest therapist directory with 160,000+ listings, and many therapists report it as their primary client acquisition channel in the first 1-2 years. Optimise your profile with a warm photo, specific specialisations, and a clear description of who you help and how.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 1 }
+        },
+        {
+          "text": "Pick a clinical specialisation that aligns with your training and attracts private-pay clients: anxiety, trauma/PTSD, couples, perinatal, ADHD, grief, or relationship issues. Specialists fill their caseloads faster and can charge 15-30% more than generalists.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Start seeing 4-8 private-pay clients while still employed. The economics shift in favour of full-time private practice once you have 12-15 reliable weekly clients. At $150/session and 15 clients seeing you weekly, that is $9,000/month gross before overhead.",
+          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "If choosing insurance: begin the credentialing process 3-6 months before you want to see insured clients. Each payer (Aetna, BlueCross, UnitedHealthcare, Cigna) requires separate credentialing through CAQH ProView. Wait times are 60-180 days per payer.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Avoid BetterHelp and similar platforms. Therapists report earning $30-80 per session on platforms versus $120-250 in private practice. BetterHelp generated $950M in revenue in 2025 while paying therapists a fraction of market rates. Use that time to build your own practice instead.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "1-3 months to launch a virtual private-pay practice. 4-8 months if credentialing with insurance panels (60-180 day wait per payer). The goal is 15-20 weekly clients generating $6,000-12,000/month gross within 6-12 months. Reframe Practice data shows therapists reaching full caseload (20-25 clients/week) within 12-18 months of launch.",
       "common_mistakes": [
@@ -141,12 +162,30 @@
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        "Pursue EAP (Employee Assistance Program) contracts with local employers. EAP contracts provide a guaranteed flow of referrals at $80-120/session per covered employee (3-8 sessions/case). A single mid-size employer contract can provide 5-10 new clients per month. Contact your local chamber of commerce for employer lists.",
-        "Offer a corporate wellness retainer to small-to-mid-size businesses: a fixed monthly fee ($2,000-5,000) covering a set number of therapy sessions for their employees, plus one workshop per quarter. Position it as an employee retention tool, not a therapy service.",
-        "Create a high-net-worth individual retainer program: priority scheduling, guaranteed weekly slot, crisis availability via text or call, and periodic check-in between sessions. Price at $1,500-3,000/month for clients who value availability and discretion.",
-        "Build a referral relationship with 3-5 physicians, psychiatrists, or other healthcare providers. Medical referrals are the second most reliable client source after directories. Send a one-page letter introducing your specialisation and availability to local PCPs and psychiatrists.",
-        "Offer organisational consulting retainers for leadership coaching, team dynamics facilitation, and conflict resolution. This leverages your clinical training in a corporate context at higher rates ($200-400/hr). Note: this is consulting, not therapy, and must be clearly positioned as such to avoid licensing complications.",
-        "Build your practice to 20-25 weekly clients as the stable foundation before pursuing retainer revenue. Retainer income supplements session income; it does not replace it. A full caseload at $150/session plus one corporate retainer at $3,000/month generates $15,000-18,000/month gross."
+        {
+          "text": "Pursue EAP (Employee Assistance Program) contracts with local employers. EAP contracts provide a guaranteed flow of referrals at $80-120/session per covered employee (3-8 sessions/case). A single mid-size employer contract can provide 5-10 new clients per month. Contact your local chamber of commerce for employer lists.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer a corporate wellness retainer to small-to-mid-size businesses: a fixed monthly fee ($2,000-5,000) covering a set number of therapy sessions for their employees, plus one workshop per quarter. Position it as an employee retention tool, not a therapy service.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a high-net-worth individual retainer program: priority scheduling, guaranteed weekly slot, crisis availability via text or call, and periodic check-in between sessions. Price at $1,500-3,000/month for clients who value availability and discretion.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Build a referral relationship with 3-5 physicians, psychiatrists, or other healthcare providers. Medical referrals are the second most reliable client source after directories. Send a one-page letter introducing your specialisation and availability to local PCPs and psychiatrists.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Offer organisational consulting retainers for leadership coaching, team dynamics facilitation, and conflict resolution. This leverages your clinical training in a corporate context at higher rates ($200-400/hr). Note: this is consulting, not therapy, and must be clearly positioned as such to avoid licensing complications.",
+          "courage": { "people": 3, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Build your practice to 20-25 weekly clients as the stable foundation before pursuing retainer revenue. Retainer income supplements session income; it does not replace it. A full caseload at $150/session plus one corporate retainer at $3,000/month generates $15,000-18,000/month gross.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "6-12 months after launching private practice. The goal is to add $3,000-8,000/month in retainer or contract income on top of session revenue. EAP contracts typically take 2-4 months to negotiate and begin. Corporate wellness retainers require an existing network with business owners or HR professionals.",
       "common_mistakes": [
@@ -224,12 +263,30 @@
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        "Create structured group therapy programs with fixed scope, pricing, and duration. An 8-week anxiety management group ($300-500/person, 6-10 participants) generates $1,800-5,000 per cohort while serving more clients per hour than individual sessions. Groups are therapy's natural productized offering.",
-        "Package your most effective treatment protocol into a structured program. A 6-session couples intensive ($1,200-3,000), a 12-week trauma recovery program ($2,400-6,000), or a 3-day anxiety intensive ($1,500-3,000) all have defined scope and clear outcomes that justify fixed pricing.",
-        "Offer clinical supervision as a productized service. Associate therapists need 2,000-4,000 supervised hours for independent licensure. A supervision package ($150-250/hr, typically 1 hr/week for 12 months) generates $600-1,000/month per supervisee with minimal overhead. This is unique to therapy and is the foundation for the agency rung.",
-        "Build a workshop series for specific populations: corporate stress management, parenting skills, relationship communication, or grief processing. Package as 4-6 sessions at $200-500/person with 10-20 participants per cohort ($2,000-10,000 per series).",
-        "Create a therapy intensive model: compressed therapy (3-5 hours in a single day) for clients who want to address a specific issue rapidly. Intensives command $500-2,000/day and attract clients who travel to see specialists. This is especially effective for trauma, couples, and performance anxiety.",
-        "Document your treatment protocols and group facilitation guides so they can be delivered by other clinicians in your practice. This documentation is the foundation for scaling to a group practice at the agency rung."
+        {
+          "text": "Create structured group therapy programs with fixed scope, pricing, and duration. An 8-week anxiety management group ($300-500/person, 6-10 participants) generates $1,800-5,000 per cohort while serving more clients per hour than individual sessions. Groups are therapy's natural productized offering.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Package your most effective treatment protocol into a structured program. A 6-session couples intensive ($1,200-3,000), a 12-week trauma recovery program ($2,400-6,000), or a 3-day anxiety intensive ($1,500-3,000) all have defined scope and clear outcomes that justify fixed pricing.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Offer clinical supervision as a productized service. Associate therapists need 2,000-4,000 supervised hours for independent licensure. A supervision package ($150-250/hr, typically 1 hr/week for 12 months) generates $600-1,000/month per supervisee with minimal overhead. This is unique to therapy and is the foundation for the agency rung.",
+          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Build a workshop series for specific populations: corporate stress management, parenting skills, relationship communication, or grief processing. Package as 4-6 sessions at $200-500/person with 10-20 participants per cohort ($2,000-10,000 per series).",
+          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+        },
+        {
+          "text": "Create a therapy intensive model: compressed therapy (3-5 hours in a single day) for clients who want to address a specific issue rapidly. Intensives command $500-2,000/day and attract clients who travel to see specialists. This is especially effective for trauma, couples, and performance anxiety.",
+          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+        },
+        {
+          "text": "Document your treatment protocols and group facilitation guides so they can be delivered by other clinicians in your practice. This documentation is the foundation for scaling to a group practice at the agency rung.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        }
       ],
       "time_estimate": "3-6 months to launch your first group program or intensive offering. The key prerequisite is a full individual caseload (the credibility), a clinical specialisation (the positioning), and documented protocols (the system). Group programs typically fill through your existing client network and Psychology Today marketing.",
       "common_mistakes": [
@@ -312,12 +369,30 @@
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        "Start a podcast or YouTube channel sharing psychoeducation on your clinical specialisation. Therapist content that teaches concepts (what anxiety actually is, how trauma affects relationships, why you procrastinate) attracts potential clients and builds authority. The key: teach the WHAT and WHY, not the HOW of therapy itself.",
-        "Write articles and blog posts optimised for local SEO: 'How to manage anxiety in [your city]', 'Signs you need couples therapy', 'What to expect in your first therapy session.' These pages rank for search terms that potential clients use when researching therapy.",
-        "Build an email list with a free resource: anxiety management worksheet, relationship communication checklist, or stress assessment quiz. Therapist email lists convert well because subscribers are actively struggling with the problem you treat.",
-        "Share your professional perspective on mental health topics in the news. When a public figure discusses anxiety, when a study on therapy effectiveness is published, or when a cultural moment relates to mental health, your informed commentary positions you as an authority.",
-        "Create content for two distinct audiences: potential clients (psychoeducation content) and fellow therapists (practice-building content). Both audiences are valuable. Client-facing content fills your caseload. Therapist-facing content builds toward digital products (Rung 5).",
-        "Be careful with content boundaries. Never share client stories without thorough de-identification. Never provide therapy through content. Use disclaimers. The ethical boundary between education and treatment must be clear in every piece of content."
+        {
+          "text": "Start a podcast or YouTube channel sharing psychoeducation on your clinical specialisation. Therapist content that teaches concepts (what anxiety actually is, how trauma affects relationships, why you procrastinate) attracts potential clients and builds authority. The key: teach the WHAT and WHY, not the HOW of therapy itself.",
+          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Write articles and blog posts optimised for local SEO: 'How to manage anxiety in [your city]', 'Signs you need couples therapy', 'What to expect in your first therapy session.' These pages rank for search terms that potential clients use when researching therapy.",
+          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Build an email list with a free resource: anxiety management worksheet, relationship communication checklist, or stress assessment quiz. Therapist email lists convert well because subscribers are actively struggling with the problem you treat.",
+          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Share your professional perspective on mental health topics in the news. When a public figure discusses anxiety, when a study on therapy effectiveness is published, or when a cultural moment relates to mental health, your informed commentary positions you as an authority.",
+          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+        },
+        {
+          "text": "Create content for two distinct audiences: potential clients (psychoeducation content) and fellow therapists (practice-building content). Both audiences are valuable. Client-facing content fills your caseload. Therapist-facing content builds toward digital products (Rung 5).",
+          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Be careful with content boundaries. Never share client stories without thorough de-identification. Never provide therapy through content. Use disclaimers. The ethical boundary between education and treatment must be clear in every piece of content.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "6-12 months of consistent publishing before content generates meaningful inbound client inquiries. Therapist podcasts and YouTube channels grow slower than entertainment content but attract highly qualified leads. A single well-ranked blog post for 'anxiety therapist in [city]' can generate 2-5 client inquiries per month for years.",
       "common_mistakes": [
@@ -392,12 +467,30 @@
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        "Create a self-guided therapy workbook or worksheet pack ($19-47) based on your clinical specialisation. These are the entry-level digital products for therapists. CBT worksheets, anxiety management guides, couples communication workbooks, and trauma psychoeducation guides all serve people who cannot afford or access therapy.",
-        "Build an online psychoeducation course ($97-497) teaching your clinical framework to the general public. 'Understanding and Managing Your Anxiety: An 8-Module Self-Paced Course' by a licensed therapist has real clinical credibility that generic self-help does not. Position it clearly as education, not treatment.",
-        "Create a practice-building course for other therapists ($497-2,997). The Entrepreneurial Therapist charges for their Scale Up Mastermind. McCance Method sells the Clinic Growth Map. If you have built a profitable practice, other therapists will pay to learn your system.",
-        "Package your group therapy curriculum into a facilitator guide for other clinicians ($197-497). Your 8-week anxiety group protocol, complete with session plans, handouts, and facilitator notes, has value for therapists who want to run groups but lack the curriculum.",
-        "Launch a membership community for therapists ($47-97/month) offering peer consultation, case consultation, continuing education, and practice-building resources. The recurring revenue model provides stable income independent of your clinical caseload.",
-        "Be extremely careful with the coaching crossover. Therapists offering 'coaching programs' operate in a legal grey zone. The Michigan ruling established that therapeutic-looking services labeled as coaching can still be considered therapy. If your digital product involves anything that looks like assessment, diagnosis, or treatment, it must be positioned and delivered within your scope of practice."
+        {
+          "text": "Create a self-guided therapy workbook or worksheet pack ($19-47) based on your clinical specialisation. These are the entry-level digital products for therapists. CBT worksheets, anxiety management guides, couples communication workbooks, and trauma psychoeducation guides all serve people who cannot afford or access therapy.",
+          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Build an online psychoeducation course ($97-497) teaching your clinical framework to the general public. 'Understanding and Managing Your Anxiety: An 8-Module Self-Paced Course' by a licensed therapist has real clinical credibility that generic self-help does not. Position it clearly as education, not treatment.",
+          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Create a practice-building course for other therapists ($497-2,997). The Entrepreneurial Therapist charges for their Scale Up Mastermind. McCance Method sells the Clinic Growth Map. If you have built a profitable practice, other therapists will pay to learn your system.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Package your group therapy curriculum into a facilitator guide for other clinicians ($197-497). Your 8-week anxiety group protocol, complete with session plans, handouts, and facilitator notes, has value for therapists who want to run groups but lack the curriculum.",
+          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+        },
+        {
+          "text": "Launch a membership community for therapists ($47-97/month) offering peer consultation, case consultation, continuing education, and practice-building resources. The recurring revenue model provides stable income independent of your clinical caseload.",
+          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Be extremely careful with the coaching crossover. Therapists offering 'coaching programs' operate in a legal grey zone. The Michigan ruling established that therapeutic-looking services labeled as coaching can still be considered therapy. If your digital product involves anything that looks like assessment, diagnosis, or treatment, it must be positioned and delivered within your scope of practice.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+        }
       ],
       "time_estimate": "2-4 weeks to create a worksheet pack. 2-3 months to build an online course. 6-12 months to reach $2,000-10,000/mo in digital product income. The timeline depends heavily on your content audience size. With 1,000+ email subscribers, a course launch can generate $5,000-15,000 in the first week.",
       "common_mistakes": [
@@ -485,14 +578,38 @@
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        "Build a group practice by hiring associate therapists (pre-independently-licensed clinicians who need supervised hours). The practice takes 30-40% of associate billings, generating $3,900-5,200/month per associate at standard split rates. With 3 associates, that is $11,700-15,600/month in practice revenue beyond your personal billings.",
-        "Provide clinical supervision as part of the associate employment model. Associates need 1-2 hours of weekly supervision, which you provide as the practice owner. This is both a training obligation and a quality control mechanism. Each supervisee generates billable hours while developing clinical skills under your oversight.",
-        "Hire 1-2 associates first, prove the model, then scale to 5-8 clinicians. Group practice owners with 3-5 associates earn $180,000-400,000/year in owner income. The McCance Method's Clinic Growth Map outlines a systematic path from solo to 10+ clinician group practice.",
-        "Build operational infrastructure before hiring: EHR system capable of multi-clinician scheduling, standardised intake process, documented clinical protocols, compliance checklists, and billing systems (or outsource billing). The administrative burden of a group practice is significant: credentialing, payroll, supervision, compliance, and clinical quality control.",
-        "Consider the insurance vs private-pay decision for the group practice. Insurance-based group practices fill caseloads faster but face lower per-session revenue and billing complexity. Private-pay group practices have higher margins but slower caseload building. Many successful group practices use a hybrid model.",
-        "Maintain your digital product and content arms as independent revenue streams. Group practice income fluctuates with clinician turnover, insurance reimbursement changes, and caseload capacity. Digital products provide stable baseline revenue. Content generates leads that fill both your caseload and your associates' caseloads.",
-        "Develop a clinical specialisation for the practice that differentiates it from generalist group practices. A group practice known for trauma treatment, couples therapy, or anxiety disorders attracts more referrals than a practice that offers 'therapy for everyone.'",
-        "Plan for the supervision pipeline: each associate works under your supervision for 2-3 years, then either becomes independently licensed within your practice (promoted to W-2 or 1099 therapist at a higher split) or leaves to start their own practice. Budget for turnover and always have 1-2 associates in the pipeline."
+        {
+          "text": "Build a group practice by hiring associate therapists (pre-independently-licensed clinicians who need supervised hours). The practice takes 30-40% of associate billings, generating $3,900-5,200/month per associate at standard split rates. With 3 associates, that is $11,700-15,600/month in practice revenue beyond your personal billings.",
+          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+        },
+        {
+          "text": "Provide clinical supervision as part of the associate employment model. Associates need 1-2 hours of weekly supervision, which you provide as the practice owner. This is both a training obligation and a quality control mechanism. Each supervisee generates billable hours while developing clinical skills under your oversight.",
+          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Hire 1-2 associates first, prove the model, then scale to 5-8 clinicians. Group practice owners with 3-5 associates earn $180,000-400,000/year in owner income. The McCance Method's Clinic Growth Map outlines a systematic path from solo to 10+ clinician group practice.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+        },
+        {
+          "text": "Build operational infrastructure before hiring: EHR system capable of multi-clinician scheduling, standardised intake process, documented clinical protocols, compliance checklists, and billing systems (or outsource billing). The administrative burden of a group practice is significant: credentialing, payroll, supervision, compliance, and clinical quality control.",
+          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+        },
+        {
+          "text": "Consider the insurance vs private-pay decision for the group practice. Insurance-based group practices fill caseloads faster but face lower per-session revenue and billing complexity. Private-pay group practices have higher margins but slower caseload building. Many successful group practices use a hybrid model.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Maintain your digital product and content arms as independent revenue streams. Group practice income fluctuates with clinician turnover, insurance reimbursement changes, and caseload capacity. Digital products provide stable baseline revenue. Content generates leads that fill both your caseload and your associates' caseloads.",
+          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+        },
+        {
+          "text": "Develop a clinical specialisation for the practice that differentiates it from generalist group practices. A group practice known for trauma treatment, couples therapy, or anxiety disorders attracts more referrals than a practice that offers 'therapy for everyone.'",
+          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+        },
+        {
+          "text": "Plan for the supervision pipeline: each associate works under your supervision for 2-3 years, then either becomes independently licensed within your practice (promoted to W-2 or 1099 therapist at a higher split) or leaves to start their own practice. Budget for turnover and always have 1-2 associates in the pipeline.",
+          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+        }
       ],
       "time_estimate": "12-24 months from solo to functioning group practice with 3-5 associates. Practice revenue benchmarks: 1-2 associates ($150K-300K total practice revenue), 3-5 associates ($300K-600K), 5-8 associates ($500K-1M+). Group practice net margins of 15-35% are typical once stable. The largest expense is clinician compensation (40-60% of revenue).",
       "common_mistakes": [
