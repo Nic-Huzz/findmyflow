@@ -1,19 +1,53 @@
 import { useState, useMemo } from 'react'
 import { getLadderForExperience, computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
 import { getCareerMatches, getSoiByNaics } from '../lib/careerMatchEngine'
+import { getLadderForCareer } from '../data/careerLadders'
 import { getPlaybook } from '../data/rungPlaybooks/index'
 import './EconomicsScreen.css'
 
 const FREQUENCY_OPTIONS = {
-  employed: { label: 'How many days per week?', options: ['1', '2', '3', '4', '5'] },
-  per_session: { label: 'How many sessions per week?', options: ['1x', '2-3x', '4-5x', 'full_time'] },
-  group_program: { label: 'How many sessions per week?', options: ['1x', '2-3x', '4-5x', 'full_time'] },
-  content: { label: "What's your audience size?", options: ['1K', '10K', '100K'] },
-  digital_product: { label: 'How many sales per month?', options: ['10', '50', '100', '500'] },
-  membership: { label: 'How many members?', options: ['10', '50', '100', '500'] },
-  live_events: { label: 'How many per year?', options: ['2', '4', '6', '12'] },
-  retreat: { label: 'How many per year?', options: ['2', '4', '6', '12'] },
-  certification: { label: 'How many trainees per year?', options: ['5', '10', '20', '50'] },
+  // === Shared across ladders ===
+  employed:           { label: 'How many days per week?', options: ['1', '2', '3', '4', '5'] },
+  content:            { label: "What's your audience size?", options: ['1K', '10K', '100K'] },
+  digital_product:    { label: 'How many sales per month?', options: ['10', '50', '100', '500'] },
+  membership:         { label: 'How many members?', options: ['10', '50', '100', '500'] },
+  certification:      { label: 'How many trainees per year?', options: ['5', '10', '20', '50'] },
+
+  // === Experience ladder ===
+  per_session:        { label: 'How many sessions per week?', options: ['1x', '2-3x', '4-5x', 'full_time'] },
+  coaching_package:   { label: 'How many clients at a time?', options: ['1-2', '3-5', '6-10', '10+'] },
+  group_program:      { label: 'How many groups per week?', options: ['1x', '2-3x', '4-5x', 'full_time'] },
+
+  // === Service ladder ===
+  freelance_project:  { label: 'How many projects per month?', options: ['1', '2-3', '4-5', '6+'] },
+  retainer:           { label: 'How many retainer clients?', options: ['1', '2-3', '4-5', '6+'] },
+  productized:        { label: 'How many clients per month?', options: ['5', '10', '20', '50'] },
+  agency:             { label: 'Monthly revenue target?', options: ['$5K', '$10K', '$20K', '$50K'] },
+
+  // === Event ladder ===
+  ticket_event:       { label: 'How many events per year?', options: ['2', '4', '6', '12'] },
+  venue_series:       { label: 'How many events per year?', options: ['6', '12', '24', '48'] },
+
+  // === Ecommerce ladder ===
+  marketplace_seller:    { label: 'How many sales per month?', options: ['5', '20', '50', '100'] },
+  own_store:             { label: 'How many orders per month?', options: ['10', '30', '50', '100'] },
+  wholesale:             { label: 'How many wholesale accounts?', options: ['1-2', '3-5', '6-10', '10+'] },
+  production_systemised: { label: 'Monthly revenue?', options: ['$5K', '$10K', '$15K', '$20K+'] },
+  multi_channel:         { label: 'Monthly revenue?', options: ['$15K', '$25K', '$35K', '$50K+'] },
+  brand_owner:           { label: 'Monthly revenue?', options: ['$50K', '$75K', '$100K', '$150K+'] },
+
+  // === Operator ladder ===
+  research:           { label: 'How many months of research?', options: ['1-3', '3-6', '6-12', '12+'] },
+  first_unit:         { label: 'Monthly revenue?', options: ['$20K', '$40K', '$60K', '$80K'] },
+  manager_hired:      { label: 'Monthly revenue?', options: ['$30K', '$50K', '$70K', '$90K'] },
+  second_unit:        { label: 'Combined monthly revenue?', options: ['$60K', '$80K', '$100K', '$130K'] },
+  multi_unit:         { label: 'Combined monthly revenue?', options: ['$100K', '$200K', '$300K', '$400K'] },
+  regional:           { label: 'Combined monthly revenue?', options: ['$300K', '$500K', '$700K', '$1M'] },
+  portfolio:          { label: 'Combined monthly revenue?', options: ['$800K', '$1M', '$2M', '$5M'] },
+
+  // === Legacy aliases (keep for backward compat with existing DB values) ===
+  live_events:        { label: 'How many per year?', options: ['2', '4', '6', '12'] },
+  retreat:            { label: 'How many per year?', options: ['2', '4', '6', '12'] },
 }
 
 const BARRIER_LABELS = {
@@ -30,6 +64,7 @@ export default function EconomicsScreen({
   locationLabel,
   crosswalkNode,
   suggestedNaics,
+  careerId,
   onComplete,
 }) {
   const [step, setStep] = useState(0) // 0=Q1, 1=Q2, 2=Q3, 3=Q4, 4=result
@@ -49,11 +84,23 @@ export default function EconomicsScreen({
   // Check if Q2 (credential) needs to show
   const needsCredentialCheck = crosswalkNode?.easiest_entry?.gate && crosswalkNode.easiest_entry.gate !== 'none'
 
-  // Get ladder rungs — show default ladder even without a specific domeId
-  const ladderRungs = useMemo(
-    () => getLadderForExperience(domeId || '__default__'),
-    [domeId]
-  )
+  // Career-specific ladder metadata (cheap lookup, no memo needed)
+  const careerLadder = careerId ? getLadderForCareer(careerId) : null
+
+  // Get ladder rungs — prefer career-specific ladder when careerId is set
+  const ladderRungs = useMemo(() => {
+    if (careerId) {
+      const cl = getLadderForCareer(careerId)
+      if (cl) {
+        return cl.rungs.map((rung, i) => ({
+          ...rung,
+          description: rung.note || '',
+          level: i,
+        }))
+      }
+    }
+    return getLadderForExperience(domeId || '__default__')
+  }, [careerId, domeId])
 
   // Compute estimate when all answers are in
   const estimate = useMemo(() => {
@@ -131,8 +178,8 @@ export default function EconomicsScreen({
       <div className="vs-econ">
         <div className="vs-econ-container">
           <div className="vs-econ-label">About {questLabel}</div>
-          <h2 className="vs-econ-title">Where are you on the ladder?</h2>
-          <p className="vs-econ-desc">Each rung builds on the one below. You climb it, you don't skip it.</p>
+          <h2 className="vs-econ-title">{careerLadder?.label || 'Where are you on the ladder?'}</h2>
+          <p className="vs-econ-desc">{careerLadder?.tagline || 'Each rung builds on the one below. You climb it, you don\'t skip it.'}</p>
           <div className="vs-econ-ladder">
             {ladderRungs.map((rung, i) => (
               <button
@@ -149,6 +196,11 @@ export default function EconomicsScreen({
               </button>
             ))}
           </div>
+          {careerLadder?.breakpoint && (
+            <div className="vs-econ-breakpoint">
+              Key shift: {careerLadder.breakpoint.insight}
+            </div>
+          )}
         </div>
       </div>
     )

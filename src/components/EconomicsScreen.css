@@ -154,6 +154,17 @@
   margin-top: 2px;
 }
 
+/* Breakpoint indicator */
+.vs-econ-breakpoint {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: var(--bg-muted);
+  border-left: 3px solid var(--accent-gold);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
 /* Result */
 .vs-econ-result {
   background: var(--bg-surface);

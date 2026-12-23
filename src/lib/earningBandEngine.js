@@ -13,6 +13,7 @@ import pppData from '../data/pppConversionFactors.json'
 import { DIRECT_ENTRY_BUDGETS } from '../data/directEntryBudgets'
 import { LIVING_COSTS } from '../data/livingCosts'
 import { MONEY_MODEL_LADDER } from '../data/moneyModelLadder'
+import { LADDER_RUNGS } from '../data/careerLadders'
 
 // Pre-indexed — no runtime loops needed
 const crosswalkByDomeId = lookupData.crosswalk   // keyed by dome_id
@@ -144,8 +145,10 @@ export function getEarningPreview(domeNodeIds, locationKey) {
 export function computePersonalisedEstimate(questEconomics) {
   const { businessModel, frequency, locationKey, pricingLabel } = questEconomics
 
-  // Get ladder rung data
+  // Get ladder rung data (try generic ladder first, fall back to career-specific pool)
   const rung = MONEY_MODEL_LADDER.find(r => r.id === businessModel)
+    || LADDER_RUNGS.find(r => r.id === businessModel)
+  // nextRung only computed for the generic ladder (career-specific needs full ladder sequence)
   const rungIndex = MONEY_MODEL_LADDER.findIndex(r => r.id === businessModel)
   const nextRung = rungIndex >= 0 && rungIndex < MONEY_MODEL_LADDER.length - 1
     ? MONEY_MODEL_LADDER[rungIndex + 1]
@@ -200,6 +203,102 @@ export function computePersonalisedEstimate(questEconomics) {
     annualLow = traineesPerYear * 2000
     annualHigh = traineesPerYear * 5000
     formula = `${traineesPerYear} trainees/year x $2,000-5,000`
+
+  // === Service ladder ===
+  } else if (businessModel === 'freelance_project') {
+    const projectsPerMonth = parseFloat(frequency) || 2
+    annualLow = projectsPerMonth * 500 * 12
+    annualHigh = projectsPerMonth * 5000 * 12
+    formula = `${projectsPerMonth} projects/month x $500-5,000 x 12 months`
+  } else if (businessModel === 'retainer') {
+    const clients = parseFloat(frequency) || 3
+    annualLow = clients * 1000 * 12
+    annualHigh = clients * 5000 * 12
+    formula = `${clients} retainer clients x $1,000-5,000/month x 12 months`
+  } else if (businessModel === 'productized') {
+    const clientsPerMonth = parseInt(frequency) || 10
+    annualLow = clientsPerMonth * 97 * 12
+    annualHigh = clientsPerMonth * 497 * 12
+    formula = `${clientsPerMonth} clients/month x $97-497 x 12 months`
+  } else if (businessModel === 'agency') {
+    const monthlyStr = (frequency || '$10K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 10) * 1000
+    annualLow = monthly * 12 * 0.6
+    annualHigh = monthly * 12 * 0.8
+    formula = `${frequency}/month x 12 months (60-80% margin)`
+
+  // === Experience ladder ===
+  } else if (businessModel === 'coaching_package') {
+    const activeClients = parseFloat(frequency) || 5
+    annualLow = activeClients * 500 * 2
+    annualHigh = activeClients * 3000 * 2
+    formula = `${activeClients} clients x $500-3,000/package x 2 packages/year`
+
+  // === Event ladder ===
+  } else if (businessModel === 'ticket_event') {
+    const eventsPerYear = parseInt(frequency) || 4
+    const peoplePerEvent = 30
+    annualLow = eventsPerYear * peoplePerEvent * 30
+    annualHigh = eventsPerYear * peoplePerEvent * 80
+    formula = `${eventsPerYear} events/year x ${peoplePerEvent} people x $30-80`
+  } else if (businessModel === 'venue_series') {
+    const eventsPerYear = parseInt(frequency) || 12
+    annualLow = eventsPerYear * 1000
+    annualHigh = eventsPerYear * 5000
+    formula = `${eventsPerYear} events/year x $1,000-5,000 per event`
+
+  // === Ecommerce ladder ===
+  } else if (businessModel === 'marketplace_seller') {
+    const salesPerMonth = parseInt(frequency) || 20
+    annualLow = salesPerMonth * 15 * 12
+    annualHigh = salesPerMonth * 50 * 12
+    formula = `${salesPerMonth} sales/month x $15-50/unit x 12 months`
+  } else if (businessModel === 'own_store') {
+    const ordersPerMonth = parseInt(frequency) || 30
+    annualLow = ordersPerMonth * 30 * 12
+    annualHigh = ordersPerMonth * 80 * 12
+    formula = `${ordersPerMonth} orders/month x $30-80 AOV x 12 months`
+  } else if (businessModel === 'wholesale') {
+    const accounts = parseFloat(frequency) || 5
+    annualLow = accounts * 200 * 12
+    annualHigh = accounts * 2000 * 12
+    formula = `${accounts} accounts x $200-2,000/order x 12 months`
+  } else if (businessModel === 'production_systemised') {
+    const monthlyStr = (frequency || '$10K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 10) * 1000
+    annualLow = monthly * 12 * 0.3
+    annualHigh = monthly * 12 * 0.5
+    formula = `${frequency}/month revenue x 12 months (30-50% margin)`
+  } else if (businessModel === 'multi_channel') {
+    const monthlyStr = (frequency || '$25K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 25) * 1000
+    annualLow = monthly * 12 * 0.25
+    annualHigh = monthly * 12 * 0.45
+    formula = `${frequency}/month revenue x 12 months (25-45% net margin)`
+  } else if (businessModel === 'brand_owner') {
+    const monthlyStr = (frequency || '$50K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 50) * 1000
+    annualLow = monthly * 12 * 0.2
+    annualHigh = monthly * 12 * 0.4
+    formula = `${frequency}/month revenue x 12 months (20-40% owner profit)`
+
+  // === Operator ladder ===
+  } else if (businessModel === 'research') {
+    annualLow = 0
+    annualHigh = 0
+    formula = 'Research phase: no revenue yet. Budget for franchise fees + working capital.'
+  } else if (businessModel === 'first_unit') {
+    const monthlyStr = (frequency || '$40K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 40) * 1000
+    annualLow = monthly * 12 * 0.1
+    annualHigh = monthly * 12 * 0.2
+    formula = `${frequency}/month revenue x 12 months (10-20% owner profit)`
+  } else if (['manager_hired', 'second_unit', 'multi_unit', 'regional', 'portfolio'].includes(businessModel)) {
+    const monthlyStr = (frequency || '$50K').replace(/[$K,+]/g, '')
+    const monthly = (parseFloat(monthlyStr) || 50) * 1000
+    annualLow = monthly * 12 * 0.08
+    annualHigh = monthly * 12 * 0.18
+    formula = `${frequency}/month combined revenue x 12 months (8-18% owner profit)`
   }
 
   // Location threshold

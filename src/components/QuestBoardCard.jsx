@@ -713,6 +713,7 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
             <button className="qbc-econ-close" onClick={() => setShowEconomicsModal(false)}>&times;</button>
             <EconomicsScreen
               questLabel={quest.label || 'this path'}
+              careerId={quest.career_id}
               domeId={quest.dome_node_ids?.[0] || null}
               domeIds={quest.dome_node_ids || []}
               locationKey={quest.dream_location || 'bali'}

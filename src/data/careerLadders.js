@@ -26,6 +26,13 @@ export const LADDER_RUNGS = [
   { id: 'agency',            label: 'Agency / Team',       dealSize: '$5-20K/mo' },
   { id: 'certification',     label: 'Certification',       dealSize: '$2K-5K/trainee' },
   { id: 'returns_capital',   label: 'Returns on Capital',  dealSize: 'variable' },
+  // Ecommerce ladder rungs
+  { id: 'marketplace_seller',    label: 'Marketplace Seller',    dealSize: '$15-50/unit' },
+  { id: 'own_store',             label: 'Own Store',              dealSize: '$30-80 AOV' },
+  { id: 'wholesale',             label: 'Wholesale Accounts',     dealSize: '$200-2K/order' },
+  { id: 'production_systemised', label: 'Production Systemised',  dealSize: '$5-15K/mo' },
+  { id: 'multi_channel',         label: 'Multi-Channel Brand',    dealSize: '$15-50K/mo' },
+  { id: 'brand_owner',           label: 'Brand Owner',            dealSize: '$50K+/mo' },
   // Operator ladder rungs
   { id: 'research',          label: 'Due Diligence',       dealSize: '$0 (research phase)' },
   { id: 'first_unit',        label: 'First Unit',          dealSize: '$400-800K/yr revenue' },
@@ -104,6 +111,22 @@ export const CAREER_LADDERS = {
     },
     breakpoint: { from: 'ticket_event', to: 'venue_series', insight: 'Stop renting, start owning the brand or space' },
   },
+  ecommerce: {
+    label: 'Ecommerce Ladder',
+    tagline: 'The product is the instrument.',
+    description: 'Sell one thing, then build a brand around it.',
+    rungs: ['marketplace_seller', 'own_store', 'wholesale', 'production_systemised', 'multi_channel', 'content', 'brand_owner'],
+    rungNotes: {
+      marketplace_seller: 'Sell on Etsy, Amazon, or at markets. The platform finds buyers.',
+      own_store: 'Your own website. You own the customer and the margin.',
+      wholesale: 'B2B orders to shops, studios, event companies. Predictable reorders.',
+      production_systemised: 'Batch production, assistants, or manufacturing. You stop making every unit.',
+      multi_channel: 'DTC + marketplace + wholesale running together. Brand, not just product.',
+      content: 'Document the craft, build audience. Unlocks digital products and licensing.',
+      brand_owner: 'Manufacturing outsourced, team runs ops. You own the brand.',
+    },
+    breakpoint: { from: 'wholesale', to: 'production_systemised', insight: 'Stop making every unit yourself. Systemise production or outsource it.' },
+  },
   operator: {
     label: 'Operator Ladder',
     tagline: 'The system is the instrument.',
@@ -160,7 +183,7 @@ export const CAREER_TO_LADDER = {
   'permaculture-farmer':        'experience',
 
   // Service (new)
-  'ecommerce-maker':            'service',
+  'ecommerce-maker':            'ecommerce',
 
   // Creator careers (13) — content-first, audience-gated revenue
   'general-content-creator':          'creator',
