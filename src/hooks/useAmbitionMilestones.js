@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '../lib/supabaseClient'
-import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel } from '../lib/ambitionService'
+import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel, computeBranchesInRange } from '../lib/ambitionService'
 import { hapticLight } from '../lib/haptics'
 
 export default function useAmbitionMilestones(userId) {
@@ -105,6 +105,12 @@ export default function useAmbitionMilestones(userId) {
       setSeeded(true)
     }
   }, [userId, quests, milestones, loading, seeded, fetchAll])
+
+  // Compute "Branches in range" on load (auto-track for Live There)
+  useEffect(() => {
+    if (!userId || !seeded) return
+    computeBranchesInRange(userId).then(() => fetchAll())
+  }, [userId, seeded]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Toggle a setup task (guarded against rapid double-tap)
   const handleToggleTask = useCallback(async (taskId) => {

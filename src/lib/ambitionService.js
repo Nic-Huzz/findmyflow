@@ -372,6 +372,115 @@ export async function setTierLevel(taskId, newCount) {
 }
 
 /**
+ * Compute "Branches in range" for the Live There milestone.
+ * Counts how many of the 5 Live Well branches are currently green.
+ *
+ * Thresholds (from research):
+ *   Nourishment: receipt score 70+ (4-week rolling avg)
+ *   Movement: daily slide 70+ (7-day avg)
+ *   Sleep: 5+ of 7 days "woke rested without alarm" (7-day)
+ *   Bonds: 3+ hours/day in person (7-day avg)
+ *   Leisure: play share 70+ (7-day avg)
+ *
+ * All branches use value 0-100 except Sleep (0 or 1 per day) and Bonds (hours).
+ * "In range" = green band.
+ */
+export async function computeBranchesInRange(userId) {
+  // Fetch recent check-ins per branch
+  const sevenDaysAgo = new Date()
+  sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 6)
+  const cutoff7 = sevenDaysAgo.toISOString().split('T')[0]
+
+  const fourWeeksAgo = new Date()
+  fourWeeksAgo.setDate(fourWeeksAgo.getDate() - 27)
+  const cutoff28 = fourWeeksAgo.toISOString().split('T')[0]
+
+  // Nourishment uses 4-week window, everything else uses 7-day
+  const { data: allCheckins } = await supabase
+    .from('branch_checkins')
+    .select('branch, value, checkin_date')
+    .eq('user_id', userId)
+    .gte('checkin_date', cutoff28)
+    .order('checkin_date', { ascending: true })
+
+  if (!allCheckins || allCheckins.length === 0) return 0
+
+  const byBranch = {}
+  for (const c of allCheckins) {
+    if (!byBranch[c.branch]) byBranch[c.branch] = []
+    byBranch[c.branch].push(c)
+  }
+
+  let inRange = 0
+
+  // Nourishment: 4-week avg of receipt scores, green at 70+
+  const nourishment = byBranch['nourishment'] || []
+  if (nourishment.length > 0) {
+    const avg = nourishment.reduce((s, c) => s + (c.value || 0), 0) / nourishment.length
+    if (avg >= 70) inRange++
+  }
+
+  // Movement: 7-day avg of daily slide (0-100), green at 70+
+  const movement = (byBranch['movement'] || []).filter(c => c.checkin_date >= cutoff7)
+  if (movement.length > 0) {
+    const avg = movement.reduce((s, c) => s + (c.value || 0), 0) / movement.length
+    if (avg >= 70) inRange++
+  }
+
+  // Sleep: count of "yes" days (value = 1) in last 7, green at 5+
+  const sleep = (byBranch['sleep'] || []).filter(c => c.checkin_date >= cutoff7)
+  if (sleep.length > 0) {
+    const yesCount = sleep.filter(c => c.value >= 1).length
+    if (yesCount >= 5) inRange++
+  }
+
+  // Bonds: 7-day avg of hours (value = hours), green at 3+
+  const bonds = (byBranch['bonds'] || []).filter(c => c.checkin_date >= cutoff7)
+  if (bonds.length > 0) {
+    const avg = bonds.reduce((s, c) => s + (c.value || 0), 0) / bonds.length
+    if (avg >= 3) inRange++
+  }
+
+  // Leisure: 7-day avg of play share (0-100), green at 70+
+  const leisure = (byBranch['leisure'] || []).filter(c => c.checkin_date >= cutoff7)
+  if (leisure.length > 0) {
+    const avg = leisure.reduce((s, c) => s + (c.value || 0), 0) / leisure.length
+    if (avg >= 70) inRange++
+  }
+
+  // Update the "Branches in range" milestone task
+  const { data: liveThereMs } = await supabase
+    .from('ambition_milestones')
+    .select('id')
+    .eq('user_id', userId)
+    .eq('milestone_type', 'live_there')
+    .is('quest_id', null)
+    .maybeSingle()
+
+  if (!liveThereMs) return inRange
+
+  const { data: task } = await supabase
+    .from('milestone_tasks')
+    .select('id, current_count, tier_thresholds')
+    .eq('milestone_id', liveThereMs.id)
+    .eq('label', 'Branches in range')
+    .maybeSingle()
+
+  if (task && inRange !== (task.current_count || 0)) {
+    await supabase
+      .from('milestone_tasks')
+      .update({
+        current_count: inRange,
+        current_tier: computeTier(inRange, task.tier_thresholds),
+        updated_at: new Date().toISOString(),
+      })
+      .eq('id', task.id)
+  }
+
+  return inRange
+}
+
+/**
  * Toggle a setup task's completion state.
  * Returns the updated task.
  */
