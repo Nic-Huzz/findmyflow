@@ -45,31 +45,59 @@
       "actions": [
         {
           "text": "Pick ONE craft and ONE platform to start. The biggest mistake new makers make is spreading across Etsy, markets, Instagram, and their own website simultaneously. Start with Etsy (built-in discovery of 90M+ active buyers) or local craft fairs (immediate feedback, no shipping complexity). Get your first 10 sales before adding a second channel. Renae Christine emphasises that makers who launch with strategic product lines outperform those who post random products one at a time.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "Learn the pricing formula before your first sale, not after. The standard handmade pricing formula: (Materials x 1.1 for waste) + (Labor minutes / 60 x $25-50/hr) + Overhead per unit + Packaging + Platform fees = Base cost. Retail price = Base cost / (1 - Target margin of 0.40-0.60). Craftybase data across 1.33M orders shows materials should be 13-26% of your sale price depending on craft type. If materials are 40%+ of your price, you are drastically undercharging.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "Invest in product photography before marketing. Listings with professional multi-angle photos convert 30-40% higher than single amateur shots. Use all 10 Etsy image slots (listings with 7+ images convert at 2.4x the rate of single-image listings). You need: a lightbox ($20-40), a smartphone with portrait mode, a clean background, and lifestyle shots showing the product in use. Photography is your most leveraged investment because it multiplies every marketing dollar.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Master Etsy SEO as your primary acquisition strategy. Alissa Rose and Starla Moore both teach that Etsy's search algorithm is your first and most important marketing channel. Use all 13 tags per listing, put your primary keyword in the first 40 characters of your title, and research what buyers actually search for using tools like eRank or Marmalead. Etsy SEO compounds: listings that rank well get more sales, which improves their ranking further.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Start selling at local craft fairs and markets to validate pricing and get immediate customer feedback. Booth fees range from $50-200 for local fairs. Average revenue per show: $200-800 for beginners, $800-2,500 for established sellers. The 10x rule: aim for revenue at least 10x your booth fee. Fairs also build your confidence in talking about your products and hearing what customers value.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Get your legal and financial basics in order before scaling. Register as a sole trader or LLC, get a business bank account, understand your sales tax obligations (Etsy collects and remits in most US states, but not all countries), and start tracking every expense from day one. Product liability insurance ($200-500/yr) is advisable for products that touch skin (soap, candles, jewelry) or are consumed.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a launch inventory of 20-50 listings. Etsy's algorithm favours shops with more listings because they demonstrate commitment and give the algorithm more data points to match with searchers. Aim for 3-5 product categories with 5-10 variations each. Each listing should have unique photos, not just colour swaps of the same shot.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "Most makers who follow Etsy SEO best practices reach their first 100 sales in 4-6 months, with the fastest doing it in 6-8 weeks. The timeline depends heavily on whether you drive external traffic (Instagram, Pinterest, craft fairs) alongside Etsy SEO. Renae Christine's students who launch with strategic product lines typically see first sales within 2-4 weeks. The hobby-to-business transition takes 3-6 months of consistent effort while still employed. Average Etsy seller revenue is roughly $1,870/yr ($156/mo) across all sellers, but the top 5% earn 43% of all marketplace sales, so the distribution is extremely skewed toward those who treat it seriously.",
@@ -174,7 +202,12 @@
         "Spent $800 on Instagram ads in the first month with zero Etsy sales to show for it. Listings had one photo each, no lifestyle shots, and descriptions that read like ingredient lists. Paid traffic to unconverted listings is the fastest way to burn money. Should have fixed listings first, gotten organic sales, then amplified what already worked. (Pattern: premature ad spend before conversion-ready listings)",
         "Opened shop with 47 unrelated products: earrings, candles, stickers, tote bags, and crocheted animals. Etsy's algorithm could not figure out what the shop was about, so it ranked nothing. Niched down to just earrings in 3 styles, hit 100 sales in 10 weeks. The algorithm rewards focus. (Pattern: department store shop that confuses the algorithm and the buyer)",
         "Quit after 3 months because 'Etsy is saturated.' Had 8 listings with duplicate photos, no reviews, and had never done a craft fair or posted on social media. Meanwhile, a maker in the same niche with 40 optimised listings and an Instagram was doing $2,000/mo. The platform was not the problem. (Pattern: blaming the marketplace instead of doing the unglamorous groundwork)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 2,
+        "mid": 5,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -182,27 +215,51 @@
       "actions": [
         {
           "text": "Apply to Faire, the dominant wholesale marketplace for handmade and indie brands. Faire connects you with 800,000+ independent retailers worldwide. Commission: 15% on first orders from new retailers who discover you through Faire, dropping to 0% on all reorders (you pay only payment processing of 1.9-3.5% + $0.30). Set your first-order minimum at $100-150. Faire also offers 60-day returns on first orders to reduce retailer risk, which dramatically increases your conversion rate with new stockists.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Set wholesale pricing using keystone markup: your wholesale price should be 50% of your retail price, giving the retailer 50% margin for their markup. This means your cost of goods must be 25% or less of retail to maintain healthy margins at wholesale. Example: a candle that retails for $36 wholesales at $18, so your COGS (materials + labor + packaging) must be under $9 for wholesale to work. If your COGS are too high for keystone pricing, wholesale is not viable until you optimise production.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Target local boutiques, gift shops, and specialty retailers for your first 5-10 wholesale accounts. Walk in with a line sheet (product photos, wholesale prices, minimum orders, payment terms) and product samples. Local accounts let you deliver in person (saving shipping costs), build relationships face-to-face, and get rapid feedback on what sells. A maker with 10 local wholesale accounts reordering monthly at $200-500 generates $2,000-5,000/mo in predictable base revenue.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer consignment as a stepping stone for retailers hesitant to commit to wholesale. Standard consignment terms: 60/40 or 50/50 split (maker/retailer). Consignment reduces retailer risk but ties up your inventory and capital. Convert consignment accounts to wholesale after 2-3 months of proven sell-through by showing the retailer their sales data.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a custom order pipeline from your existing Etsy and market customers. When someone asks 'Can you make this in blue?' or 'Can you do 20 of these for my wedding?', that is a repeat custom order relationship forming. Create a custom order process: inquiry form, 50% deposit, 2-3 week turnaround, revision policy. Custom orders at premium pricing (20-50% above retail) become your highest-margin revenue stream.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a wholesale catalogue or line sheet. This is your professional sales tool: product photos, wholesale and suggested retail prices, minimum order quantities (typically 6-12 units per SKU), payment terms (net-30 standard for established accounts, prepay for new accounts), and shipping policies. A PDF line sheet emailed to prospective retailers is how the wholesale game works.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months to land your first 5 wholesale accounts after establishing a consistent Etsy/market sales track record. Faire approval typically takes 1-2 weeks. The goal at this rung is 5-10 wholesale accounts generating $2,000-5,000/mo in predictable reorders alongside your direct-to-consumer sales. Bambu, a UK craft brand, grew to 40% wholesale revenue (of roughly $350K/yr total) over 2-3 years, demonstrating that wholesale can become a major revenue channel. The key prerequisite is having products that sell consistently at retail first, so you have sell-through data to show retailers.",
@@ -300,7 +357,12 @@
         "Landed a 200-unit order from a boutique chain and could not fulfil it. Was still making everything one at a time and had no batch production system. Missed the delivery deadline by 3 weeks, retailer cancelled the reorder. Now builds 2 weeks of buffer inventory for the top 5 wholesale SKUs at all times. (Pattern: accepting orders beyond production capacity without batch systems)",
         "Put products in 4 consignment shops and never tracked sell-through. After 6 months, discovered that 2 shops had sold almost nothing and $800 worth of inventory was sitting on dusty shelves. Now sets 60-day consignment trials with minimum sell-through requirements and retrieves inventory from underperforming locations. (Pattern: consignment without tracking or exit criteria)",
         "Spent $2,500 on a trade show booth at a craft fair that was consumer-focused, not wholesale-focused. Sold $600 in retail products but got zero wholesale leads because the attendees were end consumers, not store buyers. Should have researched whether the show had dedicated wholesale buyer hours or was consumer-only. (Pattern: wrong type of trade show for the goal)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 5,
+        "mid": 9,
+        "high": 12
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -308,27 +370,51 @@
       "actions": [
         {
           "text": "Build your own website on Shopify (the dominant platform for handmade brands transitioning from Etsy). The economics are clear: Etsy takes 10-12% of every sale in fees; Shopify costs $39/mo plus 2.9% + $0.30 per transaction. At $3,000/mo in sales, you save $200-300/mo in fees by moving volume to Shopify. The recommended strategy: keep Etsy for discovery (new customers finding you), drive repeat customers and email list to Shopify. Businesses under $30K/yr annual revenue should stay Etsy-only; $30K-100K should run both platforms; $100K+ should be Shopify-first.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Standardise your product line into 3-5 core collections with defined options (sizes, colours, materials) rather than infinite custom variations. Renae Christine's data shows makers with strategic product lines dramatically outperform one-off sellers. Each collection should have 5-10 SKUs with clearly photographed options. Standardisation lets you batch produce, price instantly (no quoting), and stock inventory for fast shipping.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Implement batch production to break through the solo-maker production ceiling. Batching means completing one production step for all units before moving to the next (pour 40 candles, let them set, label all 40, package all 40). Batch production reduces per-unit time by 20-40% compared to making items one at a time. Document your batch process with times and quantities so you know your true production capacity.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build an email list and treat it as your most valuable business asset. Every Etsy sale gives you a customer but Etsy owns that relationship. Your email list is the only customer channel you own. Offer a 10-15% first-order discount for email signup on your Shopify site. Send a monthly newsletter with new products, behind-the-scenes content, and limited releases. An email list of 1,000 subscribers typically generates $500-2,000 per send for handmade brands.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Launch a subscription box or replenishment programme for consumable products (candles, soap, skincare, coffee, tea, food). Subscription boxes at $30-60/mo with 50-200+ subscribers generate $1,500-12,000/mo in predictable recurring revenue. Even non-consumable makers can offer a 'maker's choice' monthly surprise box. Subscription revenue is the most valuable revenue type because it is predictable and compounds.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Optimise shipping and fulfilment as a competitive advantage. Offer free shipping (built into your price), ship within 1-3 business days, and use branded packaging. Fast, beautiful shipping creates unboxing moments that customers photograph and share on social media, generating free organic marketing. Consider a fulfilment assistant (part-time, $15-20/hr) when you spend 10+ hours/week on shipping alone.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months to build a Shopify store, standardise your product line, and shift 30-50% of sales volume off Etsy. The Etsy-to-Shopify transition typically takes 6-18 months to reach 50% of your Etsy revenue from your own store. Yami of Pastreez (French macarons) took 2-3 years to reach $45K/mo by transitioning from market stalls to Shopify plus wholesale. The key milestone: when your email list drives more revenue per customer than Etsy's algorithm, you have successfully productized.",
@@ -426,7 +512,12 @@
         "Started a candle subscription box at $35/mo with beautiful packaging that cost $12/box. After factoring in product cost ($8), shipping ($6), and Shopify fees ($1), was making $8/box before labor. At 50 subscribers, that is $400/mo profit for 20+ hours of work. Had to redesign packaging to $4/box and raise price to $42/mo to make the math work. (Pattern: subscription box with packaging costs eating the margin)",
         "Spent 6 months building the perfect Shopify store with custom theme, branded packaging, and professional photography, but collected zero email addresses during the entire buildout. Launched to crickets because there was no audience to announce to. The email list should start growing on day 1, not on launch day. (Pattern: building in isolation without growing an audience simultaneously)",
         "Tried to standardise the product line but could not say no to custom requests. Kept accepting 'just this one special order' until 60% of revenue was custom work at standard prices. Standardisation only works if you either stop accepting custom orders or charge a 30-50% premium for them. (Pattern: inability to enforce boundaries between standard and custom)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 11,
+        "mid": 18,
+        "high": 24
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -434,27 +525,51 @@
       "actions": [
         {
           "text": "Start documenting your making process on YouTube and Instagram Reels. The transformation from raw materials to finished product is inherently satisfying and shareable in a way that no other service career can replicate. The sound of wax pouring, clay being shaped on a wheel, yarn being crocheted, metal being hammered: these are visceral, ASMR-adjacent moments that stop scrollers. Process content builds more trust and connection than polished product photos ever can.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Choose ONE primary content platform and commit to weekly posting for 6+ months before expecting meaningful returns. YouTube is the best long-term investment (videos compound over years, not days). Instagram Reels and TikTok are better for rapid growth but content dies after 48 hours. Pinterest is the hidden gem for makers: pins have 3-6 month discovery lifespans and drive direct traffic to your shop. Jenny of Wreath Boutique built a YouTube channel that now generates ad revenue while simultaneously driving product buyers.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Show behind-the-scenes reality, not just finished products. Studio tours, material sourcing trips, production day vlogs, packing order videos, and honest conversations about the business of making. Your audience buys the journey as much as the object. Mini-documentaries of 3-8 minutes that show your values and craft process build the deepest audience loyalty.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build an email list through content by offering a free resource: a beginner pattern, a material sourcing guide, a pricing spreadsheet, or a mini-tutorial. Every piece of content should have a call-to-action driving viewers to your email list. Your email list converts content viewers into paying customers. At 5,000-10,000 email subscribers, you have a launchpad for digital products (Rung 5).",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Pursue brand sponsorships once you reach 10,000+ followers or subscribers. Craft supply companies (yarn brands, clay suppliers, candle fragrance companies, tool makers) actively sponsor maker content creators. Sponsorship rates: $200-500 per post at 10K followers, $500-2,000 at 50K, $2,000-5,000+ at 100K. Affiliate links for tools and materials you genuinely use add passive income of $200-1,000/mo.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Use content to drive product sales, not just views. Every video showing you making a product should link to where viewers can buy it. YouTube Shopping tags, Instagram Shopping, and Shopify product links in video descriptions create a direct content-to-commerce pipeline. The real value of content is not ad revenue: it is the audience that buys your products at premium prices because they trust your expertise and feel connected to your process.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent weekly content before generating meaningful revenue or inbound product sales. YouTube ad revenue for craft channels averages $4-12 per 1,000 views. At 50K monthly views, that is $200-600/mo in ad revenue, which is supplementary rather than primary income. The real payoff comes at 12-24 months when your content drives enough trust and traffic to significantly boost product sales and set up digital product launches. Jenny (Wreath Boutique) reached $5,000-10,000/mo by year three through combined product sales, YouTube ads, course sales, and affiliate income.",
@@ -551,7 +666,12 @@
         "Posted 12 beautiful product showcase videos with zero process footage. Got likes but no followers or sales. Switched to filming the messy, real process of making products, complete with mistakes and restarts. Engagement tripled. Audiences follow makers for the process, not the product. (Pattern: polished product content instead of raw process content)",
         "Went all-in on TikTok because a reel went viral (200K views). Stopped posting on Pinterest and email. TikTok views dropped to 500 within 2 weeks because the algorithm moved on. Meanwhile, Pinterest pins from 6 months ago were still driving 50 website visits per day. Built the business on the platform with the shortest content lifespan and ignored the one with the longest. (Pattern: chasing viral moments on ephemeral platforms instead of building on evergreen ones)",
         "Posted consistently for 4 months, got to 2,000 YouTube subscribers, then stopped for 6 weeks because of a holiday rush in the shop. Lost all momentum, subscriber growth flatlined, and videos posted after the break got 50% fewer views than before. YouTube's algorithm rewards consistency. A 2-week break is recoverable, a 6-week break resets your position. (Pattern: content gaps from prioritising short-term production over long-term audience building)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 17,
+        "mid": 27,
+        "high": 36
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -559,27 +679,51 @@
       "actions": [
         {
           "text": "Start with patterns, templates, or printable guides related to your craft. This is the most natural digital product for any maker because you are selling the instructions instead of the finished thing. A crochet pattern at $5 takes 4-8 hours to write and photograph once, then sells infinitely with zero production time per sale. This is the breakthrough that breaks the physical production ceiling. Stephanie Lau (All About Ami) generated $340K-800K from 113,400 pattern sales at $3-7 each on Etsy alone.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create pattern or template bundles to increase average order value. Individual patterns at $3-10 sell well, but a bundle of 10-20 patterns at $29-67 converts better per customer and generates significantly more revenue per transaction. Etsy sellers report $500-3,000/mo from pattern bundles alone once they have 15-25 patterns listed.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a comprehensive online course teaching your craft. Structure it as project-based: students make real items as they progress through modules. Price tiers: self-paced ($20-100), with community access ($97-297), with live Q&A and coaching ($197-497). A single course with 50 students per month at $97 generates $4,850/mo from the same skill, just repackaged. Renae Christine's Handmade Titan University and Alissa Rose's Marketing for Makers Academy demonstrate that teaching makers is itself a scalable business.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Sell digital tools that make your craft easier for others: Procreate brushes ($5-25 per pack), embroidery pattern files, SVG cut files for Cricut/Silhouette ($3-8 each), printable planners and trackers for craft businesses, and material calculation spreadsheets. These niche digital tools serve the maker community and have near-100% margins.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Use your content audience as the launch channel for every digital product. Announce in YouTube videos, email to your list, preview on Instagram Stories. The build-in-public approach (filming yourself creating the pattern or course, then selling it) generates anticipation naturally. Your email list is the highest-converting sales channel: a launch email to 5,000 subscribers with a 2-3% conversion rate sells 100-150 units on day one.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "List patterns and digital products on multiple platforms for maximum discovery: Etsy (built-in search traffic, 10-12% fees), Ravelry (for knitting/crochet patterns, free listings), your Shopify store (highest margins, 2.9% + $0.30 only), and Gumroad or Payhip (simple, low fees) for standalone products. Each platform provides incremental discovery.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "1-2 weeks to create and list your first pattern or template. 2-4 months to build a comprehensive course. 6-12 months to reach $1,000-5,000/mo in digital product income. The income ceiling for solo handmade product sales is roughly $2,000-4,000/mo (limited by production hours). Digital products break through this ceiling entirely because there is no marginal production cost per sale. Successful pattern sellers with 15-25 patterns report $2,000-8,000/mo. Combined with physical product sales and content revenue, this rung typically pushes total income past $10,000/mo for committed makers.",
@@ -677,7 +821,12 @@
         "Built a 40-lesson online course over 4 months but had only 200 email subscribers. Launched to 6 sales ($582 total). The course was excellent but the audience was too small. Should have spent those 4 months growing email list to 2,000+ subscribers with free patterns and content, then launched the course. Audience size determines launch revenue, not course quality. (Pattern: building the product before building the audience)",
         "Priced a detailed sewing pattern with 8 size variations and professional illustrations at $4 because 'patterns should be cheap.' Meanwhile, a competitor's pattern with fewer sizes and hand-drawn diagrams sold at $12. The low price actually signalled low quality. Raised to $10, sales increased because buyers interpreted the higher price as higher reliability. (Pattern: underpricing digital products based on cost-to-make instead of value-to-buyer)",
         "Listed patterns only on Etsy and ignored Ravelry, own website, and Gumroad. Etsy algorithm change buried the listings for 3 months, and digital revenue dropped 60%. Had no other discovery channel. Now lists every pattern on 4 platforms minimum. The marginal effort of multi-platform listing is 15 minutes per product, but the risk reduction is enormous. (Pattern: single-platform dependency for digital products)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 23,
+        "mid": 36,
+        "high": 48
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -685,31 +834,59 @@
       "actions": [
         {
           "text": "Only build a team when you are consistently turning away more orders than you can fill and your production systems are fully documented. The prerequisite is having SOPs (standard operating procedures) for every product: exact materials, measurements, steps, timing, quality checkpoints, and packaging standards. Without documented processes, your first hire will produce inconsistent quality and you will spend more time correcting mistakes than you saved.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Your first hire should be a production assistant ($15-22/hr), not a business partner. Start part-time (10-20 hrs/week) handling the most repetitive and least brand-critical production steps: packaging, shipping, material prep, batch processing of standardised products. Keep the most brand-critical steps in-house: final quality inspection, custom work, design decisions, and customer communication. Successful creator teams spend 20-35% of gross revenue on team costs.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Transition from solo maker to studio brand by separating your personal brand (content, teaching, design) from the production brand (team-made products sold under your brand name). You design, your team produces. This is the same model that scaled Jono Pandolfi Ceramics from a solo pottery operation to a studio with 20+ employees. The key: quality control systems that ensure every piece meets your standard, regardless of who made it.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Consider domestic manufacturing partnerships for your highest-volume standardised products. Small-batch manufacturers can produce candles, soap, textiles, and simple jewelry at 30-50% lower per-unit cost than hand production while maintaining handmade quality. This is how Bailey's Blossoms scaled from a kitchen table operation to $9M/year in children's clothing. Manufacturing lets you focus on design, marketing, and new product development.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Maintain your content and digital product arms as independent revenue streams. Physical product revenue fluctuates seasonally (holiday spikes, summer dips for many crafts). Digital products and course revenue provide stable baseline income regardless of production capacity. The ideal revenue mix at this rung: 40% physical product sales, 30% digital products and courses, 20% wholesale, 10% content and sponsorships.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a studio space if you are still working from home. A dedicated workshop ($500-2,000/mo rent depending on location) provides room for team members, inventory storage, shipping stations, and content creation. Shared maker spaces and co-working workshops reduce costs if you are not ready for solo lease. The studio also becomes a content set that reinforces your brand story.",
-          "courage": { "people": 0, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 0,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Invest in inventory management and business systems. At team scale, spreadsheet tracking breaks down. Tools like Craftybase (inventory and COGS tracking for makers), ShipStation (shipping automation), and Shopify's inventory system become necessary. A part-time bookkeeper ($200-500/mo) ensures your financials are clean and you understand your true profitability per product and per channel.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "12-24 months from solo maker to functioning studio team of 3-5. Revenue benchmarks from real case studies: solo maker with assistant ($80K-150K revenue), small studio team of 2-3 ($150K-350K), established studio brand with 5+ team ($350K-1M+), brand with manufacturing ($500K-5M+). Waxing Kara (bee products) reached $33K/mo ($396K/yr) with a small team. Bailey's Blossoms scaled from kitchen table to $9M/yr by transitioning to manufacturing. Jono Pandolfi Ceramics grew from solo potter to 20+ employees while maintaining handmade standards. The common thread: documented systems first, then team, then manufacturing.",
@@ -808,7 +985,12 @@
         "Signed a 12-month studio lease at $1,800/mo when revenue was averaging $6,000/mo. Studio overhead (rent, utilities, insurance) consumed 35% of gross revenue, leaving no margin for materials, team, or personal pay. Had to sublease half the space to another maker. Now follows the rule: studio rent should be under 10% of monthly revenue. (Pattern: scaling fixed costs before revenue justifies them)",
         "Kept personal brand identity as 'everything is handmade by me' while secretly having two assistants make 70% of the products. A customer visited the studio and posted about the team on Instagram. Comments ranged from disappointed to angry. Lost 200 followers and 3 wholesale accounts. The brands that openly introduce their team and show the studio actually gain trust. (Pattern: hiding team production behind a solo-maker persona until it is exposed)",
         "Refused to delegate anything beyond packing and shipping. Still made every product, answered every email, designed every listing, and handled every wholesale order personally. At 60 hours/week, hit complete burnout after 8 months and nearly shut down the business. The team existed on paper but was underutilised because the founder could not let go of control. (Pattern: hiring a team but not actually delegating, leading to founder burnout)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 35,
+        "mid": 54,
+        "high": 72
+      }
     }
   }
 }

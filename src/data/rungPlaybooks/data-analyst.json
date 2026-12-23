@@ -50,31 +50,59 @@
       "actions": [
         {
           "text": "Build 3-4 portfolio projects that look like REAL BUSINESS PROBLEMS, not Kaggle competitions or toy datasets. A weekly KPI dashboard for a local business, a spreadsheet-to-BI migration case study, a marketing performance audit with before/after metrics. Alex The Analyst: the portfolio should demonstrate business thinking, not just technical skill.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "Position yourself around a BUSINESS PROBLEM, not a tool. 'I help finance teams automate weekly KPI reporting' beats 'I know SQL and Python.' Avery Smith's entire Data Career Jumpstart methodology centres on framing data skills as business solutions, not technical capabilities.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "Start with your existing network: list 50 people who know your corporate work. Your former colleagues, managers, and cross-functional partners ARE your first pipeline. Alex The Analyst's biggest advice: look within your current company first. Many first freelance clients are former employers who need ad hoc analytics support after you leave.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Take 2-3 small side projects ($500-2K) while still employed. Dashboard builds, data cleanups, reporting audits for small businesses. These micro-projects build confidence and testimonials without the risk of going full-time too early.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Set up on Upwork with a NICHE profile ('ecommerce analytics specialist' not 'data analyst'). The Upwork median for data analysts is $30/hr (commoditised generalists). Niche profiles command $65-120/hr. Send 5-10 personalised proposals per week showing specific portfolio projects relevant to each client's industry.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Target startups that just raised Series A/B funding. They have data but no analytics team. Founders and marketing leads are drowning in spreadsheets and need someone to build their first real reporting infrastructure. This is the highest-probability first client type.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a one-page 'Data Audit' document you can run for any prospect in 30 minutes: what tools they use, what data they collect, what questions they cannot answer, and what a first dashboard would look like. This becomes your free consultation and your foot in the door.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         }
       ],
       "time_estimate": "4-8 weeks leveraging corporate network. 2-4 months via cold Upwork proposals. With 3+ years corporate experience, first paying client typically within 60 days. The timeline compresses dramatically if you start side projects while still employed, since you already have proof of work from your corporate role.",
@@ -90,22 +118,98 @@
       "pricing": "Data cleaning/migration: $300-800. Single dashboard build: $1,000-3,000. Comprehensive analysis with recommendations: $2,500-6,000. Hourly: junior $40-65/hr, mid-level $65-120/hr (market average $93/hr), senior $120-200/hr. Never start below $65/hr for mid-level work. Project-based pricing is better than hourly from day one because data analysts get faster with experience and hourly rates penalise expertise.",
       "unique_to_career": "Unlike creative freelancers who build portfolios from scratch, data analysts leave corporate with YEARS of invisible proof. The bottleneck is not 'can I do the work' but 'can I sell what I already do.' Every dashboard you built, every report you automated, every analysis that changed a decision is a portfolio piece waiting to be anonymised. Additionally, data analysts can audit any prospect's analytics setup on the spot: 'You are collecting GA4 data but not tracking conversions. Your Shopify data is not connected to your ad spend. Here is what you are missing.' This audit-first approach gives you a concrete reason to reach out that most service freelancers lack.",
       "tools": [
-        {"name": "SQL (PostgreSQL or MySQL)", "purpose": "Query databases, extract and transform data for analysis and reporting", "cost": "Free (open source)", "when": "Every project. Non-negotiable foundation skill."},
-        {"name": "Excel / Google Sheets", "purpose": "Quick analyses, client deliverables for non-technical stakeholders, data cleaning", "cost": "Free (Sheets) or included in Microsoft 365 ($12/mo)", "when": "Every project. Most clients still think in spreadsheets."},
-        {"name": "Looker Studio (Google Data Studio)", "purpose": "Build interactive dashboards connected to Google Analytics, BigQuery, Sheets", "cost": "Free", "when": "Best starting BI tool. Zero cost, connects to Google ecosystem most startups already use."},
-        {"name": "Power BI Desktop", "purpose": "Build dashboards for enterprise clients, especially those on Microsoft stack", "cost": "Free (Desktop). Pro $10/user/mo for sharing.", "when": "When client uses Microsoft ecosystem or needs embedded reports."},
-        {"name": "Python (pandas, matplotlib)", "purpose": "Data cleaning, automation, analysis beyond what SQL and spreadsheets handle", "cost": "Free (open source)", "when": "When projects require automation, web scraping, or statistical analysis."},
-        {"name": "Tableau Public", "purpose": "Portfolio showcase dashboards, visual storytelling", "cost": "Free (public only). Creator $75/mo for private.", "when": "Portfolio building phase. Tableau on resume still carries weight."},
-        {"name": "Upwork / freelance platform", "purpose": "Client acquisition, proposal system, escrow payments", "cost": "Free to join. 10% service fee on earnings.", "when": "First 3-6 months for cold client acquisition alongside warm network."},
-        {"name": "Notion or Google Docs", "purpose": "Proposals, audit documents, project scoping, client communication", "cost": "Free tier sufficient", "when": "Every client engagement for documentation and deliverable handoffs."}
+        {
+          "name": "SQL (PostgreSQL or MySQL)",
+          "purpose": "Query databases, extract and transform data for analysis and reporting",
+          "cost": "Free (open source)",
+          "when": "Every project. Non-negotiable foundation skill."
+        },
+        {
+          "name": "Excel / Google Sheets",
+          "purpose": "Quick analyses, client deliverables for non-technical stakeholders, data cleaning",
+          "cost": "Free (Sheets) or included in Microsoft 365 ($12/mo)",
+          "when": "Every project. Most clients still think in spreadsheets."
+        },
+        {
+          "name": "Looker Studio (Google Data Studio)",
+          "purpose": "Build interactive dashboards connected to Google Analytics, BigQuery, Sheets",
+          "cost": "Free",
+          "when": "Best starting BI tool. Zero cost, connects to Google ecosystem most startups already use."
+        },
+        {
+          "name": "Power BI Desktop",
+          "purpose": "Build dashboards for enterprise clients, especially those on Microsoft stack",
+          "cost": "Free (Desktop). Pro $10/user/mo for sharing.",
+          "when": "When client uses Microsoft ecosystem or needs embedded reports."
+        },
+        {
+          "name": "Python (pandas, matplotlib)",
+          "purpose": "Data cleaning, automation, analysis beyond what SQL and spreadsheets handle",
+          "cost": "Free (open source)",
+          "when": "When projects require automation, web scraping, or statistical analysis."
+        },
+        {
+          "name": "Tableau Public",
+          "purpose": "Portfolio showcase dashboards, visual storytelling",
+          "cost": "Free (public only). Creator $75/mo for private.",
+          "when": "Portfolio building phase. Tableau on resume still carries weight."
+        },
+        {
+          "name": "Upwork / freelance platform",
+          "purpose": "Client acquisition, proposal system, escrow payments",
+          "cost": "Free to join. 10% service fee on earnings.",
+          "when": "First 3-6 months for cold client acquisition alongside warm network."
+        },
+        {
+          "name": "Notion or Google Docs",
+          "purpose": "Proposals, audit documents, project scoping, client communication",
+          "cost": "Free tier sufficient",
+          "when": "Every client engagement for documentation and deliverable handoffs."
+        }
       ],
       "education": [
-        {"name": "Google Data Analytics Professional Certificate", "type": "certificate", "cost": "$49/mo (Coursera subscription)", "time": "3-6 months part-time", "note": "Best signal for career changers. Minimal value if you already have 2+ years corporate analytics experience, but useful for filling SQL/R gaps."},
-        {"name": "Analyst Builder (Alex The Analyst)", "type": "course + practice platform", "cost": "$226 lifetime (promotional) or $249/yr", "time": "Self-paced, 2-4 months", "note": "SQL and Python practice problems modelled after real interview questions. Good for sharpening skills, not for learning from zero."},
-        {"name": "Chandoo Excel School", "type": "course", "cost": "$247 one-time", "time": "Self-paced, 4-8 weeks", "note": "Deep Excel mastery. Worth it if your freelance niche targets non-technical clients who live in spreadsheets."},
-        {"name": "DataCamp", "type": "subscription platform", "cost": "$165-330/yr", "time": "Ongoing", "note": "Good for structured SQL/Python/R learning paths. Resume signal is weak compared to portfolio projects."},
-        {"name": "Tableau Desktop Specialist Certification", "type": "certification exam", "cost": "$100 exam fee", "time": "2-4 weeks prep if experienced", "note": "Useful if targeting enterprise clients who specifically request Tableau. Otherwise, Looker Studio or Power BI skills are more practical for freelance."},
-        {"name": "freeCodeCamp / Khan Academy / Mode Analytics SQL Tutorial", "type": "free courses", "cost": "Free", "time": "2-6 weeks", "note": "Sufficient for SQL fundamentals. Do not pay for SQL basics when free resources are this good."}
+        {
+          "name": "Google Data Analytics Professional Certificate",
+          "type": "certificate",
+          "cost": "$49/mo (Coursera subscription)",
+          "time": "3-6 months part-time",
+          "note": "Best signal for career changers. Minimal value if you already have 2+ years corporate analytics experience, but useful for filling SQL/R gaps."
+        },
+        {
+          "name": "Analyst Builder (Alex The Analyst)",
+          "type": "course + practice platform",
+          "cost": "$226 lifetime (promotional) or $249/yr",
+          "time": "Self-paced, 2-4 months",
+          "note": "SQL and Python practice problems modelled after real interview questions. Good for sharpening skills, not for learning from zero."
+        },
+        {
+          "name": "Chandoo Excel School",
+          "type": "course",
+          "cost": "$247 one-time",
+          "time": "Self-paced, 4-8 weeks",
+          "note": "Deep Excel mastery. Worth it if your freelance niche targets non-technical clients who live in spreadsheets."
+        },
+        {
+          "name": "DataCamp",
+          "type": "subscription platform",
+          "cost": "$165-330/yr",
+          "time": "Ongoing",
+          "note": "Good for structured SQL/Python/R learning paths. Resume signal is weak compared to portfolio projects."
+        },
+        {
+          "name": "Tableau Desktop Specialist Certification",
+          "type": "certification exam",
+          "cost": "$100 exam fee",
+          "time": "2-4 weeks prep if experienced",
+          "note": "Useful if targeting enterprise clients who specifically request Tableau. Otherwise, Looker Studio or Power BI skills are more practical for freelance."
+        },
+        {
+          "name": "freeCodeCamp / Khan Academy / Mode Analytics SQL Tutorial",
+          "type": "free courses",
+          "cost": "Free",
+          "time": "2-6 weeks",
+          "note": "Sufficient for SQL fundamentals. Do not pay for SQL basics when free resources are this good."
+        }
       ],
       "startup_costs": "$0-500. Most tools are free (SQL, Python, Looker Studio, Google Sheets). Main costs are a reliable laptop you likely already own, possibly a Coursera subscription ($49/mo) if upskilling, and an Upwork connects budget ($15-50/mo). No physical inventory, no insurance, no licenses required. This is one of the lowest-barrier freelance careers to start.",
       "hours_per_week": "5-15 hours/week while employed (side projects + portfolio building + proposals). 25-40 hours/week once freelancing full-time. The first 2-3 months of full-time freelance are split roughly 50/50 between delivery and business development. Once you have 2-3 recurring clients, delivery takes 60-70% and business development drops to 20-30%.",
@@ -116,7 +220,12 @@
         "Left my corporate job on a Friday, expected freelance clients by Monday. Had zero pipeline. Burned through my savings in 4 months and went back to a full-time job feeling like a failure. Should have started side projects 6 months before quitting. (Pattern: cold-start without runway)",
         "Built dashboards for 3 small businesses for free as 'portfolio pieces.' They loved the work but when I quoted a paid project, all three ghosted. Free work attracts people who do not value analytics, not future paying clients. (Pattern: free work attracts non-buyers)",
         "Applied to 200 generic 'data analyst' gigs on Upwork with the same proposal template. Got 2 responses, both low-budget. Then I niched my profile to 'Shopify ecommerce analytics' and got 3 responses from my next 15 proposals, all at $80+/hr. (Pattern: generalist commoditisation on platforms)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 3,
+        "high": 4
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -124,27 +233,51 @@
       "actions": [
         {
           "text": "CONVERT EVERY BUILD CLIENT INTO A REPORTING RETAINER. After delivering a dashboard, propose: 'I will maintain this monthly: refresh data, verify quality, write a 1-page KPI summary, flag anomalies, and give you one 30-minute review call. $2,000/mo.' The dashboard NEEDS ongoing care. The maintenance IS the business.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Niche into ONE VERTICAL (ecommerce, SaaS, healthcare, fintech, real estate). Domain expertise commands a 20-80% rate premium because you stop asking 'what metrics matter?' and start telling clients what metrics they should track. Seattle Data Guy emphasises that vertical specialisation is the single biggest rate lever in data consulting.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a DISCOVERY FRAMEWORK you run before proposing solutions. Current State (what tools, what data, what reports exist) to Desired State (what questions need answering, what decisions need data) to Gap (what is missing) to Bridge (your proposal). This prevents selling dashboards when the actual problem is data quality or pipeline architecture.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Transition from hourly to fixed monthly scope. Define a Tier 1 analytics retainer: dashboard maintenance + weekly automated data quality checks + one reporting narrative per month + one 30-minute strategy call + ad hoc question support (capped at 2 hours). Price at $2,000-4,000/mo depending on data complexity.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Target 2-3 retainer clients at $3-5K/mo each for $6-15K/mo in predictable revenue. This is the magic number: enough income to be comfortable, few enough clients that you learn each business deeply and become indispensable.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create a 'What Breaks Without Me' email to send 2 weeks after delivering any project. Show what happens when dashboards are not maintained: data pipelines fail silently, metrics drift, reports show stale numbers, decisions get made on bad data. This is your retainer sales pitch, and it is not manufactured fear, it is the reality of data infrastructure.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months from first project client to first retainer conversion. Natural retainer conversion rate is HIGHER for data analysts than for most freelancers because data work is inherently ongoing. Dashboards need refreshing, pipelines break, schemas change, new questions arise monthly. A copywriter has to manufacture retainer work. A data analyst's retainer work IS the core deliverable. Target: 2-3 retainer clients within 6-9 months of starting freelance.",
@@ -159,20 +292,85 @@
       "pricing": "Basic dashboard maintenance + monthly refresh: $1,500-3,000/mo. Mid-level analytics support (maintenance + ad hoc + monthly narrative + call): $3,000-5,000/mo. Fractional analytics lead (strategic input + team mentoring + architecture decisions): $5,000-10,000/mo. Full embedded analytics function: $10,000-15,000/mo. The mid-market sweet spot is $3,000-5,000/mo per client, targeting 2-3 clients for $6-15K/mo total.",
       "unique_to_career": "Data analysts have the BEST natural retainer fit of any service freelancer because data work is never 'done.' Dashboards need refreshing, data quality degrades, new business questions emerge, schemas change when tools update. A copywriter has to invent retainer work (monthly blog posts, email sequences). A designer has to propose visual refreshes. A data analyst's retainer work IS the core deliverable: the same thing the client hired you for in the first place, delivered continuously. This means your retainer conversion rate is structurally higher than any other service career.",
       "tools": [
-        {"name": "Looker Studio or Power BI (Pro)", "purpose": "Client-facing dashboards with auto-refresh, shared access, embedded reports", "cost": "Looker Studio free. Power BI Pro $10/user/mo.", "when": "Every retainer client needs a living dashboard, not a static report."},
-        {"name": "BigQuery or Snowflake", "purpose": "Central data warehouse for clients with multiple data sources needing joins and transformations", "cost": "BigQuery free tier generous (1TB queries/mo). Snowflake pay-per-use starts ~$2/credit.", "when": "When client outgrows spreadsheets and needs a proper data layer. Triggers at 3+ data sources."},
-        {"name": "Fivetran or Airbyte", "purpose": "Automated data ingestion from SaaS tools (Shopify, Stripe, GA4, HubSpot) into warehouse", "cost": "Fivetran from $1/mo per connector (free tier). Airbyte open-source free, cloud from $2.50/credit.", "when": "When manually exporting CSVs becomes unsustainable. Usually by second retainer client."},
-        {"name": "dbt (data build tool)", "purpose": "Version-controlled SQL transformations, data modelling, documentation, testing", "cost": "dbt Core free (open source). dbt Cloud $100/mo.", "when": "When you have 2+ retainer clients and need repeatable, testable data transformations."},
-        {"name": "Python (scheduled scripts)", "purpose": "Automated data quality checks, anomaly detection, custom ETL for non-standard sources", "cost": "Free", "when": "When automated validation and alerting become necessary for retainer SLAs."},
-        {"name": "Loom or Notion", "purpose": "Async client communication: recorded walkthroughs of monthly reports, shared knowledge bases", "cost": "Loom free tier (25 videos). Notion free tier sufficient.", "when": "Every retainer client. Async reporting saves 2-4 hours/mo vs live calls for routine updates."},
-        {"name": "Stripe or Paddle", "purpose": "Recurring billing for retainer invoicing", "cost": "Stripe 2.9% + 30c per charge. Paddle 5% + 50c.", "when": "As soon as you have 2+ retainer clients. Manual invoicing does not scale."}
+        {
+          "name": "Looker Studio or Power BI (Pro)",
+          "purpose": "Client-facing dashboards with auto-refresh, shared access, embedded reports",
+          "cost": "Looker Studio free. Power BI Pro $10/user/mo.",
+          "when": "Every retainer client needs a living dashboard, not a static report."
+        },
+        {
+          "name": "BigQuery or Snowflake",
+          "purpose": "Central data warehouse for clients with multiple data sources needing joins and transformations",
+          "cost": "BigQuery free tier generous (1TB queries/mo). Snowflake pay-per-use starts ~$2/credit.",
+          "when": "When client outgrows spreadsheets and needs a proper data layer. Triggers at 3+ data sources."
+        },
+        {
+          "name": "Fivetran or Airbyte",
+          "purpose": "Automated data ingestion from SaaS tools (Shopify, Stripe, GA4, HubSpot) into warehouse",
+          "cost": "Fivetran from $1/mo per connector (free tier). Airbyte open-source free, cloud from $2.50/credit.",
+          "when": "When manually exporting CSVs becomes unsustainable. Usually by second retainer client."
+        },
+        {
+          "name": "dbt (data build tool)",
+          "purpose": "Version-controlled SQL transformations, data modelling, documentation, testing",
+          "cost": "dbt Core free (open source). dbt Cloud $100/mo.",
+          "when": "When you have 2+ retainer clients and need repeatable, testable data transformations."
+        },
+        {
+          "name": "Python (scheduled scripts)",
+          "purpose": "Automated data quality checks, anomaly detection, custom ETL for non-standard sources",
+          "cost": "Free",
+          "when": "When automated validation and alerting become necessary for retainer SLAs."
+        },
+        {
+          "name": "Loom or Notion",
+          "purpose": "Async client communication: recorded walkthroughs of monthly reports, shared knowledge bases",
+          "cost": "Loom free tier (25 videos). Notion free tier sufficient.",
+          "when": "Every retainer client. Async reporting saves 2-4 hours/mo vs live calls for routine updates."
+        },
+        {
+          "name": "Stripe or Paddle",
+          "purpose": "Recurring billing for retainer invoicing",
+          "cost": "Stripe 2.9% + 30c per charge. Paddle 5% + 50c.",
+          "when": "As soon as you have 2+ retainer clients. Manual invoicing does not scale."
+        }
       ],
       "education": [
-        {"name": "dbt Fundamentals (dbt Labs)", "type": "free course", "cost": "Free", "time": "10-15 hours", "note": "Essential for anyone managing ongoing data transformations for retainer clients. The dbt community is also a client acquisition channel."},
-        {"name": "Google Cloud Professional Data Engineer", "type": "certification exam", "cost": "$200 exam fee", "time": "4-8 weeks prep", "note": "Strong signal for clients using Google Cloud / BigQuery. Worth it if your niche involves GCP-stack clients."},
-        {"name": "Fivetran Certification", "type": "certification", "cost": "Free", "time": "1-2 weeks", "note": "Positions you as a certified implementation partner. Fivetran's partner program sends referral leads."},
-        {"name": "Seattle Data Guy consulting templates + frameworks", "type": "templates", "cost": "Free (Substack articles) or paid templates ($49-199)", "time": "1-2 weeks to adapt", "note": "SOW templates, proposal frameworks, audit checklists. Directly applicable to structuring retainer agreements."},
-        {"name": "Microsoft Power BI Data Analyst (PL-300)", "type": "certification exam", "cost": "$165 exam fee", "time": "4-6 weeks prep", "note": "Required by many enterprise clients. Opens doors to Microsoft partner referral networks."}
+        {
+          "name": "dbt Fundamentals (dbt Labs)",
+          "type": "free course",
+          "cost": "Free",
+          "time": "10-15 hours",
+          "note": "Essential for anyone managing ongoing data transformations for retainer clients. The dbt community is also a client acquisition channel."
+        },
+        {
+          "name": "Google Cloud Professional Data Engineer",
+          "type": "certification exam",
+          "cost": "$200 exam fee",
+          "time": "4-8 weeks prep",
+          "note": "Strong signal for clients using Google Cloud / BigQuery. Worth it if your niche involves GCP-stack clients."
+        },
+        {
+          "name": "Fivetran Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "1-2 weeks",
+          "note": "Positions you as a certified implementation partner. Fivetran's partner program sends referral leads."
+        },
+        {
+          "name": "Seattle Data Guy consulting templates + frameworks",
+          "type": "templates",
+          "cost": "Free (Substack articles) or paid templates ($49-199)",
+          "time": "1-2 weeks to adapt",
+          "note": "SOW templates, proposal frameworks, audit checklists. Directly applicable to structuring retainer agreements."
+        },
+        {
+          "name": "Microsoft Power BI Data Analyst (PL-300)",
+          "type": "certification exam",
+          "cost": "$165 exam fee",
+          "time": "4-6 weeks prep",
+          "note": "Required by many enterprise clients. Opens doors to Microsoft partner referral networks."
+        }
       ],
       "startup_costs": "$50-300/mo incremental over Rung 1. Main new costs are BI tool pro tiers (Power BI Pro $10/mo, potential Fivetran connectors), recurring billing software (Stripe fees), and potentially a small BigQuery or Snowflake spend for client warehouses ($20-100/mo). Most warehouse costs are passed through to clients or included in retainer pricing.",
       "hours_per_week": "30-45 hours/week. With 2-3 retainer clients: roughly 15-20 hours/week on delivery (dashboard maintenance, data quality, monthly reports), 5-10 hours on ad hoc requests and calls, and 5-10 hours on business development for the next client. The retainer model is significantly more time-efficient than project-based work because you are not constantly re-learning new business contexts.",
@@ -183,7 +381,12 @@
         "Kept all 8 of my project clients as retainers instead of focusing on the best 3. Spent every week context-switching between 8 different data stacks, 8 different Slack workspaces, 8 different business models. Burned out in 4 months. Quality dropped on all of them. (Pattern: retainer hoarding instead of pruning)",
         "My retainer agreement said 'monthly analytics support' with no scope definition. Client started treating me as an on-call employee, pinging me on Slack at 10pm asking for 'quick queries.' I was doing 25 hours/month for a $2K retainer, which works out to $20/hr. (Pattern: undefined scope becomes unpaid full-time work)",
         "Stayed on Upwork for 14 months even after landing retainer clients because I was scared to lose the platform's 'safety net.' Paid $7,200 in platform fees that year. The safety net was costing me more than the risk. (Pattern: platform dependency long past its usefulness)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 4,
+        "mid": 7,
+        "high": 10
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -191,27 +394,51 @@
       "actions": [
         {
           "text": "Identify your most repeated deliverable and standardise it. If 4 out of 5 clients get the same monthly analytics package (dashboard + narrative + call), that IS your productised service. Seattle Data Guy's 7 essential consulting templates start with proposals and SOWs, then extend to audit templates and recommendation frameworks that make every engagement predictable.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build AUTOMATED REPORTING INFRASTRUCTURE. Connect Looker Studio or Power BI to GA4/BigQuery/Shopify with auto-refresh schedules. Initial setup: 3-6 hours per client. Monthly production time: 15-30 minutes per client. This is where data analysts unlock the near-zero marginal cost advantage: same template, different data source, automated refresh.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create THREE TIERS: Template Kit $49-97 (self-serve dashboard templates on Gumroad), One-Off Audit $299-499 (data audit + findings report + dashboard build + action plan), Monthly Analytics Package $297-497/mo (auto-refreshed dashboard + narrative summary + recommendations + monthly strategy call). The audit is the gateway drug that naturally converts to monthly packages.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Package around a DEFINED INTAKE PROCESS. Standardised onboarding questionnaire, checklist of required data source connections, templated dashboard shells with variable slots, automated data quality validation scripts. Without this process, every client feels custom. With it, every client IS the same product with different data.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Host dashboards on YOUR OWN DOMAIN or branded portal, not shared Looker Studio links scattered across Google accounts. Use embedded reporting (Looker Studio embed, Power BI embedded, Retool) to create a branded client analytics portal. This increases perceived value and prevents clients from thinking 'I could just do this myself in Looker Studio.'",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Target 15-25 monthly package clients at $397/mo for $6-10K/mo in recurring revenue with under 2 hours of work per client per month. At 20 clients, that is ~$95K/yr at 40 hours/month of actual delivery work, leaving significant time for Rung 4 content creation.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to systematise existing retainer work into standardised packages. The key milestone is when onboarding a new client takes a checklist, not a discovery process. At $397/mo with 20 clients: ~$95K/yr in recurring revenue. At $497/mo with 25 clients: ~$149K/yr. The productised model scales because data infrastructure is inherently reusable.",
@@ -226,21 +453,91 @@
       "pricing": "Template kit (self-serve, Gumroad): $49-97. Data audit with findings + dashboard + action plan: $299-499. Monthly analytics package (auto-refreshed dashboard + narrative + recommendations + call): $297-497/mo. Premium advisory (audit + ongoing optimisation + bi-weekly strategy calls): $750-1,500/mo. All prices fixed with defined deliverables, defined data sources, and one revision round. No hourly billing at this rung.",
       "unique_to_career": "Data analysts can productise MORE easily than any other service freelancer because their deliverable is inherently templatable and automatable. A copywriter's sales page requires deep brand immersion every time. A designer's visual identity requires creative interpretation. A data analyst's monthly analytics package is literally the same dashboard shell connected to a different data source with automated refresh. Marginal cost per additional client approaches zero once infrastructure is built. At 20 clients on the same Looker Studio template framework, you are spending 15-30 minutes per client per month on actual delivery. No other service career has this cost structure.",
       "tools": [
-        {"name": "Looker Studio or Power BI (embedded)", "purpose": "White-labelled, auto-refreshing client dashboards hosted on your domain or portal", "cost": "Looker Studio free. Power BI Embedded from $5/session pack.", "when": "Core delivery tool for every productised client."},
-        {"name": "BigQuery + dbt Cloud", "purpose": "Scalable warehouse + automated, tested, version-controlled transformations across all clients", "cost": "BigQuery free tier + dbt Cloud $100/mo", "when": "When you have 5+ clients and need standardised, repeatable data models."},
-        {"name": "Retool or Softr", "purpose": "Build a branded client analytics portal where clients log in to see their dashboards", "cost": "Retool from $10/mo. Softr from $49/mo.", "when": "When you want to stop sending Looker Studio links and start delivering a 'product' experience."},
-        {"name": "Zapier or Make (Integromat)", "purpose": "Automate onboarding workflows, data quality alerts, Slack notifications, report delivery", "cost": "Zapier from $20/mo. Make from $9/mo.", "when": "When manual steps in your delivery process become the bottleneck. Usually at 8-10 clients."},
-        {"name": "Gumroad or Lemon Squeezy", "purpose": "Sell template kits and self-serve audit tools as low-ticket entry products", "cost": "Gumroad 10% per sale. Lemon Squeezy 5% + 50c.", "when": "Immediately. Template packs are low-effort top-of-funnel that feed audit and retainer sales."},
-        {"name": "ChatGPT API or Claude API", "purpose": "Auto-generate monthly narrative summaries from dashboard data for each client", "cost": "$5-20/mo depending on volume", "when": "When writing 15-25 monthly report narratives manually becomes unsustainable. AI drafts, you review and edit."},
-        {"name": "Stripe Billing", "purpose": "Automated recurring subscriptions with dunning, invoicing, tax handling", "cost": "2.9% + 30c per charge", "when": "Essential at this rung. Manual invoicing for 15-25 clients is a part-time job."},
-        {"name": "Notion or Airtable", "purpose": "Client onboarding checklists, delivery SOPs, knowledge base for your productised system", "cost": "Free tier usually sufficient", "when": "From the start of systemisation. Your SOPs are the product, not the dashboards."}
+        {
+          "name": "Looker Studio or Power BI (embedded)",
+          "purpose": "White-labelled, auto-refreshing client dashboards hosted on your domain or portal",
+          "cost": "Looker Studio free. Power BI Embedded from $5/session pack.",
+          "when": "Core delivery tool for every productised client."
+        },
+        {
+          "name": "BigQuery + dbt Cloud",
+          "purpose": "Scalable warehouse + automated, tested, version-controlled transformations across all clients",
+          "cost": "BigQuery free tier + dbt Cloud $100/mo",
+          "when": "When you have 5+ clients and need standardised, repeatable data models."
+        },
+        {
+          "name": "Retool or Softr",
+          "purpose": "Build a branded client analytics portal where clients log in to see their dashboards",
+          "cost": "Retool from $10/mo. Softr from $49/mo.",
+          "when": "When you want to stop sending Looker Studio links and start delivering a 'product' experience."
+        },
+        {
+          "name": "Zapier or Make (Integromat)",
+          "purpose": "Automate onboarding workflows, data quality alerts, Slack notifications, report delivery",
+          "cost": "Zapier from $20/mo. Make from $9/mo.",
+          "when": "When manual steps in your delivery process become the bottleneck. Usually at 8-10 clients."
+        },
+        {
+          "name": "Gumroad or Lemon Squeezy",
+          "purpose": "Sell template kits and self-serve audit tools as low-ticket entry products",
+          "cost": "Gumroad 10% per sale. Lemon Squeezy 5% + 50c.",
+          "when": "Immediately. Template packs are low-effort top-of-funnel that feed audit and retainer sales."
+        },
+        {
+          "name": "ChatGPT API or Claude API",
+          "purpose": "Auto-generate monthly narrative summaries from dashboard data for each client",
+          "cost": "$5-20/mo depending on volume",
+          "when": "When writing 15-25 monthly report narratives manually becomes unsustainable. AI drafts, you review and edit."
+        },
+        {
+          "name": "Stripe Billing",
+          "purpose": "Automated recurring subscriptions with dunning, invoicing, tax handling",
+          "cost": "2.9% + 30c per charge",
+          "when": "Essential at this rung. Manual invoicing for 15-25 clients is a part-time job."
+        },
+        {
+          "name": "Notion or Airtable",
+          "purpose": "Client onboarding checklists, delivery SOPs, knowledge base for your productised system",
+          "cost": "Free tier usually sufficient",
+          "when": "From the start of systemisation. Your SOPs are the product, not the dashboards."
+        }
       ],
       "education": [
-        {"name": "dbt Analytics Engineering Certification", "type": "certification", "cost": "$200 exam fee", "time": "2-4 weeks prep", "note": "Signals serious data infrastructure skills. Opens access to dbt's partner ecosystem and referral pipeline."},
-        {"name": "Google Cloud Professional Data Analytics", "type": "certification", "cost": "$200 exam fee", "time": "4-6 weeks prep", "note": "Covers BigQuery, Looker, Dataflow. Useful if your productised stack is built on Google Cloud."},
-        {"name": "Productized course (Brian Casel / Erin Flynn)", "type": "course", "cost": "$297-497 one-time", "time": "Self-paced, 2-4 weeks", "note": "Not data-specific but teaches the productised service business model: packaging, pricing tiers, onboarding systems. Directly applicable."},
-        {"name": "Snowflake SnowPro Core Certification", "type": "certification exam", "cost": "$175 exam fee", "time": "3-5 weeks prep", "note": "Worth it if your client base uses Snowflake. Snowflake's partner program actively routes leads to certified consultants."},
-        {"name": "Stripe Billing implementation guides", "type": "free documentation", "cost": "Free", "time": "1-2 days", "note": "Learn subscription billing, dunning, webhooks. Operational infrastructure, not glamorous, but essential for running 15-25 recurring clients."}
+        {
+          "name": "dbt Analytics Engineering Certification",
+          "type": "certification",
+          "cost": "$200 exam fee",
+          "time": "2-4 weeks prep",
+          "note": "Signals serious data infrastructure skills. Opens access to dbt's partner ecosystem and referral pipeline."
+        },
+        {
+          "name": "Google Cloud Professional Data Analytics",
+          "type": "certification",
+          "cost": "$200 exam fee",
+          "time": "4-6 weeks prep",
+          "note": "Covers BigQuery, Looker, Dataflow. Useful if your productised stack is built on Google Cloud."
+        },
+        {
+          "name": "Productized course (Brian Casel / Erin Flynn)",
+          "type": "course",
+          "cost": "$297-497 one-time",
+          "time": "Self-paced, 2-4 weeks",
+          "note": "Not data-specific but teaches the productised service business model: packaging, pricing tiers, onboarding systems. Directly applicable."
+        },
+        {
+          "name": "Snowflake SnowPro Core Certification",
+          "type": "certification exam",
+          "cost": "$175 exam fee",
+          "time": "3-5 weeks prep",
+          "note": "Worth it if your client base uses Snowflake. Snowflake's partner program actively routes leads to certified consultants."
+        },
+        {
+          "name": "Stripe Billing implementation guides",
+          "type": "free documentation",
+          "cost": "Free",
+          "time": "1-2 days",
+          "note": "Learn subscription billing, dunning, webhooks. Operational infrastructure, not glamorous, but essential for running 15-25 recurring clients."
+        }
       ],
       "startup_costs": "$100-500/mo. Main costs: dbt Cloud ($100/mo), automation tools (Zapier/Make $20-50/mo), client portal tool (Retool/Softr $10-50/mo), AI API for narrative generation ($5-20/mo), Stripe fees (2.9% of revenue). Most warehouse and BI tool costs are passed through to clients or absorbed into package pricing. At 20 clients x $397/mo = $7,940/mo revenue, your tooling costs are under 10% of revenue.",
       "hours_per_week": "20-35 hours/week at scale. With 15-20 productised clients: roughly 8-12 hours/week on delivery (automated dashboards + AI-assisted narratives + spot checks), 5-8 hours on client calls and ad hoc support, 5-10 hours on business development and system improvement. The productised model is dramatically more time-efficient than custom retainers because every client gets the same system.",
@@ -250,7 +547,12 @@
         "Went broad: 'analytics for any business.' Got a restaurant, a SaaS company, a gym, and an ecommerce store. Each needed completely different KPIs, data sources, and dashboard designs. I had 4 custom retainers labelled as a 'productised service.' (Pattern: breadth destroys the productisation advantage)",
         "Priced my monthly package at $197/mo to get volume. Got 30 clients. Spent all my time on onboarding and support with zero margin. Burned out servicing low-budget clients who expected high-touch attention. Should have priced at $397+ and accepted fewer, better clients. (Pattern: volume pricing attracts volume problems)",
         "Built a beautiful client portal with Retool, automated everything, then realised none of my clients ever logged in. They wanted a human to tell them what the numbers meant, not a self-serve dashboard. The narrative summary and the monthly call were the product, not the portal. (Pattern: over-engineering the tool, under-investing in the insight)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 7,
+        "mid": 11,
+        "high": 16
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -258,27 +560,51 @@
       "actions": [
         {
           "text": "Start a YouTube channel or newsletter teaching what you have learned from real client work. Data analyst education on YouTube is massive and proven: Chandoo 891K subscribers (20+ years), Alex The Analyst 900K+ subscribers, Luke Barousse 600K+ subscribers. The market is large because millions of employed professionals want to learn data skills for career advancement.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "TEACH THE TOOL + THE BUSINESS CONTEXT. Alex The Analyst teaches SQL through the lens of 'how to get hired.' Chandoo teaches Excel through 'make your boss love your reports.' Luke Barousse teaches Python through real data projects. Pure tool tutorials commoditise fast against free documentation and AI coding assistants. What is scarce is 'SQL for finance analysts who need to automate monthly close reporting' or 'Power BI for marketing teams tracking attribution.'",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Pick ONE PLATFORM and go deep for 12+ months before expanding. Alex The Analyst dominates YouTube. Avery Smith dominates podcast + LinkedIn. Chandoo dominates blog + courses (since 2004). Seattle Data Guy dominates Substack + consulting content. Each owns a specific platform-angle combination.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Document your productised service experience as content. Every client pattern, every common data quality issue, every 'aha moment' when a client finally understood their metrics is content. Your Rung 3 experience IS your content source, anonymised and repackaged as education.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build an email list from day one, even if YouTube is your primary platform. YouTube ad revenue for data channels is modest ($500-4K/mo even for large channels; Luke Barousse estimated at ~$3,700/mo with 600K+ subs). The real monetisation is courses and templates sold to your email list. Email subscribers are owned attention; YouTube views are rented.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create a unique content angle that separates you from the existing data education landscape. Chandoo = Excel mastery. Alex = SQL career path for beginners. Luke = data science with Python + job market data. Avery = career transitions into data. Find the gap: 'data analytics for small business owners,' 'analytics for non-technical marketing teams,' 'freelance data analyst playbook.' Your productised service niche IS your content niche.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "12-24 months to meaningful audience (1,000+ email subscribers, 10K+ YouTube subscribers). Luke Barousse went from zero to full-time YouTube in roughly 1 year. Chandoo has been building since 2004 (20+ years compounding). Alex The Analyst took approximately 3 years to 900K subscribers. Avery Smith built to ~$500K/yr education revenue over several years. Newsletter monetisation typically begins at 1,000+ subscribers via sponsorships and 5,000+ for meaningful revenue.",
@@ -293,21 +619,91 @@
       "pricing": "YouTube ad revenue: $500-4,000/mo for large channels (modest compared to entertainment niches). Newsletter sponsorship: $30-60 CPM for primary placement in data/tech newsletters. At 10K subscribers with 40% open rate, that is $120-240 per issue. Affiliate revenue from data tools (DataCamp, Tableau, dbt Cloud, Snowflake) adds $500-3,000/mo at 5K+ subscribers. Paid community membership: $29-49/mo. The real revenue at this rung is audience building for Rung 5 course sales, not direct content monetisation.",
       "unique_to_career": "Data analyst content has a structural unfair advantage: search-driven discovery. 'SQL tutorial,' 'Excel VLOOKUP,' 'how to become a data analyst,' and 'Power BI dashboard' are high-intent search queries that deliver free, targeted traffic year after year. A graphic designer or copywriter must compete for algorithmic discovery on social platforms where content has a 24-48 hour shelf life. A data analyst's YouTube tutorial from 3 years ago still ranks on Google and still drives subscribers today. This compounding search advantage means data analyst content creators build audience with less promotional effort than any other service career.",
       "tools": [
-        {"name": "YouTube Studio", "purpose": "Video hosting, analytics, community tab, monetisation via YouTube Partner Program", "cost": "Free", "when": "Primary platform for most data educator channels. Start here if your content is tutorial-based."},
-        {"name": "OBS Studio", "purpose": "Screen recording for SQL/dashboard tutorials, picture-in-picture with webcam", "cost": "Free (open source)", "when": "Every video. Industry standard for screen-capture content."},
-        {"name": "ConvertKit or Beehiiv", "purpose": "Email list management, automated sequences, landing pages for lead magnets", "cost": "ConvertKit free to 1K subs, then $29/mo. Beehiiv free to 2.5K, then $49/mo.", "when": "From day one. Email list is the asset that makes Rung 5 course sales possible."},
-        {"name": "Canva", "purpose": "YouTube thumbnails, social media graphics, lead magnet PDFs", "cost": "Free tier sufficient. Pro $13/mo.", "when": "Every piece of content needs a thumbnail or graphic."},
-        {"name": "Substack or Ghost", "purpose": "Newsletter platform for written data tutorials, case studies, and thought leadership", "cost": "Substack free (10% of paid). Ghost from $9/mo.", "when": "If your content angle favours writing over video. Seattle Data Guy's DCubed has 300K+ on Substack."},
-        {"name": "GitHub", "purpose": "Host code repositories, SQL query libraries, Python notebooks as free resources for audience building", "cost": "Free", "when": "Every tutorial should link to a GitHub repo. Builds credibility and drives search traffic."},
-        {"name": "TubeBuddy or vidIQ", "purpose": "YouTube SEO research, keyword analysis, competitor analysis, thumbnail A/B testing", "cost": "Free tier. Pro $5-8/mo.", "when": "After first 10-20 videos, to optimise titles and thumbnails for search discovery."},
-        {"name": "Descript or CapCut", "purpose": "Video editing with AI-powered transcript editing, caption generation", "cost": "Descript from $24/mo. CapCut free.", "when": "When production quality becomes a bottleneck. CapCut for quick edits, Descript for polished tutorials."}
+        {
+          "name": "YouTube Studio",
+          "purpose": "Video hosting, analytics, community tab, monetisation via YouTube Partner Program",
+          "cost": "Free",
+          "when": "Primary platform for most data educator channels. Start here if your content is tutorial-based."
+        },
+        {
+          "name": "OBS Studio",
+          "purpose": "Screen recording for SQL/dashboard tutorials, picture-in-picture with webcam",
+          "cost": "Free (open source)",
+          "when": "Every video. Industry standard for screen-capture content."
+        },
+        {
+          "name": "ConvertKit or Beehiiv",
+          "purpose": "Email list management, automated sequences, landing pages for lead magnets",
+          "cost": "ConvertKit free to 1K subs, then $29/mo. Beehiiv free to 2.5K, then $49/mo.",
+          "when": "From day one. Email list is the asset that makes Rung 5 course sales possible."
+        },
+        {
+          "name": "Canva",
+          "purpose": "YouTube thumbnails, social media graphics, lead magnet PDFs",
+          "cost": "Free tier sufficient. Pro $13/mo.",
+          "when": "Every piece of content needs a thumbnail or graphic."
+        },
+        {
+          "name": "Substack or Ghost",
+          "purpose": "Newsletter platform for written data tutorials, case studies, and thought leadership",
+          "cost": "Substack free (10% of paid). Ghost from $9/mo.",
+          "when": "If your content angle favours writing over video. Seattle Data Guy's DCubed has 300K+ on Substack."
+        },
+        {
+          "name": "GitHub",
+          "purpose": "Host code repositories, SQL query libraries, Python notebooks as free resources for audience building",
+          "cost": "Free",
+          "when": "Every tutorial should link to a GitHub repo. Builds credibility and drives search traffic."
+        },
+        {
+          "name": "TubeBuddy or vidIQ",
+          "purpose": "YouTube SEO research, keyword analysis, competitor analysis, thumbnail A/B testing",
+          "cost": "Free tier. Pro $5-8/mo.",
+          "when": "After first 10-20 videos, to optimise titles and thumbnails for search discovery."
+        },
+        {
+          "name": "Descript or CapCut",
+          "purpose": "Video editing with AI-powered transcript editing, caption generation",
+          "cost": "Descript from $24/mo. CapCut free.",
+          "when": "When production quality becomes a bottleneck. CapCut for quick edits, Descript for polished tutorials."
+        }
       ],
       "education": [
-        {"name": "Ali Abdaal's Part-Time YouTuber Academy (or similar creator course)", "type": "course", "cost": "$497-997", "time": "6-8 weeks", "note": "Teaches the system behind growing a YouTube channel: ideation, thumbnails, retention, packaging. Worth it once you have committed to YouTube as your platform."},
-        {"name": "Ship 30 for 30 (Dickie Bush / Nicolas Cole)", "type": "cohort", "cost": "$350-500", "time": "30 days", "note": "If your platform is writing (LinkedIn, Substack, newsletter). Teaches atomic essay format and consistent publishing habits."},
-        {"name": "Newsletter growth playbooks (from Beehiiv, ConvertKit, or Ghost docs)", "type": "free guides", "cost": "Free", "time": "2-3 days", "note": "Learn lead magnet strategy, opt-in page optimisation, welcome sequences. Essential for converting content viewers to email subscribers."},
-        {"name": "YouTube Creator Academy", "type": "free course", "cost": "Free", "time": "5-10 hours", "note": "Official YouTube education on algorithm, thumbnails, retention. Good baseline before investing in paid courses."},
-        {"name": "SEO fundamentals (Ahrefs or Moz free courses)", "type": "free course", "cost": "Free", "time": "5-10 hours", "note": "Data content is search-driven. Understanding keyword research, on-page SEO, and content clustering directly impacts discoverability."}
+        {
+          "name": "Ali Abdaal's Part-Time YouTuber Academy (or similar creator course)",
+          "type": "course",
+          "cost": "$497-997",
+          "time": "6-8 weeks",
+          "note": "Teaches the system behind growing a YouTube channel: ideation, thumbnails, retention, packaging. Worth it once you have committed to YouTube as your platform."
+        },
+        {
+          "name": "Ship 30 for 30 (Dickie Bush / Nicolas Cole)",
+          "type": "cohort",
+          "cost": "$350-500",
+          "time": "30 days",
+          "note": "If your platform is writing (LinkedIn, Substack, newsletter). Teaches atomic essay format and consistent publishing habits."
+        },
+        {
+          "name": "Newsletter growth playbooks (from Beehiiv, ConvertKit, or Ghost docs)",
+          "type": "free guides",
+          "cost": "Free",
+          "time": "2-3 days",
+          "note": "Learn lead magnet strategy, opt-in page optimisation, welcome sequences. Essential for converting content viewers to email subscribers."
+        },
+        {
+          "name": "YouTube Creator Academy",
+          "type": "free course",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Official YouTube education on algorithm, thumbnails, retention. Good baseline before investing in paid courses."
+        },
+        {
+          "name": "SEO fundamentals (Ahrefs or Moz free courses)",
+          "type": "free course",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Data content is search-driven. Understanding keyword research, on-page SEO, and content clustering directly impacts discoverability."
+        }
       ],
       "startup_costs": "$0-200/mo. Most content tools are free or low-cost. OBS (free), YouTube (free), ConvertKit (free to 1K subs), GitHub (free), Canva free tier. Main paid costs: email platform after 1K subs ($29-49/mo), potentially a creator course ($500 one-time), better microphone ($50-150 one-time). Your Rung 3 productised service income should fund this runway entirely.",
       "hours_per_week": "10-20 hours/week on content, alongside your productised service. Typical split: 3-5 hours recording/writing, 3-5 hours editing/formatting, 2-4 hours community engagement and promotion, 2-4 hours planning and research. The productised service continues running at 20-35 hours/week, so total working time is 30-50 hours/week during the overlap phase.",
@@ -318,7 +714,12 @@
         "Quit my productised service at 15 clients ($6K/mo) to go 'full-time creator' because I was excited about content. YouTube revenue was $200/mo. Burned through savings for 5 months before scrambling to rebuild client work. The productised income was supposed to fund the content runway, not get replaced by it. (Pattern: burning the bridge you are standing on)",
         "Never built an email list because 'my YouTube was growing.' Hit 20K subscribers, launched a $297 course, got 12 sales ($3,564). A creator with 5K subscribers but a 2K email list launched a similar course and made $15K because they had direct access to buyers. YouTube subscribers are not email subscribers. (Pattern: audience without an email list is rented attention)",
         "Published one piece of content per week religiously for 3 months, then missed a week, then posted sporadically for 2 months, then gave up. Consistency compounds but inconsistency resets the algorithm. The channels that win publish weekly for 2+ years without exception. (Pattern: inconsistency kills compounding before it starts)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 19,
+        "mid": 29,
+        "high": 40
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -326,27 +727,51 @@
       "actions": [
         {
           "text": "Create a flagship course teaching your specific analytical system or career transition methodology. Chandoo's Modern Data Analyst Course sells for $699. Chandoo's Excel School sells for $247. Avery Smith's Data Career Jumpstart generates ~$500K/yr on Kajabi. Alex The Analyst's Analyst Builder sells lifetime access for $226 (promotional) or $249/yr.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Sell template packs as low-ticket entry products. Excel dashboard templates ($15-97), SQL query libraries, Power BI template packs, data audit checklists on Gumroad or Etsy. These are uniquely high-margin for data analysts because templates deliver value on day one with zero interpretation needed. A SQL query template works immediately; a copywriting template still requires creative judgment.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a community or cohort model around your course. Live cohorts command a premium ($497-997 vs $97-197 self-paced) because data skills are practice-based: learners need feedback on their actual queries, dashboards, and analyses. Avery Smith runs his Data Analytics Accelerator bootcamp as a cohort on Kajabi.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Use your productised service data to inform product creation. Patterns from 20+ clients (most common data quality issues, most requested dashboard types, most valuable KPI frameworks) become the templates, checklists, and course modules you sell. Your Rung 3 experience is the raw material for Rung 5 products.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "PLATFORM CHOICE MATTERS. Avery Smith tested Podia, Teachable, HighLevel, ClickFunnels before settling on Kajabi. Alex The Analyst built his own platform (Analyst Builder). Chandoo self-hosts. Direct-to-audience platforms (Kajabi, Teachable, self-hosted) are 10-50x more profitable than marketplaces (Udemy, DataCamp). Median Udemy instructor earns <$1K total.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build the upsell ladder: Free content (YouTube/newsletter) attracts leads. Template pack ($49) converts browsers to buyers. Mini-course ($97-197) builds trust. Flagship course ($497-699) is the core product. Live cohort ($997) is the premium tier. Consulting/coaching ($2,000+/session) is the top of funnel for high-touch clients.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to create and launch first digital product after building 1,000+ engaged email subscribers. Template packs can be created in 1-2 weeks. Comprehensive courses take 2-4 months. Revenue varies enormously by distribution: median Udemy instructor earns <$1K total lifetime. Avery Smith at ~$500K/yr selling directly to his audience. Chandoo has been selling courses for 15+ years with consistent revenue. Direct-to-audience is 10-50x more profitable than marketplace.",
@@ -361,21 +786,91 @@
       "pricing": "Template packs (Excel dashboards, SQL query libraries, Power BI templates): $15-97. Self-paced mini-course: $97-197. Comprehensive flagship course (self-hosted): $247-699. Live cohort bootcamp: $497-997. Analyst Builder lifetime access: $226-249. Chandoo Excel School: $247. Chandoo Modern Data Analyst Course: $699. Community membership: $29-49/mo or $249-497/yr. Total digital product revenue potential: $3,000-50,000/mo depending on audience size and product mix.",
       "unique_to_career": "Data analysts have UNIQUELY TEMPLATABLE knowledge products. SQL query templates, dashboard templates, ETL scripts, KPI framework spreadsheets, and data audit checklists deliver value on day one with ZERO interpretation. A copywriting template still requires creative judgment. A design template still requires visual taste. A data analyst's template works immediately when you plug in your data source. This makes the digital product market unusually strong because the buyer gets immediate, concrete value. Additionally, the buyer pool is 10-50x larger than most service careers because millions of employed professionals want to learn data skills for career advancement, not just aspiring freelancers.",
       "tools": [
-        {"name": "Kajabi", "purpose": "All-in-one course hosting, landing pages, email marketing, community, checkout", "cost": "$149/mo (Basic) to $399/mo (Pro)", "when": "Best choice if you want one platform for everything. Avery Smith's $500K/yr runs entirely on Kajabi."},
-        {"name": "Teachable or Thinkific", "purpose": "Course hosting with built-in student management and payment processing", "cost": "Teachable from $39/mo. Thinkific from $49/mo.", "when": "If Kajabi is too expensive at launch. Good middle ground between marketplace (Udemy) and premium (Kajabi)."},
-        {"name": "Gumroad or Lemon Squeezy", "purpose": "Sell template packs, checklists, and mini-products with zero setup", "cost": "Gumroad 10% per sale. Lemon Squeezy 5% + 50c.", "when": "Immediately for low-ticket products ($15-97). No monthly fee means zero risk."},
-        {"name": "Circle or Skool", "purpose": "Community platform for paid membership, cohort discussions, student support", "cost": "Circle from $49/mo. Skool $99/mo.", "when": "When you launch a cohort or community tier. Essential for the $29-49/mo membership model."},
-        {"name": "Loom", "purpose": "Record course video lessons (screen + webcam), async feedback for cohort students", "cost": "Free tier (25 videos). Business $12.50/mo.", "when": "Course production. Loom's screen recording is simpler than OBS for structured lessons."},
-        {"name": "Stripe", "purpose": "Payment processing for direct sales, subscriptions, payment plans", "cost": "2.9% + 30c per charge", "when": "If using self-hosted or Teachable. Kajabi and Gumroad handle payments natively."},
-        {"name": "Etsy", "purpose": "Marketplace for dashboard templates, spreadsheet tools, Notion templates with built-in discovery", "cost": "$0.20 listing fee + 6.5% transaction fee", "when": "Supplementary channel for template packs. Good for discovery but keep email list as primary channel."},
-        {"name": "Notion or Google Docs", "purpose": "Course workbooks, assignment templates, resource libraries for students", "cost": "Free", "when": "Every course needs supplementary materials. Notion templates are themselves a sellable product."}
+        {
+          "name": "Kajabi",
+          "purpose": "All-in-one course hosting, landing pages, email marketing, community, checkout",
+          "cost": "$149/mo (Basic) to $399/mo (Pro)",
+          "when": "Best choice if you want one platform for everything. Avery Smith's $500K/yr runs entirely on Kajabi."
+        },
+        {
+          "name": "Teachable or Thinkific",
+          "purpose": "Course hosting with built-in student management and payment processing",
+          "cost": "Teachable from $39/mo. Thinkific from $49/mo.",
+          "when": "If Kajabi is too expensive at launch. Good middle ground between marketplace (Udemy) and premium (Kajabi)."
+        },
+        {
+          "name": "Gumroad or Lemon Squeezy",
+          "purpose": "Sell template packs, checklists, and mini-products with zero setup",
+          "cost": "Gumroad 10% per sale. Lemon Squeezy 5% + 50c.",
+          "when": "Immediately for low-ticket products ($15-97). No monthly fee means zero risk."
+        },
+        {
+          "name": "Circle or Skool",
+          "purpose": "Community platform for paid membership, cohort discussions, student support",
+          "cost": "Circle from $49/mo. Skool $99/mo.",
+          "when": "When you launch a cohort or community tier. Essential for the $29-49/mo membership model."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Record course video lessons (screen + webcam), async feedback for cohort students",
+          "cost": "Free tier (25 videos). Business $12.50/mo.",
+          "when": "Course production. Loom's screen recording is simpler than OBS for structured lessons."
+        },
+        {
+          "name": "Stripe",
+          "purpose": "Payment processing for direct sales, subscriptions, payment plans",
+          "cost": "2.9% + 30c per charge",
+          "when": "If using self-hosted or Teachable. Kajabi and Gumroad handle payments natively."
+        },
+        {
+          "name": "Etsy",
+          "purpose": "Marketplace for dashboard templates, spreadsheet tools, Notion templates with built-in discovery",
+          "cost": "$0.20 listing fee + 6.5% transaction fee",
+          "when": "Supplementary channel for template packs. Good for discovery but keep email list as primary channel."
+        },
+        {
+          "name": "Notion or Google Docs",
+          "purpose": "Course workbooks, assignment templates, resource libraries for students",
+          "cost": "Free",
+          "when": "Every course needs supplementary materials. Notion templates are themselves a sellable product."
+        }
       ],
       "education": [
-        {"name": "Kajabi University", "type": "free course (platform-specific)", "cost": "Free (with Kajabi subscription)", "time": "5-10 hours", "note": "Teaches course structure, pricing, launch strategy. Platform-specific but principles apply broadly."},
-        {"name": "Dickie Bush 'How I Made $1M Selling Digital Products'", "type": "content / playbook", "cost": "Free (Twitter/X threads and podcast interviews)", "time": "2-3 hours", "note": "Practical framework for digital product launches, pricing psychology, and audience-to-product conversion."},
-        {"name": "Arvid Kahl 'Zero to Sold'", "type": "book", "cost": "$20-30", "time": "5-8 hours", "note": "While focused on SaaS, the audience-first product development methodology applies directly to course businesses."},
-        {"name": "Nathan Barry 'Authority'", "type": "book", "cost": "$15-20", "time": "3-5 hours", "note": "ConvertKit founder's guide to turning expertise into products. Directly applicable to the data educator transition."},
-        {"name": "Course launch case studies (Chandoo, Avery Smith, Alex The Analyst interviews)", "type": "free content", "cost": "Free (YouTube interviews, podcast appearances)", "time": "5-10 hours", "note": "Learn directly from successful data educators. Chandoo's 20-year journey, Avery's Kajabi story, Alex's platform-building decisions."}
+        {
+          "name": "Kajabi University",
+          "type": "free course (platform-specific)",
+          "cost": "Free (with Kajabi subscription)",
+          "time": "5-10 hours",
+          "note": "Teaches course structure, pricing, launch strategy. Platform-specific but principles apply broadly."
+        },
+        {
+          "name": "Dickie Bush 'How I Made $1M Selling Digital Products'",
+          "type": "content / playbook",
+          "cost": "Free (Twitter/X threads and podcast interviews)",
+          "time": "2-3 hours",
+          "note": "Practical framework for digital product launches, pricing psychology, and audience-to-product conversion."
+        },
+        {
+          "name": "Arvid Kahl 'Zero to Sold'",
+          "type": "book",
+          "cost": "$20-30",
+          "time": "5-8 hours",
+          "note": "While focused on SaaS, the audience-first product development methodology applies directly to course businesses."
+        },
+        {
+          "name": "Nathan Barry 'Authority'",
+          "type": "book",
+          "cost": "$15-20",
+          "time": "3-5 hours",
+          "note": "ConvertKit founder's guide to turning expertise into products. Directly applicable to the data educator transition."
+        },
+        {
+          "name": "Course launch case studies (Chandoo, Avery Smith, Alex The Analyst interviews)",
+          "type": "free content",
+          "cost": "Free (YouTube interviews, podcast appearances)",
+          "time": "5-10 hours",
+          "note": "Learn directly from successful data educators. Chandoo's 20-year journey, Avery's Kajabi story, Alex's platform-building decisions."
+        }
       ],
       "startup_costs": "$50-400/mo. Gumroad or Lemon Squeezy for templates is zero monthly cost (percentage per sale only). Kajabi ($149-399/mo) or Teachable ($39-99/mo) for courses. Community platform ($49-99/mo) if running cohorts. Total depends on platform choice: lean launch on Gumroad + Teachable = ~$50/mo, full Kajabi stack = $250-400/mo. First product (template pack) can be profitable from sale #1 since there is no incremental cost per unit.",
       "hours_per_week": "15-25 hours/week on products, alongside content (10-15 hours) and potentially a reduced productised service (10-15 hours). Course creation is front-loaded: 2-4 months of intensive building (20-30 hours/week), then 5-10 hours/week on marketing, student support, and updates. Template packs require 10-20 hours to create, then near-zero ongoing maintenance. At scale: 40-50 hours/week total across content + products + reduced service work.",
@@ -386,7 +881,12 @@
         "Spent $2,000 on a fancy course platform, hired a video editor, bought a $500 microphone, and built custom landing pages before making a single sale. Total investment before revenue: $4,000. First launch: $1,200 in sales. The production quality was not the bottleneck; the audience size was. (Pattern: over-investing in production before validating demand)",
         "Created a template pack of 10 Excel dashboards, priced at $29. Sold 15 copies in the first month ($435). Got discouraged and abandoned it. Two years later I found out a competing creator selling nearly identical templates at $79 had made $150K+ lifetime because they kept promoting it consistently. The product was fine. I quit too early. (Pattern: abandoning a viable product before compounding kicks in)",
         "Launched my course to my YouTube audience with a single video announcement. Got a spike of sales in week 1, then crickets. Learned that successful course launches run 2-week campaigns with email sequences, bonuses, deadlines, and multiple touchpoints. A single announcement is not a launch. (Pattern: announcement is not a launch strategy)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 22,
+        "mid": 35,
+        "high": 52
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -394,27 +894,51 @@
       "actions": [
         {
           "text": "Hire 1-2 junior data analysts as subcontractors to handle dashboard maintenance, data quality checks, and routine reporting. You handle insights, strategy, client relationships, and the content/product arm. Accept 85% of your quality but 100% capacity without you. Seattle Data Guy built his consulting team with this exact model: senior strategy + junior execution.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Document your delivery process into comprehensive SOPs. Seattle Data Guy's 7 essential consulting templates cover proposals, SOWs, audit frameworks, recommendation templates, and delivery checklists. Without documented processes, every new team member requires your direct supervision on every task, defeating the purpose of hiring.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Specialise the agency into ONE VERTICAL. Vertical focus enables standardised data warehouse templates, standardised KPI definitions, standardised dashboard shells, and standardised recommendation frameworks across all clients. 'Ecommerce analytics for Shopify brands doing $1-10M' means every client gets the same infrastructure with different data.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a centralised data infrastructure template. Standard data warehouse schema, standard ETL pipelines, standard dashboard templates that every client plugs into. This reduces per-client setup from days to hours and is the core scaling mechanism. Seattle Data Guy emphasises building sustainable, standardised data models early so analysts do not spend 80% of their time remodelling data.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "TARGET $300-750K revenue at Solo + Subcontractors stage. Many data consultants run $500K-$1M on the subcontractor model without full-time hires. The key is blended agency rates of $150-250/hr minimum, with junior delivery at $40-65/hr creating healthy margins.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Keep your digital product and content arm running as a separate revenue stream. The personal brand generates leads that feed the agency pipeline, the digital products generate passive income that de-risks agency payroll, and the content establishes thought leadership that justifies premium agency pricing. These three revenue streams (agency + products + content) reinforce each other.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months from first subcontractor to stable agency operation. Revenue target: $300-750K at Solo + Subcontractors stage. The key milestone is when agency revenue exceeds what you could earn solo, typically around 3-5 active retainer clients with a 2-3 person team. Full agency with 5-10 team members: 12-24 months, targeting $750K-2M.",
@@ -430,22 +954,97 @@
       "pricing": "Boutique agency hourly: $150-250/hr. Enterprise/specialist: $250-500+/hr. Monthly retainer (ongoing analytics support): $4,000-12,000/mo. Project: data audit $5,000-15,000, pipeline/warehouse build $10,000-40,000, predictive modelling $8,000-25,000. Fractional analytics lead placement: $8,000-20,000/mo. The Solo + Subcontractors sweet spot is $300-750K/yr revenue with 40-60% margins after subcontractor costs.",
       "unique_to_career": "Data analytics agencies have a SCALING ADVANTAGE that no other service agency matches: infrastructure reuse. Once you build a standard data warehouse schema, standard ETL pipelines, and standard dashboard templates for one ecommerce client, 60-80% of that infrastructure carries over to the next ecommerce client. Setup drops from days to hours. A copywriting agency starts from scratch on voice and messaging for every client. A design agency starts from scratch on visual identity. A data analytics agency reuses the same infrastructure with different data sources plugged in. This means per-client delivery cost DECREASES as you add clients in the same vertical, creating margins that compound rather than stay flat. Additionally, the content and digital product arms (Rungs 4-5) continue generating revenue independently, creating a three-stream business model that is structurally more resilient than a pure agency.",
       "tools": [
-        {"name": "Snowflake or BigQuery (multi-tenant)", "purpose": "Centralised data warehouse serving all agency clients with isolated schemas per client", "cost": "Snowflake pay-per-use (passed to clients). BigQuery free tier + pay-per-query.", "when": "Core infrastructure from day one. Every client plugs into the same warehouse architecture."},
-        {"name": "dbt Cloud (Team plan)", "purpose": "Collaborative data modelling with version control, CI/CD, documentation, and testing across team members", "cost": "$100/mo per developer seat", "when": "As soon as you have a second analyst. Version control and testing prevent junior mistakes from reaching clients."},
-        {"name": "Fivetran or Stitch (agency plan)", "purpose": "Managed data ingestion across all client data sources with monitoring and alerting", "cost": "Fivetran from $1/connector/mo. Agency plans with volume discounts.", "when": "When managing pipelines for 5+ clients. Manual ETL does not scale across an agency."},
-        {"name": "Linear or Asana", "purpose": "Project management, task tracking, client delivery SLAs, team workload visibility", "cost": "Linear from $8/user/mo. Asana from $11/user/mo.", "when": "When you have 2+ team members. Essential for tracking delivery across multiple client engagements."},
-        {"name": "Metabase or Preset (Apache Superset)", "purpose": "Self-hosted or managed BI for white-label client dashboards at scale", "cost": "Metabase open-source free, cloud from $85/mo. Preset from $20/user/mo.", "when": "When Looker Studio or Power BI limitations hit at agency scale (branding, permissions, multi-tenancy)."},
-        {"name": "Great Expectations or Soda", "purpose": "Automated data quality monitoring and validation across all client pipelines", "cost": "Great Expectations open-source free. Soda Cloud from $200/mo.", "when": "Non-negotiable at agency scale. Junior analyst errors on data quality are the #1 client-loss risk."},
-        {"name": "Slack Connect or dedicated client channels", "purpose": "Client communication with shared channels, keeping team and client in sync", "cost": "Slack Pro $8/user/mo", "when": "Every agency client. Dedicated channels prevent communication chaos across multiple engagements."},
-        {"name": "Gusto or Deel", "purpose": "Contractor payments, compliance, tax documents for subcontractors", "cost": "Gusto from $40/mo + $6/contractor. Deel from $49/contractor/mo.", "when": "As soon as you hire your first subcontractor. Manual payments and 1099s become a compliance risk."},
-        {"name": "HubSpot CRM or Pipedrive", "purpose": "Sales pipeline tracking, lead management, proposal follow-ups", "cost": "HubSpot free CRM. Pipedrive from $15/user/mo.", "when": "When business development becomes a dedicated function (20-30% of your time or a hire's time)."}
+        {
+          "name": "Snowflake or BigQuery (multi-tenant)",
+          "purpose": "Centralised data warehouse serving all agency clients with isolated schemas per client",
+          "cost": "Snowflake pay-per-use (passed to clients). BigQuery free tier + pay-per-query.",
+          "when": "Core infrastructure from day one. Every client plugs into the same warehouse architecture."
+        },
+        {
+          "name": "dbt Cloud (Team plan)",
+          "purpose": "Collaborative data modelling with version control, CI/CD, documentation, and testing across team members",
+          "cost": "$100/mo per developer seat",
+          "when": "As soon as you have a second analyst. Version control and testing prevent junior mistakes from reaching clients."
+        },
+        {
+          "name": "Fivetran or Stitch (agency plan)",
+          "purpose": "Managed data ingestion across all client data sources with monitoring and alerting",
+          "cost": "Fivetran from $1/connector/mo. Agency plans with volume discounts.",
+          "when": "When managing pipelines for 5+ clients. Manual ETL does not scale across an agency."
+        },
+        {
+          "name": "Linear or Asana",
+          "purpose": "Project management, task tracking, client delivery SLAs, team workload visibility",
+          "cost": "Linear from $8/user/mo. Asana from $11/user/mo.",
+          "when": "When you have 2+ team members. Essential for tracking delivery across multiple client engagements."
+        },
+        {
+          "name": "Metabase or Preset (Apache Superset)",
+          "purpose": "Self-hosted or managed BI for white-label client dashboards at scale",
+          "cost": "Metabase open-source free, cloud from $85/mo. Preset from $20/user/mo.",
+          "when": "When Looker Studio or Power BI limitations hit at agency scale (branding, permissions, multi-tenancy)."
+        },
+        {
+          "name": "Great Expectations or Soda",
+          "purpose": "Automated data quality monitoring and validation across all client pipelines",
+          "cost": "Great Expectations open-source free. Soda Cloud from $200/mo.",
+          "when": "Non-negotiable at agency scale. Junior analyst errors on data quality are the #1 client-loss risk."
+        },
+        {
+          "name": "Slack Connect or dedicated client channels",
+          "purpose": "Client communication with shared channels, keeping team and client in sync",
+          "cost": "Slack Pro $8/user/mo",
+          "when": "Every agency client. Dedicated channels prevent communication chaos across multiple engagements."
+        },
+        {
+          "name": "Gusto or Deel",
+          "purpose": "Contractor payments, compliance, tax documents for subcontractors",
+          "cost": "Gusto from $40/mo + $6/contractor. Deel from $49/contractor/mo.",
+          "when": "As soon as you hire your first subcontractor. Manual payments and 1099s become a compliance risk."
+        },
+        {
+          "name": "HubSpot CRM or Pipedrive",
+          "purpose": "Sales pipeline tracking, lead management, proposal follow-ups",
+          "cost": "HubSpot free CRM. Pipedrive from $15/user/mo.",
+          "when": "When business development becomes a dedicated function (20-30% of your time or a hire's time)."
+        }
       ],
       "education": [
-        {"name": "Snowflake SnowPro Advanced: Data Engineer", "type": "certification exam", "cost": "$375 exam fee", "time": "6-10 weeks prep", "note": "Unlocks Snowflake's Premier Partner tier with dedicated lead routing. High ROI for agencies built on Snowflake stack."},
-        {"name": "dbt Analytics Engineering Certification (for team members)", "type": "certification", "cost": "$200/person", "time": "2-4 weeks prep per person", "note": "Standardises team quality. Certified analysts are more productive and make fewer modelling mistakes."},
-        {"name": "EOS (Entrepreneurial Operating System) or Scaling Up", "type": "book + framework", "cost": "$20-30 (book). EOS Implementer: $4,500/day (optional).", "time": "1-2 weeks to read and implement basics", "note": "Agency operations framework: meeting cadence, rocks (quarterly goals), scorecards, accountability chart. Essential when team grows past 3 people."},
-        {"name": "Agency growth playbooks (Pia Silva 'Badass Your Brand,' David C. Baker 'The Business of Expertise')", "type": "books", "cost": "$20-40 each", "time": "5-10 hours each", "note": "Not data-specific but essential agency strategy: positioning, pricing, saying no, building a sales function. Directly applicable."},
-        {"name": "Cloud vendor partner programs (Snowflake, Fivetran, dbt Partner Networks)", "type": "partnerships", "cost": "Free to join (certification costs above)", "time": "Ongoing", "note": "Partner programs route qualified leads to certified agencies. This is the highest-ROI 'education' investment at the agency stage because it converts directly to revenue."}
+        {
+          "name": "Snowflake SnowPro Advanced: Data Engineer",
+          "type": "certification exam",
+          "cost": "$375 exam fee",
+          "time": "6-10 weeks prep",
+          "note": "Unlocks Snowflake's Premier Partner tier with dedicated lead routing. High ROI for agencies built on Snowflake stack."
+        },
+        {
+          "name": "dbt Analytics Engineering Certification (for team members)",
+          "type": "certification",
+          "cost": "$200/person",
+          "time": "2-4 weeks prep per person",
+          "note": "Standardises team quality. Certified analysts are more productive and make fewer modelling mistakes."
+        },
+        {
+          "name": "EOS (Entrepreneurial Operating System) or Scaling Up",
+          "type": "book + framework",
+          "cost": "$20-30 (book). EOS Implementer: $4,500/day (optional).",
+          "time": "1-2 weeks to read and implement basics",
+          "note": "Agency operations framework: meeting cadence, rocks (quarterly goals), scorecards, accountability chart. Essential when team grows past 3 people."
+        },
+        {
+          "name": "Agency growth playbooks (Pia Silva 'Badass Your Brand,' David C. Baker 'The Business of Expertise')",
+          "type": "books",
+          "cost": "$20-40 each",
+          "time": "5-10 hours each",
+          "note": "Not data-specific but essential agency strategy: positioning, pricing, saying no, building a sales function. Directly applicable."
+        },
+        {
+          "name": "Cloud vendor partner programs (Snowflake, Fivetran, dbt Partner Networks)",
+          "type": "partnerships",
+          "cost": "Free to join (certification costs above)",
+          "time": "Ongoing",
+          "note": "Partner programs route qualified leads to certified agencies. This is the highest-ROI 'education' investment at the agency stage because it converts directly to revenue."
+        }
       ],
       "startup_costs": "$500-3,000/mo. Main costs: team tools (dbt Cloud $100/seat, Linear/Asana $8-11/seat, Slack $8/seat), data quality tooling ($0-200/mo), contractor payments platform ($40-50/mo base + per-contractor fees), CRM ($0-15/user/mo), and potentially cloud infrastructure (Snowflake/BigQuery) that is typically passed through to clients. At $300-750K revenue, tooling costs should be under 5% of gross revenue. The biggest cost is subcontractor payments (typically 30-50% of client revenue).",
       "hours_per_week": "40-55 hours/week. Split shifts to: 30-40% client strategy and relationship management (12-18 hrs), 20-30% team management and QA (8-12 hrs), 20-30% business development and sales (8-12 hrs), 10-20% content and product maintenance (4-8 hrs). You should be doing ZERO routine dashboard building or data quality work at this stage. If you are still building dashboards, you have not hired correctly or documented SOPs adequately.",
@@ -456,7 +1055,12 @@
         "Built the agency as a generalist shop: ecommerce, SaaS, healthcare, fintech. Each vertical needed different data models, different KPIs, different compliance requirements. My junior analysts could not context-switch across verticals, so I was reviewing everything. Zero leverage from hiring. When I narrowed to ecommerce only, my team became autonomous within 2 months. (Pattern: generalist agency has zero infrastructure leverage)",
         "Did not build QA processes. A junior analyst shipped a dashboard with a broken join that double-counted revenue. The client made a $200K inventory decision based on inflated numbers. We did not discover the error for 3 weeks. Nearly lost the client and had to do 2 months of free work to rebuild trust. (Pattern: no QA process means junior mistakes become client catastrophes)",
         "Priced agency work at my old freelance rate ($120/hr) because I felt uncomfortable charging more. After paying my analyst ($50/hr) and tools ($500/mo), my effective margin was $55/hr, except I was spending half my time on management and sales, not delivery. Effective personal rate: $27/hr. Agency rates need to be 2-3x freelance rates to account for overhead, QA, management, and sales time. (Pattern: freelance pricing on agency overhead)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 28,
+        "mid": 44,
+        "high": 64
+      }
     }
   }
 }

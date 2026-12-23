@@ -45,27 +45,51 @@
       "actions": [
         {
           "text": "Pick one sport and one athlete type. 'Speed and agility for youth soccer players age 10-14' beats 'sports coaching.' Sport-agnostic speed training is the easiest entry because it sells year-round and needs no facility, just an open field and $150-400 of cones, ladders, and bands.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Get one foundational certification if you do not have playing credentials. NSCA-CSCS ($340 exam, gold standard for strength coaches), ISSA-CPT ($828 self-study, fully online), or a sport-specific credential (USSF for soccer, USATF for track). Former college or pro athletes already have the credibility; certification adds the science.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Start coaching for a club, academy, or gym to build reps and referrals. Many coaches begin as assistant coaches at youth clubs ($15-30/hr) or trainers at a gym ($20-40/hr). The goal is not money; it is getting in front of parents and athletes who will become your first private clients.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer your first 5-10 private sessions at a discounted rate ($30-50/session) to build a results portfolio. Film before-and-after footage of athletes: 40-yard dash times, agility drill improvements, shooting accuracy. Measurable results are your marketing.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Tell every parent at the club or gym that you now offer private coaching. Parent word-of-mouth is the highest-converting channel in youth sports. One happy parent at a Saturday game tells three others. Ask your first 5 happy clients for referrals explicitly.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "List yourself on coaching marketplaces (CoachUp, TeachMe.To, Thumbtack) for inbound leads while you build direct referrals. These platforms take 15-25% but provide built-in demand. Use them as a launchpad, then migrate clients off-platform.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "2-8 weeks to first paying private client if already coaching at a club; 2-4 months if starting from zero. Building to 10-15 regular weekly athletes typically takes 4-6 months. At $65-80/session with 15 athletes training weekly, that is $3,900-4,800/month.",
@@ -88,17 +112,66 @@
       "pricing": "Entry Level Private: $30-50/hr for new coaches or discounted intro sessions. Established Private: $65-120/hr for experienced coaches (US national median ~$75/hr for 60-min session). Elite Specialist: $150-250+/hr for former pros, college prep specialists, or premium sports (golf, tennis). Platform Rates After Commission: $25-40/hr effective (CoachUp, Thumbtack take 15-25%). Semi Private Per Athlete: $25-45/hr per athlete in groups of 3-6 (coach earns $100-270/hr total)",
       "unique_to_career": "Unlike yoga or PT, the barrier to entry can be as low as an open field and some cones. Speed and agility training requires zero facility cost. But the flip side is that every former athlete thinks they can coach, so competition is high at the entry level. Your differentiator is not your playing history, it is your ability to diagnose movement, communicate corrections, and produce measurable improvements. The parent is buying results for their child, not a workout.",
       "tools": [
-        {"name": "Cones, ladders, and agility bands", "purpose": "Core speed and agility training equipment for field sessions", "cost": "$150-400 starter kit", "when": "Before first paid session"},
-        {"name": "Stopwatch or laser timing system", "purpose": "Measure sprint times and agility drill improvements for before-and-after proof", "cost": "$15 stopwatch, $200-800 laser gates", "when": "Before first paid session (stopwatch), upgrade to laser when billing 10+ athletes"},
-        {"name": "Smartphone with slow-motion camera", "purpose": "Film athlete movement for technique analysis and social media content", "cost": "$0 (already owned)", "when": "Every session from day one"},
-        {"name": "CoachUp or TeachMe.To profile", "purpose": "Inbound lead generation from parents searching for local coaches", "cost": "Free to list, 15-25% commission per booking", "when": "Week 1 while building direct referrals"},
-        {"name": "Scheduling and payment tool (Square, Acuity, or Calendly)", "purpose": "Let parents book and pay online instead of chasing texts", "cost": "$0-16/month", "when": "After 5+ regular clients to reduce admin time"}
+        {
+          "name": "Cones, ladders, and agility bands",
+          "purpose": "Core speed and agility training equipment for field sessions",
+          "cost": "$150-400 starter kit",
+          "when": "Before first paid session"
+        },
+        {
+          "name": "Stopwatch or laser timing system",
+          "purpose": "Measure sprint times and agility drill improvements for before-and-after proof",
+          "cost": "$15 stopwatch, $200-800 laser gates",
+          "when": "Before first paid session (stopwatch), upgrade to laser when billing 10+ athletes"
+        },
+        {
+          "name": "Smartphone with slow-motion camera",
+          "purpose": "Film athlete movement for technique analysis and social media content",
+          "cost": "$0 (already owned)",
+          "when": "Every session from day one"
+        },
+        {
+          "name": "CoachUp or TeachMe.To profile",
+          "purpose": "Inbound lead generation from parents searching for local coaches",
+          "cost": "Free to list, 15-25% commission per booking",
+          "when": "Week 1 while building direct referrals"
+        },
+        {
+          "name": "Scheduling and payment tool (Square, Acuity, or Calendly)",
+          "purpose": "Let parents book and pay online instead of chasing texts",
+          "cost": "$0-16/month",
+          "when": "After 5+ regular clients to reduce admin time"
+        }
       ],
       "education": [
-        {"name": "NSCA-CSCS (Certified Strength and Conditioning Specialist)", "type": "certification", "cost": "$340 exam fee plus study materials", "time": "3-6 months self-study", "note": "Gold standard for strength coaches. Required by most college and pro teams. Best ROI if you lack playing credentials."},
-        {"name": "ISSA-CPT (Certified Personal Trainer)", "type": "certification", "cost": "$828 self-study bundle", "time": "2-4 months fully online", "note": "Easier entry point than NSCA. Fully online. Good enough for youth and recreational coaching."},
-        {"name": "Sport-specific coaching license (USSF, USATF, USA Basketball)", "type": "license", "cost": "$25-200 depending on level", "time": "Weekend course to 2-week intensive", "note": "Required to coach at most clubs and leagues. USSF Grassroots ($25) is the minimum for soccer. USATF Level 1 ($200) for track and field."},
-        {"name": "CPR and First Aid certification", "type": "certification", "cost": "$50-80", "time": "1 day", "note": "Required by most facilities, leagues, and insurance providers. Non-negotiable for working with minors."}
+        {
+          "name": "NSCA-CSCS (Certified Strength and Conditioning Specialist)",
+          "type": "certification",
+          "cost": "$340 exam fee plus study materials",
+          "time": "3-6 months self-study",
+          "note": "Gold standard for strength coaches. Required by most college and pro teams. Best ROI if you lack playing credentials."
+        },
+        {
+          "name": "ISSA-CPT (Certified Personal Trainer)",
+          "type": "certification",
+          "cost": "$828 self-study bundle",
+          "time": "2-4 months fully online",
+          "note": "Easier entry point than NSCA. Fully online. Good enough for youth and recreational coaching."
+        },
+        {
+          "name": "Sport-specific coaching license (USSF, USATF, USA Basketball)",
+          "type": "license",
+          "cost": "$25-200 depending on level",
+          "time": "Weekend course to 2-week intensive",
+          "note": "Required to coach at most clubs and leagues. USSF Grassroots ($25) is the minimum for soccer. USATF Level 1 ($200) for track and field."
+        },
+        {
+          "name": "CPR and First Aid certification",
+          "type": "certification",
+          "cost": "$50-80",
+          "time": "1 day",
+          "note": "Required by most facilities, leagues, and insurance providers. Non-negotiable for working with minors."
+        }
       ],
       "startup_costs": "$150-800 for field sports (cones, ladders, bands, timing equipment). Court sports add $30-75/hr in facility rental. Pool sports (swimming) often require facility employment rather than independent coaching due to lane rental costs ($50-150/hr). Golf coaching requires range access ($50-200/hr) or a launch monitor ($2,000-20,000). The cheapest entry is speed and agility training on a public field: $150 in cones and a stopwatch.",
       "hours_per_week": "10-20 hours coaching in the first 6 months, expanding to 25-35 as client base grows. Seasonal peaks: summer camps may hit 40-50 hours/week for 6-8 weeks. Off-season (Oct-Jan for spring sports, May-Aug for fall sports) is highest demand for private coaching. In-season drops to maintenance sessions. Expect 5-10 hours/week of non-coaching work (scheduling, filming, parent communication) on top of session hours.",
@@ -109,7 +182,12 @@
         "Youth soccer coach on r/bootroom tried to coach U8 through U18 plus adults. Spread across 6 age groups, he could not build a reputation in any of them. The coach down the road who only did 'speed for high school football' had a 3-month waitlist. (Pattern: refusing to niche down)",
         "Speed coach on r/personaltraining was charging $35/session because that is what CoachUp paid after commission. When he finally went independent and charged $80, every single client stayed. He had been leaving $45/session on the table for a year. (Pattern: anchoring price to platform rates instead of market value)",
         "Swimming coach on a swim forum rented pool lanes at $75/hr to train 2 private clients at $50/session each. He was losing $25/hr before he even factored in his time. Switched to working as a deck coach at a club to access the pool, then pulled private clients from the club roster. (Pattern: taking on facility costs before the client base can support them)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 2,
+        "mid": 4,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -117,27 +195,51 @@
       "actions": [
         {
           "text": "Stop selling individual sessions and start selling seasonal training packages tied to the athletic calendar. 'Pre-Season Speed Package: 8 weeks, 16 sessions, $960' or 'Off-Season Skill Development: 12 weeks, 24 sessions, $1,440.' The season creates the deadline; you create the program.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a standardised athlete assessment that you run on day one and re-test at week 6 or 8. Measure 3-5 sport-specific metrics (40-yard dash, vertical jump, agility T-test, sport-specific skills). The before-and-after data IS your sales pitch for the next package.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Introduce the semi-private model for packages: 3-6 athletes training together, each with individualised programming. Charge 50-60% of your 1:1 rate per athlete. At 4 athletes paying $50/session instead of $80 1:1, you earn $200/hr instead of $80. This is the highest-leverage pricing model in sports coaching.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Require upfront payment or a deposit structure (50% upfront, 50% at midpoint). Package buyers are more committed, attend more consistently, get better results, and generate better testimonials. Drop-in clients cancel when it rains.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a simple intake form and goal-setting conversation for every new package client. When a parent sees a printed plan with their child's name, current metrics, target metrics, and session schedule, they feel they are buying a system, not random workouts.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Target parents of athletes facing high-stakes transitions: club tryouts, high school varsity selection, college recruitment showcases. These buyers have urgency, emotional investment, and budget. A $1,500 'College Showcase Prep' package sells itself when the alternative is their kid not making the team.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you repeat the same 'first 4 sessions' assessment and foundation work with every new athlete. That is your package. Building to $5-8K/month from packages typically takes 6-9 months.",
@@ -161,18 +263,72 @@
       "pricing": "Basic Seasonal Package: $350-800 for 10-20 sessions across a training block. Premium Training Package: $960-2,400 for 8-12 week comprehensive programs (2-3x/week). College Prep Package: $1,500-5,000 for 3-6 month intensive recruiting preparation. Semi Private Package: $600-1,200 per athlete for 8-12 week semi-private (3-6 athletes). Off Season Elite: $1,299 for 8-week daily coached training (high-commitment athletes). Monthly Retainer: $400-800/month for ongoing weekly training with programming",
       "unique_to_career": "Sports coaching packages have a natural advantage over yoga or PT packages: external deadlines. The SAT has a test date; the yoga retreat does not. Similarly, tryout dates, season openers, and college showcase tournaments create urgency that the coach does not need to manufacture. 'Your tryout is March 15, we start January 6, that is 10 weeks' is a package that sells itself. The seasonal cycle also means package renewal is built in: off-season package leads to pre-season package leads to in-season maintenance.",
       "tools": [
-        {"name": "Athlete assessment protocol (printed or digital)", "purpose": "Standardised day-one testing: 40-yard dash, vertical jump, T-test, sport-specific metrics. The before-and-after data is your sales pitch for the next package.", "cost": "$0-50 (templates you build, printed forms or Google Sheets)", "when": "Before launching first package"},
-        {"name": "Coaching platform (CoachNow, TrueCoach, or TeamBuildr)", "purpose": "Deliver individualised programming to semi-private athletes, track progress, and share video feedback between sessions", "cost": "$10-50/month", "when": "When running 3+ athletes on packages simultaneously"},
-        {"name": "Video analysis app (Hudl Technique, Coach's Eye, or Dartfish)", "purpose": "Frame-by-frame movement analysis shown to parents and athletes as proof of coaching value", "cost": "$0-10/month (Hudl Technique free tier, Coach's Eye $5/month)", "when": "Before selling premium packages above $1,000"},
-        {"name": "Invoicing and payment processor (Square Invoices, Stripe, or Wave)", "purpose": "Send package invoices, collect deposits, and automate payment reminders so you stop chasing parents for money", "cost": "$0 plus 2.6-2.9% processing fee", "when": "Before first package sale"},
-        {"name": "Portable agility and testing equipment upgrade", "purpose": "Laser timing gates, Vertec jump tester, and resistance sleds for professional-grade assessments that justify premium pricing", "cost": "$400-1,500 for the full kit", "when": "When consistently billing $3,000+/month and need to justify $100+/session pricing"},
-        {"name": "Liability insurance policy", "purpose": "Protect against injury claims. Required by most facilities and essential when working with minors independently.", "cost": "$200-500/year", "when": "Before first independent package (not covered by a gym or club)"}
+        {
+          "name": "Athlete assessment protocol (printed or digital)",
+          "purpose": "Standardised day-one testing: 40-yard dash, vertical jump, T-test, sport-specific metrics. The before-and-after data is your sales pitch for the next package.",
+          "cost": "$0-50 (templates you build, printed forms or Google Sheets)",
+          "when": "Before launching first package"
+        },
+        {
+          "name": "Coaching platform (CoachNow, TrueCoach, or TeamBuildr)",
+          "purpose": "Deliver individualised programming to semi-private athletes, track progress, and share video feedback between sessions",
+          "cost": "$10-50/month",
+          "when": "When running 3+ athletes on packages simultaneously"
+        },
+        {
+          "name": "Video analysis app (Hudl Technique, Coach's Eye, or Dartfish)",
+          "purpose": "Frame-by-frame movement analysis shown to parents and athletes as proof of coaching value",
+          "cost": "$0-10/month (Hudl Technique free tier, Coach's Eye $5/month)",
+          "when": "Before selling premium packages above $1,000"
+        },
+        {
+          "name": "Invoicing and payment processor (Square Invoices, Stripe, or Wave)",
+          "purpose": "Send package invoices, collect deposits, and automate payment reminders so you stop chasing parents for money",
+          "cost": "$0 plus 2.6-2.9% processing fee",
+          "when": "Before first package sale"
+        },
+        {
+          "name": "Portable agility and testing equipment upgrade",
+          "purpose": "Laser timing gates, Vertec jump tester, and resistance sleds for professional-grade assessments that justify premium pricing",
+          "cost": "$400-1,500 for the full kit",
+          "when": "When consistently billing $3,000+/month and need to justify $100+/session pricing"
+        },
+        {
+          "name": "Liability insurance policy",
+          "purpose": "Protect against injury claims. Required by most facilities and essential when working with minors independently.",
+          "cost": "$200-500/year",
+          "when": "Before first independent package (not covered by a gym or club)"
+        }
       ],
       "education": [
-        {"name": "NSCA-CSCS or NSCA-CPSS (Certified Performance and Sport Scientist)", "type": "certification", "cost": "$340-395 exam", "time": "3-6 months study", "note": "If you did not get CSCS at Rung 0, get it now. Package buyers expect scientific programming. CPSS is the new sport-specific track."},
-        {"name": "Sport-specific periodisation course (NSCA Essentials of Strength Training, or Triphasic Training by Cal Dietz)", "type": "course", "cost": "$50-200 (book or online course)", "time": "2-4 weeks self-study", "note": "Periodisation is what separates 'workouts' from 'programs.' Parents buy programs. Learn how to structure 8-12 week training blocks with progressive overload, deload weeks, and peak timing."},
-        {"name": "Positive Coaching Alliance (PCA) Double-Goal Coach certification", "type": "certification", "cost": "$20-50 online", "time": "2-4 hours", "note": "Focuses on coaching youth athletes with a development-first mindset. Differentiator when selling to parents who care about character, not just wins."},
-        {"name": "USA Weightlifting Level 1 or FMS (Functional Movement Screen) certification", "type": "certification", "cost": "$350-500", "time": "Weekend in-person course", "note": "FMS is a movement screening system that gives you a clinical-looking assessment protocol. Parents trust numbers and frameworks. Adds credibility to your intake process."}
+        {
+          "name": "NSCA-CSCS or NSCA-CPSS (Certified Performance and Sport Scientist)",
+          "type": "certification",
+          "cost": "$340-395 exam",
+          "time": "3-6 months study",
+          "note": "If you did not get CSCS at Rung 0, get it now. Package buyers expect scientific programming. CPSS is the new sport-specific track."
+        },
+        {
+          "name": "Sport-specific periodisation course (NSCA Essentials of Strength Training, or Triphasic Training by Cal Dietz)",
+          "type": "course",
+          "cost": "$50-200 (book or online course)",
+          "time": "2-4 weeks self-study",
+          "note": "Periodisation is what separates 'workouts' from 'programs.' Parents buy programs. Learn how to structure 8-12 week training blocks with progressive overload, deload weeks, and peak timing."
+        },
+        {
+          "name": "Positive Coaching Alliance (PCA) Double-Goal Coach certification",
+          "type": "certification",
+          "cost": "$20-50 online",
+          "time": "2-4 hours",
+          "note": "Focuses on coaching youth athletes with a development-first mindset. Differentiator when selling to parents who care about character, not just wins."
+        },
+        {
+          "name": "USA Weightlifting Level 1 or FMS (Functional Movement Screen) certification",
+          "type": "certification",
+          "cost": "$350-500",
+          "time": "Weekend in-person course",
+          "note": "FMS is a movement screening system that gives you a clinical-looking assessment protocol. Parents trust numbers and frameworks. Adds credibility to your intake process."
+        }
       ],
       "startup_costs": "$500-2,500 above Rung 0 costs. Upgraded testing equipment ($400-1,500), coaching platform subscription ($120-600/year), video analysis app ($0-120/year), liability insurance ($200-500/year), and printed assessment and intake materials ($50-100). Semi-private coaching requires no additional facility cost if you already rent court or field time. The biggest variable is whether you invest in laser timing gates ($500-800) which pay for themselves in one premium package sale by giving your assessments a professional edge.",
       "hours_per_week": "20-35 hours coaching (mix of 1:1 and semi-private sessions). Programming and session prep adds 5-8 hours/week because you are now writing individualised plans, not winging sessions. Parent communication and progress reporting add 3-5 hours/week. Total: 28-48 hours/week. Seasonal pattern intensifies: pre-season (8-12 weeks before competition) is the busiest period. Many coaches work 6 days during pre-season and drop to 4-5 days in-season.",
@@ -183,7 +339,12 @@
         "Soccer coach on a coaching forum sold 'general training packages' year-round with no seasonal structure. Enrollment dipped every spring because parents did not see urgency. When he renamed the same program 'Pre-Season Speed Prep: 8 Weeks Before Tryouts,' he sold out in 3 days. Same training, different framing. (Pattern: ignoring the seasonal calendar as a natural sales engine)",
         "Strength coach on r/strengthtraining built beautiful Excel programming spreadsheets for each athlete but never filmed assessments or shared progress data with parents. Parents had no idea their kid improved. When a competing coach showed parents side-by-side video of sprint form from week 1 and week 8, three athletes switched. (Pattern: doing great coaching work but failing to make results visible to the buyer)",
         "Speed coach on r/personaltraining kept every client on 1:1 sessions because he thought semi-private was 'lesser quality.' At $80/hour maxed at 30 hours/week, he capped at $9,600/month and was exhausted. The coach across town ran semi-private at 4 athletes times $45 equals $180/hour and worked 20 hours a week for $14,400/month. (Pattern: ego-driven resistance to the semi-private model)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 5,
+        "mid": 8,
+        "high": 12
+      }
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -191,27 +352,51 @@
       "actions": [
         {
           "text": "Take your proven package curriculum and scale it into camps, clinics, and academy programs. A 5-day summer camp with 20-40 athletes at $200-400/head generates $4,000-16,000 in a single week. Camps are the highest-margin revenue event in sports coaching because you use coaches you already have and facilities you already rent.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Run your first camp as a beta at 50% price to validate the format and collect video testimonials. Film everything. Use camp footage as marketing content for future camps and as the seed for your content rung (Rung 4).",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Design age-grouped and level-grouped sessions. '8-10 year olds beginner' and '11-14 advanced' cannot train together effectively. Proper grouping is what separates a professional academy from a glorified babysitting service. Parents notice the difference.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Partner with schools and recreation departments to host camps and clinics at their facilities. They provide the venue and promote to their families; you provide the coaching and keep 70-80% of revenue. School partnerships are the most underused growth channel in youth sports coaching.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Launch a recurring academy program: weekly group training (8-15 athletes per group) on a monthly membership or seasonal enrollment. '$150/month for 2x/week group speed training' with 15 athletes = $2,250/month recurring from a single group. Run 3-4 groups at different age levels.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Keep offering 1:1 and semi-private packages at a premium (2-3x the per-head group price) for athletes who want personalised attention. The group program becomes your volume play and athlete pipeline; premium packages become your margin play.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "2-4 months to design and beta test your first camp or clinic. Most coaches can run 4-8 camps per year (school holidays, summer, long weekends) plus a year-round weekly academy. Building to $8-15K/month typically takes 6-12 months of running group programs alongside packages.",
@@ -235,18 +420,72 @@
       "pricing": "Single Day Clinic: $50-100 per athlete for 2-4 hour specialist clinic. Multi Day Camp: $175-400 per athlete for 3-5 day camp (3-4 hours/day). Premium Elite Camp: $500-1,200 per athlete for week-long intensive with film analysis. Weekly Academy Monthly: $120-250/month per athlete for 2x/week group training. Camp Revenue Per Week: $4,000-16,000 for 20-40 athletes at $200-400/head. School Partnership Split: Coach keeps 70-80% of revenue, school provides facility and promotion",
       "unique_to_career": "Camps are the sports coaching equivalent of yoga retreats, but with three advantages: (1) parents EXPECT to pay for sports camps during school holidays, so there is zero sales friction, (2) camps have natural repeat demand because every school holiday is a camp opportunity, and (3) youth sports camps can be marketed to age groups, meaning one coach can run separate camps for 8-10s, 11-13s, and 14-16s, tripling capacity without tripling space. The camp-to-academy pipeline is also unique: a child attends a week-long camp, the parent sees improvement, and they sign up for the year-round weekly academy.",
       "tools": [
-        {"name": "Camp registration platform (ActivityHero, CampDoc, or Sawyer)", "purpose": "Online registration, payment processing, waiver collection, and parent communication for camps", "cost": "$0-100/month plus 3-5% per registration", "when": "Before first camp launch"},
-        {"name": "Portable PA system or Bluetooth speaker", "purpose": "Be heard across a full field with 20-40 athletes. Essential for camps and large clinics.", "cost": "$80-250", "when": "Before first camp with 15+ athletes"},
-        {"name": "Pop-up tent, folding table, and branded banner", "purpose": "Professional check-in station at camps. First impression for parents dropping off kids.", "cost": "$150-400", "when": "Before first multi-day camp"},
-        {"name": "Assistant coach roster (2-4 reliable helpers)", "purpose": "Maintain athlete-to-coach ratio of 8-12:1 for safety and quality. Usually your best current athletes or coaching students.", "cost": "$15-25/hr per assistant", "when": "Any group session above 12 athletes"},
-        {"name": "Waiver and consent form system (WaiverForever, HelloSign, or paper)", "purpose": "Legal protection for working with minors in group settings. Required by most venues and insurance policies.", "cost": "$0-20/month", "when": "Before first camp or group clinic"},
-        {"name": "Group programming whiteboard or printed drill cards", "purpose": "Pre-planned station rotations and drill sequences that assistants can run without constant direction", "cost": "$20-50 for laminated drill cards", "when": "Before first camp to systematise delivery"}
+        {
+          "name": "Camp registration platform (ActivityHero, CampDoc, or Sawyer)",
+          "purpose": "Online registration, payment processing, waiver collection, and parent communication for camps",
+          "cost": "$0-100/month plus 3-5% per registration",
+          "when": "Before first camp launch"
+        },
+        {
+          "name": "Portable PA system or Bluetooth speaker",
+          "purpose": "Be heard across a full field with 20-40 athletes. Essential for camps and large clinics.",
+          "cost": "$80-250",
+          "when": "Before first camp with 15+ athletes"
+        },
+        {
+          "name": "Pop-up tent, folding table, and branded banner",
+          "purpose": "Professional check-in station at camps. First impression for parents dropping off kids.",
+          "cost": "$150-400",
+          "when": "Before first multi-day camp"
+        },
+        {
+          "name": "Assistant coach roster (2-4 reliable helpers)",
+          "purpose": "Maintain athlete-to-coach ratio of 8-12:1 for safety and quality. Usually your best current athletes or coaching students.",
+          "cost": "$15-25/hr per assistant",
+          "when": "Any group session above 12 athletes"
+        },
+        {
+          "name": "Waiver and consent form system (WaiverForever, HelloSign, or paper)",
+          "purpose": "Legal protection for working with minors in group settings. Required by most venues and insurance policies.",
+          "cost": "$0-20/month",
+          "when": "Before first camp or group clinic"
+        },
+        {
+          "name": "Group programming whiteboard or printed drill cards",
+          "purpose": "Pre-planned station rotations and drill sequences that assistants can run without constant direction",
+          "cost": "$20-50 for laminated drill cards",
+          "when": "Before first camp to systematise delivery"
+        }
       ],
       "education": [
-        {"name": "Youth sports camp management course (YMCA Camp Director, ACA Camp Standards)", "type": "course", "cost": "$100-500", "time": "1-3 day course", "note": "Not required but differentiates you from coaches who wing it. Covers risk management, emergency protocols, age-appropriate programming, and parent communication at scale."},
-        {"name": "Group fitness or group coaching specialisation (ACE Group Fitness Instructor, NSCA Tactical Strength and Conditioning)", "type": "certification", "cost": "$200-400", "time": "2-4 weeks online plus weekend practical", "note": "Teaches you to manage energy, attention, and safety across 20-40 athletes simultaneously. Different skill set than 1:1 coaching."},
-        {"name": "Sports business and academy operations (Sportika Labs resources, CoachBusinessPro articles, or NAYS Coach Training)", "type": "self-study", "cost": "$0-200", "time": "Ongoing reading", "note": "Learn from academies that scaled: Parisi Speed School operations model, Skyhawks franchise playbook, IMG Academy structure. The business of camps is a skill separate from coaching."},
-        {"name": "Wilderness First Aid or Sports First Aid upgrade", "type": "certification", "cost": "$80-200", "time": "1-2 day course", "note": "Camps mean outdoor heat exposure, allergic reactions, and 30+ kids. Basic CPR is not enough. Parents trust camps that show advanced safety preparedness."}
+        {
+          "name": "Youth sports camp management course (YMCA Camp Director, ACA Camp Standards)",
+          "type": "course",
+          "cost": "$100-500",
+          "time": "1-3 day course",
+          "note": "Not required but differentiates you from coaches who wing it. Covers risk management, emergency protocols, age-appropriate programming, and parent communication at scale."
+        },
+        {
+          "name": "Group fitness or group coaching specialisation (ACE Group Fitness Instructor, NSCA Tactical Strength and Conditioning)",
+          "type": "certification",
+          "cost": "$200-400",
+          "time": "2-4 weeks online plus weekend practical",
+          "note": "Teaches you to manage energy, attention, and safety across 20-40 athletes simultaneously. Different skill set than 1:1 coaching."
+        },
+        {
+          "name": "Sports business and academy operations (Sportika Labs resources, CoachBusinessPro articles, or NAYS Coach Training)",
+          "type": "self-study",
+          "cost": "$0-200",
+          "time": "Ongoing reading",
+          "note": "Learn from academies that scaled: Parisi Speed School operations model, Skyhawks franchise playbook, IMG Academy structure. The business of camps is a skill separate from coaching."
+        },
+        {
+          "name": "Wilderness First Aid or Sports First Aid upgrade",
+          "type": "certification",
+          "cost": "$80-200",
+          "time": "1-2 day course",
+          "note": "Camps mean outdoor heat exposure, allergic reactions, and 30+ kids. Basic CPR is not enough. Parents trust camps that show advanced safety preparedness."
+        }
       ],
       "startup_costs": "$1,500-5,000 per camp season above ongoing coaching costs. Camp-specific expenses: registration platform setup ($0-100), venue rental for multi-day camps ($500-2,000/week for indoor or $0 for public fields), portable equipment (PA system, tent, banner: $300-650), printed materials and participant kits ($3-8 per athlete), assistant coach wages ($600-2,000/week for 2-3 assistants), and additional insurance rider for camps ($100-300 per event). Year-round academy adds monthly facility rental ($500-2,000/month for dedicated training space) which is the single biggest fixed cost decision. Many coaches delay this by using school gyms and public fields on partnership agreements.",
       "hours_per_week": "Highly seasonal. Camp weeks: 40-60 hours (coaching, setup, teardown, parent communication). Academy weeks (non-camp): 25-40 hours coaching groups plus 5-10 hours admin and marketing. Off-peak months: 15-25 hours if you maintain private and semi-private alongside groups. The rhythm shifts from daily sessions to block-scheduled events. Summer is the revenue spike: smart coaches run 6-10 weeks of camps and earn 40-50% of annual income in June-August. Winter and spring break camps fill the gaps.",
@@ -256,7 +495,12 @@
         "Youth soccer academy owner on r/bootroom signed a 12-month lease on an indoor facility at $3,000/month before he had enough group enrollment to cover it. Academy had 22 monthly members at $150 equals $3,300 to cover a $3,000 lease plus utilities plus insurance. He was trapped for 10 months. The coach who rented school gyms by the hour at $40/hr had zero fixed costs and higher margins. (Pattern: locking into facility leases before enrollment can support the fixed cost)",
         "Camp director on r/personaltraining ran camps with one coach per 20 kids because assistants 'ate into profit.' A 12-year-old sprained an ankle during an unsupervised station rotation. The parent threatened legal action. He spent $2,000 on a lawyer. Two $15/hr assistants for the week would have cost $600. (Pattern: cutting assistant coaches to maximise short-term margin while increasing liability)",
         "Basketball coach on a coaching forum ran the same 'general skills camp' every school holiday for 2 years. Attendance dropped from 30 to 12 as repeat families got bored. The coach who themed each camp differently, 'Ball Handling Bootcamp,' 'Defensive Intensity Week,' 'Shooting Lab,' kept 90% repeat attendance because each camp felt new. (Pattern: treating camps as a commodity instead of a curated experience with fresh programming each time)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 7,
+        "mid": 11,
+        "high": 16
+      }
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -264,27 +508,51 @@
       "actions": [
         {
           "text": "Pick one platform (YouTube or Instagram) and publish 3-5 videos per week showing drills, technique breakdowns, and athlete transformations. Every drill you run in a camp or session is a video topic. Film your actual coaching sessions (with athlete/parent permission) because real coaching footage outperforms polished studio content.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Turn your camp and session footage into content. You already have the material from Rung 3. A 60-second drill demo from a camp session becomes a Reel or TikTok. A 10-minute technique breakdown becomes a YouTube video. This is not extra work; it is repurposing.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a lead magnet: a free PDF training plan, '7-Day Speed Program,' or 'Pre-Season Conditioning Checklist' that requires email signup. Build your email list from day one. The email list becomes the sales channel for your membership and certification (Rungs 5-6).",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Focus on searchable, sport-specific content: 'How to improve your 40-yard dash,' 'Soccer dribbling drills for 10-year-olds,' 'Basketball vertical jump training at home.' Parents and athletes literally search for these topics. YouTube SEO is especially powerful for how-to sports content.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Show athlete results, not just drills. A before-and-after video of an athlete's sprint form improvement gets 10x the engagement of a generic drill video. The transformation IS the content. Coach Nick (Bballbreakdown) built 1M+ subscribers with pure basketball analysis.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Collaborate with other coaches in adjacent sports or complementary specialties. If you coach speed, partner with a sport-specific skills coach for cross-promotion. Guest on sports parenting podcasts and local sports radio.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach meaningful inbound leads. Sports coaching YouTube channels earn $4-8 RPM (revenue per 1,000 views). At 100K monthly views, that is $400-800/month in ad revenue alone, but the real value is inbound leads for camps, packages, and future membership. Joe DeFranco built a 500K+ YouTube following that feeds his entire coaching business.",
@@ -307,17 +575,66 @@
       "pricing": "Youtube Ad Revenue: $4-8 RPM for sports coaching content (higher than entertainment, lower than finance). Sponsorships: $500-5,000 per video at 10K-100K subscribers from sports equipment, supplement, and training brands. Affiliate Income: $200-2,000/month from equipment recommendations (cones, bands, training gear, coaching software). Lead Generation Value: Each email subscriber is worth $2-10/month in future camp, package, and membership sales. Content As Leverage: Content is not the main revenue. It is the authority-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible.",
       "unique_to_career": "Sports coaching content has a unique advantage: results are visual and measurable. A yoga instructor demonstrating a pose shows the pose. A sports coach showing an athlete's sprint form improving over 8 weeks shows transformation. Before-and-after athletic performance is inherently compelling content. Additionally, sports content has natural virality: highlight clips, impressive athletic feats, and dramatic improvement montages get shared in ways that PT exercises or meditation content do not. Jomboy Media built 2M+ subscribers with pure sports analysis. Thinking Basketball built a devoted following with NBA film breakdowns.",
       "tools": [
-        {"name": "Camera and tripod (GoPro Hero, DJI Osmo, or iPhone on tripod)", "purpose": "Film coaching sessions, drill demos, and athlete transformations at high quality. Real coaching footage outperforms polished studio content.", "cost": "$30-80 phone tripod, $200-400 GoPro or action camera", "when": "Before publishing first video"},
-        {"name": "Video editing software (CapCut, DaVinci Resolve, or Adobe Premiere Rush)", "purpose": "Edit drill demos, before-and-after transformations, and camp highlight reels for YouTube and Instagram", "cost": "$0 (CapCut free, DaVinci Resolve free) to $10-20/month (Premiere Rush)", "when": "Before publishing first video"},
-        {"name": "Email marketing platform (ConvertKit, MailerLite, or Beehiiv)", "purpose": "Build an email list from free training plan downloads. The email list becomes the sales channel for membership and certification rungs.", "cost": "$0-29/month (free tier up to 500-1,000 subscribers)", "when": "Within first month of content publishing"},
-        {"name": "Lead magnet landing page (Carrd, ConvertKit landing page, or Linktree Pro)", "purpose": "Host free PDF training plans that require email signup. '7-Day Speed Program' or 'Pre-Season Conditioning Checklist' as lead magnets.", "cost": "$0-19/month", "when": "Before first content push to convert viewers to email subscribers"},
-        {"name": "Canva Pro", "purpose": "Design thumbnails, training plan PDFs, social media graphics, and camp promotional materials without a graphic designer", "cost": "$13/month", "when": "When publishing 3+ pieces of content per week"}
+        {
+          "name": "Camera and tripod (GoPro Hero, DJI Osmo, or iPhone on tripod)",
+          "purpose": "Film coaching sessions, drill demos, and athlete transformations at high quality. Real coaching footage outperforms polished studio content.",
+          "cost": "$30-80 phone tripod, $200-400 GoPro or action camera",
+          "when": "Before publishing first video"
+        },
+        {
+          "name": "Video editing software (CapCut, DaVinci Resolve, or Adobe Premiere Rush)",
+          "purpose": "Edit drill demos, before-and-after transformations, and camp highlight reels for YouTube and Instagram",
+          "cost": "$0 (CapCut free, DaVinci Resolve free) to $10-20/month (Premiere Rush)",
+          "when": "Before publishing first video"
+        },
+        {
+          "name": "Email marketing platform (ConvertKit, MailerLite, or Beehiiv)",
+          "purpose": "Build an email list from free training plan downloads. The email list becomes the sales channel for membership and certification rungs.",
+          "cost": "$0-29/month (free tier up to 500-1,000 subscribers)",
+          "when": "Within first month of content publishing"
+        },
+        {
+          "name": "Lead magnet landing page (Carrd, ConvertKit landing page, or Linktree Pro)",
+          "purpose": "Host free PDF training plans that require email signup. '7-Day Speed Program' or 'Pre-Season Conditioning Checklist' as lead magnets.",
+          "cost": "$0-19/month",
+          "when": "Before first content push to convert viewers to email subscribers"
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Design thumbnails, training plan PDFs, social media graphics, and camp promotional materials without a graphic designer",
+          "cost": "$13/month",
+          "when": "When publishing 3+ pieces of content per week"
+        }
       ],
       "education": [
-        {"name": "YouTube Creator Academy or Ali Abdaal's Part-Time YouTuber Accelerator", "type": "course", "cost": "$0 (YouTube Academy) to $995 (Abdaal course)", "time": "5-20 hours", "note": "Learn thumbnail design, SEO, scripting, and retention hooks. Sports coaching YouTube has low competition and high search volume for drill-specific queries."},
-        {"name": "Sports video analysis certification (SportsCode, Hudl, or Dartfish Academy)", "type": "certification", "cost": "$200-500", "time": "1-2 weeks online", "note": "Teaches professional-grade game film breakdown. This skill is content (you can break down game film publicly like Jomboy or Thinking Basketball) AND a service you can sell to teams and athletes."},
-        {"name": "Copywriting fundamentals for lead magnets (Ship30for30, or free resources from ConvertKit)", "type": "self-study", "cost": "$0-500", "time": "2-4 weeks", "note": "Your training plan PDF needs a compelling title, clear outcome, and professional layout to convert downloads. 'Free PDF' is not a lead magnet. '7-Day Sprint Speed Program That Dropped 0.3 Seconds Off My Athletes' 40-Yard Dash' is."},
-        {"name": "SEO basics for YouTube and Google (Brian Dean's YouTube SEO guide, or vidIQ free tier)", "type": "self-study", "cost": "$0-50/month", "time": "3-5 hours initial, then ongoing", "note": "Sports coaching is one of the few niches where YouTube SEO delivers consistent traffic because parents and athletes actively search for specific drills and training methods."}
+        {
+          "name": "YouTube Creator Academy or Ali Abdaal's Part-Time YouTuber Accelerator",
+          "type": "course",
+          "cost": "$0 (YouTube Academy) to $995 (Abdaal course)",
+          "time": "5-20 hours",
+          "note": "Learn thumbnail design, SEO, scripting, and retention hooks. Sports coaching YouTube has low competition and high search volume for drill-specific queries."
+        },
+        {
+          "name": "Sports video analysis certification (SportsCode, Hudl, or Dartfish Academy)",
+          "type": "certification",
+          "cost": "$200-500",
+          "time": "1-2 weeks online",
+          "note": "Teaches professional-grade game film breakdown. This skill is content (you can break down game film publicly like Jomboy or Thinking Basketball) AND a service you can sell to teams and athletes."
+        },
+        {
+          "name": "Copywriting fundamentals for lead magnets (Ship30for30, or free resources from ConvertKit)",
+          "type": "self-study",
+          "cost": "$0-500",
+          "time": "2-4 weeks",
+          "note": "Your training plan PDF needs a compelling title, clear outcome, and professional layout to convert downloads. 'Free PDF' is not a lead magnet. '7-Day Sprint Speed Program That Dropped 0.3 Seconds Off My Athletes' 40-Yard Dash' is."
+        },
+        {
+          "name": "SEO basics for YouTube and Google (Brian Dean's YouTube SEO guide, or vidIQ free tier)",
+          "type": "self-study",
+          "cost": "$0-50/month",
+          "time": "3-5 hours initial, then ongoing",
+          "note": "Sports coaching is one of the few niches where YouTube SEO delivers consistent traffic because parents and athletes actively search for specific drills and training methods."
+        }
       ],
       "startup_costs": "$200-1,000 for content equipment above existing coaching setup. Phone tripod ($30-80), action camera ($200-400 optional), ring light for indoor filming ($25-50), microphone for clear audio outdoors ($50-150 lavalier or shotgun mic), and lead magnet design ($0-100 via Canva). The real cost is time, not money: filming, editing, and publishing 3-5 videos per week adds 8-15 hours to your weekly workload. Many coaches reduce this by repurposing footage from actual coaching sessions rather than creating separate content shoots.",
       "hours_per_week": "8-15 hours per week dedicated to content on top of ongoing coaching. Breakdown: filming during existing sessions adds minimal time (you are already coaching), but editing (4-8 hours/week), writing captions and email newsletters (2-3 hours/week), and community engagement (1-2 hours/week) are new time commitments. The first 6 months are the hardest because content produces zero revenue while consuming significant time. After 6-12 months, inbound leads from content begin replacing outbound acquisition time, so total hours may stay flat even as content work increases.",
@@ -328,7 +645,12 @@
         "Youth soccer coach on a coaching forum built a YouTube channel to 5,000 subscribers but never created a lead magnet or email list. When YouTube changed the algorithm and his views dropped 60%, he had no way to reach his audience. The coach who had 2,000 subscribers but 800 email subscribers barely noticed the algorithm shift. (Pattern: building on rented land without owning the audience through email)",
         "Basketball trainer on r/basketball spent 20 hours/week on content creation and dropped from 25 to 12 weekly coaching sessions. His income dropped $3,000/month while his YouTube earned $80/month in ad revenue. Content is a leverage tool for the coaching business, not a replacement for it. (Pattern: sacrificing primary coaching revenue to chase content metrics that do not yet convert)",
         "Track coach on r/Sprinting filmed athletes without getting parental consent forms. A parent saw their child in a TikTok, was furious, pulled the athlete, and posted about it in the league parent Facebook group. Three other families left. All because of a missing permission slip. (Pattern: skipping media release forms when filming minors)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 13,
+        "mid": 20,
+        "high": 28
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -336,27 +658,51 @@
       "actions": [
         {
           "text": "Build an online training membership ($19-79/month) using a coaching platform (TrainHeroic $10-75/month, CoachNow $25/month, TrueCoach, or a general platform like Skool $99/month). Members get daily or weekly training programs, video analysis feedback, and community access.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Seed the membership with your existing training programs from camps and packages (Rung 2-3 content) plus your video library (Rung 4). You already have the programming. Package it into a structured training app experience with periodised plans, exercise demos, and progress tracking.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer tiered access: $19/month for training programs only (the app experience), $49/month for programs plus weekly group video calls and form checks, $79/month for programs plus monthly 1:1 video analysis. Let athletes self-select based on how much coaching access they want.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Launch to your email list and existing camp/package clients first. Even 200 email subscribers can produce 20-40 founding members at $39/month = $780-1,560/month recurring. Former package clients who moved away or aged out of local training are your first online members.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create sport-specific training tracks within the membership: 'Off-Season Speed Development' (12 weeks), 'In-Season Maintenance' (16 weeks), 'Pre-Season Conditioning' (8 weeks). The seasonal progression keeps members engaged year-round and reduces churn.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Use TrainHeroic's Marketplace to sell training programs as one-time purchases ($20-97) alongside your membership. A coach with 50 marketplace subscribers at $20/month nets approximately $900/month after platform fees. This tests demand before you build a full membership platform.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 500+ email subscribers or an existing client base. Reaching $3-5K/month recurring typically takes 6-12 months. TrainHeroic's marketplace has 10,000+ coaches and 2.1M athletes, proving the model at scale.",
@@ -380,18 +726,72 @@
       "pricing": "Training Program One Time: $20-97 for a single training block (via TrainHeroic Marketplace or Gumroad). Basic Membership: $19-39/month for training programs and community access. Premium Membership: $49-79/month for programs plus live coaching calls and video analysis. Vip Tier: $97-149/month for programs, calls, and monthly 1:1 video review. Annual Plans: $199-599/year (offer 2 months free for annual commitment). Revenue At Scale: 150 members at $49/month = $7,350/month recurring. Top TrainHeroic coaches manage 200-500+ remote athletes.",
       "unique_to_career": "Online sports coaching memberships have a retention advantage over yoga or PT memberships: the athletic calendar. Members do not wonder 'should I keep paying?' because the next season is always approaching. Off-season membership transitions seamlessly to pre-season, then in-season, then back to off-season. The cycle is infinite. Additionally, training apps (TrainHeroic, CoachNow) provide built-in delivery infrastructure that yoga and PT memberships lack: programmed workouts, video analysis tools, progress tracking, and athlete communication, all in one platform. The technology is purpose-built for this exact use case.",
       "tools": [
-        {"name": "Coaching delivery platform (TrainHeroic, CoachNow, TrueCoach, or Volt)", "purpose": "Deliver daily/weekly training programs, collect video submissions for form checks, track athlete progress, and manage payments. This IS the membership product.", "cost": "$10-75/month (TrainHeroic $10 starter to $75 pro, CoachNow $25/month, TrueCoach $19-99/month)", "when": "Before membership launch"},
-        {"name": "Community platform (Skool, Circle, or Discord)", "purpose": "Host the member community where athletes share wins, ask questions, and hold each other accountable. Community is what prevents cancellation.", "cost": "$0 (Discord free) to $99/month (Skool)", "when": "At membership launch for community tier"},
-        {"name": "Video conferencing (Zoom Pro or Google Meet)", "purpose": "Run weekly or biweekly live group coaching calls, Q&A sessions, and form review sessions for premium membership tiers", "cost": "$13-16/month", "when": "When offering premium tier with live coaching"},
-        {"name": "Screen recording and video feedback tool (Loom, Vimeo Record, or TrainHeroic built-in)", "purpose": "Record personalised video form checks and program explanations for VIP members without scheduling live calls", "cost": "$0-13/month", "when": "When offering VIP tier with async video analysis"},
-        {"name": "Email automation (ConvertKit or MailerLite automations)", "purpose": "Automated onboarding sequences for new members, seasonal program announcements, and re-engagement campaigns for lapsed members", "cost": "$29-49/month at 1,000+ subscribers", "when": "Before membership launch to automate the new member journey"},
-        {"name": "Payment and subscription management (Stripe, TrainHeroic built-in, or Skool built-in)", "purpose": "Manage recurring payments, annual plans, failed payment recovery, and cancellation flows", "cost": "2.9% + $0.30 per transaction", "when": "Before first member signs up"}
+        {
+          "name": "Coaching delivery platform (TrainHeroic, CoachNow, TrueCoach, or Volt)",
+          "purpose": "Deliver daily/weekly training programs, collect video submissions for form checks, track athlete progress, and manage payments. This IS the membership product.",
+          "cost": "$10-75/month (TrainHeroic $10 starter to $75 pro, CoachNow $25/month, TrueCoach $19-99/month)",
+          "when": "Before membership launch"
+        },
+        {
+          "name": "Community platform (Skool, Circle, or Discord)",
+          "purpose": "Host the member community where athletes share wins, ask questions, and hold each other accountable. Community is what prevents cancellation.",
+          "cost": "$0 (Discord free) to $99/month (Skool)",
+          "when": "At membership launch for community tier"
+        },
+        {
+          "name": "Video conferencing (Zoom Pro or Google Meet)",
+          "purpose": "Run weekly or biweekly live group coaching calls, Q&A sessions, and form review sessions for premium membership tiers",
+          "cost": "$13-16/month",
+          "when": "When offering premium tier with live coaching"
+        },
+        {
+          "name": "Screen recording and video feedback tool (Loom, Vimeo Record, or TrainHeroic built-in)",
+          "purpose": "Record personalised video form checks and program explanations for VIP members without scheduling live calls",
+          "cost": "$0-13/month",
+          "when": "When offering VIP tier with async video analysis"
+        },
+        {
+          "name": "Email automation (ConvertKit or MailerLite automations)",
+          "purpose": "Automated onboarding sequences for new members, seasonal program announcements, and re-engagement campaigns for lapsed members",
+          "cost": "$29-49/month at 1,000+ subscribers",
+          "when": "Before membership launch to automate the new member journey"
+        },
+        {
+          "name": "Payment and subscription management (Stripe, TrainHeroic built-in, or Skool built-in)",
+          "purpose": "Manage recurring payments, annual plans, failed payment recovery, and cancellation flows",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "Before first member signs up"
+        }
       ],
       "education": [
-        {"name": "Online coaching business course (TrainHeroic Coach Education, or Wes Kitts model study)", "type": "self-study", "cost": "$0-500", "time": "5-15 hours", "note": "Study coaches who scaled online: Wes Kitts (Olympic weightlifter managing 200+ remote athletes via TrainHeroic), Marcus Filly (Functional Bodybuilding, 10,000+ program subscribers). The business model is proven; learn the operations."},
-        {"name": "Community management and engagement strategies (Skool Games model, or Greg Isenberg's community playbook)", "type": "self-study", "cost": "$0-200", "time": "5-10 hours", "note": "Retention is the game at this rung. A membership that churns 10% monthly dies in a year. Learn engagement loops: weekly challenges, member spotlights, seasonal competitions, and accountability pods."},
-        {"name": "Advanced periodisation or methodology specialisation (NSCA TSAC-F, Triphasic Training, or Westside Barbell Conjugate Method)", "type": "certification or course", "cost": "$200-1,000", "time": "2-8 weeks", "note": "Your membership programming needs to be distinctly YOURS. A named methodology (like Cal Dietz's Triphasic or Louie Simmons' Conjugate) gives members something to identify with. If you do not have a named system yet, build one from your proven results."},
-        {"name": "Basic data analytics and member retention metrics (Baremetrics concepts, or Stripe Dashboard interpretation)", "type": "self-study", "cost": "$0", "time": "2-4 hours", "note": "Learn to track MRR (monthly recurring revenue), churn rate, LTV (lifetime value), and cohort retention. These numbers tell you if your membership is growing or dying before your bank account does."}
+        {
+          "name": "Online coaching business course (TrainHeroic Coach Education, or Wes Kitts model study)",
+          "type": "self-study",
+          "cost": "$0-500",
+          "time": "5-15 hours",
+          "note": "Study coaches who scaled online: Wes Kitts (Olympic weightlifter managing 200+ remote athletes via TrainHeroic), Marcus Filly (Functional Bodybuilding, 10,000+ program subscribers). The business model is proven; learn the operations."
+        },
+        {
+          "name": "Community management and engagement strategies (Skool Games model, or Greg Isenberg's community playbook)",
+          "type": "self-study",
+          "cost": "$0-200",
+          "time": "5-10 hours",
+          "note": "Retention is the game at this rung. A membership that churns 10% monthly dies in a year. Learn engagement loops: weekly challenges, member spotlights, seasonal competitions, and accountability pods."
+        },
+        {
+          "name": "Advanced periodisation or methodology specialisation (NSCA TSAC-F, Triphasic Training, or Westside Barbell Conjugate Method)",
+          "type": "certification or course",
+          "cost": "$200-1,000",
+          "time": "2-8 weeks",
+          "note": "Your membership programming needs to be distinctly YOURS. A named methodology (like Cal Dietz's Triphasic or Louie Simmons' Conjugate) gives members something to identify with. If you do not have a named system yet, build one from your proven results."
+        },
+        {
+          "name": "Basic data analytics and member retention metrics (Baremetrics concepts, or Stripe Dashboard interpretation)",
+          "type": "self-study",
+          "cost": "$0",
+          "time": "2-4 hours",
+          "note": "Learn to track MRR (monthly recurring revenue), churn rate, LTV (lifetime value), and cohort retention. These numbers tell you if your membership is growing or dying before your bank account does."
+        }
       ],
       "startup_costs": "$500-2,000 above existing content and coaching infrastructure. Coaching platform subscription ($120-900/year), community platform ($0-1,200/year), video conferencing ($156-192/year), email automation upgrade ($350-590/year), and content creation for initial program library (time cost: 40-80 hours to build first 3 seasonal training tracks). The TrainHeroic Marketplace lets you test demand with one-time program sales ($20-97) before committing to a full membership build. Biggest hidden cost is the time to build the initial program library: 3-6 seasonal training tracks with exercise demos, progressions, and coaching notes.",
       "hours_per_week": "15-25 hours per week for membership operations alongside reduced in-person coaching. Breakdown: program writing and updates (5-8 hours/week), live coaching calls (2-4 hours/week), video form checks and member feedback (3-5 hours/week), community management (2-3 hours/week), and content creation to feed the funnel (3-5 hours/week). The shift from previous rungs is dramatic: less physical coaching, more digital delivery and community management. Many coaches reduce in-person sessions to 10-15 hours/week and dedicate 15-20 hours to the membership. Total workload stays at 30-40 hours but the revenue per hour is higher because membership income is recurring and not tied to your physical presence.",
@@ -402,7 +802,12 @@
         "Online running coach on r/running kept his membership at $15/month because he felt guilty charging more for 'just an app.' Meanwhile his members were getting personalised training plans, weekly video calls, and form analysis. He raised to $49/month, lost 20% of members, but tripled his revenue and the remaining members were more committed and got better results. (Pattern: underpricing because online feels less valuable than in-person)",
         "Youth sports coach on a coaching forum tried to build his own custom app for program delivery instead of using TrainHeroic or TrueCoach. Spent $8,000 on a developer and 6 months of his time. The app was buggy, athletes hated it, and he rebuilt on TrainHeroic in a weekend. (Pattern: building custom technology instead of using purpose-built coaching platforms)",
         "Speed coach on r/Sprinting launched a membership with a single 12-week training block and no seasonal updates. Members completed the block, saw no new content, and cancelled. The coach who dropped a new 8-week seasonal program every training cycle, 'Off-Season Acceleration,' 'Pre-Season Conditioning,' 'In-Season Maintenance,' kept members for 2+ years. (Pattern: treating the membership as a one-time product instead of an evolving seasonal service)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 19,
+        "mid": 29,
+        "high": 40
+      }
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -410,27 +815,51 @@
       "actions": [
         {
           "text": "Document your coaching methodology into a replicable system. What is YOUR assessment protocol? YOUR movement progression framework? YOUR periodisation model? YOUR athlete communication approach? This intellectual property is what you certify others in. Parisi Speed School turned a speed training methodology into 200+ franchised locations averaging $2.4M revenue each.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a 'Coach the Coach' certification program ($1,500-5,000 per trainee) that teaches other coaches your method. Include: your assessment framework, training program templates, session delivery scripts, athlete management system, and business setup guide. The business component is critical because NSCA, ISSA, and NASM teach zero business skills.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Start with a beta cohort of 5-8 trainees at 50% price. Certify them, have them train athletes using your method, and track those athletes' results. Certified coaches' athlete outcomes become your marketing proof.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create ongoing support for certified coaches: a private community, quarterly methodology updates, new program templates each season, and a referral network. Charge an annual renewal fee ($200-500/year) for continued certification and updated programming.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Consider the franchise or licensing model: certified coaches use your brand name, your training system, and your marketing templates in their local market. Parisi Speed School charges $45K franchise fee plus 8% royalty. You could license your methodology at $200-500/month per coach for the full system access.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 5 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 5
+          }
         },
         {
           "text": "Target the institutional market: schools, clubs, recreation departments, and youth sports organisations will pay $5,000-25,000/year for a proven coaching curriculum and coach training program. This is often more scalable than individual certifications.",
-          "courage": { "people": 4, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 4,
+            "money": 4,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 20+ certified coaches typically takes 2-3 years. Parisi Speed School took 25+ years to reach 200+ locations; IMG Academy is a generational institution. The timeline depends on whether you pursue individual certification or institutional licensing.",
@@ -454,17 +883,66 @@
       "pricing": "Individual Certification: $1,500-5,000 per trainee for 6-12 week program. Annual Renewal: $200-500/year for continued certification and updated materials. Methodology License: $200-500/month per coach for ongoing system access and updates. Franchise Model: $25,000-50,000 franchise fee plus 6-10% royalty (Parisi model). Institutional Licensing: $5,000-25,000/year per school, club, or organisation. Train The Trainer Cohort: 8 trainees at $3,000 each = $24,000 per cohort, 2-4 cohorts per year",
       "unique_to_career": "Sports coaching certification has a scaling advantage that yoga teacher training (YTT) does not: the franchise model. Yoga studios are aesthetic, location-dependent businesses. Speed training facilities need a field and some cones. This dramatically lower facility requirement means your certified coaches can launch faster and in more locations. Parisi Speed School has 200+ franchised locations; no yoga certification has achieved this scale. Additionally, the institutional market (schools, clubs, recreation departments) actively purchases coaching curricula, creating a B2B revenue stream that individual yoga or PT certifications rarely access. The ceiling is venture-scale: IMG Academy is valued in the billions.",
       "tools": [
-        {"name": "Learning management system (Teachable, Kajabi, or Thinkific)", "purpose": "Host certification curriculum: video modules, quizzes, downloadable session scripts, assessment protocols, and business templates. This is the delivery platform for your intellectual property.", "cost": "$39-199/month", "when": "Before beta cohort launch"},
-        {"name": "Certification tracking and credentialing system (Accredible, Credly, or custom)", "purpose": "Issue verifiable digital certificates and badges that certified coaches display on their profiles and websites. Adds legitimacy to your program.", "cost": "$0-100/month (Credly free tier for small programs)", "when": "Before first cohort graduates"},
-        {"name": "Legal templates (franchise agreement, licensing agreement, trademark protection)", "purpose": "Protect your methodology name, training system, and brand. Franchise or licensing agreements define what certified coaches can and cannot do with your material.", "cost": "$500-5,000 for attorney-drafted templates", "when": "Before first licensing deal or franchise sale"},
-        {"name": "CRM for certified coach network (HubSpot free, Notion, or Airtable)", "purpose": "Track certified coaches, their locations, their athlete outcomes, renewal dates, and support requests. As the network grows beyond 20 coaches, you need a system.", "cost": "$0-50/month", "when": "After first cohort of 5-8 trainees"},
-        {"name": "Conference presentation materials and speaker kit", "purpose": "Present at NSCA National Conference, state coaching clinics, and sport-specific conventions to position yourself as the methodological authority in your niche", "cost": "$200-500 for materials plus conference registration and travel", "when": "12-18 months before certification launch to build authority"}
+        {
+          "name": "Learning management system (Teachable, Kajabi, or Thinkific)",
+          "purpose": "Host certification curriculum: video modules, quizzes, downloadable session scripts, assessment protocols, and business templates. This is the delivery platform for your intellectual property.",
+          "cost": "$39-199/month",
+          "when": "Before beta cohort launch"
+        },
+        {
+          "name": "Certification tracking and credentialing system (Accredible, Credly, or custom)",
+          "purpose": "Issue verifiable digital certificates and badges that certified coaches display on their profiles and websites. Adds legitimacy to your program.",
+          "cost": "$0-100/month (Credly free tier for small programs)",
+          "when": "Before first cohort graduates"
+        },
+        {
+          "name": "Legal templates (franchise agreement, licensing agreement, trademark protection)",
+          "purpose": "Protect your methodology name, training system, and brand. Franchise or licensing agreements define what certified coaches can and cannot do with your material.",
+          "cost": "$500-5,000 for attorney-drafted templates",
+          "when": "Before first licensing deal or franchise sale"
+        },
+        {
+          "name": "CRM for certified coach network (HubSpot free, Notion, or Airtable)",
+          "purpose": "Track certified coaches, their locations, their athlete outcomes, renewal dates, and support requests. As the network grows beyond 20 coaches, you need a system.",
+          "cost": "$0-50/month",
+          "when": "After first cohort of 5-8 trainees"
+        },
+        {
+          "name": "Conference presentation materials and speaker kit",
+          "purpose": "Present at NSCA National Conference, state coaching clinics, and sport-specific conventions to position yourself as the methodological authority in your niche",
+          "cost": "$200-500 for materials plus conference registration and travel",
+          "when": "12-18 months before certification launch to build authority"
+        }
       ],
       "education": [
-        {"name": "Franchise and licensing law basics (SCORE free workshops, or franchise attorney consultation)", "type": "consultation", "cost": "$0-500 for initial consultation", "time": "2-5 hours", "note": "If you pursue the franchise model, FTC requires a Franchise Disclosure Document (FDD) which costs $15,000-50,000 to prepare. Licensing is simpler and cheaper. Know the legal difference before choosing your path."},
-        {"name": "Instructional design for adult learners (ATD courses, or free resources from Ruzuku)", "type": "course", "cost": "$0-500", "time": "5-15 hours", "note": "Teaching coaches is different from teaching athletes. Adults need context (why this method works), practice (observed coaching sessions), and feedback (competency evaluations). Learn how to design a certification that produces competent coaches, not just certificate holders."},
-        {"name": "Curriculum documentation and systemisation (SYSTEMology by David Jenyns, or Trainual)", "type": "self-study", "cost": "$20-200", "time": "10-20 hours", "note": "Your certification's value is directly proportional to how replicable your system is. If you cannot hand someone a manual and have them deliver 80% of your coaching quality, your certification is a workshop, not a scalable business."},
-        {"name": "Business coaching or mastermind for coaching business owners (Gym Launch, SemiprivatePro, or independent)", "type": "mastermind", "cost": "$2,000-10,000/year", "time": "Ongoing monthly calls", "note": "At the certification rung, your business challenges are no longer about coaching. They are about operations, legal, hiring, quality control, and scaling. You need peers who have solved these problems, not more coaching certifications."}
+        {
+          "name": "Franchise and licensing law basics (SCORE free workshops, or franchise attorney consultation)",
+          "type": "consultation",
+          "cost": "$0-500 for initial consultation",
+          "time": "2-5 hours",
+          "note": "If you pursue the franchise model, FTC requires a Franchise Disclosure Document (FDD) which costs $15,000-50,000 to prepare. Licensing is simpler and cheaper. Know the legal difference before choosing your path."
+        },
+        {
+          "name": "Instructional design for adult learners (ATD courses, or free resources from Ruzuku)",
+          "type": "course",
+          "cost": "$0-500",
+          "time": "5-15 hours",
+          "note": "Teaching coaches is different from teaching athletes. Adults need context (why this method works), practice (observed coaching sessions), and feedback (competency evaluations). Learn how to design a certification that produces competent coaches, not just certificate holders."
+        },
+        {
+          "name": "Curriculum documentation and systemisation (SYSTEMology by David Jenyns, or Trainual)",
+          "type": "self-study",
+          "cost": "$20-200",
+          "time": "10-20 hours",
+          "note": "Your certification's value is directly proportional to how replicable your system is. If you cannot hand someone a manual and have them deliver 80% of your coaching quality, your certification is a workshop, not a scalable business."
+        },
+        {
+          "name": "Business coaching or mastermind for coaching business owners (Gym Launch, SemiprivatePro, or independent)",
+          "type": "mastermind",
+          "cost": "$2,000-10,000/year",
+          "time": "Ongoing monthly calls",
+          "note": "At the certification rung, your business challenges are no longer about coaching. They are about operations, legal, hiring, quality control, and scaling. You need peers who have solved these problems, not more coaching certifications."
+        }
       ],
       "startup_costs": "$5,000-25,000 for certification program launch. LMS setup and curriculum production ($1,000-5,000 including video production of training modules), legal templates for licensing or franchise agreements ($500-5,000), credentialing platform ($0-1,200/year), beta cohort marketing ($500-2,000), and trademark registration for your methodology name ($250-1,000). If pursuing the franchise model, add $15,000-50,000 for FDD preparation. The beta cohort (5-8 trainees at 50% price) should generate $3,750-20,000 to partially offset launch costs. Institutional licensing ($5,000-25,000/year per school or club) requires a polished curriculum package and sales collateral ($2,000-5,000 to produce).",
       "hours_per_week": "20-30 hours per week split between certification delivery, certified coach support, and business development. Breakdown: running current cohort modules and evaluations (5-10 hours/week during active cohorts), supporting certified coaches via community and office hours (5-8 hours/week), business development and institutional sales (5-8 hours/week), and methodology updates and new material creation (3-5 hours/week). Cohorts run 2-4 times per year, so the rhythm is cyclical: intense during cohort launch and delivery weeks, lighter between cohorts. Most coaches at this rung have reduced or eliminated direct athlete coaching to focus on training coaches. Some maintain a small roster of elite 1:1 clients ($150-250/hr) for credibility and content.",
@@ -475,7 +953,12 @@
         "Youth sports franchise owner on r/Entrepreneur launched 15 franchise locations in 2 years without adequate quality control systems. Three locations had complaints about coach quality, one had a safety incident. He spent 18 months doing damage control instead of growing. Parisi Speed School grew to 200+ locations over 25+ years for a reason: controlled growth with rigorous standards. (Pattern: scaling locations faster than quality control systems can support)",
         "Academy owner on a coaching forum priced his certification at $500 to 'make it accessible to young coaches.' Got 40 trainees, most of whom were hobbyists who never actually started coaching. The coach who charged $3,500 got 8 trainees, all of whom were committed full-time coaches who generated results with the methodology and became walking testimonials. (Pattern: pricing too low attracts uncommitted trainees who never implement, destroying your case study pipeline)",
         "Coach on r/coaching spent 2 years building a certification curriculum in isolation before showing it to anyone. When he finally launched, he discovered coaches wanted session scripts and business templates, not the advanced biomechanics theory he had spent months documenting. His beta cohort should have been 5 coaches at 50% price 18 months earlier. (Pattern: perfecting the curriculum in isolation instead of beta testing with real coaches and iterating based on what they actually need)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 31,
+        "mid": 47,
+        "high": 64
+      }
     }
   },
   "unique_vs_other_careers": "Unlike yoga or PT, sports coaching results are publicly measurable: win/loss records, race times, rankings, college recruitment offers. This is both the advantage (results sell themselves) and the pressure (you cannot hide behind vibes). The seasonal calendar creates natural urgency (pre-season deadlines, tryout dates, tournament prep) that yoga does not have. The youth market is the volume play because parents pay, kids train year-round, and the emotional stakes (college scholarships, team selection) drive premium pricing.",

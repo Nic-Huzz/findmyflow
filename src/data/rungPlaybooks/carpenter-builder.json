@@ -43,31 +43,59 @@
       "actions": [
         {
           "text": "Choose your path: contractor (construction, renovation, installation) or craftsman (custom furniture, fine woodworking, artistic pieces). This fork determines your entire trajectory. Contractors need licensing and insurance first. Craftsmen need a portfolio and direct-to-consumer sales channels. Both paths are valid but they require different first steps.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Build a portfolio of 5-10 completed projects with professional photos. If you lack paid projects, build spec pieces: a custom dining table, a set of shelves, a live-edge coffee table. Document the build process with photos and video for future content. For contractors, before/after photos of renovation projects serve the same purpose.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Start selling small items (cutting boards, shelves, picture frames) at local markets, through Facebook Marketplace, or on Etsy to build cash flow and reviews while still employed. Starter Story profiles show furniture makers who started with $100-500 in materials and grew to $50K+ in year one selling small items.",
-          "courage": { "people": 2, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Get proper insurance and licensing. Most US states require a contractor's license for work above $500 in value. General liability insurance ($400-1,200/yr) is mandatory for any jobsite work. For custom furniture makers, product liability insurance ($300-600/yr) covers delivered pieces.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Set up a basic workshop space. A single-car garage with $2,000-5,000 in essential tools (table saw, planer, router, drill press, hand tools) is sufficient for custom furniture. Construction carpenters need a vehicle, trailer, and jobsite tools ($5,000-15,000 initial investment).",
-          "courage": { "people": 0, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Price using the 1.5-2x materials multiplier as a floor, then adjust for complexity and your time. A walnut dining table with $600 in materials prices at $1,200-2,400 minimum using this formula. For construction work, calculate your desired hourly rate ($50-75/hr minimum) plus materials markup (15-25%) plus overhead.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Network with interior designers, architects, and general contractors who can feed you custom work. For furniture makers, interior designers are the highest-value referral source because they need unique pieces for client projects and can send 5-10 commissions per year.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months to build a portfolio and land first paid projects if you have trade skills. 12-18 months if learning woodworking from scratch. The apprenticeship path (4 years, earning $18-26/hr while training) provides the most thorough foundation. About 25% of carpenters are self-employed, making the freelance transition common and well-understood in the trade.",
@@ -83,19 +111,79 @@
       "pricing": "Custom furniture: use 1.5-2x materials cost as the floor, adjust upward for complexity. Small items (cutting boards, shelves): $50-300. Mid-range furniture (coffee tables, desks): $500-2,500. High-end custom (dining tables, built-ins): $2,000-10,000+. Construction carpentry: $50-75/hr plus 15-25% materials markup. First projects should be priced at a slight discount to build portfolio and testimonials, but never below materials cost plus $30/hr for your time.",
       "unique_to_career": "Carpentry is the only service career where the apprenticeship model provides paid training from day one. While interior designers pay for design school and therapists pay for graduate degrees, carpenters earn $18-26/hr during their 4-year apprenticeship. This means zero student debt and four years of on-the-job experience before going freelance. The trade-off is that the work is physically demanding, creating a natural ceiling on billable hours that makes diversifying into content and digital products important for long-term career sustainability.",
       "tools": [
-        {"name": "Table saw (DeWalt DWE7491RS or SawStop contractor)", "purpose": "Ripping lumber, sheet goods, repeatable cuts. The backbone of any furniture shop.", "cost": "$600-3,500", "when": "Before first paid project. SawStop if budget allows (flesh-sensing stops blade, prevents career-ending injuries)."},
-        {"name": "Router + table (Bosch 1617EVSPK combo kit)", "purpose": "Edge profiles, joinery (dadoes, rabbets, mortises), decorative details. Turns flat boards into furniture.", "cost": "$200-400", "when": "Before first furniture project. A plunge + fixed base combo covers 90% of routing needs."},
-        {"name": "Planer (DeWalt DW735)", "purpose": "Milling rough lumber to consistent thickness. Buying rough lumber and planing it yourself saves 40-60% on materials.", "cost": "$500-650", "when": "Within first 3 months. Pays for itself in materials savings within 6-10 projects."},
-        {"name": "Dust collection system (Harbor Freight 2HP or Oneida)", "purpose": "Health and safety. Fine wood dust causes serious respiratory disease. Also keeps workspace functional.", "cost": "$200-800", "when": "Day one. Non-negotiable. A shop vac is not dust collection."},
-        {"name": "Jobber (or Joist, HouseCall Pro)", "purpose": "Invoicing, estimates, scheduling, client communication for construction path. Replaces spreadsheets and text messages.", "cost": "$30-70/mo", "when": "When taking on 3+ clients simultaneously. Free tier works initially."},
-        {"name": "Instagram / Facebook Marketplace", "purpose": "Portfolio display and local sales. 80%+ of small-shop furniture makers report these as their primary sales channels.", "cost": "Free", "when": "From first completed project. Post every build with process photos."}
+        {
+          "name": "Table saw (DeWalt DWE7491RS or SawStop contractor)",
+          "purpose": "Ripping lumber, sheet goods, repeatable cuts. The backbone of any furniture shop.",
+          "cost": "$600-3,500",
+          "when": "Before first paid project. SawStop if budget allows (flesh-sensing stops blade, prevents career-ending injuries)."
+        },
+        {
+          "name": "Router + table (Bosch 1617EVSPK combo kit)",
+          "purpose": "Edge profiles, joinery (dadoes, rabbets, mortises), decorative details. Turns flat boards into furniture.",
+          "cost": "$200-400",
+          "when": "Before first furniture project. A plunge + fixed base combo covers 90% of routing needs."
+        },
+        {
+          "name": "Planer (DeWalt DW735)",
+          "purpose": "Milling rough lumber to consistent thickness. Buying rough lumber and planing it yourself saves 40-60% on materials.",
+          "cost": "$500-650",
+          "when": "Within first 3 months. Pays for itself in materials savings within 6-10 projects."
+        },
+        {
+          "name": "Dust collection system (Harbor Freight 2HP or Oneida)",
+          "purpose": "Health and safety. Fine wood dust causes serious respiratory disease. Also keeps workspace functional.",
+          "cost": "$200-800",
+          "when": "Day one. Non-negotiable. A shop vac is not dust collection."
+        },
+        {
+          "name": "Jobber (or Joist, HouseCall Pro)",
+          "purpose": "Invoicing, estimates, scheduling, client communication for construction path. Replaces spreadsheets and text messages.",
+          "cost": "$30-70/mo",
+          "when": "When taking on 3+ clients simultaneously. Free tier works initially."
+        },
+        {
+          "name": "Instagram / Facebook Marketplace",
+          "purpose": "Portfolio display and local sales. 80%+ of small-shop furniture makers report these as their primary sales channels.",
+          "cost": "Free",
+          "when": "From first completed project. Post every build with process photos."
+        }
       ],
       "education": [
-        {"name": "Union or non-union carpentry apprenticeship (UBCJA or state program)", "type": "recommended", "cost": "Free (paid $18-26/hr while training)", "time": "4 years", "note": "The gold standard. Provides journeyman certification, connections, and 8,000+ hours of supervised experience. Best path for construction carpentry."},
-        {"name": "Steve Ramsey's Weekend Woodworker course", "type": "recommended", "cost": "$150", "time": "6-8 weekends", "note": "Best structured beginner course for the furniture/craftsman path. Project-based, builds real furniture from day one."},
-        {"name": "Community college woodworking program", "type": "optional", "cost": "$2,000-5,000", "time": "1-2 semesters", "note": "Access to industrial tools (wide belt sander, panel saw) you cannot afford initially. Good for furniture makers who lack a mentor."},
-        {"name": "OSHA 10-Hour Construction Safety", "type": "required", "cost": "$25-100 (online)", "time": "10 hours", "note": "Required by most jobsites and GCs. Covers fall protection, electrical, scaffolding. Many states require it for licensed contractors."},
-        {"name": "State contractor's license exam prep", "type": "required", "cost": "$200-500 (exam + prep materials)", "time": "2-4 weeks study", "note": "Required in most US states for projects above $500. Covers building codes, lien law, business law, and trade knowledge."}
+        {
+          "name": "Union or non-union carpentry apprenticeship (UBCJA or state program)",
+          "type": "recommended",
+          "cost": "Free (paid $18-26/hr while training)",
+          "time": "4 years",
+          "note": "The gold standard. Provides journeyman certification, connections, and 8,000+ hours of supervised experience. Best path for construction carpentry."
+        },
+        {
+          "name": "Steve Ramsey's Weekend Woodworker course",
+          "type": "recommended",
+          "cost": "$150",
+          "time": "6-8 weekends",
+          "note": "Best structured beginner course for the furniture/craftsman path. Project-based, builds real furniture from day one."
+        },
+        {
+          "name": "Community college woodworking program",
+          "type": "optional",
+          "cost": "$2,000-5,000",
+          "time": "1-2 semesters",
+          "note": "Access to industrial tools (wide belt sander, panel saw) you cannot afford initially. Good for furniture makers who lack a mentor."
+        },
+        {
+          "name": "OSHA 10-Hour Construction Safety",
+          "type": "required",
+          "cost": "$25-100 (online)",
+          "time": "10 hours",
+          "note": "Required by most jobsites and GCs. Covers fall protection, electrical, scaffolding. Many states require it for licensed contractors."
+        },
+        {
+          "name": "State contractor's license exam prep",
+          "type": "required",
+          "cost": "$200-500 (exam + prep materials)",
+          "time": "2-4 weeks study",
+          "note": "Required in most US states for projects above $500. Covers building codes, lien law, business law, and trade knowledge."
+        }
       ],
       "startup_costs": "$5,000-15,000. Furniture/craftsman path: $2,000-5,000 in essential tools (table saw, router, planer, drill press, hand tools, dust collection) plus $500-1,500 for a garage or small workshop lease. Construction path: $5,000-10,000 in jobsite tools plus $3,000-8,000 for a work vehicle and trailer. Add $400-1,200/yr for general liability insurance and $200-500 for contractor's license. Carpentry has the highest physical tool costs of any service career but lowest education costs because apprenticeships pay you to learn.",
       "hours_per_week": "40-55 hours. 25-35 hours of actual building/installation, 5-10 hours of client communication, estimating, and quoting, 3-5 hours of tool maintenance, materials sourcing, and shop cleanup, 2-5 hours of marketing, social media, and admin. Construction carpenters skew toward 45-55 hours due to jobsite commutes. Furniture makers can control hours more tightly but often undercount finishing, sanding, and delivery time.",
@@ -106,7 +194,12 @@
         "r/smallbusiness post from a custom table maker who priced a live-edge walnut dining table at $1,800, spent 60 hours on it, and realized after materials ($700) and finishing supplies ($150) he earned $15.83/hr. Did this for a year before burning out. (Pattern: Pricing for materials only, not valuing your time.)",
         "Woodworker on r/woodworking built a following on Instagram (8K followers), got tons of compliments but almost no sales. Discovered his audience was other woodworkers who wanted to see the process, not buyers who wanted furniture. Pivoted to selling plans instead. (Pattern: Building an audience of admirers, not buyers.)",
         "r/carpentry post from a solo contractor who skipped general liability insurance to save $100/mo. A client's kid tripped over lumber on a jobsite and broke their wrist. Settlement was $35K out of pocket. Nearly lost his house. (Pattern: Skipping insurance to save money on a physical trade.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 3,
+        "mid": 9,
+        "high": 18
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -114,27 +207,51 @@
       "actions": [
         {
           "text": "Target clients with recurring carpentry needs: property management companies (ongoing repairs and maintenance), restaurants and hospitality businesses (fixture repairs, seasonal builds, furniture replacement), retail stores (displays, fixtures, seasonal refreshes), and real estate developers (finish carpentry across multiple projects).",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "After completing 2-3 successful projects for a client, propose a monthly retainer: 'Instead of calling me for each repair at emergency rates, a $2,000/month retainer gives you priority scheduling, reduced rates, and guaranteed availability. You are currently spending $3,000-4,000/quarter on ad-hoc work.'",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "For custom furniture makers, build a retainer relationship with 2-3 interior designers: a fixed monthly retainer ($2,000-5,000) guaranteeing priority production capacity for their client projects, with a 2-3 week turnaround instead of 6-8 weeks. Designers need reliable makers and will pay for guaranteed capacity.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Offer a maintenance retainer to commercial clients: monthly walkthroughs, preventive maintenance, and priority emergency repairs. Hotels, restaurants, and retail spaces need ongoing carpentry maintenance that is cheaper on retainer than ad-hoc emergency rates.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a preferred contractor relationship with 2-3 general contractors. While not a formal retainer, being a GC's go-to finish carpenter provides steady, predictable work flow. GCs value reliability and quality over lowest price.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Include clear scope definitions: what is covered under the retainer versus billable extras. For property management, the retainer might cover routine repairs and 2 scheduled maintenance visits per month, with renovations billed separately.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months after establishing a client base of 10+ completed projects. The goal is 2-4 retainer clients generating $4,000-15,000/month in predictable base income, with project work on top. Property management companies and hospitality clients convert to retainers fastest because their carpentry needs are ongoing and predictable.",
@@ -150,17 +267,66 @@
       "pricing": "Property management retainer: $1,000-3,000/mo covering routine repairs and scheduled maintenance. Restaurant/hospitality retainer: $2,000-5,000/mo covering fixture maintenance, seasonal builds, and emergency repairs. Developer retainer: $3,000-8,000/mo covering finish carpentry across multiple active projects. Interior designer retainer: $2,000-5,000/mo guaranteeing priority production capacity for custom furniture commissions. All retainers should include an overage rate (your standard hourly rate) for work beyond the agreed scope.",
       "unique_to_career": "Unlike service careers where retainers are purely time-based, carpentry retainers can include materials markup as an additional revenue stream. A property management retainer covering $1,000/month in labor often includes $500-2,000/month in materials purchases at 15-25% markup. The materials margin provides additional profit that does not exist in purely service-based retainer relationships.",
       "tools": [
-        {"name": "Jobber or ServiceTitan", "purpose": "CRM, scheduling, invoicing, and job tracking for recurring clients. Automates retainer billing and tracks hours against contracts.", "cost": "$50-150/mo", "when": "When managing 3+ retainer clients. Manual tracking breaks down at this volume."},
-        {"name": "Moisture meter (Wagner Orion or Protimeter)", "purpose": "Checking wood moisture and identifying water damage in retainer inspection walkthroughs. Essential for property management retainers.", "cost": "$100-300", "when": "Before first property management retainer. Prevents installing materials that will warp or crack."},
-        {"name": "Festool Domino joiner (DF 500)", "purpose": "Fast, strong loose-tenon joinery for production furniture. Cuts joinery time by 50-70% vs traditional mortise and tenon.", "cost": "$1,100-1,400", "when": "When designer retainers require consistent, high-volume custom furniture output. Pays for itself in time savings within 10-15 pieces."},
-        {"name": "QuickBooks Self-Employed or FreshBooks", "purpose": "Track retainer income vs expenses, materials markup, and quarterly tax estimates. Separates retainer revenue from project revenue.", "cost": "$15-50/mo", "when": "When monthly revenue exceeds $5,000. Before this, a spreadsheet works."},
-        {"name": "Houzz Pro or Ivy (for designer relationships)", "purpose": "Collaboration platform used by interior designers. Being on the platform designers already use makes you easier to work with.", "cost": "$65-150/mo", "when": "When pursuing interior designer retainers. Many designers source exclusively through these platforms."}
+        {
+          "name": "Jobber or ServiceTitan",
+          "purpose": "CRM, scheduling, invoicing, and job tracking for recurring clients. Automates retainer billing and tracks hours against contracts.",
+          "cost": "$50-150/mo",
+          "when": "When managing 3+ retainer clients. Manual tracking breaks down at this volume."
+        },
+        {
+          "name": "Moisture meter (Wagner Orion or Protimeter)",
+          "purpose": "Checking wood moisture and identifying water damage in retainer inspection walkthroughs. Essential for property management retainers.",
+          "cost": "$100-300",
+          "when": "Before first property management retainer. Prevents installing materials that will warp or crack."
+        },
+        {
+          "name": "Festool Domino joiner (DF 500)",
+          "purpose": "Fast, strong loose-tenon joinery for production furniture. Cuts joinery time by 50-70% vs traditional mortise and tenon.",
+          "cost": "$1,100-1,400",
+          "when": "When designer retainers require consistent, high-volume custom furniture output. Pays for itself in time savings within 10-15 pieces."
+        },
+        {
+          "name": "QuickBooks Self-Employed or FreshBooks",
+          "purpose": "Track retainer income vs expenses, materials markup, and quarterly tax estimates. Separates retainer revenue from project revenue.",
+          "cost": "$15-50/mo",
+          "when": "When monthly revenue exceeds $5,000. Before this, a spreadsheet works."
+        },
+        {
+          "name": "Houzz Pro or Ivy (for designer relationships)",
+          "purpose": "Collaboration platform used by interior designers. Being on the platform designers already use makes you easier to work with.",
+          "cost": "$65-150/mo",
+          "when": "When pursuing interior designer retainers. Many designers source exclusively through these platforms."
+        }
       ],
       "education": [
-        {"name": "OSHA 30-Hour Construction Safety", "type": "recommended", "cost": "$100-200", "time": "30 hours", "note": "Upgrade from OSHA 10. Required by many commercial clients and property management companies for ongoing site access."},
-        {"name": "EPA Lead-Safe Renovator (RRP) Certification", "type": "required", "cost": "$200-350", "time": "1 day (8 hours)", "note": "Legally required for any work in pre-1978 buildings. Property management retainers almost always involve older buildings."},
-        {"name": "Business management for trades (Tradify Academy or SBA workshops)", "type": "recommended", "cost": "Free-$500", "time": "10-20 hours", "note": "Covers retainer contract structure, scope management, and pricing. Most carpenters learn this by losing money first."},
-        {"name": "AWI (Architectural Woodwork Institute) standards familiarity", "type": "optional", "cost": "$200-400 for standards manual", "time": "Self-study, 20-30 hours", "note": "Commercial clients and designers expect AWI-grade quality specifications. Speaking their language wins retainers."}
+        {
+          "name": "OSHA 30-Hour Construction Safety",
+          "type": "recommended",
+          "cost": "$100-200",
+          "time": "30 hours",
+          "note": "Upgrade from OSHA 10. Required by many commercial clients and property management companies for ongoing site access."
+        },
+        {
+          "name": "EPA Lead-Safe Renovator (RRP) Certification",
+          "type": "required",
+          "cost": "$200-350",
+          "time": "1 day (8 hours)",
+          "note": "Legally required for any work in pre-1978 buildings. Property management retainers almost always involve older buildings."
+        },
+        {
+          "name": "Business management for trades (Tradify Academy or SBA workshops)",
+          "type": "recommended",
+          "cost": "Free-$500",
+          "time": "10-20 hours",
+          "note": "Covers retainer contract structure, scope management, and pricing. Most carpenters learn this by losing money first."
+        },
+        {
+          "name": "AWI (Architectural Woodwork Institute) standards familiarity",
+          "type": "optional",
+          "cost": "$200-400 for standards manual",
+          "time": "Self-study, 20-30 hours",
+          "note": "Commercial clients and designers expect AWI-grade quality specifications. Speaking their language wins retainers."
+        }
       ],
       "startup_costs": "$1,000-3,000 incremental above Rung 0. CRM/scheduling software ($50-150/mo), upgraded insurance for commercial work ($800-2,000/yr), lead-safe certification ($200-350), and potentially a Festool Domino or similar production tool ($1,100-1,400) for designer retainer work. The retainer rung is about systems and relationships, not new equipment. Biggest hidden cost: the cash flow gap when retainer clients pay net-30 instead of on-completion.",
       "hours_per_week": "35-50 hours. 20-30 hours of billable retainer work (repairs, maintenance, production), 5-10 hours of retainer management (site visits, inspections, client check-ins, scope discussions), 3-5 hours of admin (invoicing, materials ordering, scheduling), 2-5 hours of relationship maintenance and marketing. Retainers smooth out the feast-famine cycle but create a baseline obligation: you must show up even when you would rather take a week off.",
@@ -170,7 +336,12 @@
         "r/smallbusiness post from a furniture maker who landed a designer retainer, then the designer sent 6 rush commissions in one month expecting 2-week turnarounds on custom pieces that normally take 4-6 weeks. Quality dropped, designer left, and the maker lost their best referral source. (Pattern: Over-promising capacity to land the retainer.)",
         "Solo carpenter on r/carpentry had three retainer clients generating $8K/mo, felt secure, stopped all marketing. When two clients changed property managers simultaneously, lost $5,500/mo overnight with no pipeline to replace it. Took 4 months to rebuild. (Pattern: Letting retainer stability kill your marketing habit.)",
         "r/woodworking post from a maker who gave a 40% discount on retainer work vs project rates to 'lock in the relationship.' After a year, 70% of his revenue was retainer work at $45/hr when his market rate was $75/hr. Could not raise prices without losing the clients. (Pattern: Discounting retainers too aggressively to win them.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 6,
+        "mid": 15,
+        "high": 24
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -178,27 +349,51 @@
       "actions": [
         {
           "text": "Create a signature furniture line with standardised designs and fixed pricing. Pick 5-10 pieces you can batch produce efficiently: a dining table, coffee table, desk, bookshelf, and bench in your signature style. Fixed pricing ($800-5,000 per piece) with 2-3 wood species options and 2-3 finish options. Batch production reduces per-unit cost by 20-30%.",
-          "courage": { "people": 0, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Package construction services with fixed scope and fixed pricing. Kitchen cabinet packages (measured, built, installed): $8,000-25,000 based on linear footage. Built-in shelving packages: $2,000-6,000 based on dimensions. Deck build packages: $5,000-15,000 based on square footage. Fixed pricing eliminates the quoting friction that slows sales.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build an Etsy or Shopify storefront for your signature furniture line. Custom furniture on Etsy averages $500-5,000 per piece. The key is offering standardised designs with customisation options (wood species, dimensions, finish) rather than fully bespoke work. This allows you to quote instantly instead of spending hours on custom estimates.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a CNC or template-based production system for your most popular items. If you make the same style coffee table frequently, a CNC program or jig system reduces production time by 30-50%, increasing your effective hourly rate without raising prices.",
-          "courage": { "people": 0, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Document your build process for each productized offering with detailed SOPs. When you are ready to hire (Rung 6), these SOPs become your training manual. Without documented processes, you cannot delegate production without quality loss.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer a 'Furniture Subscription' for hospitality clients: a fixed monthly fee covering furniture replacement and repair for restaurants, hotels, or co-working spaces. Commercial furniture has a 3-5 year replacement cycle, making this naturally recurring.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to develop a signature line of 5-10 pieces with fixed pricing and efficient production systems. The key prerequisite is having built the same type of piece 10+ times so you can accurately estimate materials, time, and pricing. Batch production typically reaches profitable efficiency after the third or fourth batch.",
@@ -213,18 +408,72 @@
       "pricing": "Signature furniture line: $500-5,000 per piece depending on size and materials. Kitchen cabinet packages: $8,000-25,000 (by linear footage). Built-in shelving: $2,000-6,000. Deck builds: $5,000-15,000 (by square footage). Custom closet systems: $3,000-8,000. Furniture subscription (hospitality): $1,000-3,000/mo. All prices are fixed with defined scope, materials options, and delivery timeline. Batch production of 3-5 identical items reduces per-unit cost by 20-30%.",
       "unique_to_career": "Carpentry is the only service career where the productized offering is a physical product that can be batch produced. While a copywriter productizes by defining scope (6 emails for $2,497), a carpenter productizes by designing a specific table that can be built repeatedly with optimised jigs, templates, and material orders. This batch production efficiency creates a margin advantage that is unique to physical-product service careers.",
       "tools": [
-        {"name": "CNC router (Shapeoko, X-Carve, or Avid CNC)", "purpose": "Automated cutting for repeatable parts. Turns a 4-hour hand-cut joint into a 20-minute programmed operation. Essential for batch production.", "cost": "$2,000-8,000", "when": "When producing 5+ identical items per month. ROI is fastest on repeatable components like table legs, shelf brackets, and joinery."},
-        {"name": "Shopify or Etsy storefront", "purpose": "Online sales for signature furniture line. Fixed-price listings eliminate quoting time. Etsy provides discovery; Shopify provides brand control.", "cost": "Etsy: 6.5% per sale. Shopify: $39/mo + payment processing.", "when": "When signature line has 5+ standardized pieces with professional photos. Etsy first for discovery, Shopify later for margins."},
-        {"name": "Jig and template system (custom-built)", "purpose": "Repeatable cuts, drilling patterns, and assembly sequences without CNC. A $50 jig can save 2 hours per piece on a 10-piece batch.", "cost": "$50-500 in materials (MDF, hardware, toggle clamps)", "when": "Before CNC. Build jigs for your most-repeated operations first. Many production shops prefer jigs over CNC for their simplicity."},
-        {"name": "Spray finishing system (HVLP or Fuji)", "purpose": "Consistent, professional finish on batch production. Brush finishing is fine for one piece; spray finishing is 3-5x faster on batches.", "cost": "$300-1,200", "when": "When finishing becomes a bottleneck on batch orders. Usually around piece 20-30 of the same design."},
-        {"name": "SketchUp Pro or Fusion 360", "purpose": "3D modeling for standardized designs. Generates cut lists, materials estimates, and client renderings. CNC integration for automated toolpaths.", "cost": "SketchUp Pro: $349/yr. Fusion 360: Free for personal, $545/yr commercial.", "when": "When designing your signature line. 3D models become the blueprint your production system runs on."},
-        {"name": "Freightos or uShip", "purpose": "Freight shipping quotes for furniture delivery beyond local radius. White-glove delivery for high-end pieces.", "cost": "Per shipment ($100-500 depending on size/distance)", "when": "When selling furniture online to non-local buyers. Shipping cost must be transparent in pricing or it kills margins."}
+        {
+          "name": "CNC router (Shapeoko, X-Carve, or Avid CNC)",
+          "purpose": "Automated cutting for repeatable parts. Turns a 4-hour hand-cut joint into a 20-minute programmed operation. Essential for batch production.",
+          "cost": "$2,000-8,000",
+          "when": "When producing 5+ identical items per month. ROI is fastest on repeatable components like table legs, shelf brackets, and joinery."
+        },
+        {
+          "name": "Shopify or Etsy storefront",
+          "purpose": "Online sales for signature furniture line. Fixed-price listings eliminate quoting time. Etsy provides discovery; Shopify provides brand control.",
+          "cost": "Etsy: 6.5% per sale. Shopify: $39/mo + payment processing.",
+          "when": "When signature line has 5+ standardized pieces with professional photos. Etsy first for discovery, Shopify later for margins."
+        },
+        {
+          "name": "Jig and template system (custom-built)",
+          "purpose": "Repeatable cuts, drilling patterns, and assembly sequences without CNC. A $50 jig can save 2 hours per piece on a 10-piece batch.",
+          "cost": "$50-500 in materials (MDF, hardware, toggle clamps)",
+          "when": "Before CNC. Build jigs for your most-repeated operations first. Many production shops prefer jigs over CNC for their simplicity."
+        },
+        {
+          "name": "Spray finishing system (HVLP or Fuji)",
+          "purpose": "Consistent, professional finish on batch production. Brush finishing is fine for one piece; spray finishing is 3-5x faster on batches.",
+          "cost": "$300-1,200",
+          "when": "When finishing becomes a bottleneck on batch orders. Usually around piece 20-30 of the same design."
+        },
+        {
+          "name": "SketchUp Pro or Fusion 360",
+          "purpose": "3D modeling for standardized designs. Generates cut lists, materials estimates, and client renderings. CNC integration for automated toolpaths.",
+          "cost": "SketchUp Pro: $349/yr. Fusion 360: Free for personal, $545/yr commercial.",
+          "when": "When designing your signature line. 3D models become the blueprint your production system runs on."
+        },
+        {
+          "name": "Freightos or uShip",
+          "purpose": "Freight shipping quotes for furniture delivery beyond local radius. White-glove delivery for high-end pieces.",
+          "cost": "Per shipment ($100-500 depending on size/distance)",
+          "when": "When selling furniture online to non-local buyers. Shipping cost must be transparent in pricing or it kills margins."
+        }
       ],
       "education": [
-        {"name": "CNC fundamentals course (Carbide 3D tutorials, Winston Moy, or NYC CNC)", "type": "recommended", "cost": "Free-$300", "time": "20-40 hours", "note": "Required if going the CNC production route. Free YouTube courses cover 80% of what you need. Paid courses accelerate the learning curve."},
-        {"name": "Finishing masterclass (Charles Neil or Jeff Jewitt)", "type": "recommended", "cost": "$50-200", "time": "10-20 hours", "note": "Finishing is where amateur work looks amateur. A professional finish adds $200-500 to perceived value per piece."},
-        {"name": "Product photography for makers (Skillshare or dedicated course)", "type": "recommended", "cost": "$30-100", "time": "5-10 hours", "note": "Your signature line photos ARE your marketing. A $3,000 table photographed with an iPhone in a messy shop looks like a $500 table."},
-        {"name": "Small business accounting (SBA local chapter or SCORE mentoring)", "type": "optional", "cost": "Free", "time": "5-10 hours", "note": "Free mentoring from retired business owners. Covers pricing, inventory, batch economics, and tax deductions for equipment purchases."}
+        {
+          "name": "CNC fundamentals course (Carbide 3D tutorials, Winston Moy, or NYC CNC)",
+          "type": "recommended",
+          "cost": "Free-$300",
+          "time": "20-40 hours",
+          "note": "Required if going the CNC production route. Free YouTube courses cover 80% of what you need. Paid courses accelerate the learning curve."
+        },
+        {
+          "name": "Finishing masterclass (Charles Neil or Jeff Jewitt)",
+          "type": "recommended",
+          "cost": "$50-200",
+          "time": "10-20 hours",
+          "note": "Finishing is where amateur work looks amateur. A professional finish adds $200-500 to perceived value per piece."
+        },
+        {
+          "name": "Product photography for makers (Skillshare or dedicated course)",
+          "type": "recommended",
+          "cost": "$30-100",
+          "time": "5-10 hours",
+          "note": "Your signature line photos ARE your marketing. A $3,000 table photographed with an iPhone in a messy shop looks like a $500 table."
+        },
+        {
+          "name": "Small business accounting (SBA local chapter or SCORE mentoring)",
+          "type": "optional",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Free mentoring from retired business owners. Covers pricing, inventory, batch economics, and tax deductions for equipment purchases."
+        }
       ],
       "startup_costs": "$3,000-12,000 incremental above Rung 1. CNC router ($2,000-8,000) is the biggest optional investment. Spray finishing system ($300-1,200), SketchUp Pro ($349/yr), jig materials ($200-500), product photography setup ($200-500), and e-commerce platform fees ($40-100/mo). Many carpenters skip CNC entirely and productize through jigs alone, keeping incremental costs under $3,000. The real investment is time: designing 5-10 standardized pieces and building the production systems takes 2-3 months of evenings and weekends.",
       "hours_per_week": "35-50 hours. 20-30 hours of production (batch building, finishing, assembly), 5-8 hours of design and production system improvement (jigs, templates, SOPs), 3-5 hours of order management, packaging, and delivery, 2-5 hours of marketing, photography, and listing management. Batch production is more efficient per piece but requires longer uninterrupted shop sessions. Many makers batch on weekdays and handle admin/shipping on weekends.",
@@ -234,7 +483,12 @@
         "r/smallbusiness post from a carpenter who bought a $6,000 CNC router to 'scale production,' spent 4 months learning it, and realized his custom furniture clients wanted hand-cut dovetails and visible craftsmanship, not CNC precision. The CNC sat unused. (Pattern: Buying production tools before confirming your market wants production-level output.)",
         "Woodworker on r/woodworking tried to productize by offering a deck build 'package' at a fixed $8,000 price. First three jobs ran on budget. Fourth job hit buried concrete and rotten joists, costing $3,500 extra. Fixed pricing on construction work without site-inspection clauses lost money. (Pattern: Fixed-pricing construction work without exclusion clauses for hidden conditions.)",
         "r/carpentry post from a maker who productized cutting boards and small items because they were 'easy to batch.' Sold hundreds at $30-60 each on Etsy. After materials, Etsy fees, shipping, and time, made $8-12/hr. The productized offering was too low-value to generate real income. (Pattern: Productizing low-margin items instead of high-margin signature pieces.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 9,
+        "mid": 20,
+        "high": 30
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -242,27 +496,51 @@
       "actions": [
         {
           "text": "Start a YouTube channel documenting your build process. Woodworking is one of the most popular DIY content categories. Steve Ramsey built 1.8M subscribers teaching beginner woodworking. Bourbon Moth (Jason Hibbs) built 1.24M subscribers with custom furniture builds. The woodworking YouTube RPM (revenue per thousand views) averages $8.50, higher than most niches.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Post consistently (weekly minimum) for 6+ months before expecting meaningful returns. Focus on ONE content type: full build videos, quick tips, or project breakdowns. Steve Ramsey succeeded by staying exclusively in the beginner space. Bourbon Moth succeeded by showing high-end custom builds with personality and storytelling.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Show the entire process from raw lumber to finished piece. The transformation from rough boards to a beautiful table is inherently compelling. Include mistakes, problem-solving, and design decisions. Process content builds more trust than polished final-product photos alone.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Build an email list by offering free plans as a lead magnet. Steve Ramsey's Weekend Woodworker newsletter converts free plan downloads into course sales. Every video should mention the free plan download to drive email list growth.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Use Instagram and TikTok for short-form content: 30-60 second build clips, satisfying woodworking moments (planing, sanding, finish reveals), and workshop tours. These platforms drive awareness that feeds YouTube subscriptions and email list growth.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Partner with tool brands for sponsorships once you reach 10,000+ subscribers. Woodworking tool companies (Festool, DeWalt, Rockler, Woodcraft) actively sponsor content creators. Brand deals can add $500-3,000 per video depending on audience size.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent weekly content before generating meaningful revenue or inbound leads. Steve Ramsey built his audience over many years before it became his primary income. Bourbon Moth generates an estimated $55,000-75,000/yr from YouTube ads alone, with sponsorships and products on top. The woodworking content space rewards consistency and personality over production quality.",
@@ -277,18 +555,72 @@
       "pricing": "YouTube ad revenue: $4-12 per 1,000 views (woodworking RPM averages $8.50). At 100K monthly views, that is $850/mo in ad revenue alone. Tool brand sponsorships: $500-3,000 per video at 25K+ views per upload. Affiliate links (tool recommendations): $200-1,000/mo at 50K+ monthly views. The real value of content is not direct monetisation; it is the audience that buys digital products (Rung 5) and commissions custom work at premium rates because they trust your expertise.",
       "unique_to_career": "Woodworking content has a structural advantage: the transformation from raw materials to finished product is inherently satisfying and shareable. The sound of hand planing, the reveal of wood grain under finish, the time-lapse of a build from lumber to table: these moments are visceral in a way that copywriting or web development content can never be. Woodworking videos achieve above-average RPMs because viewers watch longer (better ad revenue) and tool companies pay premium sponsorship rates for access to an audience of active buyers.",
       "tools": [
-        {"name": "Camera (Sony ZV-E10 or Canon M50 Mark II)", "purpose": "Video content production. Mirrorless cameras with flip screens, clean HDMI out, and good autofocus for solo filming in a workshop.", "cost": "$600-900 (body + kit lens)", "when": "When committing to weekly YouTube uploads. Phone cameras work for Instagram/TikTok but YouTube rewards better image quality."},
-        {"name": "Rode VideoMicro or Wireless Go II", "purpose": "Audio capture in a noisy workshop. Good audio matters more than good video. Workshop tools generate 85-100dB; a shotgun or wireless lav mic isolates your voice.", "cost": "$80-300", "when": "First video. Bad audio is the #1 reason viewers click away. This is non-negotiable for workshop content."},
-        {"name": "DaVinci Resolve (free) or Adobe Premiere Pro", "purpose": "Video editing. DaVinci Resolve is free and professional-grade. Premiere Pro integrates with After Effects for graphics and titles.", "cost": "Free (Resolve) or $23/mo (Premiere)", "when": "First video. Start with Resolve free version. Switch to Premiere only if you need specific features or integrations."},
-        {"name": "ConvertKit (now Kit) or Mailchimp", "purpose": "Email list management and automated sequences. Converts YouTube viewers into subscribers you own (not rented from YouTube's algorithm).", "cost": "Free up to 1,000 subscribers, then $29-79/mo", "when": "Before first video. Set up a free plan lead magnet landing page and mention it in every video from day one."},
-        {"name": "Overhead camera mount (articulating arm or ceiling mount)", "purpose": "Top-down workshop shots showing joinery, layout, and tool technique. The signature camera angle of woodworking YouTube.", "cost": "$50-200", "when": "Within first month of content creation. Overhead shots are what make woodworking content watchable vs a talking head."},
-        {"name": "Canva Pro or Adobe Express", "purpose": "YouTube thumbnails, Instagram graphics, and plan cover designs. Consistent visual branding across platforms.", "cost": "Canva: $13/mo. Adobe Express: $10/mo.", "when": "When posting regularly. Good thumbnails increase click-through rate 2-3x on YouTube."}
+        {
+          "name": "Camera (Sony ZV-E10 or Canon M50 Mark II)",
+          "purpose": "Video content production. Mirrorless cameras with flip screens, clean HDMI out, and good autofocus for solo filming in a workshop.",
+          "cost": "$600-900 (body + kit lens)",
+          "when": "When committing to weekly YouTube uploads. Phone cameras work for Instagram/TikTok but YouTube rewards better image quality."
+        },
+        {
+          "name": "Rode VideoMicro or Wireless Go II",
+          "purpose": "Audio capture in a noisy workshop. Good audio matters more than good video. Workshop tools generate 85-100dB; a shotgun or wireless lav mic isolates your voice.",
+          "cost": "$80-300",
+          "when": "First video. Bad audio is the #1 reason viewers click away. This is non-negotiable for workshop content."
+        },
+        {
+          "name": "DaVinci Resolve (free) or Adobe Premiere Pro",
+          "purpose": "Video editing. DaVinci Resolve is free and professional-grade. Premiere Pro integrates with After Effects for graphics and titles.",
+          "cost": "Free (Resolve) or $23/mo (Premiere)",
+          "when": "First video. Start with Resolve free version. Switch to Premiere only if you need specific features or integrations."
+        },
+        {
+          "name": "ConvertKit (now Kit) or Mailchimp",
+          "purpose": "Email list management and automated sequences. Converts YouTube viewers into subscribers you own (not rented from YouTube's algorithm).",
+          "cost": "Free up to 1,000 subscribers, then $29-79/mo",
+          "when": "Before first video. Set up a free plan lead magnet landing page and mention it in every video from day one."
+        },
+        {
+          "name": "Overhead camera mount (articulating arm or ceiling mount)",
+          "purpose": "Top-down workshop shots showing joinery, layout, and tool technique. The signature camera angle of woodworking YouTube.",
+          "cost": "$50-200",
+          "when": "Within first month of content creation. Overhead shots are what make woodworking content watchable vs a talking head."
+        },
+        {
+          "name": "Canva Pro or Adobe Express",
+          "purpose": "YouTube thumbnails, Instagram graphics, and plan cover designs. Consistent visual branding across platforms.",
+          "cost": "Canva: $13/mo. Adobe Express: $10/mo.",
+          "when": "When posting regularly. Good thumbnails increase click-through rate 2-3x on YouTube."
+        }
       ],
       "education": [
-        {"name": "Ali Abdaal's Part-Time YouTuber Academy (or equivalent)", "type": "optional", "cost": "$500-1,000", "time": "6-8 weeks", "note": "Accelerates YouTube growth strategy. Many woodworking creators report wishing they understood the algorithm earlier instead of just making good videos."},
-        {"name": "YouTube Creator Academy (free)", "type": "recommended", "cost": "Free", "time": "5-10 hours", "note": "Covers analytics, thumbnails, titles, audience retention. Directly applicable to woodworking content optimization."},
-        {"name": "Basic video editing tutorial (YouTube or Skillshare)", "type": "recommended", "cost": "Free-$30", "time": "5-10 hours", "note": "Learn cuts, pacing, and B-roll insertion. Woodworking videos succeed with simple edits done well, not fancy effects."},
-        {"name": "FTC disclosure and sponsorship law basics", "type": "required", "cost": "Free (FTC website)", "time": "2 hours", "note": "Required knowledge before accepting any tool sponsorship. FTC rules mandate clear disclosure. Violations carry fines up to $50,000."}
+        {
+          "name": "Ali Abdaal's Part-Time YouTuber Academy (or equivalent)",
+          "type": "optional",
+          "cost": "$500-1,000",
+          "time": "6-8 weeks",
+          "note": "Accelerates YouTube growth strategy. Many woodworking creators report wishing they understood the algorithm earlier instead of just making good videos."
+        },
+        {
+          "name": "YouTube Creator Academy (free)",
+          "type": "recommended",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Covers analytics, thumbnails, titles, audience retention. Directly applicable to woodworking content optimization."
+        },
+        {
+          "name": "Basic video editing tutorial (YouTube or Skillshare)",
+          "type": "recommended",
+          "cost": "Free-$30",
+          "time": "5-10 hours",
+          "note": "Learn cuts, pacing, and B-roll insertion. Woodworking videos succeed with simple edits done well, not fancy effects."
+        },
+        {
+          "name": "FTC disclosure and sponsorship law basics",
+          "type": "required",
+          "cost": "Free (FTC website)",
+          "time": "2 hours",
+          "note": "Required knowledge before accepting any tool sponsorship. FTC rules mandate clear disclosure. Violations carry fines up to $50,000."
+        }
       ],
       "startup_costs": "$1,000-3,000 incremental above Rung 2. Camera setup ($600-900), microphone ($80-300), lighting ($100-300), editing software (free with Resolve), email platform (free tier initially), and thumbnail design tools ($13/mo). Many successful woodworking YouTubers started with just a smartphone and a $80 mic, upgrading after their first 50 videos. The real cost is time: 8-15 hours per video (filming, editing, uploading, promoting) for content that generates $0 for the first 3-6 months.",
       "hours_per_week": "10-20 hours on top of workshop work. 3-5 hours filming (integrated into builds you are already doing), 4-8 hours editing, 1-2 hours for thumbnails, titles, descriptions, and SEO, 1-2 hours for social media clips and community engagement. The key efficiency is filming builds you are already doing for clients, not creating separate 'content builds.' Some makers allocate one full day per week to content, others integrate filming into every build day.",
@@ -299,7 +631,12 @@
         "Carpenter on r/carpentry started a YouTube channel showing construction projects. Got great views on before/after renovation videos but could not monetize because his audience was homeowners looking for renovation ideas, not people who would buy courses or plans. Stuck at $200/mo ad revenue with 15K subscribers. (Pattern: Building an audience that watches but never buys.)",
         "r/smallbusiness post from a woodworker who quit doing custom commissions to focus on content full-time after reaching 5,000 subscribers. YouTube ad revenue was $300/mo. Had no digital products to sell. Went from $6,000/mo workshop income to $300/mo for 4 months before returning to commissions. (Pattern: Abandoning workshop income before content income replaces it.)",
         "Maker on r/woodworking built a large Instagram following (25K) but never started an email list. When Instagram changed the algorithm in 2024, his post reach dropped 70% overnight. Lost his primary sales channel with no backup. (Pattern: Building on rented platforms without an owned email list.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 15,
+        "mid": 29,
+        "high": 42
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -307,27 +644,51 @@
       "actions": [
         {
           "text": "Start with woodworking plans (PDF downloads) priced at $5-30 each. Create plans for your most popular builds and offer them through your website, Etsy, or Gumroad. Plans have near-100% profit margin after creation and require minimal maintenance. Steve Ramsey offers free plans as lead magnets, then sells his Weekend Woodworker course as the premium product.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a plan bundle ($29-97) packaging 10-20 of your most popular project plans. Bundles increase average order value and feel like better value than individual plans. Etsy sellers report $500-3,000/mo from plan bundles alone.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Build an online course teaching your specialty. Steve Ramsey's Weekend Woodworker course (beginner furniture building) reportedly generates 6-figure annual revenue. Structure it as project-based: students build real items as they progress through the course. Price tiers: self-paced ($49-197), with community ($197-497), with live Q&A ($297-997).",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Sell CNC files, jig templates, and router templates as digital downloads ($5-50 each). These serve the growing CNC woodworker market and have zero marginal cost after creation. CNC files for popular items (signs, toys, furniture joints) sell steadily on Etsy.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a workshop safety and setup guide for beginners ($29-97). Many woodworking enthusiasts want to start but are overwhelmed by tool selection and shop setup. A comprehensive guide covering tools, layout, safety, and first projects serves this large entry-level market.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Use your content audience as the launch channel. Announce new products in your YouTube videos, email newsletter, and social media. The build-in-public approach (filming yourself creating the product, then selling it) is natural for woodworking and builds anticipation.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "1-2 weeks to create first plan set. 2-3 months to build a comprehensive course. 6-12 months to reach $1,000-5,000/mo in digital product income. Steve Ramsey and Bourbon Moth both demonstrate that woodworking digital products can eventually match or exceed workshop revenue with far less physical effort.",
@@ -342,17 +703,66 @@
       "pricing": "Individual plans: $5-30. Plan bundles (10-20 plans): $29-97. CNC files and templates: $5-50. Self-paced courses: $49-197. Courses with community: $197-497. Premium courses with live access: $297-997. Combined digital product income potential: $1,000-5,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience). Top woodworking educators generate 6-figure annual digital product revenue.",
       "unique_to_career": "Woodworking digital products have a unique advantage: every physical build you do generates digital product content. When you build a dining table, you can simultaneously create: a YouTube build video, a downloadable PDF plan, a CNC file for any jig used, and course module content. No other service career generates digital products as a natural byproduct of doing the core work. This means your digital product library grows automatically as you continue building.",
       "tools": [
-        {"name": "Gumroad or Payhip", "purpose": "Digital product storefront for plans, templates, and courses. Handles payment, delivery, and licensing. Lower fees than Etsy for digital goods.", "cost": "Gumroad: 10% per sale. Payhip: Free up to $1,000/mo, then 5%.", "when": "When launching first paid plan or template. Simpler setup than Shopify for pure digital products."},
-        {"name": "Teachable, Thinkific, or Kajabi", "purpose": "Online course hosting with video lessons, progress tracking, community forums, and payment processing.", "cost": "$39-199/mo depending on platform and tier", "when": "When launching a structured video course (not just individual plans). Wait until email list exceeds 1,000 for viable launch economics."},
-        {"name": "Adobe Illustrator or Affinity Designer", "purpose": "Creating professional woodworking plan PDFs with accurate dimensions, exploded views, and cut lists. SketchUp exports need cleanup for print-quality plans.", "cost": "Illustrator: $23/mo. Affinity: $70 one-time.", "when": "When selling plans as a product (not just sharing with clients). Professional plan layout doubles perceived value and reduces support requests."},
-        {"name": "Vectric VCarve or Carbide Create Pro", "purpose": "CNC toolpath generation for sellable CNC files. Creates files buyers can run directly on their CNC machines.", "cost": "VCarve: $350-700. Carbide Create Pro: $120.", "when": "When selling CNC files. Buyers expect ready-to-run toolpaths, not raw vector files they need to program themselves."},
-        {"name": "Zapier or Make (Integromat)", "purpose": "Automation between email platform, course platform, and storefront. Auto-deliver plans after purchase, tag buyers for upsell sequences, trigger follow-up emails.", "cost": "$20-50/mo", "when": "When selling 50+ digital products per month. Manual fulfillment breaks down at this volume."}
+        {
+          "name": "Gumroad or Payhip",
+          "purpose": "Digital product storefront for plans, templates, and courses. Handles payment, delivery, and licensing. Lower fees than Etsy for digital goods.",
+          "cost": "Gumroad: 10% per sale. Payhip: Free up to $1,000/mo, then 5%.",
+          "when": "When launching first paid plan or template. Simpler setup than Shopify for pure digital products."
+        },
+        {
+          "name": "Teachable, Thinkific, or Kajabi",
+          "purpose": "Online course hosting with video lessons, progress tracking, community forums, and payment processing.",
+          "cost": "$39-199/mo depending on platform and tier",
+          "when": "When launching a structured video course (not just individual plans). Wait until email list exceeds 1,000 for viable launch economics."
+        },
+        {
+          "name": "Adobe Illustrator or Affinity Designer",
+          "purpose": "Creating professional woodworking plan PDFs with accurate dimensions, exploded views, and cut lists. SketchUp exports need cleanup for print-quality plans.",
+          "cost": "Illustrator: $23/mo. Affinity: $70 one-time.",
+          "when": "When selling plans as a product (not just sharing with clients). Professional plan layout doubles perceived value and reduces support requests."
+        },
+        {
+          "name": "Vectric VCarve or Carbide Create Pro",
+          "purpose": "CNC toolpath generation for sellable CNC files. Creates files buyers can run directly on their CNC machines.",
+          "cost": "VCarve: $350-700. Carbide Create Pro: $120.",
+          "when": "When selling CNC files. Buyers expect ready-to-run toolpaths, not raw vector files they need to program themselves."
+        },
+        {
+          "name": "Zapier or Make (Integromat)",
+          "purpose": "Automation between email platform, course platform, and storefront. Auto-deliver plans after purchase, tag buyers for upsell sequences, trigger follow-up emails.",
+          "cost": "$20-50/mo",
+          "when": "When selling 50+ digital products per month. Manual fulfillment breaks down at this volume."
+        }
       ],
       "education": [
-        {"name": "Technical drawing for woodworkers (online or community college)", "type": "recommended", "cost": "Free-$300", "time": "10-20 hours", "note": "Plans that cause build failures generate refunds and bad reviews. Learning proper dimensioning, tolerances, and materials callouts prevents this."},
-        {"name": "Online course creation (Ship30, Dickie Bush or similar)", "type": "optional", "cost": "$500-1,000", "time": "4-6 weeks", "note": "Course structure, pricing psychology, and launch strategy. Most woodworkers know how to build but not how to teach or sell knowledge."},
-        {"name": "Copyright and licensing basics for digital products", "type": "recommended", "cost": "Free (various legal blogs, Creative Commons guides)", "time": "3-5 hours", "note": "Understand what buyers can and cannot do with your plans. Without clear terms, your plans get reshared in Facebook groups for free."},
-        {"name": "Email marketing fundamentals (ConvertKit Creator Course or similar)", "type": "recommended", "cost": "Free-$100", "time": "5-10 hours", "note": "Your email list converts 5-10x better than social media for digital product launches. Learning segmentation and launch sequences directly increases revenue."}
+        {
+          "name": "Technical drawing for woodworkers (online or community college)",
+          "type": "recommended",
+          "cost": "Free-$300",
+          "time": "10-20 hours",
+          "note": "Plans that cause build failures generate refunds and bad reviews. Learning proper dimensioning, tolerances, and materials callouts prevents this."
+        },
+        {
+          "name": "Online course creation (Ship30, Dickie Bush or similar)",
+          "type": "optional",
+          "cost": "$500-1,000",
+          "time": "4-6 weeks",
+          "note": "Course structure, pricing psychology, and launch strategy. Most woodworkers know how to build but not how to teach or sell knowledge."
+        },
+        {
+          "name": "Copyright and licensing basics for digital products",
+          "type": "recommended",
+          "cost": "Free (various legal blogs, Creative Commons guides)",
+          "time": "3-5 hours",
+          "note": "Understand what buyers can and cannot do with your plans. Without clear terms, your plans get reshared in Facebook groups for free."
+        },
+        {
+          "name": "Email marketing fundamentals (ConvertKit Creator Course or similar)",
+          "type": "recommended",
+          "cost": "Free-$100",
+          "time": "5-10 hours",
+          "note": "Your email list converts 5-10x better than social media for digital product launches. Learning segmentation and launch sequences directly increases revenue."
+        }
       ],
       "startup_costs": "$500-2,500 incremental above Rung 3. Course platform ($39-199/mo), design software for plans ($23-70/mo or one-time), CNC toolpath software if selling CNC files ($120-700), and automation tools ($20-50/mo). The biggest cost is time: a comprehensive woodworking course takes 60-100 hours to create (scripting, filming, editing, platform setup, marketing materials). Individual plans take 4-8 hours each. Plan bundles are the lowest-effort entry point: package plans you have already created for clients into a purchasable bundle.",
       "hours_per_week": "10-15 hours on digital product work, alongside workshop and content. 3-5 hours creating new plans or course content (often as a byproduct of builds you are already doing), 2-3 hours on marketing, email sequences, and launch preparation, 2-3 hours on customer support and plan updates, 1-2 hours on platform management and analytics. Digital product creation should be integrated into your build workflow: every table you build generates a plan, every plan generates a video, every video generates course content.",
@@ -363,7 +773,12 @@
         "Maker on r/woodworking sold CNC files on Gumroad. Within 3 months, found his files reshared in multiple Facebook groups and CNC forums for free. Had no licensing terms, no watermarks on previews, and no way to enforce ownership. Lost an estimated 70% of potential sales to piracy. (Pattern: No licensing terms or piracy protection on digital files.)",
         "r/woodworking post from a creator who made $3,000/mo selling plans, then tried to build a subscription community ($29/mo) for 'ongoing access to all plans plus live Q&A.' Got 40 members initially, but churn was 25%/month because woodworkers buy plans when they need them, not on a subscription basis. Community died within 6 months. (Pattern: Forcing a subscription model on a purchase-when-needed product.)",
         "Carpenter on r/carpentry created a course teaching 'how to start a carpentry business.' Got zero sales because his audience was fellow carpenters, not aspiring ones. The people who followed his content were already in the trade. (Pattern: Building a product for an audience you do not have.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 21,
+        "mid": 38,
+        "high": 54
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -371,35 +786,67 @@
       "actions": [
         {
           "text": "Only scale to a crew or workshop team when you consistently turn away more work than you can handle and your production systems are documented. For carpentry, this typically means your waitlist exceeds 2-3 months for custom work or you are declining construction projects weekly.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Your first hire should follow the apprenticeship model: a junior carpenter or workshop assistant who learns your systems and handles production under your quality oversight. The 4-year apprenticeship tradition provides a natural, low-cost training framework. Apprentices earn $18-26/hr and produce revenue-generating work from week one.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "For the contractor path: build a crew of 2-5 carpenters, bid on larger projects (commercial fit-outs, multi-unit developments, restaurant build-outs), and manage rather than produce. Obtain your general contractor license if your state requires it for the project sizes you are targeting.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "For the craftsman path: build a workshop team of 2-3 makers, standardise your signature furniture line for batch production, and focus on design, client relationships, and content. Your team handles production while you handle everything that is not sawdust.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Document every production process: cutting lists, assembly sequences, finish specifications, quality checklists, and delivery protocols. Without SOPs, your first hire will produce inconsistent quality and you will spend more time correcting mistakes than you saved.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Set minimum project sizes to match your team overhead. A solo carpenter can profitably take a $1,500 project. A 3-person crew needs $5,000+ minimum to cover the overhead of coordination, transport, and management. At 5+ crew, minimums should be $10,000-25,000.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Maintain your digital product and content arms as independent revenue streams. Workshop revenue fluctuates seasonally (construction slows in winter, furniture orders spike before holidays). Digital products provide stable baseline income regardless of workshop utilisation.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Build relationships with architects, developers, and commercial clients who need ongoing carpentry services. At scale, your biggest contracts come through professional networks, not individual homeowner referrals.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "12-24 months from solo to functioning team of 3-5. Revenue benchmarks: Solo with helpers ($100K-250K), small crew of 2-3 ($250K-500K), contracting business of 5-10 ($500K-2M+), custom furniture workshop ($300K-1M). The apprenticeship model provides a natural, cost-effective path to building a team because apprentices earn below journeyman rates while developing skills.",
@@ -415,19 +862,79 @@
       "pricing": "Small crew project minimums: $5,000-15,000. Commercial fit-out contracts: $25,000-100,000+. Custom furniture workshop production: $3,000-15,000 per piece at premium positioning. Monthly retainers: $3,000-10,000 for commercial clients. Profit margins: 20-40% for contracting businesses, 30-50% for custom furniture workshops. At 3-5 crew members with $400K-1M revenue, the owner's take should be 20-30% after all costs if systems are well-managed.",
       "unique_to_career": "Carpentry has the most natural apprenticeship scaling model of any service career. The 4-year trade apprenticeship means you can hire learners who earn below journeyman rates ($18-26/hr vs $30-50/hr) while they develop skills, reducing your labor cost while training your future team. No other service career has an equivalent: you cannot hire an 'apprentice copywriter' or 'apprentice therapist' at a discounted rate while they train. This built-in scaling mechanism makes the transition from solo to team smoother and more affordable in carpentry than in any other service career.",
       "tools": [
-        {"name": "Buildertrend or CoConstruct", "purpose": "Construction project management: scheduling, budgeting, client communication, subcontractor coordination, change orders, and document management.", "cost": "$99-399/mo", "when": "When managing 3+ simultaneous projects with a crew. Spreadsheets and text messages break down at this scale."},
-        {"name": "Gusto or QuickBooks Payroll", "purpose": "Payroll processing, tax withholding, workers comp tracking, and employee onboarding. Mandatory for W-2 employees.", "cost": "$40-100/mo + $6-12/employee/mo", "when": "When hiring first W-2 employee. 1099 subcontractors do not require payroll, but misclassification carries IRS penalties."},
-        {"name": "Wide belt sander (Performax or Grizzly)", "purpose": "Production-speed sanding for batch furniture. Reduces hand sanding time by 80%. A 5-piece batch that took 10 hours of hand sanding takes 2 hours through a wide belt.", "cost": "$2,000-8,000", "when": "When batch-producing furniture with 2+ team members. The labor savings justify the cost within 3-6 months at production volumes."},
-        {"name": "Panel saw (vertical or sliding table)", "purpose": "Breaking down full sheet goods (plywood, MDF) safely and accurately. Essential for cabinet shops and built-in production.", "cost": "$1,500-5,000", "when": "When cabinet or built-in work exceeds 3 projects/month. Replaces dangerous full-sheet ripping on a table saw."},
-        {"name": "Vehicle fleet tracking (Verizon Connect or GPS Trackit)", "purpose": "Track crew locations, optimize routes, monitor vehicle use, and generate timesheets from GPS data for construction crews.", "cost": "$25-40/vehicle/mo", "when": "When running 2+ crews simultaneously on different jobsites. Eliminates time theft and improves scheduling."},
-        {"name": "Procore or PlanGrid (now Autodesk Build)", "purpose": "Blueprint management, punch lists, RFIs, and quality inspections on commercial jobsites. Required by many GCs for subcontractor coordination.", "cost": "$375-500/mo", "when": "When bidding on commercial projects. Many GCs require subcontractors to use their project management platform."}
+        {
+          "name": "Buildertrend or CoConstruct",
+          "purpose": "Construction project management: scheduling, budgeting, client communication, subcontractor coordination, change orders, and document management.",
+          "cost": "$99-399/mo",
+          "when": "When managing 3+ simultaneous projects with a crew. Spreadsheets and text messages break down at this scale."
+        },
+        {
+          "name": "Gusto or QuickBooks Payroll",
+          "purpose": "Payroll processing, tax withholding, workers comp tracking, and employee onboarding. Mandatory for W-2 employees.",
+          "cost": "$40-100/mo + $6-12/employee/mo",
+          "when": "When hiring first W-2 employee. 1099 subcontractors do not require payroll, but misclassification carries IRS penalties."
+        },
+        {
+          "name": "Wide belt sander (Performax or Grizzly)",
+          "purpose": "Production-speed sanding for batch furniture. Reduces hand sanding time by 80%. A 5-piece batch that took 10 hours of hand sanding takes 2 hours through a wide belt.",
+          "cost": "$2,000-8,000",
+          "when": "When batch-producing furniture with 2+ team members. The labor savings justify the cost within 3-6 months at production volumes."
+        },
+        {
+          "name": "Panel saw (vertical or sliding table)",
+          "purpose": "Breaking down full sheet goods (plywood, MDF) safely and accurately. Essential for cabinet shops and built-in production.",
+          "cost": "$1,500-5,000",
+          "when": "When cabinet or built-in work exceeds 3 projects/month. Replaces dangerous full-sheet ripping on a table saw."
+        },
+        {
+          "name": "Vehicle fleet tracking (Verizon Connect or GPS Trackit)",
+          "purpose": "Track crew locations, optimize routes, monitor vehicle use, and generate timesheets from GPS data for construction crews.",
+          "cost": "$25-40/vehicle/mo",
+          "when": "When running 2+ crews simultaneously on different jobsites. Eliminates time theft and improves scheduling."
+        },
+        {
+          "name": "Procore or PlanGrid (now Autodesk Build)",
+          "purpose": "Blueprint management, punch lists, RFIs, and quality inspections on commercial jobsites. Required by many GCs for subcontractor coordination.",
+          "cost": "$375-500/mo",
+          "when": "When bidding on commercial projects. Many GCs require subcontractors to use their project management platform."
+        }
       ],
       "education": [
-        {"name": "General contractor license (state-specific)", "type": "required", "cost": "$500-2,000 (exam, bond, insurance upgrade)", "time": "2-4 weeks prep + exam", "note": "Required in most states for projects above certain dollar thresholds. Without it, you cannot legally bid on larger commercial or residential projects."},
-        {"name": "Construction business management course (AGC or ABC programs)", "type": "recommended", "cost": "$500-2,000", "time": "40-80 hours", "note": "Covers estimating, job costing, contract law, change orders, and lien rights. The difference between a profitable crew and a bankrupt one is usually business management, not craft skill."},
-        {"name": "OSHA 30-Hour + Competent Person certifications", "type": "required", "cost": "$200-500", "time": "30-40 hours", "note": "Required to supervise crews on most commercial jobsites. OSHA requires a 'competent person' on every site. Violations carry fines of $15,000-150,000."},
-        {"name": "Workers compensation and employment law basics", "type": "required", "cost": "Free-$200 (SBA, state labor dept resources)", "time": "5-10 hours", "note": "Misclassifying employees as contractors is the #1 legal risk for growing carpentry businesses. IRS penalties for misclassification can exceed $50,000."},
-        {"name": "Lean manufacturing / Toyota Production System for workshops", "type": "optional", "cost": "Free-$300 (books, online courses)", "time": "10-20 hours", "note": "Applies factory-floor efficiency to workshop production. 5S, kanban, and waste reduction can increase workshop output 30-50% without adding staff."}
+        {
+          "name": "General contractor license (state-specific)",
+          "type": "required",
+          "cost": "$500-2,000 (exam, bond, insurance upgrade)",
+          "time": "2-4 weeks prep + exam",
+          "note": "Required in most states for projects above certain dollar thresholds. Without it, you cannot legally bid on larger commercial or residential projects."
+        },
+        {
+          "name": "Construction business management course (AGC or ABC programs)",
+          "type": "recommended",
+          "cost": "$500-2,000",
+          "time": "40-80 hours",
+          "note": "Covers estimating, job costing, contract law, change orders, and lien rights. The difference between a profitable crew and a bankrupt one is usually business management, not craft skill."
+        },
+        {
+          "name": "OSHA 30-Hour + Competent Person certifications",
+          "type": "required",
+          "cost": "$200-500",
+          "time": "30-40 hours",
+          "note": "Required to supervise crews on most commercial jobsites. OSHA requires a 'competent person' on every site. Violations carry fines of $15,000-150,000."
+        },
+        {
+          "name": "Workers compensation and employment law basics",
+          "type": "required",
+          "cost": "Free-$200 (SBA, state labor dept resources)",
+          "time": "5-10 hours",
+          "note": "Misclassifying employees as contractors is the #1 legal risk for growing carpentry businesses. IRS penalties for misclassification can exceed $50,000."
+        },
+        {
+          "name": "Lean manufacturing / Toyota Production System for workshops",
+          "type": "optional",
+          "cost": "Free-$300 (books, online courses)",
+          "time": "10-20 hours",
+          "note": "Applies factory-floor efficiency to workshop production. 5S, kanban, and waste reduction can increase workshop output 30-50% without adding staff."
+        }
       ],
       "startup_costs": "$15,000-50,000 incremental above Rung 4. Workers comp insurance ($2,000-8,000/yr depending on state and payroll), general liability insurance upgrade ($2,000-5,000/yr), contractor bond ($500-3,000), payroll setup and first month buffer ($5,000-15,000), production equipment upgrades (wide belt sander, panel saw: $3,500-13,000), project management software ($100-500/mo), and vehicle/trailer for second crew ($5,000-15,000 used). Carpentry has the highest agency-rung startup costs of any service career because of the physical equipment, insurance, and bonding requirements. Many carpenters fund this through SBA microloans ($5,000-50,000) or equipment financing.",
       "hours_per_week": "45-60 hours. 10-20 hours of production oversight and quality control (less hands-on building, more inspecting and training), 10-15 hours of business management (bidding, estimating, invoicing, payroll, scheduling), 5-10 hours of client management and sales, 5-10 hours of crew management (hiring, training, reviews, conflict resolution), 5-10 hours of content and digital product maintenance (delegatable). The shift from maker to manager is the hardest transition. Many carpenters report working more hours as a business owner than they did as a solo carpenter, at least in the first 12-18 months.",
@@ -438,7 +945,12 @@
         "Cabinet shop owner on r/smallbusiness scaled to 5 employees and $600K revenue. His best employee left and started a competing shop, taking 3 clients with him. Had no non-compete agreement and no documented SOPs, so the employee replicated the entire operation. Revenue dropped 40% in one quarter. (Pattern: No non-compete clauses or IP protection when training employees in your systems.)",
         "r/carpentry post from a contractor who went from solo ($120K/yr take-home) to a crew of 4 ($400K revenue, $60K take-home). Worked 20 more hours per week managing people, made half the money, and hated every day. Went back to solo within 18 months. 'I became a carpenter because I love building, not managing people.' (Pattern: Scaling because you can, not because you want to manage.)",
         "Construction business owner on r/smallbusiness skipped workers comp insurance to save $6,000/yr. An employee fell off scaffolding and broke his back. Medical bills exceeded $200,000. Without workers comp, the business owner was personally liable. Lost the business and his personal savings. (Pattern: Cutting insurance costs in a physically dangerous trade.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 33,
+        "mid": 56,
+        "high": 78
+      }
     }
   }
 }

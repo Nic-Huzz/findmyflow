@@ -58,31 +58,59 @@
       "actions": [
         {
           "text": "Build 2-3 strategic case studies from your employed work showing audits, editorial calendars, governance frameworks, and measurable results, NOT writing samples. The Superpath $124K/yr strategist emphasised: 'Position yourself as a strategist, not a writer. Highlight persona development, competitive analysis, keyword research, and performance analysis.' The deliverable difference is what separates $50/hr writers from $120/hr strategists.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Run a free or discounted content audit for 1-2 companies in your network. This IS the portfolio piece that separates strategists from writers. Robert Rose's Content Operating Model Diagnostic (audit + roadmap, 4-6 weeks, fixed scope) is the gold-standard model. Build a simplified version as your entry point.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a repeatable content audit framework you can run for any company: inventory existing content, map to buyer journey stages, score quality and performance, identify gaps, recommend priorities. Without a system, every project feels custom and you cannot price confidently or scale.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Position yourself as 'content strategist' from day one, not 'content writer who also does strategy.' Kaleigh Moore earned $150-200K/yr but noted the market increasingly commoditised writing. The Superpath career profiles show strategists who position on systems thinking command 2-3x the rates of writers positioning on craft.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Join Superpath ($500/yr Pro membership, 15K+ content marketing professionals) for strategist-specific referrals, salary benchmarks, and positioning advice. Jimmy Daly built the community specifically for content marketers seeking career progression and freelance opportunities.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Publish strategic analysis on LinkedIn: audit a brand's content publicly, share frameworks, break down why a company's content strategy works or fails. Devin Reed grew to 74K+ LinkedIn followers and 12K newsletter subscribers by consistently publishing B2B content strategy analysis. Amanda Natividad coined 'zero-click content' and grew her audience 60x in one year by giving away strategic frameworks.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Offer a small-scope entry project at $500-1,500 (mini content audit or editorial calendar) to earn a testimonial and prove you think at the system level. The Superpath freelance content marketer profile shows first clients typically come from former colleagues and professional network referrals.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "4-8 weeks with transferable in-house experience, based on Superpath career profiles showing strategists with employed track records landing first freelance projects within 1-2 months. 3-6 months if coming from a pure writing background, as you need to build strategic case studies first. The $201K/yr Superpath content consultant started freelancing in 2017 at $35/hr and built to full-time income within 12 months.",
@@ -167,7 +195,12 @@
         "Priced my first content audit at $200 because I was 'just starting out.' Client loved it, told their network, and I got 3 more referrals all expecting $200 audits. Took 8 months to raise prices back to market rate because my entire referral chain was anchored low. (Pattern: anchor pricing too low at launch)",
         "Positioned myself as 'content writer and strategist' on LinkedIn. Every inbound lead asked for blog posts at $0.10-0.15/word. Rebranded to pure strategist, removed all writing samples, and leads shifted to $2K+ audit requests within 6 weeks. (Pattern: writer positioning cannibalises strategist rates)",
         "Took a strategy project through Upwork at $45/hr because I wanted the reviews. The client treated me like a commodity writer, demanded revisions on blog posts I was not supposed to be writing, and left a 3-star review when I pushed back. Direct clients from my network paid 2x and respected scope. (Pattern: platform dynamics compress strategy to execution)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 3,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -175,27 +208,51 @@
       "actions": [
         {
           "text": "After delivering a content audit, propose an ongoing retainer to implement it: 'I've mapped the gaps. Now let me run the editorial calendar month-to-month.' This is the natural upsell that makes content strategy one of the fastest project-to-retainer conversions in any service career. The audit IS the sales pitch for the retainer.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Package your retainer with clear monthly deliverables: editorial calendar updates, 4-8 content briefs per month, monthly performance review against KPIs, and quarterly strategy refresh. Per PitchSite 2026 data, the average content strategy retainer runs $3,200-3,500/mo with these deliverables.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Niche into an industry vertical (B2B SaaS, healthcare, fintech, ecommerce). Kaleigh Moore built her $150-200K/yr business focusing exclusively on ecommerce and SaaS content. The Superpath $201K/yr consultant raised rates 5-10% with every new client by deepening vertical expertise.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build content brief templates so good that any writer can execute on-strategy without you in the room. This is what makes you irreplaceable: not the writing, but the system that ensures consistent quality regardless of who writes. Ann Handley at MarketingProfs advocated hiring 'a strategist first, someone who can set the course.'",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Add SEO as a core competency. Keyword research, topic clustering, and search intent mapping are what justify ongoing retainers. Amanda Natividad's 'zero-click content' framework demonstrates how strategists who understand distribution (not just creation) command premium rates.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a content operating system: documented processes, templates, governance rules, style guides, performance dashboards. This system becomes the client's dependency on you and your most productizable asset. Robert Rose's advisory retainers for enterprise clients (McDonald's, SAP, Adidas) are structured around installing and maintaining content operating models.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months from first project to first retainer. This is structurally faster than copywriters or designers because content planning is inherently recurring: editorial calendars need monthly updates, briefs need writing every week, performance needs reviewing. The Superpath career profiles show most freelance content strategists convert their first project client to a retainer within 3 months when they deliver an audit with an ongoing implementation component.",
@@ -286,7 +343,12 @@
         "Had 3 retainer clients at $2K/mo each. Comfortable at $6K/mo so I stopped marketing. Lost 2 clients in the same month when their company did layoffs. Went from $6K to $2K overnight with zero pipeline. Took 4 months to rebuild. Never stop planting seeds even when retainers feel stable. (Pattern: retainer complacency kills pipeline)",
         "Kept taking any client who would pay. Had a fintech client, an ecommerce brand, a healthcare startup, and a B2B SaaS company all at once. Could never go deep on any industry. My briefs were generic, my audits lacked vertical benchmarks, and clients started asking 'do you actually know our space?' Niching into B2B SaaS only tripled my rate within 6 months. (Pattern: generalist retainers cap your rate ceiling)",
         "Quoted $1,500/mo for a retainer after the audit. Client happily said yes. Found out 6 months later their previous agency charged $5,000/mo for less. I left $3,500/mo on the table because I never researched what they were paying before. Always ask about budget and previous spend before quoting. (Pattern: quoting blind without anchoring to client's existing spend)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 4,
+        "mid": 7,
+        "high": 12
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -294,27 +356,51 @@
       "actions": [
         {
           "text": "Identify the most repeatable part of your retainer work and standardise the scope, timeline, and deliverables into a fixed-price package. Robert Rose's Content Operating Model Diagnostic is the gold standard: a 4-6 week engagement with fixed scope and pricing that delivers diagnosis plus actionable roadmap. Build your own version.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a 'Content Strategy Sprint' (2-week intensive, fixed deliverables) as a productized entry point: content audit, competitive analysis, editorial calendar, 8 content briefs, style guide, and performance dashboard setup. Price at $2,500-5,000 fixed. The productized service architecture principle: price at the p90 of past engagement costs, not the mean.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build templated content operating systems in Notion or Airtable that you install for clients. The system becomes the product. Notion's ContentOS template marketplace shows growing demand for installable content management systems. Your proprietary version, built from real client work, commands $3,000-7,500 per installation.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Hire your first freelance writer to execute the briefs you create. This is where you stop being a practitioner and start being an operator. The key insight from the 2026 freelance-to-agency scaling guides: 'The bottleneck in a scaling freelance practice is rarely the craft. It is the coordination.' Your first hire handles execution; you retain the strategy.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Launch a subscription 'Content Strategy as a Service' at a fixed monthly price with no custom scoping. Three tiers: Starter ($297-497/mo for SMB, 2 briefs + calendar), Growth ($1,500-2,000/mo, 6 briefs + strategy + review), Premium ($3,000-5,000/mo, full operations). Fixed scope removes the custom proposal bottleneck.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Develop a proprietary content audit framework or scoring methodology that becomes your brand. Joe Pulizzi built CMI around a consistent methodology (the Content Inc. model). Robert Rose built Seventh Bear around the Content Operating Model Diagnostic. Your framework is what makes you referable and what allows junior hires to deliver your quality.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "6-12 months from retainer to fully productized model. The transition is faster for content strategists than most service careers because the deliverables (audits, calendars, briefs, governance docs) already follow a repeatable structure. You are productizing a system, not a creative skill. Per the productized service guides, the key milestone is when a client can buy without talking to you first.",
@@ -392,7 +478,12 @@
         "Launched 'Content Strategy as a Service' at $497/mo. First 5 clients were solopreneurs who needed me to also write, edit, design, and post. The price point attracted people without teams. Raised to $1,500/mo, explicitly required 'must have at least one writer on staff,' and the client quality transformed overnight. (Pattern: low price attracts wrong buyer who needs execution, not strategy)",
         "Tried to productize everything at once: audit package, sprint package, subscription, template kit, and a course. Built landing pages for all five, marketed none effectively. Sold zero of anything for 3 months. Killed everything except the Content Strategy Sprint, focused all energy on selling that one thing, and hit $8K/mo within 6 weeks. (Pattern: launching five packages instead of nailing one)",
         "Kept saying yes to custom requests from productized clients. 'Can you also do our social media?' 'Can you join this extra call?' 'Can you review this deck?' Within 2 months my productized service was just a retainer with a fixed price and twice the scope. Added a scope document with explicit inclusions and exclusions, and started saying 'that is outside the sprint scope, here is what that would cost as an add-on.' (Pattern: productized in name but custom in delivery)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 10,
+        "mid": 16,
+        "high": 24
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -400,27 +491,51 @@
       "actions": [
         {
           "text": "Launch a newsletter sharing content strategy frameworks, case studies, and industry analysis. Devin Reed's The Reeder grew to 12K+ subscribers by delivering one actionable content strategy insight every Saturday to B2B marketers at Gong, HubSpot, LinkedIn, and Freshworks. Joe Pulizzi's Content Inc. model: build the audience first on one platform, then monetise. His CMI newsletter became a ~$10M business.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Publish weekly LinkedIn analysis of real companies' content strategies. Devin Reed grew to 74K+ LinkedIn followers by consistently analysing B2B content strategy in public. Amanda Natividad grew her audience 60x in one year at SparkToro by pioneering 'zero-click content': giving away the full insight on-platform rather than linking out. For B2B strategists, LinkedIn is the primary platform.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Accumulate proprietary data from client work (anonymised benchmarks) to publish original research. Joe Pulizzi identified two things that carried CMI's business model: 'a consistent how-to blog and an annual content marketing research report.' Your client data is your competitive moat. No AI can replicate benchmarks from your real engagements.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a free content strategy tool (audit template, editorial calendar, brief generator) as a lead magnet. Steph Smith's approach: create something so useful that people share it organically. Ann Handley's MarketingProfs grew to 600K+ subscribers by consistently providing practical tools and templates.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Start a podcast interviewing marketing leaders about content strategy decisions. Jimmy Daly built Superpath's reputation partly through long-form interviews with content marketing practitioners sharing real salary and career data. Podcast episodes compound: each one is a permanent referral source for your brand.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Choose ONE primary platform (LinkedIn for B2B strategists, newsletter for depth) and be consistent for 6+ months before adding a second. Joe Pulizzi's Content Inc. model explicitly warns against diversifying too early: 'Build a base on one primary platform, harvest into a subscriber list you own, THEN diversify.' Pulizzi's model requires 18-24 months before revenue follows.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months to 1,000+ newsletter subscribers or 5,000+ LinkedIn followers. 12-18 months to meaningful monetisation. Content strategists have an almost unfair advantage here because building audiences IS their core skill. Amanda Natividad grew her audience 60x in a single year. Joe Pulizzi spent 2007-2010 building the CMI audience before it generated significant revenue ($200K in 2010, ~$10M by 2015). Steph Smith generated $28K in her Doing Content Right launch month and $250K+ lifetime from audience she built through strategic content.",
@@ -512,7 +627,12 @@
         "Wrote the newsletter, grew the LinkedIn, started the podcast, launched a YouTube channel, and created a TikTok all in month one. Did all of them poorly. Each platform got one mediocre post per week. Killed everything except the newsletter and LinkedIn, went deep on those two, and growth accelerated 4x within 2 months. (Pattern: platform sprawl instead of platform depth)",
         "Refused to share my content audit framework publicly because I was afraid competitors would steal it. Meanwhile, Amanda Natividad gave away 'zero-click content' as a free framework and became the most-known content strategist on LinkedIn. Sharing frameworks is marketing. Keeping them secret is invisibility. Started publishing my methodology and inbound leads doubled in 90 days. (Pattern: hoarding frameworks instead of publishing them)",
         "Spent $2,000 on Facebook ads to grow my newsletter before I had 500 organic subscribers. Got 800 subscribers at $2.50 each, but open rates were 15% (organic subscribers had 45% open rates). Paid subscribers were low-quality and tanked my deliverability. Newsletter growth should be organic first; paid only after product-market fit is proven by organic engagement. (Pattern: paid growth before organic product-market fit)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 16,
+        "mid": 28,
+        "high": 42
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -520,27 +640,51 @@
       "actions": [
         {
           "text": "Package your most-requested framework as a template kit ($47-197). Editorial calendar + content audit template + brief templates + governance doc + performance dashboard. Content strategist deliverables are inherently TEMPLATABLE because they are systems, not creative output. Systems sell at higher prices than skills.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a self-paced course teaching your content strategy methodology ($197-497). Teach SYSTEMS not writing: how to run a content audit, how to build an editorial calendar, how to write briefs that any writer can execute, how to measure content ROI. The 2026 cohort pricing benchmarks show self-paced courses at $200-700, with live cohorts at $497-2,000.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Publish a comprehensive guide like Steph Smith's Doing Content Right ($29-99). Smith generated $250K+ from a single self-published book, with $28K in the launch month alone. She used escalating pricing ($5 increase every 30 sales) which created urgency and rewarded early buyers. The book trained 10,000+ writers, founders, and growth engineers.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Launch a cohort-based program teaching in-house marketers your methodology ($497-2,000 per cohort). The 2026 benchmark: 6-to-8-week cohorts with weekly live sessions at $497-997. Add coaching or community access and charge $997-2,997. Run 4 cohorts per year for $80K-200K+ in course revenue.",
-          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a content strategy tool, calculator, or diagnostic that solves a specific problem (content audit scorer, topic cluster generator, brief builder). Tools create ongoing engagement and serve as lead magnets for higher-ticket products. Free tools build the audience; paid tools capture the revenue.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a certification program for content strategists who want to use your methodology. Jimmy Daly's Superpath Pro ($500/yr) includes courses, office hours, and one-on-one coaching. A certification (at $1,000-3,000) positions you as the authority in your niche and creates a network of practitioners who refer clients to you.",
-          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to create first product. 6-12 months to validate to $2-5K/mo recurring. Steph Smith wrote Doing Content Right in 7 weeks, launched to $28K first month, and reached $100K in total sales within the first year. Joe Pulizzi's Content Inc. model suggests 18-24 months from audience to meaningful product revenue, but content strategists with existing audiences can accelerate this significantly because they already understand product-market fit from their client work.",
@@ -625,7 +769,12 @@
         "Priced my editorial calendar template at $19 'to get lots of sales and reviews.' Sold 200 copies in month one, $3,800 total. Sounds good until you realise that supporting 200 customers asking template questions consumed 15 hours/week. Raised to $97, sales dropped to 40/month but revenue was the same and support dropped to 2 hours/week. Low-priced digital products attract high-support customers. (Pattern: underpricing creates a support burden that eats margins)",
         "Launched a paid community at $29/mo before I had an engaged audience. Got 15 founding members. By month 3, only 4 were active. The community felt dead, those 4 churned too, and I shut it down. Communities need a critical mass of 50-100 active members to sustain conversation. Build the audience and engagement first, community second. (Pattern: launching community before critical mass exists)",
         "Created a certification programme without building my personal brand first. Charged $1,500 per certification. Sold 2. Nobody knew who I was well enough to pay for my stamp of approval. A certification is only valuable if the certifier has brand recognition. Spent the next year building the audience (newsletter + LinkedIn), relaunched the certification at $2,000, and sold 23 in the first cohort. (Pattern: selling credentials before building brand authority)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 22,
+        "mid": 37,
+        "high": 54
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -633,27 +782,51 @@
       "actions": [
         {
           "text": "Hire 2-3 junior content strategists who can execute YOUR audit and brief-writing methodology. The 2026 freelance-to-agency guides emphasise: your first hire should be someone who can run a content audit, build a topical authority map, set editorial priorities, and hold writers accountable. NOT a writer. Strategists first, writers second.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Package your agency offering around your productized methodology, not custom strategy. Use your Content Strategy Sprint or Content Operating System as the standard client onboarding. Robert Rose's Seventh Bear operates this way: a systematised diagnostic (Content Operating Model Diagnostic) followed by ongoing advisory. The methodology is the brand.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a 'strategy + execution' package: you do strategy, your team handles briefs, writer management, SEO implementation, and reporting. Create a bench of vetted freelance writers per industry vertical, managed through your brief templates. Ann Handley's principle applies: hire the strategist first, writers second.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Develop a client onboarding system that runs in 2-4 weeks: Content Operating Model Diagnostic (audit + competitive analysis + strategy), followed by ongoing management. Robert Rose's model: fixed-scope diagnostic, then 3-month/6-month/annual advisory retainer. This standardised onboarding is what makes the agency scalable.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Consider 'Head of Content as a Service' or 'Fractional Chief Content Officer' positioning. Many mid-size companies need a strategic content leader but cannot justify a $150K+ full-time hire. Kaleigh Moore's 2026 pivot included a 'fractional content partnership' offering. Robert Rose serves as 'Chief Strategy Advisor' for CMI as an external role.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Systematise your methodology into a training programme for new hires. The 2026 agency scaling guides are clear: 'If every client still depends on you, you have not built an agency.' New hires should run your audit independently within 60 days. Use your course/certification content (from rung 5) as internal training.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "12-24 months from solo to functioning agency. The 2026 freelance-to-agency scaling benchmarks suggest 18-36 months to build a stable, profitable team. Break-even in year 1, meaningful profit in year 2. Jimmy Daly built Superpath from zero to $500K+/yr but chose the community model over the agency model. Joe Pulizzi built CMI to ~$10M before selling. The agency path requires a fundamentally different skill set: hiring, managing, selling at higher price points.",
@@ -752,7 +925,12 @@
         "Kept doing all the strategy myself because 'nobody can do it as well as me.' At 7 clients, I was working 70-hour weeks, my quality was dropping, and I was the bottleneck for every deliverable. My junior strategist quit because they never got to do real strategy work, only execution. Forced myself to let go, trained a new hire properly, and within 3 months they were delivering audits at 90% of my quality. (Pattern: founder cannot delegate strategy, becomes the bottleneck)",
         "Built a beautiful agency website, invested $5K in branding, and launched with 'we serve all industries.' Got zero inbound leads in 6 months. Repositioned to 'B2B SaaS content strategy agency,' rebuilt the site with SaaS-specific case studies, and got 3 inbound leads in the first month. Niching at the agency level is even more important than niching as a freelancer. (Pattern: launching a generalist agency in a specialist market)",
         "Priced agency retainers at $3K/mo because I was afraid enterprise buyers would not pay more. With 2 team members and tools, margin was 25%. One slow month wiped out all profit. Raised to $6K/mo, lost 1 of 5 clients, but margin jumped to 55% and the remaining 4 clients got better service. Underpricing an agency is not just leaving money on the table, it is building a business that cannot survive a bad quarter. (Pattern: agency pricing too low to sustain margins and quality)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 34,
+        "mid": 55,
+        "high": 78
+      }
     }
   }
 }

@@ -46,31 +46,59 @@
       "actions": [
         {
           "text": "Complete a structured bookkeeping course to learn QuickBooks Online and core bookkeeping workflows. Robinson's Bookkeeper Launch has a 90-day roadmap; Von Fumetti's Keyboard Rich Challenge covers the same ground with more marketing emphasis. Neither requires a degree or CPA.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Get QuickBooks ProAdvisor certified (free, 2-hour exam, 80% pass score, annual recertification). This is the minimum credibility signal in bookkeeping. It costs nothing, requires no prerequisites, and gets you listed in the QuickBooks directory where clients search for bookkeepers.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Set up your business entity, professional liability insurance (E&O), and a secure file-sharing system. Bookkeeping is a trust business: clients share bank accounts and payroll data from day one. Security is not optional.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build your first CPA referral partnership. Approach 3-5 local CPAs or tax accountants and offer to handle their clients' monthly bookkeeping while they focus on tax strategy. CPAs refer bookkeeping overflow because clean books make tax season painless. This is the highest-converting client acquisition channel in the industry.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Take your first project as a cleanup or catch-up engagement. A client who is 3-6 months behind on books is the ideal first project: defined scope ($500-1,500), clear deliverable, and natural conversion to ongoing monthly work once books are current.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Price your first engagement as a fixed project fee, not hourly. Scope the work (number of months behind, transaction volume, number of accounts), estimate hours, then quote a flat rate. Robinson teaches 'pricing by scope' from day one because hourly billing punishes efficiency.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Master the discovery call: ask about their business, transaction volume, number of accounts, software, and pain points. Bookkeeping clients want to know you understand their mess, not that you have a degree. Demonstrate competence through questions, not credentials.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months from course start to first paying client. Robinson's Bookkeeper Launch students average first client in 3-6 months, with some landing clients in as few as 4-8 weeks through personal networks. Von Fumetti's students report similar timelines with his 7-Channel System emphasising paid ads for faster results. One documented Bookkeeper Launch student had their first client deposit in 4 months (purchased April, first payment August).",
@@ -86,17 +114,66 @@
       "pricing": "First cleanup/catch-up project: $500-1,500 for 3-6 months of backlogged books. First ongoing monthly client: $300-500/month for a small business with under 100 transactions. QuickBooks setup projects: $750-2,000. Never price below $250/month for ongoing monthly work, even for your first client. Amy Hooke's Pricing For Profit framework: price based on your profit goals, not what you think the market will bear.",
       "unique_to_career": "Unlike creative services, there is no portfolio to show. Your credibility comes from certifications (QuickBooks ProAdvisor), testimonials, and your CPA referral partners vouching for you. The discovery call IS your audition: clients judge you by the quality of your questions about their business, not by samples of previous work. Also unique: your first project naturally converts to ongoing monthly work. A cleanup is not a one-off deliverable like a logo design. Once books are current, the client needs someone to keep them current every month.",
       "tools": [
-        {"name": "QuickBooks Online", "purpose": "Core cloud accounting platform — transaction recording, bank reconciliation, invoicing, financial reports. Industry standard for small business bookkeeping.", "cost": "Free for ProAdvisors via Wholesale Pricing program (retail $35-235/mo per client)", "when": "Day one. Clients expect QBO proficiency. Get ProAdvisor certified before your first engagement."},
-        {"name": "Dext (formerly Receipt Bank)", "purpose": "Automated receipt capture and data extraction. Clients photograph receipts, Dext OCR reads them and pushes to QBO. Eliminates the shoebox-of-receipts problem.", "cost": "$24-60/mo per client (often bundled into your fee)", "when": "First client onboarding. Saves 2-4 hours/month per client on data entry and document chasing."},
-        {"name": "QuickBooks ProAdvisor Certification", "purpose": "Free certification that gets you listed in the QuickBooks Find-a-ProAdvisor directory. The minimum credibility signal in the industry.", "cost": "Free (2-hour exam, 80% pass, annual renewal)", "when": "Before marketing yourself. Complete within your first month of study."},
-        {"name": "Google Workspace", "purpose": "Professional email domain, Google Drive for secure document sharing, Google Meet for client calls. Establishes credibility over @gmail.com.", "cost": "$7-14/mo", "when": "Before first client outreach. Clients sharing bank access need to trust your professionalism."},
-        {"name": "Practice Ignition / Ignition", "purpose": "Proposal and engagement letter software. Send branded proposals with built-in e-signatures and payment collection. Automates the awkward pricing conversation.", "cost": "$79-399/mo (Ignition); free alternatives: PandaDoc free tier, HelloSign", "when": "First paying client. Never start work without a signed engagement letter."}
+        {
+          "name": "QuickBooks Online",
+          "purpose": "Core cloud accounting platform \u2014 transaction recording, bank reconciliation, invoicing, financial reports. Industry standard for small business bookkeeping.",
+          "cost": "Free for ProAdvisors via Wholesale Pricing program (retail $35-235/mo per client)",
+          "when": "Day one. Clients expect QBO proficiency. Get ProAdvisor certified before your first engagement."
+        },
+        {
+          "name": "Dext (formerly Receipt Bank)",
+          "purpose": "Automated receipt capture and data extraction. Clients photograph receipts, Dext OCR reads them and pushes to QBO. Eliminates the shoebox-of-receipts problem.",
+          "cost": "$24-60/mo per client (often bundled into your fee)",
+          "when": "First client onboarding. Saves 2-4 hours/month per client on data entry and document chasing."
+        },
+        {
+          "name": "QuickBooks ProAdvisor Certification",
+          "purpose": "Free certification that gets you listed in the QuickBooks Find-a-ProAdvisor directory. The minimum credibility signal in the industry.",
+          "cost": "Free (2-hour exam, 80% pass, annual renewal)",
+          "when": "Before marketing yourself. Complete within your first month of study."
+        },
+        {
+          "name": "Google Workspace",
+          "purpose": "Professional email domain, Google Drive for secure document sharing, Google Meet for client calls. Establishes credibility over @gmail.com.",
+          "cost": "$7-14/mo",
+          "when": "Before first client outreach. Clients sharing bank access need to trust your professionalism."
+        },
+        {
+          "name": "Practice Ignition / Ignition",
+          "purpose": "Proposal and engagement letter software. Send branded proposals with built-in e-signatures and payment collection. Automates the awkward pricing conversation.",
+          "cost": "$79-399/mo (Ignition); free alternatives: PandaDoc free tier, HelloSign",
+          "when": "First paying client. Never start work without a signed engagement letter."
+        }
       ],
       "education": [
-        {"name": "Bookkeeper Launch (Ben Robinson)", "type": "online_course", "cost": "$2,499-4,999", "time": "90-day structured program", "note": "Most popular bookkeeping business course. 17,000+ students. Covers QBO, marketing, pricing. Students average first client in 3-6 months. No accounting background required."},
-        {"name": "QuickBooks ProAdvisor Certification", "type": "certification", "cost": "Free", "time": "10-20 hours study + 2-hour exam", "note": "Non-negotiable minimum credential. Gets you in the ProAdvisor directory. Annual recertification required."},
-        {"name": "Booming Bookkeeping Business (Bill Von Fumetti)", "type": "online_course", "cost": "$997-1,997", "time": "Self-paced, 8-12 weeks typical", "note": "Licensed CPA teaching bookkeeping business. Stronger on marketing (7-Channel Acquisition System, paid ads emphasis) than Robinson. Good complement."},
-        {"name": "Xero Advisor Certification", "type": "certification", "cost": "Free", "time": "5-10 hours study + exam", "note": "Second platform credential. Xero dominates in AU/NZ/UK markets. Having both QBO and Xero certifications doubles your addressable client base."}
+        {
+          "name": "Bookkeeper Launch (Ben Robinson)",
+          "type": "online_course",
+          "cost": "$2,499-4,999",
+          "time": "90-day structured program",
+          "note": "Most popular bookkeeping business course. 17,000+ students. Covers QBO, marketing, pricing. Students average first client in 3-6 months. No accounting background required."
+        },
+        {
+          "name": "QuickBooks ProAdvisor Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "10-20 hours study + 2-hour exam",
+          "note": "Non-negotiable minimum credential. Gets you in the ProAdvisor directory. Annual recertification required."
+        },
+        {
+          "name": "Booming Bookkeeping Business (Bill Von Fumetti)",
+          "type": "online_course",
+          "cost": "$997-1,997",
+          "time": "Self-paced, 8-12 weeks typical",
+          "note": "Licensed CPA teaching bookkeeping business. Stronger on marketing (7-Channel Acquisition System, paid ads emphasis) than Robinson. Good complement."
+        },
+        {
+          "name": "Xero Advisor Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "5-10 hours study + exam",
+          "note": "Second platform credential. Xero dominates in AU/NZ/UK markets. Having both QBO and Xero certifications doubles your addressable client base."
+        }
       ],
       "startup_costs": "$500-2,500 total. Bookkeeping business course ($0-4,999, biggest variable), professional liability/E&O insurance ($300-600/year), business entity formation ($50-500), Google Workspace ($7-14/mo), website ($0-200), accounting software via ProAdvisor wholesale (free). No inventory, no equipment beyond a laptop, no physical space. One of the lowest-cost service businesses to start.",
       "hours_per_week": "5-15 hours/week alongside a day job during the ramp phase. Each cleanup project takes 10-30 hours total (spread over 2-4 weeks). First ongoing monthly clients require 3-8 hours/month each depending on transaction volume and complexity. Marketing and CPA relationship building adds 2-5 hours/week. Full-time transition typically happens at 8-12 monthly clients.",
@@ -107,7 +184,12 @@
         "Had a client whose QuickBooks was 14 months behind. Quoted $1,200 for the cleanup. Turned into 60+ hours because they had three bank accounts, two credit cards, PayPal, Venmo, AND cash transactions with no receipts. Should have been $3,500+. Never again do I quote a cleanup without seeing the actual bank statements first. (Pattern: Blind Scope Quoting)",
         "My biggest referral source CPA retired and I lost 4 clients in one quarter because his replacement brought their own bookkeeper. I had all my eggs in one referral basket. Now I maintain relationships with 6+ CPAs minimum. (Pattern: Single Referral Source Dependency)",
         "Got a client by undercutting their current bookkeeper's price. Thought I was winning. Within 3 months they were comparing me to Bench.co's $199/month pricing and asking why I charge more. Clients you win on price, you lose on price. They'll always find someone cheaper. (Pattern: Race To The Bottom Client Attraction)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 4,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -115,27 +197,51 @@
       "actions": [
         {
           "text": "Convert every cleanup and catch-up project into a monthly engagement by demonstrating the ongoing value: 'Your books are current now. Without monthly maintenance, you will be right back here in 6 months. I can keep them clean for $X/month.' This conversion is easier in bookkeeping than any other service because the work IS inherently monthly.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Switch from hourly billing to fixed monthly packages immediately if you have not already. Amy Hooke's Pricing For Profit program reports 97% of existing clients accept new fixed-price proposals without pushback when framed around value delivered.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a service menu with 2-3 clear tiers. Tier 1: basic transaction recording and bank reconciliation ($300-600/mo). Tier 2: full monthly close with P&L, balance sheet, and cash flow statement ($600-1,200/mo). Tier 3: advisory-level with KPI dashboards, cash flow forecasting, and a monthly review call ($1,200-2,500/mo).",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Implement a legal engagement letter for every client that defines scope, deliverables, payment terms, revision expectations, and what counts as out-of-scope work. This is your primary defence against scope creep, which is the number one profit killer in bookkeeping.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Set up practice management systems: Jetpack Workflow or Financial Cents for task tracking (ideal at 1-5 staff), Dext or Hubdoc for document collection, and standardised monthly closing checklists. These systems scale and become essential when you eventually hire.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a quarterly referral ask into your client relationships. A deliberate quarterly email or check-in call generates 3-5x more referrals than passively hoping clients mention you. Make it easy: provide a one-sentence description they can forward ('She does our monthly bookkeeping and our accountant loves working with her').",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months after first client to build a base of 5-8 retainer clients generating $2,000-5,000/month in recurring revenue. The conversion from project to retainer is faster in bookkeeping than other services because the monthly engagement is the natural state of the work. Most bookkeepers who follow Robinson's or Von Fumetti's systems report reaching $3-5K/month within their first year.",
@@ -151,27 +257,80 @@
       "pricing": "Monthly retainers: $300-600/mo for basic bookkeeping (under 100 transactions), $600-1,200/mo for full monthly close with financial statements, $1,200-2,500/mo for advisory-level service. Cleanup add-ons for new clients: 1.5-2x the monthly rate per month of backlog. Always charge an onboarding fee ($500-1,500) separate from the monthly retainer to cover the initial setup, software configuration, and historical data review.",
       "unique_to_career": "The retainer transition is easier in bookkeeping than almost any other service career because the work is inherently monthly. Books must close every month. Financial statements must be produced. Bank accounts must be reconciled. You do not need to 'sell' the retainer concept: you just need to show the client why doing this monthly is better than scrambling at tax time. The natural recurring cadence is bookkeeping's single biggest structural advantage over project-based service careers like design, copywriting, or web development.",
       "tools": [
-        {"name": "Jetpack Workflow", "purpose": "Practice management with 70+ pre-built bookkeeping workflow templates. Task assignments, deadline tracking, client status dashboards. Built specifically for bookkeeping and accounting firms.", "cost": "$36-60/mo per user", "when": "As soon as you have 5+ clients. Manual tracking breaks down around client 6-8. This is the tool that lets you scale past 10 clients without things falling through cracks."},
-        {"name": "Financial Cents", "purpose": "Practice management designed for freelance bookkeepers scaling to small firms. Simpler than Jetpack, lower learning curve. Client requests, task tracking, time tracking, client portal.", "cost": "$39-79/mo", "when": "Alternative to Jetpack if you want something lighter. Good at the 3-10 client stage."},
-        {"name": "Dext or Hubdoc", "purpose": "Receipt and document collection from clients. Auto-extracts data from receipts, invoices, bills. Pushes to QBO/Xero. Hubdoc is free with QBO subscription.", "cost": "Hubdoc: free with QBO. Dext: $24-60/mo per client.", "when": "Every retainer client from day one. The number one source of scope creep is chasing clients for documents. Automate it."},
-        {"name": "Loom", "purpose": "Async video messaging for client communication. Record your screen walking through financial reports instead of scheduling calls. Clients watch on their time.", "cost": "Free tier (25 videos) or $15/mo", "when": "First monthly report delivery. A 5-minute Loom walking through the P&L replaces a 30-minute call and builds more trust."},
-        {"name": "Calendly or TidyCal", "purpose": "Client scheduling for discovery calls and quarterly review meetings. Eliminates the back-and-forth email chain.", "cost": "Free tier or $8-12/mo", "when": "Before your first discovery call. Professional scheduling links signal that you run a real business."},
-        {"name": "Ignition (Practice Ignition)", "purpose": "Proposal, engagement letter, and payment collection in one platform. Auto-generates recurring invoices from signed proposals. Payment on autopilot.", "cost": "$79-399/mo", "when": "When you hit 5+ retainer clients. Manual invoicing becomes a time sink. Ignition's auto-collect eliminates chasing payments."}
+        {
+          "name": "Jetpack Workflow",
+          "purpose": "Practice management with 70+ pre-built bookkeeping workflow templates. Task assignments, deadline tracking, client status dashboards. Built specifically for bookkeeping and accounting firms.",
+          "cost": "$36-60/mo per user",
+          "when": "As soon as you have 5+ clients. Manual tracking breaks down around client 6-8. This is the tool that lets you scale past 10 clients without things falling through cracks."
+        },
+        {
+          "name": "Financial Cents",
+          "purpose": "Practice management designed for freelance bookkeepers scaling to small firms. Simpler than Jetpack, lower learning curve. Client requests, task tracking, time tracking, client portal.",
+          "cost": "$39-79/mo",
+          "when": "Alternative to Jetpack if you want something lighter. Good at the 3-10 client stage."
+        },
+        {
+          "name": "Dext or Hubdoc",
+          "purpose": "Receipt and document collection from clients. Auto-extracts data from receipts, invoices, bills. Pushes to QBO/Xero. Hubdoc is free with QBO subscription.",
+          "cost": "Hubdoc: free with QBO. Dext: $24-60/mo per client.",
+          "when": "Every retainer client from day one. The number one source of scope creep is chasing clients for documents. Automate it."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Async video messaging for client communication. Record your screen walking through financial reports instead of scheduling calls. Clients watch on their time.",
+          "cost": "Free tier (25 videos) or $15/mo",
+          "when": "First monthly report delivery. A 5-minute Loom walking through the P&L replaces a 30-minute call and builds more trust."
+        },
+        {
+          "name": "Calendly or TidyCal",
+          "purpose": "Client scheduling for discovery calls and quarterly review meetings. Eliminates the back-and-forth email chain.",
+          "cost": "Free tier or $8-12/mo",
+          "when": "Before your first discovery call. Professional scheduling links signal that you run a real business."
+        },
+        {
+          "name": "Ignition (Practice Ignition)",
+          "purpose": "Proposal, engagement letter, and payment collection in one platform. Auto-generates recurring invoices from signed proposals. Payment on autopilot.",
+          "cost": "$79-399/mo",
+          "when": "When you hit 5+ retainer clients. Manual invoicing becomes a time sink. Ignition's auto-collect eliminates chasing payments."
+        }
       ],
       "education": [
-        {"name": "Pricing For Profit (Amy Hooke / Savvy Bookkeeper)", "type": "program", "cost": "~$900 AUD", "time": "Self-paced, 4-6 weeks", "note": "Specifically for transitioning from hourly to fixed pricing. 97% client acceptance rate on new proposals using her framework. The go-to resource for bookkeeping pricing strategy."},
-        {"name": "Pure Bookkeeping System", "type": "system_license", "cost": "$2,000-5,000+", "time": "Ongoing implementation", "note": "Systemisation framework with checklists, SOPs, and quality control processes for every bookkeeping task. Expensive but provides the operational backbone for scaling past 10 clients."},
-        {"name": "Xero Advisor Certification", "type": "certification", "cost": "Free", "time": "5-10 hours", "note": "If you only have QBO ProAdvisor, adding Xero doubles your addressable market. Many newer businesses and international clients use Xero."}
+        {
+          "name": "Pricing For Profit (Amy Hooke / Savvy Bookkeeper)",
+          "type": "program",
+          "cost": "~$900 AUD",
+          "time": "Self-paced, 4-6 weeks",
+          "note": "Specifically for transitioning from hourly to fixed pricing. 97% client acceptance rate on new proposals using her framework. The go-to resource for bookkeeping pricing strategy."
+        },
+        {
+          "name": "Pure Bookkeeping System",
+          "type": "system_license",
+          "cost": "$2,000-5,000+",
+          "time": "Ongoing implementation",
+          "note": "Systemisation framework with checklists, SOPs, and quality control processes for every bookkeeping task. Expensive but provides the operational backbone for scaling past 10 clients."
+        },
+        {
+          "name": "Xero Advisor Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "If you only have QBO ProAdvisor, adding Xero doubles your addressable market. Many newer businesses and international clients use Xero."
+        }
       ],
       "startup_costs": "Incremental $200-600/month above Rung 0. Practice management software ($36-80/mo), upgraded accounting software tiers, engagement letter/proposal tool ($79-399/mo), professional development. E&O insurance renewal ($300-600/year). Revenue at this stage ($2,000-5,000/mo) comfortably covers these costs. No new capital investment required.",
       "hours_per_week": "15-30 hours/week with 5-8 retainer clients. Each monthly client takes 4-10 hours/month depending on complexity. Add 3-5 hours/week for client communication, document chasing, and admin. Add 2-4 hours/week for marketing, CPA relationship maintenance, and discovery calls. This is the stage where most bookkeepers transition from side hustle to primary income and reduce or leave their day job.",
-      "risk_profile": "Low financial risk, moderate operational risk. Recurring revenue provides predictable income (the structural advantage of bookkeeping). The main risk is client concentration: losing 1-2 clients from a base of 5-8 creates a meaningful income drop. Scope creep is the silent profit killer — clients pile on 'quick questions' and out-of-scope requests that eat margins. Engagement letters and clear scope boundaries are your defence. Reputational risk increases as you handle more sensitive financial data across more businesses.",
+      "risk_profile": "Low financial risk, moderate operational risk. Recurring revenue provides predictable income (the structural advantage of bookkeeping). The main risk is client concentration: losing 1-2 clients from a base of 5-8 creates a meaningful income drop. Scope creep is the silent profit killer \u2014 clients pile on 'quick questions' and out-of-scope requests that eat margins. Engagement letters and clear scope boundaries are your defence. Reputational risk increases as you handle more sensitive financial data across more businesses.",
       "failure_patterns": [
         "Kept every client on hourly billing because switching felt uncomfortable. As I got faster, my effective hourly rate dropped from $45 to $28 because I was doing the same work in half the time. Meanwhile my friend who switched to fixed pricing was making $65/hour effective rate on the same type of clients. I was literally penalising myself for being good. (Pattern: Efficiency Penalty From Hourly Billing)",
         "Never wrote engagement letters for my first 6 clients. One client started asking me to do payroll, then sales tax, then 'just review this contract'. When I finally tried to set boundaries, they said 'but you've always done this.' Lost the client when I tried to charge extra. No written scope meant no leg to stand on. (Pattern: No Written Scope Creep Defence)",
         "Had 8 clients paying $350/month average. Felt successful. Then I actually tracked my hours and discovered 2 clients were consuming 40% of my total time for 25% of my revenue. One was a construction company with job costing I didn't know how to do efficiently. Should have been charging $1,200+. By the time I re-priced, they left. (Pattern: Hidden Unprofitable Clients)",
         "Every single client was referred by the same CPA. He called one day and said he was merging firms and his new partner had their own bookkeeper. Lost 5 of my 7 clients in a month. Went from $3,500/month to $700/month overnight. I should have been building relationships with multiple CPAs from the start. (Pattern: Single Point Of Failure Referral Network)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 4,
+        "mid": 8,
+        "high": 12
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -179,27 +338,51 @@
       "actions": [
         {
           "text": "Define a fixed scope, fixed price offer for a specific business type. Example: 'Monthly bookkeeping for service businesses under $500K revenue: bank reconciliation, transaction categorisation, monthly P&L and balance sheet, quarterly review call. $750/month.' The specificity is what makes it productised.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Niche down to a specific industry or business type so you can standardise your chart of accounts, reporting templates, and processes. High-value niches: construction (job costing, $800-2,000/mo), restaurants (daily POS reconciliation, $600-1,500/mo per location), e-commerce (multi-channel reconciliation, $100/hr specialist rate), medical practices, and real estate investors. Niche specialists charge 20-40% more than generalists.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a pricing calculator that starts with your profit goals and works backward. Amy Hooke's Pricing For Profit methodology: determine your target annual income, divide by target number of clients, and that is your minimum monthly rate. If the math does not work, you have too many low-value clients.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a standardised onboarding checklist so every new client follows the same 30-day setup process: discovery call, software access, historical data review, chart of accounts setup, first monthly close, and reporting template configuration. This reduces your per-client setup cost and ensures consistency.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Automate recurring tasks: bank feed integrations, receipt collection via Dext or Hubdoc, standard journal entries for recurring transactions, and reporting templates that populate automatically. The goal is to reduce the per-client labour cost so your fixed price is profitable at every tier.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Publish your packages and pricing on your website so prospects self-qualify before the discovery call. This filters out clients who cannot afford your rates and attracts clients who value professionalism and transparency.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months after establishing retainer clients, once you have enough data to know your true cost per client type. The key signal that you are ready: you have served 8-15 clients and can predict within 2 hours how much time a given client type requires each month. Pure Bookkeeping's systemisation framework recommends at least 6 months of tracked time data before setting productised prices.",
@@ -215,18 +398,72 @@
       "pricing": "Starter/Compliance packages: $500-900/mo fixed for basic monthly bookkeeping. Growth/Management packages: $1,000-2,200/mo fixed for full monthly close plus reporting. Strategic/CFO-lite packages: $2,500-5,000+/mo for financial dashboards, cash flow forecasting, and monthly advisory calls. Niche premium: construction ($800-2,000/mo), restaurants ($600-1,500/mo per location), e-commerce ($1,000-2,500/mo). Cleanup onboarding projects remain separate: $1,000-5,000 depending on backlog depth.",
       "unique_to_career": "Productised bookkeeping is easier to scope than most service careers because the deliverables are concrete and predictable: reconciled accounts, financial statements, specific reports. There is no 'unlimited revisions' problem like in design. The monthly close has a defined endpoint. The risk is not ambiguity of deliverables but scope creep into adjacent work: payroll processing, tax prep, HR questions, general business advice. The engagement letter must clearly separate what is included from what is an add-on service at additional cost.",
       "tools": [
-        {"name": "Karbon", "purpose": "Practice management built for scaling firms. Workflow automation, email integration, client communication timeline, triage system for incoming requests. The upgrade from Jetpack when you hit 10+ clients.", "cost": "$59-99/mo per user", "when": "When you outgrow Jetpack Workflow or Financial Cents, typically at 10-15+ clients. Karbon saves an average of 19.9 hours per employee per week through workflow automation."},
-        {"name": "Fathom Reporting", "purpose": "Automated financial analysis, KPI dashboards, management reports, and benchmarking. Turns raw QBO/Xero data into client-ready visual reports.", "cost": "$39-79/mo", "when": "When you launch Tier 2 or Tier 3 packages. Fathom's visual reports are what justify the premium pricing on advisory-level packages."},
-        {"name": "Spotlight Reporting", "purpose": "Cash flow forecasting, budgeting, and three-way financial modelling. Builds the forward-looking reports that advisory clients pay premium for.", "cost": "$50-100/mo", "when": "For advisory/CFO-lite tier packages. Cash flow forecasting is the single highest-value deliverable you can add to a bookkeeping engagement."},
-        {"name": "Zapier / Make", "purpose": "Automation platform connecting your tools. Auto-create tasks when clients email, sync data between apps, trigger reminders for missing documents, automate recurring journal entries.", "cost": "Free tier or $20-50/mo", "when": "When you're standardising processes across 10+ clients. Each automation saves minutes per client per month that compound into hours."},
-        {"name": "Client Hub or Canopy", "purpose": "Client portal for secure document exchange, e-signatures, task requests, and billing. Replaces email-based document collection with a branded professional portal.", "cost": "$49-99/mo", "when": "When packaging as productised service. The branded portal signals 'professional firm' vs 'freelance bookkeeper' and justifies premium pricing."},
-        {"name": "Gusto or Deel", "purpose": "Payroll platform that integrates with QBO/Xero. If you add payroll as a Tier 2/3 add-on, these handle compliance while you handle the bookkeeping integration.", "cost": "$40-80/mo base + per employee (passed through to client)", "when": "Only when adding payroll as a paid add-on service. Never include payroll in base bookkeeping pricing."}
+        {
+          "name": "Karbon",
+          "purpose": "Practice management built for scaling firms. Workflow automation, email integration, client communication timeline, triage system for incoming requests. The upgrade from Jetpack when you hit 10+ clients.",
+          "cost": "$59-99/mo per user",
+          "when": "When you outgrow Jetpack Workflow or Financial Cents, typically at 10-15+ clients. Karbon saves an average of 19.9 hours per employee per week through workflow automation."
+        },
+        {
+          "name": "Fathom Reporting",
+          "purpose": "Automated financial analysis, KPI dashboards, management reports, and benchmarking. Turns raw QBO/Xero data into client-ready visual reports.",
+          "cost": "$39-79/mo",
+          "when": "When you launch Tier 2 or Tier 3 packages. Fathom's visual reports are what justify the premium pricing on advisory-level packages."
+        },
+        {
+          "name": "Spotlight Reporting",
+          "purpose": "Cash flow forecasting, budgeting, and three-way financial modelling. Builds the forward-looking reports that advisory clients pay premium for.",
+          "cost": "$50-100/mo",
+          "when": "For advisory/CFO-lite tier packages. Cash flow forecasting is the single highest-value deliverable you can add to a bookkeeping engagement."
+        },
+        {
+          "name": "Zapier / Make",
+          "purpose": "Automation platform connecting your tools. Auto-create tasks when clients email, sync data between apps, trigger reminders for missing documents, automate recurring journal entries.",
+          "cost": "Free tier or $20-50/mo",
+          "when": "When you're standardising processes across 10+ clients. Each automation saves minutes per client per month that compound into hours."
+        },
+        {
+          "name": "Client Hub or Canopy",
+          "purpose": "Client portal for secure document exchange, e-signatures, task requests, and billing. Replaces email-based document collection with a branded professional portal.",
+          "cost": "$49-99/mo",
+          "when": "When packaging as productised service. The branded portal signals 'professional firm' vs 'freelance bookkeeper' and justifies premium pricing."
+        },
+        {
+          "name": "Gusto or Deel",
+          "purpose": "Payroll platform that integrates with QBO/Xero. If you add payroll as a Tier 2/3 add-on, these handle compliance while you handle the bookkeeping integration.",
+          "cost": "$40-80/mo base + per employee (passed through to client)",
+          "when": "Only when adding payroll as a paid add-on service. Never include payroll in base bookkeeping pricing."
+        }
       ],
       "education": [
-        {"name": "Pricing For Profit Advanced (Amy Hooke)", "type": "program", "cost": "~$900-1,500 AUD", "time": "4-8 weeks", "note": "Advanced pricing for productised packages. Covers tiered pricing, profit-first methodology, re-pricing existing clients, and packaging strategy. Essential for this transition."},
-        {"name": "Pure Bookkeeping Systemisation", "type": "system_license", "cost": "$2,000-5,000+", "time": "3-6 months implementation", "note": "Complete operating system for bookkeeping firms. 150+ checklists, quality control processes, staff training modules. The industry standard for systematisation."},
-        {"name": "Niche Industry Training (construction, e-commerce, restaurant)", "type": "specialisation", "cost": "$200-1,500 per niche course", "time": "20-40 hours", "note": "Deep knowledge of a specific industry's accounting needs. Construction job costing, e-commerce multi-channel reconciliation, or restaurant tip/POS workflows. Niche expertise justifies 20-40% premium pricing."},
-        {"name": "CFO-level Advisory Training", "type": "program", "cost": "$500-2,000", "time": "Self-paced, 4-8 weeks", "note": "Cash flow forecasting, KPI development, management reporting. Bridges the gap between bookkeeping and advisory. Unlocks Tier 3 pricing ($2,500+/mo)."}
+        {
+          "name": "Pricing For Profit Advanced (Amy Hooke)",
+          "type": "program",
+          "cost": "~$900-1,500 AUD",
+          "time": "4-8 weeks",
+          "note": "Advanced pricing for productised packages. Covers tiered pricing, profit-first methodology, re-pricing existing clients, and packaging strategy. Essential for this transition."
+        },
+        {
+          "name": "Pure Bookkeeping Systemisation",
+          "type": "system_license",
+          "cost": "$2,000-5,000+",
+          "time": "3-6 months implementation",
+          "note": "Complete operating system for bookkeeping firms. 150+ checklists, quality control processes, staff training modules. The industry standard for systematisation."
+        },
+        {
+          "name": "Niche Industry Training (construction, e-commerce, restaurant)",
+          "type": "specialisation",
+          "cost": "$200-1,500 per niche course",
+          "time": "20-40 hours",
+          "note": "Deep knowledge of a specific industry's accounting needs. Construction job costing, e-commerce multi-channel reconciliation, or restaurant tip/POS workflows. Niche expertise justifies 20-40% premium pricing."
+        },
+        {
+          "name": "CFO-level Advisory Training",
+          "type": "program",
+          "cost": "$500-2,000",
+          "time": "Self-paced, 4-8 weeks",
+          "note": "Cash flow forecasting, KPI development, management reporting. Bridges the gap between bookkeeping and advisory. Unlocks Tier 3 pricing ($2,500+/mo)."
+        }
       ],
       "startup_costs": "Incremental $400-1,200/month above Rung 1. Practice management upgrade ($59-99/mo per user), reporting tools ($39-100/mo), client portal ($49-99/mo), niche training ($200-1,500 one-time), marketing (website redesign for niche positioning $500-2,000 one-time). Revenue at this stage ($5,000-15,000/mo) easily absorbs these costs. The investment shifts from getting clients to getting the right clients at the right price.",
       "hours_per_week": "25-40 hours/week with 8-15 clients on productised packages. Per-client hours drop to 3-6 hours/month as standardisation and automation reduce manual work. Admin and marketing stay at 5-8 hours/week. The efficiency gain from standardisation means revenue grows faster than hours worked. This is the stage where you can realistically earn $80-120K working 30-35 hours/week.",
@@ -236,7 +473,12 @@
         "Niched into restaurant bookkeeping after reading it was 'high value'. Didn't realise restaurants have daily POS reconciliation, tip reporting, food cost calculations, and owners who text you at 11pm asking why last night's numbers look off. The complexity per dollar was 3x what I expected. Niche down into something you've actually done, not something a blog said was lucrative. (Pattern: Niching Into Complexity You Haven't Experienced)",
         "Built beautiful SOPs and standardised everything, then hired a part-time bookkeeper and assumed she'd follow the processes. She didn't. Not because she was bad, but because I never trained her on WHY each step existed. She skipped what seemed redundant. Three months later I found unreconciled accounts across 4 clients. Systems without training are decoration. (Pattern: Documented But Not Trained Processes)",
         "Switched all 12 clients to productised pricing in one month. Three left immediately because they felt the new price was too high (even though my effective hourly rate had been similar). Should have grandfathered existing clients and applied new pricing only to new clients while gradually re-pricing renewals. (Pattern: Sudden Re-Pricing Shock)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 10,
+        "mid": 17,
+        "high": 24
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -244,27 +486,51 @@
       "actions": [
         {
           "text": "Start a YouTube channel or podcast educating your target niche on financial literacy topics they actually search for: 'How to read a P&L', 'QuickBooks setup for restaurants', 'Bookkeeping mistakes that cost contractors money'. Answer the exact questions your clients ask on discovery calls.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build an email list by offering a free resource specific to your niche: a tax deadline checklist, a 'Is Your Bookkeeper Doing These 5 Things?' guide, a chart of accounts template for their industry, or a cash flow forecasting spreadsheet.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Share anonymised client success stories and before/after case studies that demonstrate your expertise. 'This restaurant was 9 months behind on books and facing an IRS notice. We cleaned up in 6 weeks and saved $12,000 in potential penalties.' Results sell bookkeeping better than credentials.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Post consistently on LinkedIn and in Facebook groups where your ideal clients (business owners in your niche) spend time. Bookkeeping content does not need to be flashy. Practical, plain-language financial education builds authority faster than production quality.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create educational content that positions you as the expert in your niche, not just a bookkeeper for hire. The goal is 'known expert in restaurant bookkeeping' not 'bookkeeper who also makes videos'. Morgan Law (FinePoints Bookkeeping) built a full content business from bookkeeping education on YouTube.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Repurpose client FAQs into content. Every question a client asks is a piece of content that another business owner is searching for. Build a system: client asks question, you answer it, then record or write a public version.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "Start alongside productised service delivery. Allow 6-12 months of consistent weekly posting before content drives meaningful inbound leads. Ben Robinson began with a simple blog post and Facebook ad in May 2015 that attracted his first class of 30 students. Von Fumetti built his audience through YouTube demonstrations of his bookkeeping systems. The Ambitious Bookkeeper podcast (Serena Shoup) established authority through long-form niche content. Content compounds, but the first 6 months feel slow.",
@@ -280,16 +546,59 @@
       "pricing": "Content creation at this stage is a marketing investment, not a revenue stream. The return shows up as higher-quality inbound leads, faster sales cycles, and the ability to charge premium rates because prospects arrive pre-sold on your expertise. Some bookkeepers monetise content directly through ad revenue or sponsorships, but this is secondary to the client acquisition value. The real monetisation comes at the next rung (digital products).",
       "unique_to_career": "Bookkeeping content has a structural advantage: the subject matter is inherently practical and searchable. Business owners Google 'how to do bookkeeping for my restaurant' or 'QuickBooks setup for contractors' every day. Unlike creative fields where content must be entertaining to attract attention, bookkeeping content can be purely educational and still generate leads because the audience is actively searching for solutions to financial pain. The downside: bookkeeping content is not shareable or viral. Nobody forwards 'how to reconcile your bank account'. Growth is steady and search-driven, not explosive and social-driven.",
       "tools": [
-        {"name": "YouTube Studio", "purpose": "Primary long-form content platform for bookkeeping education. Screen-share tutorials, QBO walkthroughs, financial literacy explainers. YouTube is search-driven, which perfectly matches how bookkeeping clients find help.", "cost": "Free", "when": "Day one of content creation. YouTube is the highest-ROI content platform for bookkeeping because the content is search-based and evergreen."},
-        {"name": "Riverside.fm or Descript", "purpose": "Recording and editing for video/podcast content. Riverside for high-quality remote interviews and solo recordings. Descript for text-based video editing (edit transcription, video follows).", "cost": "Riverside: $15-24/mo. Descript: $24-33/mo.", "when": "When you commit to weekly content. Free tools work for first 5-10 videos, then upgrade for efficiency."},
-        {"name": "ConvertKit or MailerLite", "purpose": "Email marketing platform for building your subscriber list. Landing pages, lead magnet delivery, automated welcome sequences, broadcast newsletters.", "cost": "Free tier up to 1,000 subs (MailerLite) or $29/mo (ConvertKit)", "when": "Before publishing your first content. Every piece of content needs a CTA that captures an email address."},
-        {"name": "Canva", "purpose": "Graphic design for YouTube thumbnails, social media posts, lead magnet PDFs, and presentation slides. No design skills needed.", "cost": "Free tier or $13/mo Pro", "when": "First content piece. Professional-looking thumbnails increase YouTube CTR by 2-3x over plain screenshots."},
-        {"name": "WordPress or Squarespace", "purpose": "Content hub and SEO platform. Blog posts targeting bookkeeping search queries, service pages, lead magnet landing pages.", "cost": "WordPress: $20-50/mo hosted. Squarespace: $16-23/mo.", "when": "Within first month of content strategy. Blog posts rank for long-tail search queries that YouTube misses."}
+        {
+          "name": "YouTube Studio",
+          "purpose": "Primary long-form content platform for bookkeeping education. Screen-share tutorials, QBO walkthroughs, financial literacy explainers. YouTube is search-driven, which perfectly matches how bookkeeping clients find help.",
+          "cost": "Free",
+          "when": "Day one of content creation. YouTube is the highest-ROI content platform for bookkeeping because the content is search-based and evergreen."
+        },
+        {
+          "name": "Riverside.fm or Descript",
+          "purpose": "Recording and editing for video/podcast content. Riverside for high-quality remote interviews and solo recordings. Descript for text-based video editing (edit transcription, video follows).",
+          "cost": "Riverside: $15-24/mo. Descript: $24-33/mo.",
+          "when": "When you commit to weekly content. Free tools work for first 5-10 videos, then upgrade for efficiency."
+        },
+        {
+          "name": "ConvertKit or MailerLite",
+          "purpose": "Email marketing platform for building your subscriber list. Landing pages, lead magnet delivery, automated welcome sequences, broadcast newsletters.",
+          "cost": "Free tier up to 1,000 subs (MailerLite) or $29/mo (ConvertKit)",
+          "when": "Before publishing your first content. Every piece of content needs a CTA that captures an email address."
+        },
+        {
+          "name": "Canva",
+          "purpose": "Graphic design for YouTube thumbnails, social media posts, lead magnet PDFs, and presentation slides. No design skills needed.",
+          "cost": "Free tier or $13/mo Pro",
+          "when": "First content piece. Professional-looking thumbnails increase YouTube CTR by 2-3x over plain screenshots."
+        },
+        {
+          "name": "WordPress or Squarespace",
+          "purpose": "Content hub and SEO platform. Blog posts targeting bookkeeping search queries, service pages, lead magnet landing pages.",
+          "cost": "WordPress: $20-50/mo hosted. Squarespace: $16-23/mo.",
+          "when": "Within first month of content strategy. Blog posts rank for long-tail search queries that YouTube misses."
+        }
       ],
       "education": [
-        {"name": "YouTube Creator Academy", "type": "free_course", "cost": "Free", "time": "5-10 hours", "note": "Official YouTube education on thumbnails, titles, SEO, audience retention. The fundamentals apply directly to bookkeeping educational content."},
-        {"name": "Ship30for30 or similar writing cohort", "type": "cohort", "cost": "$350-750", "time": "30 days", "note": "Forces daily writing habit. Teaches headline writing, content structure, audience building. Accelerates the content muscle for any platform."},
-        {"name": "SEO fundamentals (Ahrefs Blogging for Business or similar)", "type": "online_course", "cost": "Free-$200", "time": "5-15 hours", "note": "Keyword research and on-page SEO specifically for search-driven content. Bookkeeping content lives or dies by search discoverability."}
+        {
+          "name": "YouTube Creator Academy",
+          "type": "free_course",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Official YouTube education on thumbnails, titles, SEO, audience retention. The fundamentals apply directly to bookkeeping educational content."
+        },
+        {
+          "name": "Ship30for30 or similar writing cohort",
+          "type": "cohort",
+          "cost": "$350-750",
+          "time": "30 days",
+          "note": "Forces daily writing habit. Teaches headline writing, content structure, audience building. Accelerates the content muscle for any platform."
+        },
+        {
+          "name": "SEO fundamentals (Ahrefs Blogging for Business or similar)",
+          "type": "online_course",
+          "cost": "Free-$200",
+          "time": "5-15 hours",
+          "note": "Keyword research and on-page SEO specifically for search-driven content. Bookkeeping content lives or dies by search discoverability."
+        }
       ],
       "startup_costs": "Incremental $100-300/month above Rung 2. Recording equipment (decent mic $50-150, ring light $30, webcam or use phone). Software subscriptions (email platform, video editing, design). Website if not already running. Total first-year content investment: $1,500-4,000. Content is a marketing investment, not a revenue stream at this stage. ROI shows up as higher-quality inbound leads 6-12 months later.",
       "hours_per_week": "5-10 hours/week dedicated to content creation alongside 25-35 hours of client work. Typical weekly rhythm: 1-2 hours planning and scripting, 1-2 hours recording, 1-2 hours editing and publishing, 1-2 hours engaging (comments, social, community). Do not sacrifice client work for content. Content fills the gaps. Some bookkeepers batch-create on weekends and schedule throughout the week.",
@@ -299,7 +608,12 @@
         "Spent $3,000 on professional video production for my first 10 videos. Studio lighting, fancy intro, motion graphics. Got the same views as a screen-share tutorial I recorded on Loom in 15 minutes. Business owners watching bookkeeping content care about the information, not the production. I could have made 50 videos for the cost of 10 pretty ones. (Pattern: Over-Investing In Production Quality)",
         "Published religiously for 5 months, got to 500 subscribers, then got busy with clients and stopped for 3 months. When I came back, YouTube had basically buried my channel. The algorithm rewards consistency more than quality. Irregular posting resets your momentum completely. Now I batch-record 4 videos on one Sunday per month so I never miss a week. (Pattern: Consistency Gap Momentum Kill)",
         "Every video ended with 'like and subscribe!' but I never mentioned my email list or offered a lead magnet. Had 2,000 YouTube subscribers but zero email addresses. YouTube owns those subscribers, not me. When I finally added a free tax checklist as a CTA, I got 50 email signups in the first week. Should have done that from video one. (Pattern: Building On Rented Land Without Email Capture)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 16,
+        "mid": 26,
+        "high": 36
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -307,27 +621,51 @@
       "actions": [
         {
           "text": "Package your most-repeated client advice into a template bundle: chart of accounts templates for your niche, monthly close checklists, receipt tracking systems, cash flow forecasting spreadsheets, or QuickBooks setup guides. These sell for $27-97 on Etsy, Gumroad, or your own website.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create an online course teaching small business owners how to do basic bookkeeping for their industry, or how to work effectively with their bookkeeper. Price at $197-497 for a self-paced course, $497-997 with community access, or $997-2,500 with coaching calls.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a 'bookkeeping business starter kit' for aspiring bookkeepers if your content has attracted a bookkeeper audience. This is the Ben Robinson path: he sold his CPA firm, started teaching, and built Bookkeeper Launch into a 17,000+ student business. Robinson's course prices at $2,499-4,999.",
-          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Use your email list from the content phase to launch. Email generates the majority of first-week course sales. A list of 1,000 engaged subscribers is enough to validate a $297 product. Pre-sell before building: collect payment for a beta version, then create the content based on what buyers actually need.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a recurring revenue digital product: a membership site with monthly templates, quarterly tax prep checklists, or an ongoing community for business owners or bookkeepers. Price at $19-49/month. This bridges the gap between one-time digital sales and your service revenue.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Bundle products into value ladders: free checklist (lead magnet) to $47 template pack to $297 course to $997 course-with-coaching. Each rung qualifies buyers for the next and the bottom of the ladder feeds your service business.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "1-3 months to create and launch your first digital product once you have an engaged audience of 500+ email subscribers. The first product should be small (a template pack or mini-course) to validate demand before investing in a comprehensive course. Full course creation with professional production typically takes 2-4 months. Revenue from digital products can supplement service income within 6 months of first launch.",
@@ -343,17 +681,65 @@
       "pricing": "Entry-level templates and spreadsheets: $5-99 (Etsy, Gumroad). Starter kits and bundles: $47-240. Self-paced courses: $197-497. Courses with community: $497-997. Courses with coaching: $997-2,500+. Premium 'build a bookkeeping business' programs: $2,499-4,999 (Robinson's tier). Memberships: $19-49/month. The economics shift: service revenue has a time ceiling (you can only serve so many clients), while digital product revenue scales without additional labour per sale.",
       "unique_to_career": "Bookkeeping digital products have a unique dual audience: business owners who want to manage their own books (templates, courses on QuickBooks), AND aspiring bookkeepers who want to start a bookkeeping business (business-building courses). Most service careers only have the client audience. The aspiring-bookkeeper audience is larger, more willing to pay premium prices for courses, and was the market that made Ben Robinson, Amy Hooke, and Bill Von Fumetti into educators. This dual audience means your content strategy can serve both and your product ladder can branch into two paths.",
       "tools": [
-        {"name": "Teachable, Kajabi, or Thinkific", "purpose": "Online course platform for hosting and selling your bookkeeping courses. Course pages, payment processing, drip content, student community, completion certificates.", "cost": "Teachable: $39-199/mo. Kajabi: $149-399/mo. Thinkific: free-$99/mo.", "when": "When launching your first course. Teachable or Thinkific for starting (lower cost). Kajabi when revenue justifies the all-in-one platform (email + course + website + community)."},
-        {"name": "Gumroad or Etsy", "purpose": "Digital product storefronts for selling templates, spreadsheets, and chart of accounts starter kits. Zero setup, built-in audience (Etsy), instant payment processing.", "cost": "Gumroad: 10% per sale. Etsy: $0.20 listing + 6.5% per sale.", "when": "First digital product. Start with Gumroad/Etsy for validation before investing in a full course platform. A $47 template pack on Gumroad validates demand in days."},
-        {"name": "Circle or Skool", "purpose": "Community platform for membership products. Discussion forums, course hosting, events, member directory. Where recurring digital revenue lives.", "cost": "Circle: $49-199/mo. Skool: $99/mo.", "when": "When you have 50+ buyers and want to build a recurring membership ($19-49/mo). Community creates the stickiness that turns one-time course buyers into long-term subscribers."},
-        {"name": "Loom or ScreenPal", "purpose": "Screen recording for course content creation. Walk through QBO workflows, demonstrate processes, record tutorials. Faster than studio production.", "cost": "Loom: $15/mo. ScreenPal: free-$6/mo.", "when": "Course creation phase. Screen-share tutorials are the natural format for bookkeeping education. No studio needed."},
-        {"name": "Stripe", "purpose": "Payment processing for direct sales, payment plans, and subscriptions. Integrates with every course platform and can run standalone for custom checkout pages.", "cost": "2.9% + 30c per transaction", "when": "First product sale. Even if your course platform handles payments, Stripe is the underlying processor. Set it up properly from the start."},
-        {"name": "Deadline Funnel or ThriveCart", "purpose": "Evergreen sales funnel automation. Creates urgency for course launches, automates webinar sequences, processes one-click upsells. Turns launch revenue into daily revenue.", "cost": "Deadline Funnel: $49-99/mo. ThriveCart: $495 lifetime.", "when": "After your first live launch. Evergreen funnels sell your course to new subscribers automatically every day without manual launches."}
+        {
+          "name": "Teachable, Kajabi, or Thinkific",
+          "purpose": "Online course platform for hosting and selling your bookkeeping courses. Course pages, payment processing, drip content, student community, completion certificates.",
+          "cost": "Teachable: $39-199/mo. Kajabi: $149-399/mo. Thinkific: free-$99/mo.",
+          "when": "When launching your first course. Teachable or Thinkific for starting (lower cost). Kajabi when revenue justifies the all-in-one platform (email + course + website + community)."
+        },
+        {
+          "name": "Gumroad or Etsy",
+          "purpose": "Digital product storefronts for selling templates, spreadsheets, and chart of accounts starter kits. Zero setup, built-in audience (Etsy), instant payment processing.",
+          "cost": "Gumroad: 10% per sale. Etsy: $0.20 listing + 6.5% per sale.",
+          "when": "First digital product. Start with Gumroad/Etsy for validation before investing in a full course platform. A $47 template pack on Gumroad validates demand in days."
+        },
+        {
+          "name": "Circle or Skool",
+          "purpose": "Community platform for membership products. Discussion forums, course hosting, events, member directory. Where recurring digital revenue lives.",
+          "cost": "Circle: $49-199/mo. Skool: $99/mo.",
+          "when": "When you have 50+ buyers and want to build a recurring membership ($19-49/mo). Community creates the stickiness that turns one-time course buyers into long-term subscribers."
+        },
+        {
+          "name": "Loom or ScreenPal",
+          "purpose": "Screen recording for course content creation. Walk through QBO workflows, demonstrate processes, record tutorials. Faster than studio production.",
+          "cost": "Loom: $15/mo. ScreenPal: free-$6/mo.",
+          "when": "Course creation phase. Screen-share tutorials are the natural format for bookkeeping education. No studio needed."
+        },
+        {
+          "name": "Stripe",
+          "purpose": "Payment processing for direct sales, payment plans, and subscriptions. Integrates with every course platform and can run standalone for custom checkout pages.",
+          "cost": "2.9% + 30c per transaction",
+          "when": "First product sale. Even if your course platform handles payments, Stripe is the underlying processor. Set it up properly from the start."
+        },
+        {
+          "name": "Deadline Funnel or ThriveCart",
+          "purpose": "Evergreen sales funnel automation. Creates urgency for course launches, automates webinar sequences, processes one-click upsells. Turns launch revenue into daily revenue.",
+          "cost": "Deadline Funnel: $49-99/mo. ThriveCart: $495 lifetime.",
+          "when": "After your first live launch. Evergreen funnels sell your course to new subscribers automatically every day without manual launches."
+        }
       ],
       "education": [
-        {"name": "Course Creator's MBA or similar course creation course", "type": "online_course", "cost": "$500-2,000", "time": "4-8 weeks", "note": "Teaches the pedagogy and business of online courses: curriculum design, pricing, launch strategy, student outcomes. Generic but essential if you haven't launched a course before."},
-        {"name": "Amy Porterfield's Digital Course Academy", "type": "online_course", "cost": "$997-2,000", "time": "12 weeks", "note": "The industry standard course-on-making-courses. Covers list building, course creation, launch strategy. Many successful bookkeeping course creators (including some from Robinson's world) used this methodology."},
-        {"name": "Webinar/Launch Strategy Training", "type": "various", "cost": "$200-1,000", "time": "Self-paced", "note": "Webinar funnels are the proven launch mechanism for bookkeeping courses. Ben Robinson's first class of 30 students came from a Facebook ad driving to a webinar. Learn webinar structure before your first launch."}
+        {
+          "name": "Course Creator's MBA or similar course creation course",
+          "type": "online_course",
+          "cost": "$500-2,000",
+          "time": "4-8 weeks",
+          "note": "Teaches the pedagogy and business of online courses: curriculum design, pricing, launch strategy, student outcomes. Generic but essential if you haven't launched a course before."
+        },
+        {
+          "name": "Amy Porterfield's Digital Course Academy",
+          "type": "online_course",
+          "cost": "$997-2,000",
+          "time": "12 weeks",
+          "note": "The industry standard course-on-making-courses. Covers list building, course creation, launch strategy. Many successful bookkeeping course creators (including some from Robinson's world) used this methodology."
+        },
+        {
+          "name": "Webinar/Launch Strategy Training",
+          "type": "various",
+          "cost": "$200-1,000",
+          "time": "Self-paced",
+          "note": "Webinar funnels are the proven launch mechanism for bookkeeping courses. Ben Robinson's first class of 30 students came from a Facebook ad driving to a webinar. Learn webinar structure before your first launch."
+        }
       ],
       "startup_costs": "$500-3,000 initial investment above Rung 3 costs. Course platform subscription ($39-199/mo), course creation tools (screen recording, slide design), payment processing setup, landing page design. Optional: professional video editing for flagship course ($500-2,000). The economics flip at this stage: digital products have near-zero marginal cost per sale, so every sale after break-even is almost pure profit. Break-even on a $297 course with $200/mo in platform costs happens at 8-10 sales.",
       "hours_per_week": "10-20 hours/week during product creation phase (2-4 months), then 3-5 hours/week for marketing and maintenance. Course creation is front-loaded: recording, editing, building the sales page, and setting up the funnel. After launch, the ongoing work is email marketing (2-3 hours/week), student support (1-2 hours/week), and periodic content updates. Many bookkeepers maintain client work at 15-20 hours/week while running digital products at 5-10 hours/week.",
@@ -364,7 +750,12 @@
         "Did a big launch week with emails, countdown timers, and bonuses. Made $12,000 in one week. Then... nothing. No evergreen funnel, no automated sales sequence, no ongoing promotion. The course sat there for 6 months making $200/month from organic traffic. A proper evergreen funnel would have generated $2,000-4,000/month continuously. Launch revenue without evergreen follow-through is a sugar high. (Pattern: Launch Sugar High Without Evergreen Engine)",
         "Built a course teaching business owners how to do their own bookkeeping. Launched it successfully. Then realised I was training my own potential clients to NOT hire me. My bookkeeping service revenue dropped as my audience learned to DIY. Should have targeted aspiring bookkeepers instead, which grows the ecosystem without cannibalising my service business. (Pattern: Cannibalising Your Service Revenue With DIY Training)",
         "Copied Ben Robinson's exact model: Facebook ads to free webinar to $2,499 bookkeeping business course. Spent $5,000 on ads, got 200 webinar signups, 80 attended, 2 purchased. Lost $200 on the launch. Robinson has 10 years of brand authority and testimonials. I had 6 months of YouTube videos. The model works but requires the audience trust that only time and consistency build. Can't shortcut authority with ad spend. (Pattern: Copying The Guru's Funnel Without The Guru's Authority)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 19,
+        "mid": 32,
+        "high": 42
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -372,27 +763,51 @@
       "actions": [
         {
           "text": "Hire your first junior bookkeeper to handle the most standardised client work (transaction categorisation, bank reconciliation) while you focus on client relationships, quality control, and business development. Junior bookkeepers cost $20-35/hour. Your first hire should handle 3-5 of your most systematised clients.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Document every process with checklists and SOPs before hiring. Monthly close procedures, bank reconciliation steps, client communication templates, onboarding sequences, and QA review checklists. Pure Bookkeeping's systemisation framework and tools like Jetpack Workflow (1-5 staff) or Karbon (6-15 staff) provide templates for this. If you cannot document it, you cannot delegate it.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Implement a practice management system with task assignments, deadline tracking, and client communication logging. Jetpack Workflow offers 70+ pre-built bookkeeping templates. Karbon offers structured workflows that save an average of 19.9 hours per employee per week. Financial Cents is designed specifically for freelance bookkeepers scaling to firms.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Separate the owner role (sales, QA, client relationships, strategic advisory) from the operator role (actual bookkeeping). Your job is now to sell work, review work, and maintain client trust. The bookkeeping itself is done by your team. This is the hardest psychological transition: you must stop doing the work you are good at.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Add advisory services as an upsell for your best clients: fractional CFO-level reporting, cash flow forecasting, KPI dashboards, and monthly strategy calls. Advisory services price at $2,000-5,000/month, which is 3-5x standard bookkeeping rates. This is where the real agency margin lives.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a hiring pipeline for bookkeepers. The best junior hires come from bookkeeping course graduates (Robinson's, Von Fumetti's), accounting students, and career changers. Hire for reliability and attention to detail, then train on your systems. Avoid hiring experienced bookkeepers who have their own methods and client relationships.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "12-24 months to build a team of 2-5 bookkeepers handling 20-50 clients. Firms with 3-5 team members commonly generate $250,000-500,000/year in revenue with owner compensation of $80,000-200,000+. The 18-month growth roadmap from industry benchmarks: months 1-6 systematise, months 7-12 first hires plus referral partner programme plus tiered packages, months 13-18 target 50-75 clients at $35-55K/month revenue. Scaling from solo to firm takes longer than expected because training absorbs capacity before it creates it.",
@@ -408,19 +823,79 @@
       "pricing": "Standard bookkeeping packages: $500-2,000/month per client. Advisory/CFO-lite packages: $2,000-5,000/month. Enterprise or complex clients: $5,000-10,000+/month. Firm pricing must account for: bookkeeper labour ($20-35/hr junior, $35-55/hr senior), practice management software ($30-80/user/month), professional insurance, training time, and QA overhead. Target gross margin: 50-65% on bookkeeping services, 70-80% on advisory. A firm growing from pure bookkeeping ($500-1,500/mo average) to bookkeeping-plus-advisory ($2,000-5,000/mo average) can grow from $500K to $1.3M+ revenue with the same client count.",
       "unique_to_career": "The bookkeeping agency model has a structural advantage over most service agencies: the work is predictable, recurring, and standardisable. Unlike a design agency where every project is custom, bookkeeping follows the same monthly rhythm for every client. This makes it easier to train junior staff, build SOPs, and maintain quality at scale. The disadvantage: the trust requirement means client handoffs from founder to team must be managed carefully. Clients hired YOU, not your firm. The transition requires the founder to stay visible in the relationship (quarterly calls, annual reviews) while the team handles day-to-day delivery. The advisory upsell (fractional CFO services) is the key margin lever because advisory work commands 3-5x bookkeeping rates and positions the founder as the strategic brain of the firm.",
       "tools": [
-        {"name": "Karbon", "purpose": "Enterprise-grade practice management. Workflow automation, triage system, email integration, client timeline, team assignment, and analytics. The backbone of a multi-person bookkeeping firm.", "cost": "$59-99/mo per user", "when": "Before or simultaneously with first hire. You cannot manage a team through Slack messages and spreadsheets. Karbon's workflow templates ensure every team member follows the same monthly close process."},
-        {"name": "Gusto, ADP, or Deel (Payroll for your team)", "purpose": "Payroll processing for your own employees/contractors. Handles tax withholding, direct deposit, compliance. Separate from client payroll services.", "cost": "Gusto: $40/mo + $6/employee. Deel: varies by country.", "when": "First W-2 or contractor hire. Proper payroll from day one avoids tax compliance issues."},
-        {"name": "Fathom + Spotlight (Advanced Reporting Stack)", "purpose": "Combined reporting and forecasting for advisory clients. Fathom for analysis and benchmarking, Spotlight for 3-way cash flow forecasting. Together they power the CFO-lite service tier.", "cost": "$80-180/mo combined", "when": "When launching advisory/CFO-lite packages ($2,000-5,000/mo). These tools generate the deliverables that justify 3-5x bookkeeping rates."},
-        {"name": "LastPass or 1Password Teams", "purpose": "Team password management. Secure sharing of client QBO/Xero credentials, bank logins, and software accounts across your team without exposing passwords.", "cost": "$4-8/mo per user", "when": "Before first hire, non-negotiable. Your team needs access to client financial systems. Sharing passwords via email or Slack is a security breach waiting to happen."},
-        {"name": "Trainual or Notion (SOPs)", "purpose": "Knowledge base and training platform for documenting every process, checklist, and procedure. New hires train themselves through the system instead of shadowing you.", "cost": "Trainual: $99-199/mo. Notion: free-$10/mo per user.", "when": "Before hiring. Document your processes while you still do them yourself. If you hire before documenting, you'll spend 3x more time training because you're teaching verbally instead of referencing systems."},
-        {"name": "Slack or Microsoft Teams", "purpose": "Internal team communication. Channels per client, quick questions, file sharing, integrations with Karbon and other tools. Keeps team communication out of email and text.", "cost": "Free tier or $7-12/mo per user", "when": "First hire. Establish communication norms from day one: response time expectations, which questions go in which channel, when to escalate to you."}
+        {
+          "name": "Karbon",
+          "purpose": "Enterprise-grade practice management. Workflow automation, triage system, email integration, client timeline, team assignment, and analytics. The backbone of a multi-person bookkeeping firm.",
+          "cost": "$59-99/mo per user",
+          "when": "Before or simultaneously with first hire. You cannot manage a team through Slack messages and spreadsheets. Karbon's workflow templates ensure every team member follows the same monthly close process."
+        },
+        {
+          "name": "Gusto, ADP, or Deel (Payroll for your team)",
+          "purpose": "Payroll processing for your own employees/contractors. Handles tax withholding, direct deposit, compliance. Separate from client payroll services.",
+          "cost": "Gusto: $40/mo + $6/employee. Deel: varies by country.",
+          "when": "First W-2 or contractor hire. Proper payroll from day one avoids tax compliance issues."
+        },
+        {
+          "name": "Fathom + Spotlight (Advanced Reporting Stack)",
+          "purpose": "Combined reporting and forecasting for advisory clients. Fathom for analysis and benchmarking, Spotlight for 3-way cash flow forecasting. Together they power the CFO-lite service tier.",
+          "cost": "$80-180/mo combined",
+          "when": "When launching advisory/CFO-lite packages ($2,000-5,000/mo). These tools generate the deliverables that justify 3-5x bookkeeping rates."
+        },
+        {
+          "name": "LastPass or 1Password Teams",
+          "purpose": "Team password management. Secure sharing of client QBO/Xero credentials, bank logins, and software accounts across your team without exposing passwords.",
+          "cost": "$4-8/mo per user",
+          "when": "Before first hire, non-negotiable. Your team needs access to client financial systems. Sharing passwords via email or Slack is a security breach waiting to happen."
+        },
+        {
+          "name": "Trainual or Notion (SOPs)",
+          "purpose": "Knowledge base and training platform for documenting every process, checklist, and procedure. New hires train themselves through the system instead of shadowing you.",
+          "cost": "Trainual: $99-199/mo. Notion: free-$10/mo per user.",
+          "when": "Before hiring. Document your processes while you still do them yourself. If you hire before documenting, you'll spend 3x more time training because you're teaching verbally instead of referencing systems."
+        },
+        {
+          "name": "Slack or Microsoft Teams",
+          "purpose": "Internal team communication. Channels per client, quick questions, file sharing, integrations with Karbon and other tools. Keeps team communication out of email and text.",
+          "cost": "Free tier or $7-12/mo per user",
+          "when": "First hire. Establish communication norms from day one: response time expectations, which questions go in which channel, when to escalate to you."
+        }
       ],
       "education": [
-        {"name": "Pure Bookkeeping System (Full)", "type": "system_license", "cost": "$2,000-5,000+", "time": "6-12 months full implementation", "note": "The definitive systemisation framework for bookkeeping firms. 150+ checklists, QA processes, hiring templates, training modules. ROI comes from reduced training time and consistent quality across team members."},
-        {"name": "Fractional CFO School or CFO Accelerator", "type": "program", "cost": "$2,000-5,000", "time": "8-12 weeks", "note": "Bridges the gap from bookkeeper to advisory professional. Cash flow forecasting, board reporting, strategic planning for clients. Unlocks $2,000-5,000/month advisory engagements. Fractional CFOs price at $3,000-10,000/month."},
-        {"name": "EOS (Entrepreneurial Operating System) for Small Firms", "type": "book_and_program", "cost": "$20 (book) to $1,000 (implementation program)", "time": "Ongoing", "note": "Business operating system for running your firm: vision, traction, accountability, meetings, hiring. Most bookkeeping firm owners are great at bookkeeping and poor at managing people. EOS fixes that."},
-        {"name": "Leadership and Management Fundamentals", "type": "various", "cost": "$200-1,000", "time": "Self-paced", "note": "Your job shifts from doing bookkeeping to managing people who do bookkeeping. Hiring, firing, performance reviews, delegation, feedback. The skills you've never needed before are now the most important skills you have."},
-        {"name": "Profit First for Bookkeepers (Mike Michalowicz adapted)", "type": "book_and_methodology", "cost": "$20 (book)", "time": "5 hours reading + ongoing implementation", "note": "Cash management system for your own firm. Separate accounts for profit, taxes, owner pay, and operating expenses. Prevents the common agency trap of growing revenue while shrinking profit."}
+        {
+          "name": "Pure Bookkeeping System (Full)",
+          "type": "system_license",
+          "cost": "$2,000-5,000+",
+          "time": "6-12 months full implementation",
+          "note": "The definitive systemisation framework for bookkeeping firms. 150+ checklists, QA processes, hiring templates, training modules. ROI comes from reduced training time and consistent quality across team members."
+        },
+        {
+          "name": "Fractional CFO School or CFO Accelerator",
+          "type": "program",
+          "cost": "$2,000-5,000",
+          "time": "8-12 weeks",
+          "note": "Bridges the gap from bookkeeper to advisory professional. Cash flow forecasting, board reporting, strategic planning for clients. Unlocks $2,000-5,000/month advisory engagements. Fractional CFOs price at $3,000-10,000/month."
+        },
+        {
+          "name": "EOS (Entrepreneurial Operating System) for Small Firms",
+          "type": "book_and_program",
+          "cost": "$20 (book) to $1,000 (implementation program)",
+          "time": "Ongoing",
+          "note": "Business operating system for running your firm: vision, traction, accountability, meetings, hiring. Most bookkeeping firm owners are great at bookkeeping and poor at managing people. EOS fixes that."
+        },
+        {
+          "name": "Leadership and Management Fundamentals",
+          "type": "various",
+          "cost": "$200-1,000",
+          "time": "Self-paced",
+          "note": "Your job shifts from doing bookkeeping to managing people who do bookkeeping. Hiring, firing, performance reviews, delegation, feedback. The skills you've never needed before are now the most important skills you have."
+        },
+        {
+          "name": "Profit First for Bookkeepers (Mike Michalowicz adapted)",
+          "type": "book_and_methodology",
+          "cost": "$20 (book)",
+          "time": "5 hours reading + ongoing implementation",
+          "note": "Cash management system for your own firm. Separate accounts for profit, taxes, owner pay, and operating expenses. Prevents the common agency trap of growing revenue while shrinking profit."
+        }
       ],
       "startup_costs": "$3,000-10,000 initial investment to build the agency infrastructure, plus $3,500-6,000/month ongoing per employee (salary + benefits + training time + software seats). Practice management ($60-100/user/mo x team size), team tools (password manager, communication, SOP platform), E&O insurance increase for team coverage ($500-1,500/year additional), hiring costs (job posting, screening, training time). The critical number: your first hire must be profitable within 3 months. If a junior bookkeeper costs $4,000/month loaded and handles 6 clients at $700/month average, you break even at $4,200/month in revenue from their clients, with margin improving as they handle more.",
       "hours_per_week": "30-50 hours/week during team build phase (first 6-12 months), settling to 25-35 hours/week once team is operational. The hours shift dramatically in composition: 30-40% sales and business development, 20-30% quality control and client relationship management, 15-20% team management and training, 10-15% advisory/CFO work (highest-value hours), 5-10% admin and operations. You should be spending less than 10% of your time doing actual bookkeeping at this stage.",
@@ -431,7 +906,12 @@
         "Grew to 35 clients with 3 team members. Revenue was $28K/month. Felt like I'd made it. Then I calculated actual profit after salaries, software, insurance, and my own time: $4,200/month. I was working 45 hours/week managing a firm that paid me less than I made as a solo bookkeeper with 12 clients. Revenue growth without margin growth is a trap. I had to fire my lowest-performing team member and raise prices on 15 clients before the math worked. (Pattern: Revenue Growth Without Profit Tracking)",
         "Tried to transition my best clients from me to my new bookkeeper. Three of them called within the first week to say they wanted ME, not 'some assistant'. Lost one client entirely. The handoff was too abrupt. Now I do 3-month transitions: introduce the team member as 'joining us', keep myself on the quarterly calls, and gradually reduce my involvement. Trust transfers slowly. (Pattern: Abrupt Client-to-Team Handoff)",
         "Added advisory services before I had the skills to deliver them. Sold a client on 'CFO-lite' at $3,500/month because the revenue sounded great. First month, they asked me to build a 3-year cash flow forecast and I had no idea how. Spent 20 hours figuring it out, delivered something mediocre, and the client downgraded back to basic bookkeeping. Advisory requires real financial analysis skills. Get trained before you sell it. (Pattern: Selling Advisory Before Acquiring Advisory Skills)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 31,
+        "mid": 50,
+        "high": 66
+      }
     }
   }
 }

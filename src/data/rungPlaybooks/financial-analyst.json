@@ -51,14 +51,14 @@
   "credential_landscape": {
     "legally_required": "None. No license required to offer financial consulting or fractional CFO services.",
     "strongly_recommended": [
-      "CPA (Certified Public Accountant) — highest trust signal for small business clients",
-      "CFA (Chartered Financial Analyst) — strongest for investment and capital markets work",
-      "MBA — broad business credibility, especially with VC-backed startups"
+      "CPA (Certified Public Accountant) \u2014 highest trust signal for small business clients",
+      "CFA (Chartered Financial Analyst) \u2014 strongest for investment and capital markets work",
+      "MBA \u2014 broad business credibility, especially with VC-backed startups"
     ],
     "helpful_but_not_required": [
-      "CMA (Certified Management Accountant) — cost accounting and management focus",
-      "QuickBooks ProAdvisor / Xero certification — signals you work in the client's ecosystem",
-      "Fractional CFO School Certification ($1,497) — newer credential, signals commitment to the fractional model"
+      "CMA (Certified Management Accountant) \u2014 cost accounting and management focus",
+      "QuickBooks ProAdvisor / Xero certification \u2014 signals you work in the client's ecosystem",
+      "Fractional CFO School Certification ($1,497) \u2014 newer credential, signals commitment to the fractional model"
     ],
     "experience_trumps_credentials": "72.8% of fractional consultants have 15+ years experience. A controller with 12 years of SaaS experience but no CPA will beat a fresh CPA with 2 years of audit experience in the fractional CFO market. Corporate experience is the real credential."
   },
@@ -81,20 +81,20 @@
   },
   "platform_landscape": {
     "fractional_specific": [
-      "CFO Share — dedicated fractional CFO matching platform",
-      "Paro — vetted finance and accounting marketplace",
-      "GoFractional — fractional executive matching",
-      "Fractional Pulse — fractional job board and community"
+      "CFO Share \u2014 dedicated fractional CFO matching platform",
+      "Paro \u2014 vetted finance and accounting marketplace",
+      "GoFractional \u2014 fractional executive matching",
+      "Fractional Pulse \u2014 fractional job board and community"
     ],
     "general_freelance": [
-      "Toptal — vetted top 3% talent, strong for finance projects ($100-300/hr)",
-      "Upwork — volume platform, good for first projects ($40-150/hr)",
-      "LinkedIn ProFinder — leads come to you based on profile matching"
+      "Toptal \u2014 vetted top 3% talent, strong for finance projects ($100-300/hr)",
+      "Upwork \u2014 volume platform, good for first projects ($40-150/hr)",
+      "LinkedIn ProFinder \u2014 leads come to you based on profile matching"
     ],
     "communities": [
-      "FRAK Conference — annual fractional executive conference, 250+ attendees",
-      "The CFO Accelerator — community + coaching for scaling fractional practices",
-      "Fractional CFO School — training + community for bookkeepers moving into advisory"
+      "FRAK Conference \u2014 annual fractional executive conference, 250+ attendees",
+      "The CFO Accelerator \u2014 community + coaching for scaling fractional practices",
+      "Fractional CFO School \u2014 training + community for bookkeepers moving into advisory"
     ]
   },
   "rung_transitions": {
@@ -104,65 +104,154 @@
       "actions": [
         {
           "text": "While still employed, build a portfolio of 3-5 anonymised case studies from your corporate work: financial models, board decks, cash flow forecasts, turnaround analyses. These are your spec samples.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
-          "text": "Pick a niche based on your corporate experience. SaaS metrics, e-commerce, real estate, healthcare, or manufacturing. Industry-specific knowledge is your moat — generalist financial analysts compete on price.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "text": "Pick a niche based on your corporate experience. SaaS metrics, e-commerce, real estate, healthcare, or manufacturing. Industry-specific knowledge is your moat \u2014 generalist financial analysts compete on price.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Take your first project as a one-off financial model, budget build, or investor deck on Toptal, Paro, or Upwork. A clean 3-statement model or 12-month cash flow forecast is the ideal first deliverable ($500-2,500).",
-          "courage": { "people": 1, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Check your employment agreement for non-compete and outside work clauses before taking any side projects. Finance roles often have stricter restrictions than creative roles.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "Set up your LLC or sole proprietorship, professional liability insurance (E&O insurance is non-negotiable in finance), and a secure file-sharing system for sensitive client documents.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Get a QuickBooks ProAdvisor or Xero certification if you plan to work with small businesses. It signals you can work in their ecosystem, not just build spreadsheets.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "1-3 months to first paid project if you have 5+ years corporate finance experience. 6-12 months if transitioning from adjacent roles (accounting, banking, consulting). Financial analysts rarely go independent before having significant corporate tenure.",
       "common_mistakes": [
         "Going independent too early without enough corporate experience. The fractional CFO market punishes thin resumes harder than creative markets. 72.8% of successful fractionals have 15+ years experience.",
         "Taking your first project at a discount to 'get started'. Your first client sets your market positioning. A bad-fit first client at low rates can cost you two good ones.",
-        "Positioning as a 'financial analyst' instead of a 'fractional CFO' or 'financial consultant'. The label matters — CFO carries strategic authority that analyst does not.",
+        "Positioning as a 'financial analyst' instead of a 'fractional CFO' or 'financial consultant'. The label matters \u2014 CFO carries strategic authority that analyst does not.",
         "Skipping professional liability insurance. One mistake in a financial model that leads to a bad business decision can result in litigation.",
         "Not having a secure document handling system. Clients will share bank statements, tax returns, and payroll data. Dropbox with no encryption is not adequate."
       ],
-      "acquisition": "Your existing professional network is the primary source. Tell every business owner, accountant, lawyer, and banker you know that you are taking on consulting work. CPA and tax accountant referrals are the highest-converting channel — they see clients who need financial help but cannot afford a full-time CFO. Platforms (Toptal, Paro, CFO Share) for discovery projects. LinkedIn for visibility. 93% of fractional professionals win clients through referrals, not cold outreach.",
+      "acquisition": "Your existing professional network is the primary source. Tell every business owner, accountant, lawyer, and banker you know that you are taking on consulting work. CPA and tax accountant referrals are the highest-converting channel \u2014 they see clients who need financial help but cannot afford a full-time CFO. Platforms (Toptal, Paro, CFO Share) for discovery projects. LinkedIn for visibility. 93% of fractional professionals win clients through referrals, not cold outreach.",
       "pricing": "First one-off projects: $500-2,500 for a standalone financial model, investor deck, or budget build. Hourly rate if forced to quote one: $100-175/hr (early freelance range). Position the first project as a diagnostic: 'I will build your 12-month cash flow forecast for $1,500 and show you where the gaps are.' This naturally leads to ongoing engagement. Avoid discounting to land the first project. The CPA referral partner who sent you the lead expects you to charge professional rates, not freelancer rates. A $1,500 financial model that prevents a $50,000 cash flow mistake is cheap, and framing it that way in the proposal anchors the value correctly.",
       "unique_to_career": "Financial analysts transitioning to independent work have a cold-start advantage no other service career matches: their existing professional network of CPAs, attorneys, bankers, and former colleagues is the client pipeline. A web developer or graphic designer has to build an audience from zero. A financial analyst with 10 years of corporate experience already sits at the center of a referral web. Additionally, the first project itself is a diagnostic tool. A cash flow forecast or financial model reveals problems the client did not know they had, which creates the follow-on engagement organically. You are not selling a deliverable, you are selling the moment a business owner sees their own numbers laid out clearly for the first time.",
       "tools": [
-        {"name": "Excel / Google Sheets", "purpose": "Financial modeling, 3-statement builds, scenario analysis — still the universal language of finance", "cost": "Free (Sheets) or $12/mo (Microsoft 365)", "when": "Day 1. Every deliverable starts here."},
-        {"name": "QuickBooks Online", "purpose": "Client bookkeeping access, bank feed review, monthly close verification", "cost": "Client pays ($30-200/mo). Get ProAdvisor cert (free) for dashboard access.", "when": "First client engagement. You need read access to their books."},
-        {"name": "Xero", "purpose": "Same as QuickBooks but preferred by AU/UK/NZ clients and tech-forward startups", "cost": "Client pays ($15-78/mo). Xero Advisor cert is free.", "when": "If client uses Xero instead of QuickBooks."},
-        {"name": "DocuSign or PandaDoc", "purpose": "Engagement letters, NDAs, scope agreements. Finance clients expect professional document handling.", "cost": "$10-25/mo", "when": "Before first paid project. Never start work without a signed engagement letter."},
-        {"name": "Google Drive or SharePoint (encrypted)", "purpose": "Secure file sharing for bank statements, tax returns, payroll data. Must have encryption and access controls.", "cost": "$6-12/mo", "when": "Day 1. Clients share sensitive financial data immediately."},
-        {"name": "Professional liability insurance (E&O)", "purpose": "Covers errors in financial models, advice, or reporting that lead to client losses", "cost": "$500-1,500/year", "when": "Before first paid project. Non-negotiable in finance consulting."}
+        {
+          "name": "Excel / Google Sheets",
+          "purpose": "Financial modeling, 3-statement builds, scenario analysis \u2014 still the universal language of finance",
+          "cost": "Free (Sheets) or $12/mo (Microsoft 365)",
+          "when": "Day 1. Every deliverable starts here."
+        },
+        {
+          "name": "QuickBooks Online",
+          "purpose": "Client bookkeeping access, bank feed review, monthly close verification",
+          "cost": "Client pays ($30-200/mo). Get ProAdvisor cert (free) for dashboard access.",
+          "when": "First client engagement. You need read access to their books."
+        },
+        {
+          "name": "Xero",
+          "purpose": "Same as QuickBooks but preferred by AU/UK/NZ clients and tech-forward startups",
+          "cost": "Client pays ($15-78/mo). Xero Advisor cert is free.",
+          "when": "If client uses Xero instead of QuickBooks."
+        },
+        {
+          "name": "DocuSign or PandaDoc",
+          "purpose": "Engagement letters, NDAs, scope agreements. Finance clients expect professional document handling.",
+          "cost": "$10-25/mo",
+          "when": "Before first paid project. Never start work without a signed engagement letter."
+        },
+        {
+          "name": "Google Drive or SharePoint (encrypted)",
+          "purpose": "Secure file sharing for bank statements, tax returns, payroll data. Must have encryption and access controls.",
+          "cost": "$6-12/mo",
+          "when": "Day 1. Clients share sensitive financial data immediately."
+        },
+        {
+          "name": "Professional liability insurance (E&O)",
+          "purpose": "Covers errors in financial models, advice, or reporting that lead to client losses",
+          "cost": "$500-1,500/year",
+          "when": "Before first paid project. Non-negotiable in finance consulting."
+        }
       ],
       "education": [
-        {"name": "QuickBooks ProAdvisor Certification", "type": "certification", "cost": "Free", "time": "10-15 hours", "note": "Signals you work in the client's ecosystem. Required for multi-client dashboard access."},
-        {"name": "Xero Advisor Certification", "type": "certification", "cost": "Free", "time": "8-12 hours", "note": "Get both QB and Xero certs if you want to serve any small business."},
-        {"name": "Corporate Finance Institute (CFI) — FMVA", "type": "certification", "cost": "$497/year", "time": "120+ hours", "note": "Financial Modeling & Valuation Analyst. Good for building modeling chops if you came from accounting, not FP&A."},
-        {"name": "CPA (Certified Public Accountant)", "type": "license", "cost": "$2,000-4,000 (exam + prep)", "time": "6-18 months of study", "note": "Highest trust signal for small business clients. Not legally required for consulting, but dramatically increases conversion on discovery calls."},
-        {"name": "CFA Level I", "type": "certification", "cost": "$2,550 (registration + exam)", "time": "300+ hours study", "note": "Overkill for fractional CFO work but valuable if targeting VC-backed startups or investment-adjacent clients."}
+        {
+          "name": "QuickBooks ProAdvisor Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "10-15 hours",
+          "note": "Signals you work in the client's ecosystem. Required for multi-client dashboard access."
+        },
+        {
+          "name": "Xero Advisor Certification",
+          "type": "certification",
+          "cost": "Free",
+          "time": "8-12 hours",
+          "note": "Get both QB and Xero certs if you want to serve any small business."
+        },
+        {
+          "name": "Corporate Finance Institute (CFI) \u2014 FMVA",
+          "type": "certification",
+          "cost": "$497/year",
+          "time": "120+ hours",
+          "note": "Financial Modeling & Valuation Analyst. Good for building modeling chops if you came from accounting, not FP&A."
+        },
+        {
+          "name": "CPA (Certified Public Accountant)",
+          "type": "license",
+          "cost": "$2,000-4,000 (exam + prep)",
+          "time": "6-18 months of study",
+          "note": "Highest trust signal for small business clients. Not legally required for consulting, but dramatically increases conversion on discovery calls."
+        },
+        {
+          "name": "CFA Level I",
+          "type": "certification",
+          "cost": "$2,550 (registration + exam)",
+          "time": "300+ hours study",
+          "note": "Overkill for fractional CFO work but valuable if targeting VC-backed startups or investment-adjacent clients."
+        }
       ],
       "startup_costs": "$1,500-4,000. Includes LLC formation ($100-500), E&O insurance ($500-1,500/yr), secure file sharing ($72-144/yr), document signing ($120-300/yr), and basic website ($0-500). No physical office, inventory, or equipment beyond a laptop needed. Lowest startup cost of almost any professional service.",
-      "hours_per_week": "5-15 hours/week alongside full-time employment. One project (financial model or budget build) takes 15-30 hours total, spread over 2-4 weeks. Most side-project work happens evenings and weekends. Check your employment agreement — finance roles often restrict outside work more than other industries.",
-      "risk_profile": "Low. You are selling expertise you already have to a market that already needs it. No inventory, no physical location, no employees. E&O insurance covers professional liability. The biggest risk is reputational: one bad financial model that leads to a poor business decision can damage referral relationships. Mitigate by double-checking every deliverable and never working outside your competence. Financial consulting has the lowest failure rate of any service career transition because demand is structural, not discretionary — every business needs someone to close the books.",
+      "hours_per_week": "5-15 hours/week alongside full-time employment. One project (financial model or budget build) takes 15-30 hours total, spread over 2-4 weeks. Most side-project work happens evenings and weekends. Check your employment agreement \u2014 finance roles often restrict outside work more than other industries.",
+      "risk_profile": "Low. You are selling expertise you already have to a market that already needs it. No inventory, no physical location, no employees. E&O insurance covers professional liability. The biggest risk is reputational: one bad financial model that leads to a poor business decision can damage referral relationships. Mitigate by double-checking every deliverable and never working outside your competence. Financial consulting has the lowest failure rate of any service career transition because demand is structural, not discretionary \u2014 every business needs someone to close the books.",
       "failure_patterns": [
-        "Left a VP Finance role at 8 years experience thinking that was enough. Took me 14 months to land my first real client. Every prospect asked 'how many companies have you been CFO for?' and I had to say zero. Went back to corporate for 3 more years, came out at 11 years with a controller-to-VP trajectory on my resume, and the first 3 clients came within 60 days. (Pattern: premature exit — the fractional market punishes thin resumes exponentially harder than creative freelancing)",
-        "Priced my first engagement at $1,500/month because I was scared of losing the deal. Six months later I was working 25 hours/week for that client, handling AP, AR, payroll questions, and monthly close — basically a part-time bookkeeper at a CFO's hourly rate inverted. When I tried to raise the price to $4K they said 'but we have always paid $1,500.' Had to fire my own first client. (Pattern: anchor price trap — your first rate becomes the ceiling for that client forever)",
-        "Quit my job on a Friday, announced 'fractional CFO' on LinkedIn on Monday, got 200 likes from other finance people, zero client inquiries. Spent 4 months posting content and attending networking events. Turns out my entire network was other finance professionals, not business owners. The CPAs and attorneys I should have been building relationships with for years — I had ignored them. (Pattern: peer-network echo chamber — finance professionals network with each other, not with their actual buyer)",
-        "Took on a client in an industry I knew nothing about (medical devices). Assumed finance is finance. Turns out revenue recognition for device sales with service contracts is wildly complex, and I did not know the regulatory reporting requirements. Client figured it out in month 2 when I asked basic questions their previous bookkeeper could answer. Lost the client and the referral source. (Pattern: false generalist confidence — industry-specific knowledge is the moat, not financial modeling skills)",
-        "Built beautiful financial models, investor decks, and dashboards. Never once asked the client what decisions they were trying to make. After 3 months they said 'this is great work but I do not know what to do with any of it.' They wanted someone to sit next to them and say 'fire this person, cut this expense, raise prices 15%.' I was delivering artifacts, not advice. (Pattern: deliverable over decision — clients pay for judgment, not spreadsheets)"
-      ]
+        "Left a VP Finance role at 8 years experience thinking that was enough. Took me 14 months to land my first real client. Every prospect asked 'how many companies have you been CFO for?' and I had to say zero. Went back to corporate for 3 more years, came out at 11 years with a controller-to-VP trajectory on my resume, and the first 3 clients came within 60 days. (Pattern: premature exit \u2014 the fractional market punishes thin resumes exponentially harder than creative freelancing)",
+        "Priced my first engagement at $1,500/month because I was scared of losing the deal. Six months later I was working 25 hours/week for that client, handling AP, AR, payroll questions, and monthly close \u2014 basically a part-time bookkeeper at a CFO's hourly rate inverted. When I tried to raise the price to $4K they said 'but we have always paid $1,500.' Had to fire my own first client. (Pattern: anchor price trap \u2014 your first rate becomes the ceiling for that client forever)",
+        "Quit my job on a Friday, announced 'fractional CFO' on LinkedIn on Monday, got 200 likes from other finance people, zero client inquiries. Spent 4 months posting content and attending networking events. Turns out my entire network was other finance professionals, not business owners. The CPAs and attorneys I should have been building relationships with for years \u2014 I had ignored them. (Pattern: peer-network echo chamber \u2014 finance professionals network with each other, not with their actual buyer)",
+        "Took on a client in an industry I knew nothing about (medical devices). Assumed finance is finance. Turns out revenue recognition for device sales with service contracts is wildly complex, and I did not know the regulatory reporting requirements. Client figured it out in month 2 when I asked basic questions their previous bookkeeper could answer. Lost the client and the referral source. (Pattern: false generalist confidence \u2014 industry-specific knowledge is the moat, not financial modeling skills)",
+        "Built beautiful financial models, investor decks, and dashboards. Never once asked the client what decisions they were trying to make. After 3 months they said 'this is great work but I do not know what to do with any of it.' They wanted someone to sit next to them and say 'fire this person, cut this expense, raise prices 15%.' I was delivering artifacts, not advice. (Pattern: deliverable over decision \u2014 clients pay for judgment, not spreadsheets)"
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 4,
+        "high": 12
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -170,27 +259,51 @@
       "actions": [
         {
           "text": "After delivering a project (financial model, budget, investor deck), propose a monthly engagement: 'Your books need attention every month. Let me close the books, build a monthly reporting package, and do a 60-minute review call with you. $3-5K/month.'",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a standard monthly deliverable package: financial statements with written commentary, rolling 13-week cash flow forecast, KPI dashboard, and a monthly review call. This becomes your productized retainer.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Set up a proper engagement letter that defines scope, deliverables, meeting cadence, and what counts as out-of-scope work. This is your single most important document for preventing scope creep.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a monthly close calendar and onboarding checklist so every client follows the same process. Standardise your first 30 days: discovery, system access, historical data review, baseline reporting.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Charge an onboarding fee separate from the monthly retainer ($2-5K) for the initial 30-60 day setup and discovery phase. This covers the heaviest work and anchors the relationship correctly.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Target 3-5 retainer clients in your first year. A solo fractional CFO comfortably serves 4-8 clients. At $3-5K/month each, 4 clients is $144-240K/year.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months from first project to first retainer. 6-12 months to reach 3-5 retainer clients. The natural finance calendar (monthly close, quarterly reporting) makes retainers feel obvious to clients, not pushy.",
@@ -206,30 +319,100 @@
       "pricing": "Monthly retainers: $3,000-5,000/month for a standard engagement (10-20 hrs/month) with clients in the $1-5M revenue range. Light engagements (5-10 hrs/month): $2,500-4,500/month. Onboarding fee: $2,000-5,000 as a one-time setup charge separate from the monthly retainer, covering the first 30-60 days of discovery, system access, and baseline reporting. The retainer should always be compared to the alternative: a full-time CFO at $150-350K total comp. At $5K/month ($60K/year), you are 60-80% cheaper than a hire, and the client gets someone with 15+ years of experience across multiple companies instead of one person learning on the job.",
       "unique_to_career": "The monthly financial close is a structural forcing function that no other service career has. Copywriters and designers must manufacture reasons for recurring work. Financial consultants have an inherently recurring calendar: books close every month, quarterly reporting has hard deadlines, annual budgets must be built, and tax filing has non-negotiable due dates. The retainer is not a sales tactic, it is the natural shape of the work. This means the conversation shifts from 'why should I keep paying you monthly?' to 'who is going to close my books next month if you stop?' The retention rate for fractional CFO retainers is significantly higher than other service retainers because the switching cost is real: a new CFO needs 30-60 days of onboarding to understand the client's financial landscape.",
       "tools": [
-        {"name": "QuickBooks Online (Advanced)", "purpose": "Multi-client management via Accountant dashboard, automated bank feeds, custom reporting, class/location tracking", "cost": "Free via ProAdvisor (you access client's subscription)", "when": "Every retainer client. The accountant dashboard lets you switch between clients instantly."},
-        {"name": "Xero HQ", "purpose": "Multi-client hub for Xero-based clients. Same function as QB Accountant dashboard.", "cost": "Free for advisors", "when": "If 2+ clients use Xero."},
-        {"name": "Fathom or Jirav", "purpose": "Automated financial reporting, KPI dashboards, 3-way forecasting, visual board decks. Replaces manual Excel reporting.", "cost": "$39-500/mo depending on client count", "when": "After 2nd retainer client. Manual reporting does not scale past 3 clients."},
-        {"name": "Bill.com or Melio", "purpose": "AP/AR automation. Removes you from payment processing workflows that eat advisory time.", "cost": "Client pays ($39-69/mo)", "when": "When you notice 3+ hours/month per client on payment-related tasks."},
-        {"name": "Loom", "purpose": "Async video walkthroughs of monthly reports, dashboards, and financial models. Replaces half your live meeting time.", "cost": "Free-$12.50/mo", "when": "Month 1 of first retainer. Record your monthly report walkthrough instead of scheduling a 60-min call for every client."},
-        {"name": "HubSpot CRM (free tier)", "purpose": "Track referral partners, prospect pipeline, and client touchpoints. At 3-5 clients you need a system.", "cost": "Free", "when": "After 2nd client. Before that, a spreadsheet is fine."},
-        {"name": "Dext or Hubdoc", "purpose": "Receipt capture and document collection from clients. Stops the 'can you send me that invoice?' email chains.", "cost": "$20-50/mo per client (client pays)", "when": "When client document collection becomes a bottleneck (usually client 2-3)."}
+        {
+          "name": "QuickBooks Online (Advanced)",
+          "purpose": "Multi-client management via Accountant dashboard, automated bank feeds, custom reporting, class/location tracking",
+          "cost": "Free via ProAdvisor (you access client's subscription)",
+          "when": "Every retainer client. The accountant dashboard lets you switch between clients instantly."
+        },
+        {
+          "name": "Xero HQ",
+          "purpose": "Multi-client hub for Xero-based clients. Same function as QB Accountant dashboard.",
+          "cost": "Free for advisors",
+          "when": "If 2+ clients use Xero."
+        },
+        {
+          "name": "Fathom or Jirav",
+          "purpose": "Automated financial reporting, KPI dashboards, 3-way forecasting, visual board decks. Replaces manual Excel reporting.",
+          "cost": "$39-500/mo depending on client count",
+          "when": "After 2nd retainer client. Manual reporting does not scale past 3 clients."
+        },
+        {
+          "name": "Bill.com or Melio",
+          "purpose": "AP/AR automation. Removes you from payment processing workflows that eat advisory time.",
+          "cost": "Client pays ($39-69/mo)",
+          "when": "When you notice 3+ hours/month per client on payment-related tasks."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Async video walkthroughs of monthly reports, dashboards, and financial models. Replaces half your live meeting time.",
+          "cost": "Free-$12.50/mo",
+          "when": "Month 1 of first retainer. Record your monthly report walkthrough instead of scheduling a 60-min call for every client."
+        },
+        {
+          "name": "HubSpot CRM (free tier)",
+          "purpose": "Track referral partners, prospect pipeline, and client touchpoints. At 3-5 clients you need a system.",
+          "cost": "Free",
+          "when": "After 2nd client. Before that, a spreadsheet is fine."
+        },
+        {
+          "name": "Dext or Hubdoc",
+          "purpose": "Receipt capture and document collection from clients. Stops the 'can you send me that invoice?' email chains.",
+          "cost": "$20-50/mo per client (client pays)",
+          "when": "When client document collection becomes a bottleneck (usually client 2-3)."
+        }
       ],
       "education": [
-        {"name": "Fractional CFO School Certification", "type": "certification", "cost": "$1,497", "time": "40-60 hours (self-paced)", "note": "Best for bookkeepers/accountants moving into advisory. Includes engagement letter templates, pricing frameworks, and onboarding checklists. The templates alone save weeks."},
-        {"name": "The Noble CFO Practice System", "type": "course", "cost": "$597-2,497", "time": "20-40 hours", "note": "Built by a 43-year finance veteran. Focuses on practice operations: client management, scope discipline, pricing strategy. Best for experienced finance pros who know the technical work but not the business of consulting."},
-        {"name": "CPA (if not already held)", "type": "license", "cost": "$2,000-4,000 (exam + prep)", "time": "6-18 months", "note": "At retainer stage, CPA becomes a conversion multiplier. Discovery calls close 2-3x faster when you can say 'I am a CPA.' Worth the investment if you plan to stay in fractional work long-term."},
-        {"name": "CFI — Business Valuation Modeling", "type": "course", "cost": "$497/year (full access)", "time": "20-30 hours", "note": "Unlocks valuation and M&A advisory project work at $5-25K per engagement. High ROI skill addition for retainer clients considering exit or fundraising."},
-        {"name": "EOS (Entrepreneurial Operating System) training", "type": "workshop", "cost": "$500-2,000", "time": "2-day workshop", "note": "Many small business clients use EOS. Understanding their operating system makes you a better strategic partner and deepens the advisory relationship beyond numbers."}
+        {
+          "name": "Fractional CFO School Certification",
+          "type": "certification",
+          "cost": "$1,497",
+          "time": "40-60 hours (self-paced)",
+          "note": "Best for bookkeepers/accountants moving into advisory. Includes engagement letter templates, pricing frameworks, and onboarding checklists. The templates alone save weeks."
+        },
+        {
+          "name": "The Noble CFO Practice System",
+          "type": "course",
+          "cost": "$597-2,497",
+          "time": "20-40 hours",
+          "note": "Built by a 43-year finance veteran. Focuses on practice operations: client management, scope discipline, pricing strategy. Best for experienced finance pros who know the technical work but not the business of consulting."
+        },
+        {
+          "name": "CPA (if not already held)",
+          "type": "license",
+          "cost": "$2,000-4,000 (exam + prep)",
+          "time": "6-18 months",
+          "note": "At retainer stage, CPA becomes a conversion multiplier. Discovery calls close 2-3x faster when you can say 'I am a CPA.' Worth the investment if you plan to stay in fractional work long-term."
+        },
+        {
+          "name": "CFI \u2014 Business Valuation Modeling",
+          "type": "course",
+          "cost": "$497/year (full access)",
+          "time": "20-30 hours",
+          "note": "Unlocks valuation and M&A advisory project work at $5-25K per engagement. High ROI skill addition for retainer clients considering exit or fundraising."
+        },
+        {
+          "name": "EOS (Entrepreneurial Operating System) training",
+          "type": "workshop",
+          "cost": "$500-2,000",
+          "time": "2-day workshop",
+          "note": "Many small business clients use EOS. Understanding their operating system makes you a better strategic partner and deepens the advisory relationship beyond numbers."
+        }
       ],
-      "startup_costs": "$2,000-6,000 annually at retainer scale. E&O insurance ($500-1,500/yr), reporting tool like Fathom ($468-1,200/yr), CRM (free-$600/yr), document signing ($120-300/yr), professional website ($500-2,000 one-time), business cards and professional branding ($200-500). The jump from project to retainer does not require major new investment — it requires process and systems, not tools.",
+      "startup_costs": "$2,000-6,000 annually at retainer scale. E&O insurance ($500-1,500/yr), reporting tool like Fathom ($468-1,200/yr), CRM (free-$600/yr), document signing ($120-300/yr), professional website ($500-2,000 one-time), business cards and professional branding ($200-500). The jump from project to retainer does not require major new investment \u2014 it requires process and systems, not tools.",
       "hours_per_week": "20-40 hours/week if this is your full-time gig. Each retainer client requires 10-20 hours/month (2.5-5 hours/week). At 4 clients you are at 10-20 hours/week of delivery plus 5-10 hours/week of business development, admin, and referral partner maintenance. The month-end close creates predictable workload spikes in week 1 of each month.",
-      "risk_profile": "Low-Medium. Retainer revenue is predictable and sticky (high switching costs for clients). The main risk is client concentration: if one client represents 40%+ of your income and they leave, you have a cash flow gap. Mitigate by never letting one client exceed 30% of revenue and maintaining a 3-month cash reserve. Secondary risk is scope creep turning you into an expensive bookkeeper instead of a strategic advisor — this erodes margins invisibly. E&O insurance covers professional errors.",
+      "risk_profile": "Low-Medium. Retainer revenue is predictable and sticky (high switching costs for clients). The main risk is client concentration: if one client represents 40%+ of your income and they leave, you have a cash flow gap. Mitigate by never letting one client exceed 30% of revenue and maintaining a 3-month cash reserve. Secondary risk is scope creep turning you into an expensive bookkeeper instead of a strategic advisor \u2014 this erodes margins invisibly. E&O insurance covers professional errors.",
       "failure_patterns": [
-        "Had 3 retainer clients at $4K/month each. Felt like I was crushing it — $144K/year run rate. Then client #1 (40% of revenue) got acquired and the new parent company brought their own finance team. Lost $48K/year overnight with no pipeline because I had stopped all business development when I hit 3 clients. Took 5 months to replace. (Pattern: client concentration complacency — stop selling when full and one departure creates a crisis)",
-        "Started every client engagement saying 'I am your fractional CFO, I do strategy.' Six months in, I was reconciling bank feeds, chasing down receipts, and answering AP questions. I had become a $200/hour bookkeeper because I never said no to small requests. When I tried to hire a bookkeeper to take over the production work, the client said 'but I am already paying you for that.' (Pattern: invisible scope creep — small tasks accumulate until advisory work is squeezed out entirely)",
-        "Onboarded a new client and immediately started building a beautiful financial model and dashboard. Spent 40 hours in the first month. The client's bookkeeping was a disaster — unreconciled accounts, miscategorized transactions, 6 months of unfiled sales tax. My model was built on garbage data. Had to redo everything after cleaning up the books. Should have spent month 1 on cleanup and month 2 on the model. (Pattern: skipping the foundation — building strategic outputs on top of broken bookkeeping)",
-        "Signed a client at $3K/month, 15 hours. The owner called me constantly — sometimes 3-4 times a day for questions that took 2 minutes each but interrupted my other client work. I was doing 25+ hours/month for a $3K engagement. Never set communication boundaries in the engagement letter. When I tried to add them retroactively, the client felt like I was pulling back. (Pattern: missing communication boundaries — unlimited access at a fixed price makes every client your most expensive one)"
-      ]
+        "Had 3 retainer clients at $4K/month each. Felt like I was crushing it \u2014 $144K/year run rate. Then client #1 (40% of revenue) got acquired and the new parent company brought their own finance team. Lost $48K/year overnight with no pipeline because I had stopped all business development when I hit 3 clients. Took 5 months to replace. (Pattern: client concentration complacency \u2014 stop selling when full and one departure creates a crisis)",
+        "Started every client engagement saying 'I am your fractional CFO, I do strategy.' Six months in, I was reconciling bank feeds, chasing down receipts, and answering AP questions. I had become a $200/hour bookkeeper because I never said no to small requests. When I tried to hire a bookkeeper to take over the production work, the client said 'but I am already paying you for that.' (Pattern: invisible scope creep \u2014 small tasks accumulate until advisory work is squeezed out entirely)",
+        "Onboarded a new client and immediately started building a beautiful financial model and dashboard. Spent 40 hours in the first month. The client's bookkeeping was a disaster \u2014 unreconciled accounts, miscategorized transactions, 6 months of unfiled sales tax. My model was built on garbage data. Had to redo everything after cleaning up the books. Should have spent month 1 on cleanup and month 2 on the model. (Pattern: skipping the foundation \u2014 building strategic outputs on top of broken bookkeeping)",
+        "Signed a client at $3K/month, 15 hours. The owner called me constantly \u2014 sometimes 3-4 times a day for questions that took 2 minutes each but interrupted my other client work. I was doing 25+ hours/month for a $3K engagement. Never set communication boundaries in the engagement letter. When I tried to add them retroactively, the client felt like I was pulling back. (Pattern: missing communication boundaries \u2014 unlimited access at a fixed price makes every client your most expensive one)"
+      ],
+      "cumulative_months": {
+        "low": 4,
+        "mid": 10,
+        "high": 24
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -237,27 +420,51 @@
       "actions": [
         {
           "text": "Define 2-3 tiered service packages with fixed scope and fixed price. Example: Tier 1 'Financial Foundations' ($2,500-4,500/mo) = monthly close + reporting + KPI dashboard + monthly call. Tier 2 'Strategic Partnership' ($4,500-8,500/mo) = adds budgeting, margin analysis, scenario modeling, lender reporting, bi-weekly calls. Tier 3 'CFO Plus' ($8,500-15,000/mo or project-based) = capital raises, M&A prep, turnarounds.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Niche by company size (revenue band) AND industry. 'Fractional CFO for SaaS companies doing $1-10M ARR' is 10x more marketable than 'fractional CFO for small businesses'.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build your tech stack into a repeatable delivery machine: standardised chart of accounts templates, automated bank feeds, pre-built reporting dashboards, cash flow forecast templates. Every client gets the same system.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Publish your packages and approximate pricing on your website so prospects self-qualify before the discovery call. This filters out clients who cannot afford you and signals confidence.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create a formal onboarding process document (first 30 days) with milestones, deliverables, and system access requirements so setup is identical for every new client.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Implement annual price reviews tied to client revenue milestones. As the client grows, your engagement should grow with them. Adjust scope, never discount.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months after establishing retainer clients. You need enough client data to know your true cost per engagement before you can fix prices accurately. Rushing productization before understanding your delivery costs leads to underpricing.",
@@ -272,30 +479,95 @@
       "pricing": "Tier 1 'Financial Foundations': $2,500-4,500/month (monthly close, reporting, KPI dashboard, one monthly call). Tier 2 'Strategic Partnership': $4,500-8,500/month (adds budgeting, margin analysis, scenario modeling, lender reporting, bi-weekly calls). Tier 3 'CFO Plus': $8,500-15,000/month or project-based (capital raises, M&A prep, turnaround advisory, board-level presentations). Onboarding fee remains at $2,000-5,000 across all tiers. Price tiers by client revenue band, not by your hours. A $5M ARR SaaS company pays more than a $1M services business even if the deliverables are identical, because the financial complexity and stakes are higher. Annual price escalation clauses tied to the client's revenue growth (e.g., retainer increases when client crosses $5M, $10M, $20M thresholds) prevent underpricing as the relationship matures.",
       "unique_to_career": "Financial consulting productizes more naturally than almost any other service career because the deliverables are inherently standardised. Every business needs the same monthly close, the same quarterly reporting cadence, and the same cash flow forecasting structure. The variation is in the complexity of the numbers, not the shape of the work. This means your templates, dashboards, and onboarding checklists transfer across clients with minimal customisation. A graphic designer's brand identity package must feel bespoke. A fractional CFO's monthly reporting package is expected to follow a standard structure, which is exactly what makes it scalable. The tiered pricing model also maps cleanly to client revenue bands, giving you a natural price escalation path that other service careers lack.",
       "tools": [
-        {"name": "Fathom (or Jirav / Reach Reporting)", "purpose": "Automated 3-way financial reporting, visual dashboards, variance analysis, board deck generation. The backbone of a productized CFO practice.", "cost": "$39-100/mo per client (Fathom), $500-1,000/mo (Jirav for larger firms)", "when": "Required at this rung. Manual Excel reporting cannot support 5+ clients with consistent quality."},
-        {"name": "Karbon or Financial Cents", "purpose": "Practice management — client task tracking, workflow templates, deadline management, team collaboration. Built specifically for accounting/finance firms.", "cost": "$59-79/user/mo (Karbon), $39-69/user/mo (Financial Cents)", "when": "When you have 5+ clients and task management in Asana or spreadsheets starts breaking."},
-        {"name": "Ignition (formerly Practice Ignition)", "purpose": "Automated proposals, engagement letters, and recurring billing. Client signs proposal and payment starts automatically.", "cost": "$99-199/mo", "when": "When you are sending 2+ proposals per month. Automates the most time-consuming part of client acquisition."},
-        {"name": "Spotlight Reporting or LivePlan", "purpose": "Visual forecasting, scenario modeling, and strategic planning dashboards you can present to clients or their boards.", "cost": "$45-100/mo per client", "when": "For Tier 2-3 clients who need board-ready reporting and scenario analysis beyond basic monthly close."},
-        {"name": "Zapier or Make", "purpose": "Workflow automation — connect QuickBooks to Slack for cash alerts, auto-generate monthly report reminders, sync CRM with accounting tools.", "cost": "$20-73/mo", "when": "When you notice repeating manual tasks across 3+ clients. Automate the connective tissue between tools."},
-        {"name": "Calendly or SavvyCal", "purpose": "Standardised client meeting scheduling. At productized scale, every client gets a fixed monthly or bi-weekly slot.", "cost": "$10-20/mo", "when": "When scheduling 10+ client meetings per month becomes a time sink."}
+        {
+          "name": "Fathom (or Jirav / Reach Reporting)",
+          "purpose": "Automated 3-way financial reporting, visual dashboards, variance analysis, board deck generation. The backbone of a productized CFO practice.",
+          "cost": "$39-100/mo per client (Fathom), $500-1,000/mo (Jirav for larger firms)",
+          "when": "Required at this rung. Manual Excel reporting cannot support 5+ clients with consistent quality."
+        },
+        {
+          "name": "Karbon or Financial Cents",
+          "purpose": "Practice management \u2014 client task tracking, workflow templates, deadline management, team collaboration. Built specifically for accounting/finance firms.",
+          "cost": "$59-79/user/mo (Karbon), $39-69/user/mo (Financial Cents)",
+          "when": "When you have 5+ clients and task management in Asana or spreadsheets starts breaking."
+        },
+        {
+          "name": "Ignition (formerly Practice Ignition)",
+          "purpose": "Automated proposals, engagement letters, and recurring billing. Client signs proposal and payment starts automatically.",
+          "cost": "$99-199/mo",
+          "when": "When you are sending 2+ proposals per month. Automates the most time-consuming part of client acquisition."
+        },
+        {
+          "name": "Spotlight Reporting or LivePlan",
+          "purpose": "Visual forecasting, scenario modeling, and strategic planning dashboards you can present to clients or their boards.",
+          "cost": "$45-100/mo per client",
+          "when": "For Tier 2-3 clients who need board-ready reporting and scenario analysis beyond basic monthly close."
+        },
+        {
+          "name": "Zapier or Make",
+          "purpose": "Workflow automation \u2014 connect QuickBooks to Slack for cash alerts, auto-generate monthly report reminders, sync CRM with accounting tools.",
+          "cost": "$20-73/mo",
+          "when": "When you notice repeating manual tasks across 3+ clients. Automate the connective tissue between tools."
+        },
+        {
+          "name": "Calendly or SavvyCal",
+          "purpose": "Standardised client meeting scheduling. At productized scale, every client gets a fixed monthly or bi-weekly slot.",
+          "cost": "$10-20/mo",
+          "when": "When scheduling 10+ client meetings per month becomes a time sink."
+        }
       ],
       "education": [
-        {"name": "The CFO Accelerator (Adam Kiefer)", "type": "coaching program", "cost": "$5,000-15,000", "time": "6-12 months", "note": "Specifically designed for fractional CFOs scaling from solo to firm. Covers pricing strategy, productization, team building, and client management. ROI is fastest for practitioners at 4-6 clients who feel capacity-capped."},
-        {"name": "Bold Fractional CFO (Tatiana Tsoir)", "type": "coaching program", "cost": "$3,000-8,000", "time": "12 weeks", "note": "CPA/MBA-led program focused on positioning, pricing, and practice building. Strong emphasis on premium pricing psychology and niche selection."},
-        {"name": "CMA (Certified Management Accountant)", "type": "certification", "cost": "$1,500-3,000 (exam + prep)", "time": "6-12 months study", "note": "Stronger than CPA for manufacturing, cost accounting, and operational finance niches. Differentiator if your niche is operations-heavy."},
-        {"name": "Value pricing certification (VeraSage or similar)", "type": "course", "cost": "$500-2,000", "time": "20-40 hours", "note": "Transforms how you think about pricing. Moves you from hours-based to value-based permanently. Critical for productized tier pricing."},
-        {"name": "Industry-specific deep dive (SaaS Metrics, E-commerce Finance, Real Estate)", "type": "self-study", "cost": "$200-1,000 (courses, books, conferences)", "time": "40-80 hours", "note": "Your niche knowledge is the moat. Invest 5+ hours/month in learning the specific financial dynamics, benchmarks, and investor expectations of your chosen industry."}
+        {
+          "name": "The CFO Accelerator (Adam Kiefer)",
+          "type": "coaching program",
+          "cost": "$5,000-15,000",
+          "time": "6-12 months",
+          "note": "Specifically designed for fractional CFOs scaling from solo to firm. Covers pricing strategy, productization, team building, and client management. ROI is fastest for practitioners at 4-6 clients who feel capacity-capped."
+        },
+        {
+          "name": "Bold Fractional CFO (Tatiana Tsoir)",
+          "type": "coaching program",
+          "cost": "$3,000-8,000",
+          "time": "12 weeks",
+          "note": "CPA/MBA-led program focused on positioning, pricing, and practice building. Strong emphasis on premium pricing psychology and niche selection."
+        },
+        {
+          "name": "CMA (Certified Management Accountant)",
+          "type": "certification",
+          "cost": "$1,500-3,000 (exam + prep)",
+          "time": "6-12 months study",
+          "note": "Stronger than CPA for manufacturing, cost accounting, and operational finance niches. Differentiator if your niche is operations-heavy."
+        },
+        {
+          "name": "Value pricing certification (VeraSage or similar)",
+          "type": "course",
+          "cost": "$500-2,000",
+          "time": "20-40 hours",
+          "note": "Transforms how you think about pricing. Moves you from hours-based to value-based permanently. Critical for productized tier pricing."
+        },
+        {
+          "name": "Industry-specific deep dive (SaaS Metrics, E-commerce Finance, Real Estate)",
+          "type": "self-study",
+          "cost": "$200-1,000 (courses, books, conferences)",
+          "time": "40-80 hours",
+          "note": "Your niche knowledge is the moat. Invest 5+ hours/month in learning the specific financial dynamics, benchmarks, and investor expectations of your chosen industry."
+        }
       ],
       "startup_costs": "$4,000-10,000 annually. Practice management software ($700-950/yr), reporting automation ($468-1,200/yr), proposal/billing automation ($1,200-2,400/yr), E&O insurance ($1,000-2,000/yr at higher coverage), professional website with package pages ($1,000-3,000 one-time), coaching program ($3,000-15,000 one-time). The investment shifts from tools to systems and education. ROI is clear: one additional client at $5K/month covers the entire annual tool cost in the first month.",
-      "hours_per_week": "30-45 hours/week. At 5-8 clients with productized delivery, each client requires 8-15 hours/month (down from 10-20 at retainer stage because templates and automation reduce production time). Add 8-12 hours/week for business development, content, referral partner maintenance, and practice improvement. Total workweek: 35-50 hours. Content is not a separate job — it is the marketing function of your consulting practice.",
-      "risk_profile": "Low-Medium. Productized pricing de-risks revenue by making it predictable and scope-bounded. The engagement letter defines exactly what is included, reducing scope creep disputes. Main risks: (1) pricing tiers too low because you set them based on current costs, not value to client, (2) technology dependence — if Fathom or your reporting tool has an outage during month-end close, you need a manual fallback, (3) commoditization — if your packages look identical to every other fractional CFO, you compete on price. Niche specialization is the antidote.",
+      "hours_per_week": "30-45 hours/week. At 5-8 clients with productized delivery, each client requires 8-15 hours/month (down from 10-20 at retainer stage because templates and automation reduce production time). Add 8-12 hours/week for business development, content, referral partner maintenance, and practice improvement. Total workweek: 35-50 hours. Content is not a separate job \u2014 it is the marketing function of your consulting practice.",
+      "risk_profile": "Low-Medium. Productized pricing de-risks revenue by making it predictable and scope-bounded. The engagement letter defines exactly what is included, reducing scope creep disputes. Main risks: (1) pricing tiers too low because you set them based on current costs, not value to client, (2) technology dependence \u2014 if Fathom or your reporting tool has an outage during month-end close, you need a manual fallback, (3) commoditization \u2014 if your packages look identical to every other fractional CFO, you compete on price. Niche specialization is the antidote.",
       "failure_patterns": [
-        "Built three beautiful tiers on my website. Tier 1 at $2,500, Tier 2 at $5,000, Tier 3 at $10,000. Every single prospect chose Tier 1 and then asked for Tier 2 deliverables. I had not made the value difference between tiers obvious enough. The packages described activities (monthly close, reporting) instead of outcomes (know your cash position, make confident hiring decisions, be board-ready). Reframed around outcomes and Tier 2 became the default choice. (Pattern: activity-based packaging — tiers must sell outcomes, not task lists)",
-        "Productized my offering and published prices on my website. Got a flood of price-shoppers asking for discounts. Turns out I had attracted the wrong audience — people searching for 'cheap CFO' instead of 'fractional CFO for SaaS.' My content and SEO were targeting cost-conscious buyers instead of value-conscious ones. Had to rebuild my entire web presence around my niche. (Pattern: pricing transparency without positioning — public pricing attracts bargain hunters unless paired with strong niche authority)",
-        "Had 6 clients on productized retainers, all in different industries. Healthcare, e-commerce, construction, SaaS, restaurant, professional services. I could not build reusable templates because every client's financial structure was different. My 'productized' service was actually 6 custom engagements with the same price tag. Dropped 3 clients to focus on SaaS only, and suddenly my templates, benchmarks, and onboarding process actually transferred. (Pattern: false productization — same price is not the same as same process unless you serve one niche)",
-        "Automated my reporting with Fathom and started sending beautiful automated dashboards to clients without a walkthrough call. Two clients churned within 3 months. They said the reports were 'nice but I do not know what to do with them.' Automation replaced the deliverable but not the conversation. Added the walkthrough call back and retention went back to normal. (Pattern: automating the relationship away — the meeting is the product, the report is the excuse for the meeting)",
-        "Priced Tier 2 at $5,000/month and included 'unlimited email support.' Within 4 months, my two most anxious clients were sending 15-20 emails per week. I was spending more time on email than on actual financial work. Replaced 'unlimited email' with 'bi-weekly calls plus 48-hour email response SLA with up to 10 emails/month included, additional at $200/hr.' Lost zero clients. (Pattern: unlimited access clause — 'unlimited' in a fixed-price package always gets exploited by the most anxious clients)"
-      ]
+        "Built three beautiful tiers on my website. Tier 1 at $2,500, Tier 2 at $5,000, Tier 3 at $10,000. Every single prospect chose Tier 1 and then asked for Tier 2 deliverables. I had not made the value difference between tiers obvious enough. The packages described activities (monthly close, reporting) instead of outcomes (know your cash position, make confident hiring decisions, be board-ready). Reframed around outcomes and Tier 2 became the default choice. (Pattern: activity-based packaging \u2014 tiers must sell outcomes, not task lists)",
+        "Productized my offering and published prices on my website. Got a flood of price-shoppers asking for discounts. Turns out I had attracted the wrong audience \u2014 people searching for 'cheap CFO' instead of 'fractional CFO for SaaS.' My content and SEO were targeting cost-conscious buyers instead of value-conscious ones. Had to rebuild my entire web presence around my niche. (Pattern: pricing transparency without positioning \u2014 public pricing attracts bargain hunters unless paired with strong niche authority)",
+        "Had 6 clients on productized retainers, all in different industries. Healthcare, e-commerce, construction, SaaS, restaurant, professional services. I could not build reusable templates because every client's financial structure was different. My 'productized' service was actually 6 custom engagements with the same price tag. Dropped 3 clients to focus on SaaS only, and suddenly my templates, benchmarks, and onboarding process actually transferred. (Pattern: false productization \u2014 same price is not the same as same process unless you serve one niche)",
+        "Automated my reporting with Fathom and started sending beautiful automated dashboards to clients without a walkthrough call. Two clients churned within 3 months. They said the reports were 'nice but I do not know what to do with them.' Automation replaced the deliverable but not the conversation. Added the walkthrough call back and retention went back to normal. (Pattern: automating the relationship away \u2014 the meeting is the product, the report is the excuse for the meeting)",
+        "Priced Tier 2 at $5,000/month and included 'unlimited email support.' Within 4 months, my two most anxious clients were sending 15-20 emails per week. I was spending more time on email than on actual financial work. Replaced 'unlimited email' with 'bi-weekly calls plus 48-hour email response SLA with up to 10 emails/month included, additional at $200/hr.' Lost zero clients. (Pattern: unlimited access clause \u2014 'unlimited' in a fixed-price package always gets exploited by the most anxious clients)"
+      ],
+      "cumulative_months": {
+        "low": 10,
+        "mid": 19,
+        "high": 36
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -303,30 +575,54 @@
       "actions": [
         {
           "text": "Post on LinkedIn 2-3 times per week sharing plain-language financial insights for founders and business owners. Best content: anonymised case studies of financial mistakes, cash flow breakdowns, and 'what I learned closing the books for X type of company'.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Anchor content to the natural finance calendar: month-end close tips in week 4, quarterly planning in the last month of each quarter, year-end tax planning in October-November, budgeting season in Q4. This makes your content timely and urgent.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Start an email newsletter targeting your niche. 'Monthly CFO Insights for SaaS Founders' or 'The $1-10M Finance Playbook'. Build a list from LinkedIn connections and website visitors.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create educational content that answers the exact questions prospects ask on discovery calls. If every prospect asks 'when do I need a CFO vs a bookkeeper?', write that post.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Speak at industry events, startup meetups, and accelerator programs. Financial literacy education for founders is severely undersupplied. One talk to 50 founders can fill your pipeline for 6 months.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build referral partner content: write guides that CPAs and accountants can share with their clients ('5 Signs Your Business Has Outgrown Your Bookkeeper').",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
-      "time_estimate": "Start alongside retainer work. Allow 6-12 months of consistent LinkedIn posting before content drives meaningful inbound leads. The B2B buying cycle in finance is long — a post read in March may convert in December. Posts with 100+ likes often have 70-85% engagement from peers, not buyers. Track saves, DMs, and profile views, not likes.",
+      "time_estimate": "Start alongside retainer work. Allow 6-12 months of consistent LinkedIn posting before content drives meaningful inbound leads. The B2B buying cycle in finance is long \u2014 a post read in March may convert in December. Posts with 100+ likes often have 70-85% engagement from peers, not buyers. Track saves, DMs, and profile views, not likes.",
       "common_mistakes": [
         "Writing technical accounting content instead of business-owner content. Your audience is founders, not other CFOs. Write so a 12-year-old would understand the financial concept.",
         "Posting relatable 'fractional CFO life' content that attracts other fractional CFOs instead of potential clients. Your peers are not your buyers.",
@@ -335,33 +631,98 @@
         "Neglecting existing client work to chase content creation. Content is a lead generation engine, not a replacement for your core delivery.",
         "Trying to be on every platform. LinkedIn is the platform for B2B financial services. Master it before adding YouTube or a podcast."
       ],
-      "acquisition": "Content itself becomes the acquisition engine. Financial teardowns and cash flow case studies do the pre-selling that outreach cannot. A post showing why a startup ran out of cash two months earlier than its model predicted, in language a non-finance founder understands, demonstrates competence without asking for anything. LinkedIn content + referral partnerships create a dual-channel inbound system. Only 19.2% of fractional professionals win clients through cold outreach — the rest is referrals and inbound.",
+      "acquisition": "Content itself becomes the acquisition engine. Financial teardowns and cash flow case studies do the pre-selling that outreach cannot. A post showing why a startup ran out of cash two months earlier than its model predicted, in language a non-finance founder understands, demonstrates competence without asking for anything. LinkedIn content + referral partnerships create a dual-channel inbound system. Only 19.2% of fractional professionals win clients through cold outreach \u2014 the rest is referrals and inbound.",
       "pricing": "Content itself does not generate significant direct revenue at this rung. LinkedIn does not monetize posts. Newsletter sponsorships for a finance-focused audience: $200-1,000/issue once you reach 5,000+ subscribers, though most fractional CFOs use the newsletter as a lead-gen tool rather than a revenue stream. Speaking fees at startup events and accelerators: $500-2,500 per talk, though many fractional CFOs speak for free because one talk to 50 founders is worth more in pipeline value than any speaking fee. The real revenue impact is indirect: content-driven inbound leads typically close at higher retainer rates ($5,000-8,000/month) than referral leads ($3,000-5,000/month) because the prospect has pre-qualified themselves through months of consuming your insights and arrives already trusting your expertise.",
       "unique_to_career": "Financial content has a built-in urgency calendar that no other service career can match. Month-end close tips, quarterly planning content, year-end tax strategy, annual budgeting advice: each post is time-sensitive and the audience knows it. A graphic designer posting about brand strategy has no calendar pressure. A financial consultant posting 'Three things to check before your Q4 books close on December 31' has a hard deadline driving engagement. Additionally, financial literacy content for business owners occupies a massive gap: most founders cannot read their own P&L, do not understand the difference between profit and cash flow, and have never built a cash flow forecast. The educational content almost writes itself because the knowledge gap between you and your audience is wider than in any other service career.",
       "tools": [
-        {"name": "LinkedIn (organic + Sales Navigator)", "purpose": "Primary content platform for B2B financial services. Sales Navigator ($99/mo) for prospect research, InMail, and saved searches.", "cost": "Free (organic), $99/mo (Sales Navigator)", "when": "Day 1 of content. LinkedIn is non-negotiable for financial consulting content."},
-        {"name": "ConvertKit or Beehiiv", "purpose": "Email newsletter platform. Segment by prospect stage (curious → evaluating → ready to buy). Automate nurture sequences.", "cost": "Free-$29/mo (under 1,000 subscribers)", "when": "When you start posting consistently. Capture email from LinkedIn viewers who want more depth."},
-        {"name": "Canva", "purpose": "Create visual financial breakdowns, infographics, and carousel posts. Financial data visualized beats text-only content.", "cost": "Free-$12.99/mo", "when": "First LinkedIn post. Financial content with visuals gets 2-3x engagement."},
-        {"name": "Descript or Riverside", "purpose": "Record and edit video content, podcast episodes, or webinar recordings. Talking-head financial explainers perform well on LinkedIn.", "cost": "$24-35/mo", "when": "After 3-6 months of written content. Add video when you have proven topics and a consistent schedule."},
-        {"name": "Notion or Obsidian", "purpose": "Content calendar and idea bank. Track which topics generate DMs and discovery calls. Reuse frameworks across formats.", "cost": "Free-$10/mo", "when": "Month 1. Organize content around the finance calendar (month-end, quarter-end, year-end, tax season)."},
-        {"name": "Calendly with routing", "purpose": "CTA destination for all content. 'Book a free Financial Health Check' at the end of every post. Route by company size.", "cost": "$10-16/mo", "when": "Before your first content CTA. Every post needs somewhere to send interested readers."}
+        {
+          "name": "LinkedIn (organic + Sales Navigator)",
+          "purpose": "Primary content platform for B2B financial services. Sales Navigator ($99/mo) for prospect research, InMail, and saved searches.",
+          "cost": "Free (organic), $99/mo (Sales Navigator)",
+          "when": "Day 1 of content. LinkedIn is non-negotiable for financial consulting content."
+        },
+        {
+          "name": "ConvertKit or Beehiiv",
+          "purpose": "Email newsletter platform. Segment by prospect stage (curious \u2192 evaluating \u2192 ready to buy). Automate nurture sequences.",
+          "cost": "Free-$29/mo (under 1,000 subscribers)",
+          "when": "When you start posting consistently. Capture email from LinkedIn viewers who want more depth."
+        },
+        {
+          "name": "Canva",
+          "purpose": "Create visual financial breakdowns, infographics, and carousel posts. Financial data visualized beats text-only content.",
+          "cost": "Free-$12.99/mo",
+          "when": "First LinkedIn post. Financial content with visuals gets 2-3x engagement."
+        },
+        {
+          "name": "Descript or Riverside",
+          "purpose": "Record and edit video content, podcast episodes, or webinar recordings. Talking-head financial explainers perform well on LinkedIn.",
+          "cost": "$24-35/mo",
+          "when": "After 3-6 months of written content. Add video when you have proven topics and a consistent schedule."
+        },
+        {
+          "name": "Notion or Obsidian",
+          "purpose": "Content calendar and idea bank. Track which topics generate DMs and discovery calls. Reuse frameworks across formats.",
+          "cost": "Free-$10/mo",
+          "when": "Month 1. Organize content around the finance calendar (month-end, quarter-end, year-end, tax season)."
+        },
+        {
+          "name": "Calendly with routing",
+          "purpose": "CTA destination for all content. 'Book a free Financial Health Check' at the end of every post. Route by company size.",
+          "cost": "$10-16/mo",
+          "when": "Before your first content CTA. Every post needs somewhere to send interested readers."
+        }
       ],
       "education": [
-        {"name": "Ship 30 for 30 (or similar writing cohort)", "type": "course", "cost": "$350-500", "time": "30 days", "note": "Forces daily writing habit. The hardest part of financial content is starting. 30 days of daily LinkedIn posts builds the muscle."},
-        {"name": "LinkedIn Creator Mode mastery (Justin Welsh, Sahil Bloom style)", "type": "self-study", "cost": "$150-500 (courses)", "time": "10-20 hours", "note": "Learn LinkedIn algorithm mechanics, hook writing, and engagement optimization. Financial expertise without distribution is invisible."},
-        {"name": "Public speaking / Toastmasters", "type": "ongoing practice", "cost": "$100-200/year", "time": "2-4 hours/month", "note": "Speaking at accelerators, startup meetups, and industry events is the highest-converting content channel for financial consultants. One talk to 50 founders fills pipeline for months."},
-        {"name": "Financial journalism reading (WSJ, FT, Bloomberg)", "type": "subscription", "cost": "$300-600/year", "time": "30 min/day", "note": "Current events are content fuel. 'Here is what this Fed rate decision means for your SaaS business' is evergreen content format."},
-        {"name": "Storytelling for business (narrative frameworks)", "type": "course", "cost": "$200-500", "time": "10-15 hours", "note": "Financial content that converts uses story, not data. Learn to turn anonymised client case studies into compelling narratives. 'A client came to me with $50K/month revenue and 3 months of runway...' beats '5 tips for better cash flow.'"}
+        {
+          "name": "Ship 30 for 30 (or similar writing cohort)",
+          "type": "course",
+          "cost": "$350-500",
+          "time": "30 days",
+          "note": "Forces daily writing habit. The hardest part of financial content is starting. 30 days of daily LinkedIn posts builds the muscle."
+        },
+        {
+          "name": "LinkedIn Creator Mode mastery (Justin Welsh, Sahil Bloom style)",
+          "type": "self-study",
+          "cost": "$150-500 (courses)",
+          "time": "10-20 hours",
+          "note": "Learn LinkedIn algorithm mechanics, hook writing, and engagement optimization. Financial expertise without distribution is invisible."
+        },
+        {
+          "name": "Public speaking / Toastmasters",
+          "type": "ongoing practice",
+          "cost": "$100-200/year",
+          "time": "2-4 hours/month",
+          "note": "Speaking at accelerators, startup meetups, and industry events is the highest-converting content channel for financial consultants. One talk to 50 founders fills pipeline for months."
+        },
+        {
+          "name": "Financial journalism reading (WSJ, FT, Bloomberg)",
+          "type": "subscription",
+          "cost": "$300-600/year",
+          "time": "30 min/day",
+          "note": "Current events are content fuel. 'Here is what this Fed rate decision means for your SaaS business' is evergreen content format."
+        },
+        {
+          "name": "Storytelling for business (narrative frameworks)",
+          "type": "course",
+          "cost": "$200-500",
+          "time": "10-15 hours",
+          "note": "Financial content that converts uses story, not data. Learn to turn anonymised client case studies into compelling narratives. 'A client came to me with $50K/month revenue and 3 months of runway...' beats '5 tips for better cash flow.'"
+        }
       ],
-      "startup_costs": "$1,000-3,000 annually for content tools. Newsletter platform ($0-350/yr), design tool ($0-156/yr), video tool ($0-420/yr), Sales Navigator ($1,188/yr optional), scheduling and CTA tools ($120-192/yr). The investment is primarily time, not money. Content creation at this stage costs 8-15 hours/week of your time, which is the real expense. At a $200/hr billing rate, 10 hours/week of content costs $104,000/year in opportunity cost — which is why content must generate enough inbound to justify the time away from billable work.",
-      "hours_per_week": "8-15 hours/week on content creation alongside 25-35 hours/week of client delivery. Breakdown: 3-5 hours writing (2-3 LinkedIn posts + 1 newsletter), 2-3 hours engagement (comments, DMs, referral partner outreach), 1-2 hours speaking prep or event attendance, 2-5 hours repurposing (turn posts into email sequences, talks into blog posts, client questions into content). Total workweek: 35-50 hours. Content is not a separate job — it is the marketing function of your consulting practice.",
-      "risk_profile": "Low. Content creation has zero financial downside and compounds over time. The only risk is opportunity cost: hours spent on content that does not convert to clients. Mitigate by tracking which topics generate DMs and discovery calls (not likes — 70-85% of LinkedIn engagement on financial content comes from peers, not buyers). Secondary risk is reputational: incorrect financial advice in public content can damage credibility permanently. Always caveat with 'this is educational, not financial advice' and double-check numbers before publishing.",
+      "startup_costs": "$1,000-3,000 annually for content tools. Newsletter platform ($0-350/yr), design tool ($0-156/yr), video tool ($0-420/yr), Sales Navigator ($1,188/yr optional), scheduling and CTA tools ($120-192/yr). The investment is primarily time, not money. Content creation at this stage costs 8-15 hours/week of your time, which is the real expense. At a $200/hr billing rate, 10 hours/week of content costs $104,000/year in opportunity cost \u2014 which is why content must generate enough inbound to justify the time away from billable work.",
+      "hours_per_week": "8-15 hours/week on content creation alongside 25-35 hours/week of client delivery. Breakdown: 3-5 hours writing (2-3 LinkedIn posts + 1 newsletter), 2-3 hours engagement (comments, DMs, referral partner outreach), 1-2 hours speaking prep or event attendance, 2-5 hours repurposing (turn posts into email sequences, talks into blog posts, client questions into content). Total workweek: 35-50 hours. Content is not a separate job \u2014 it is the marketing function of your consulting practice.",
+      "risk_profile": "Low. Content creation has zero financial downside and compounds over time. The only risk is opportunity cost: hours spent on content that does not convert to clients. Mitigate by tracking which topics generate DMs and discovery calls (not likes \u2014 70-85% of LinkedIn engagement on financial content comes from peers, not buyers). Secondary risk is reputational: incorrect financial advice in public content can damage credibility permanently. Always caveat with 'this is educational, not financial advice' and double-check numbers before publishing.",
       "failure_patterns": [
-        "Posted 3x/week on LinkedIn for 6 months. Got 50-200 likes per post. Zero new clients. Analyzed my audience: 80% were other fractional CFOs and accountants. I was writing content that impressed my peers, not content that helped my buyers. Shifted from 'how I structure a fractional CFO practice' to 'here is how to read your P&L if you have never looked at one' and the DMs from founders started within 2 weeks. (Pattern: peer-audience trap — financial professionals engaging with your content are not your buyers, business owners are)",
-        "Built a beautiful email newsletter with 2,000 subscribers. Open rate was 45%, click rate was 8%. Sent for 9 months. Total clients from newsletter: 1. Turned out my subscriber base was 70% other finance professionals who signed up to learn my practice-building approach, not business owners evaluating CFO services. The newsletter was feeding the wrong funnel. (Pattern: vanity list — subscriber count means nothing if the subscribers are not your ICP)",
-        "Started a podcast interviewing other fractional CFOs about their practice. Great conversations, decent download numbers, zero client acquisition. My target audience (founders and business owners) does not listen to podcasts about fractional CFO practices. They listen to podcasts about growing their business. Should have guested on THEIR podcasts instead of building my own. (Pattern: wrong medium for wrong audience — build content where your buyers already consume, not where your peers hang out)",
-        "Wrote a viral LinkedIn post that got 5,000 likes about a client's near-bankruptcy turnaround. The client recognized themselves despite anonymization (unusual industry + specific revenue numbers + timeline). Got a furious call. Almost lost the client and the referral relationship. Now I change at least 3 identifying details and get client permission before publishing any case study, even anonymized ones. (Pattern: insufficient anonymization — financial case studies contain more identifying information than any other service career because the numbers themselves are unique)"
-      ]
+        "Posted 3x/week on LinkedIn for 6 months. Got 50-200 likes per post. Zero new clients. Analyzed my audience: 80% were other fractional CFOs and accountants. I was writing content that impressed my peers, not content that helped my buyers. Shifted from 'how I structure a fractional CFO practice' to 'here is how to read your P&L if you have never looked at one' and the DMs from founders started within 2 weeks. (Pattern: peer-audience trap \u2014 financial professionals engaging with your content are not your buyers, business owners are)",
+        "Built a beautiful email newsletter with 2,000 subscribers. Open rate was 45%, click rate was 8%. Sent for 9 months. Total clients from newsletter: 1. Turned out my subscriber base was 70% other finance professionals who signed up to learn my practice-building approach, not business owners evaluating CFO services. The newsletter was feeding the wrong funnel. (Pattern: vanity list \u2014 subscriber count means nothing if the subscribers are not your ICP)",
+        "Started a podcast interviewing other fractional CFOs about their practice. Great conversations, decent download numbers, zero client acquisition. My target audience (founders and business owners) does not listen to podcasts about fractional CFO practices. They listen to podcasts about growing their business. Should have guested on THEIR podcasts instead of building my own. (Pattern: wrong medium for wrong audience \u2014 build content where your buyers already consume, not where your peers hang out)",
+        "Wrote a viral LinkedIn post that got 5,000 likes about a client's near-bankruptcy turnaround. The client recognized themselves despite anonymization (unusual industry + specific revenue numbers + timeline). Got a furious call. Almost lost the client and the referral relationship. Now I change at least 3 identifying details and get client permission before publishing any case study, even anonymized ones. (Pattern: insufficient anonymization \u2014 financial case studies contain more identifying information than any other service career because the numbers themselves are unique)"
+      ],
+      "cumulative_months": {
+        "low": 16,
+        "mid": 28,
+        "high": 48
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -369,27 +730,51 @@
       "actions": [
         {
           "text": "Package your most-repeated client frameworks into template bundles: financial model templates, cash flow forecast spreadsheets, board deck templates, KPI dashboard templates, investor data room checklists. Price at $47-197 per template or $297-497 for bundles.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create an online course teaching founders financial literacy: 'Read Your Own P&L', 'Build a 13-Week Cash Flow Forecast', or 'Prepare for Your Series A'. Price at $197-997.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
-          "text": "Build a 'Fractional CFO Starter Kit' for other finance professionals wanting to go independent: engagement letter templates, pricing calculators, onboarding checklists, proposal templates. This is the meta-product — teaching others to do what you do. Price at $297-1,497.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "text": "Build a 'Fractional CFO Starter Kit' for other finance professionals wanting to go independent: engagement letter templates, pricing calculators, onboarding checklists, proposal templates. This is the meta-product \u2014 teaching others to do what you do. Price at $297-1,497.",
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Use your email list and LinkedIn audience to launch. Pre-sell before building. If 50 people on your list say they would buy a cash flow template for $97, build it. If not, do not.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a free lead magnet (CFO Readiness Assessment, Financial Health Scorecard) that captures emails and qualifies prospects for either your services or your products.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Sell on Gumroad, Etsy, or your own site. Financial templates sell well on Etsy ($25-150 range) but higher-value products belong on your own platform.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "1-3 months to create first digital product once you have an audience of 1,000+ email subscribers or 5,000+ LinkedIn followers. The Noble CFO charges $597-2,497 for practice-building packages. Fractional CFO School charges $297-1,497. These are proven price points.",
@@ -404,29 +789,94 @@
       "pricing": "Individual templates (financial models, cash flow forecasts, board deck templates, KPI dashboards): $47-197 each. Template bundles (3-5 related templates): $297-497. Online courses for founders (financial literacy, Series A prep, cash flow management): $197-997. Fractional CFO practice-building kits for other finance professionals: $297-1,497. The Noble CFO charges $597-2,497 for comprehensive practice-building packages. Fractional CFO School charges $297-1,497 for certification and templates. High-value niche templates command premium pricing: a 'SaaS Metrics Dashboard Template' is worth more to a SaaS founder than a generic financial dashboard because it includes the specific metrics (MRR, churn, CAC, LTV) their investors ask for. Free lead magnets (CFO Readiness Assessment, Financial Health Scorecard) capture emails and qualify prospects for both services and products.",
       "unique_to_career": "Financial analysts have a unique dual-audience advantage for digital products that no other service career matches. Audience one: business owners who need financial tools (templates, dashboards, courses on reading their own numbers). Audience two: other finance professionals who want to go fractional (practice-building kits, engagement letter templates, pricing guides, onboarding checklists). The Noble CFO, Fractional CFO School, and The CFO Accelerator all built seven-figure education businesses selling to audience two. This meta-product path (teaching other finance professionals to do what you do) does not exist for most service careers because the credibility and experience bar is lower. A web developer can learn to freelance from a YouTube tutorial. A fractional CFO needs a structured transition system built by someone who has actually done it, which is why practice-building products command premium prices ($297-2,497) in this space.",
       "tools": [
-        {"name": "Gumroad or Lemon Squeezy", "purpose": "Sell digital templates, spreadsheets, and bundles. Handles payment, delivery, and basic email capture. Low friction for first product.", "cost": "Free (Gumroad takes 10% per sale), $19-39/mo (Lemon Squeezy)", "when": "First digital product. Launch here before building a full course platform."},
-        {"name": "Teachable, Kajabi, or Thinkific", "purpose": "Host online courses with video lessons, quizzes, and community. For structured learning products like 'Read Your Own P&L' or 'Fractional CFO Starter Kit'.", "cost": "$39-199/mo", "when": "When you have a course (not just templates). Do not pay for a course platform to sell a $97 spreadsheet."},
-        {"name": "Loom (Pro)", "purpose": "Record video walkthroughs for every template. A spreadsheet without a walkthrough is useless to non-finance buyers. Also for drip-released course content.", "cost": "$12.50/mo", "when": "Every digital product. No template should ship without a 5-15 minute walkthrough video."},
-        {"name": "Etsy (for templates)", "purpose": "Marketplace distribution for financial templates ($25-150 range). Built-in traffic from people searching 'financial model template' or 'cash flow spreadsheet.'", "cost": "$0.20/listing + 6.5% per sale", "when": "If selling individual templates. Etsy has significant organic traffic for business templates."},
-        {"name": "Stripe or PayPal", "purpose": "Payment processing for products sold on your own site. Integrates with Teachable, Gumroad, and custom checkout flows.", "cost": "2.9% + $0.30 per transaction", "when": "If selling directly from your website instead of a marketplace."},
-        {"name": "ConvertKit or Beehiiv (upgraded)", "purpose": "Advanced email automation for product launches, drip sequences, and post-purchase upsells. Segment buyers from non-buyers.", "cost": "$29-79/mo", "when": "When launching products. The launch email sequence is 60-80% of digital product revenue."}
+        {
+          "name": "Gumroad or Lemon Squeezy",
+          "purpose": "Sell digital templates, spreadsheets, and bundles. Handles payment, delivery, and basic email capture. Low friction for first product.",
+          "cost": "Free (Gumroad takes 10% per sale), $19-39/mo (Lemon Squeezy)",
+          "when": "First digital product. Launch here before building a full course platform."
+        },
+        {
+          "name": "Teachable, Kajabi, or Thinkific",
+          "purpose": "Host online courses with video lessons, quizzes, and community. For structured learning products like 'Read Your Own P&L' or 'Fractional CFO Starter Kit'.",
+          "cost": "$39-199/mo",
+          "when": "When you have a course (not just templates). Do not pay for a course platform to sell a $97 spreadsheet."
+        },
+        {
+          "name": "Loom (Pro)",
+          "purpose": "Record video walkthroughs for every template. A spreadsheet without a walkthrough is useless to non-finance buyers. Also for drip-released course content.",
+          "cost": "$12.50/mo",
+          "when": "Every digital product. No template should ship without a 5-15 minute walkthrough video."
+        },
+        {
+          "name": "Etsy (for templates)",
+          "purpose": "Marketplace distribution for financial templates ($25-150 range). Built-in traffic from people searching 'financial model template' or 'cash flow spreadsheet.'",
+          "cost": "$0.20/listing + 6.5% per sale",
+          "when": "If selling individual templates. Etsy has significant organic traffic for business templates."
+        },
+        {
+          "name": "Stripe or PayPal",
+          "purpose": "Payment processing for products sold on your own site. Integrates with Teachable, Gumroad, and custom checkout flows.",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "If selling directly from your website instead of a marketplace."
+        },
+        {
+          "name": "ConvertKit or Beehiiv (upgraded)",
+          "purpose": "Advanced email automation for product launches, drip sequences, and post-purchase upsells. Segment buyers from non-buyers.",
+          "cost": "$29-79/mo",
+          "when": "When launching products. The launch email sequence is 60-80% of digital product revenue."
+        }
       ],
       "education": [
-        {"name": "Product launch frameworks (Jeff Walker's PLF or similar)", "type": "course", "cost": "$500-2,000", "time": "20-40 hours", "note": "Learn how to launch a digital product to an existing audience. The launch sequence (seed, open cart, urgency, close) drives 70%+ of initial revenue. Without a launch framework, you just post a link and hope."},
-        {"name": "Course creation methodology (Tiago Forte, Ali Abdaal, or Ship 30)", "type": "course", "cost": "$200-1,000", "time": "15-30 hours", "note": "Learn how to structure educational content for online delivery. A good financial course teaches one transformation, not everything you know."},
-        {"name": "Advanced Excel / Google Sheets for product design", "type": "self-study", "cost": "Free-$200", "time": "20-40 hours", "note": "Your templates ARE your product. Learn dynamic ranges, data validation, conditional formatting, and dashboard design. The difference between a $27 and a $197 template is UI polish and guided inputs."},
-        {"name": "Copywriting for product pages", "type": "course", "cost": "$200-500", "time": "10-20 hours", "note": "Your product page must sell the outcome, not describe the spreadsheet. 'Never run out of cash again' sells. '13-week rolling cash flow forecast with dynamic inputs' does not."},
-        {"name": "Community building (Circle, Skool, or Discord)", "type": "self-study", "cost": "$100-300", "time": "10-15 hours", "note": "If building a practice-building product for other finance professionals, a community component increases retention and justifies premium pricing ($997+ vs $297)."}
+        {
+          "name": "Product launch frameworks (Jeff Walker's PLF or similar)",
+          "type": "course",
+          "cost": "$500-2,000",
+          "time": "20-40 hours",
+          "note": "Learn how to launch a digital product to an existing audience. The launch sequence (seed, open cart, urgency, close) drives 70%+ of initial revenue. Without a launch framework, you just post a link and hope."
+        },
+        {
+          "name": "Course creation methodology (Tiago Forte, Ali Abdaal, or Ship 30)",
+          "type": "course",
+          "cost": "$200-1,000",
+          "time": "15-30 hours",
+          "note": "Learn how to structure educational content for online delivery. A good financial course teaches one transformation, not everything you know."
+        },
+        {
+          "name": "Advanced Excel / Google Sheets for product design",
+          "type": "self-study",
+          "cost": "Free-$200",
+          "time": "20-40 hours",
+          "note": "Your templates ARE your product. Learn dynamic ranges, data validation, conditional formatting, and dashboard design. The difference between a $27 and a $197 template is UI polish and guided inputs."
+        },
+        {
+          "name": "Copywriting for product pages",
+          "type": "course",
+          "cost": "$200-500",
+          "time": "10-20 hours",
+          "note": "Your product page must sell the outcome, not describe the spreadsheet. 'Never run out of cash again' sells. '13-week rolling cash flow forecast with dynamic inputs' does not."
+        },
+        {
+          "name": "Community building (Circle, Skool, or Discord)",
+          "type": "self-study",
+          "cost": "$100-300",
+          "time": "10-15 hours",
+          "note": "If building a practice-building product for other finance professionals, a community component increases retention and justifies premium pricing ($997+ vs $297)."
+        }
       ],
-      "startup_costs": "$2,000-6,000 for first product launch. Course platform ($468-2,388/yr), video recording/editing ($150-420/yr), email marketing upgrade ($348-948/yr), product page design ($500-1,500 one-time), template development time (40-100 hours at your billing rate — the biggest real cost). Most of the investment is time, not tools. A financial model template that takes 40 hours to build and sells for $97 needs to sell 80+ copies to break even on your time at $200/hr. This is why bundling (3-5 templates at $297-497) and courses ($497-997) are more viable than individual templates.",
-      "hours_per_week": "10-20 hours/week during product creation (4-8 week sprints), dropping to 3-5 hours/week for maintenance and marketing after launch. This sits alongside 20-30 hours/week of client delivery and 5-10 hours/week of content. Total workweek during a launch sprint: 40-55 hours. After launch: 30-45 hours/week. The key insight is that digital products should not replace client revenue at this stage — they should supplement it and serve as a lead generation tool for higher-value services.",
-      "risk_profile": "Low-Medium. Financial risk is minimal (tool costs are low, inventory is zero). The primary risk is time investment: building a course or template bundle that nobody buys. Mitigate by pre-selling before building — if 50 people on your list say they would buy, build it. If not, do not. Secondary risk is cannibalization: a $97 cash flow template could replace a $1,500 project engagement. Mitigate by making products educational and self-serve, while positioning your services as implementation and ongoing support. The template teaches the concept; you implement and manage it.",
+      "startup_costs": "$2,000-6,000 for first product launch. Course platform ($468-2,388/yr), video recording/editing ($150-420/yr), email marketing upgrade ($348-948/yr), product page design ($500-1,500 one-time), template development time (40-100 hours at your billing rate \u2014 the biggest real cost). Most of the investment is time, not tools. A financial model template that takes 40 hours to build and sells for $97 needs to sell 80+ copies to break even on your time at $200/hr. This is why bundling (3-5 templates at $297-497) and courses ($497-997) are more viable than individual templates.",
+      "hours_per_week": "10-20 hours/week during product creation (4-8 week sprints), dropping to 3-5 hours/week for maintenance and marketing after launch. This sits alongside 20-30 hours/week of client delivery and 5-10 hours/week of content. Total workweek during a launch sprint: 40-55 hours. After launch: 30-45 hours/week. The key insight is that digital products should not replace client revenue at this stage \u2014 they should supplement it and serve as a lead generation tool for higher-value services.",
+      "risk_profile": "Low-Medium. Financial risk is minimal (tool costs are low, inventory is zero). The primary risk is time investment: building a course or template bundle that nobody buys. Mitigate by pre-selling before building \u2014 if 50 people on your list say they would buy, build it. If not, do not. Secondary risk is cannibalization: a $97 cash flow template could replace a $1,500 project engagement. Mitigate by making products educational and self-serve, while positioning your services as implementation and ongoing support. The template teaches the concept; you implement and manage it.",
       "failure_patterns": [
-        "Built a 12-module course called 'Complete Financial Management for Business Owners' covering everything from bookkeeping to fundraising. 47 hours of video. Priced at $497. Sold 8 copies in 3 months. The course was too broad — no one woke up saying 'I need to learn complete financial management.' Rebuilt as a focused 3-module course: 'Build Your First Cash Flow Forecast in 2 Hours.' Sold 60 copies in the first month at $197. (Pattern: course scope bloat — a focused transformation outsells a comprehensive education every time)",
-        "Created a beautiful financial model template in Excel. Spent 80 hours making it perfect — dynamic scenarios, sensitivity tables, 5-year projections. Put it on Gumroad for $97. Got 3 purchases and 2 refund requests. The refunds said 'I do not understand how to use this.' No walkthrough video, no guided inputs, no documentation. Added a 15-minute Loom walkthrough and an instruction tab with step-by-step guides. Refund rate dropped to zero and sales tripled. (Pattern: expert's curse — you built the template for someone with your skills, not for the actual buyer who has never seen a financial model)",
-        "Launched a 'Fractional CFO Starter Kit' at $1,497 to other finance professionals. Included engagement letters, pricing calculators, onboarding checklists, proposal templates. Got 15 sales in 6 months — good revenue. Then 3 of those buyers started competing with me in my exact niche, using my templates, with my onboarding process. One even copied my website structure. I had productized my own competitive moat. Now I only sell practice-building products for niches I do not serve. (Pattern: moat giveaway — selling your playbook to your peers creates competitors, not customers)",
-        "Priced my SaaS financial model template at $47 because 'it is just a spreadsheet.' A competitor with an inferior template but better marketing sold theirs at $197. The difference: they positioned it as 'The template used by 200+ SaaS founders to close their seed round' with testimonials and a case study. I positioned mine as 'SaaS Financial Model Template — 3-statement model with scenario analysis.' They sold outcomes, I sold features. Repriced to $147 with founder testimonials and sales doubled. (Pattern: commodity pricing — if you price like a commodity, buyers treat you like one, regardless of quality)"
-      ]
+        "Built a 12-module course called 'Complete Financial Management for Business Owners' covering everything from bookkeeping to fundraising. 47 hours of video. Priced at $497. Sold 8 copies in 3 months. The course was too broad \u2014 no one woke up saying 'I need to learn complete financial management.' Rebuilt as a focused 3-module course: 'Build Your First Cash Flow Forecast in 2 Hours.' Sold 60 copies in the first month at $197. (Pattern: course scope bloat \u2014 a focused transformation outsells a comprehensive education every time)",
+        "Created a beautiful financial model template in Excel. Spent 80 hours making it perfect \u2014 dynamic scenarios, sensitivity tables, 5-year projections. Put it on Gumroad for $97. Got 3 purchases and 2 refund requests. The refunds said 'I do not understand how to use this.' No walkthrough video, no guided inputs, no documentation. Added a 15-minute Loom walkthrough and an instruction tab with step-by-step guides. Refund rate dropped to zero and sales tripled. (Pattern: expert's curse \u2014 you built the template for someone with your skills, not for the actual buyer who has never seen a financial model)",
+        "Launched a 'Fractional CFO Starter Kit' at $1,497 to other finance professionals. Included engagement letters, pricing calculators, onboarding checklists, proposal templates. Got 15 sales in 6 months \u2014 good revenue. Then 3 of those buyers started competing with me in my exact niche, using my templates, with my onboarding process. One even copied my website structure. I had productized my own competitive moat. Now I only sell practice-building products for niches I do not serve. (Pattern: moat giveaway \u2014 selling your playbook to your peers creates competitors, not customers)",
+        "Priced my SaaS financial model template at $47 because 'it is just a spreadsheet.' A competitor with an inferior template but better marketing sold theirs at $197. The difference: they positioned it as 'The template used by 200+ SaaS founders to close their seed round' with testimonials and a case study. I positioned mine as 'SaaS Financial Model Template \u2014 3-statement model with scenario analysis.' They sold outcomes, I sold features. Repriced to $147 with founder testimonials and sales doubled. (Pattern: commodity pricing \u2014 if you price like a commodity, buyers treat you like one, regardless of quality)"
+      ],
+      "cumulative_months": {
+        "low": 19,
+        "mid": 34,
+        "high": 54
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -434,27 +884,51 @@
       "actions": [
         {
           "text": "First hire: an executive assistant or virtual assistant to handle scheduling, data cleanup, report assembly, and client communication logistics. This frees 10-15 hours per week immediately.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Second hire: a junior financial analyst or staff accountant who can prepare monthly reports, build draft models, and handle data entry under your review. This lets you serve more clients at higher value without doing the production work.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Third hire: a second CFO-level professional who can own a segment of clients or a service line (e.g., one handles SaaS clients, the other handles e-commerce). This is where you become a firm instead of a solo practitioner.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Document every process before hiring. Monthly close checklist, onboarding steps, reporting templates, QA review workflow. You cannot delegate what is undocumented.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build the firm around leverage: analysts and controllers handle production while CFOs focus on judgment, client relationships, and business development. Price agency services at $7-20K/month per client by bundling bookkeeping, reporting, forecasting, and strategic advisory.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 5 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 5
+          }
         },
         {
           "text": "Implement project management (Karbon, Jetpack Workflow) with task assignments and deadline tracking. Weekly file reviews replace daily hands-on work.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "12-24 months to build a team of 3-5 people handling 10-20 clients. A solo fractional CFO comfortably handles 4-8 clients. You need a team to go beyond that. Revenue target: $500K-1.5M+ at agency scale. Back-office support can scale a solo practice from 4 to 15 retainers.",
@@ -470,31 +944,101 @@
       "pricing": "Agency-level client engagements: $7,000-20,000/month per client, bundling bookkeeping, monthly reporting, cash flow forecasting, and strategic advisory. Solo fractional CFO engagements remain at $3,000-8,000/month for clients handled by individual team CFOs, with the firm taking 40-60% margin. Project-based work at agency scale: due diligence ($10,000-25,000), fundraising support ($10,000-20,000 + 1-3% success fee), M&A advisory ($15,000-50,000+). Revenue targets: 10-15 retainer clients at $7-12K/month average = $840K-2.16M annual revenue. Gross margins should target 50-65% after team compensation. The pricing shift at agency scale: you are selling the firm's combined expertise and depth of bench, not any individual's time. A client paying $15K/month gets a CFO, analyst, and controller for less than the cost of one full-time senior hire.",
       "unique_to_career": "The financial consulting agency has a structural scaling advantage that most service agencies lack: the monthly close calendar guarantees recurring workload for the team. A design agency must constantly sell new projects to keep designers busy. A financial consulting firm has 15 retainer clients whose books close every month, whose quarterly reports are due on a fixed schedule, and whose annual budgets must be built every Q4. This predictable workload makes hiring, capacity planning, and cash flow management dramatically easier than in agencies that depend on project-based revenue. Additionally, the leverage model is clearer in finance than in any other service career: analysts do production (data entry, report assembly, model building), controllers do review and quality assurance, and CFOs do judgment and client relationships. The hierarchy maps directly to billing rates, making margin management straightforward.",
       "tools": [
-        {"name": "Karbon", "purpose": "Practice management built for accounting/finance firms. Client workflows, task assignments, deadline tracking, team collaboration, email triage. The operating system of a financial consulting firm.", "cost": "$59-79/user/mo", "when": "Before first hire. You cannot delegate work without a task management system built for finance workflows."},
-        {"name": "Fathom (firm plan) or Jirav", "purpose": "Multi-client automated reporting at firm scale. Standardised dashboards, variance analysis, board decks across all clients. Team members produce reports, you review.", "cost": "$500-1,500/mo (firm plan for 15+ clients)", "when": "Required at agency scale. Manual reporting breaks when the team handles 10+ clients."},
-        {"name": "Gusto or Deel", "purpose": "Payroll and contractor management for your own team. W-2 for employees, 1099 for contractors, compliance handled.", "cost": "$40-80/mo base + $6-12/person/mo", "when": "First W-2 hire. If using only contractors, Deel or simple invoicing works."},
-        {"name": "Ignition (firm plan)", "purpose": "Automated proposals, engagement letters, scope changes, and recurring billing at scale. Every client signs a standardised engagement through the same system.", "cost": "$199-399/mo", "when": "When handling 10+ client proposals and renewals per year. Standardises the sales-to-onboarding pipeline."},
-        {"name": "Slack or Teams (internal)", "purpose": "Team communication, client channels, urgent issue escalation. Separate channels per client. Async-first culture is critical when team members serve different clients.", "cost": "Free-$8.75/user/mo", "when": "First team member. Email alone does not support the speed of multi-client finance work."},
-        {"name": "QuickBooks Online (for your own firm)", "purpose": "Your own bookkeeping, profitability tracking per client, team utilisation, and cash flow forecasting. Practice what you preach.", "cost": "$30-200/mo", "when": "Day 1 of agency. Track revenue per client, gross margin, and utilisation from the start."},
-        {"name": "Harvest or Toggl", "purpose": "Time tracking across team members and clients. Even on fixed retainers, you need to know actual hours per client to manage profitability and capacity.", "cost": "$10-20/user/mo", "when": "First hire. Utilisation data is how you know when to hire next and which clients are unprofitable."}
+        {
+          "name": "Karbon",
+          "purpose": "Practice management built for accounting/finance firms. Client workflows, task assignments, deadline tracking, team collaboration, email triage. The operating system of a financial consulting firm.",
+          "cost": "$59-79/user/mo",
+          "when": "Before first hire. You cannot delegate work without a task management system built for finance workflows."
+        },
+        {
+          "name": "Fathom (firm plan) or Jirav",
+          "purpose": "Multi-client automated reporting at firm scale. Standardised dashboards, variance analysis, board decks across all clients. Team members produce reports, you review.",
+          "cost": "$500-1,500/mo (firm plan for 15+ clients)",
+          "when": "Required at agency scale. Manual reporting breaks when the team handles 10+ clients."
+        },
+        {
+          "name": "Gusto or Deel",
+          "purpose": "Payroll and contractor management for your own team. W-2 for employees, 1099 for contractors, compliance handled.",
+          "cost": "$40-80/mo base + $6-12/person/mo",
+          "when": "First W-2 hire. If using only contractors, Deel or simple invoicing works."
+        },
+        {
+          "name": "Ignition (firm plan)",
+          "purpose": "Automated proposals, engagement letters, scope changes, and recurring billing at scale. Every client signs a standardised engagement through the same system.",
+          "cost": "$199-399/mo",
+          "when": "When handling 10+ client proposals and renewals per year. Standardises the sales-to-onboarding pipeline."
+        },
+        {
+          "name": "Slack or Teams (internal)",
+          "purpose": "Team communication, client channels, urgent issue escalation. Separate channels per client. Async-first culture is critical when team members serve different clients.",
+          "cost": "Free-$8.75/user/mo",
+          "when": "First team member. Email alone does not support the speed of multi-client finance work."
+        },
+        {
+          "name": "QuickBooks Online (for your own firm)",
+          "purpose": "Your own bookkeeping, profitability tracking per client, team utilisation, and cash flow forecasting. Practice what you preach.",
+          "cost": "$30-200/mo",
+          "when": "Day 1 of agency. Track revenue per client, gross margin, and utilisation from the start."
+        },
+        {
+          "name": "Harvest or Toggl",
+          "purpose": "Time tracking across team members and clients. Even on fixed retainers, you need to know actual hours per client to manage profitability and capacity.",
+          "cost": "$10-20/user/mo",
+          "when": "First hire. Utilisation data is how you know when to hire next and which clients are unprofitable."
+        }
       ],
       "education": [
-        {"name": "The CFO Accelerator — Scaling Track (Adam Kiefer)", "type": "coaching program", "cost": "$10,000-25,000", "time": "12 months", "note": "Specifically designed for fractional CFOs building firms. Covers hiring, training, quality control, pricing at scale, and client portfolio management. The community of firm owners is as valuable as the curriculum."},
-        {"name": "EOS (Entrepreneurial Operating System) — full implementation", "type": "methodology", "cost": "$2,000-5,000 (self-implementer track)", "time": "6-12 months to implement", "note": "Run your own firm on EOS. Weekly L10 meetings, quarterly rocks, accountability chart. Many of your clients use EOS, so implementing it in your own firm deepens credibility."},
-        {"name": "Leadership and management training", "type": "course/coaching", "cost": "$2,000-10,000", "time": "20-50 hours", "note": "The transition from solo practitioner to firm owner requires a completely different skill set. You are no longer the person doing the work — you are the person hiring, training, reviewing, and retaining the people who do the work."},
-        {"name": "M&A advisory certification or training", "type": "certification", "cost": "$3,000-10,000", "time": "40-80 hours", "note": "Unlocks the highest-fee project work at agency scale: due diligence ($10-25K), exit preparation ($15-50K), and buy-side analysis. Worth the investment when you have team capacity to handle ongoing retainer work while you take on project engagements."},
-        {"name": "Sales training (consultative selling)", "type": "course", "cost": "$1,000-5,000", "time": "20-40 hours", "note": "At agency scale, you need to sell $7-20K/month engagements, not $3-5K ones. The sales conversation is fundamentally different: you are selling the firm's depth and bench strength, not your personal expertise. Learn to sell outcomes delivered by a team."}
+        {
+          "name": "The CFO Accelerator \u2014 Scaling Track (Adam Kiefer)",
+          "type": "coaching program",
+          "cost": "$10,000-25,000",
+          "time": "12 months",
+          "note": "Specifically designed for fractional CFOs building firms. Covers hiring, training, quality control, pricing at scale, and client portfolio management. The community of firm owners is as valuable as the curriculum."
+        },
+        {
+          "name": "EOS (Entrepreneurial Operating System) \u2014 full implementation",
+          "type": "methodology",
+          "cost": "$2,000-5,000 (self-implementer track)",
+          "time": "6-12 months to implement",
+          "note": "Run your own firm on EOS. Weekly L10 meetings, quarterly rocks, accountability chart. Many of your clients use EOS, so implementing it in your own firm deepens credibility."
+        },
+        {
+          "name": "Leadership and management training",
+          "type": "course/coaching",
+          "cost": "$2,000-10,000",
+          "time": "20-50 hours",
+          "note": "The transition from solo practitioner to firm owner requires a completely different skill set. You are no longer the person doing the work \u2014 you are the person hiring, training, reviewing, and retaining the people who do the work."
+        },
+        {
+          "name": "M&A advisory certification or training",
+          "type": "certification",
+          "cost": "$3,000-10,000",
+          "time": "40-80 hours",
+          "note": "Unlocks the highest-fee project work at agency scale: due diligence ($10-25K), exit preparation ($15-50K), and buy-side analysis. Worth the investment when you have team capacity to handle ongoing retainer work while you take on project engagements."
+        },
+        {
+          "name": "Sales training (consultative selling)",
+          "type": "course",
+          "cost": "$1,000-5,000",
+          "time": "20-40 hours",
+          "note": "At agency scale, you need to sell $7-20K/month engagements, not $3-5K ones. The sales conversation is fundamentally different: you are selling the firm's depth and bench strength, not your personal expertise. Learn to sell outcomes delivered by a team."
+        }
       ],
       "startup_costs": "$30,000-80,000 in the first year of agency scale. Team compensation is the dominant cost: a junior analyst ($50-70K), a staff accountant ($60-80K), and a second CFO ($80-120K base + profit share or commission). Add practice management tools ($5,000-15,000/yr), reporting tools ($6,000-18,000/yr), office/coworking ($0-12,000/yr if needed for team meetings), higher E&O insurance coverage ($2,000-5,000/yr for firm policy), and accounting/legal for your own firm ($3,000-8,000/yr). The math: 10 clients at $8K/month average = $960K revenue. 50% gross margin after team compensation = $480K. Tools and overhead = $50-80K. Owner take = $400-430K. The leverage comes from the team generating revenue you could not produce alone.",
       "hours_per_week": "35-50 hours/week, but the composition shifts dramatically. Client delivery: 10-15 hours/week (high-touch relationship management and strategic advisory on your personal clients only). Team management: 10-15 hours/week (weekly file reviews, 1-on-1s, training, quality control). Business development: 8-12 hours/week (referral partner meetings, proposals, speaking, content). Firm operations: 5-8 hours/week (hiring, finances, process improvement, strategy). You are no longer doing production work. If you are still closing books or building models, you have not actually transitioned to agency.",
-      "risk_profile": "Medium-High. This is the first rung with significant fixed costs (team salaries) and cash flow risk. Main risks: (1) hiring ahead of revenue — adding team members before pipeline supports them creates a cash burn that is hard to reverse, (2) key person dependency — if your best CFO leaves and takes client relationships, you lose 30-40% of revenue overnight, (3) quality control at distance — when you are not doing the work, errors multiply and you may not catch them until a client complains, (4) margin compression — if retainer prices do not scale with team costs, your margins shrink as you grow. Mitigate with: 3-month cash reserve minimum, non-compete/non-solicit clauses in team contracts (enforceable in your state), rigorous QA review process, and annual price escalation clauses in every client engagement letter.",
+      "risk_profile": "Medium-High. This is the first rung with significant fixed costs (team salaries) and cash flow risk. Main risks: (1) hiring ahead of revenue \u2014 adding team members before pipeline supports them creates a cash burn that is hard to reverse, (2) key person dependency \u2014 if your best CFO leaves and takes client relationships, you lose 30-40% of revenue overnight, (3) quality control at distance \u2014 when you are not doing the work, errors multiply and you may not catch them until a client complains, (4) margin compression \u2014 if retainer prices do not scale with team costs, your margins shrink as you grow. Mitigate with: 3-month cash reserve minimum, non-compete/non-solicit clauses in team contracts (enforceable in your state), rigorous QA review process, and annual price escalation clauses in every client engagement letter.",
       "failure_patterns": [
-        "Hired my first CFO at $120K + benefits ($150K total cost). Expected her to bring in 4 clients at $5K/month ($240K/year revenue). She brought in 1 client in 6 months. I was paying $75K to generate $30K in revenue. Turns out senior finance professionals are excellent at doing the work but terrible at business development unless you train them and build the system. Now I hire for delivery capability and keep all business development centralized until a team member proves they can sell. (Pattern: expecting hires to sell — senior finance professionals build relationships, they do not close deals without a system and training)",
-        "Scaled to 12 clients with a team of 4. Had one client who was 25% of firm revenue ($180K/year). Their CFO left for a full-time role and they decided to hire internally instead of continuing fractional. Lost $180K overnight. It took 7 months to replace that revenue, during which I burned through my cash reserve and had to let one team member go. Now I enforce a hard cap: no client exceeds 15% of firm revenue, and I maintain a 4-month cash reserve instead of 3. (Pattern: revenue concentration at scale — the same mistake from solo practice, but the stakes are 10x higher with a team to pay)",
-        "Grew from 5 to 15 clients in 8 months. Quality collapsed. My analyst was making errors in monthly reports that I did not catch because I was doing QA reviews at 11pm after a full day of client meetings and business development. Two clients left citing 'inconsistent quality.' The growth was real but the QA system was not built for scale. Had to slow growth, build a proper review workflow in Karbon with checklists and sign-offs, and hire a controller-level reviewer before growing again. (Pattern: growth outpacing QA — adding clients without adding quality infrastructure makes every new client a reputational liability)",
-        "My best team member (staff accountant, 2 years with the firm) left to start her own fractional practice. She took knowledge of 6 client engagements and within 3 months, 2 of those clients asked if she could take over their engagement at a lower rate. I had no non-compete clause because I thought 'we are all friends here.' Lost $96K/year in revenue to someone I trained. Every team contract now includes a 12-month non-solicit for firm clients. (Pattern: training your replacement without protection — in finance, client relationships are the asset, and unprotected team members can walk away with them)",
-        "Tried to scale by hiring offshore analysts at $20/hr to handle data entry and report assembly. Quality was fine for 3 months. Then a junior analyst in the Philippines accidentally shared one client's financial data with another client via a misfiled email attachment. The client whose data was exposed threatened legal action. We had no data handling policy, no access controls, and no training on client confidentiality for offshore team members. Settled out of pocket. Now every team member, regardless of location, goes through a data handling certification before touching client files. (Pattern: scaling without data governance — financial data is the most sensitive information in any service business, and one breach can end the firm)"
-      ]
+        "Hired my first CFO at $120K + benefits ($150K total cost). Expected her to bring in 4 clients at $5K/month ($240K/year revenue). She brought in 1 client in 6 months. I was paying $75K to generate $30K in revenue. Turns out senior finance professionals are excellent at doing the work but terrible at business development unless you train them and build the system. Now I hire for delivery capability and keep all business development centralized until a team member proves they can sell. (Pattern: expecting hires to sell \u2014 senior finance professionals build relationships, they do not close deals without a system and training)",
+        "Scaled to 12 clients with a team of 4. Had one client who was 25% of firm revenue ($180K/year). Their CFO left for a full-time role and they decided to hire internally instead of continuing fractional. Lost $180K overnight. It took 7 months to replace that revenue, during which I burned through my cash reserve and had to let one team member go. Now I enforce a hard cap: no client exceeds 15% of firm revenue, and I maintain a 4-month cash reserve instead of 3. (Pattern: revenue concentration at scale \u2014 the same mistake from solo practice, but the stakes are 10x higher with a team to pay)",
+        "Grew from 5 to 15 clients in 8 months. Quality collapsed. My analyst was making errors in monthly reports that I did not catch because I was doing QA reviews at 11pm after a full day of client meetings and business development. Two clients left citing 'inconsistent quality.' The growth was real but the QA system was not built for scale. Had to slow growth, build a proper review workflow in Karbon with checklists and sign-offs, and hire a controller-level reviewer before growing again. (Pattern: growth outpacing QA \u2014 adding clients without adding quality infrastructure makes every new client a reputational liability)",
+        "My best team member (staff accountant, 2 years with the firm) left to start her own fractional practice. She took knowledge of 6 client engagements and within 3 months, 2 of those clients asked if she could take over their engagement at a lower rate. I had no non-compete clause because I thought 'we are all friends here.' Lost $96K/year in revenue to someone I trained. Every team contract now includes a 12-month non-solicit for firm clients. (Pattern: training your replacement without protection \u2014 in finance, client relationships are the asset, and unprotected team members can walk away with them)",
+        "Tried to scale by hiring offshore analysts at $20/hr to handle data entry and report assembly. Quality was fine for 3 months. Then a junior analyst in the Philippines accidentally shared one client's financial data with another client via a misfiled email attachment. The client whose data was exposed threatened legal action. We had no data handling policy, no access controls, and no training on client confidentiality for offshore team members. Settled out of pocket. Now every team member, regardless of location, goes through a data handling certification before touching client files. (Pattern: scaling without data governance \u2014 financial data is the most sensitive information in any service business, and one breach can end the firm)"
+      ],
+      "cumulative_months": {
+        "low": 31,
+        "mid": 52,
+        "high": 78
+      }
     }
   }
 }

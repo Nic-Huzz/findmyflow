@@ -48,31 +48,59 @@
       "actions": [
         {
           "text": "Start your own monthly night at a small venue (100-200 capacity) where the crowd already aligns with your sound. This makes you the resident by definition and gives you a platform to build on. A smaller room with a loyal audience beats a large empty one every time.",
-          "courage": {"people": 3, "money": 2, "business_commitment": 2}
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Come with a concept, not just a playlist. Venues book nights, not DJs. Name your night, define the sound, design the visual identity. Carl Cox's early residencies succeeded because they were branded experiences, not just 'Carl Cox plays records.'",
-          "courage": {"people": 0, "money": 0, "business_commitment": 1}
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Bring your own base crowd of 20-30 people to the first few events. A resident is expected to pull people. Your personal network IS your first marketing channel. Tell every friend, use group chats, hand out flyers at other events you attend.",
-          "courage": {"people": 2, "money": 0, "business_commitment": 1}
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Structure the venue deal to limit your financial risk. Negotiate a bar split or low room hire over a big upfront fee. Get everything in writing before the first date: who provides sound, security, bar staff, and who handles promotion and the door money.",
-          "courage": {"people": 1, "money": 2, "business_commitment": 2}
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Book one or two support DJs to play warm-up and closing sets. This builds community, shares the promotion load (each DJ brings their own crowd), and positions you as the headliner of your own night from day one.",
-          "courage": {"people": 1, "money": 1, "business_commitment": 1}
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Decide early: club/underground track or wedding/corporate track. They are different ladders with different economics. Wedding DJs earn $1,000-2,500/event but build zero brand equity toward headlining. Club DJs earn $150-500/night but are on the path to $50,000/night. This playbook follows the club-to-headliner pipeline.",
-          "courage": {"people": 0, "money": 0, "business_commitment": 2}
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Invest in learning music production alongside DJing. The DJing/production dual track is what separates DJs who plateau at $500/night from those who reach $5,000+. Peggy Gou moved to Berlin, worked at a record store by day, immersed herself in techno by night, and was making her own music by 2016. Original tracks on Beatport change your booking tier.",
-          "courage": {"people": 0, "money": 2, "business_commitment": 2}
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months from first own event to a consistent monthly night with growing attendance. Getting a venue residency playing someone else's night is faster (4-8 weeks of networking and demo mixes), but running your own night builds promoter skills you need at every later rung. Fisher went from pro surfer to DJ sensation, but the transition took years of immersion in the scene before bookings materialized.",
@@ -88,21 +116,91 @@
       "pricing": "Your own night at a small venue: aim to clear $500-1,500/night after costs once attendance stabilizes. Guest slots at other promoters' nights: $150-400/set for a local with a following. Bar/lounge warm-up sets: $100-250/night. Don't DJ for free unless it's strategic (opening for a name DJ, your own launch night with no cover charge to build the crowd). The first goal is not profit but proving you can fill a room consistently.",
       "unique_to_career": "DJing is the only event career where you can literally create your own stage. An event producer needs to book talent. A tour guide needs a destination. A chef needs a kitchen. A DJ needs a USB stick and a sound system, and any bar or warehouse becomes a venue. This zero-infrastructure requirement means the barrier to running your own night is almost purely social (can you bring a crowd?) rather than capital-intensive. Additionally, the promoter-DJ hybrid model means you earn both the performance fee and the promotion margin, a double income stream that pure performers and pure promoters miss.",
       "tools": [
-        {"name": "Pioneer DDJ-FLX4 controller", "purpose": "Entry-level 2-channel controller for learning beatmatching, EQing, and basic mixing at home and small gigs", "cost": "$329", "when": "Day 1. This is your practice instrument before you spend anything else."},
-        {"name": "Rekordbox (free tier)", "purpose": "Track library management, beat grid analysis, playlist prep, and performance mode on Pioneer hardware", "cost": "Free (Core plan)", "when": "Day 1 alongside controller. Paid Creative plan ($15/mo) adds cloud library sync and hardware unlock."},
-        {"name": "Headphones (Audio-Technica ATH-M50x or Sennheiser HD 25)", "purpose": "Cueing and beatmatching in noisy environments. The HD 25 is the industry standard for booth monitoring.", "cost": "$100-170", "when": "Day 1. Non-negotiable for mixing."},
-        {"name": "Pirate Studios hourly rental", "purpose": "Practice on club-standard CDJ-3000 and DJM-900NXS2 setup without buying them. Builds muscle memory for real booth gear.", "cost": "$10-16/hr", "when": "Month 2-3. After basic mixing is solid on your controller, switch practice sessions to CDJs weekly."},
-        {"name": "Ableton Live (Intro or Standard)", "purpose": "Music production, creating edits, remixes, and original tracks. The DAW most electronic producers use.", "cost": "$99 (Intro) / $449 (Standard)", "when": "Month 3-6. Start learning production alongside DJing. The dual track is what separates plateauing DJs from ascending ones."},
-        {"name": "Canva Pro", "purpose": "Event flyers, social media graphics, brand identity for your night series", "cost": "$13/mo", "when": "Before your first event. Consistent visual identity makes your night look professional from the start."},
-        {"name": "Eventbrite or Resident Advisor listing", "purpose": "Ticket sales, attendance tracking, and event discovery for your own nights", "cost": "Free to list; Eventbrite takes 3.7% + $1.79/ticket", "when": "First event. Even free events benefit from RSVP tracking to measure demand."},
-        {"name": "Portable PA speakers (JBL EON715 pair)", "purpose": "Sound system for small venues (bars, warehouses, house parties) that don't have installed sound", "cost": "$1,400-1,800/pair", "when": "Only if your venue doesn't provide sound. Many bars have house systems. Rent before buying."}
+        {
+          "name": "Pioneer DDJ-FLX4 controller",
+          "purpose": "Entry-level 2-channel controller for learning beatmatching, EQing, and basic mixing at home and small gigs",
+          "cost": "$329",
+          "when": "Day 1. This is your practice instrument before you spend anything else."
+        },
+        {
+          "name": "Rekordbox (free tier)",
+          "purpose": "Track library management, beat grid analysis, playlist prep, and performance mode on Pioneer hardware",
+          "cost": "Free (Core plan)",
+          "when": "Day 1 alongside controller. Paid Creative plan ($15/mo) adds cloud library sync and hardware unlock."
+        },
+        {
+          "name": "Headphones (Audio-Technica ATH-M50x or Sennheiser HD 25)",
+          "purpose": "Cueing and beatmatching in noisy environments. The HD 25 is the industry standard for booth monitoring.",
+          "cost": "$100-170",
+          "when": "Day 1. Non-negotiable for mixing."
+        },
+        {
+          "name": "Pirate Studios hourly rental",
+          "purpose": "Practice on club-standard CDJ-3000 and DJM-900NXS2 setup without buying them. Builds muscle memory for real booth gear.",
+          "cost": "$10-16/hr",
+          "when": "Month 2-3. After basic mixing is solid on your controller, switch practice sessions to CDJs weekly."
+        },
+        {
+          "name": "Ableton Live (Intro or Standard)",
+          "purpose": "Music production, creating edits, remixes, and original tracks. The DAW most electronic producers use.",
+          "cost": "$99 (Intro) / $449 (Standard)",
+          "when": "Month 3-6. Start learning production alongside DJing. The dual track is what separates plateauing DJs from ascending ones."
+        },
+        {
+          "name": "Canva Pro",
+          "purpose": "Event flyers, social media graphics, brand identity for your night series",
+          "cost": "$13/mo",
+          "when": "Before your first event. Consistent visual identity makes your night look professional from the start."
+        },
+        {
+          "name": "Eventbrite or Resident Advisor listing",
+          "purpose": "Ticket sales, attendance tracking, and event discovery for your own nights",
+          "cost": "Free to list; Eventbrite takes 3.7% + $1.79/ticket",
+          "when": "First event. Even free events benefit from RSVP tracking to measure demand."
+        },
+        {
+          "name": "Portable PA speakers (JBL EON715 pair)",
+          "purpose": "Sound system for small venues (bars, warehouses, house parties) that don't have installed sound",
+          "cost": "$1,400-1,800/pair",
+          "when": "Only if your venue doesn't provide sound. Many bars have house systems. Rent before buying."
+        }
       ],
       "education": [
-        {"name": "Digital DJ Tips Complete DJ Course", "type": "Online self-paced", "cost": "$197", "time": "20-30 hours", "note": "Phil Morse's structured curriculum from zero to confident. Covers beatmatching, phrasing, EQ, track selection, and reading a room."},
-        {"name": "Club Ready DJ School", "type": "Online self-paced", "cost": "$297 (one-time)", "time": "45 lessons / 15 hours", "note": "Andrew Duffield's course uniquely includes 'getting booked' as part of the curriculum, not just mixing technique."},
-        {"name": "YouTube free tutorials (DJ Carlo Atendido, Crossfader, Phil Morse)", "type": "Free video", "cost": "Free", "time": "Ongoing", "note": "Good for specific techniques (scratching, harmonic mixing, transition types) but lacks structured progression."},
-        {"name": "Ableton Learning Music (web app)", "type": "Free interactive", "cost": "Free", "time": "5-10 hours", "note": "If you're starting production alongside DJing, this teaches music theory fundamentals interactively in-browser."},
-        {"name": "Pirate Studios practice sessions", "type": "In-person practice", "cost": "$10-16/hr", "time": "2-4 hrs/week", "note": "Not a course but essential for getting comfortable on CDJs before your first club set. Book weekly."}
+        {
+          "name": "Digital DJ Tips Complete DJ Course",
+          "type": "Online self-paced",
+          "cost": "$197",
+          "time": "20-30 hours",
+          "note": "Phil Morse's structured curriculum from zero to confident. Covers beatmatching, phrasing, EQ, track selection, and reading a room."
+        },
+        {
+          "name": "Club Ready DJ School",
+          "type": "Online self-paced",
+          "cost": "$297 (one-time)",
+          "time": "45 lessons / 15 hours",
+          "note": "Andrew Duffield's course uniquely includes 'getting booked' as part of the curriculum, not just mixing technique."
+        },
+        {
+          "name": "YouTube free tutorials (DJ Carlo Atendido, Crossfader, Phil Morse)",
+          "type": "Free video",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "Good for specific techniques (scratching, harmonic mixing, transition types) but lacks structured progression."
+        },
+        {
+          "name": "Ableton Learning Music (web app)",
+          "type": "Free interactive",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "If you're starting production alongside DJing, this teaches music theory fundamentals interactively in-browser."
+        },
+        {
+          "name": "Pirate Studios practice sessions",
+          "type": "In-person practice",
+          "cost": "$10-16/hr",
+          "time": "2-4 hrs/week",
+          "note": "Not a course but essential for getting comfortable on CDJs before your first club set. Book weekly."
+        }
       ],
       "startup_costs": "$500-3,000. Budget path: DDJ-FLX4 controller ($329) + headphones ($120) + Rekordbox free + Canva Pro ($13/mo) + first event promo ($100-300) = ~$600 to start. Mid path adds Pirate Studios practice ($50-80/mo) and Ableton Intro ($99). Don't buy CDJs or PA speakers until you have regular bookings generating income.",
       "hours_per_week": "10-20 hours. Breaks down to: 4-6 hrs practice (mixing + production learning), 2-3 hrs music discovery and playlist curation, 2-4 hrs event promotion and social media, 2-4 hrs networking (attending other events, connecting with venues and promoters), plus 4-6 hrs on event nights. This is on top of your day job at this rung.",
@@ -113,7 +211,12 @@
         "Tried to do club nights AND weddings at the same time. The wedding clients Googled me, found my underground techno night, and thought I wasn't 'professional.' The club scene found out I did weddings and stopped taking me seriously. Lost credibility in both lanes. (Pattern: identity split between club and corporate)",
         "Played 30+ free gigs in one year 'for exposure' at random bars with 15 people in them. No mailing list, no content, no follow-up. Zero of those gigs turned into paid work or a residency. I was convenient free entertainment, not a rising DJ. (Pattern: free gig treadmill with no conversion strategy)",
         "My first own night went great, 120 people. Second night, 60. Third, 30. I burned my entire social network in one burst and had no acquisition strategy beyond 'tell your friends.' Should have started bi-monthly to avoid audience fatigue. (Pattern: burning your warm network without cold acquisition)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 3,
+        "mid": 5,
+        "high": 7
+      }
     },
     "1_to_2": {
       "rung_from": "ticket_event",
@@ -121,27 +224,51 @@
       "actions": [
         {
           "text": "Transform your monthly night into a branded weekly or bi-weekly series. Consistency is what turns a party into a brand. The smartest DJs in America are betting on the residency model because a weekly slot in one room builds deeper loyalty than sporadic one-off events across different venues.",
-          "courage": {"people": 3, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Negotiate a guaranteed fee plus door/bar split instead of pure door deals. Once your night consistently fills, you have leverage. Move from 'I'll promote and hope for the best' to 'I guarantee 150 people, you guarantee me $2,000 plus 20% of door over 200.'",
-          "courage": {"people": 1, "money": 3, "business_commitment": 2}
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a recognizable visual and sonic identity for your series. Peggy Gou's early career in Berlin was defined by a self-curated aesthetic that made her events feel like worlds, not just parties. Create consistent flyer design, social media templates, and a signature sound that people associate with your brand.",
-          "courage": {"people": 0, "money": 1, "business_commitment": 2}
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Start bringing in guest DJs from outside your city. This positions your night as a destination, not just a local party. Book one touring DJ per month as a headliner while you play the support slot. The guest brings their audience, your night gets exposure, and you get association with bigger names.",
-          "courage": {"people": 2, "money": 3, "business_commitment": 2}
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Develop a relationship with one venue as a partnership, not a rental. The venue should see your night as THEIR brand asset. Carl Cox's Ibiza residencies worked because the club invested in promoting his nights as flagship events. When the venue markets your night, you've crossed from renter to resident.",
-          "courage": {"people": 1, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Release original tracks or edits on Beatport, Bandcamp, or your own label. Music releases are your currency in the club world. Peggy Gou launched Gudu Records in 2019 to control her releases. Even a few well-received tracks on a respected label change how promoters and venues see you.",
-          "courage": {"people": 4, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-18 months from a consistent monthly night to an established branded series with a guaranteed fee. The transition depends heavily on market size: in a major city (London, Berlin, NYC, LA), competition is fiercer but the ceiling is higher. In smaller markets, you can become THE brand faster but the revenue cap is lower. Carl Cox spent years as a resident before his name became synonymous with specific venues.",
@@ -157,20 +284,85 @@
       "pricing": "Branded series with consistent attendance: $2,000-5,000/event guaranteed plus door/bar split. Guest headlining at other venues in your region: $1,000-3,000/night. Opening for international touring DJs at major venues: $500-1,500 (lower fee, higher exposure). Festival warm-up slots: $500-2,000. At this rung, aim for $3,000-8,000/month from club work alone, before production royalties.",
       "unique_to_career": "The venue series rung is where DJing diverges most sharply from other event careers. A chef can build a restaurant brand, but they need a full kitchen and staff. An event producer builds a brand around other people's talent. A DJ builds a brand around THEMSELVES as the talent, the curator, and the promoter simultaneously. This triple role means your brand equity compounds faster because every element (the music, the crowd, the visual identity) is under your creative control. The residency model also creates something unique in live entertainment: a weekly appointment where people come specifically for YOU, not for a one-off event. This is closer to a TV show's weekly audience than a traditional concert model.",
       "tools": [
-        {"name": "Pioneer XDJ-RX3 or CDJ-3000 pair + DJM-900NXS2", "purpose": "Club-standard setup for your residency. The XDJ-RX3 ($2,269) is the all-in-one alternative to the full CDJ rig ($8,000-12,000). Your venue may have CDJs installed.", "cost": "$2,269-12,000", "when": "When your residency is confirmed. Many clubs provide house CDJs. Only buy if you need portability or the venue lacks gear."},
-        {"name": "Rekordbox Creative plan", "purpose": "Cloud library sync across devices, hardware unlock for XDJ/CDJ gear, performance tools like Lighting mode", "cost": "$15/mo", "when": "When managing sets across home practice and venue gear. Cloud sync becomes essential with weekly gigs."},
-        {"name": "Ableton Live Standard + Push controller", "purpose": "Serious music production: original tracks, remixes, live hybrid sets. Push adds hands-on control for studio workflow.", "cost": "$449 (Standard) + $999 (Push 3)", "when": "By month 3-6 of residency. Original releases are what move your booking fee from $300 to $1,500+."},
-        {"name": "DistroKid or Ditto Music", "purpose": "Digital distribution to Beatport, Spotify, Apple Music, and 150+ platforms. Required to release original tracks and remixes.", "cost": "$22/yr (DistroKid) or $19/yr (Ditto)", "when": "When your first original track or remix is ready for release."},
-        {"name": "Mailchimp or Beehiiv (free tier)", "purpose": "Email list for event announcements, pre-sales, and fan relationship building. The only audience channel you own.", "cost": "Free up to 500-2,500 subscribers", "when": "From your first event. QR code at the door. By this rung you should have 500+ subscribers."},
-        {"name": "Resident Advisor (RA) artist profile", "purpose": "The global directory for electronic music events and DJs. Essential for discovery by promoters and international audiences.", "cost": "Free", "when": "As soon as you have a consistent branded night. RA profiles with event history build booking credibility."},
-        {"name": "Splice (sample subscription)", "purpose": "Royalty-free samples, loops, and presets for production. Pay-per-download model so you only use credits on what you need.", "cost": "$8-30/mo (100-500 credits)", "when": "When actively producing. Good for fills, percussion, and FX while you develop your own sound design."}
+        {
+          "name": "Pioneer XDJ-RX3 or CDJ-3000 pair + DJM-900NXS2",
+          "purpose": "Club-standard setup for your residency. The XDJ-RX3 ($2,269) is the all-in-one alternative to the full CDJ rig ($8,000-12,000). Your venue may have CDJs installed.",
+          "cost": "$2,269-12,000",
+          "when": "When your residency is confirmed. Many clubs provide house CDJs. Only buy if you need portability or the venue lacks gear."
+        },
+        {
+          "name": "Rekordbox Creative plan",
+          "purpose": "Cloud library sync across devices, hardware unlock for XDJ/CDJ gear, performance tools like Lighting mode",
+          "cost": "$15/mo",
+          "when": "When managing sets across home practice and venue gear. Cloud sync becomes essential with weekly gigs."
+        },
+        {
+          "name": "Ableton Live Standard + Push controller",
+          "purpose": "Serious music production: original tracks, remixes, live hybrid sets. Push adds hands-on control for studio workflow.",
+          "cost": "$449 (Standard) + $999 (Push 3)",
+          "when": "By month 3-6 of residency. Original releases are what move your booking fee from $300 to $1,500+."
+        },
+        {
+          "name": "DistroKid or Ditto Music",
+          "purpose": "Digital distribution to Beatport, Spotify, Apple Music, and 150+ platforms. Required to release original tracks and remixes.",
+          "cost": "$22/yr (DistroKid) or $19/yr (Ditto)",
+          "when": "When your first original track or remix is ready for release."
+        },
+        {
+          "name": "Mailchimp or Beehiiv (free tier)",
+          "purpose": "Email list for event announcements, pre-sales, and fan relationship building. The only audience channel you own.",
+          "cost": "Free up to 500-2,500 subscribers",
+          "when": "From your first event. QR code at the door. By this rung you should have 500+ subscribers."
+        },
+        {
+          "name": "Resident Advisor (RA) artist profile",
+          "purpose": "The global directory for electronic music events and DJs. Essential for discovery by promoters and international audiences.",
+          "cost": "Free",
+          "when": "As soon as you have a consistent branded night. RA profiles with event history build booking credibility."
+        },
+        {
+          "name": "Splice (sample subscription)",
+          "purpose": "Royalty-free samples, loops, and presets for production. Pay-per-download model so you only use credits on what you need.",
+          "cost": "$8-30/mo (100-500 credits)",
+          "when": "When actively producing. Good for fills, percussion, and FX while you develop your own sound design."
+        }
       ],
       "education": [
-        {"name": "Ableton Certified Training (online or in-person)", "type": "Structured course", "cost": "$200-1,500", "time": "40-80 hours", "note": "If production is becoming serious, structured training beats YouTube tutorials. Point Blank and Berklee offer accredited programs."},
-        {"name": "Crossfader Intermediate/Advanced DJ Course", "type": "Online structured", "cost": "$200-400", "time": "20-30 hours", "note": "Covers advanced mixing techniques, harmonic mixing, 3-deck sets, and turntablism for DJs ready to push beyond basics."},
-        {"name": "Music business fundamentals (Berklee online or Hyperbits)", "type": "Online course", "cost": "$200-500", "time": "10-20 hours", "note": "Covers contracts, publishing, royalties, label deals, and sync licensing. Essential before signing anything."},
-        {"name": "Promotion and event management (self-study)", "type": "Books + communities", "cost": "$50-100", "time": "Ongoing", "note": "No formal course needed. Join r/DJs, r/Beatmatch, and local promoter groups. Read 'Last Night a DJ Saved My Life' and 'How to DJ Right' for scene context."},
-        {"name": "Sound engineering basics (YouTube + practice)", "type": "Free + practice", "cost": "Free", "time": "5-10 hours", "note": "Understanding gain staging, EQ, and room acoustics makes your sets sound better and protects your hearing. Critical for running your own sound."}
+        {
+          "name": "Ableton Certified Training (online or in-person)",
+          "type": "Structured course",
+          "cost": "$200-1,500",
+          "time": "40-80 hours",
+          "note": "If production is becoming serious, structured training beats YouTube tutorials. Point Blank and Berklee offer accredited programs."
+        },
+        {
+          "name": "Crossfader Intermediate/Advanced DJ Course",
+          "type": "Online structured",
+          "cost": "$200-400",
+          "time": "20-30 hours",
+          "note": "Covers advanced mixing techniques, harmonic mixing, 3-deck sets, and turntablism for DJs ready to push beyond basics."
+        },
+        {
+          "name": "Music business fundamentals (Berklee online or Hyperbits)",
+          "type": "Online course",
+          "cost": "$200-500",
+          "time": "10-20 hours",
+          "note": "Covers contracts, publishing, royalties, label deals, and sync licensing. Essential before signing anything."
+        },
+        {
+          "name": "Promotion and event management (self-study)",
+          "type": "Books + communities",
+          "cost": "$50-100",
+          "time": "Ongoing",
+          "note": "No formal course needed. Join r/DJs, r/Beatmatch, and local promoter groups. Read 'Last Night a DJ Saved My Life' and 'How to DJ Right' for scene context."
+        },
+        {
+          "name": "Sound engineering basics (YouTube + practice)",
+          "type": "Free + practice",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Understanding gain staging, EQ, and room acoustics makes your sets sound better and protects your hearing. Critical for running your own sound."
+        }
       ],
       "startup_costs": "$2,000-8,000 incremental investment above Rung 0. Breaks down to: production DAW and tools ($500-1,500), distribution setup ($20-50/yr), guest DJ booking budget ($500-1,500/event x 1-2/month), event promotion spend ($200-500/month on social ads and flyers), and optionally upgrading your DJ gear if the venue doesn't provide CDJs ($2,269 for XDJ-RX3). The biggest cost at this rung is guest DJ fees, which are marketing investment, not expense.",
       "hours_per_week": "20-35 hours. This is approaching full-time alongside your day job. Breaks down to: 6-8 hrs music production, 4-6 hrs event promotion and marketing, 3-4 hrs music curation and mix prep, 4-6 hrs on event nights (including setup, performance, breakdown), 2-4 hrs networking and scene presence (attending other events, meeting promoters), 2-3 hrs admin (venue negotiations, guest bookings, finances). Most DJs at this rung are either transitioning to full-time or burning out from the dual workload.",
@@ -180,7 +372,12 @@
         "Built 'Frequency Fridays' into the best weekly in my city, then the venue replaced me with a cheaper DJ and kept the brand name because I never got it in writing. Lost 18 months of brand building. Now I'm starting over with a new name. (Pattern: no brand ownership agreement)",
         "Spent $3K/month booking guest DJs thinking it would grow my audience. It did, temporarily. But the crowd came for the guests, not my brand. When I stopped spending, attendance dropped back to baseline. I was subsidizing someone else's fanbase. (Pattern: guest dependency without brand transfer)",
         "Went full-time as a DJ when my residency was paying $2,000/month. Didn't account for quiet months (January, summer). First slow month wiped my savings. Had to take a bar job to cover rent, which killed my DJ schedule. Should have waited until income was 2x expenses for 6 months. (Pattern: premature full-time leap without runway)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 9,
+        "mid": 17,
+        "high": 25
+      }
     },
     "2_to_3": {
       "rung_from": "venue_series",
@@ -188,27 +385,51 @@
       "actions": [
         {
           "text": "Film your DJ sets professionally and post full-length mixes on YouTube and Mixcloud. Boiler Room built 7 million subscribers and 283 million monthly viewers with one format: DJ in foreground, crowd behind, intimate setting. You can replicate this with a single camera operator and decent audio feed from the mixer.",
-          "courage": {"people": 4, "money": 2, "business_commitment": 2}
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Post 15-60 second clips from every set on Instagram Reels and TikTok. Fisher built millions of followers not from polished music videos but from raw, funny, high-energy clips of his actual performances. The content that works for DJs is the REAL moment, not the produced version.",
-          "courage": {"people": 5, "money": 0, "business_commitment": 1}
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Start a YouTube channel focused on one of three proven formats: (1) full DJ sets with tracklists, (2) production tutorials and studio sessions, (3) behind-the-scenes of the DJ life and event promotion. Pick one and commit to weekly uploads for 12+ months before expecting meaningful results.",
-          "courage": {"people": 5, "money": 1, "business_commitment": 3}
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build an email list by offering a free mix download, exclusive tracklist, or early event ticket access. Phil Morse (Digital DJ Tips) built 30,000+ students on the back of free content that funneled into an email list. Your email list is the only audience channel you own.",
-          "courage": {"people": 3, "money": 0, "business_commitment": 2}
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Release music consistently on Beatport, Spotify, and your own label. Each release is content AND a booking credential. Disclosure went from bedroom producers to global headliners by releasing tracks that crossed over from underground to mainstream Spotify playlists. Production is the content that pays you twice: once in royalties, again in higher booking fees.",
-          "courage": {"people": 5, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Collaborate with other DJs and producers for cross-audience exposure. Peggy Gou's friendship with Virgil Abloh opened doors in fashion that amplified her music career. Cross-genre and cross-industry collaborations reach audiences who would never find your Beatport page.",
-          "courage": {"people": 2, "money": 0, "business_commitment": 1}
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "12-24 months of consistent weekly content before your online audience is large enough to materially impact booking fees. This is the longest transition on the event ladder. Peggy Gou spent years in Berlin building her sound before social media amplified it. Fisher's overnight success was built on years of guerrilla marketing and scene immersion. Phil Morse posted DJ tips content for years before Digital DJ Tips became a business with 30,000 students. The compounding only works with years, not months.",
@@ -224,21 +445,91 @@
       "pricing": "Content itself generates modest direct revenue at this stage. YouTube ad revenue for a DJ channel: $200-1,000/month at 10,000-50,000 subscribers. Mixcloud Pro subscriptions: minimal. Beatport/Spotify royalties from original releases: $100-2,000/month depending on catalog and playlist placement. Brand partnerships (equipment companies send free gear, small sponsorships): $0-5,000/year. The real value is not content revenue but the booking fee increase. A DJ with 50,000 YouTube subscribers and 3 viral clips commands 2-5x the booking fee of an equally skilled DJ with no online presence.",
       "unique_to_career": "DJs have the most naturally content-friendly live performance format of any event career. A filmed DJ set IS the content, with no editing required. A yoga class needs careful framing and privacy considerations. A cooking event needs close-up shots and recipe overlays. A DJ set needs one wide shot of the DJ, the lights, and the crowd, plus a clean audio feed. This means DJs can create professional-quality content from every single performance at near-zero marginal cost. Additionally, the DJ mix format creates 1-2 hour content pieces that drive deep engagement (average watch time on popular DJ set YouTube channels is 15-30 minutes), and full tracklists create discoverability for every artist featured in the mix.",
       "tools": [
-        {"name": "Sony A7C II or Sony ZV-E10 II (camera)", "purpose": "Filming DJ sets and behind-the-scenes content. The A7C II is full-frame for low-light club environments. The ZV-E10 II is a budget alternative.", "cost": "$1,400 (ZV-E10 II) / $2,200 (A7C II)", "when": "When you commit to weekly filmed content. Rent first to test your workflow before buying."},
-        {"name": "Zoom H6 or Tascam DR-40X (audio recorder)", "purpose": "Capturing clean audio direct from the mixer during sets. Club audio recorded on a camera mic sounds terrible.", "cost": "$200-350", "when": "First filmed set. Connect via RCA from the booth mixer. This one tool makes or breaks your content quality."},
-        {"name": "DaVinci Resolve (free) or Adobe Premiere Pro", "purpose": "Video editing for set clips, behind-the-scenes, and YouTube content. DaVinci is free and professional-grade.", "cost": "Free (Resolve) / $23/mo (Premiere)", "when": "From first content upload. Start with DaVinci free. Only upgrade when you need specific Premiere features."},
-        {"name": "CapCut (mobile)", "purpose": "Quick 15-60 second clip editing for Instagram Reels and TikTok directly from your phone. Auto-captions, beat sync.", "cost": "Free (Pro: $8/mo)", "when": "Every event. Film on phone, edit in CapCut, post within 24 hours while the energy is fresh."},
-        {"name": "Mixcloud Pro", "purpose": "Legal hosting for full DJ mixes (Mixcloud has licensing agreements with labels). Your mix archive and audition reel.", "cost": "Free (Pro: $15/mo)", "when": "From first full mix upload. Mixcloud is the only major platform where full DJ mixes are legally hosted."},
-        {"name": "YouTube channel + TubeBuddy", "purpose": "Long-form set uploads, production tutorials, and behind-the-scenes. TubeBuddy for SEO optimization and thumbnail A/B testing.", "cost": "Free (TubeBuddy Pro: $8/mo)", "when": "When committing to weekly YouTube uploads. Consistency matters more than production quality."},
-        {"name": "Linktree or Beacons", "purpose": "Single link in bio aggregating your Mixcloud, YouTube, event pages, email signup, and merch shop", "cost": "Free (Pro: $5-10/mo)", "when": "As soon as you have 3+ destinations to link. Reduces friction for new followers to find your music."},
-        {"name": "Epidemic Sound or Artlist", "purpose": "Royalty-free background music for behind-the-scenes and vlog content (not your DJ sets, which use licensed tracks)", "cost": "$15-17/mo", "when": "Only if creating vlog-style content alongside set recordings. Not needed for pure set filming."}
+        {
+          "name": "Sony A7C II or Sony ZV-E10 II (camera)",
+          "purpose": "Filming DJ sets and behind-the-scenes content. The A7C II is full-frame for low-light club environments. The ZV-E10 II is a budget alternative.",
+          "cost": "$1,400 (ZV-E10 II) / $2,200 (A7C II)",
+          "when": "When you commit to weekly filmed content. Rent first to test your workflow before buying."
+        },
+        {
+          "name": "Zoom H6 or Tascam DR-40X (audio recorder)",
+          "purpose": "Capturing clean audio direct from the mixer during sets. Club audio recorded on a camera mic sounds terrible.",
+          "cost": "$200-350",
+          "when": "First filmed set. Connect via RCA from the booth mixer. This one tool makes or breaks your content quality."
+        },
+        {
+          "name": "DaVinci Resolve (free) or Adobe Premiere Pro",
+          "purpose": "Video editing for set clips, behind-the-scenes, and YouTube content. DaVinci is free and professional-grade.",
+          "cost": "Free (Resolve) / $23/mo (Premiere)",
+          "when": "From first content upload. Start with DaVinci free. Only upgrade when you need specific Premiere features."
+        },
+        {
+          "name": "CapCut (mobile)",
+          "purpose": "Quick 15-60 second clip editing for Instagram Reels and TikTok directly from your phone. Auto-captions, beat sync.",
+          "cost": "Free (Pro: $8/mo)",
+          "when": "Every event. Film on phone, edit in CapCut, post within 24 hours while the energy is fresh."
+        },
+        {
+          "name": "Mixcloud Pro",
+          "purpose": "Legal hosting for full DJ mixes (Mixcloud has licensing agreements with labels). Your mix archive and audition reel.",
+          "cost": "Free (Pro: $15/mo)",
+          "when": "From first full mix upload. Mixcloud is the only major platform where full DJ mixes are legally hosted."
+        },
+        {
+          "name": "YouTube channel + TubeBuddy",
+          "purpose": "Long-form set uploads, production tutorials, and behind-the-scenes. TubeBuddy for SEO optimization and thumbnail A/B testing.",
+          "cost": "Free (TubeBuddy Pro: $8/mo)",
+          "when": "When committing to weekly YouTube uploads. Consistency matters more than production quality."
+        },
+        {
+          "name": "Linktree or Beacons",
+          "purpose": "Single link in bio aggregating your Mixcloud, YouTube, event pages, email signup, and merch shop",
+          "cost": "Free (Pro: $5-10/mo)",
+          "when": "As soon as you have 3+ destinations to link. Reduces friction for new followers to find your music."
+        },
+        {
+          "name": "Epidemic Sound or Artlist",
+          "purpose": "Royalty-free background music for behind-the-scenes and vlog content (not your DJ sets, which use licensed tracks)",
+          "cost": "$15-17/mo",
+          "when": "Only if creating vlog-style content alongside set recordings. Not needed for pure set filming."
+        }
       ],
       "education": [
-        {"name": "Ali Abdaal's Part-Time YouTuber Academy or similar", "type": "Online cohort", "cost": "$500-1,500", "time": "6-8 weeks", "note": "Learn content strategy, thumbnails, titles, and audience growth. The skills transfer directly to DJ content channels."},
-        {"name": "Mobile filmmaking course (Moment or Skillshare)", "type": "Online self-paced", "cost": "$30-100", "time": "5-10 hours", "note": "Most viral DJ clips are phone-shot. Learning phone cinematography (framing, stabilization, low-light) gives you an edge."},
-        {"name": "Mixing and mastering for release (ADSR, Hyperbits, or Point Blank)", "type": "Online course", "cost": "$200-800", "time": "20-40 hours", "note": "If releasing original tracks, your mixes need to compete sonically with label releases. This is the gap most bedroom producers miss."},
-        {"name": "Social media growth strategy (free resources)", "type": "Self-study", "cost": "Free", "time": "Ongoing", "note": "Study what works for DJs specifically: Fisher's raw clip style, Peggy Gou's aesthetic curation, Boiler Room's format. Don't copy generic influencer tactics."},
-        {"name": "Sync licensing fundamentals", "type": "Online course or guide", "cost": "$50-200", "time": "5-10 hours", "note": "If producing original music, understanding sync licensing (TV, film, ads, games) opens a passive income stream that scales with your catalog."}
+        {
+          "name": "Ali Abdaal's Part-Time YouTuber Academy or similar",
+          "type": "Online cohort",
+          "cost": "$500-1,500",
+          "time": "6-8 weeks",
+          "note": "Learn content strategy, thumbnails, titles, and audience growth. The skills transfer directly to DJ content channels."
+        },
+        {
+          "name": "Mobile filmmaking course (Moment or Skillshare)",
+          "type": "Online self-paced",
+          "cost": "$30-100",
+          "time": "5-10 hours",
+          "note": "Most viral DJ clips are phone-shot. Learning phone cinematography (framing, stabilization, low-light) gives you an edge."
+        },
+        {
+          "name": "Mixing and mastering for release (ADSR, Hyperbits, or Point Blank)",
+          "type": "Online course",
+          "cost": "$200-800",
+          "time": "20-40 hours",
+          "note": "If releasing original tracks, your mixes need to compete sonically with label releases. This is the gap most bedroom producers miss."
+        },
+        {
+          "name": "Social media growth strategy (free resources)",
+          "type": "Self-study",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "Study what works for DJs specifically: Fisher's raw clip style, Peggy Gou's aesthetic curation, Boiler Room's format. Don't copy generic influencer tactics."
+        },
+        {
+          "name": "Sync licensing fundamentals",
+          "type": "Online course or guide",
+          "cost": "$50-200",
+          "time": "5-10 hours",
+          "note": "If producing original music, understanding sync licensing (TV, film, ads, games) opens a passive income stream that scales with your catalog."
+        }
       ],
       "startup_costs": "$1,500-5,000 for content gear and setup. Camera or phone upgrade ($0-2,200), audio recorder ($200-350), basic lighting ($100-300), editing software (free to $23/mo), and content distribution tools ($0-50/mo). The real cost at this rung is TIME, not money. Creating weekly content on top of weekly events and production is 30-40 hours/week. Many DJs hire a part-time videographer ($100-300/event) rather than self-filming, which adds $400-1,200/month.",
       "hours_per_week": "30-45 hours. The content rung is the most time-intensive before certification income kicks in. Breaks down to: 6-8 hrs music production and release prep, 4-6 hrs content creation (filming, editing, posting), 3-4 hrs social media engagement and community, 4-6 hrs event nights, 2-3 hrs event promotion, 3-4 hrs email and audience building, 2-3 hrs networking and industry outreach. This is functionally full-time. Most DJs at this rung have either gone full-time or have a very flexible day job.",
@@ -249,7 +540,12 @@
         "Tried YouTube, TikTok, Instagram, SoundCloud, Mixcloud, Twitter, and a blog simultaneously. Burned out in 3 months. Each platform got one post per week, which is below the threshold for any algorithm to notice you. Should have picked one and gone deep. (Pattern: platform scatter without depth)",
         "Stopped doing events for 4 months to 'focus on building my online brand.' Had nothing to film. My content became studio sessions and equipment reviews. Lost my local following. When I tried to restart events, the audience had moved on. Content without events is a DJ with no dancefloor. (Pattern: content replacing events instead of amplifying them)",
         "Released 8 original tracks on Spotify but never promoted them beyond one Instagram post each. Total streams: 2,000 across all tracks. Turns out releasing music without a promotion strategy is like throwing a party and not telling anyone. The tracks were good. The distribution was invisible. (Pattern: release-and-pray without promotion engine)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 21,
+        "mid": 35,
+        "high": 49
+      }
     },
     "3_to_4": {
       "rung_from": "content",
@@ -257,27 +553,51 @@
       "actions": [
         {
           "text": "Launch a Patreon or membership platform offering exclusive DJ edits, unreleased tracks, early access to new releases, and behind-the-scenes content. A $10/month tier with 200 subscribers generates $2,000/month recurring. A $50/month tier with 100 fans generates $5,000/month. Patreon takes ~12-14% (10% platform + payment processing).",
-          "courage": {"people": 4, "money": 1, "business_commitment": 3}
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create and sell sample packs on Splice, Loopmasters, or your own site. A popular sample pack on Splice at $0.035/download with 10,000 monthly downloads earns $350/month passively. Successful packs earn $5,000-50,000+ lifetime. Your production style IS your niche: pack your signature sounds into downloadable products.",
-          "courage": {"people": 5, "money": 1, "business_commitment": 2}
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a private community (Discord, Telegram, or Circle) around your music brand. This is not a DJ school (that is the certification rung). This is a fan community where members get exclusive mixes, event presales, track previews, and direct access to you. The community becomes your most loyal ticket buyers and your street marketing team.",
-          "courage": {"people": 3, "money": 0, "business_commitment": 2}
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Develop a merchandise line tied to your DJ brand identity. Peggy Gou launched Peggy Goods and Kirin, turning her fashion-forward DJ persona into a clothing brand with 4.5 million Instagram followers. Your merch does not need to be fashion-forward. Even simple branded tees sold at events and online create a recurring touchpoint with fans.",
-          "courage": {"people": 4, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Offer exclusive DJ edit packs, remix stems, or producer toolkits as monthly subscription content. DJs editing other DJs' tracks for club play is a massive underground economy. Formalise it as a subscription: 4 exclusive edits per month for $15/month. Patreon now supports one-time digital product sales alongside subscriptions.",
-          "courage": {"people": 4, "money": 1, "business_commitment": 2}
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a 'fan club' tier that bundles event perks with digital content. Example: $20/month gets you 2 exclusive edits, one unreleased track, priority ticket access, and a monthly behind-the-scenes video. The events drive membership sign-ups, and the membership drives event attendance. Circular flywheel.",
-          "courage": {"people": 4, "money": 1, "business_commitment": 3}
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to launch and stabilize a membership offering if you already have an engaged content audience (5,000+ email subscribers, 10,000+ social followers). The first 100 members are the hardest. Announce the membership during a live event or in a popular piece of content for maximum conversion. Expect 1-3% of your audience to convert to paid members. Sample packs can be created in 2-4 weeks and generate passive income indefinitely.",
@@ -293,20 +613,85 @@
       "pricing": "Patreon/membership tiers: $5/month (community access, monthly mix), $15/month (community + 4 exclusive edits/month), $25-50/month (all previous + unreleased tracks, stems, early release access, event presales). Sample packs on own site: $20-50/pack. Sample packs on Splice: $0.035/download royalty. Merch: $25-50/item at 40-60% margin. Target: $2,000-5,000/month recurring from membership + $500-2,000/month from sample pack royalties, on top of booking fees.",
       "unique_to_career": "DJs have a membership advantage no other event career shares: the edit and remix culture. DJs routinely create exclusive edits of tracks specifically for club play, and other DJs actively seek out these edits. This means your membership audience includes both fans AND fellow DJs who want your exclusive edits as performance tools. A yoga instructor's membership is fan-only. A DJ's membership serves fans (who want exclusive music and access) AND professionals (who want your edits and production tools), doubling the addressable market. Additionally, sample packs create passive income that scales with your reputation: as your name grows from content and events, more producers discover and download your packs without any additional marketing effort.",
       "tools": [
-        {"name": "Patreon or Buy Me a Coffee (membership platform)", "purpose": "Tiered membership subscriptions for exclusive content, edits, unreleased tracks, and community access", "cost": "Patreon: 8-12% of revenue. BMAC: 5% of revenue.", "when": "When you have 5,000+ engaged followers or 1,000+ email subscribers. Launching earlier means low conversion and discouragement."},
-        {"name": "Splice Creator account", "purpose": "Distribute sample packs on the largest sample marketplace. Pay-per-download model gives ongoing passive income.", "cost": "Free to upload; Splice takes ~50% of download revenue", "when": "When you have a recognizable production style and can create packs of 100+ unique sounds."},
-        {"name": "Gumroad or Lemonsqueezy", "purpose": "Sell digital products directly: sample packs, preset banks, DJ edit packs, remix stems, Ableton project files", "cost": "Gumroad: 10% of revenue. Lemonsqueezy: 5% + $0.50/transaction", "when": "For one-time digital product sales alongside Patreon subscriptions. Keep high-value packs here, subscriptions on Patreon."},
-        {"name": "Discord (community server)", "purpose": "Private community for members: exclusive mixes, track feedback, event presales, direct access to you", "cost": "Free (Nitro Server Boost for perks: $5-15/mo)", "when": "When launching membership. Discord is where music communities live. Telegram as alternative for smaller, more intimate groups."},
-        {"name": "Ableton Live Suite + Serum/Vital", "purpose": "Full production toolkit for creating sample packs, edits, and original tracks at professional quality", "cost": "$749 (Suite) + $189 (Serum) or Free (Vital)", "when": "If not already upgraded. Suite's instrument library and Max for Live are essential for creating sample packs with variety."},
-        {"name": "Shopify or BigCommerce (merch store)", "purpose": "Sell branded merchandise: tees, hoodies, hats, vinyl, USB drives with exclusive mixes", "cost": "$39/mo (Shopify Basic)", "when": "When you have 500+ dedicated fans attending events regularly. Start with print-on-demand (Printful) to avoid inventory risk."},
-        {"name": "Printful or Gooten (print-on-demand)", "purpose": "Fulfil merch orders without holding inventory. Integrates with Shopify. Only pay per item when a customer orders.", "cost": "No monthly fee; per-item cost varies ($8-15 for tees, $20-30 for hoodies)", "when": "Day 1 of merch. Zero inventory risk. Test designs at events before committing to bulk orders."}
+        {
+          "name": "Patreon or Buy Me a Coffee (membership platform)",
+          "purpose": "Tiered membership subscriptions for exclusive content, edits, unreleased tracks, and community access",
+          "cost": "Patreon: 8-12% of revenue. BMAC: 5% of revenue.",
+          "when": "When you have 5,000+ engaged followers or 1,000+ email subscribers. Launching earlier means low conversion and discouragement."
+        },
+        {
+          "name": "Splice Creator account",
+          "purpose": "Distribute sample packs on the largest sample marketplace. Pay-per-download model gives ongoing passive income.",
+          "cost": "Free to upload; Splice takes ~50% of download revenue",
+          "when": "When you have a recognizable production style and can create packs of 100+ unique sounds."
+        },
+        {
+          "name": "Gumroad or Lemonsqueezy",
+          "purpose": "Sell digital products directly: sample packs, preset banks, DJ edit packs, remix stems, Ableton project files",
+          "cost": "Gumroad: 10% of revenue. Lemonsqueezy: 5% + $0.50/transaction",
+          "when": "For one-time digital product sales alongside Patreon subscriptions. Keep high-value packs here, subscriptions on Patreon."
+        },
+        {
+          "name": "Discord (community server)",
+          "purpose": "Private community for members: exclusive mixes, track feedback, event presales, direct access to you",
+          "cost": "Free (Nitro Server Boost for perks: $5-15/mo)",
+          "when": "When launching membership. Discord is where music communities live. Telegram as alternative for smaller, more intimate groups."
+        },
+        {
+          "name": "Ableton Live Suite + Serum/Vital",
+          "purpose": "Full production toolkit for creating sample packs, edits, and original tracks at professional quality",
+          "cost": "$749 (Suite) + $189 (Serum) or Free (Vital)",
+          "when": "If not already upgraded. Suite's instrument library and Max for Live are essential for creating sample packs with variety."
+        },
+        {
+          "name": "Shopify or BigCommerce (merch store)",
+          "purpose": "Sell branded merchandise: tees, hoodies, hats, vinyl, USB drives with exclusive mixes",
+          "cost": "$39/mo (Shopify Basic)",
+          "when": "When you have 500+ dedicated fans attending events regularly. Start with print-on-demand (Printful) to avoid inventory risk."
+        },
+        {
+          "name": "Printful or Gooten (print-on-demand)",
+          "purpose": "Fulfil merch orders without holding inventory. Integrates with Shopify. Only pay per item when a customer orders.",
+          "cost": "No monthly fee; per-item cost varies ($8-15 for tees, $20-30 for hoodies)",
+          "when": "Day 1 of merch. Zero inventory risk. Test designs at events before committing to bulk orders."
+        }
       ],
       "education": [
-        {"name": "Sound design masterclass (Syntorial, ADSR, or Noize London)", "type": "Online structured", "cost": "$100-500", "time": "30-60 hours", "note": "Creating sample packs requires distinctive sound design. Generic sounds don't sell. Your signature sound IS the product."},
-        {"name": "Community building (free resources + practice)", "type": "Self-study", "cost": "Free", "time": "Ongoing", "note": "Study how Disclosure, Peggy Gou, and Fisher build fan communities. The best DJ communities are personality-driven, not content-driven."},
-        {"name": "Digital product business (Ali Abdaal, Arvid Kahl, or similar)", "type": "Online course or book", "cost": "$20-500", "time": "10-20 hours", "note": "Learn pricing psychology, product launches, and email marketing for digital products. These are business skills that DJ courses don't teach."},
-        {"name": "Music licensing and publishing (Berklee Online)", "type": "Online course", "cost": "$200-500", "time": "10-15 hours", "note": "If selling sample packs and releasing music, understanding publishing, splits, and licensing protects your revenue. Essential before any label deal."},
-        {"name": "Advanced mixing and mastering (Streaky, Mixbus TV, or private mentorship)", "type": "Online or 1-on-1", "cost": "$200-1,000", "time": "20-40 hours", "note": "Your sample packs and releases compete with label-quality production. Professional mastering skills or a trusted mastering engineer are non-negotiable."}
+        {
+          "name": "Sound design masterclass (Syntorial, ADSR, or Noize London)",
+          "type": "Online structured",
+          "cost": "$100-500",
+          "time": "30-60 hours",
+          "note": "Creating sample packs requires distinctive sound design. Generic sounds don't sell. Your signature sound IS the product."
+        },
+        {
+          "name": "Community building (free resources + practice)",
+          "type": "Self-study",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "Study how Disclosure, Peggy Gou, and Fisher build fan communities. The best DJ communities are personality-driven, not content-driven."
+        },
+        {
+          "name": "Digital product business (Ali Abdaal, Arvid Kahl, or similar)",
+          "type": "Online course or book",
+          "cost": "$20-500",
+          "time": "10-20 hours",
+          "note": "Learn pricing psychology, product launches, and email marketing for digital products. These are business skills that DJ courses don't teach."
+        },
+        {
+          "name": "Music licensing and publishing (Berklee Online)",
+          "type": "Online course",
+          "cost": "$200-500",
+          "time": "10-15 hours",
+          "note": "If selling sample packs and releasing music, understanding publishing, splits, and licensing protects your revenue. Essential before any label deal."
+        },
+        {
+          "name": "Advanced mixing and mastering (Streaky, Mixbus TV, or private mentorship)",
+          "type": "Online or 1-on-1",
+          "cost": "$200-1,000",
+          "time": "20-40 hours",
+          "note": "Your sample packs and releases compete with label-quality production. Professional mastering skills or a trusted mastering engineer are non-negotiable."
+        }
       ],
       "startup_costs": "$500-2,500 for membership and product infrastructure. Patreon/Discord setup ($0 upfront), sample pack creation tools (already owned from Rung 2), Shopify + Printful for merch ($39/mo + per-order), Gumroad for digital products ($0 upfront), and initial merch design ($100-500 for logo/graphic work). The major investment is TIME to create the membership content: expect 8-15 hours/month creating exclusive edits, packs, and community content on top of everything else.",
       "hours_per_week": "35-50 hours. This is full-time-plus territory. Breaks down to: 8-10 hrs music production (releases + membership content + sample packs), 4-6 hrs event nights, 4-6 hrs content creation and social media, 3-4 hrs community management (Discord, responding to members), 3-4 hrs event promotion and marketing, 2-3 hrs merch and product management, 2-3 hrs email marketing and fan communication, 2-3 hrs admin and business operations. The membership rung is where most DJs either hire help or accept they can't do everything alone.",
@@ -317,7 +702,12 @@
         "Created 10 sample packs and uploaded them to Splice. Total downloads after 6 months: 400. The packs were technically fine but generic. 'Deep House Drums Vol 1-10' competes with 50,000 other packs. When I finally made a pack of my actual signature sounds, 'Dusty Vinyl Techno Percussion,' it outperformed all 10 generic packs combined. (Pattern: generic product in a commoditized market)",
         "Built a thriving Discord of 200 members but stopped doing events because 'my income is online now.' Within 6 months the Discord went dead. Turns out the community energy came from real events. Members joined because they loved my nights and wanted more. Without the nights, there was nothing to be a fan OF. (Pattern: community decay when disconnected from live events)",
         "Spent $5K on merch inventory (500 tees, 200 hoodies) based on Instagram poll interest. Sold 60 tees and 15 hoodies in 3 months. Still have boxes in my apartment. Should have used print-on-demand to test real demand before committing to inventory. Instagram likes are not purchase intent. (Pattern: inventory gamble based on social proof instead of actual sales data)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 24,
+        "mid": 41,
+        "high": 55
+      }
     },
     "4_to_5": {
       "rung_from": "membership",
@@ -325,27 +715,51 @@
       "actions": [
         {
           "text": "Create a structured DJ course teaching your complete method: from track selection and beatmatching through reading a room, building sets, and getting booked. Phil Morse's Digital DJ Tips offers 25+ courses at $197-497 each and an all-access lifetime membership. Andrew Duffield's Club Ready DJ School runs 45 lessons across 15 hours with 'getting booked' baked into the curriculum. The model is proven.",
-          "courage": {"people": 5, "money": 3, "business_commitment": 3}
+          "courage": {
+            "people": 5,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Package your event promotion knowledge as a separate course or module. You have something most DJ educators do not: real experience filling rooms consistently. 'How to run your own DJ night and profit' is a gap in the market that pure mixing courses do not fill.",
-          "courage": {"people": 5, "money": 1, "business_commitment": 2}
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Launch a mentorship program with cohort-based or 1-on-1 elements. The DJ Coach runs a 4-month Pro DJ Certification with 8 levels, coach check-ins, and real contract templates. Pricing: $500-2,000 per student. This is higher-touch than self-paced courses but commands premium pricing and delivers better outcomes.",
-          "courage": {"people": 3, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Consider a DJ school franchise or partnership model for physical locations. The DJ Institute franchise program operates on a small footprint (250 sq.ft). Crossfader partnered with Pirate Studios to offer structured DJ training in rehearsal spaces. Physical presence adds credibility and creates a local flywheel: students become your event attendees and future support DJs.",
-          "courage": {"people": 3, "money": 4, "business_commitment": 4}
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Develop a certification that covers both DJing AND music production. The dual-track nature of modern DJing means a 'Complete DJ-Producer Certification' fills a gap that pure DJ courses (mixing only) and pure production courses (DAW only) both miss. Disclosure's crossover success from bedroom production to global headlining demonstrates why production skills are essential for modern DJs.",
-          "courage": {"people": 5, "money": 2, "business_commitment": 3}
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build an alumni network that feeds back into your events and community. Certified students become support DJs at your nights, creating a talent pipeline. They promote your events to their own networks. The certification becomes a feeder system for your entire ecosystem, not just a standalone product.",
-          "courage": {"people": 3, "money": 0, "business_commitment": 3}
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to create and launch a structured DJ course if you have existing content and teaching experience. The first cohort of a mentorship program can launch in 4-8 weeks with a small group of 5-10 students at premium pricing. Phil Morse spent years building free content (Digital DJ Tips launched in 2010) before the paid course ecosystem was fully developed. The course creation itself takes 4-8 weeks of focused work, but your authority and audience must already exist from Rungs 2-4.",
@@ -361,20 +775,85 @@
       "pricing": "Self-paced online courses: $97-497 per course (Digital DJ Tips model). All-access course library: $697-997 lifetime. Cohort-based mentorship (4-8 weeks, 10-20 students): $500-2,000 per student. 1-on-1 coaching: $100-300/hour. Pro DJ Certification (4-month program): $1,500-3,000. DJ school franchise fee: $5,000-15,000 setup. Monthly membership for ongoing learning community: $27-97/month. At scale, Phil Morse's Digital DJ Tips serves 30,000+ students. Even at conservative conversion rates, education revenue can exceed performing income.",
       "unique_to_career": "DJ education has a structural advantage over teaching most other event careers: the student can practice at home with a $329 controller and free software. A yoga teacher certification requires studio space. A chef certification requires a kitchen. A tour guide certification requires locations. DJ students need a laptop, a controller, and headphones. This low practice-barrier means your online course can serve students globally without any physical infrastructure. Additionally, the DJ equipment ecosystem means every controller purchase creates a potential student: Pioneer sells millions of controllers per year, and every buyer is a potential customer for your 'How to DJ on the DDJ-FLX4' course. Phil Morse's controller-specific courses exploit this exact demand chain.",
       "tools": [
-        {"name": "Teachable, Kajabi, or Thinkific (course platform)", "purpose": "Host structured courses with video lessons, quizzes, progress tracking, certificates, and payment processing", "cost": "$39-199/mo depending on plan and platform", "when": "When your first course outline is complete and you have 50+ pre-launch email signups. Start with Teachable Basic ($39/mo)."},
-        {"name": "Loom or ScreenPal (screen recording)", "purpose": "Record software tutorials (Rekordbox, Ableton, mixing technique) with screen capture plus camera overlay", "cost": "Free (Loom Pro: $13/mo)", "when": "From first lesson recording. Screen recording + webcam combo is the standard for DJ/production education content."},
-        {"name": "Zoom Pro (live sessions)", "purpose": "Live cohort sessions, Q&A calls, 1-on-1 coaching, and virtual DJ critiques where students share their screen", "cost": "$13-20/mo", "when": "When running cohort-based or mentorship programs. Essential for the high-touch model that commands premium pricing."},
-        {"name": "Circle or Mighty Networks (community platform)", "purpose": "Student community with course integration, discussion forums, event scheduling, and member directory for alumni networking", "cost": "$49-99/mo", "when": "When running cohort programs. Circle integrates better with course platforms than Discord for structured learning communities."},
-        {"name": "ConvertKit or Beehiiv (email marketing)", "purpose": "Student acquisition funnel: lead magnets, nurture sequences, course launches, and alumni engagement", "cost": "Free up to 1,000-2,500 subscribers; $29-49/mo for automation features", "when": "Before first course launch. The email list is your primary sales channel. Build it with free mini-courses and masterclasses."},
-        {"name": "Canva Pro + course slide templates", "purpose": "Professional slide decks, course materials, certificates, and marketing graphics for the education brand", "cost": "$13/mo", "when": "From first course creation. Consistent visual branding across all course materials signals professionalism."},
-        {"name": "Stripe or PayPal (payment processing)", "purpose": "Payment processing for course sales, coaching packages, and subscription billing. Usually integrated with your course platform.", "cost": "2.9% + $0.30 per transaction", "when": "Integrated from day 1 through your course platform. Add payment plans for courses over $200 to increase conversion."}
+        {
+          "name": "Teachable, Kajabi, or Thinkific (course platform)",
+          "purpose": "Host structured courses with video lessons, quizzes, progress tracking, certificates, and payment processing",
+          "cost": "$39-199/mo depending on plan and platform",
+          "when": "When your first course outline is complete and you have 50+ pre-launch email signups. Start with Teachable Basic ($39/mo)."
+        },
+        {
+          "name": "Loom or ScreenPal (screen recording)",
+          "purpose": "Record software tutorials (Rekordbox, Ableton, mixing technique) with screen capture plus camera overlay",
+          "cost": "Free (Loom Pro: $13/mo)",
+          "when": "From first lesson recording. Screen recording + webcam combo is the standard for DJ/production education content."
+        },
+        {
+          "name": "Zoom Pro (live sessions)",
+          "purpose": "Live cohort sessions, Q&A calls, 1-on-1 coaching, and virtual DJ critiques where students share their screen",
+          "cost": "$13-20/mo",
+          "when": "When running cohort-based or mentorship programs. Essential for the high-touch model that commands premium pricing."
+        },
+        {
+          "name": "Circle or Mighty Networks (community platform)",
+          "purpose": "Student community with course integration, discussion forums, event scheduling, and member directory for alumni networking",
+          "cost": "$49-99/mo",
+          "when": "When running cohort programs. Circle integrates better with course platforms than Discord for structured learning communities."
+        },
+        {
+          "name": "ConvertKit or Beehiiv (email marketing)",
+          "purpose": "Student acquisition funnel: lead magnets, nurture sequences, course launches, and alumni engagement",
+          "cost": "Free up to 1,000-2,500 subscribers; $29-49/mo for automation features",
+          "when": "Before first course launch. The email list is your primary sales channel. Build it with free mini-courses and masterclasses."
+        },
+        {
+          "name": "Canva Pro + course slide templates",
+          "purpose": "Professional slide decks, course materials, certificates, and marketing graphics for the education brand",
+          "cost": "$13/mo",
+          "when": "From first course creation. Consistent visual branding across all course materials signals professionalism."
+        },
+        {
+          "name": "Stripe or PayPal (payment processing)",
+          "purpose": "Payment processing for course sales, coaching packages, and subscription billing. Usually integrated with your course platform.",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "Integrated from day 1 through your course platform. Add payment plans for courses over $200 to increase conversion."
+        }
       ],
       "education": [
-        {"name": "Course creation methodology (Ship30 / Dickie Bush, or David Perell's Write of Passage)", "type": "Online cohort", "cost": "$500-2,000", "time": "4-8 weeks", "note": "Learn how to structure a curriculum, design learning outcomes, and build a launch funnel. Teaching DJ skills and knowing how to teach effectively are different skills."},
-        {"name": "Instructional design fundamentals (ATD, Coursera, or LinkedIn Learning)", "type": "Online self-paced", "cost": "$30-200", "time": "10-20 hours", "note": "Learning outcomes, scaffolding, assessment design, and engagement techniques. What separates a 15% completion course from a 70% completion course."},
-        {"name": "Copywriting for course sales (hormozi-style offer construction)", "type": "Books + practice", "cost": "$20-50", "time": "10-15 hours", "note": "Read $100M Offers by Alex Hormozi. Your course IS an offer. The landing page, pricing, guarantee, and bonuses determine sales more than the content quality."},
-        {"name": "Video production quality upgrade", "type": "Self-study + equipment", "cost": "$200-1,000 (lighting, mic, backdrop)", "time": "5-10 hours setup", "note": "Course video quality needs to be a step above YouTube tutorials. Good audio is non-negotiable. A $100 Rode mic upgrade transforms perceived course value."},
-        {"name": "Business operations and accounting", "type": "Online course or accountant", "cost": "$100-500/yr", "time": "Ongoing", "note": "At certification rung you're running a real business: course revenue, coaching income, event income, production royalties. Get an accountant. Track everything."}
+        {
+          "name": "Course creation methodology (Ship30 / Dickie Bush, or David Perell's Write of Passage)",
+          "type": "Online cohort",
+          "cost": "$500-2,000",
+          "time": "4-8 weeks",
+          "note": "Learn how to structure a curriculum, design learning outcomes, and build a launch funnel. Teaching DJ skills and knowing how to teach effectively are different skills."
+        },
+        {
+          "name": "Instructional design fundamentals (ATD, Coursera, or LinkedIn Learning)",
+          "type": "Online self-paced",
+          "cost": "$30-200",
+          "time": "10-20 hours",
+          "note": "Learning outcomes, scaffolding, assessment design, and engagement techniques. What separates a 15% completion course from a 70% completion course."
+        },
+        {
+          "name": "Copywriting for course sales (hormozi-style offer construction)",
+          "type": "Books + practice",
+          "cost": "$20-50",
+          "time": "10-15 hours",
+          "note": "Read $100M Offers by Alex Hormozi. Your course IS an offer. The landing page, pricing, guarantee, and bonuses determine sales more than the content quality."
+        },
+        {
+          "name": "Video production quality upgrade",
+          "type": "Self-study + equipment",
+          "cost": "$200-1,000 (lighting, mic, backdrop)",
+          "time": "5-10 hours setup",
+          "note": "Course video quality needs to be a step above YouTube tutorials. Good audio is non-negotiable. A $100 Rode mic upgrade transforms perceived course value."
+        },
+        {
+          "name": "Business operations and accounting",
+          "type": "Online course or accountant",
+          "cost": "$100-500/yr",
+          "time": "Ongoing",
+          "note": "At certification rung you're running a real business: course revenue, coaching income, event income, production royalties. Get an accountant. Track everything."
+        }
       ],
       "startup_costs": "$2,000-8,000 for course creation and launch infrastructure. Course platform ($39-199/mo), video and audio equipment upgrades ($500-1,500), course creation time (80-200 hours of your time, the biggest 'cost'), email marketing tools ($0-50/mo), and launch marketing budget ($500-2,000 for ads and promotion). The first cohort can be bootstrapped with a Zoom call and a Google Doc curriculum for $20/mo total. Use revenue from the first cohort to fund the polished course platform.",
       "hours_per_week": "40-55 hours during course creation; 25-35 hours during maintenance. Creation phase (8-12 weeks): 15-20 hrs recording and editing lessons, 5-8 hrs curriculum design, 5-8 hrs marketing and launch prep, plus ongoing event/content/production work. Maintenance phase: 3-5 hrs student support and community, 2-3 hrs marketing and funnel optimization, 2-3 hrs course updates, plus events and production. The certification rung is where most DJs hire a VA or operations manager ($500-1,500/mo) for student support and admin.",
@@ -385,7 +864,12 @@
         "Created a comprehensive 'Everything About DJing' course covering beatmatching to music production to event promotion to social media. 80 lessons. Completion rate: 8%. Students felt overwhelmed. The courses that sell are specific: 'Get Your First Residency in 90 Days' or 'Harmonic Mixing Masterclass.' Not encyclopedias. (Pattern: scope creep creating an overwhelming curriculum)",
         "Launched my DJ school and immediately stopped playing gigs to 'focus on teaching.' Within a year, students started asking why I wasn't performing anymore. My credibility eroded. A DJ school run by someone who doesn't DJ is like a cooking school run by someone who doesn't cook. Carl Cox still headlines while his brand operates. (Pattern: teaching replacing performing, eroding authority)",
         "Had 50 students complete my course and get great results. Never asked for testimonials or case studies. Launched the second cohort with zero social proof. Got 8 signups vs 25 in the first cohort. The first cohort's success was my best marketing asset and I let it evaporate. Now I'm chasing past students for testimonials retroactively. (Pattern: not capturing social proof at the moment of success)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 27,
+        "mid": 47,
+        "high": 61
+      }
     }
   }
 }

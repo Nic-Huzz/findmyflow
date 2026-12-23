@@ -2,7 +2,7 @@
  * Rung Playbooks — actionable progression advice per career per rung transition.
  * Extracted from top educators at Rung 4-6 (Dec 2026).
  *
- * 43 careers covered across all 4 ladder types:
+ * 44 careers covered across all 5 ladder types:
  * - 18 service careers (web dev, copywriter, designer, etc.)
  * - 7 experience careers (yoga, PT, dance, massage, retreat, sports, animal)
  * - 4 event careers (event producer, DJ, travel guide, chef/caterer)
@@ -61,6 +61,9 @@ import clinicalPsychologist from './clinical-psychologist.json'
 import permacultureFarmer from './permaculture-farmer.json'
 import ecommerceMaker from './ecommerce-maker.json'
 
+// Operator ladder careers
+import franchiseOperator from './franchise-operator.json'
+
 // All 13 creator careers share the same creator ladder playbook
 const CREATOR_CAREER_IDS = [
   'general-content-creator',
@@ -114,6 +117,8 @@ const PLAYBOOKS = {
   'clinical-psychologist': clinicalPsychologist,
   'permaculture-farmer': permacultureFarmer,
   'ecommerce-maker': ecommerceMaker,
+  // Operator ladder
+  'franchise-operator': franchiseOperator,
   // All creator careers share the same playbook
   ...Object.fromEntries(CREATOR_CAREER_IDS.map(id => [id, contentCreator])),
 }

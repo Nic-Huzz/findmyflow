@@ -46,27 +46,51 @@
       "actions": [
         {
           "text": "Pick one tour type and one niche: walking tour (history, street art, architecture), food tour (street food, fine dining, market), adventure (hiking, kayaking, cycling), or cultural (neighbourhood deep-dive, craft workshop). Niche selection determines your pricing ceiling. Food tours command $65-150/person; general walking tours compete at $20-40/person.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 0 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
         },
         {
           "text": "List on 2-3 platforms simultaneously: Airbnb Experiences (20% commission, lowest barrier), GetYourGuide (25-30%), and Viator (20-30%). Set initial pricing 10-15% below comparable tours in your city to attract first bookings and build reviews.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Run your first 20 tours and collect 5-star reviews obsessively. Ask every guest at the tour's emotional peak (not at the end when they are tired). One guide built $600K revenue in under 3 years starting from zero by prioritising review velocity above all else.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a 'signature moment' in every tour that guests will photograph and share. The Instagram-worthy stop, the hidden door, the surprise tasting, the rooftop view nobody knows about. This is your unpaid marketing engine.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Build a simple direct booking website (Squarespace or Regiondo) from day one, even while most bookings come from platforms. After 20+ five-star reviews, start telling guests: 'Book direct next time for 10% off.' This begins your migration off 20-30% platform commissions.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Register your business on Google Business Profile and TripAdvisor immediately. Google reviews are the highest-converting acquisition channel for tour operators. 95% of travellers read reviews before booking, and Google contributes 57.5% of all online reviews. Every guest should leave a Google review before they leave a platform review.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "2-4 weeks to first paying guests on Airbnb Experiences; 3-6 months to 20+ reviews and $1-3K/month. Paul Whitten reached $600K total revenue in under 3 years from a side hustle start.",
@@ -90,21 +114,75 @@
       "pricing": "Walking Tours: $20-50/person for 2-3 hour tours (city history, neighbourhood walks). Food Tours: $65-150/person for 2.5-3.5 hours with 4-6 tastings included. Adventure Tours: $50-150/person (hiking, kayaking, cycling, snorkelling). Private Tours: $150-500 per group of 1-6 (3-5x per-head premium over group rate). Free Walking Tour Tips: $10-15/person average tip, 15 guests = $150-225 per tour. Platform Commissions: Airbnb 20%, Viator 20-30% (effective 30-35% for visibility), GetYourGuide 25-30%, WithLocals 32%",
       "unique_to_career": "Unlike a DJ (who can play any venue) or an event producer (who can produce anywhere), you are geographically locked to your destination. This is both your moat and your constraint. Deep local knowledge, hidden spots, personal relationships with restaurant owners and venue managers are impossible for a newcomer to replicate quickly. But it also means you cannot easily move cities without starting over. Choose a destination you are willing to commit to for 3-5 years.",
       "tools": [
-        {"name": "Airbnb Experiences", "purpose": "List and sell tours to travellers already searching your destination", "cost": "Free to list, 20% commission per booking", "when": "Day 1 — list before your first tour runs"},
-        {"name": "Viator / GetYourGuide", "purpose": "High-volume OTA platforms with global traveller reach", "cost": "Free to list, 20-30% commission (Viator), 25-30% (GYG)", "when": "Day 1 — list on both alongside Airbnb Experiences"},
-        {"name": "Google Business Profile", "purpose": "Collect Google reviews (57.5% of all travel reviews) and appear in local map search", "cost": "Free", "when": "Week 1 — set up before your first tour so guests can review immediately"},
-        {"name": "Regiondo / Bookeo", "purpose": "Direct booking engine for your own website, avoids OTA commissions", "cost": "$30-60/month", "when": "Month 1-2 — build your direct booking channel early"},
-        {"name": "Google Translate / DeepL", "purpose": "Translate tour descriptions, review responses, and guest communications into 2-3 languages", "cost": "Free (basic) or $9-25/month (pro)", "when": "Month 1 — if your destination attracts non-English speakers"},
-        {"name": "Canva", "purpose": "Create tour listing images, social posts, and printed cards for hotel concierge drops", "cost": "Free or $13/month (Pro)", "when": "Week 1 — tour listing images are your storefront"}
+        {
+          "name": "Airbnb Experiences",
+          "purpose": "List and sell tours to travellers already searching your destination",
+          "cost": "Free to list, 20% commission per booking",
+          "when": "Day 1 \u2014 list before your first tour runs"
+        },
+        {
+          "name": "Viator / GetYourGuide",
+          "purpose": "High-volume OTA platforms with global traveller reach",
+          "cost": "Free to list, 20-30% commission (Viator), 25-30% (GYG)",
+          "when": "Day 1 \u2014 list on both alongside Airbnb Experiences"
+        },
+        {
+          "name": "Google Business Profile",
+          "purpose": "Collect Google reviews (57.5% of all travel reviews) and appear in local map search",
+          "cost": "Free",
+          "when": "Week 1 \u2014 set up before your first tour so guests can review immediately"
+        },
+        {
+          "name": "Regiondo / Bookeo",
+          "purpose": "Direct booking engine for your own website, avoids OTA commissions",
+          "cost": "$30-60/month",
+          "when": "Month 1-2 \u2014 build your direct booking channel early"
+        },
+        {
+          "name": "Google Translate / DeepL",
+          "purpose": "Translate tour descriptions, review responses, and guest communications into 2-3 languages",
+          "cost": "Free (basic) or $9-25/month (pro)",
+          "when": "Month 1 \u2014 if your destination attracts non-English speakers"
+        },
+        {
+          "name": "Canva",
+          "purpose": "Create tour listing images, social posts, and printed cards for hotel concierge drops",
+          "cost": "Free or $13/month (Pro)",
+          "when": "Week 1 \u2014 tour listing images are your storefront"
+        }
       ],
       "education": [
-        {"name": "Local tour guide licence or badge", "type": "certification", "cost": "$50-500 depending on city/country", "time": "1-4 weeks", "note": "Required in many European cities (Rome, Paris, Barcelona). Check local regulations before your first paid tour."},
-        {"name": "First Aid / CPR certification", "type": "certification", "cost": "$50-150", "time": "1-2 days", "note": "Essential for adventure and outdoor tours. Required by many insurance providers. Red Cross or equivalent."},
-        {"name": "Food safety / hygiene certificate", "type": "certification", "cost": "$20-100", "time": "1 day online", "note": "Required or strongly recommended for food tours in most jurisdictions. Protects against liability."},
-        {"name": "Destination language course (conversational level)", "type": "course", "cost": "$0-300", "time": "3-6 months part-time", "note": "Each additional language multiplies your addressable market by 2-5x. Duolingo to start, iTalki tutors to get conversational."}
+        {
+          "name": "Local tour guide licence or badge",
+          "type": "certification",
+          "cost": "$50-500 depending on city/country",
+          "time": "1-4 weeks",
+          "note": "Required in many European cities (Rome, Paris, Barcelona). Check local regulations before your first paid tour."
+        },
+        {
+          "name": "First Aid / CPR certification",
+          "type": "certification",
+          "cost": "$50-150",
+          "time": "1-2 days",
+          "note": "Essential for adventure and outdoor tours. Required by many insurance providers. Red Cross or equivalent."
+        },
+        {
+          "name": "Food safety / hygiene certificate",
+          "type": "certification",
+          "cost": "$20-100",
+          "time": "1 day online",
+          "note": "Required or strongly recommended for food tours in most jurisdictions. Protects against liability."
+        },
+        {
+          "name": "Destination language course (conversational level)",
+          "type": "course",
+          "cost": "$0-300",
+          "time": "3-6 months part-time",
+          "note": "Each additional language multiplies your addressable market by 2-5x. Duolingo to start, iTalki tutors to get conversational."
+        }
       ],
       "startup_costs": "$200-800 total. Licence/permits $50-500, Google Business Profile $0, platform listings $0, basic website $12-20/month, business cards $30, food tour tasting deposits $50-200 for first 2-3 runs, insurance $200-500/year. No inventory, no equipment, no office. One of the lowest startup cost careers on the ladder.",
-      "hours_per_week": "10-20 hours in launch phase (2-3 tours/week at 3-4 hours each plus prep and admin). Peak season: 25-40 hours (5-7 tours/week). Off-season: 5-15 hours (1-3 tours/week plus content and planning). Seasonal swing is extreme — expect 60-70% of annual revenue in 3-4 peak months.",
+      "hours_per_week": "10-20 hours in launch phase (2-3 tours/week at 3-4 hours each plus prep and admin). Peak season: 25-40 hours (5-7 tours/week). Off-season: 5-15 hours (1-3 tours/week plus content and planning). Seasonal swing is extreme \u2014 expect 60-70% of annual revenue in 3-4 peak months.",
       "risk_profile": "Low financial risk (minimal startup costs, no inventory, pay-per-booking model). Moderate income risk (highly seasonal, platform-dependent at this rung, one bad review in first 10 hurts disproportionately). Low physical risk for walking/food tours, moderate for adventure tours. Main risk is opportunity cost: building review momentum takes 3-6 months of consistent effort before reliable income.",
       "failure_patterns": [
         "Ran 'best of city' walking tours for 4 months, never broke 3 bookings/week. Realised I was competing against 200+ identical tours on Viator. Switched to a niche street art tour and bookings tripled in 6 weeks. (Pattern: generic positioning death)",
@@ -112,7 +190,12 @@
         "Spent 3 months building the perfect website and brand before running a single tour. By the time I listed on platforms, peak season was over. A guy who started the same month but listed immediately had 40 reviews while I had zero. (Pattern: perfectionism before validation)",
         "Did food tours for 8 months, never collected a single guest email. When Airbnb changed their algorithm and my listing dropped to page 3, I had no way to reach past guests. Went from 15 bookings/week to 3. (Pattern: platform dependency without owned audience)",
         "Priced my walking tour at $15/person to undercut competitors. Attracted budget travellers who left fewer reviews and tipped poorly. Meanwhile the $45 food tour guide across town had a waitlist. Learned that low price signals low quality in tourism. (Pattern: race to the bottom pricing)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 4,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "ticket_event",
@@ -120,27 +203,51 @@
       "actions": [
         {
           "text": "Become THE guide for a specific destination or theme. Not 'a guide in Rome' but 'THE Trastevere food guide' or 'THE secret Bangkok street food guy.' Mark Wiens became synonymous with Bangkok street food before expanding to 7 countries. Specialisation creates word-of-mouth that generic guiding never will.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Secure exclusive venue partnerships: a restaurant that opens early just for your group, a rooftop that only your tours access, a workshop space where guests make something. These exclusives make your tour un-replicable. When a competitor tries to copy your route, they cannot copy your relationships.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a recurring schedule: 'Every Tuesday and Saturday at 10am.' Hotel concierges, Airbnb hosts, and OTA algorithms all reward consistency. A predictable schedule lets partners confidently recommend you. Run at least 4-6 tours per week in peak season.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Expand from single tours to half-day and full-day experiences. A 2-hour walking tour at $40/person becomes a 6-hour 'ultimate food crawl' at $120/person. Same guide, same destination knowledge, 3x revenue per guest. Add transportation (van, boat, bicycle) to access spots walking tours cannot reach.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Negotiate bulk venue deals. If you are bringing 10 guests to a restaurant 4 times a week, you should be paying wholesale for tastings, not retail. These margins compound: a $5/person saving across 40 guests/week = $10K/year back in your pocket.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build hotel and accommodation partnerships beyond concierge cards. Offer hotels a branded 'Guest Experiences' menu for their lobby. Become the preferred tour provider for 5-10 properties in your area. Ana at Fat Tire Tours scaled by becoming the default recommendation at dozens of hotels and hostels across European cities.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-18 months of consistent operation at Rung 1. The trigger is when you have 100+ five-star reviews, a recognisable name in your destination, and are running 4+ tours per week. Becoming THE guide for a destination typically takes 1-2 full tourism seasons.",
@@ -164,29 +271,88 @@
       "pricing": "Signature Half Day: $80-150/person for 4-5 hour curated experiences with exclusive access. Full Day Experience: $120-250/person for 6-8 hour immersive tours with transport and meals. Private Group Tours: $300-800 per group for custom itineraries. Corporate Team Building: $50-100/person, minimum 10 guests ($500-1,000+ per booking). Multi Day Packages: $200-500/person/day for 2-3 day destination deep-dives. Venue Series Weekly Revenue: 6 tours/week x 12 guests x $80/head = $5,760/week gross in peak season",
       "unique_to_career": "In the DJ world, 'venue residency' means a weekly slot at one club. For travel guides, 'venue series' means becoming the destination brand. You are not renting a slot; you are becoming the reason people visit specific venues. The restaurant that is 'the one from that amazing food tour' gets new customers from you. This creates a symbiotic relationship that DJs rarely achieve with venues. Your venue partners actively promote you because your tours drive their business.",
       "tools": [
-        {"name": "Regiondo / FareHarbor", "purpose": "Professional booking management with availability calendar, automated confirmations, and multi-channel sync", "cost": "$49-99/month or 3-5% per booking", "when": "Transition point — when managing 4+ tours/week across multiple platforms becomes manual chaos"},
-        {"name": "TripAdvisor Management Centre", "purpose": "Respond to reviews, manage listing, track ranking against competitors", "cost": "Free (basic), paid for sponsored placement", "when": "Month 6+ — once you have 50+ reviews and need to manage your reputation actively"},
-        {"name": "Mailchimp / ConvertKit", "purpose": "Email marketing to past guests for repeat bookings, referrals, and seasonal promotions", "cost": "Free up to 500 subs, then $13-29/month", "when": "Month 3+ — when you have 200+ guest emails collected"},
-        {"name": "Google Analytics + Hotjar", "purpose": "Track website visitor behaviour, see where direct bookings drop off, optimise conversion", "cost": "Free (GA) + Free tier (Hotjar)", "when": "Month 6+ — when direct bookings become a meaningful revenue channel"},
-        {"name": "WhatsApp Business", "purpose": "Guest communication, group coordination, venue partner coordination, and post-tour review requests", "cost": "Free", "when": "Day 1 at this rung — the communication layer for venue partnerships and guest management"},
-        {"name": "Xero / Wave Accounting", "purpose": "Track revenue per tour type, venue costs, platform commissions, and seasonal profitability", "cost": "Free (Wave) or $15-40/month (Xero)", "when": "Month 1 at this rung — when multiple revenue streams make spreadsheets inadequate"}
+        {
+          "name": "Regiondo / FareHarbor",
+          "purpose": "Professional booking management with availability calendar, automated confirmations, and multi-channel sync",
+          "cost": "$49-99/month or 3-5% per booking",
+          "when": "Transition point \u2014 when managing 4+ tours/week across multiple platforms becomes manual chaos"
+        },
+        {
+          "name": "TripAdvisor Management Centre",
+          "purpose": "Respond to reviews, manage listing, track ranking against competitors",
+          "cost": "Free (basic), paid for sponsored placement",
+          "when": "Month 6+ \u2014 once you have 50+ reviews and need to manage your reputation actively"
+        },
+        {
+          "name": "Mailchimp / ConvertKit",
+          "purpose": "Email marketing to past guests for repeat bookings, referrals, and seasonal promotions",
+          "cost": "Free up to 500 subs, then $13-29/month",
+          "when": "Month 3+ \u2014 when you have 200+ guest emails collected"
+        },
+        {
+          "name": "Google Analytics + Hotjar",
+          "purpose": "Track website visitor behaviour, see where direct bookings drop off, optimise conversion",
+          "cost": "Free (GA) + Free tier (Hotjar)",
+          "when": "Month 6+ \u2014 when direct bookings become a meaningful revenue channel"
+        },
+        {
+          "name": "WhatsApp Business",
+          "purpose": "Guest communication, group coordination, venue partner coordination, and post-tour review requests",
+          "cost": "Free",
+          "when": "Day 1 at this rung \u2014 the communication layer for venue partnerships and guest management"
+        },
+        {
+          "name": "Xero / Wave Accounting",
+          "purpose": "Track revenue per tour type, venue costs, platform commissions, and seasonal profitability",
+          "cost": "Free (Wave) or $15-40/month (Xero)",
+          "when": "Month 1 at this rung \u2014 when multiple revenue streams make spreadsheets inadequate"
+        }
       ],
       "education": [
-        {"name": "WFTGA International Tourist Guide qualification", "type": "certification", "cost": "$500-2,000", "time": "2-6 months", "note": "World Federation of Tourist Guide Associations. Opens doors to institutional partnerships, cruise lines, and DMCs. Signals professionalism to hotels."},
-        {"name": "Advanced first aid / wilderness first responder", "type": "certification", "cost": "$200-600", "time": "3-5 days intensive", "note": "Required for multi-day and adventure tours. Insurance premiums drop significantly with this credential."},
-        {"name": "Tourism business management course", "type": "course", "cost": "$200-1,000", "time": "4-8 weeks online", "note": "Cornell eCornell, UNWTO Academy, or local tourism board programs. Covers pricing strategy, operations, and partnership negotiation."},
-        {"name": "Second or third language (working proficiency)", "type": "course", "cost": "$300-1,500", "time": "6-12 months", "note": "Move from conversational to working proficiency. Unlocks Mandarin, Japanese, or Korean tour groups who pay 2-3x standard rates for native-language guides."}
+        {
+          "name": "WFTGA International Tourist Guide qualification",
+          "type": "certification",
+          "cost": "$500-2,000",
+          "time": "2-6 months",
+          "note": "World Federation of Tourist Guide Associations. Opens doors to institutional partnerships, cruise lines, and DMCs. Signals professionalism to hotels."
+        },
+        {
+          "name": "Advanced first aid / wilderness first responder",
+          "type": "certification",
+          "cost": "$200-600",
+          "time": "3-5 days intensive",
+          "note": "Required for multi-day and adventure tours. Insurance premiums drop significantly with this credential."
+        },
+        {
+          "name": "Tourism business management course",
+          "type": "course",
+          "cost": "$200-1,000",
+          "time": "4-8 weeks online",
+          "note": "Cornell eCornell, UNWTO Academy, or local tourism board programs. Covers pricing strategy, operations, and partnership negotiation."
+        },
+        {
+          "name": "Second or third language (working proficiency)",
+          "type": "course",
+          "cost": "$300-1,500",
+          "time": "6-12 months",
+          "note": "Move from conversational to working proficiency. Unlocks Mandarin, Japanese, or Korean tour groups who pay 2-3x standard rates for native-language guides."
+        }
       ],
       "startup_costs": "$2,000-8,000 incremental investment. Professional website with booking engine $500-1,500, booking management software $600-1,200/year, liability insurance upgrade $500-1,000/year, transport (van lease or bicycle fleet) $1,000-3,000, venue partnership deposits $500-1,000, photography for listings $200-500. The big shift: you are now investing in systems, not just showing up.",
       "hours_per_week": "30-50 hours. 20-30 hours guiding (4-6 tours/week), 5-10 hours on venue partnerships, scheduling, and operations, 5-10 hours on marketing, reviews, and guest follow-up. Peak season pushes to 50-60 hours. Off-season drops to 20-30 but shifts toward planning, partnerships, and counter-seasonal product development.",
-      "risk_profile": "Moderate financial risk (venue deposits, transport costs, software subscriptions create fixed overhead that must be covered even in slow weeks). Moderate reputational risk (you are now THE name for your niche — one bad month of reviews compounds). Low-moderate operational risk (managing multiple venue partners, guide substitutes for sick days, weather-dependent scheduling). The new risk at this rung is overextension: running too many tour types before systemising the core offering.",
+      "risk_profile": "Moderate financial risk (venue deposits, transport costs, software subscriptions create fixed overhead that must be covered even in slow weeks). Moderate reputational risk (you are now THE name for your niche \u2014 one bad month of reviews compounds). Low-moderate operational risk (managing multiple venue partners, guide substitutes for sick days, weather-dependent scheduling). The new risk at this rung is overextension: running too many tour types before systemising the core offering.",
       "failure_patterns": [
         "Signed exclusive deals with 3 restaurants for my food tour, then tourist numbers dropped 30% in shoulder season. I was locked into minimum spend commitments I could not meet. Lost $2K in deposits. Should have negotiated seasonal flexibility clauses. (Pattern: rigid venue contracts in seasonal business)",
         "Expanded from walking tours to food tours to cycling tours to boat tours in 6 months. Quality dropped across all of them. Reviews went from 4.9 to 4.5. A competitor who only did food tours overtook me on every platform. Tried to be everything, became nothing. (Pattern: premature diversification)",
         "Built my whole business on Viator rankings. They changed their algorithm and my listing went from page 1 to page 4. Lost 60% of bookings in a month. Had not built direct booking infrastructure because Viator was 'working fine.' (Pattern: single-platform dependency at scale)",
         "Hired my first guide to cover extra tours. Did not train them properly. They got two 3-star reviews in a week. Those reviews showed up on MY brand listing. Took 3 months and 40 five-star reviews to recover. (Pattern: uncontrolled brand delegation)",
         "Kept running $40 walking tours even after becoming the top-rated guide in my city. A new guide copied my route at $25. Instead of raising prices and moving upmarket, I dropped to $30 to compete. Ended up working more for less. The $120 food tour operator in my area had no competition. (Pattern: defending the wrong price point)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 7,
+        "mid": 16,
+        "high": 24
+      }
     },
     "2_to_3": {
       "rung_from": "venue_series",
@@ -194,27 +360,51 @@
       "actions": [
         {
           "text": "Start a YouTube channel or TikTok documenting your tours, your destination, and the stories you tell. Travel content is the third-largest category on YouTube. Your advantage over travel influencers: you live there, you know the locals, you have footage of real guest reactions. Authenticity beats production value.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Film 30-second clips of the best moments from every tour: the surprise reveal, the guest's face when they taste something extraordinary, the hidden alley you ducked into. Post 3-5 clips per week on TikTok/Reels/Shorts. Travel clips with genuine reactions go viral more reliably than polished vlogs.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Write a destination guide (blog or downloadable PDF) that captures email addresses. 'The 47 Things Only Locals Know About [Your City]' or 'The Real [City] Food Map (Not the Tourist Version).' This becomes your lead magnet. Every email subscriber is a future direct booking or tour referral.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Collaborate with travel content creators who visit your destination. Offer them a free tour in exchange for content. One YouTube video from a creator with 100K subscribers can generate more bookings than 6 months of paid ads. Mark Wiens' content drove thousands of bookings for local restaurants and guides he featured.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create 'virtual tour' content on YouTube: full 20-40 minute walking tours that serve as previews of the real experience. These rank in search ('best food tour Bangkok', 'hidden gems Lisbon') and convert viewers into bookers. The content proves competence; the real tour delivers the magic.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build your content around the stories, not the logistics. Nobody searches 'tour guide schedule.' They search 'best street food Bangkok' or 'hidden gems in Rome.' Your content should answer travel questions, with your tour as the solution.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000+ followers and meaningful inbound enquiries. Travel content grows slower on YouTube (high competition) but faster on TikTok (travel clips are algorithmically favoured). Nomadic Matt built to 1M+ monthly pageviews over several years of consistent blogging. Mark Wiens grew to 10M+ subscribers by filming food experiences daily for years.",
@@ -237,21 +427,75 @@
       "pricing": "Youtube Ad Revenue: $4-10 per 1,000 views for travel content (higher CPM than average). Brand Sponsorships: $500-5,000 per video at 10K-100K subscribers for travel/tourism channels. Tourism Board Partnerships: $1,000-10,000 per destination campaign (available once you have 10K+ followers). Affiliate Revenue: $500-3,000/month from hotel, flight, and gear affiliate links at scale. Content As Booking Engine: Content is not the primary revenue. It is the acquisition channel that eliminates OTA commissions (saving 20-30% per booking) and builds the audience for Rungs 4 and 5.",
       "unique_to_career": "This is where travel guides have a MASSIVE advantage over DJs and event producers. Travel content is inherently visual, emotional, and shareable. A DJ's set recording captures 10% of the live energy. A travel guide's video captures 80% of the experience: the food, the views, the stories, the hidden spots. This means: (1) travel content converts to real bookings at a higher rate than event recap content, (2) the content itself serves as a free preview that reduces purchase anxiety, (3) platforms like YouTube and TikTok algorithmically favour travel content because it drives ad revenue from tourism brands.",
       "tools": [
-        {"name": "CapCut / DaVinci Resolve", "purpose": "Edit tour clips into short-form content (Reels, Shorts, TikToks) and long-form YouTube videos", "cost": "Free (CapCut basic, DaVinci Resolve free)", "when": "Day 1 at this rung — you need an editing workflow before you start publishing"},
-        {"name": "ConvertKit / Beehiiv", "purpose": "Email list building with destination guides as lead magnets, automated welcome sequences, tour launch announcements", "cost": "Free up to 1K subs, then $29-49/month", "when": "Week 1 — the email list is your owned audience that survives algorithm changes"},
-        {"name": "TubeBuddy / vidIQ", "purpose": "YouTube SEO research, keyword tracking, competitor analysis for travel search terms", "cost": "Free tier or $5-49/month", "when": "Month 1 — before publishing your first YouTube video, research what people actually search"},
-        {"name": "Riverside.fm / StreamYard", "purpose": "Record high-quality remote interviews with local experts, chefs, and artisans for content", "cost": "$15-25/month", "when": "Month 3+ — when you start creating interview and collaboration content"},
-        {"name": "Partnerize / Impact.com / direct affiliate programs", "purpose": "Monetise content with hotel, flight, and travel gear affiliate links", "cost": "Free to join", "when": "Month 3+ — once you have consistent traffic, add affiliate links to every blog post and video description"},
-        {"name": "WordPress + Rank Math / Ghost", "purpose": "SEO-optimised blog for destination guides that rank in Google and drive organic bookings", "cost": "$10-30/month hosting + free plugin", "when": "Month 1 — start publishing written guides alongside video content for search visibility"}
+        {
+          "name": "CapCut / DaVinci Resolve",
+          "purpose": "Edit tour clips into short-form content (Reels, Shorts, TikToks) and long-form YouTube videos",
+          "cost": "Free (CapCut basic, DaVinci Resolve free)",
+          "when": "Day 1 at this rung \u2014 you need an editing workflow before you start publishing"
+        },
+        {
+          "name": "ConvertKit / Beehiiv",
+          "purpose": "Email list building with destination guides as lead magnets, automated welcome sequences, tour launch announcements",
+          "cost": "Free up to 1K subs, then $29-49/month",
+          "when": "Week 1 \u2014 the email list is your owned audience that survives algorithm changes"
+        },
+        {
+          "name": "TubeBuddy / vidIQ",
+          "purpose": "YouTube SEO research, keyword tracking, competitor analysis for travel search terms",
+          "cost": "Free tier or $5-49/month",
+          "when": "Month 1 \u2014 before publishing your first YouTube video, research what people actually search"
+        },
+        {
+          "name": "Riverside.fm / StreamYard",
+          "purpose": "Record high-quality remote interviews with local experts, chefs, and artisans for content",
+          "cost": "$15-25/month",
+          "when": "Month 3+ \u2014 when you start creating interview and collaboration content"
+        },
+        {
+          "name": "Partnerize / Impact.com / direct affiliate programs",
+          "purpose": "Monetise content with hotel, flight, and travel gear affiliate links",
+          "cost": "Free to join",
+          "when": "Month 3+ \u2014 once you have consistent traffic, add affiliate links to every blog post and video description"
+        },
+        {
+          "name": "WordPress + Rank Math / Ghost",
+          "purpose": "SEO-optimised blog for destination guides that rank in Google and drive organic bookings",
+          "cost": "$10-30/month hosting + free plugin",
+          "when": "Month 1 \u2014 start publishing written guides alongside video content for search visibility"
+        }
       ],
       "education": [
-        {"name": "YouTube Creator Academy / Ali Abdaal Skillshare classes", "type": "course", "cost": "$0-200", "time": "1-2 weeks", "note": "Learn fundamentals of retention editing, thumbnail design, and YouTube SEO. Travel content follows specific patterns that differ from other niches."},
-        {"name": "SEO fundamentals course (Ahrefs Academy / Moz)", "type": "course", "cost": "Free", "time": "1-2 weeks", "note": "Travel search terms have massive volume and clear commercial intent. Learning basic keyword research pays for itself in organic bookings within months."},
-        {"name": "Photography / smartphone videography course", "type": "course", "cost": "$50-300", "time": "1-2 weeks", "note": "You do not need a DSLR. iPhone + gimbal + good lighting knowledge outperforms expensive gear. Peter McKinnon, Sean Tucker style."},
-        {"name": "Email marketing fundamentals", "type": "course", "cost": "$0-100", "time": "3-5 days", "note": "ConvertKit creator courses, Ship30 email playbook. Your email list is the bridge from content to membership at Rung 4."}
+        {
+          "name": "YouTube Creator Academy / Ali Abdaal Skillshare classes",
+          "type": "course",
+          "cost": "$0-200",
+          "time": "1-2 weeks",
+          "note": "Learn fundamentals of retention editing, thumbnail design, and YouTube SEO. Travel content follows specific patterns that differ from other niches."
+        },
+        {
+          "name": "SEO fundamentals course (Ahrefs Academy / Moz)",
+          "type": "course",
+          "cost": "Free",
+          "time": "1-2 weeks",
+          "note": "Travel search terms have massive volume and clear commercial intent. Learning basic keyword research pays for itself in organic bookings within months."
+        },
+        {
+          "name": "Photography / smartphone videography course",
+          "type": "course",
+          "cost": "$50-300",
+          "time": "1-2 weeks",
+          "note": "You do not need a DSLR. iPhone + gimbal + good lighting knowledge outperforms expensive gear. Peter McKinnon, Sean Tucker style."
+        },
+        {
+          "name": "Email marketing fundamentals",
+          "type": "course",
+          "cost": "$0-100",
+          "time": "3-5 days",
+          "note": "ConvertKit creator courses, Ship30 email playbook. Your email list is the bridge from content to membership at Rung 4."
+        }
       ],
       "startup_costs": "$500-2,000 incremental. Smartphone gimbal $80-150, basic microphone (Rode Wireless Go) $100-200, editing software $0-300/year, email platform $0-350/year, hosting + domain $120-360/year, blog setup $50-200 one-time. The investment is primarily TIME, not money. Expect 10-15 hours/week on content creation for 6-12 months before it generates meaningful return.",
-      "hours_per_week": "35-55 hours total. 20-30 hours guiding (tours must continue — this is still your primary revenue). 10-20 hours on content creation (filming during tours, editing, writing blog posts, email newsletters). 5 hours on community management, comments, and audience engagement. The double workload is real. Most guides who quit content do so because they did not reduce tour frequency to make room.",
+      "hours_per_week": "35-55 hours total. 20-30 hours guiding (tours must continue \u2014 this is still your primary revenue). 10-20 hours on content creation (filming during tours, editing, writing blog posts, email newsletters). 5 hours on community management, comments, and audience engagement. The double workload is real. Most guides who quit content do so because they did not reduce tour frequency to make room.",
       "risk_profile": "Low financial risk (content creation costs are minimal). High time-investment risk (6-12 months of consistent publishing before meaningful return, with no guarantee of audience growth). Moderate opportunity cost (every hour spent editing is an hour not guiding or building venue partnerships). Reputational upside: content creates a moat that cannot be copied by a new guide who just lists on Viator. The key risk is burnout from running full tour operations AND a content schedule simultaneously.",
       "failure_patterns": [
         "Published 50 YouTube videos about my city. Got 200 subscribers. Realised every video was 'top 10 things to do in X' competing against channels with 500K subscribers. Switched to hyper-specific content ('what locals eat for breakfast in X neighbourhood at 6am') and finally found an audience. (Pattern: competing in saturated search terms)",
@@ -259,7 +503,12 @@
         "Built a blog with 40 destination articles. Got decent Google traffic. Never added an email capture form. When I finally launched my membership 8 months later, I had zero email subscribers to sell to. All that traffic went to waste. (Pattern: content without capture)",
         "Filmed beautiful cinematic drone footage of my destination. Got lots of compliments, almost zero bookings. The shaky phone clip of a guest's genuine reaction at a food stop outperformed every drone shot by 10x in conversions. (Pattern: production value over authenticity)",
         "Created content only in English despite 40% of my destination's tourists being Spanish and Japanese speakers. A competitor who posted the same content with Spanish subtitles captured that entire market segment. Lost thousands in potential bookings. (Pattern: single-language content ceiling)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 13,
+        "mid": 25,
+        "high": 36
+      }
     },
     "3_to_4": {
       "rung_from": "content",
@@ -267,27 +516,51 @@
       "actions": [
         {
           "text": "Create a travel community membership ($15-49/month) for people who love your destination or travel style. Platforms: Circle, Mighty Networks, Skool, or Patreon. Include: exclusive destination guides, monthly live Q&As, trip planning support, member-only tour discounts, and a community forum. Scott Keyes (Going/Scott's Cheap Flights) built 5M+ members on a $49-199/year flight deals membership.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a trip planning concierge service as the premium tier ($97-197/month or per-trip fee). You know the destination better than any AI or guidebook. Package your local knowledge into personalised itineraries: 'Tell me your dates, budget, and interests. I will build your perfect 7-day [destination] trip with reservations, timing, and insider tips.' Charge $200-500 per custom itinerary.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Launch a self-paced destination course ($47-147) as the entry product. Record your best destination knowledge into a structured guide: 'The Complete [Destination] Masterclass: 30 Videos, Every Neighbourhood, Every Season, Every Budget.' This becomes the gateway product that feeds the membership.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Offer group trips as the premium community experience. Take 8-15 members on curated multi-day trips 2-4 times per year at $1,500-5,000/person. This is where the community bond deepens and the highest revenue per member occurs. Lost LeBlanc and many travel creators monetise heavily through group trips.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create a 'locals network' within your membership: connect members with local contacts, restaurant owners, activity providers, and accommodation hosts you have vetted. This network effect is the retention engine. Members stay because the community knows things Google does not.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Add seasonal content drops to reduce churn: 'December update: new restaurant openings, festival calendar, weather tips, what to pack.' The membership must feel alive and current, not like a static guidebook.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 2,000+ email subscribers or 5,000+ social followers. Reaching $3-5K/month recurring typically takes 6-12 months of active community building. Going (Scott's Cheap Flights) took several years to reach millions of members, but started generating meaningful revenue within the first year at a much smaller scale.",
@@ -312,30 +585,95 @@
       "pricing": "Basic Membership: $15-29/month for community access, guides, and monthly Q&A. Premium Membership: $49-97/month for community + trip planning concierge + member discounts. Annual Plans: $149-497/year (offer 2 months free for annual commitment). Destination Course: $47-147 one-time (gateway product that feeds the membership). Custom Itinerary Service: $200-500 per personalised trip plan. Group Trips: $1,500-5,000/person for 4-7 day curated trips, 8-15 members, 2-4x per year. Revenue At Scale: 200 members at $29/month = $5,800/month recurring + 3 group trips/year at $3,000/person x 12 people = $108K annual from trips alone",
       "unique_to_career": "DJs build fan communities around their sound. Event producers build communities around their brand. Travel guides build communities around a PLACE. The place is always there, always changing, always generating new content. This means: (1) the content pipeline is infinite (new restaurants, seasonal changes, local events), (2) members have a practical reason to stay subscribed (they plan to visit again, or they want to live vicariously), (3) the community can evolve into a relocation/expat resource that expands your addressable market beyond tourists to digital nomads and future residents.",
       "tools": [
-        {"name": "Circle / Skool / Mighty Networks", "purpose": "Host your membership community with forums, courses, events calendar, and member directory", "cost": "$39-99/month (Circle), $99/month (Skool), $33-99/month (Mighty Networks)", "when": "Launch day — the platform IS the product at this rung"},
-        {"name": "Teachable / Thinkific", "purpose": "Host your destination course (gateway product) with video lessons, quizzes, and certificates", "cost": "Free tier or $39-99/month", "when": "Month 1 — build the course before launching the membership to have a conversion funnel"},
-        {"name": "Stripe + Memberful / Stripe direct", "purpose": "Payment processing, subscription management, annual plan discounts, and churn reduction (dunning)", "cost": "2.9% + $0.30 per transaction", "when": "Launch day — recurring billing is the backbone of membership revenue"},
-        {"name": "Notion / Airtable", "purpose": "Build your destination knowledge base: restaurant database, seasonal calendars, itinerary templates, member trip planners", "cost": "Free or $10-20/month", "when": "Month 1 — this becomes the living resource that justifies ongoing membership"},
-        {"name": "Zoom / Riverside", "purpose": "Host monthly live Q&As, trip planning calls, and member meetups", "cost": "$13-25/month", "when": "Month 1 — live interaction is the retention engine that prevents churn"},
-        {"name": "TripIt / Wanderlog", "purpose": "Create shareable trip itineraries for members with maps, timing, and reservation links", "cost": "Free or $49/year (TripIt Pro)", "when": "Month 1 — when offering the trip planning concierge service"}
+        {
+          "name": "Circle / Skool / Mighty Networks",
+          "purpose": "Host your membership community with forums, courses, events calendar, and member directory",
+          "cost": "$39-99/month (Circle), $99/month (Skool), $33-99/month (Mighty Networks)",
+          "when": "Launch day \u2014 the platform IS the product at this rung"
+        },
+        {
+          "name": "Teachable / Thinkific",
+          "purpose": "Host your destination course (gateway product) with video lessons, quizzes, and certificates",
+          "cost": "Free tier or $39-99/month",
+          "when": "Month 1 \u2014 build the course before launching the membership to have a conversion funnel"
+        },
+        {
+          "name": "Stripe + Memberful / Stripe direct",
+          "purpose": "Payment processing, subscription management, annual plan discounts, and churn reduction (dunning)",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "Launch day \u2014 recurring billing is the backbone of membership revenue"
+        },
+        {
+          "name": "Notion / Airtable",
+          "purpose": "Build your destination knowledge base: restaurant database, seasonal calendars, itinerary templates, member trip planners",
+          "cost": "Free or $10-20/month",
+          "when": "Month 1 \u2014 this becomes the living resource that justifies ongoing membership"
+        },
+        {
+          "name": "Zoom / Riverside",
+          "purpose": "Host monthly live Q&As, trip planning calls, and member meetups",
+          "cost": "$13-25/month",
+          "when": "Month 1 \u2014 live interaction is the retention engine that prevents churn"
+        },
+        {
+          "name": "TripIt / Wanderlog",
+          "purpose": "Create shareable trip itineraries for members with maps, timing, and reservation links",
+          "cost": "Free or $49/year (TripIt Pro)",
+          "when": "Month 1 \u2014 when offering the trip planning concierge service"
+        }
       ],
       "education": [
-        {"name": "Community building course (CMX Hub / Mighty Networks Creator Academy)", "type": "course", "cost": "$0-500", "time": "2-4 weeks", "note": "Running a community is a different skill than running tours. Learn engagement loops, content calendars, and churn reduction before launch."},
-        {"name": "Online course creation (Teachable Creator Academy / Thinkific)", "type": "course", "cost": "Free", "time": "1-2 weeks", "note": "Learn course structure, video lesson pacing, and student engagement. Your destination course is the gateway to the membership."},
-        {"name": "Group trip logistics and risk management", "type": "course", "cost": "$200-800", "time": "1-2 weeks", "note": "Multi-day group trips are the highest revenue but highest liability. Learn accommodation booking, transport logistics, emergency protocols, and group insurance."},
-        {"name": "Email marketing advanced (segmentation, automation, churn prevention)", "type": "course", "cost": "$100-500", "time": "1-2 weeks", "note": "At this rung, email is your primary conversion and retention channel. Learn segmentation by member type, automated onboarding sequences, and win-back campaigns."},
-        {"name": "Financial planning for recurring revenue businesses", "type": "course", "cost": "$100-300", "time": "1 week", "note": "Membership revenue changes your financial model from variable (tour bookings) to predictable (MRR). Learn LTV, churn rate, and expansion revenue metrics."}
+        {
+          "name": "Community building course (CMX Hub / Mighty Networks Creator Academy)",
+          "type": "course",
+          "cost": "$0-500",
+          "time": "2-4 weeks",
+          "note": "Running a community is a different skill than running tours. Learn engagement loops, content calendars, and churn reduction before launch."
+        },
+        {
+          "name": "Online course creation (Teachable Creator Academy / Thinkific)",
+          "type": "course",
+          "cost": "Free",
+          "time": "1-2 weeks",
+          "note": "Learn course structure, video lesson pacing, and student engagement. Your destination course is the gateway to the membership."
+        },
+        {
+          "name": "Group trip logistics and risk management",
+          "type": "course",
+          "cost": "$200-800",
+          "time": "1-2 weeks",
+          "note": "Multi-day group trips are the highest revenue but highest liability. Learn accommodation booking, transport logistics, emergency protocols, and group insurance."
+        },
+        {
+          "name": "Email marketing advanced (segmentation, automation, churn prevention)",
+          "type": "course",
+          "cost": "$100-500",
+          "time": "1-2 weeks",
+          "note": "At this rung, email is your primary conversion and retention channel. Learn segmentation by member type, automated onboarding sequences, and win-back campaigns."
+        },
+        {
+          "name": "Financial planning for recurring revenue businesses",
+          "type": "course",
+          "cost": "$100-300",
+          "time": "1 week",
+          "note": "Membership revenue changes your financial model from variable (tour bookings) to predictable (MRR). Learn LTV, churn rate, and expansion revenue metrics."
+        }
       ],
       "startup_costs": "$1,500-5,000 incremental. Community platform $500-1,200/year, course platform $0-1,200/year, payment processing setup $0, course production (screen recording, editing) $200-500, group trip deposits for first trip $1,000-3,000, legal (terms of service, liability waivers for group trips) $300-800. The real investment is 2-3 months of community seeding before it generates meaningful recurring revenue.",
       "hours_per_week": "30-50 hours total split across tour operations (15-25 hours, reduced frequency), community management (5-10 hours: posts, responses, live Q&As), content creation (5-10 hours: member-only guides, seasonal updates), trip planning and concierge (3-5 hours), and group trip logistics during trip months (10-15 hours intensive). The mix shifts from guiding to managing. If you cannot delegate tour operations, the membership becomes a second full-time job.",
-      "risk_profile": "Moderate financial risk (platform subscriptions and group trip deposits create commitments before revenue is proven). High churn risk (travel memberships have naturally high churn because the 'visit' is a one-time event for many members — retention requires ongoing value beyond the trip). Moderate reputational risk (group trips with 10+ paying members have high stakes — one badly organised trip generates 10 negative testimonials). The key risk is building a membership that depends entirely on YOU, creating a job that is harder to step away from than guiding was.",
+      "risk_profile": "Moderate financial risk (platform subscriptions and group trip deposits create commitments before revenue is proven). High churn risk (travel memberships have naturally high churn because the 'visit' is a one-time event for many members \u2014 retention requires ongoing value beyond the trip). Moderate reputational risk (group trips with 10+ paying members have high stakes \u2014 one badly organised trip generates 10 negative testimonials). The key risk is building a membership that depends entirely on YOU, creating a job that is harder to step away from than guiding was.",
       "failure_patterns": [
         "Launched a destination membership with 50 founding members. Posted consistently for 2 months. By month 4, engagement dropped to 5 people posting. The other 45 were 'lurkers' who eventually cancelled. Never built the engagement loops (weekly challenges, member spotlights, trip planning threads) that keep people participating. (Pattern: community ghost town)",
         "Built a membership around general travel tips instead of deep destination expertise. Competed directly with Lonely Planet, Nomadic Matt, and every travel blog. Members found better free content elsewhere. The guide who built 'Insider Lisbon Living' kept 80% of members because nobody else had that depth. (Pattern: too broad to retain)",
         "Organised my first group trip for 12 members at $2,500/person. Did not build in enough margin for unexpected costs (van breakdown, restaurant cancellation, weather reroute). Lost $3K on the trip. Second trip I built 25% contingency buffer and profit margin into the price. (Pattern: underpriced group experience)",
         "Ran the entire membership myself: tours, community posts, trip planning, course updates, email newsletters, group trip logistics. Burned out in 8 months. Revenue was great ($6K/month) but I was working 60 hours/week with no holidays. Should have hired a community manager at month 3. (Pattern: solo operator burnout)",
         "Built the course, launched the membership, and immediately stopped creating content. New member acquisition dropped to near zero because the content funnel (Rung 3) was the acquisition engine. Membership revenue plateaued at $2K/month. Had to restart content creation while running the community. (Pattern: abandoned the acquisition flywheel)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 16,
+        "mid": 31,
+        "high": 48
+      }
     },
     "4_to_5": {
       "rung_from": "membership",
@@ -343,27 +681,51 @@
       "actions": [
         {
           "text": "Document your guiding methodology into a replicable training system. What is YOUR framework for: reading a group's energy, pacing a tour, building suspense before a reveal, handling difficult questions, managing venue transitions, upselling private experiences? This is your intellectual property. The stories and routes can be copied; your method for delivering them cannot.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a 'Train the Guide' certification program ($1,500-5,000 per trainee) that teaches other aspiring guides your method. Include: storytelling frameworks, group management, venue partnership negotiation, platform listing optimisation, review generation systems, seasonal tour design, and business setup. Intrepid and G Adventures train thousands of local guides; your program trains independent guides.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Start with a beta cohort of 5-8 trainees at 50% price in your home destination. Certify them, have them shadow your tours, then run their own under your brand. Track their review scores and booking rates. Use those results to market the full-price program. Urban Adventures built 100+ tours across 39 cities using a franchise model with locally trained guides.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "License your tour format and brand to guides in other destinations. A 'Secret Food Tour' format that works in Bangkok can work in Lisbon, Oaxaca, and Osaka with a trained local guide running it. Charge $2,000-5,000 for the initial license + $200-500/year for continued use of your brand, booking systems, and updated training materials.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Consider the destination management company (DMC) route: partner with travel agencies, corporate clients, and luxury concierge services who need reliable local guides in your destination. You become the operator that sources, trains, and quality-controls the guides. Intrepid's DMC network across 20+ countries shows the ceiling of this model.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Create ongoing quality assurance for certified guides: mystery guest audits, quarterly training updates, review score minimums, and a private community for peer learning. Your brand is only as strong as your worst certified guide. WFTGA's Trainer-to-Trainer program charges EUR 2,940 for a reason: certification without quality control destroys the brand.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 20+ certified guides across 3-5 destinations typically takes 2-3 years. Urban Adventures took over a decade to reach 39 cities. Intrepid Group built 20+ DMCs over 30+ years. The solo-guide-to-multi-destination-operator transition is the longest leap on the ladder.",
@@ -387,29 +749,88 @@
       "pricing": "Individual Certification: $1,500-5,000 per trainee for 4-8 week training program. Destination License Fee: $2,000-5,000 initial + $200-500/year ongoing for brand, systems, and materials. Annual Renewal: $200-500/year for continued certification, updated training, and brand usage. Dmc Contracts: $5,000-50,000/year per institutional partnership (hotels, agencies, cruise lines). Franchise Model: 10 certified guides in 5 cities, each paying $500/year license + 10% booking commission on branded tours = scalable recurring revenue. Train The Guide Cohort: 8 trainees at $3,000 each = $24,000 per cohort, 2-4 cohorts per year",
       "unique_to_career": "DJ certification barely exists as a business model (DJing is too subjective). Event producer certification is niche (too many variables per event). But tour guide certification has proven models at massive scale: Intrepid ($809M revenue) trains thousands of local guides across 100+ countries. G Adventures partners with National Geographic for guide certification. WFTGA provides international standards. The demand for trained, quality-controlled local guides is growing as travellers shift from package tourism to authentic local experiences. Your certification slots into an existing market that is actively looking for quality-assured local guides.",
       "tools": [
-        {"name": "Teachable / Kajabi", "purpose": "Host the certification curriculum with video modules, assessments, quizzes, and completion certificates", "cost": "$99-199/month (Kajabi) or $39-119/month (Teachable)", "when": "Month 1 — the platform must be live before you recruit trainees"},
-        {"name": "Typeform / Google Forms + Zapier", "purpose": "Application and screening process for certification candidates, mystery guest audit forms, quality score tracking", "cost": "$25-50/month (Typeform) or free (Google) + $20-50/month (Zapier)", "when": "Month 1 — screening ensures you certify the right people and protect your brand"},
-        {"name": "Loom / Vimeo", "purpose": "Record and host training video modules that certified guides access on demand", "cost": "$13-20/month (Loom) or $12-35/month (Vimeo)", "when": "Pre-launch — record the curriculum before accepting the first cohort"},
-        {"name": "DocuSign / PandaDoc", "purpose": "Licence agreements, brand usage terms, quality standards contracts, and venue partnership templates for licensees", "cost": "$10-25/month", "when": "Month 1 — legal protection is non-negotiable when others operate under your brand"},
-        {"name": "Metabase / Google Data Studio", "purpose": "Dashboard tracking certified guide performance: review scores, booking rates, revenue per guide, quality audit results", "cost": "Free (open source / Google)", "when": "Month 3+ — once you have 5+ certified guides and need to monitor quality at scale"},
-        {"name": "Slack / Discord (private)", "purpose": "Private community for certified guides: peer support, training updates, venue partnership sharing, quality discussions", "cost": "Free", "when": "Launch day — the community between certified guides is the retention and quality engine"}
+        {
+          "name": "Teachable / Kajabi",
+          "purpose": "Host the certification curriculum with video modules, assessments, quizzes, and completion certificates",
+          "cost": "$99-199/month (Kajabi) or $39-119/month (Teachable)",
+          "when": "Month 1 \u2014 the platform must be live before you recruit trainees"
+        },
+        {
+          "name": "Typeform / Google Forms + Zapier",
+          "purpose": "Application and screening process for certification candidates, mystery guest audit forms, quality score tracking",
+          "cost": "$25-50/month (Typeform) or free (Google) + $20-50/month (Zapier)",
+          "when": "Month 1 \u2014 screening ensures you certify the right people and protect your brand"
+        },
+        {
+          "name": "Loom / Vimeo",
+          "purpose": "Record and host training video modules that certified guides access on demand",
+          "cost": "$13-20/month (Loom) or $12-35/month (Vimeo)",
+          "when": "Pre-launch \u2014 record the curriculum before accepting the first cohort"
+        },
+        {
+          "name": "DocuSign / PandaDoc",
+          "purpose": "Licence agreements, brand usage terms, quality standards contracts, and venue partnership templates for licensees",
+          "cost": "$10-25/month",
+          "when": "Month 1 \u2014 legal protection is non-negotiable when others operate under your brand"
+        },
+        {
+          "name": "Metabase / Google Data Studio",
+          "purpose": "Dashboard tracking certified guide performance: review scores, booking rates, revenue per guide, quality audit results",
+          "cost": "Free (open source / Google)",
+          "when": "Month 3+ \u2014 once you have 5+ certified guides and need to monitor quality at scale"
+        },
+        {
+          "name": "Slack / Discord (private)",
+          "purpose": "Private community for certified guides: peer support, training updates, venue partnership sharing, quality discussions",
+          "cost": "Free",
+          "when": "Launch day \u2014 the community between certified guides is the retention and quality engine"
+        }
       ],
       "education": [
-        {"name": "WFTGA Train-the-Trainer programme", "type": "certification", "cost": "EUR 2,940 ($3,200)", "time": "10 days intensive", "note": "The gold standard for training other guides. Gives you the methodology AND the credential to charge premium certification fees. Held annually in different countries."},
-        {"name": "Franchise and licensing law basics", "type": "course", "cost": "$200-1,000", "time": "1-2 weeks", "note": "Understand the legal difference between licensing (what you want) and franchising (which triggers heavy regulation in many countries). Get a lawyer to review your licence agreement."},
-        {"name": "Instructional design / adult learning principles", "type": "course", "cost": "$100-500", "time": "2-4 weeks online", "note": "Your training must actually produce competent guides, not just transfer information. Learn assessment design, competency frameworks, and experiential learning methods."},
-        {"name": "Tourism quality management (ISO 9001 basics or tourism-specific QMS)", "type": "course", "cost": "$300-800", "time": "2-4 weeks", "note": "Institutional buyers (hotels, DMCs, cruise lines) want to see quality management systems. Even a basic framework signals professionalism that justifies B2B contract pricing."}
+        {
+          "name": "WFTGA Train-the-Trainer programme",
+          "type": "certification",
+          "cost": "EUR 2,940 ($3,200)",
+          "time": "10 days intensive",
+          "note": "The gold standard for training other guides. Gives you the methodology AND the credential to charge premium certification fees. Held annually in different countries."
+        },
+        {
+          "name": "Franchise and licensing law basics",
+          "type": "course",
+          "cost": "$200-1,000",
+          "time": "1-2 weeks",
+          "note": "Understand the legal difference between licensing (what you want) and franchising (which triggers heavy regulation in many countries). Get a lawyer to review your licence agreement."
+        },
+        {
+          "name": "Instructional design / adult learning principles",
+          "type": "course",
+          "cost": "$100-500",
+          "time": "2-4 weeks online",
+          "note": "Your training must actually produce competent guides, not just transfer information. Learn assessment design, competency frameworks, and experiential learning methods."
+        },
+        {
+          "name": "Tourism quality management (ISO 9001 basics or tourism-specific QMS)",
+          "type": "course",
+          "cost": "$300-800",
+          "time": "2-4 weeks",
+          "note": "Institutional buyers (hotels, DMCs, cruise lines) want to see quality management systems. Even a basic framework signals professionalism that justifies B2B contract pricing."
+        }
       ],
       "startup_costs": "$5,000-15,000 incremental. Curriculum production (filming, editing, platform setup) $2,000-5,000, legal (licence agreement, brand protection, liability framework) $1,500-3,000, WFTGA or equivalent trainer certification $3,200, marketing and recruitment for first cohort $500-1,000, mystery guest audit system setup $200-500, branded materials for licensees $500-1,000. This is the first rung where startup costs are significant, but each certified guide generates recurring revenue.",
       "hours_per_week": "30-50 hours, but the composition transforms. 5-10 hours guiding (you step back from daily tours), 10-15 hours on certification delivery (live training sessions, cohort management, curriculum updates), 5-10 hours on quality assurance (mystery guest audits, review monitoring, guide coaching), 5-10 hours on business development (DMC partnerships, hotel contracts, new destination scouting), 5 hours on community management and ongoing licensee support. Peak effort during cohort weeks (40-50 hours), lighter between cohorts (25-35 hours).",
-      "risk_profile": "High reputational risk (certified guides operate under YOUR brand — their failures are your failures). Moderate financial risk (curriculum development and legal costs are front-loaded before any certification revenue). Moderate legal risk (licensing agreements must be properly structured to avoid franchise regulations, liability must be clearly allocated). Low operational risk if quality systems are built properly. The existential risk at this rung is brand dilution: scaling too fast without quality controls turns your premium brand into a generic label.",
+      "risk_profile": "High reputational risk (certified guides operate under YOUR brand \u2014 their failures are your failures). Moderate financial risk (curriculum development and legal costs are front-loaded before any certification revenue). Moderate legal risk (licensing agreements must be properly structured to avoid franchise regulations, liability must be clearly allocated). Low operational risk if quality systems are built properly. The existential risk at this rung is brand dilution: scaling too fast without quality controls turns your premium brand into a generic label.",
       "failure_patterns": [
         "Certified 15 guides across 4 cities in my first year. Did not build mystery guest audits into the programme. Two guides in one city were delivering mediocre experiences and my brand review average dropped from 4.9 to 4.4 in that city. Had to revoke their licences, refund affected guests, and rebuild. (Pattern: scale without quality infrastructure)",
         "Priced my certification at $800 to attract more trainees. Got 20 applicants. Half were hobbyists who completed the course but never ran a tour. The serious operators chose a competitor's $3,500 programme because it signalled exclusivity and seriousness. Cheap certification attracts cheap commitment. (Pattern: low price attracts low commitment)",
         "Built an amazing certification curriculum but only recruited through my existing audience. Saturated my community in 2 cohorts. Never built the B2B pipeline (hotel partnerships, travel agency contracts, DMC proposals) that would have created a steady stream of institutional demand for certified guides. (Pattern: B2C ceiling without B2B pipeline)",
         "Signed a DMC partnership with a hotel chain for 15 cities. Had certified guides in 5 of them. Tried to recruit and certify guides in the other 10 cities in 3 months. Quality was rushed, 3 guides failed within weeks, and the hotel chain pulled the contract. Lost a $40K/year deal. Should have negotiated a phased rollout. (Pattern: overcommitting beyond certified capacity)",
         "Spent 6 months building the perfect curriculum with 40 video modules, 15 assessments, and a 200-page manual. By launch, the market had moved. A competitor launched a lean 2-week intensive with hands-on shadowing and captured the first cohort of trainees in my destination. Perfect is the enemy of shipped. (Pattern: over-engineering the curriculum)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 28,
+        "mid": 49,
+        "high": 72
+      }
     }
   },
   "unique_vs_other_careers": "Unlike DJs (who bring the energy) or event producers (who build the production), travel guides bring the KNOWLEDGE. The product is invisible until you deliver it. A DJ's set list exists before the show; a guide's magic happens in real-time interpretation. This means: (1) reviews matter MORE than any other event career because the product cannot be previewed, (2) repeat customers are rarer (tourists visit once) so acquisition never stops, (3) the content rung is more natural because travel content IS the experience preview that other event careers lack, (4) language skills are a competitive advantage that no other event career has.",

@@ -43,31 +43,59 @@
       "actions": [
         {
           "text": "Build 3-5 polished portfolio case studies targeting ONE specific industry, each showing problem-process-solution. If you have no paid clients yet, create spec redesigns of real brands (pick a local business with bad branding and redesign their identity as if hired). These double as portfolio pieces and content.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Set a minimum project fee of $2,500 and never negotiate below it. Chris Do: 'Reframe as how can we meet my minimum and give you what you want.' Jessica Hische notes logo pricing ranges from $1,000 to $60,000+, so the floor matters more than the ceiling.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Use the Overlap Method (Will Paterson): build freelance clients while still employed, quit only when side income consistently exceeds your salary for 3+ months. Aaron Draplin made more freelancing alongside his agency job at Cinco Design before going full-time solo.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Engage with 5 target companies on social media for 30+ days before sliding into DMs with a trial-basis offer. Post process work on Instagram/Behance to attract inbound. Ask every happy client: 'Do you know one person like you who would need something like what I did for you?'",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a website on Squarespace or Webflow with curated case studies. Never use Fiverr or Upwork, where clients expect bottom-dollar pricing. A $5 Fiverr logo nets the seller $2.67/hr and businesses that start with Fiverr logos typically rebrand within 1-2 years at $800-5,000.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Learn contracts, NDAs, and how to scope a brief properly before taking paid work. Start invoice numbers at #00201, not #001, to avoid signalling inexperience (The Futur).",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Integrate AI tools (Midjourney, Adobe Firefly, DALL-E) into your ideation workflow. AI-specialized freelancers command 25-60% higher rates (Upwork 2025-2026 data). Use AI for rapid concepting (20-30 concepts in the time it used to take for 3-4), but position yourself as the strategic thinker, not the production hand.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "2-6 months if you have solid design skills and a niche picked; 6-12 months if building skills from scratch. Will Paterson spent over a decade building craft before his agency. Aaron Draplin freelanced alongside his day job for years before going independent. Chris Do emphasizes that the first $100K comes from pricing discipline, not more hours.",
@@ -83,17 +111,66 @@
       "pricing": "Set a $2,500 minimum project fee (The Futur). Logo-only projects: $500-2,500. First brand identity packages: $2,500-5,000. Use Chris Do's value conversation: (1) What is the desired outcome? (2) How will you measure success? (3) What is that worth to your business? (4) Anchor at 10-20% of projected value. (5) Get verbal confirmation before writing a proposal. Never charge hourly. Will Paterson works exclusively at fixed rates because 'no one should be penalized for working too quickly or slowly.'",
       "unique_to_career": "The logo pricing gap ($5 on Fiverr vs $50,000 from a brand strategist) means graphic designers must learn to sell outcomes, not deliverables, earlier than any other service career. AI tools have made production-level design a commodity but dramatically increased the value of brand strategy, creative direction, and the ability to articulate WHY a design decision was made. Your first freelance project is not selling a logo, it is selling the confidence that this visual identity will represent their business for the next decade.",
       "tools": [
-        {"name": "Adobe Creative Suite (Illustrator + Photoshop)", "purpose": "Industry-standard vector and raster design. Illustrator for logos and brand marks, Photoshop for photo manipulation and mockups.", "cost": "$55/mo (All Apps) or $23/mo (single app)", "when": "From day one. Clients expect native AI/PSD files."},
-        {"name": "Figma", "purpose": "Collaborative design and prototyping. Brand guideline docs, presentation decks, and client review workflows.", "cost": "Free (starter) / $15/mo (Professional)", "when": "From day one. Increasingly expected alongside Adobe."},
-        {"name": "Midjourney or Adobe Firefly", "purpose": "AI-assisted ideation and rapid concept generation. Generate 20-30 mood directions in the time it used to take for 3-4 manual sketches.", "cost": "Midjourney $10-30/mo, Firefly included with Adobe CC", "when": "From day one. AI-fluent freelancers command 25-60% higher rates."},
-        {"name": "Notion or Trello", "purpose": "Project management, client briefs, revision tracking, and invoice logging. Keeps freelance admin from eating design time.", "cost": "Free tier sufficient at this rung", "when": "Before taking first paid client."},
-        {"name": "Squarespace or Webflow", "purpose": "Portfolio website. Case studies with problem-process-solution format. Never use a marketplace profile as your primary portfolio.", "cost": "$16-33/mo", "when": "Before outreach. No portfolio site = no credibility."}
+        {
+          "name": "Adobe Creative Suite (Illustrator + Photoshop)",
+          "purpose": "Industry-standard vector and raster design. Illustrator for logos and brand marks, Photoshop for photo manipulation and mockups.",
+          "cost": "$55/mo (All Apps) or $23/mo (single app)",
+          "when": "From day one. Clients expect native AI/PSD files."
+        },
+        {
+          "name": "Figma",
+          "purpose": "Collaborative design and prototyping. Brand guideline docs, presentation decks, and client review workflows.",
+          "cost": "Free (starter) / $15/mo (Professional)",
+          "when": "From day one. Increasingly expected alongside Adobe."
+        },
+        {
+          "name": "Midjourney or Adobe Firefly",
+          "purpose": "AI-assisted ideation and rapid concept generation. Generate 20-30 mood directions in the time it used to take for 3-4 manual sketches.",
+          "cost": "Midjourney $10-30/mo, Firefly included with Adobe CC",
+          "when": "From day one. AI-fluent freelancers command 25-60% higher rates."
+        },
+        {
+          "name": "Notion or Trello",
+          "purpose": "Project management, client briefs, revision tracking, and invoice logging. Keeps freelance admin from eating design time.",
+          "cost": "Free tier sufficient at this rung",
+          "when": "Before taking first paid client."
+        },
+        {
+          "name": "Squarespace or Webflow",
+          "purpose": "Portfolio website. Case studies with problem-process-solution format. Never use a marketplace profile as your primary portfolio.",
+          "cost": "$16-33/mo",
+          "when": "Before outreach. No portfolio site = no credibility."
+        }
       ],
       "education": [
-        {"name": "Formal design degree (Graphic Design, Visual Communication, or similar)", "type": "recommended", "cost": "$10,000-120,000 (varies wildly by institution)", "time": "2-4 years", "note": "Not required. Aaron Draplin is largely self-taught. But a degree provides foundational typography, colour theory, and layout skills that self-taught designers often lack."},
-        {"name": "Chris Do / The Futur pricing and business courses", "type": "recommended", "cost": "$0 (YouTube) to $2,000+ (paid programs)", "time": "20-40 hours for core business content", "note": "The single highest-ROI education for a freelance designer. Pricing discipline determines income more than design skill."},
-        {"name": "Jessica Hische - The Dark Art of Pricing (Teachable)", "type": "optional", "cost": "$200-400", "time": "5-8 hours", "note": "Specifically covers how to price lettering and identity work. Excellent complement to The Futur for logo-focused freelancers."},
-        {"name": "Skillshare or Domestika project-based courses", "type": "optional", "cost": "$14-32/mo (Skillshare) or $10-20 per course (Domestika)", "time": "2-10 hours per course", "note": "Good for filling specific skill gaps (lettering, packaging, motion graphics) without committing to a degree."}
+        {
+          "name": "Formal design degree (Graphic Design, Visual Communication, or similar)",
+          "type": "recommended",
+          "cost": "$10,000-120,000 (varies wildly by institution)",
+          "time": "2-4 years",
+          "note": "Not required. Aaron Draplin is largely self-taught. But a degree provides foundational typography, colour theory, and layout skills that self-taught designers often lack."
+        },
+        {
+          "name": "Chris Do / The Futur pricing and business courses",
+          "type": "recommended",
+          "cost": "$0 (YouTube) to $2,000+ (paid programs)",
+          "time": "20-40 hours for core business content",
+          "note": "The single highest-ROI education for a freelance designer. Pricing discipline determines income more than design skill."
+        },
+        {
+          "name": "Jessica Hische - The Dark Art of Pricing (Teachable)",
+          "type": "optional",
+          "cost": "$200-400",
+          "time": "5-8 hours",
+          "note": "Specifically covers how to price lettering and identity work. Excellent complement to The Futur for logo-focused freelancers."
+        },
+        {
+          "name": "Skillshare or Domestika project-based courses",
+          "type": "optional",
+          "cost": "$14-32/mo (Skillshare) or $10-20 per course (Domestika)",
+          "time": "2-10 hours per course",
+          "note": "Good for filling specific skill gaps (lettering, packaging, motion graphics) without committing to a degree."
+        }
       ],
       "startup_costs": "$500-2,000. Adobe CC ($55/mo), portfolio site ($16-33/mo), domain name ($12/yr), one AI tool ($10-30/mo), and a decent monitor if you do not already own one ($300-600). No physical inventory, no office required. One of the lowest startup cost careers.",
       "hours_per_week": "10-20 hours alongside a day job (Overlap Method). 5-10 hours on portfolio and outreach, 5-10 hours on first client projects. Will Paterson and Aaron Draplin both freelanced part-time for years before going full-time.",
@@ -104,7 +181,12 @@
         "Got my first big client ($5K brand package) but did not have a contract. They asked for 14 rounds of revisions, changed the brief twice, and then ghosted on the final payment. Lost 3 months of work and my confidence. (Pattern: no contract no protection)",
         "Relied 100% on Upwork for 2 years. Built a 5-star profile with 40+ reviews. Then Upwork changed their algorithm and my visibility dropped 80% overnight. Had no website, no email list, no direct client relationships. Income went from $4K/mo to $800/mo in one month. (Pattern: platform dependency)",
         "Refused to learn AI tools because I thought they were 'cheating'. Meanwhile competitors were using Midjourney for concept exploration and delivering 3x faster. Lost two long-term clients who said the other designer 'just gets things done quicker'. By the time I adopted AI I was 18 months behind. (Pattern: AI resistance)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 2,
+        "mid": 4,
+        "high": 12
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -112,31 +194,59 @@
       "actions": [
         {
           "text": "Never pitch a retainer to a brand-new client. Wait until after a successful project when they are happiest with your work (Millo, Aventive Academy). The retainer conversation should feel like a natural next step, not a sales pitch.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Show clients a side-by-side comparison of what they spend on one-off projects vs what a retainer would cost. Millo: 'Frame it as their benefit, not yours.' A client spending $2,000/quarter on ad-hoc design work is better served by a $1,500/mo retainer with priority scheduling.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Define specific deliverables: '4 social media graphics, 2 email headers, and 1 landing page update per month' not 'ongoing design work'. Include value-adds like priority scheduling, 24-hour response times, and guaranteed availability (Resourceful Designer podcast).",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Offer a design system subscription ($2,000-5,000/mo) as the modern retainer. Manage the client's brand system, templates, and asset library so their in-house team stays on-brand without needing you for every small request. This is higher-margin than hourly retainer work.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Start with a 3-month trial retainer at a small discount to reduce commitment anxiety. Build milestone-based invoicing for projects: 50% upfront, 25% at milestone, 25% on delivery.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Maintain 3+ lead generation channels simultaneously (referrals, social content, one outbound channel) so losing one retainer client never crashes your income.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Include a cancellation notice clause (30-60 days) and an overage rate for work beyond the agreed scope. Review the agreement every 3-6 months to adjust for added capabilities like motion graphics or web animations.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months after landing first project clients. Aim for 2-3 retainer clients providing $3,000-8,000/mo combined. Designers maintaining 40-60% of revenue from repeat clients experience significantly more predictable income (ManyRequests 2026 data).",
@@ -152,18 +262,72 @@
       "pricing": "Light retainers (social assets, email graphics): $1,000-2,000/mo. Standard retainers (campaigns, landing pages, brand stewardship): $2,000-3,500/mo. Design system subscriptions (ongoing brand system management): $2,000-5,000/mo. Full creative retainers (packaging, presentations, strategy): $3,500-5,000+/mo. Charge your standard hourly rate (or higher) for overage hours beyond the retainer scope.",
       "unique_to_career": "Unlike web developers whose retainers center on maintenance and hosting, graphic design retainers are about brand guardianship. The designer becomes the keeper of visual consistency across every touchpoint. The modern evolution is the design system subscription, where you manage templates, asset libraries, and brand guidelines as a living system rather than trading hours for graphics. This positions you as a strategic partner, not a pixel pusher.",
       "tools": [
-        {"name": "Adobe Creative Suite (full suite)", "purpose": "Production across all deliverable types: Illustrator (vectors), Photoshop (raster/mockups), InDesign (multi-page layouts), After Effects (motion).", "cost": "$55/mo (All Apps)", "when": "Essential. Retainer clients expect you to handle any visual asset type."},
-        {"name": "Figma + FigJam", "purpose": "Collaborative brand system management. Shared component libraries, client review boards, and real-time feedback loops.", "cost": "$15/mo (Professional)", "when": "From first retainer. Clients expect real-time collaboration, not email ping-pong."},
-        {"name": "Notion or ClickUp", "purpose": "Client-facing project management. Retainer scope tracking, deliverable calendars, revision logs, and monthly reporting.", "cost": "$8-12/mo per member", "when": "Before signing first retainer. Clients need visibility into what they are paying for monthly."},
-        {"name": "Loom", "purpose": "Async video walkthroughs of design decisions and brand guidelines. Reduces meeting load and builds trust with remote retainer clients.", "cost": "Free (25 videos) / $13/mo (Business)", "when": "When managing 2+ retainer clients. Saves 3-5 hours/week of live calls."},
-        {"name": "Dropbox or Google Drive (paid tier)", "purpose": "Brand asset library management. Organised folders for logos, templates, guidelines, and raw files that the client team can access.", "cost": "$10-20/mo", "when": "From first retainer. Clients need self-serve access to their own brand assets."},
-        {"name": "Canva (Pro, for client team)", "purpose": "Templated assets the client's internal team can customise within your brand system. Reduces low-value revision requests on social posts and simple collateral.", "cost": "$13/mo per user (client pays)", "when": "When retainer scope includes social media templates or internal team enablement."}
+        {
+          "name": "Adobe Creative Suite (full suite)",
+          "purpose": "Production across all deliverable types: Illustrator (vectors), Photoshop (raster/mockups), InDesign (multi-page layouts), After Effects (motion).",
+          "cost": "$55/mo (All Apps)",
+          "when": "Essential. Retainer clients expect you to handle any visual asset type."
+        },
+        {
+          "name": "Figma + FigJam",
+          "purpose": "Collaborative brand system management. Shared component libraries, client review boards, and real-time feedback loops.",
+          "cost": "$15/mo (Professional)",
+          "when": "From first retainer. Clients expect real-time collaboration, not email ping-pong."
+        },
+        {
+          "name": "Notion or ClickUp",
+          "purpose": "Client-facing project management. Retainer scope tracking, deliverable calendars, revision logs, and monthly reporting.",
+          "cost": "$8-12/mo per member",
+          "when": "Before signing first retainer. Clients need visibility into what they are paying for monthly."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Async video walkthroughs of design decisions and brand guidelines. Reduces meeting load and builds trust with remote retainer clients.",
+          "cost": "Free (25 videos) / $13/mo (Business)",
+          "when": "When managing 2+ retainer clients. Saves 3-5 hours/week of live calls."
+        },
+        {
+          "name": "Dropbox or Google Drive (paid tier)",
+          "purpose": "Brand asset library management. Organised folders for logos, templates, guidelines, and raw files that the client team can access.",
+          "cost": "$10-20/mo",
+          "when": "From first retainer. Clients need self-serve access to their own brand assets."
+        },
+        {
+          "name": "Canva (Pro, for client team)",
+          "purpose": "Templated assets the client's internal team can customise within your brand system. Reduces low-value revision requests on social posts and simple collateral.",
+          "cost": "$13/mo per user (client pays)",
+          "when": "When retainer scope includes social media templates or internal team enablement."
+        }
       ],
       "education": [
-        {"name": "Millo retainer pricing and negotiation resources", "type": "recommended", "cost": "$0 (blog/podcast)", "time": "5-10 hours", "note": "Millo is the best free resource specifically on structuring freelance retainer agreements, pricing models, and cancellation clauses."},
-        {"name": "Chris Do / The Futur value-based pricing deep dive", "type": "recommended", "cost": "$0 (YouTube) to $500+ (courses)", "time": "10-20 hours", "note": "The transition from project to retainer is fundamentally a pricing and positioning shift. The Futur covers this better than any other resource."},
-        {"name": "Aventive Academy - Designer to Agency Bootcamp", "type": "optional", "cost": "$500-2,000", "time": "20-40 hours", "note": "Covers the freelancer-to-studio pipeline. Useful even at this rung because retainer management is proto-agency work."},
-        {"name": "Brand strategy certification (Marty Neumeier, Brand Master Academy, or similar)", "type": "optional", "cost": "$500-3,000", "time": "20-60 hours", "note": "Retainer clients pay for brand guardianship, not just graphics. Strategy credentials help justify higher monthly rates."}
+        {
+          "name": "Millo retainer pricing and negotiation resources",
+          "type": "recommended",
+          "cost": "$0 (blog/podcast)",
+          "time": "5-10 hours",
+          "note": "Millo is the best free resource specifically on structuring freelance retainer agreements, pricing models, and cancellation clauses."
+        },
+        {
+          "name": "Chris Do / The Futur value-based pricing deep dive",
+          "type": "recommended",
+          "cost": "$0 (YouTube) to $500+ (courses)",
+          "time": "10-20 hours",
+          "note": "The transition from project to retainer is fundamentally a pricing and positioning shift. The Futur covers this better than any other resource."
+        },
+        {
+          "name": "Aventive Academy - Designer to Agency Bootcamp",
+          "type": "optional",
+          "cost": "$500-2,000",
+          "time": "20-40 hours",
+          "note": "Covers the freelancer-to-studio pipeline. Useful even at this rung because retainer management is proto-agency work."
+        },
+        {
+          "name": "Brand strategy certification (Marty Neumeier, Brand Master Academy, or similar)",
+          "type": "optional",
+          "cost": "$500-3,000",
+          "time": "20-60 hours",
+          "note": "Retainer clients pay for brand guardianship, not just graphics. Strategy credentials help justify higher monthly rates."
+        }
       ],
       "startup_costs": "$200-500 incremental above freelance project costs. Upgraded project management tool ($8-12/mo), cloud storage for brand asset libraries ($10-20/mo), Loom or similar async video tool ($13/mo). No major new capital required. The transition is operational, not financial.",
       "hours_per_week": "25-40 hours. Retainer work is steadier but requires consistent weekly availability. Expect 60-70% of hours on client deliverables and 30-40% on admin, client communication, marketing, and business development. The trap is letting retainer delivery consume 100% of your time and stopping all lead generation.",
@@ -173,7 +337,12 @@
         "My retainer agreement said 'ongoing design support' with no defined scope. The client started requesting 40+ hours of work per month on a $2,000 retainer. I was making less per hour than my freelance rate but felt trapped because I needed the recurring income. (Pattern: undefined scope retainer)",
         "Got 3 retainer clients in the same industry. When that industry had a downturn, all three cut their design budgets in the same quarter. Lost 80% of my income in 60 days. Now I diversify across industries, not just across clients. (Pattern: industry concentration risk)",
         "Kept doing production work (social graphics, email headers) instead of moving into brand strategy. When my retainer client hired a junior designer internally at $45K/yr, they cancelled my $2,500/mo retainer because they only saw me as a production resource, not a strategic partner. (Pattern: failed to move up the value chain)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 5,
+        "mid": 8,
+        "high": 18
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -181,27 +350,51 @@
       "actions": [
         {
           "text": "Identify your most-requested service and package it with fixed scope, fixed price, and fixed timeline. For graphic designers, the natural productized offer is the Brand Identity Package: logo + brand guide + 3 collateral pieces for a fixed price ($3,497-10,000). Chris Do: 'The brand identity package is the most systematizable high-value design service.'",
-          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Shift from pricing your time to pricing the client's outcome. Use Chris Do's five-step value conversation: (1) Desired Outcome, (2) Success Metrics, (3) Quantify Value, (4) Price Anchor at 10-20% of projected value, (5) Verbal Confirmation. A rebrand for a company doing $500K/yr that expects 15% revenue lift from better positioning = $75K value = $7,500-15,000 anchor.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create standardised onboarding docs, pre-built brand guide templates, mockup systems, and presentation frameworks so delivery is repeatable. Build it so a junior designer could follow the system and produce 80% of the output.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer a Brand-in-a-Day intensive ($3,000-7,500): a full-day working session that produces a complete brand direction (strategy + 2-3 logo concepts + color/type system). Fabian Geyrhalter (featured on The Futur) teaches this 24-hour brand build framework.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build project management systems (Notion/Trello) with clear milestones so clients self-serve status updates. Document every process so you could hand the delivery process to a contractor and it would still work.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Consider the DesignJoy subscription model: unlimited design requests, one active job at a time, fixed monthly fee ($2,500-5,000/mo). Brett Williams generates $1M ARR solo with this model, managing 20-25 clients while working 6 hours/day.",
-          "courage": { "people": 3, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "3-6 months to systematise your most popular service into a repeatable package. Brett Williams built DesignJoy's subscription model after years of custom client work. The key is having delivered the same type of project 10+ times before packaging it.",
@@ -216,18 +409,72 @@
       "pricing": "Brand Identity Package: $3,497-10,000 (solo), $10,000-25,000 (with subcontractors). Brand-in-a-Day sprint: $3,000-7,500. Design subscription (DesignJoy model): $2,500-6,000/mo. Use value-based anchoring for enterprise clients: price at 10-20% of the projected business impact of the rebrand. Chris Do's framework: 'Price is what the client pays, cost is what it costs you to deliver, value is what it is worth to them. The three have nothing to do with each other.'",
       "unique_to_career": "The brand identity package is graphic design's killer productized offer because every business needs one, the scope is naturally bounded (logo + guidelines + X collateral pieces), and the perceived value is enormous relative to delivery cost. No other service career has an equivalent: web developers must scope each project differently, copywriters price per word or project, but a brand identity package can be templated into a repeatable system while still feeling bespoke to each client.",
       "tools": [
-        {"name": "Dubsado or HoneyBook", "purpose": "Client management system: proposals, contracts, invoicing, and onboarding workflows automated. Essential for productized delivery at scale.", "cost": "$20-40/mo", "when": "Before launching productized packages. Manual proposals and invoices do not scale past 3-4 concurrent projects."},
-        {"name": "Notion (as delivery system)", "purpose": "Productized delivery templates: brand questionnaires, creative brief generators, revision trackers, and brand guideline document templates. The 'system' that makes productized services repeatable.", "cost": "$8-10/mo (Plus plan)", "when": "While building the productized package. The system IS the product."},
-        {"name": "Adobe Creative Suite + Figma", "purpose": "Full production stack. Illustrator for brand marks, Figma for brand systems and collaborative review, InDesign for brand guideline PDFs.", "cost": "$55/mo (Adobe) + $15/mo (Figma)", "when": "Ongoing. At this rung you need mastery across the full suite."},
-        {"name": "Mockup tools (Smartmockups, Artboard Studio, or Placeit)", "purpose": "Realistic brand application mockups for client presentations. Elevates perceived value of brand identity deliverables without additional production time.", "cost": "$10-25/mo", "when": "For every productized brand package delivery. Professional mockups justify premium pricing."},
-        {"name": "Stripe or PayPal Business", "purpose": "Payment processing for fixed-price packages. Milestone-based invoicing (50/25/25 split) and recurring billing for subscription models.", "cost": "2.9% + $0.30 per transaction", "when": "Before taking productized payments. Professional payment infrastructure signals legitimacy."},
-        {"name": "Loom + Calendly", "purpose": "Loom for async creative direction presentations, Calendly for booking discovery calls. Together they reduce meeting overhead by 40-60% while maintaining client touch.", "cost": "$13/mo (Loom) + $10/mo (Calendly)", "when": "When running 3+ productized projects concurrently. Time management becomes the bottleneck."}
+        {
+          "name": "Dubsado or HoneyBook",
+          "purpose": "Client management system: proposals, contracts, invoicing, and onboarding workflows automated. Essential for productized delivery at scale.",
+          "cost": "$20-40/mo",
+          "when": "Before launching productized packages. Manual proposals and invoices do not scale past 3-4 concurrent projects."
+        },
+        {
+          "name": "Notion (as delivery system)",
+          "purpose": "Productized delivery templates: brand questionnaires, creative brief generators, revision trackers, and brand guideline document templates. The 'system' that makes productized services repeatable.",
+          "cost": "$8-10/mo (Plus plan)",
+          "when": "While building the productized package. The system IS the product."
+        },
+        {
+          "name": "Adobe Creative Suite + Figma",
+          "purpose": "Full production stack. Illustrator for brand marks, Figma for brand systems and collaborative review, InDesign for brand guideline PDFs.",
+          "cost": "$55/mo (Adobe) + $15/mo (Figma)",
+          "when": "Ongoing. At this rung you need mastery across the full suite."
+        },
+        {
+          "name": "Mockup tools (Smartmockups, Artboard Studio, or Placeit)",
+          "purpose": "Realistic brand application mockups for client presentations. Elevates perceived value of brand identity deliverables without additional production time.",
+          "cost": "$10-25/mo",
+          "when": "For every productized brand package delivery. Professional mockups justify premium pricing."
+        },
+        {
+          "name": "Stripe or PayPal Business",
+          "purpose": "Payment processing for fixed-price packages. Milestone-based invoicing (50/25/25 split) and recurring billing for subscription models.",
+          "cost": "2.9% + $0.30 per transaction",
+          "when": "Before taking productized payments. Professional payment infrastructure signals legitimacy."
+        },
+        {
+          "name": "Loom + Calendly",
+          "purpose": "Loom for async creative direction presentations, Calendly for booking discovery calls. Together they reduce meeting overhead by 40-60% while maintaining client touch.",
+          "cost": "$13/mo (Loom) + $10/mo (Calendly)",
+          "when": "When running 3+ productized projects concurrently. Time management becomes the bottleneck."
+        }
       ],
       "education": [
-        {"name": "Chris Do - Value-Based Pricing Masterclass", "type": "required", "cost": "$0 (YouTube core content) to $2,000+ (paid program)", "time": "15-30 hours for the full framework", "note": "Value-based pricing is the single most important skill at this rung. The five-step value conversation is make-or-break for productized brand services."},
-        {"name": "Brett Williams / DesignJoy case study analysis", "type": "recommended", "cost": "$0 (interviews, podcasts, public teardowns)", "time": "5-10 hours", "note": "The DesignJoy subscription model ($1M ARR solo) is the most documented productized design business. Study the operational model, not just the revenue."},
-        {"name": "Fabian Geyrhalter - Brand-in-a-Day methodology (The Futur)", "type": "optional", "cost": "$0 (YouTube/podcast)", "time": "3-5 hours", "note": "The intensive sprint format ($3,000-7,500 for a one-day brand session) is a powerful productized alternative to multi-week brand projects."},
-        {"name": "Business operations course (bookkeeping, contracts, project management)", "type": "recommended", "cost": "$100-500", "time": "10-20 hours", "note": "Productized services require business infrastructure, not just design skill. Many designers fail at this rung because they can design but cannot operate."}
+        {
+          "name": "Chris Do - Value-Based Pricing Masterclass",
+          "type": "required",
+          "cost": "$0 (YouTube core content) to $2,000+ (paid program)",
+          "time": "15-30 hours for the full framework",
+          "note": "Value-based pricing is the single most important skill at this rung. The five-step value conversation is make-or-break for productized brand services."
+        },
+        {
+          "name": "Brett Williams / DesignJoy case study analysis",
+          "type": "recommended",
+          "cost": "$0 (interviews, podcasts, public teardowns)",
+          "time": "5-10 hours",
+          "note": "The DesignJoy subscription model ($1M ARR solo) is the most documented productized design business. Study the operational model, not just the revenue."
+        },
+        {
+          "name": "Fabian Geyrhalter - Brand-in-a-Day methodology (The Futur)",
+          "type": "optional",
+          "cost": "$0 (YouTube/podcast)",
+          "time": "3-5 hours",
+          "note": "The intensive sprint format ($3,000-7,500 for a one-day brand session) is a powerful productized alternative to multi-week brand projects."
+        },
+        {
+          "name": "Business operations course (bookkeeping, contracts, project management)",
+          "type": "recommended",
+          "cost": "$100-500",
+          "time": "10-20 hours",
+          "note": "Productized services require business infrastructure, not just design skill. Many designers fail at this rung because they can design but cannot operate."
+        }
       ],
       "startup_costs": "$500-1,500 incremental. Client management system ($20-40/mo), mockup tool subscription ($10-25/mo), payment processing setup (free, pays per transaction), branded proposal templates (time investment). The real cost is 40-80 hours of system-building time to create repeatable delivery workflows.",
       "hours_per_week": "30-45 hours. Productized delivery is more efficient per project, but you are now running a business, not just doing design. Expect 50% on client delivery, 20% on sales and marketing, 15% on operations and admin, 15% on system improvement. The DesignJoy model (Brett Williams) demonstrates 25-30 hours/week is achievable once systems are mature.",
@@ -238,7 +485,12 @@
         "Tried to copy the DesignJoy subscription model at $2,000/mo but I did not have the operational discipline. I would take on too many clients, miss deadlines, and burn out. Brett Williams makes it look easy but he spent years building the systems and boundaries that make unlimited requests sustainable. (Pattern: copying the model without the operational maturity)",
         "Kept customising every brand package delivery because I 'could not help myself'. Each project took 50% longer than scoped because I would add extra explorations, bonus collateral, and unasked-for refinements. My hourly rate dropped from $120/hr to $60/hr without me realising. Productized means standardised. (Pattern: scope creep by the designer not the client)",
         "Priced my brand identity package at $8,000 but could not articulate why it was worth that to the client. Lost 4 proposals in a row to cheaper competitors. The price was right but I had not learned the value conversation. I was quoting a number, not anchoring to business impact. (Pattern: pricing without value articulation)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 8,
+        "mid": 12,
+        "high": 24
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -246,27 +498,51 @@
       "actions": [
         {
           "text": "Pick ONE platform and post consistently for 6+ months before adding a second. Will Paterson built 851K YouTube subscribers by focusing exclusively on logo design process videos, critiques, and tutorials before expanding.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create spec redesigns and before/after case studies as content. These double as portfolio pieces, lead magnets, and trust-builders. Show the strategic thinking behind design decisions, not just the final output.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Share behind-the-scenes process videos, design breakdowns, and client case studies. Will Paterson on the Aventive Academy podcast: 'Business owners can leverage content creation to attract premium clients, increase rates, and supercharge their businesses.'",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Dedicate 10-20% of your time to consistent content creation. Chris Do built The Futur (2.5M subscribers) by giving away his pricing and business knowledge for free, which became a bigger business than his $80M design agency.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Use content to establish expertise in your niche vertical, not to showcase random skills. A video titled 'How I redesigned a brewery's brand identity and helped them increase shelf sales 30%' outperforms 'Watch me design a logo in Illustrator.'",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build an email list from day one with a lead magnet (free brand checklist, design audit template, or brand strategy worksheet). Premium clients who consume 10+ pieces of your content arrive pre-sold.",
-          "courage": { "people": 4, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 0,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent weekly posting before content generates meaningful inbound leads. Will Paterson grew for years before his channel became a primary client acquisition channel. Chris Do posted educational content for 3+ years before The Futur overtook Blind agency revenue.",
@@ -281,17 +557,66 @@
       "pricing": "Content does not change your service pricing directly but enables premium positioning. Designers with established content audiences report being able to charge 2-5x more than equivalent designers without an audience, because clients perceive them as authorities. Content also opens secondary revenue: sponsored content ($500-5,000 per video for design-adjacent brands), affiliate partnerships (Adobe, Figma, Creative Market), and speaking fees ($2,000-10,000 per event).",
       "unique_to_career": "Graphic design is one of the most visual content-friendly careers. Logo redesign videos, brand identity reveals, and design process timelapses are inherently engaging. The design community on YouTube and Instagram is massive and supportive. Unlike copywriters or consultants who must explain abstract value, designers can SHOW their work, making content creation a natural extension of the craft rather than a separate skill to learn.",
       "tools": [
-        {"name": "Screen recording (OBS Studio or ScreenFlow)", "purpose": "Record design process for timelapse and tutorial content. OBS is free, ScreenFlow ($170 one-time) has better editing for Mac users.", "cost": "Free (OBS) / $170 one-time (ScreenFlow)", "when": "From first content piece. Screen recordings of your design process are the highest-performing content format for designers."},
-        {"name": "Video editing (DaVinci Resolve or CapCut)", "purpose": "Edit process videos, tutorials, and client case study videos. DaVinci Resolve is free and professional-grade. CapCut for quick social edits.", "cost": "Free (both have free tiers)", "when": "From first video. Even short-form Instagram reels need basic cuts and captions."},
-        {"name": "ConvertKit or Beehiiv", "purpose": "Email list management. Collect subscribers from lead magnets (brand checklists, design audit templates) and nurture them toward premium services.", "cost": "Free up to 1,000 subs (ConvertKit) / Free up to 2,500 (Beehiiv)", "when": "From day one of content creation. The email list is the only audience you own."},
-        {"name": "Canva (for content graphics)", "purpose": "Quick social media graphics, carousel posts, and content thumbnails. Faster than Illustrator for content production when brand consistency is less critical.", "cost": "Free / $13/mo (Pro)", "when": "When posting 3+ times per week. Speed matters more than perfection for social content."},
-        {"name": "Later or Buffer", "purpose": "Social media scheduling. Batch content creation and schedule a week of posts in one session instead of posting manually every day.", "cost": "Free (limited) / $15-25/mo", "when": "When maintaining consistent posting schedule across 2+ platforms."}
+        {
+          "name": "Screen recording (OBS Studio or ScreenFlow)",
+          "purpose": "Record design process for timelapse and tutorial content. OBS is free, ScreenFlow ($170 one-time) has better editing for Mac users.",
+          "cost": "Free (OBS) / $170 one-time (ScreenFlow)",
+          "when": "From first content piece. Screen recordings of your design process are the highest-performing content format for designers."
+        },
+        {
+          "name": "Video editing (DaVinci Resolve or CapCut)",
+          "purpose": "Edit process videos, tutorials, and client case study videos. DaVinci Resolve is free and professional-grade. CapCut for quick social edits.",
+          "cost": "Free (both have free tiers)",
+          "when": "From first video. Even short-form Instagram reels need basic cuts and captions."
+        },
+        {
+          "name": "ConvertKit or Beehiiv",
+          "purpose": "Email list management. Collect subscribers from lead magnets (brand checklists, design audit templates) and nurture them toward premium services.",
+          "cost": "Free up to 1,000 subs (ConvertKit) / Free up to 2,500 (Beehiiv)",
+          "when": "From day one of content creation. The email list is the only audience you own."
+        },
+        {
+          "name": "Canva (for content graphics)",
+          "purpose": "Quick social media graphics, carousel posts, and content thumbnails. Faster than Illustrator for content production when brand consistency is less critical.",
+          "cost": "Free / $13/mo (Pro)",
+          "when": "When posting 3+ times per week. Speed matters more than perfection for social content."
+        },
+        {
+          "name": "Later or Buffer",
+          "purpose": "Social media scheduling. Batch content creation and schedule a week of posts in one session instead of posting manually every day.",
+          "cost": "Free (limited) / $15-25/mo",
+          "when": "When maintaining consistent posting schedule across 2+ platforms."
+        }
       ],
       "education": [
-        {"name": "YouTube algorithm and content strategy (Ali Abdaal, Think Media, or similar)", "type": "recommended", "cost": "$0 (YouTube) to $500 (courses)", "time": "10-20 hours", "note": "Design skill does not translate to content skill. Understanding thumbnails, hooks, and retention is a separate discipline that must be learned."},
-        {"name": "Will Paterson's content approach (YouTube + Aventive Academy podcast)", "type": "recommended", "cost": "$0 (YouTube/podcast)", "time": "5-10 hours", "note": "Will Paterson is the best case study of a designer who built a massive audience (851K) through consistent design content. Study what he posts and how he structures videos."},
-        {"name": "Copywriting fundamentals (headlines, hooks, CTAs)", "type": "optional", "cost": "$0-200", "time": "5-15 hours", "note": "Visual content still needs written hooks, captions, and calls to action. Basic copywriting skill 2-3x content performance."},
-        {"name": "SEO basics for YouTube and blog content", "type": "optional", "cost": "$0 (free guides)", "time": "5-10 hours", "note": "Design tutorials and process content have excellent long-tail search traffic. SEO-optimised videos compound traffic for years."}
+        {
+          "name": "YouTube algorithm and content strategy (Ali Abdaal, Think Media, or similar)",
+          "type": "recommended",
+          "cost": "$0 (YouTube) to $500 (courses)",
+          "time": "10-20 hours",
+          "note": "Design skill does not translate to content skill. Understanding thumbnails, hooks, and retention is a separate discipline that must be learned."
+        },
+        {
+          "name": "Will Paterson's content approach (YouTube + Aventive Academy podcast)",
+          "type": "recommended",
+          "cost": "$0 (YouTube/podcast)",
+          "time": "5-10 hours",
+          "note": "Will Paterson is the best case study of a designer who built a massive audience (851K) through consistent design content. Study what he posts and how he structures videos."
+        },
+        {
+          "name": "Copywriting fundamentals (headlines, hooks, CTAs)",
+          "type": "optional",
+          "cost": "$0-200",
+          "time": "5-15 hours",
+          "note": "Visual content still needs written hooks, captions, and calls to action. Basic copywriting skill 2-3x content performance."
+        },
+        {
+          "name": "SEO basics for YouTube and blog content",
+          "type": "optional",
+          "cost": "$0 (free guides)",
+          "time": "5-10 hours",
+          "note": "Design tutorials and process content have excellent long-tail search traffic. SEO-optimised videos compound traffic for years."
+        }
       ],
       "startup_costs": "$0-300 incremental. Screen recording software (free with OBS), video editing (free with DaVinci Resolve), email platform (free tier), scheduling tool (free tier). Content creation for designers has near-zero financial barrier. The real cost is 5-10 hours per week of time investment.",
       "hours_per_week": "5-15 hours dedicated to content creation on top of 25-40 hours of client work. Expect: 2-4 hours filming/recording, 2-4 hours editing, 1-3 hours writing captions and scheduling, 1-2 hours community engagement. Chris Do dedicates roughly 50% of his time to content; at this rung, 10-20% is the target.",
@@ -302,7 +627,12 @@
         "Spent $3,000 on camera equipment, lighting, and a mic before posting a single video. Procrastinated for months because the production quality 'was not good enough yet'. My competitor started with an iPhone screen recording and had 50 videos up by the time I posted my first. (Pattern: gear before reps)",
         "Built 15K followers on Instagram but never created an email list or lead magnet. When Instagram changed the algorithm and my reach dropped 70%, I had no way to contact my audience. The followers were rented, not owned. (Pattern: no owned audience channel)",
         "Created amazing content but never included a call to action. No link to my services, no lead magnet, no discovery call booking. Thousands of people watched my tutorials and hired someone else because I never told them I was available for hire. (Pattern: content without conversion path)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 14,
+        "mid": 21,
+        "high": 36
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -310,27 +640,51 @@
       "actions": [
         {
           "text": "Start with ONE small digital product: a Canva template pack, brand guide template, or social media template kit priced at $27-97. Sell on Creative Market, Etsy, or Gumroad first to access existing buyer traffic, then migrate to your own site.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Package the frameworks and templates you already use in client work into sellable products. Your brand questionnaire template, your presentation framework, your social media template system: these are products waiting to be packaged.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a course teaching your design process or niche skill on Skillshare or Teachable. Design courses with practical, project-based content get 240% more enrollments than theory-heavy courses. Price tiered: $97-197 (self-paced), $270-500 (with community), $500-800 (with live access).",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build font families if you have lettering skills. Fonts sell for $20-200+ per license and generate $200-2,000/mo per product with minimal ongoing effort. Jessica Hische and Aaron Draplin both generate significant passive revenue from type design.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Use your content audience as the distribution channel. Launch to your email list first, collect testimonials, then optimise the sales page for organic/SEO traffic. Pinterest drives significant passive traffic for design templates.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Price with intention: $5 templates attract bargain hunters, $27-97 templates attract serious buyers. Social media template packs ($17-47), brand guide templates ($47-97), comprehensive design courses ($197-800). Top Canva template sellers report $1,000-10,000/mo.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "2-4 weeks to create first template product. 2-3 months to build a course. 6-12 months to reach $1,000-3,000/mo in passive digital product income. Creator Katya Varbanova built a seven-figure template business. Aaron Draplin's Field Notes (co-founded 2007) grew from a self-initiated side project into a standalone product company.",
@@ -345,18 +699,72 @@
       "pricing": "Template packs: $17-97 (Canva/social media), $47-197 (brand guide/presentation). Font families: $20-200 per license. Self-paced courses: $97-197. Courses with community: $270-500. Premium courses with live access: $500-800. Realistic income progression: $500-1,000/mo (months 1-6), $1,000-3,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience).",
       "unique_to_career": "Graphic designers have more natural digital product options than almost any service career. Templates (Canva, Figma, Adobe), fonts, icon packs, mockup kits, texture libraries, brand guide templates, and design courses all leverage existing skills. The visual nature of design products makes them easy to market (screenshot the product, show before/after). And unlike coaching or consulting digital products, design assets can be created once and sold infinitely with zero marginal cost.",
       "tools": [
-        {"name": "Gumroad or Lemonsqueezy", "purpose": "Digital product storefront. Handles payments, delivery, and license management for templates, fonts, and courses. Low friction to launch.", "cost": "Gumroad 10% per sale / Lemonsqueezy 5% + $0.50", "when": "For first digital product launch. Start here, migrate to your own site after proving demand."},
-        {"name": "Teachable or Kajabi", "purpose": "Course hosting platform. Video lessons, worksheets, community features, and drip content for design courses.", "cost": "$39-89/mo (Teachable) / $149/mo (Kajabi)", "when": "When launching a course ($97+). Not needed for template products."},
-        {"name": "Creative Market or Etsy", "purpose": "Marketplace distribution for templates, fonts, and design assets. Access to existing buyer traffic without building your own audience.", "cost": "30-40% commission per sale", "when": "For initial product validation. Get sales data before investing in your own storefront."},
-        {"name": "Canva (Creator tools)", "purpose": "Create and sell Canva templates directly. The Canva template market is massive and growing. Creator tools allow you to publish directly to their marketplace.", "cost": "Free to create, Canva takes a commission on marketplace sales", "when": "If targeting small business owners and non-designers as your buyer persona."},
-        {"name": "FontForge or Glyphs", "purpose": "Font design and production. FontForge is free and open-source. Glyphs ($250-350 one-time) is the professional standard for Mac font designers.", "cost": "Free (FontForge) / $250-350 (Glyphs Mini/Full)", "when": "Only if pursuing font design as a product line. Skip if focusing on templates or courses."},
-        {"name": "Pinterest Business", "purpose": "Passive traffic engine for design products. Pinterest drives significant organic traffic to template products and design courses with minimal ongoing effort.", "cost": "Free", "when": "From first product launch. Pin every product with keyword-optimised descriptions. Compounds over 6-12 months."}
+        {
+          "name": "Gumroad or Lemonsqueezy",
+          "purpose": "Digital product storefront. Handles payments, delivery, and license management for templates, fonts, and courses. Low friction to launch.",
+          "cost": "Gumroad 10% per sale / Lemonsqueezy 5% + $0.50",
+          "when": "For first digital product launch. Start here, migrate to your own site after proving demand."
+        },
+        {
+          "name": "Teachable or Kajabi",
+          "purpose": "Course hosting platform. Video lessons, worksheets, community features, and drip content for design courses.",
+          "cost": "$39-89/mo (Teachable) / $149/mo (Kajabi)",
+          "when": "When launching a course ($97+). Not needed for template products."
+        },
+        {
+          "name": "Creative Market or Etsy",
+          "purpose": "Marketplace distribution for templates, fonts, and design assets. Access to existing buyer traffic without building your own audience.",
+          "cost": "30-40% commission per sale",
+          "when": "For initial product validation. Get sales data before investing in your own storefront."
+        },
+        {
+          "name": "Canva (Creator tools)",
+          "purpose": "Create and sell Canva templates directly. The Canva template market is massive and growing. Creator tools allow you to publish directly to their marketplace.",
+          "cost": "Free to create, Canva takes a commission on marketplace sales",
+          "when": "If targeting small business owners and non-designers as your buyer persona."
+        },
+        {
+          "name": "FontForge or Glyphs",
+          "purpose": "Font design and production. FontForge is free and open-source. Glyphs ($250-350 one-time) is the professional standard for Mac font designers.",
+          "cost": "Free (FontForge) / $250-350 (Glyphs Mini/Full)",
+          "when": "Only if pursuing font design as a product line. Skip if focusing on templates or courses."
+        },
+        {
+          "name": "Pinterest Business",
+          "purpose": "Passive traffic engine for design products. Pinterest drives significant organic traffic to template products and design courses with minimal ongoing effort.",
+          "cost": "Free",
+          "when": "From first product launch. Pin every product with keyword-optimised descriptions. Compounds over 6-12 months."
+        }
       ],
       "education": [
-        {"name": "Digital product business fundamentals (pricing, positioning, launch strategy)", "type": "required", "cost": "$0-500 (courses, books, free content)", "time": "10-20 hours", "note": "Designing a product and selling a product are completely different skills. Most designers nail the design and fail the launch. Study at least one successful digital product creator's launch process."},
-        {"name": "SEO and Pinterest marketing for digital products", "type": "recommended", "cost": "$0-200", "time": "10-15 hours", "note": "Template products live and die by organic search traffic. SEO and Pinterest drive passive sales that compound. Paid ads rarely work for sub-$100 products."},
-        {"name": "Email marketing and launch sequences", "type": "recommended", "cost": "$0 (free guides and podcasts)", "time": "5-10 hours", "note": "Your email list is the primary launch channel. A well-structured 5-email launch sequence to 1,000 subscribers can generate $2,000-10,000 in a single launch."},
-        {"name": "Font design (if pursuing type products)", "type": "optional", "cost": "$0-500 (online courses)", "time": "40-100 hours to produce a sellable font family", "note": "Font design is a deep specialisation with excellent passive income potential but a steep learning curve. Only pursue if genuinely interested in type design."}
+        {
+          "name": "Digital product business fundamentals (pricing, positioning, launch strategy)",
+          "type": "required",
+          "cost": "$0-500 (courses, books, free content)",
+          "time": "10-20 hours",
+          "note": "Designing a product and selling a product are completely different skills. Most designers nail the design and fail the launch. Study at least one successful digital product creator's launch process."
+        },
+        {
+          "name": "SEO and Pinterest marketing for digital products",
+          "type": "recommended",
+          "cost": "$0-200",
+          "time": "10-15 hours",
+          "note": "Template products live and die by organic search traffic. SEO and Pinterest drive passive sales that compound. Paid ads rarely work for sub-$100 products."
+        },
+        {
+          "name": "Email marketing and launch sequences",
+          "type": "recommended",
+          "cost": "$0 (free guides and podcasts)",
+          "time": "5-10 hours",
+          "note": "Your email list is the primary launch channel. A well-structured 5-email launch sequence to 1,000 subscribers can generate $2,000-10,000 in a single launch."
+        },
+        {
+          "name": "Font design (if pursuing type products)",
+          "type": "optional",
+          "cost": "$0-500 (online courses)",
+          "time": "40-100 hours to produce a sellable font family",
+          "note": "Font design is a deep specialisation with excellent passive income potential but a steep learning curve. Only pursue if genuinely interested in type design."
+        }
       ],
       "startup_costs": "$200-1,000 incremental. Digital storefront (commission-based, no upfront cost), course platform ($39-89/mo if launching a course), font tools ($0-350 if pursuing type). Most costs are time-based: 20-80 hours to create first product, 10-20 hours to build sales page and launch sequence. Template products can be created with tools you already own.",
       "hours_per_week": "10-20 hours on digital products alongside 15-30 hours of client work. Product creation happens in bursts (20-40 hour sprint to build a product) followed by maintenance mode (2-5 hours/week on marketing, updates, customer support). The goal is to gradually shift the ratio from 80/20 client/product to 50/50 or better over 12-18 months.",
@@ -366,7 +774,12 @@
         "Created an amazing Skillshare course on logo design but never promoted it beyond the platform. Relied entirely on Skillshare's algorithm. Earned $200/month for a year. Meanwhile a designer with half my skill but 10x my marketing effort was earning $3,000/month on Teachable with direct traffic from their YouTube channel. (Pattern: platform-dependent distribution)",
         "Launched 12 different template products in 12 months: social media templates, presentation templates, resume templates, invoice templates. None of them were excellent. Each got 5-10 sales. If I had spent that time building one exceptional niche template system (e.g. 'Complete Brand Kit for Wellness Businesses'), I could have charged 10x and sold 10x. (Pattern: breadth over depth)",
         "Spent 6 months building a comprehensive $497 design course. Launched it to my 400 email subscribers. Made $1,500 total. The audience was not big enough to support a premium product. Should have started with a $27 template pack, grown the list to 2,000+, then launched the course. (Pattern: premium product before audience scale)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 20,
+        "mid": 30,
+        "high": 48
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -374,35 +787,67 @@
       "actions": [
         {
           "text": "Only consider agency when you have several core clients on contract AND plenty of incoming leads you are turning away. Aventive Academy: 'The best way to grow is to start hiring for a few hours here and there, and gradually increase as your business grows.'",
-          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Start with a 'floating agency' model: build a roster of 20+ vetted freelance contractors before you need them. Bring in contractors only when demand requires it. Most designers start by hiring a virtual assistant first, then a production designer (Aventive Academy).",
-          "courage": { "people": 4, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Your first design hire should be a production designer who executes within your systems, not a creative equal. Keep creative direction yourself. Chris Do ran Blind with this model: he sold and directed, the team executed. Document every process so work can execute without you.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Shift language from 'I' to 'we' across all platforms before hiring anyone. This positions you as a studio from day one and makes the transition seamless for clients.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Treat every project as a 'hot potato' (The Futur). Outsource delivery immediately, focus only on sales, strategy, creative direction, and quality control. If you are still doing production work at agency scale, you have a job, not a business.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build retainers as the agency's financial foundation. Project work funds growth, retainers fund stability. Aim for 50-60% of revenue from recurring retainer clients.",
-          "courage": { "people": 2, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Set a minimum client revenue threshold ($5,000+ per project or $2,000+/mo retainer) to filter prospects. At agency scale, saying no to small projects is essential for profitability.",
-          "courage": { "people": 1, "money": 4, "business_commitment": 3 }
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build at least 3 diversified lead channels: referrals (existing clients), organic (content/SEO), and one outbound channel (LinkedIn, partnerships, or strategic alliances with complementary agencies).",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         }
       ],
       "time_estimate": "12-24 months from solo-with-contractors to a functioning agency with 3-5 team members. Aventive Academy documents designers running 6-figure agencies working only 15 hours/week once systems are in place. Chris Do built Blind over 23 years into an $80M billing operation. Brett Williams chose the opposite path: solo with DesignJoy at $1M ARR, proving agency is a choice, not a requirement.",
@@ -419,19 +864,79 @@
       "pricing": "Agency project minimums: $10,000-25,000. Brand identity packages: $15,000-50,000+. Monthly retainers: $3,500-15,000/mo. Creative direction day rates: $2,500-5,000. Aim for 40-60% profit margins by keeping overhead low with contractors and systemised delivery. At 3-5 team members with $500K-2M annual revenue, the founder's take should be 30-40% of revenue after team costs if the agency is well-structured.",
       "unique_to_career": "The graphic design agency model has a unique fork that does not exist in other service careers: you can choose the DesignJoy path (solo, $1M ARR, productized subscription, 6 hours/day) or the traditional agency path (team, creative direction, $500K-2M+ revenue). Both are valid. Chris Do chose traditional agency (Blind, $80M lifetime billings), Brett Williams chose solo subscription ($1M ARR). The key insight is that agency is a lifestyle choice, not an inevitable next step. Many graphic designers are better served staying at the productized or content rung and scaling through digital products rather than headcount.",
       "tools": [
-        {"name": "Figma (Organization plan)", "purpose": "Centralised design system, shared component libraries, team collaboration, and client review workflows. The backbone of a modern design agency's production pipeline.", "cost": "$45/editor/mo (Organization)", "when": "From first hire. The agency's design system lives in Figma."},
-        {"name": "ClickUp, Monday.com, or Asana", "purpose": "Agency project management. Task assignment, deadline tracking, client dashboards, capacity planning, and time tracking across multiple team members and projects.", "cost": "$10-30/user/mo", "when": "Before first hire. The PM system IS the agency's operating system."},
-        {"name": "Harvest or Toggl", "purpose": "Time tracking for profitability analysis. Know exactly how many hours each project consumes, which clients are profitable, and where the team spends time.", "cost": "$10-15/user/mo", "when": "From first contractor engagement. You cannot manage profitability without time data."},
-        {"name": "Slack or Teams", "purpose": "Team communication hub. Channels per client, per project, and internal. Async communication reduces meetings and keeps distributed teams aligned.", "cost": "Free (Slack) / $4-8/user/mo (Pro)", "when": "From first team member. Email does not scale for agency communication."},
-        {"name": "Proposify or Better Proposals", "purpose": "Professional proposal creation with templates, e-signatures, and analytics (see when clients open proposals). Agency proposals need to look as good as the work.", "cost": "$19-49/mo", "when": "When closing $10K+ projects. Professional proposals increase close rates 15-30% over PDF attachments."},
-        {"name": "QuickBooks or Xero", "purpose": "Accounting, invoicing, contractor payments, tax preparation, and financial reporting. Essential for agency-level financial management.", "cost": "$25-55/mo", "when": "Before first contractor payment. Agency finances require proper bookkeeping from day one."}
+        {
+          "name": "Figma (Organization plan)",
+          "purpose": "Centralised design system, shared component libraries, team collaboration, and client review workflows. The backbone of a modern design agency's production pipeline.",
+          "cost": "$45/editor/mo (Organization)",
+          "when": "From first hire. The agency's design system lives in Figma."
+        },
+        {
+          "name": "ClickUp, Monday.com, or Asana",
+          "purpose": "Agency project management. Task assignment, deadline tracking, client dashboards, capacity planning, and time tracking across multiple team members and projects.",
+          "cost": "$10-30/user/mo",
+          "when": "Before first hire. The PM system IS the agency's operating system."
+        },
+        {
+          "name": "Harvest or Toggl",
+          "purpose": "Time tracking for profitability analysis. Know exactly how many hours each project consumes, which clients are profitable, and where the team spends time.",
+          "cost": "$10-15/user/mo",
+          "when": "From first contractor engagement. You cannot manage profitability without time data."
+        },
+        {
+          "name": "Slack or Teams",
+          "purpose": "Team communication hub. Channels per client, per project, and internal. Async communication reduces meetings and keeps distributed teams aligned.",
+          "cost": "Free (Slack) / $4-8/user/mo (Pro)",
+          "when": "From first team member. Email does not scale for agency communication."
+        },
+        {
+          "name": "Proposify or Better Proposals",
+          "purpose": "Professional proposal creation with templates, e-signatures, and analytics (see when clients open proposals). Agency proposals need to look as good as the work.",
+          "cost": "$19-49/mo",
+          "when": "When closing $10K+ projects. Professional proposals increase close rates 15-30% over PDF attachments."
+        },
+        {
+          "name": "QuickBooks or Xero",
+          "purpose": "Accounting, invoicing, contractor payments, tax preparation, and financial reporting. Essential for agency-level financial management.",
+          "cost": "$25-55/mo",
+          "when": "Before first contractor payment. Agency finances require proper bookkeeping from day one."
+        }
       ],
       "education": [
-        {"name": "Aventive Academy - Designer to Agency Bootcamp", "type": "required", "cost": "$500-2,000", "time": "30-60 hours", "note": "The most design-specific agency-building program available. Covers hiring, pricing, operations, and the transition from solo to team."},
-        {"name": "Chris Do / The Futur - Agency operations and scaling content", "type": "required", "cost": "$0 (YouTube) to $3,000+ (programs)", "time": "20-40 hours", "note": "Chris Do ran Blind for 23 years ($80M billings). His content on agency pricing, creative direction vs production, and the 'hot potato' delegation model is essential."},
-        {"name": "Business management fundamentals (financial statements, cash flow, HR basics)", "type": "recommended", "cost": "$200-1,000", "time": "20-40 hours", "note": "An agency is a real business with payroll, taxes, liability, and cash flow management. Many designers fail at agency because they can design but cannot operate a business."},
-        {"name": "Leadership and management skills", "type": "recommended", "cost": "$0-500 (books, courses)", "time": "10-20 hours ongoing", "note": "Managing creative people requires specific skills: giving feedback on subjective work, maintaining creative standards without micromanaging, and building culture."},
-        {"name": "Legal basics (LLC formation, contractor agreements, liability insurance)", "type": "required", "cost": "$500-2,000 (lawyer consultation) + $500-1,500/yr (insurance)", "time": "5-10 hours initial setup", "note": "Agency work multiplies liability exposure. Proper business entity, contractor agreements, and professional liability insurance are non-negotiable at this rung."}
+        {
+          "name": "Aventive Academy - Designer to Agency Bootcamp",
+          "type": "required",
+          "cost": "$500-2,000",
+          "time": "30-60 hours",
+          "note": "The most design-specific agency-building program available. Covers hiring, pricing, operations, and the transition from solo to team."
+        },
+        {
+          "name": "Chris Do / The Futur - Agency operations and scaling content",
+          "type": "required",
+          "cost": "$0 (YouTube) to $3,000+ (programs)",
+          "time": "20-40 hours",
+          "note": "Chris Do ran Blind for 23 years ($80M billings). His content on agency pricing, creative direction vs production, and the 'hot potato' delegation model is essential."
+        },
+        {
+          "name": "Business management fundamentals (financial statements, cash flow, HR basics)",
+          "type": "recommended",
+          "cost": "$200-1,000",
+          "time": "20-40 hours",
+          "note": "An agency is a real business with payroll, taxes, liability, and cash flow management. Many designers fail at agency because they can design but cannot operate a business."
+        },
+        {
+          "name": "Leadership and management skills",
+          "type": "recommended",
+          "cost": "$0-500 (books, courses)",
+          "time": "10-20 hours ongoing",
+          "note": "Managing creative people requires specific skills: giving feedback on subjective work, maintaining creative standards without micromanaging, and building culture."
+        },
+        {
+          "name": "Legal basics (LLC formation, contractor agreements, liability insurance)",
+          "type": "required",
+          "cost": "$500-2,000 (lawyer consultation) + $500-1,500/yr (insurance)",
+          "time": "5-10 hours initial setup",
+          "note": "Agency work multiplies liability exposure. Proper business entity, contractor agreements, and professional liability insurance are non-negotiable at this rung."
+        }
       ],
       "startup_costs": "$5,000-15,000 in the first year. Business entity formation ($500-1,500), professional liability insurance ($500-1,500/yr), project management tools ($100-300/mo for team), accounting software ($25-55/mo), lawyer for contractor agreements ($500-2,000), initial contractor payments before client revenue covers them (variable). The biggest hidden cost is the cash flow gap between paying contractors and receiving client payments (net 30-60 terms).",
       "hours_per_week": "40-55 hours initially, reducing to 20-35 hours once systems are mature. The founder's role shifts dramatically: 60-70% on sales, strategy, creative direction, and quality control; 20-30% on operations and team management; 10% or less on actual design production. If you are still doing production work at agency scale, you have a job with employees, not a business. Aventive Academy documents designers running 6-figure agencies working 15 hours/week once fully systematised.",
@@ -442,7 +947,12 @@
         "Grew to 5 team members and $600K revenue but 70% came from two clients. When one of them got acquired and brought design in-house, I lost $200K in annual revenue overnight. Had to lay off two people. The remaining clients did not cover the team. Diversification is not optional at agency scale. (Pattern: client concentration risk at scale)",
         "Built the agency but never built sales systems. I was the only person who could sell. When I burned out from doing sales, creative direction, AND client management, the pipeline dried up. Revenue dropped 40% in one quarter. An agency needs at least 2-3 lead channels that work without the founder's daily involvement. (Pattern: founder-dependent sales)",
         "Hired designers who were cheaper than me but also less talented. Client quality dropped. Got two negative reviews and lost a retainer client who said 'the work is not what it used to be'. Rebuilding reputation after a quality drop is 3x harder than building it the first time. Hire people who are better than you at execution, not worse. (Pattern: hiring for cost not quality)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 32,
+        "mid": 48,
+        "high": 72
+      }
     }
   }
 }

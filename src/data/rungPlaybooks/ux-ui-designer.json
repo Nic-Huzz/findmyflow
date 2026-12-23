@@ -2,11 +2,11 @@
   "career_id": "ux-ui-designer",
   "ladder_type": "service",
   "sources": [
-    "Mizko / Michael Wong (The Designership — $3M+ course revenue, 14K+ students from Google/Meta/Microsoft, ex-10-person agency with $10M+ billings)",
-    "Sarah Doody (Career Strategy Lab — $3,300-3,600 program, UX Portfolio Sprint $850, Maven resume courses)",
-    "Jonathan Courtney / AJ&Smart (Design Sprint Masterclass — $2.18M/yr avg, peaked $2.8M with 21 people, $1.45M decline in 2023 from non-core ventures)",
-    "Nick Disabato (Draft Revise — solo productized A/B testing retainer, grew from $650/mo to $22,393/mo)",
-    "Dann Petty (multi-million dollar freelance career, clients: Google, Meta, Adobe, Figma, Airbnb, Disney, NFL, Nike — now a16z Design Engineer Fellow 2026)",
+    "Mizko / Michael Wong (The Designership \u2014 $3M+ course revenue, 14K+ students from Google/Meta/Microsoft, ex-10-person agency with $10M+ billings)",
+    "Sarah Doody (Career Strategy Lab \u2014 $3,300-3,600 program, UX Portfolio Sprint $850, Maven resume courses)",
+    "Jonathan Courtney / AJ&Smart (Design Sprint Masterclass \u2014 $2.18M/yr avg, peaked $2.8M with 21 people, $1.45M decline in 2023 from non-core ventures)",
+    "Nick Disabato (Draft Revise \u2014 solo productized A/B testing retainer, grew from $650/mo to $22,393/mo)",
+    "Dann Petty (multi-million dollar freelance career, clients: Google, Meta, Adobe, Figma, Airbnb, Disney, NFL, Nike \u2014 now a16z Design Engineer Fellow 2026)",
     "Chris Do / The Futur (2.5M+ YouTube subscribers, Painless Pricing course $1,499, value-based pricing framework for creatives)",
     "Baymard Institute (71% of Fortune 500 e-commerce use their UX research, 200,000+ hours of usability testing, audit pricing $1,900-$10,900)",
     "Nielsen Norman Group (State of UX 2026 salary data, $60K+ expert reviews, industry benchmark for UX career levels)"
@@ -31,7 +31,7 @@
     "https://verycreatives.com/blog/design-subscription-cost",
     "https://maven.com/dive/web-design-camp"
   ],
-  "unique_vs_other_careers": "UX/UI designers sell invisible value. A graphic designer hands over a logo file. A web developer ships a visible website. A UX designer hands over research insights, user flows, wireframes, and tested prototypes that measurably improve business metrics — but the client cannot point to a single tangible thing they 'received.' This creates three career-defining dynamics no other service career faces: (1) Your portfolio must show PROCESS, not just screens — Dribbble shots without the problem they solved are worthless for landing UX work. (2) You must educate clients on what UX even is before you can sell it — 30-50% of initial sales conversations are spent explaining the difference between 'make it look nice' and 'make it work for users.' (3) Your pricing power comes entirely from proving business impact (conversion lift, task completion rates, support ticket reduction), not visual polish. The productized UX audit ($3,000-$15,000 for a fixed-scope diagnostic tied directly to revenue) is the premium niche in all of design freelancing — no other design discipline has an equivalent. Baymard Institute built a business serving 71% of Fortune 500 e-commerce with this model alone. Additionally, UX has the scariest employed-to-freelance leap of any service career: Google L6 Staff Designer total comp is $450K+, creating 'golden handcuffs' that web developers and copywriters never face. Freelancers must build a lifestyle, autonomy, or cross-industry exposure argument rather than a purely financial one. AI tools (Figma AI, Galileo, Uizard) have accelerated wireframing and UI production — 91% of designers now use AI weekly (up from 54% in 2025) — but cannot replace user research, stakeholder interviews, usability testing, or design strategy. The designers who thrive use AI for production speed and double down on the human skills: facilitating workshops, synthesising research, and translating user needs into business outcomes.",
+  "unique_vs_other_careers": "UX/UI designers sell invisible value. A graphic designer hands over a logo file. A web developer ships a visible website. A UX designer hands over research insights, user flows, wireframes, and tested prototypes that measurably improve business metrics \u2014 but the client cannot point to a single tangible thing they 'received.' This creates three career-defining dynamics no other service career faces: (1) Your portfolio must show PROCESS, not just screens \u2014 Dribbble shots without the problem they solved are worthless for landing UX work. (2) You must educate clients on what UX even is before you can sell it \u2014 30-50% of initial sales conversations are spent explaining the difference between 'make it look nice' and 'make it work for users.' (3) Your pricing power comes entirely from proving business impact (conversion lift, task completion rates, support ticket reduction), not visual polish. The productized UX audit ($3,000-$15,000 for a fixed-scope diagnostic tied directly to revenue) is the premium niche in all of design freelancing \u2014 no other design discipline has an equivalent. Baymard Institute built a business serving 71% of Fortune 500 e-commerce with this model alone. Additionally, UX has the scariest employed-to-freelance leap of any service career: Google L6 Staff Designer total comp is $450K+, creating 'golden handcuffs' that web developers and copywriters never face. Freelancers must build a lifestyle, autonomy, or cross-industry exposure argument rather than a purely financial one. AI tools (Figma AI, Galileo, Uizard) have accelerated wireframing and UI production \u2014 91% of designers now use AI weekly (up from 54% in 2025) \u2014 but cannot replace user research, stakeholder interviews, usability testing, or design strategy. The designers who thrive use AI for production speed and double down on the human skills: facilitating workshops, synthesising research, and translating user needs into business outcomes.",
   "pricing_benchmarks": {
     "hourly_rates": {
       "junior_0_2yr": "$50-80/hr",
@@ -59,8 +59,8 @@
     "productized_services": {
       "ux_audit_basic": "$1,000-3,000 (single flow, 3-5 days)",
       "ux_audit_comprehensive": "$5,000-15,000 (full product, 2-3 weeks)",
-      "ux_audit_enterprise": "$15,000-75,000 (Baymard/NN/g level — Baymard charges $1,900-$10,900 for fixed-scope audits)",
-      "design_subscription": "$2,999-8,000/mo (unlimited requests, one active task — DesignJoy model at $4,995/mo)",
+      "ux_audit_enterprise": "$15,000-75,000 (Baymard/NN/g level \u2014 Baymard charges $1,900-$10,900 for fixed-scope audits)",
+      "design_subscription": "$2,999-8,000/mo (unlimited requests, one active task \u2014 DesignJoy model at $4,995/mo)",
       "two_week_sprint": "$5,000-15,000"
     },
     "digital_products": {
@@ -80,7 +80,7 @@
     "platform_comparison": {
       "upwork": "$50-120/hr, 10% platform fee (drops to 5% above $10K with same client)",
       "toptal": "$80-150/hr visible rate, Toptal takes ~30% from client side",
-      "fiverr": "$25-50/hr, race to bottom — avoid for UX",
+      "fiverr": "$25-50/hr, race to bottom \u2014 avoid for UX",
       "direct_clients": "$100-250/hr, no platform fees, 40-60% higher effective rate"
     }
   },
@@ -97,7 +97,7 @@
       "google_staff_l6": "$450,000+ total comp (90th percentile)",
       "meta_entry": "$149,050 total comp",
       "apple_entry": "$153,750 total comp",
-      "note": "Total comp at big tech can be 40-100% higher than base due to RSU grants and bonuses. This is the core 'golden handcuffs' problem — no amount of hourly rate math competes with $450K total comp."
+      "note": "Total comp at big tech can be 40-100% higher than base due to RSU grants and bonuses. This is the core 'golden handcuffs' problem \u2014 no amount of hourly rate math competes with $450K total comp."
     }
   },
   "rung_transitions": {
@@ -105,40 +105,149 @@
       "rung_from": "employed",
       "rung_to": "freelance_project",
       "actions": [
-        {"text": "Build 3 portfolio case studies in the PROBLEM-PROCESS-RESULT format: business context, user research conducted, wireframes and iterations, usability test findings, measurable outcome (e.g. '32% increase in task completion'). Sarah Doody: clients want to see your thinking process, not pixel-perfect screens. NDA workaround: describe the problem, process, and anonymised results without showing proprietary screens.", "courage": {"people": 0, "money": 0, "business_commitment": 0}},
-        {"text": "Pick ONE industry vertical to specialise in (SaaS, e-commerce, fintech, healthcare). UX clients hire specialists because domain knowledge halves onboarding time. A 'SaaS onboarding flow expert' gets hired over a 'UX/UI designer' every time. Jonathan Courtney: 'UX has become a commodity — business skills are what differentiate you now.'", "courage": {"people": 0, "money": 0, "business_commitment": 1}},
-        {"text": "Start on Upwork or Toptal to build your first 3-5 client reviews. Upwork UX rates: $50-120/hr (10% platform fee). Toptal: $80-150/hr visible rate. Use these as stepping stones, not a permanent home — platform fees eat 10-30% of your earnings. Never use Fiverr for UX work.", "courage": {"people": 2, "money": 1, "business_commitment": 1}},
-        {"text": "Offer a 'UX Quick Win' — a single-flow audit or one-screen redesign at $500-1,500 — as your entry product. This is low risk for the client and lets you demonstrate process without a massive commitment. The audit-first approach is UX's unique cold-outreach advantage.", "courage": {"people": 1, "money": 2, "business_commitment": 1}},
-        {"text": "Use the Overlap Method (Mizko): build freelance clients while employed. Moonlight on weekends and evenings. Quit only when freelance income consistently covers 50%+ of your salary for 3 consecutive months. This is especially critical in UX because employed salaries are so high — you need a longer runway than a web developer or copywriter.", "courage": {"people": 0, "money": 0, "business_commitment": 2}},
-        {"text": "Learn to talk business, not design. Replace 'I improved the information architecture' with 'I reduced support tickets by 40% by reorganising the navigation.' Chris Do's value conversation framework: (1) What is the desired outcome? (2) How will you measure success? (3) What is that worth to your business? (4) Anchor at 10-20% of projected value.", "courage": {"people": 1, "money": 0, "business_commitment": 1}},
-        {"text": "Integrate AI tools (Figma AI, Galileo, Uizard) into your production workflow from day one. 91% of designers now use AI weekly. Use AI for rapid wireframing and layout generation, but position yourself as the researcher and strategist who decides WHAT to build and WHY — not the person who pushes pixels.", "courage": {"people": 0, "money": 1, "business_commitment": 1}}
+        {
+          "text": "Build 3 portfolio case studies in the PROBLEM-PROCESS-RESULT format: business context, user research conducted, wireframes and iterations, usability test findings, measurable outcome (e.g. '32% increase in task completion'). Sarah Doody: clients want to see your thinking process, not pixel-perfect screens. NDA workaround: describe the problem, process, and anonymised results without showing proprietary screens.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 0
+          }
+        },
+        {
+          "text": "Pick ONE industry vertical to specialise in (SaaS, e-commerce, fintech, healthcare). UX clients hire specialists because domain knowledge halves onboarding time. A 'SaaS onboarding flow expert' gets hired over a 'UX/UI designer' every time. Jonathan Courtney: 'UX has become a commodity \u2014 business skills are what differentiate you now.'",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Start on Upwork or Toptal to build your first 3-5 client reviews. Upwork UX rates: $50-120/hr (10% platform fee). Toptal: $80-150/hr visible rate. Use these as stepping stones, not a permanent home \u2014 platform fees eat 10-30% of your earnings. Never use Fiverr for UX work.",
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Offer a 'UX Quick Win' \u2014 a single-flow audit or one-screen redesign at $500-1,500 \u2014 as your entry product. This is low risk for the client and lets you demonstrate process without a massive commitment. The audit-first approach is UX's unique cold-outreach advantage.",
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Use the Overlap Method (Mizko): build freelance clients while employed. Moonlight on weekends and evenings. Quit only when freelance income consistently covers 50%+ of your salary for 3 consecutive months. This is especially critical in UX because employed salaries are so high \u2014 you need a longer runway than a web developer or copywriter.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Learn to talk business, not design. Replace 'I improved the information architecture' with 'I reduced support tickets by 40% by reorganising the navigation.' Chris Do's value conversation framework: (1) What is the desired outcome? (2) How will you measure success? (3) What is that worth to your business? (4) Anchor at 10-20% of projected value.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Integrate AI tools (Figma AI, Galileo, Uizard) into your production workflow from day one. 91% of designers now use AI weekly. Use AI for rapid wireframing and layout generation, but position yourself as the researcher and strategist who decides WHAT to build and WHY \u2014 not the person who pushes pixels.",
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 1
+          }
+        }
       ],
       "time_estimate": "4-8 weeks to first paid project if you have 2+ years employed UX experience and a process-focused portfolio. 3-6 months if building portfolio from scratch. First project typically $1-5K. The timeline is often longer than web development because you must educate prospects on what UX is before selling it.",
       "common_mistakes": [
         "Showing only final UI screens in your portfolio. UX clients want to see research synthesis, journey maps, wireframe iterations, and test results. A beautiful Dribbble shot means nothing without the problem it solved. Sarah Doody: process is what gets you hired.",
         "Pricing hourly at your employed rate. Freelance overhead (self-employment tax at 15.3%, insurance, tools, unbilled time) means you need 1.5-2x your employed hourly rate just to break even. Junior: $50-80/hr. Mid: $80-130/hr. Senior: $130-225/hr.",
         "Calling yourself a 'UX/UI Designer' with no niche. SaaS companies hire 'SaaS product designers.' E-commerce companies hire 'conversion designers.' Generic titles attract generic (low-paying) projects.",
-        "Skipping contracts and scope documents. UX projects are notoriously scope-creepy — 'just one more user flow' compounds into weeks of unpaid work. Define deliverables precisely: number of screens, rounds of revision, what 'research' includes.",
+        "Skipping contracts and scope documents. UX projects are notoriously scope-creepy \u2014 'just one more user flow' compounds into weeks of unpaid work. Define deliverables precisely: number of screens, rounds of revision, what 'research' includes.",
         "Using Fiverr. UX design on Fiverr averages $25-50/hr with clients who do not understand UX. The platform trains clients to expect design as a commodity, which is the opposite of what UX designers sell.",
-        "Waiting too long to leave because employed comp is so good. The golden handcuffs problem is real — a $200K+ total comp job makes freelancing at $100/hr feel like a pay cut even when it's not (lifestyle, autonomy, cross-industry learning). Set a clear trigger and timeline, not an open-ended 'someday.'"
+        "Waiting too long to leave because employed comp is so good. The golden handcuffs problem is real \u2014 a $200K+ total comp job makes freelancing at $100/hr feel like a pay cut even when it's not (lifestyle, autonomy, cross-industry learning). Set a clear trigger and timeline, not an open-ended 'someday.'"
       ],
       "acquisition": "Platform discovery (Upwork, Toptal) for first 3-5 clients with reviews. LinkedIn content showing UX process and results attracts hiring managers who also commission freelance work. Dribbble and Behance for visual discovery, but add detailed case study write-ups. Cold outreach to startups who just raised funding (they need UX but cannot afford a full-time hire). Ask employed colleagues for overflow referrals. The UX Quick Win audit is your best cold-outreach hook because it is tangible and low-risk.",
       "pricing": "First projects: $500-2,000 to build confidence and testimonials. After 3-5 projects with reviews: $2,000-8,000 for a standard project. UX Quick Win audits: $500-1,500 as entry product. Value-based framing: if a checkout redesign prevents $200K/yr in abandoned carts, charging $5,000-15,000 for the research and design is rational. Never charge hourly if you can scope the project.",
-      "unique_to_career": "Unlike graphic designers or copywriters, your first UX clients often do not know they need UX. You will spend 30-50% of initial sales conversations educating the prospect on the difference between 'make it look nice' and 'make it work for users.' Build a simple one-pager that explains what UX delivers in business terms. Dann Petty: the best freelancers are part designer, part consultant, part educator. Additionally, the employed-to-freelance financial gap is the widest of any service career — a Google Staff Designer at $450K+ total comp has no financial incentive to freelance. Your argument must be lifestyle, autonomy, or creative breadth, not money.",
+      "unique_to_career": "Unlike graphic designers or copywriters, your first UX clients often do not know they need UX. You will spend 30-50% of initial sales conversations educating the prospect on the difference between 'make it look nice' and 'make it work for users.' Build a simple one-pager that explains what UX delivers in business terms. Dann Petty: the best freelancers are part designer, part consultant, part educator. Additionally, the employed-to-freelance financial gap is the widest of any service career \u2014 a Google Staff Designer at $450K+ total comp has no financial incentive to freelance. Your argument must be lifestyle, autonomy, or creative breadth, not money.",
       "tools": [
-        {"name": "Figma", "purpose": "Primary design and prototyping tool, industry standard for collaboration with dev teams", "cost": "$15/mo Professional plan (free starter exists)", "when": "From day one. Non-negotiable. Every client expects Figma files."},
-        {"name": "Maze or UserTesting", "purpose": "Remote unmoderated usability testing platform for validating designs with real users", "cost": "Maze $99/mo Growth plan, UserTesting $15K+/yr enterprise", "when": "Start with Maze when you land first paying project. Usability test results in your case study triple your credibility."},
-        {"name": "Miro or FigJam", "purpose": "Collaborative whiteboarding for workshops, journey mapping, and stakeholder alignment sessions", "cost": "FigJam included with Figma, Miro $10/mo Starter", "when": "Before first client workshop. If you facilitate design sprints, Miro is essential."},
-        {"name": "Hotjar or FullStory", "purpose": "Session recording and heatmaps to identify real user behaviour on existing products", "cost": "Hotjar free for 35 sessions/day, $39/mo Plus. FullStory $199+/mo", "when": "When doing UX audits or CRO work. Showing clients a heatmap of where users rage-click is more persuasive than any wireframe."},
-        {"name": "Notion or Dovetail", "purpose": "Research repository for organising interview notes, affinity diagrams, and insight tagging", "cost": "Notion $10/mo Plus, Dovetail $29/mo Starter", "when": "When running 3+ user interviews per project. Keeps research findable and shareable with stakeholders."},
-        {"name": "Loom", "purpose": "Async video walkthroughs of designs for client review without scheduling meetings", "cost": "Free for 25 videos, $15/mo Business", "when": "From first client. A 5-minute Loom walking through your wireframe rationale replaces a 30-minute meeting."}
+        {
+          "name": "Figma",
+          "purpose": "Primary design and prototyping tool, industry standard for collaboration with dev teams",
+          "cost": "$15/mo Professional plan (free starter exists)",
+          "when": "From day one. Non-negotiable. Every client expects Figma files."
+        },
+        {
+          "name": "Maze or UserTesting",
+          "purpose": "Remote unmoderated usability testing platform for validating designs with real users",
+          "cost": "Maze $99/mo Growth plan, UserTesting $15K+/yr enterprise",
+          "when": "Start with Maze when you land first paying project. Usability test results in your case study triple your credibility."
+        },
+        {
+          "name": "Miro or FigJam",
+          "purpose": "Collaborative whiteboarding for workshops, journey mapping, and stakeholder alignment sessions",
+          "cost": "FigJam included with Figma, Miro $10/mo Starter",
+          "when": "Before first client workshop. If you facilitate design sprints, Miro is essential."
+        },
+        {
+          "name": "Hotjar or FullStory",
+          "purpose": "Session recording and heatmaps to identify real user behaviour on existing products",
+          "cost": "Hotjar free for 35 sessions/day, $39/mo Plus. FullStory $199+/mo",
+          "when": "When doing UX audits or CRO work. Showing clients a heatmap of where users rage-click is more persuasive than any wireframe."
+        },
+        {
+          "name": "Notion or Dovetail",
+          "purpose": "Research repository for organising interview notes, affinity diagrams, and insight tagging",
+          "cost": "Notion $10/mo Plus, Dovetail $29/mo Starter",
+          "when": "When running 3+ user interviews per project. Keeps research findable and shareable with stakeholders."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Async video walkthroughs of designs for client review without scheduling meetings",
+          "cost": "Free for 25 videos, $15/mo Business",
+          "when": "From first client. A 5-minute Loom walking through your wireframe rationale replaces a 30-minute meeting."
+        }
       ],
       "education": [
-        {"name": "Google UX Design Certificate (Coursera)", "type": "self-paced certificate", "cost": "$49/mo (typically 6 months = ~$294 total)", "time": "6 months part-time", "note": "Best for career-switchers with zero UX background. Covers research, wireframing, prototyping, testing. Gets you to competent, not expert."},
-        {"name": "The Designership Ultimate Bundle (Mizko)", "type": "self-paced courses", "cost": "$997-1,497", "time": "Self-paced, ~40 hours total", "note": "Strongest for employed designers wanting freelance-ready portfolio and business skills. 14K+ students from Google, Meta, Microsoft."},
-        {"name": "Career Strategy Lab (Sarah Doody)", "type": "cohort course", "cost": "$3,300-3,600", "time": "8 weeks live", "note": "Specifically for UX designers wanting to position themselves for $100K+ roles or premium freelance. Portfolio + positioning + job search strategy."},
-        {"name": "Nielsen Norman Group UX Certification", "type": "professional certification", "cost": "$5,795 for full UX Certificate (5 courses)", "time": "5 days per course, typically done over 6-12 months", "note": "Industry gold standard for credibility. Most valuable if targeting enterprise or consulting. Not necessary for freelance but opens corporate doors."},
-        {"name": "Interaction Design Foundation", "type": "subscription learning platform", "cost": "$14/mo", "time": "Ongoing, self-paced", "note": "Best bang-for-buck continuous learning. Peer-reviewed curriculum. Good for filling knowledge gaps alongside real project work."}
+        {
+          "name": "Google UX Design Certificate (Coursera)",
+          "type": "self-paced certificate",
+          "cost": "$49/mo (typically 6 months = ~$294 total)",
+          "time": "6 months part-time",
+          "note": "Best for career-switchers with zero UX background. Covers research, wireframing, prototyping, testing. Gets you to competent, not expert."
+        },
+        {
+          "name": "The Designership Ultimate Bundle (Mizko)",
+          "type": "self-paced courses",
+          "cost": "$997-1,497",
+          "time": "Self-paced, ~40 hours total",
+          "note": "Strongest for employed designers wanting freelance-ready portfolio and business skills. 14K+ students from Google, Meta, Microsoft."
+        },
+        {
+          "name": "Career Strategy Lab (Sarah Doody)",
+          "type": "cohort course",
+          "cost": "$3,300-3,600",
+          "time": "8 weeks live",
+          "note": "Specifically for UX designers wanting to position themselves for $100K+ roles or premium freelance. Portfolio + positioning + job search strategy."
+        },
+        {
+          "name": "Nielsen Norman Group UX Certification",
+          "type": "professional certification",
+          "cost": "$5,795 for full UX Certificate (5 courses)",
+          "time": "5 days per course, typically done over 6-12 months",
+          "note": "Industry gold standard for credibility. Most valuable if targeting enterprise or consulting. Not necessary for freelance but opens corporate doors."
+        },
+        {
+          "name": "Interaction Design Foundation",
+          "type": "subscription learning platform",
+          "cost": "$14/mo",
+          "time": "Ongoing, self-paced",
+          "note": "Best bang-for-buck continuous learning. Peer-reviewed curriculum. Good for filling knowledge gaps alongside real project work."
+        }
       ],
       "startup_costs": "$200-600 upfront. Figma Professional ($15/mo), Maze or basic usability tool ($99/mo), Loom ($15/mo), portfolio website hosting ($10-20/mo). Your laptop and existing internet are your biggest assets. If career-switching, add $300-1,500 for a course. Total first-year overhead: $1,800-3,600 not counting education. Dramatically cheaper than any physical service business.",
       "hours_per_week": "5-15 hours/week while employed (Overlap Method). First paid project: 20-40 hours over 2-4 weeks. Ramp to 25-35 billable hours/week full-time freelance, plus 5-10 hours/week on marketing, admin, and professional development. Expect 50-60% utilisation rate in year one (only half your working hours are billable).",
@@ -149,42 +258,138 @@
         "Positioned myself as a 'UX/UI Designer' on Upwork and got buried under 200+ applicants per job. When I rebranded as a 'SaaS Onboarding Flow Specialist' and only applied to SaaS jobs, my response rate went from 2% to 18%. Generalist positioning is invisible on platforms. (Pattern: Generalist Invisibility)",
         "Took a $1,200 'full app redesign' project to build my portfolio. The client expected 47 screens, unlimited revisions, and a design system. I worked 160+ hours for effectively $7.50/hr. I was so afraid of a bad review that I kept delivering. Never again. (Pattern: Scope Creep Servitude)",
         "Every prospect I talked to wanted me to 'make it look nice' and I spent the first 20 minutes of every call explaining what UX actually is. After losing 6 prospects in a row, I built a 1-page PDF explaining 'UX is not UI' with case study results and sent it before every call. Close rate doubled. (Pattern: Educate-Before-You-Sell Failure)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 1,
+        "mid": 3,
+        "high": 6
+      }
     },
     "1_to_2": {
       "rung_from": "freelance_project",
       "rung_to": "retainer",
       "actions": [
-        {"text": "After every successful project, plant the retainer seed: 'Based on what we found in user testing, there are 3 more flows that need attention. Want me to handle one per month?' Frame it as ongoing optimisation tied to metrics, not open-ended work.", "courage": {"people": 1, "money": 0, "business_commitment": 1}},
-        {"text": "Define retainer scope as specific UX deliverables: '2 usability tests + 1 flow redesign per month' or '10 hours of design system maintenance + 1 research sprint per quarter.' Never sell 'ongoing UX support' — it is too vague and clients will not pay for it.", "courage": {"people": 1, "money": 2, "business_commitment": 2}},
-        {"text": "Build a 'design system retainer' package: maintaining and expanding a client's Figma design system, adding new components, ensuring consistency across product teams. This is recurring by nature and hard for clients to do themselves. $2,500-5,000/mo.", "courage": {"people": 1, "money": 3, "business_commitment": 2}},
-        {"text": "Start a 3-month trial retainer at 10-15% below your project rate to reduce commitment anxiety. Include a clause for monthly scope review and 30-day cancellation notice.", "courage": {"people": 1, "money": 2, "business_commitment": 3}},
-        {"text": "Track and report business impact monthly. Send a simple dashboard: 'This month's redesigned checkout flow increased completion by 18%. Next month: cart page.' Retainers survive because clients see ongoing ROI, not because they like you.", "courage": {"people": 1, "money": 0, "business_commitment": 2}},
-        {"text": "Maintain your project pipeline while building retainers. The retainer model is unusual for UX (most UX work is project-based), so expect 50-70% of your income from projects for the first year. 2-3 retainer clients at $2,500-5,000/mo each is the sweet spot.", "courage": {"people": 2, "money": 2, "business_commitment": 2}}
+        {
+          "text": "After every successful project, plant the retainer seed: 'Based on what we found in user testing, there are 3 more flows that need attention. Want me to handle one per month?' Frame it as ongoing optimisation tied to metrics, not open-ended work.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 1
+          }
+        },
+        {
+          "text": "Define retainer scope as specific UX deliverables: '2 usability tests + 1 flow redesign per month' or '10 hours of design system maintenance + 1 research sprint per quarter.' Never sell 'ongoing UX support' \u2014 it is too vague and clients will not pay for it.",
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Build a 'design system retainer' package: maintaining and expanding a client's Figma design system, adding new components, ensuring consistency across product teams. This is recurring by nature and hard for clients to do themselves. $2,500-5,000/mo.",
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Start a 3-month trial retainer at 10-15% below your project rate to reduce commitment anxiety. Include a clause for monthly scope review and 30-day cancellation notice.",
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Track and report business impact monthly. Send a simple dashboard: 'This month's redesigned checkout flow increased completion by 18%. Next month: cart page.' Retainers survive because clients see ongoing ROI, not because they like you.",
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Maintain your project pipeline while building retainers. The retainer model is unusual for UX (most UX work is project-based), so expect 50-70% of your income from projects for the first year. 2-3 retainer clients at $2,500-5,000/mo each is the sweet spot.",
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
+        }
       ],
       "time_estimate": "3-6 months after establishing project-based freelance work. Target: 2-3 retainer clients providing $5-15K/mo combined. Nick Disabato took approximately 2 years to fill his retainer client roster at Draft Revise, but he was building a novel model (productized A/B testing as a retainer). Standard UX retainers convert faster: 3-6 months from first retainer pitch to consistent recurring revenue.",
       "common_mistakes": [
-        "Pitching retainers to new clients who have never experienced your work. Retainers require trust — always prove value with a project first.",
+        "Pitching retainers to new clients who have never experienced your work. Retainers require trust \u2014 always prove value with a project first.",
         "Selling 'hours' instead of 'outcomes.' A retainer that says '20 hours/month of UX work' invites clients to micromanage your time. Sell deliverables: '1 user research sprint + 2 screen redesigns per month.'",
         "Not including a scope boundary clause. UX retainers drift faster than any other design discipline because 'just one more user test' or 'can you also look at the mobile version' feels small but compounds into weeks of unbilled work.",
-        "Ignoring the fact that UX retainers are hard to sell. Most businesses think of UX as a one-time project, not an ongoing need. Frame ongoing UX as ongoing optimisation — like marketing, it never stops. The analogy: 'You would not stop marketing after one campaign. UX works the same way.'",
+        "Ignoring the fact that UX retainers are hard to sell. Most businesses think of UX as a one-time project, not an ongoing need. Frame ongoing UX as ongoing optimisation \u2014 like marketing, it never stops. The analogy: 'You would not stop marketing after one campaign. UX works the same way.'",
         "Stopping prospecting when retainers fill up. Clients churn. Keep 1-2 project slots open and your pipeline warm at all times."
       ],
-      "acquisition": "Convert existing project clients by showing them what is left to optimise after the first project. Referrals from happy clients are the strongest channel at this stage. LinkedIn posts showing before/after metrics from your retainer work (anonymised) attract similar companies. Partner with development agencies who need ongoing UX support for their builds — they bring the clients, you bring the UX. Nick Disabato built Draft Revise's client base almost entirely through referrals and content.",
-      "pricing": "Basic UX retainer: $2,500-3,500/mo (1 research sprint + 1 flow redesign per month). Standard: $3,500-5,000/mo (adds design system maintenance, monthly metrics reporting). Premium/CRO retainer: $5,000-8,000/mo (ongoing A/B testing tied to revenue, the Nick Disabato model — he reached $22,393/mo solo). Design system maintenance retainer: $2,500-5,000/mo. Development agency subcontract retainers: 30-40% lower than direct rates but higher volume.",
-      "unique_to_career": "The retainer model is genuinely unusual for UX compared to, say, graphic design (where monthly social media content is natural recurring work) or web development (where hosting and maintenance plans are inherently recurring). UX retainers succeed when you frame them as 'continuous improvement' tied to metrics — think of it as a CRO (conversion rate optimisation) retainer rather than a 'design' retainer. Nick Disabato's entire Draft Revise model is built on this: monthly A/B testing tied to revenue outcomes, not monthly design deliverables. He grew from $650/mo to $22,393/mo by owning the measurement loop, not just the design output.",
+      "acquisition": "Convert existing project clients by showing them what is left to optimise after the first project. Referrals from happy clients are the strongest channel at this stage. LinkedIn posts showing before/after metrics from your retainer work (anonymised) attract similar companies. Partner with development agencies who need ongoing UX support for their builds \u2014 they bring the clients, you bring the UX. Nick Disabato built Draft Revise's client base almost entirely through referrals and content.",
+      "pricing": "Basic UX retainer: $2,500-3,500/mo (1 research sprint + 1 flow redesign per month). Standard: $3,500-5,000/mo (adds design system maintenance, monthly metrics reporting). Premium/CRO retainer: $5,000-8,000/mo (ongoing A/B testing tied to revenue, the Nick Disabato model \u2014 he reached $22,393/mo solo). Design system maintenance retainer: $2,500-5,000/mo. Development agency subcontract retainers: 30-40% lower than direct rates but higher volume.",
+      "unique_to_career": "The retainer model is genuinely unusual for UX compared to, say, graphic design (where monthly social media content is natural recurring work) or web development (where hosting and maintenance plans are inherently recurring). UX retainers succeed when you frame them as 'continuous improvement' tied to metrics \u2014 think of it as a CRO (conversion rate optimisation) retainer rather than a 'design' retainer. Nick Disabato's entire Draft Revise model is built on this: monthly A/B testing tied to revenue outcomes, not monthly design deliverables. He grew from $650/mo to $22,393/mo by owning the measurement loop, not just the design output.",
       "tools": [
-        {"name": "Figma with Dev Mode", "purpose": "Design system management, component libraries, and developer handoff with inspect and code snippets", "cost": "$25/mo per editor (Organisation plan recommended for retainer clients)", "when": "Immediately. Retainer clients expect a living design system, not static screens."},
-        {"name": "Maze or Lookback", "purpose": "Continuous usability testing on a cadence, running monthly tests on new features and redesigns", "cost": "Maze $99/mo Growth, Lookback $99/mo", "when": "Month 1 of any retainer. Monthly test results are the ROI proof that keeps retainers alive."},
-        {"name": "Hotjar or Amplitude", "purpose": "Quantitative analytics to identify which flows need attention and measure post-redesign impact", "cost": "Hotjar $39-99/mo, Amplitude free up to 10M events", "when": "Essential for retainers. Without data showing improvement, the client cancels at month 3."},
-        {"name": "Linear or Jira", "purpose": "Task and sprint management for tracking design deliverables within the retainer scope", "cost": "Linear $8/user/mo, Jira free for 10 users", "when": "When managing 2+ retainer clients. Prevents scope drift by making deliverables visible and trackable."},
-        {"name": "Loom", "purpose": "Weekly async design updates to clients showing progress, rationale, and next steps without scheduling calls", "cost": "$15/mo Business", "when": "From first retainer. Replaces 60% of status meetings. Clients feel informed without calendar overhead."}
+        {
+          "name": "Figma with Dev Mode",
+          "purpose": "Design system management, component libraries, and developer handoff with inspect and code snippets",
+          "cost": "$25/mo per editor (Organisation plan recommended for retainer clients)",
+          "when": "Immediately. Retainer clients expect a living design system, not static screens."
+        },
+        {
+          "name": "Maze or Lookback",
+          "purpose": "Continuous usability testing on a cadence, running monthly tests on new features and redesigns",
+          "cost": "Maze $99/mo Growth, Lookback $99/mo",
+          "when": "Month 1 of any retainer. Monthly test results are the ROI proof that keeps retainers alive."
+        },
+        {
+          "name": "Hotjar or Amplitude",
+          "purpose": "Quantitative analytics to identify which flows need attention and measure post-redesign impact",
+          "cost": "Hotjar $39-99/mo, Amplitude free up to 10M events",
+          "when": "Essential for retainers. Without data showing improvement, the client cancels at month 3."
+        },
+        {
+          "name": "Linear or Jira",
+          "purpose": "Task and sprint management for tracking design deliverables within the retainer scope",
+          "cost": "Linear $8/user/mo, Jira free for 10 users",
+          "when": "When managing 2+ retainer clients. Prevents scope drift by making deliverables visible and trackable."
+        },
+        {
+          "name": "Loom",
+          "purpose": "Weekly async design updates to clients showing progress, rationale, and next steps without scheduling calls",
+          "cost": "$15/mo Business",
+          "when": "From first retainer. Replaces 60% of status meetings. Clients feel informed without calendar overhead."
+        }
       ],
       "education": [
-        {"name": "Reforge Product Design Program", "type": "cohort course", "cost": "$1,995/yr membership", "time": "6-week program within annual membership", "note": "Best for transitioning from project-based to strategic UX. Teaches product thinking, growth loops, and metric-driven design that justifies retainer pricing."},
-        {"name": "CXL Conversion Optimisation Mini-Degree", "type": "self-paced certificate", "cost": "$299/mo subscription", "time": "80+ hours, typically 3-4 months", "note": "Essential if positioning retainers as CRO. Covers A/B testing methodology, statistical significance, and analytics, the skills that make retainers measurable."},
-        {"name": "Baymard UX Audit Training", "type": "research access + methodology", "cost": "$390/yr for Baymard Premium access", "time": "Ongoing reference", "note": "Their 500+ parameter benchmark database lets you evaluate client products against Fortune 500 standards. The methodology itself becomes your retainer deliverable."},
-        {"name": "Draft Revise blog and case studies (Nick Disabato)", "type": "free case studies", "cost": "Free", "time": "5-10 hours reading", "note": "The only public documentation of building a solo productized UX retainer from $650/mo to $22K+/mo. Study the model before building your own."}
+        {
+          "name": "Reforge Product Design Program",
+          "type": "cohort course",
+          "cost": "$1,995/yr membership",
+          "time": "6-week program within annual membership",
+          "note": "Best for transitioning from project-based to strategic UX. Teaches product thinking, growth loops, and metric-driven design that justifies retainer pricing."
+        },
+        {
+          "name": "CXL Conversion Optimisation Mini-Degree",
+          "type": "self-paced certificate",
+          "cost": "$299/mo subscription",
+          "time": "80+ hours, typically 3-4 months",
+          "note": "Essential if positioning retainers as CRO. Covers A/B testing methodology, statistical significance, and analytics, the skills that make retainers measurable."
+        },
+        {
+          "name": "Baymard UX Audit Training",
+          "type": "research access + methodology",
+          "cost": "$390/yr for Baymard Premium access",
+          "time": "Ongoing reference",
+          "note": "Their 500+ parameter benchmark database lets you evaluate client products against Fortune 500 standards. The methodology itself becomes your retainer deliverable."
+        },
+        {
+          "name": "Draft Revise blog and case studies (Nick Disabato)",
+          "type": "free case studies",
+          "cost": "Free",
+          "time": "5-10 hours reading",
+          "note": "The only public documentation of building a solo productized UX retainer from $650/mo to $22K+/mo. Study the model before building your own."
+        }
       ],
       "startup_costs": "$300-800/mo in tools above your freelance baseline. The main new cost is analytics and testing tools (Hotjar, Maze, potentially Amplitude) that you did not need for one-off projects. Consider bundling tool costs into your retainer pricing. If a $3,500/mo retainer costs you $200/mo in tools, that is a 94% margin. No additional physical costs.",
       "hours_per_week": "8-15 hours per retainer client per month (roughly 2-4 hours/week each). With 3 retainer clients at $3,500/mo average, that is 24-45 hours/month of retainer work, leaving 60-80 hours/month for project work. The leverage: retainer hours are more predictable than project hours, so you can plan your week instead of firefighting deadlines.",
@@ -194,43 +399,144 @@
         "Sold a retainer as '15 hours/month of UX support' and the client treated it like an on-call service. Slack messages at 10pm, 'quick' requests that were actually 3-hour tasks, scope expanding every week. I burned out in 2 months. Should have sold deliverables, not hours. (Pattern: Hours-Based Scope Explosion)",
         "My retainer client's conversion rate plateaued after month 3 and I had no data to show ongoing impact. They asked 'what are we paying for?' and I did not have a good answer because I was not tracking metrics rigorously. Lost the retainer. Now I send a metrics dashboard on the 1st of every month, no exceptions. (Pattern: Invisible Value Death)",
         "Tried to run 5 retainer clients simultaneously while doing project work. Quality dropped across the board. One client found a UI inconsistency I missed and lost trust. Dropped to 3 retainers and quality went back up, but I had already damaged 2 relationships beyond repair. (Pattern: Retainer Overload)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 4,
+        "mid": 7,
+        "high": 12
+      }
     },
     "2_to_3": {
       "rung_from": "retainer",
       "rung_to": "productized",
       "actions": [
-        {"text": "Package your most-requested service as a fixed-price, fixed-scope offering. The three proven productized UX models are: (1) UX Audit ($3,000-15,000, 2-3 week delivery, 50-120 point report), (2) Design Sprint Facilitation ($4,000-10,000, 4-5 day engagement), (3) Design Subscription ($2,999-8,000/mo, unlimited requests, 1 active task at a time, DesignJoy model).", "courage": {"people": 2, "money": 3, "business_commitment": 3}},
-        {"text": "Build the UX Audit as your flagship productized service. Create a standardised 50-100 point evaluation framework for your niche (e.g. 'SaaS Onboarding Audit' or 'E-commerce Checkout Audit'). Baymard Institute uses 500+ parameters and serves 71% of Fortune 500 e-commerce. You need 50-100 for your niche. Deliver a prioritised report with screenshots, severity ratings, and specific recommendations.", "courage": {"people": 2, "money": 3, "business_commitment": 3}},
-        {"text": "If your strength is facilitation, productize Design Sprint Facilitation. AJ&Smart built a $2.8M agency doing primarily this one thing. Package: 4-5 day sprint, fixed price ($5,000-10,000), clear deliverables (validated prototype + user test results). Jonathan Courtney: owning a methodology is more defensible than owning a skill.", "courage": {"people": 3, "money": 3, "business_commitment": 3}},
-        {"text": "Create standardised templates, checklists, and frameworks for every phase of your productized service so delivery is repeatable. Document your process so a senior contractor could execute 80% of it without you.", "courage": {"people": 0, "money": 0, "business_commitment": 2}},
-        {"text": "Price based on client value, not your time. A UX audit that finds the checkout bug costing $200K/year in abandoned carts is worth $15,000, not $3,000. Use Chris Do's value conversation: 'What would fixing this problem be worth to your business?' Baymard guarantees their audits: if fewer than 5 of 40 recommendations prove useful, the audit is free.", "courage": {"people": 1, "money": 4, "business_commitment": 2}},
-        {"text": "Publish your productized offering publicly with clear pricing on your website. 'UX Audit: $5,000. 50-point evaluation of your [niche] product. Delivered in 10 business days. Includes prioritised recommendations report + 60-minute walkthrough call.' If a prospect needs a call to understand what they are buying, your offer is not productized yet.", "courage": {"people": 5, "money": 3, "business_commitment": 3}}
+        {
+          "text": "Package your most-requested service as a fixed-price, fixed-scope offering. The three proven productized UX models are: (1) UX Audit ($3,000-15,000, 2-3 week delivery, 50-120 point report), (2) Design Sprint Facilitation ($4,000-10,000, 4-5 day engagement), (3) Design Subscription ($2,999-8,000/mo, unlimited requests, 1 active task at a time, DesignJoy model).",
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build the UX Audit as your flagship productized service. Create a standardised 50-100 point evaluation framework for your niche (e.g. 'SaaS Onboarding Audit' or 'E-commerce Checkout Audit'). Baymard Institute uses 500+ parameters and serves 71% of Fortune 500 e-commerce. You need 50-100 for your niche. Deliver a prioritised report with screenshots, severity ratings, and specific recommendations.",
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "If your strength is facilitation, productize Design Sprint Facilitation. AJ&Smart built a $2.8M agency doing primarily this one thing. Package: 4-5 day sprint, fixed price ($5,000-10,000), clear deliverables (validated prototype + user test results). Jonathan Courtney: owning a methodology is more defensible than owning a skill.",
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Create standardised templates, checklists, and frameworks for every phase of your productized service so delivery is repeatable. Document your process so a senior contractor could execute 80% of it without you.",
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Price based on client value, not your time. A UX audit that finds the checkout bug costing $200K/year in abandoned carts is worth $15,000, not $3,000. Use Chris Do's value conversation: 'What would fixing this problem be worth to your business?' Baymard guarantees their audits: if fewer than 5 of 40 recommendations prove useful, the audit is free.",
+          "courage": {
+            "people": 1,
+            "money": 4,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Publish your productized offering publicly with clear pricing on your website. 'UX Audit: $5,000. 50-point evaluation of your [niche] product. Delivered in 10 business days. Includes prioritised recommendations report + 60-minute walkthrough call.' If a prospect needs a call to understand what they are buying, your offer is not productized yet.",
+          "courage": {
+            "people": 5,
+            "money": 3,
+            "business_commitment": 3
+          }
+        }
       ],
-      "time_estimate": "3-6 months to systematise, test, and refine your productized offering. First 2-3 delivery cycles will reveal gaps in your process. Full productization (where someone else could deliver it) takes 6-12 months. Nick Disabato spent ~2 years refining Draft Revise. AJ&Smart pivoted to design sprints over ~18 months. Smaller productized audits (single-flow, 50-point) can be systematised faster — 2-4 months.",
+      "time_estimate": "3-6 months to systematise, test, and refine your productized offering. First 2-3 delivery cycles will reveal gaps in your process. Full productization (where someone else could deliver it) takes 6-12 months. Nick Disabato spent ~2 years refining Draft Revise. AJ&Smart pivoted to design sprints over ~18 months. Smaller productized audits (single-flow, 50-point) can be systematised faster \u2014 2-4 months.",
       "common_mistakes": [
         "Trying to productize 'UX design' as a whole instead of picking ONE specific deliverable. 'I do UX audits for SaaS checkout flows' is productizable. 'I do UX design' is not.",
         "Underpricing audits. A 50-point UX audit with actionable recommendations is consulting, not design. Price at $5,000-15,000, not $500-1,500. NN/g charges $60,000+ for expert reviews. Baymard charges $1,900-$10,900 for fixed-scope audits. You are not NN/g, but $5K is not unreasonable for 2-3 weeks of focused analysis.",
         "Delivering a beautiful report with no implementation guidance. Clients pay for audits and then do nothing because the recommendations are too vague. Include 'quick wins' (fix in <1 hour), 'medium effort' (1-5 days), and 'strategic' (needs planning) categories with clear priority order.",
         "Not limiting scope. 'Audit your whole product' is a trap. Audit one flow, one journey, or one critical metric. Add more flows as upsells.",
-        "Skipping the follow-through offer. After delivering the audit, offer to implement the top 3 recommendations as a follow-up project ($5,000-15,000). This is where the real revenue lives — the audit is the diagnostic, the implementation is the treatment."
+        "Skipping the follow-through offer. After delivering the audit, offer to implement the top 3 recommendations as a follow-up project ($5,000-15,000). This is where the real revenue lives \u2014 the audit is the diagnostic, the implementation is the treatment."
       ],
-      "acquisition": "Existing clients are your first buyers — offer audits to companies you have already worked with. Publish a sample (anonymised) audit report as a lead magnet on your website. Write blog posts or LinkedIn content about common UX mistakes in your niche vertical (e.g. '7 Checkout UX Mistakes Costing SaaS Companies 30% of Signups'). Speak at industry events about your audit methodology. Partner with analytics/CRO agencies who identify problems but cannot design solutions. The audit-to-implementation pipeline is self-reinforcing: every audit generates implementation projects, every implementation generates the next audit.",
+      "acquisition": "Existing clients are your first buyers \u2014 offer audits to companies you have already worked with. Publish a sample (anonymised) audit report as a lead magnet on your website. Write blog posts or LinkedIn content about common UX mistakes in your niche vertical (e.g. '7 Checkout UX Mistakes Costing SaaS Companies 30% of Signups'). Speak at industry events about your audit methodology. Partner with analytics/CRO agencies who identify problems but cannot design solutions. The audit-to-implementation pipeline is self-reinforcing: every audit generates implementation projects, every implementation generates the next audit.",
       "pricing": "UX Audit tiers: Basic single-flow audit $1,500-3,000 (3-5 days). Comprehensive product audit $5,000-15,000 (2-3 weeks, 50-100 point framework). Enterprise audit $15,000-75,000 (Baymard/NN/g level, 500+ parameters). Design Sprint Facilitation: $4,000-10,000 for a 4-5 day engagement. Two-week design sprint: $5,000-15,000. Design subscription: $2,999-8,000/mo (DesignJoy charges $4,995/mo for unlimited requests, one active task). The key metric is effective hourly rate: a $5,000 audit delivered in 3 days = $200+/hr effective, far above hourly billing.",
-      "unique_to_career": "Productized UX is the premium niche in all of design freelancing. No other design discipline has an equivalent to the 'UX audit' — a fixed-scope diagnostic that directly ties to revenue. A graphic designer cannot audit a logo for revenue impact. A copywriter cannot run a 50-point evaluation of existing copy against conversion benchmarks the way a UX designer can benchmark flows against Baymard's 500+ parameters. Baymard Institute has 71% of Fortune 500 e-commerce as clients with this model alone. Nick Disabato earns $22K+/mo with a solo productized A/B testing retainer. The key insight: you are not selling design, you are selling a diagnosis with a treatment plan. Frame it medically, not creatively.",
+      "unique_to_career": "Productized UX is the premium niche in all of design freelancing. No other design discipline has an equivalent to the 'UX audit' \u2014 a fixed-scope diagnostic that directly ties to revenue. A graphic designer cannot audit a logo for revenue impact. A copywriter cannot run a 50-point evaluation of existing copy against conversion benchmarks the way a UX designer can benchmark flows against Baymard's 500+ parameters. Baymard Institute has 71% of Fortune 500 e-commerce as clients with this model alone. Nick Disabato earns $22K+/mo with a solo productized A/B testing retainer. The key insight: you are not selling design, you are selling a diagnosis with a treatment plan. Frame it medically, not creatively.",
       "tools": [
-        {"name": "Figma with branching and design system analytics", "purpose": "Versioned design system that contractors can execute against, with usage analytics to prove adoption", "cost": "$25/mo per editor (Organisation plan)", "when": "Essential for productized delivery. Branching lets you run audits against a copy of the client's file without touching production."},
-        {"name": "Maze", "purpose": "Standardised usability testing baked into every audit or sprint deliverable as a repeatable step", "cost": "$99/mo Growth", "when": "Core to your productized process. Every audit includes a usability test. The test script is templated, the analysis framework is standardised."},
-        {"name": "Airtable or Notion", "purpose": "Audit tracking database with your scoring rubric, severity ratings, and recommendation templates", "cost": "Airtable $20/mo Plus, Notion $10/mo", "when": "Before your first productized delivery. Your 50-100 point checklist lives here with pre-written recommendation templates for common issues."},
-        {"name": "Google Looker Studio or Databox", "purpose": "Client-facing impact dashboards showing before/after metrics from your productized engagements", "cost": "Looker Studio free, Databox $59/mo Growth", "when": "After your second productized delivery. Dashboards become part of the deliverable and serve as portfolio evidence for future sales."},
-        {"name": "Loom + Tango", "purpose": "Video walkthroughs of audit findings and step-by-step annotated screenshots for the deliverable report", "cost": "Loom $15/mo, Tango free for basic", "when": "From first productized delivery. A 15-minute video walkthrough of your audit findings increases perceived value by 2-3x over a static PDF."},
-        {"name": "Calendly or SavvyCal", "purpose": "Automated scheduling for the fixed-scope kickoff and walkthrough calls included in every productized package", "cost": "Calendly $12/mo Standard, SavvyCal $12/mo", "when": "When you are running 2+ productized engagements per month. Removes all scheduling friction from the fixed-scope process."}
+        {
+          "name": "Figma with branching and design system analytics",
+          "purpose": "Versioned design system that contractors can execute against, with usage analytics to prove adoption",
+          "cost": "$25/mo per editor (Organisation plan)",
+          "when": "Essential for productized delivery. Branching lets you run audits against a copy of the client's file without touching production."
+        },
+        {
+          "name": "Maze",
+          "purpose": "Standardised usability testing baked into every audit or sprint deliverable as a repeatable step",
+          "cost": "$99/mo Growth",
+          "when": "Core to your productized process. Every audit includes a usability test. The test script is templated, the analysis framework is standardised."
+        },
+        {
+          "name": "Airtable or Notion",
+          "purpose": "Audit tracking database with your scoring rubric, severity ratings, and recommendation templates",
+          "cost": "Airtable $20/mo Plus, Notion $10/mo",
+          "when": "Before your first productized delivery. Your 50-100 point checklist lives here with pre-written recommendation templates for common issues."
+        },
+        {
+          "name": "Google Looker Studio or Databox",
+          "purpose": "Client-facing impact dashboards showing before/after metrics from your productized engagements",
+          "cost": "Looker Studio free, Databox $59/mo Growth",
+          "when": "After your second productized delivery. Dashboards become part of the deliverable and serve as portfolio evidence for future sales."
+        },
+        {
+          "name": "Loom + Tango",
+          "purpose": "Video walkthroughs of audit findings and step-by-step annotated screenshots for the deliverable report",
+          "cost": "Loom $15/mo, Tango free for basic",
+          "when": "From first productized delivery. A 15-minute video walkthrough of your audit findings increases perceived value by 2-3x over a static PDF."
+        },
+        {
+          "name": "Calendly or SavvyCal",
+          "purpose": "Automated scheduling for the fixed-scope kickoff and walkthrough calls included in every productized package",
+          "cost": "Calendly $12/mo Standard, SavvyCal $12/mo",
+          "when": "When you are running 2+ productized engagements per month. Removes all scheduling friction from the fixed-scope process."
+        }
       ],
       "education": [
-        {"name": "Design Sprint Masterclass (AJ&Smart)", "type": "self-paced course", "cost": "$497", "time": "~20 hours", "note": "If productizing design sprint facilitation. Jonathan Courtney's methodology is the most commercially proven sprint format. Worth it even if you adapt rather than copy the approach."},
-        {"name": "CXL A/B Testing Mastery", "type": "self-paced course", "cost": "$299/mo subscription (access within CXL membership)", "time": "~30 hours", "note": "Essential if productizing CRO-style audits. Teaches statistical rigour that separates a $3K audit from a $15K audit. Clients trust numbers."},
-        {"name": "Productize Yourself (Brian Casel)", "type": "self-paced course + community", "cost": "$297", "time": "~15 hours", "note": "Not UX-specific but the best course on the mechanics of productizing any service. Covers pricing, packaging, delivery systems, and client experience."},
-        {"name": "Baymard Institute Checkout Usability Guidelines", "type": "research benchmark", "cost": "$390/yr Premium access", "time": "Ongoing reference", "note": "Their 500+ parameter benchmark is the gold standard for e-commerce UX audits. If your niche is e-commerce, this single resource justifies $10K+ audit pricing because you are benchmarking against Fortune 500 data."}
+        {
+          "name": "Design Sprint Masterclass (AJ&Smart)",
+          "type": "self-paced course",
+          "cost": "$497",
+          "time": "~20 hours",
+          "note": "If productizing design sprint facilitation. Jonathan Courtney's methodology is the most commercially proven sprint format. Worth it even if you adapt rather than copy the approach."
+        },
+        {
+          "name": "CXL A/B Testing Mastery",
+          "type": "self-paced course",
+          "cost": "$299/mo subscription (access within CXL membership)",
+          "time": "~30 hours",
+          "note": "Essential if productizing CRO-style audits. Teaches statistical rigour that separates a $3K audit from a $15K audit. Clients trust numbers."
+        },
+        {
+          "name": "Productize Yourself (Brian Casel)",
+          "type": "self-paced course + community",
+          "cost": "$297",
+          "time": "~15 hours",
+          "note": "Not UX-specific but the best course on the mechanics of productizing any service. Covers pricing, packaging, delivery systems, and client experience."
+        },
+        {
+          "name": "Baymard Institute Checkout Usability Guidelines",
+          "type": "research benchmark",
+          "cost": "$390/yr Premium access",
+          "time": "Ongoing reference",
+          "note": "Their 500+ parameter benchmark is the gold standard for e-commerce UX audits. If your niche is e-commerce, this single resource justifies $10K+ audit pricing because you are benchmarking against Fortune 500 data."
+        }
       ],
       "startup_costs": "$500-1,200/mo above your existing freelance tool costs. Main additions: audit tracking system (Airtable $20/mo), dashboard tool (Databox $59/mo or free Looker Studio), scheduling automation ($12/mo), and potentially a Baymard subscription ($390/yr) if doing e-commerce audits. The real investment is 40-80 hours building your audit framework, templates, and scoring rubric before your first paid delivery. That framework becomes the asset that generates recurring revenue.",
       "hours_per_week": "15-25 hours per productized engagement (audit: 15-25 hours over 2-3 weeks, sprint: 30-40 hours over 1-2 weeks). At full capacity, run 2-3 audits per month for $10-30K/mo. The key leverage: each delivery gets faster because your templates, checklist, and recommendation library compound. First audit takes 25 hours. By your tenth, it takes 15 hours for the same quality output.",
@@ -241,42 +547,138 @@
         "Launched a 'design subscription' at $3,500/mo inspired by DesignJoy. Got 2 clients in month 1. By month 2, both were submitting 10+ requests per week and expecting 24-hour turnarounds. The 'unlimited requests' promise nearly destroyed me. Switched to 'unlimited requests, 1 active task, 48-hour turnaround' and one client immediately cancelled. (Pattern: Unlimited Promise Burnout)",
         "Had a great productized audit running at $5K per delivery, averaging 3 per month. Then I decided to also offer design sprints, design subscriptions, and workshop facilitation. Tried to systematise all four simultaneously. Quality dropped, marketing got diluted, none of them reached full potential. Should have perfected one before adding another. (Pattern: Premature Product Line Extension)",
         "Delivered a beautiful 50-page audit report to a Series A startup. They loved it. Six months later, they had implemented exactly zero recommendations because their 3-person dev team was drowning in feature work. Started including an 'implementation sprint' upsell after every audit. Now 60% of audit clients buy the follow-on. (Pattern: Report-That-Sits-In-A-Drawer)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 7,
+        "mid": 13,
+        "high": 24
+      }
     },
     "3_to_4": {
       "rung_from": "productized",
       "rung_to": "content",
       "actions": [
-        {"text": "Start a YouTube channel or newsletter focused on UX process, not tools. Mizko built 100K+ subscribers showing real project walkthroughs, not Figma tutorials. The internet has 10,000 'how to use auto-layout' videos. It has very few 'how I ran a usability test that saved a company $200K' videos.", "courage": {"people": 5, "money": 1, "business_commitment": 3}},
-        {"text": "Pick ONE content platform and commit for 12 months. YouTube has the highest ceiling for UX education (Mizko, DesignCourse, Femke). LinkedIn works for B2B positioning and attracts hiring managers who commission freelance work. Newsletter/Substack for depth. Do not try all three simultaneously.", "courage": {"people": 5, "money": 0, "business_commitment": 3}},
-        {"text": "Create content from your productized work. Every UX audit generates content: 'The 5 most common onboarding mistakes I found this quarter across 8 SaaS products.' Anonymise client details, share the patterns. This is your unique advantage over non-practitioners who teach theory.", "courage": {"people": 5, "money": 0, "business_commitment": 2}},
-        {"text": "Publish case studies showing BEFORE metrics, your PROCESS, and AFTER metrics. '32% increase in trial-to-paid conversion after redesigning the onboarding flow' is content that sells itself. Sarah Doody built her entire platform on this process-first approach.", "courage": {"people": 5, "money": 0, "business_commitment": 3}},
-        {"text": "Build an email list from day one. Add a lead magnet to every piece of content: a free mini-audit checklist, a UX research template, a usability test script. Your email list is worth more than your follower count. Mizko's YouTube drove $3M+ in course revenue through his email funnel.", "courage": {"people": 5, "money": 1, "business_commitment": 2}},
-        {"text": "Share your frameworks, not just your opinions. Jonathan Courtney's 'Lightning Decision Jam' became a viral framework that positioned AJ&Smart as the design sprint authority. Create a reusable framework from your productized methodology and give it a name. Named frameworks spread faster than generic advice.", "courage": {"people": 5, "money": 0, "business_commitment": 3}}
+        {
+          "text": "Start a YouTube channel or newsletter focused on UX process, not tools. Mizko built 100K+ subscribers showing real project walkthroughs, not Figma tutorials. The internet has 10,000 'how to use auto-layout' videos. It has very few 'how I ran a usability test that saved a company $200K' videos.",
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Pick ONE content platform and commit for 12 months. YouTube has the highest ceiling for UX education (Mizko, DesignCourse, Femke). LinkedIn works for B2B positioning and attracts hiring managers who commission freelance work. Newsletter/Substack for depth. Do not try all three simultaneously.",
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Create content from your productized work. Every UX audit generates content: 'The 5 most common onboarding mistakes I found this quarter across 8 SaaS products.' Anonymise client details, share the patterns. This is your unique advantage over non-practitioners who teach theory.",
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Publish case studies showing BEFORE metrics, your PROCESS, and AFTER metrics. '32% increase in trial-to-paid conversion after redesigning the onboarding flow' is content that sells itself. Sarah Doody built her entire platform on this process-first approach.",
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build an email list from day one. Add a lead magnet to every piece of content: a free mini-audit checklist, a UX research template, a usability test script. Your email list is worth more than your follower count. Mizko's YouTube drove $3M+ in course revenue through his email funnel.",
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Share your frameworks, not just your opinions. Jonathan Courtney's 'Lightning Decision Jam' became a viral framework that positioned AJ&Smart as the design sprint authority. Create a reusable framework from your productized methodology and give it a name. Named frameworks spread faster than generic advice.",
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
+        }
       ],
-      "time_estimate": "6-12 months of consistent weekly content before it generates meaningful inbound leads. YouTube typically takes 50-100 videos to gain traction. Newsletter: 6 months to 1,000+ subscribers if promoted alongside existing client work. Mizko spent ~2 years building his YouTube presence before launching Designership. Femke built a following while employed full-time over 18 months. This is the longest transition on the ladder — there are no shortcuts.",
+      "time_estimate": "6-12 months of consistent weekly content before it generates meaningful inbound leads. YouTube typically takes 50-100 videos to gain traction. Newsletter: 6 months to 1,000+ subscribers if promoted alongside existing client work. Mizko spent ~2 years building his YouTube presence before launching Designership. Femke built a following while employed full-time over 18 months. This is the longest transition on the ladder \u2014 there are no shortcuts.",
       "common_mistakes": [
-        "Making Figma tutorial content. The market is saturated and AI tools are making production tutorials obsolete. Focus on UX thinking, research methodology, and business impact — things AI cannot teach and that position you as a strategist.",
-        "Waiting until you have 10K followers before monetising. Your first 500 email subscribers are worth more than 10K Instagram followers. Sell your productized service to your audience immediately — content and service feed each other.",
+        "Making Figma tutorial content. The market is saturated and AI tools are making production tutorials obsolete. Focus on UX thinking, research methodology, and business impact \u2014 things AI cannot teach and that position you as a strategist.",
+        "Waiting until you have 10K followers before monetising. Your first 500 email subscribers are worth more than 10K Instagram followers. Sell your productized service to your audience immediately \u2014 content and service feed each other.",
         "Sharing only polished outcomes. The most engaging UX content shows the messy reality: failed usability tests, designs that did not convert, stakeholder pushback. Authenticity builds trust faster than perfection.",
         "Not connecting content to your productized offering. Every piece of content should implicitly demonstrate why someone would hire you. End with a soft CTA, not a hard sell.",
         "Creating content for other designers instead of for potential clients. Designer followers do not hire you. Startup founders and product managers do. Unless you are consciously pivoting to education (the Mizko path), your content audience should be your client audience."
       ],
       "acquisition": "Content IS the acquisition strategy at this rung. Every video, post, or newsletter issue builds trust with potential buyers of your productized service and future digital products. The funnel: free content (YouTube/LinkedIn) attracts audience, lead magnet (free audit checklist) captures email, nurture sequence educates, productized service offer converts. At scale, premium clients arrive pre-sold having consumed 10+ pieces of your content. Jonathan Courtney's design sprint content drove AJ&Smart's entire $2.8M agency pipeline.",
-      "pricing": "Content itself does not generate significant direct revenue at this stage. YouTube ad revenue for a UX channel: $500-2,000/month at 50-100K subscribers. Sponsorships from design tools (Figma, Miro, Maze, Hotjar): $500-3,000/episode at scale. The real value is building the audience that purchases your digital products at the next rung and pre-selling your productized service to warm leads. Mizko: his YouTube channel drove $3M+ in course revenue — the content was the marketing, not the product.",
-      "unique_to_career": "UX designers have a massive content advantage over other design disciplines: data. Every project generates quantifiable before/after results. A graphic designer can show 'I made a logo.' A web developer can show 'I built a site.' A UX designer can show 'I increased conversion by 32% and reduced support tickets by 40%.' This is why UX content creators like Mizko and Sarah Doody can charge premium prices for education — they teach measurable impact, not subjective taste. Additionally, the constant evolution of UX tools and AI integration provides an endless stream of relevant content topics that keep your channel growing.",
+      "pricing": "Content itself does not generate significant direct revenue at this stage. YouTube ad revenue for a UX channel: $500-2,000/month at 50-100K subscribers. Sponsorships from design tools (Figma, Miro, Maze, Hotjar): $500-3,000/episode at scale. The real value is building the audience that purchases your digital products at the next rung and pre-selling your productized service to warm leads. Mizko: his YouTube channel drove $3M+ in course revenue \u2014 the content was the marketing, not the product.",
+      "unique_to_career": "UX designers have a massive content advantage over other design disciplines: data. Every project generates quantifiable before/after results. A graphic designer can show 'I made a logo.' A web developer can show 'I built a site.' A UX designer can show 'I increased conversion by 32% and reduced support tickets by 40%.' This is why UX content creators like Mizko and Sarah Doody can charge premium prices for education \u2014 they teach measurable impact, not subjective taste. Additionally, the constant evolution of UX tools and AI integration provides an endless stream of relevant content topics that keep your channel growing.",
       "tools": [
-        {"name": "YouTube Studio + TubeBuddy", "purpose": "Video publishing, SEO optimisation, keyword research, and A/B thumbnail testing for YouTube content", "cost": "YouTube Studio free, TubeBuddy $7.50/mo Pro", "when": "If YouTube is your chosen platform. TubeBuddy keyword research helps you find UX topics with search volume but low competition."},
-        {"name": "ConvertKit or Beehiiv", "purpose": "Email list management, automated sequences, and newsletter publishing for your audience", "cost": "ConvertKit free up to 1K subs then $29/mo, Beehiiv free up to 2.5K subs then $49/mo", "when": "From day one of content creation. The email list is worth more than any social platform following."},
-        {"name": "OBS Studio + Descript", "purpose": "Screen recording for walkthroughs and video editing with AI-powered transcript editing", "cost": "OBS free, Descript $24/mo Hobbyist", "when": "When producing video content. Descript's transcript-based editing cuts video production time by 60% compared to Premiere/Final Cut."},
-        {"name": "Canva or Figma for content assets", "purpose": "Thumbnails, social graphics, carousel posts, and lead magnet PDFs", "cost": "Canva $13/mo Pro, or use existing Figma subscription", "when": "From first post. Consistent visual branding across your content builds recognition faster than any other signal."},
-        {"name": "Typefully or Buffer", "purpose": "Scheduling and analytics for LinkedIn and Twitter/X posts to maintain consistent posting cadence", "cost": "Typefully $12/mo Creator, Buffer $6/mo Essentials", "when": "When posting 3+ times per week. Batch-creating a week of posts in one session and scheduling them prevents content gaps."}
+        {
+          "name": "YouTube Studio + TubeBuddy",
+          "purpose": "Video publishing, SEO optimisation, keyword research, and A/B thumbnail testing for YouTube content",
+          "cost": "YouTube Studio free, TubeBuddy $7.50/mo Pro",
+          "when": "If YouTube is your chosen platform. TubeBuddy keyword research helps you find UX topics with search volume but low competition."
+        },
+        {
+          "name": "ConvertKit or Beehiiv",
+          "purpose": "Email list management, automated sequences, and newsletter publishing for your audience",
+          "cost": "ConvertKit free up to 1K subs then $29/mo, Beehiiv free up to 2.5K subs then $49/mo",
+          "when": "From day one of content creation. The email list is worth more than any social platform following."
+        },
+        {
+          "name": "OBS Studio + Descript",
+          "purpose": "Screen recording for walkthroughs and video editing with AI-powered transcript editing",
+          "cost": "OBS free, Descript $24/mo Hobbyist",
+          "when": "When producing video content. Descript's transcript-based editing cuts video production time by 60% compared to Premiere/Final Cut."
+        },
+        {
+          "name": "Canva or Figma for content assets",
+          "purpose": "Thumbnails, social graphics, carousel posts, and lead magnet PDFs",
+          "cost": "Canva $13/mo Pro, or use existing Figma subscription",
+          "when": "From first post. Consistent visual branding across your content builds recognition faster than any other signal."
+        },
+        {
+          "name": "Typefully or Buffer",
+          "purpose": "Scheduling and analytics for LinkedIn and Twitter/X posts to maintain consistent posting cadence",
+          "cost": "Typefully $12/mo Creator, Buffer $6/mo Essentials",
+          "when": "When posting 3+ times per week. Batch-creating a week of posts in one session and scheduling them prevents content gaps."
+        }
       ],
       "education": [
-        {"name": "Ali Abdaal's Part-Time YouTuber Academy", "type": "cohort course", "cost": "$997", "time": "6 weeks live + community", "note": "Best investment if YouTube is your primary platform. Teaches the systems (scripting, filming, editing, SEO) that make consistent publishing sustainable. Not UX-specific but the production principles apply directly."},
-        {"name": "Ship 30 for 30 (Dickie Bush + Nicolas Cole)", "type": "cohort course", "cost": "$350", "time": "30 days intensive", "note": "Best for building a daily writing habit. Forces you to publish short-form content daily for 30 days. Many UX creators report this broke their 'perfectionism publishing block.'"},
-        {"name": "Newsletter Mastery (The Hustle / Morning Brew playbooks)", "type": "free resources + case studies", "cost": "Free", "time": "10-15 hours study", "note": "If newsletter is your chosen platform. Study how The Hustle grew to 1.5M subscribers. The frameworks for subject lines, open rates, and monetisation apply directly to UX newsletters."},
-        {"name": "Femke van Schoonhoven's YouTube channel", "type": "free content", "cost": "Free", "time": "Ongoing", "note": "The best case study of a working UX designer building a content presence alongside client work. Study her format, cadence, and how she converts viewers to course students."}
+        {
+          "name": "Ali Abdaal's Part-Time YouTuber Academy",
+          "type": "cohort course",
+          "cost": "$997",
+          "time": "6 weeks live + community",
+          "note": "Best investment if YouTube is your primary platform. Teaches the systems (scripting, filming, editing, SEO) that make consistent publishing sustainable. Not UX-specific but the production principles apply directly."
+        },
+        {
+          "name": "Ship 30 for 30 (Dickie Bush + Nicolas Cole)",
+          "type": "cohort course",
+          "cost": "$350",
+          "time": "30 days intensive",
+          "note": "Best for building a daily writing habit. Forces you to publish short-form content daily for 30 days. Many UX creators report this broke their 'perfectionism publishing block.'"
+        },
+        {
+          "name": "Newsletter Mastery (The Hustle / Morning Brew playbooks)",
+          "type": "free resources + case studies",
+          "cost": "Free",
+          "time": "10-15 hours study",
+          "note": "If newsletter is your chosen platform. Study how The Hustle grew to 1.5M subscribers. The frameworks for subject lines, open rates, and monetisation apply directly to UX newsletters."
+        },
+        {
+          "name": "Femke van Schoonhoven's YouTube channel",
+          "type": "free content",
+          "cost": "Free",
+          "time": "Ongoing",
+          "note": "The best case study of a working UX designer building a content presence alongside client work. Study her format, cadence, and how she converts viewers to course students."
+        }
       ],
       "startup_costs": "$100-300/mo above existing costs. Main additions: email platform ($0-49/mo), video editing tool ($24/mo), scheduling tool ($6-12/mo), and potentially a YouTube SEO tool ($7.50/mo). The real cost is time: expect 8-15 hours per week creating, editing, and publishing content alongside client work. First 6 months are essentially unpaid marketing work. Budget for a USB microphone ($80-150) and basic lighting ($50-100) if doing video.",
       "hours_per_week": "8-15 hours/week on content creation alongside client work. Breakdown: 3-5 hours researching and writing, 2-4 hours recording and editing (if video), 1-2 hours community engagement and responding to comments, 1-2 hours analytics review and optimisation. The trap: content can expand to fill all available time. Set a hard weekly hour cap and stick to it. Client work still pays the bills at this stage.",
@@ -286,18 +688,65 @@
         "Posted on LinkedIn, Twitter, YouTube, Instagram, and my blog simultaneously. Each platform got 1 mediocre post per week. After 6 months I had no traction anywhere. Dropped everything except LinkedIn, posted 5x/week there for 3 months, grew from 800 to 6,500 followers and landed 2 retainer clients from DMs. Focus wins. (Pattern: Platform Spray)",
         "Built my content audience of other UX designers. Had 8K LinkedIn followers, all designers. When I launched my productized audit service, zero of them needed an audit. They were my peers, not my clients. Had to rebuild my content strategy targeting product managers and startup founders from scratch. (Pattern: Wrong Audience Accumulation)",
         "Wrote a newsletter for 9 months. Published 38 issues. Had 340 subscribers. Never once included a call to action for my paid services because I was afraid of being 'salesy.' When I finally mentioned my audit service, 4 people booked within a week. I had been leaving money on the table for 9 months. (Pattern: CTA Avoidance)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 13,
+        "mid": 22,
+        "high": 36
+      }
     },
     "4_to_5": {
       "rung_from": "content",
       "rung_to": "digital_product",
       "actions": [
-        {"text": "Start with a low-ticket digital product ($29-97) based on your most popular content or most-used client deliverable. Best-performing UX digital products: Figma UI kits ($29-199), UX research template bundles ($47-97), usability test script packs ($27-47), design system starter kits ($97-497).", "courage": {"people": 3, "money": 1, "business_commitment": 2}},
-        {"text": "Create a comprehensive course teaching your UX methodology ($297-997). Mizko's Designership courses are $300 each and have generated $3M+ from 14K+ students (Google, Meta, Microsoft alumni). Sarah Doody's Career Strategy Lab is $3,300-3,600. The sweet spot for a first UX course is $297-497.", "courage": {"people": 4, "money": 2, "business_commitment": 3}},
-        {"text": "Sell Figma templates and component libraries on Gumroad (90% revenue share) or Creative Market (50% revenue share). Well-optimised Figma packs at $29-99 can generate $1,000-5,000/mo with an established audience. Most in-demand: SaaS dashboard kits, mobile app templates, design system component libraries, wireframe kits.", "courage": {"people": 4, "money": 1, "business_commitment": 2}},
-        {"text": "Package your productized audit framework as a self-serve digital product. 'The SaaS Onboarding Audit Kit: 50-point checklist + scoring rubric + recommendation templates' at $197-497 — clients who cannot afford your $5,000 audit can buy the DIY version. This creates a feeder funnel to your full-price audit service.", "courage": {"people": 4, "money": 2, "business_commitment": 3}},
-        {"text": "Build a cohort-based course if your audience is large enough (1,000+ email subscribers). Charge $500-2,000 per student for a 3-6 week live program. Sarah Doody's cohort-based Portfolio Sprint ($850) and Career Strategy Lab ($3,300-3,600) are the gold standard model. Dann Petty's Web Design Camp on Maven follows a similar approach.", "courage": {"people": 4, "money": 3, "business_commitment": 3}},
-        {"text": "Tier your products: free lead magnet (1 UX checklist) attracts email, low-ticket ($29-97 template pack) builds buyer relationship, mid-ticket ($297-497 self-paced course) captures the majority, high-ticket ($997-3,600 cohort or coaching) captures premium buyers. Each tier qualifies buyers for the next.", "courage": {"people": 4, "money": 3, "business_commitment": 3}}
+        {
+          "text": "Start with a low-ticket digital product ($29-97) based on your most popular content or most-used client deliverable. Best-performing UX digital products: Figma UI kits ($29-199), UX research template bundles ($47-97), usability test script packs ($27-47), design system starter kits ($97-497).",
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Create a comprehensive course teaching your UX methodology ($297-997). Mizko's Designership courses are $300 each and have generated $3M+ from 14K+ students (Google, Meta, Microsoft alumni). Sarah Doody's Career Strategy Lab is $3,300-3,600. The sweet spot for a first UX course is $297-497.",
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Sell Figma templates and component libraries on Gumroad (90% revenue share) or Creative Market (50% revenue share). Well-optimised Figma packs at $29-99 can generate $1,000-5,000/mo with an established audience. Most in-demand: SaaS dashboard kits, mobile app templates, design system component libraries, wireframe kits.",
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
+        },
+        {
+          "text": "Package your productized audit framework as a self-serve digital product. 'The SaaS Onboarding Audit Kit: 50-point checklist + scoring rubric + recommendation templates' at $197-497 \u2014 clients who cannot afford your $5,000 audit can buy the DIY version. This creates a feeder funnel to your full-price audit service.",
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build a cohort-based course if your audience is large enough (1,000+ email subscribers). Charge $500-2,000 per student for a 3-6 week live program. Sarah Doody's cohort-based Portfolio Sprint ($850) and Career Strategy Lab ($3,300-3,600) are the gold standard model. Dann Petty's Web Design Camp on Maven follows a similar approach.",
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Tier your products: free lead magnet (1 UX checklist) attracts email, low-ticket ($29-97 template pack) builds buyer relationship, mid-ticket ($297-497 self-paced course) captures the majority, high-ticket ($997-3,600 cohort or coaching) captures premium buyers. Each tier qualifies buyers for the next.",
+          "courage": {
+            "people": 4,
+            "money": 3,
+            "business_commitment": 3
+          }
+        }
       ],
       "time_estimate": "2-4 weeks to create a template pack or checklist product. 2-3 months to build a comprehensive course. 6-12 months to reach $3-10K/mo in product revenue. Mizko's Designership generated $3M+ over several years from 14K+ students. Dann Petty sells courses at $97-497 from his freelance practice. Top Gumroad sellers in UX report $10K-40K/mo but these are outliers with large audiences.",
       "common_mistakes": [
@@ -309,19 +758,68 @@
       ],
       "acquisition": "Your email list is your primary sales channel. Launch to email first (expect 2-5% conversion on a warm list), then optimise the evergreen sales page for organic and SEO traffic. YouTube tutorials that use your templates as examples drive passive sales. Partner with UX bootcamps and course platforms (Designlab, Springboard, CareerFoundry) to offer your templates as curriculum supplements. Affiliate partnerships with other UX creators expand reach without ad spend. Sarah Doody's Maven courses and free workshops serve as top-of-funnel for her $3,300+ programs.",
       "pricing": "Template packs: $29-199 (Gumroad/Creative Market). Research bundles: $47-97. DIY audit kits: $197-497. Self-paced courses: $297-997. Cohort courses: $500-3,600 (Sarah Doody's range). Premium bundles: $997-1,497 (Designership's all-in bundle). Revenue targets: $1-3K/mo from templates within 6 months, $3-10K/mo from courses within 12 months. The audit-kit-to-full-audit upsell is the highest-converting funnel because it pre-qualifies buyers who understand the value of UX analysis.",
-      "unique_to_career": "UX digital products have a unique advantage: they can target both designers AND non-designers. A Figma UI kit sells to designers. A 'How to Run Your First Usability Test' course sells to product managers, founders, and marketers. This dual audience is why UX education is a $3M+ business for Mizko and a multi-million business for NN/g. Your productized audit methodology, repackaged as a self-serve tool, serves both markets simultaneously. No other design discipline has this crossover — a graphic design course only sells to other designers.",
+      "unique_to_career": "UX digital products have a unique advantage: they can target both designers AND non-designers. A Figma UI kit sells to designers. A 'How to Run Your First Usability Test' course sells to product managers, founders, and marketers. This dual audience is why UX education is a $3M+ business for Mizko and a multi-million business for NN/g. Your productized audit methodology, repackaged as a self-serve tool, serves both markets simultaneously. No other design discipline has this crossover \u2014 a graphic design course only sells to other designers.",
       "tools": [
-        {"name": "Teachable, Kajabi, or Maven", "purpose": "Course hosting platform with payment processing, drip content, community, and student management", "cost": "Teachable $59/mo Basic, Kajabi $149/mo Basic, Maven $0 upfront + 10% revenue share", "when": "When launching your first paid course. Maven for cohort-based, Teachable for self-paced. Kajabi if you want all-in-one (course + email + landing pages)."},
-        {"name": "Gumroad or Lemon Squeezy", "purpose": "Digital product storefront for templates, kits, and low-ticket downloads with simple checkout", "cost": "Gumroad 10% per sale (no monthly fee), Lemon Squeezy 5% + 50c per sale", "when": "From first digital product. Gumroad is the fastest way to validate a template or kit. Zero upfront cost, pay only when you sell."},
-        {"name": "Circle or Skool", "purpose": "Community platform for cohort course students, ongoing discussion, and alumni network", "cost": "Circle $49/mo Basic, Skool $99/mo", "when": "When running a cohort course with 20+ students. Community increases course completion rates from ~15% (self-paced average) to 60%+ and justifies premium pricing."},
-        {"name": "Figma Community", "purpose": "Free distribution platform for UI kits and design system templates that drives traffic to paid versions", "cost": "Free", "when": "Immediately. Publish a free starter version of your paid template. Figma Community is the number one discovery channel for design templates."},
-        {"name": "Stripe + ThriveCart", "purpose": "Payment processing with order bumps, upsells, and subscription management for tiered product offerings", "cost": "Stripe 2.9% + 30c per transaction, ThriveCart $495 lifetime", "when": "When you outgrow Gumroad and want cart upsells. ThriveCart's one-time fee pays for itself within 3 months if you sell $3K+/mo in products."}
+        {
+          "name": "Teachable, Kajabi, or Maven",
+          "purpose": "Course hosting platform with payment processing, drip content, community, and student management",
+          "cost": "Teachable $59/mo Basic, Kajabi $149/mo Basic, Maven $0 upfront + 10% revenue share",
+          "when": "When launching your first paid course. Maven for cohort-based, Teachable for self-paced. Kajabi if you want all-in-one (course + email + landing pages)."
+        },
+        {
+          "name": "Gumroad or Lemon Squeezy",
+          "purpose": "Digital product storefront for templates, kits, and low-ticket downloads with simple checkout",
+          "cost": "Gumroad 10% per sale (no monthly fee), Lemon Squeezy 5% + 50c per sale",
+          "when": "From first digital product. Gumroad is the fastest way to validate a template or kit. Zero upfront cost, pay only when you sell."
+        },
+        {
+          "name": "Circle or Skool",
+          "purpose": "Community platform for cohort course students, ongoing discussion, and alumni network",
+          "cost": "Circle $49/mo Basic, Skool $99/mo",
+          "when": "When running a cohort course with 20+ students. Community increases course completion rates from ~15% (self-paced average) to 60%+ and justifies premium pricing."
+        },
+        {
+          "name": "Figma Community",
+          "purpose": "Free distribution platform for UI kits and design system templates that drives traffic to paid versions",
+          "cost": "Free",
+          "when": "Immediately. Publish a free starter version of your paid template. Figma Community is the number one discovery channel for design templates."
+        },
+        {
+          "name": "Stripe + ThriveCart",
+          "purpose": "Payment processing with order bumps, upsells, and subscription management for tiered product offerings",
+          "cost": "Stripe 2.9% + 30c per transaction, ThriveCart $495 lifetime",
+          "when": "When you outgrow Gumroad and want cart upsells. ThriveCart's one-time fee pays for itself within 3 months if you sell $3K+/mo in products."
+        }
       ],
       "education": [
-        {"name": "Creator MBA (Dickie Bush + Nicolas Cole)", "type": "self-paced course", "cost": "$997", "time": "~30 hours self-paced", "note": "Covers the full pipeline: audience building, product creation, launch sequences, and scaling. Not UX-specific but the digital product business model applies directly."},
-        {"name": "Wes Bos and Kent C. Dodds course-building case studies", "type": "free blog posts and podcasts", "cost": "Free", "time": "5-10 hours", "note": "Both built multi-million dollar course businesses in developer education. Their pricing, launch, and platform decisions translate directly to UX education. Study the business model, not just the content."},
-        {"name": "Build Your Portfolio Course (Sarah Doody's creation process)", "type": "case study", "cost": "Free (reverse-engineer her public funnel)", "time": "5 hours", "note": "Study how Sarah structured her $3,300+ program: free workshop funnel, cohort pricing, alumni testimonials, waitlist launches. This is the playbook for premium UX education products."},
-        {"name": "Figma template marketplace research", "type": "competitive research", "cost": "Free", "time": "3-5 hours", "note": "Study the top 20 paid Figma templates on Gumroad and Creative Market. Note pricing, preview quality, feature differentiation, and review themes. This tells you exactly what buyers value and what gaps exist."}
+        {
+          "name": "Creator MBA (Dickie Bush + Nicolas Cole)",
+          "type": "self-paced course",
+          "cost": "$997",
+          "time": "~30 hours self-paced",
+          "note": "Covers the full pipeline: audience building, product creation, launch sequences, and scaling. Not UX-specific but the digital product business model applies directly."
+        },
+        {
+          "name": "Wes Bos and Kent C. Dodds course-building case studies",
+          "type": "free blog posts and podcasts",
+          "cost": "Free",
+          "time": "5-10 hours",
+          "note": "Both built multi-million dollar course businesses in developer education. Their pricing, launch, and platform decisions translate directly to UX education. Study the business model, not just the content."
+        },
+        {
+          "name": "Build Your Portfolio Course (Sarah Doody's creation process)",
+          "type": "case study",
+          "cost": "Free (reverse-engineer her public funnel)",
+          "time": "5 hours",
+          "note": "Study how Sarah structured her $3,300+ program: free workshop funnel, cohort pricing, alumni testimonials, waitlist launches. This is the playbook for premium UX education products."
+        },
+        {
+          "name": "Figma template marketplace research",
+          "type": "competitive research",
+          "cost": "Free",
+          "time": "3-5 hours",
+          "note": "Study the top 20 paid Figma templates on Gumroad and Creative Market. Note pricing, preview quality, feature differentiation, and review themes. This tells you exactly what buyers value and what gaps exist."
+        }
       ],
       "startup_costs": "$200-800/mo depending on platform choices. Course platform ($59-149/mo), payment processing (2.9-10% per sale), community tool ($49-99/mo if cohort). One-time investments: ThriveCart ($495 lifetime) if doing high-volume sales. The major hidden cost is 80-200 hours creating the first comprehensive course. At your hourly rate that is $8K-40K in opportunity cost. Validate with a pre-sale or beta cohort before investing those hours.",
       "hours_per_week": "20-40 hours for initial product creation (spread over 2-3 months). 3-5 hours/week for maintenance, student support, and community management once launched. Launch weeks: 15-20 hours on marketing, email sequences, and live sessions. The goal is building assets that generate revenue with minimal ongoing time. A well-made self-paced course requires 1-2 hours/week of maintenance. A cohort course requires 10-15 hours/week during the cohort but zero between cohorts.",
@@ -331,45 +829,153 @@
         "Launched a Figma UI kit at $29 on Gumroad and got 150 sales in the first month. Felt great. Then realised I was competing with 10,000 other Figma kits and my sales dropped to 8/month by month 3. Switched to selling a 'UX Audit Kit for Product Managers' at $197. Fewer sales but 7x the revenue per customer and zero Figma-kit competition. (Pattern: Template Commodity Spiral)",
         "Priced my cohort course at $500 because I was nervous about charging more. Got 35 students. The workload of running live sessions, giving feedback, and managing a community for 35 people at $500 each was brutal. The next cohort I charged $1,500 and got 18 students. Same revenue, half the students, 3x the experience quality. (Pattern: Underpricing Volume Trap)",
         "Created a beautiful course landing page with an 8-minute video, 4,000 words of sales copy, 12 testimonials, and a FAQ section. Conversion rate: 0.8%. My friend launched a similar course with a plain Google Doc landing page and 3 student screenshots. Conversion rate: 3.2%. Turned out his audience was warmer because he had been building in public for 6 months. The audience matters more than the sales page. (Pattern: Sales Page Over-Investment)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 19,
+        "mid": 31,
+        "high": 48
+      }
     },
     "5_to_6": {
       "rung_from": "digital_product",
       "rung_to": "agency",
       "actions": [
-        {"text": "Only build an agency when you are consistently turning away project and retainer work AND have 3+ months of pipeline visibility. Mizko ran a 10-person agency generating $10M+ in billings (working with 80+ companies that raised $450M+ in VC) before pivoting to education. AJ&Smart peaked at $2.8M revenue with 21 people.", "courage": {"people": 3, "money": 4, "business_commitment": 4}},
-        {"text": "Start with the 'floating agency' model: 2-3 vetted senior UX contractors who can execute your methodology. Your first hire should be a senior UX designer, not a junior — UX requires research and strategic thinking that juniors cannot deliver independently. Test with 1 subcontracted project before committing to ongoing overhead.", "courage": {"people": 2, "money": 4, "business_commitment": 3}},
-        {"text": "Specialise the agency around your productized methodology. AJ&Smart became 'the design sprint agency.' Baymard became 'the e-commerce UX audit firm.' Mule Design ($6M/yr with 6-11 people) became 'the UX strategy and research firm.' Generic 'UX agency' is a race to the bottom against offshore teams at $20-40/hr.", "courage": {"people": 4, "money": 4, "business_commitment": 5}},
-        {"text": "Build separate roles: you handle sales, strategy, and quality review. Senior designers handle research and design execution. A project manager handles client communication and timelines. Never be the person doing all three simultaneously — that is a solo practice with contractors, not an agency.", "courage": {"people": 3, "money": 4, "business_commitment": 4}},
-        {"text": "Price agency work at $150-300/hr or $15,000-60,000 per project. Agency rates are 2-3x freelance rates because you are selling a team, methodology, and guarantee. Use value-based pricing: a UX research sprint for a Series B startup is worth $25,000-50,000 if it saves them from building the wrong product.", "courage": {"people": 3, "money": 5, "business_commitment": 4}},
-        {"text": "Maintain your content and digital products as the agency's inbound engine. The agency handles high-ticket custom work. The products handle mid-ticket self-serve. The content drives leads to both. This is the Mizko model: agency ($10M+ in design billings) funded the transition to education ($3M+ in courses).", "courage": {"people": 5, "money": 3, "business_commitment": 3}},
-        {"text": "Build recurring revenue as the agency's foundation. 60%+ of revenue should come from retainers and ongoing engagements, not one-off projects. This smooths cash flow and reduces the constant pressure of new business development. Mule Design's shift to research and strategy was driven by this recurring-revenue need.", "courage": {"people": 3, "money": 5, "business_commitment": 5}}
+        {
+          "text": "Only build an agency when you are consistently turning away project and retainer work AND have 3+ months of pipeline visibility. Mizko ran a 10-person agency generating $10M+ in billings (working with 80+ companies that raised $450M+ in VC) before pivoting to education. AJ&Smart peaked at $2.8M revenue with 21 people.",
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Start with the 'floating agency' model: 2-3 vetted senior UX contractors who can execute your methodology. Your first hire should be a senior UX designer, not a junior \u2014 UX requires research and strategic thinking that juniors cannot deliver independently. Test with 1 subcontracted project before committing to ongoing overhead.",
+          "courage": {
+            "people": 2,
+            "money": 4,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Specialise the agency around your productized methodology. AJ&Smart became 'the design sprint agency.' Baymard became 'the e-commerce UX audit firm.' Mule Design ($6M/yr with 6-11 people) became 'the UX strategy and research firm.' Generic 'UX agency' is a race to the bottom against offshore teams at $20-40/hr.",
+          "courage": {
+            "people": 4,
+            "money": 4,
+            "business_commitment": 5
+          }
+        },
+        {
+          "text": "Build separate roles: you handle sales, strategy, and quality review. Senior designers handle research and design execution. A project manager handles client communication and timelines. Never be the person doing all three simultaneously \u2014 that is a solo practice with contractors, not an agency.",
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Price agency work at $150-300/hr or $15,000-60,000 per project. Agency rates are 2-3x freelance rates because you are selling a team, methodology, and guarantee. Use value-based pricing: a UX research sprint for a Series B startup is worth $25,000-50,000 if it saves them from building the wrong product.",
+          "courage": {
+            "people": 3,
+            "money": 5,
+            "business_commitment": 4
+          }
+        },
+        {
+          "text": "Maintain your content and digital products as the agency's inbound engine. The agency handles high-ticket custom work. The products handle mid-ticket self-serve. The content drives leads to both. This is the Mizko model: agency ($10M+ in design billings) funded the transition to education ($3M+ in courses).",
+          "courage": {
+            "people": 5,
+            "money": 3,
+            "business_commitment": 3
+          }
+        },
+        {
+          "text": "Build recurring revenue as the agency's foundation. 60%+ of revenue should come from retainers and ongoing engagements, not one-off projects. This smooths cash flow and reduces the constant pressure of new business development. Mule Design's shift to research and strategy was driven by this recurring-revenue need.",
+          "courage": {
+            "people": 3,
+            "money": 5,
+            "business_commitment": 5
+          }
+        }
       ],
       "time_estimate": "12-24 months from first subcontractor to a functioning 3-5 person agency. First year revenue: $200K-800K depending on positioning and niche. Expect 20-50% profit margins in year 1 (gross margins 50-70% with subcontractors, 30-50% with employees). AJ&Smart grew to $2.8M over ~6 years. Mule Design operates at $6M/yr with 6-11 people. The methodology-branded agency model (Baymard, AJ&Smart, NN/g) is the highest-revenue path.",
       "common_mistakes": [
         "Hiring junior UX designers to save money. UX work requires experienced researchers and strategists. A junior designer can execute UI in Figma but cannot run a stakeholder interview, synthesise user research, or push back on a product decision. Your agency's reputation depends on senior thinking. AI tools amplify seniors but cannot replace the judgment juniors lack.",
-        "Becoming the bottleneck. If every project requires your direct involvement in research, design, AND client management, you have created a job, not an agency. The methodology documentation from Rung 3 is what makes delegation possible — if you skipped it, go back.",
+        "Becoming the bottleneck. If every project requires your direct involvement in research, design, AND client management, you have created a job, not an agency. The methodology documentation from Rung 3 is what makes delegation possible \u2014 if you skipped it, go back.",
         "Taking any client who can pay. At agency scale, bad-fit clients cost more than they pay (scope creep, revision cycles, team morale damage). Qualify hard: do they value research? Do they have a budget for implementation? Will they act on recommendations?",
         "Competing on price with offshore UX agencies. India/Eastern Europe agencies charge $20-40/hr for UX work. You cannot compete on price. Compete on methodology, niche expertise, and business impact. Superside charges $15,000+/mo by positioning on enterprise-grade quality, not hourly rates.",
         "Not building a methodology brand. 'We do UX design' is a commodity. 'We run the [Your Name] Conversion Sprint' is a methodology. AJ&Smart's entire $20M+ education business grew from owning the 'Design Sprint' methodology in the market. Baymard's 500+ parameter framework IS their business.",
-        "Ignoring profitability. Agency revenue is vanity, profit is sanity. A $500K agency with 40% margins ($200K profit) is better than a $2M agency with 10% margins ($200K profit). Stay lean. AJ&Smart's $1.45M revenue decline in 2023 came from non-core ventures — the core design sprint business remained healthy."
+        "Ignoring profitability. Agency revenue is vanity, profit is sanity. A $500K agency with 40% margins ($200K profit) is better than a $2M agency with 10% margins ($200K profit). Stay lean. AJ&Smart's $1.45M revenue decline in 2023 came from non-core ventures \u2014 the core design sprint business remained healthy."
       ],
       "acquisition": "At agency scale, inbound from your content and reputation is the primary channel. Speaking at industry conferences (UX conferences, SaaS events, startup summits) positions you as the authority in your niche. Referrals from past clients and partner agencies (dev shops, marketing agencies) provide the highest-quality leads. LinkedIn outbound targeting VP Product/CPO at companies in your vertical niche. Case studies showing revenue impact (not design screenshots) are your best sales collateral. The content-to-agency flywheel is self-reinforcing: content builds reputation, reputation attracts premium clients, premium case studies create better content.",
       "pricing": "Agency project rates: $15,000-60,000 per engagement. UX research sprint: $25,000-50,000 (4-8 weeks). Design sprint facilitation: $10,000-25,000 (team of 2-3). Ongoing agency retainers: $5,000-20,000/mo. Enterprise UX audits: $15,000-75,000 (Baymard/NN/g tier). Agency hourly rate: $150-300/hr. Revenue targets: Year 1 $200-800K, Year 2-3 $800K-2M, Established $2-6M (AJ&Smart/Mule Design tier). The methodology premium adds 50-100% over generic agency rates.",
-      "unique_to_career": "UX agencies have a unique scaling advantage: methodology. A graphic design agency scales by hiring more designers. A web development agency scales by adding more developers. A UX agency scales by codifying a research and design methodology that multiple people can execute consistently. This is why AJ&Smart ($2.8M from design sprints), Baymard (71% of Fortune 500 from UX audits), Mule Design ($6M/yr from UX strategy), and NN/g ($60K+ per audit) are the highest-earning UX businesses — they own a methodology, not just a team. Build your agency around a named, documented, repeatable process that clients buy because of the methodology, not because of you personally. The methodology is the asset that survives if you step back.",
+      "unique_to_career": "UX agencies have a unique scaling advantage: methodology. A graphic design agency scales by hiring more designers. A web development agency scales by adding more developers. A UX agency scales by codifying a research and design methodology that multiple people can execute consistently. This is why AJ&Smart ($2.8M from design sprints), Baymard (71% of Fortune 500 from UX audits), Mule Design ($6M/yr from UX strategy), and NN/g ($60K+ per audit) are the highest-earning UX businesses \u2014 they own a methodology, not just a team. Build your agency around a named, documented, repeatable process that clients buy because of the methodology, not because of you personally. The methodology is the asset that survives if you step back.",
       "tools": [
-        {"name": "Figma Organisation plan", "purpose": "Centralised design system, shared libraries across client projects, team permissions, and usage analytics", "cost": "$45/editor/mo Organisation plan", "when": "From day one of agency. The Organisation plan is non-negotiable for multi-designer teams: shared libraries, branching, and analytics."},
-        {"name": "Linear or Shortcut", "purpose": "Project management with sprint planning, workload visibility, and client-facing status boards", "cost": "Linear $8/user/mo, Shortcut $8.50/user/mo", "when": "Before hiring your first contractor. If you manage projects in Slack threads, deliverables will slip through the cracks within 2 weeks."},
-        {"name": "Harvest + Forecast", "purpose": "Time tracking, profitability reporting per project, and resource capacity planning across the team", "cost": "Harvest $11/user/mo, Forecast $5/user/mo (bundled)", "when": "When running 3+ concurrent client engagements. Without time tracking, you will not know which clients are profitable until it is too late."},
-        {"name": "Dovetail or EnjoyHQ", "purpose": "Centralised research repository for the team to tag, search, and synthesise insights across all client projects", "cost": "Dovetail $29/user/mo Starter, EnjoyHQ custom pricing", "when": "When your team runs 3+ research sprints per quarter. Cross-client patterns become your agency's proprietary insights and thought leadership."},
-        {"name": "Pitch or Google Slides", "purpose": "Client proposal and case study deck templates that any team member can customise per prospect", "cost": "Pitch free for teams up to 2, $8/user/mo Pro. Google Slides free.", "when": "When your close rate matters. A templated proposal deck that takes 30 minutes to customise per prospect (instead of 4 hours custom) is the difference between scaling sales and being bottlenecked by proposals."},
-        {"name": "HubSpot CRM or Pipedrive", "purpose": "Sales pipeline management, proposal tracking, and client relationship history", "cost": "HubSpot free CRM (paid starts at $20/mo), Pipedrive $14/user/mo", "when": "When you have 5+ active prospects at any given time. Without a CRM, you will forget follow-ups and leak revenue from your pipeline."}
+        {
+          "name": "Figma Organisation plan",
+          "purpose": "Centralised design system, shared libraries across client projects, team permissions, and usage analytics",
+          "cost": "$45/editor/mo Organisation plan",
+          "when": "From day one of agency. The Organisation plan is non-negotiable for multi-designer teams: shared libraries, branching, and analytics."
+        },
+        {
+          "name": "Linear or Shortcut",
+          "purpose": "Project management with sprint planning, workload visibility, and client-facing status boards",
+          "cost": "Linear $8/user/mo, Shortcut $8.50/user/mo",
+          "when": "Before hiring your first contractor. If you manage projects in Slack threads, deliverables will slip through the cracks within 2 weeks."
+        },
+        {
+          "name": "Harvest + Forecast",
+          "purpose": "Time tracking, profitability reporting per project, and resource capacity planning across the team",
+          "cost": "Harvest $11/user/mo, Forecast $5/user/mo (bundled)",
+          "when": "When running 3+ concurrent client engagements. Without time tracking, you will not know which clients are profitable until it is too late."
+        },
+        {
+          "name": "Dovetail or EnjoyHQ",
+          "purpose": "Centralised research repository for the team to tag, search, and synthesise insights across all client projects",
+          "cost": "Dovetail $29/user/mo Starter, EnjoyHQ custom pricing",
+          "when": "When your team runs 3+ research sprints per quarter. Cross-client patterns become your agency's proprietary insights and thought leadership."
+        },
+        {
+          "name": "Pitch or Google Slides",
+          "purpose": "Client proposal and case study deck templates that any team member can customise per prospect",
+          "cost": "Pitch free for teams up to 2, $8/user/mo Pro. Google Slides free.",
+          "when": "When your close rate matters. A templated proposal deck that takes 30 minutes to customise per prospect (instead of 4 hours custom) is the difference between scaling sales and being bottlenecked by proposals."
+        },
+        {
+          "name": "HubSpot CRM or Pipedrive",
+          "purpose": "Sales pipeline management, proposal tracking, and client relationship history",
+          "cost": "HubSpot free CRM (paid starts at $20/mo), Pipedrive $14/user/mo",
+          "when": "When you have 5+ active prospects at any given time. Without a CRM, you will forget follow-ups and leak revenue from your pipeline."
+        }
       ],
       "education": [
-        {"name": "The E-Myth Revisited (Michael Gerber)", "type": "book", "cost": "$15", "time": "8 hours reading", "note": "The foundational text on building a business that runs without you. The 'work ON the business not IN it' principle is the single most important shift from freelancer to agency owner."},
-        {"name": "Built to Sell (John Warrillow)", "type": "book", "cost": "$15", "time": "6 hours reading", "note": "How to build a service business that could be sold. The key insight for UX agencies: specialise, productize, and document your methodology until the business does not depend on you personally."},
-        {"name": "Bureau of Digital community and events", "type": "community + conferences", "cost": "$500-2,000/yr for events", "time": "Ongoing", "note": "The best community specifically for digital agency owners. Peer groups, workshops on pricing, hiring, and operations. Worth it for the peer network alone, most agency problems have been solved by someone in this room."},
-        {"name": "AJ&Smart and Mule Design public retrospectives", "type": "free blog posts and talks", "cost": "Free", "time": "10-15 hours", "note": "AJ&Smart publicly shared their revenue decline from $2.8M to $1.35M and what caused it (non-core ventures). Mule Design shares operational philosophy. These are free MBA-level case studies in UX agency management."}
+        {
+          "name": "The E-Myth Revisited (Michael Gerber)",
+          "type": "book",
+          "cost": "$15",
+          "time": "8 hours reading",
+          "note": "The foundational text on building a business that runs without you. The 'work ON the business not IN it' principle is the single most important shift from freelancer to agency owner."
+        },
+        {
+          "name": "Built to Sell (John Warrillow)",
+          "type": "book",
+          "cost": "$15",
+          "time": "6 hours reading",
+          "note": "How to build a service business that could be sold. The key insight for UX agencies: specialise, productize, and document your methodology until the business does not depend on you personally."
+        },
+        {
+          "name": "Bureau of Digital community and events",
+          "type": "community + conferences",
+          "cost": "$500-2,000/yr for events",
+          "time": "Ongoing",
+          "note": "The best community specifically for digital agency owners. Peer groups, workshops on pricing, hiring, and operations. Worth it for the peer network alone, most agency problems have been solved by someone in this room."
+        },
+        {
+          "name": "AJ&Smart and Mule Design public retrospectives",
+          "type": "free blog posts and talks",
+          "cost": "Free",
+          "time": "10-15 hours",
+          "note": "AJ&Smart publicly shared their revenue decline from $2.8M to $1.35M and what caused it (non-core ventures). Mule Design shares operational philosophy. These are free MBA-level case studies in UX agency management."
+        }
       ],
       "startup_costs": "$2,000-5,000/mo in overhead before revenue. Team tools ($500-1,000/mo for Figma Org, Linear, Harvest, CRM), contractor payments (your biggest cost: a senior UX contractor costs $80-150/hr, budget $5-10K/mo for one reliable senior), insurance ($200-400/mo professional liability), legal ($1,500-3,000 for agency contracts and MSA templates, one-time). Cash reserve needed: 3-6 months of operating expenses ($6,000-30,000) before first agency revenue. This is significantly more capital than any previous rung.",
       "hours_per_week": "50-60 hours/week in year 1. Breakdown: 15-20 hours on sales, proposals, and client relationships. 10-15 hours on project oversight and quality review. 10-15 hours on team management, hiring, and operations. 5-10 hours on content, thought leadership, and business development. The critical shift: your billable hours drop to near zero. If you are still designing 20+ hours/week, you have created a job with employees, not an agency. Delegate design execution. Your time is worth more on sales and strategy.",
@@ -380,7 +986,12 @@
         "Tried to run a 'full-service UX agency' doing research, design, design systems, facilitation, and usability testing. We were mediocre at everything. Lost 3 pitches in a row to agencies that did one thing brilliantly. Repositioned as a 'SaaS onboarding and activation agency' and won the next 4 pitches against larger competitors because we could speak deeper to the specific problem. (Pattern: Full-Service Mediocrity)",
         "Kept doing design work myself because 'nobody does it as well as I do.' After 14 months I was billing 25 hours/week personally, reviewing team work for 10 hours/week, and spending 5 hours on sales. We hit a revenue ceiling at $35K/mo because I was the bottleneck for every project. Forced myself to stop designing entirely for 30 days. Revenue dropped 10% that month but then grew 40% over the next quarter because I could finally focus on sales and partnerships. (Pattern: Founder-Designer Bottleneck)",
         "Competed for a $60K project against an offshore agency quoting $12K. We lost. Competed for the next 3 similar projects and lost all of them on price. Then I stopped responding to RFPs and only pursued inbound leads from our content and referrals. Win rate went from 15% to 55% because inbound prospects already valued our methodology and were not comparison-shopping on price. (Pattern: RFP Price Race)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 31,
+        "mid": 49,
+        "high": 72
+      }
     }
   }
 }

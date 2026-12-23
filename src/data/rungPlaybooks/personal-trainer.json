@@ -47,27 +47,51 @@
       "actions": [
         {
           "text": "Get certified (NASM, ACE, or ISSA -- $500-1,700). NASM CPT is the most widely recognized with 1.4M+ certified globally. This is the entry ticket. Most gyms will not hire you without one, and most clients expect it.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Get hired at a commercial gym (Equinox, LA Fitness, Anytime Fitness, local boutique). This is NOT the goal -- it is the launchpad. The gym gives you a stream of prospects walking through the door, inductions handed to you, and zero marketing cost. Joe Wicks, Kayla Itsines, and Tony Horton all started here.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Train 20+ clients and document every transformation with before/after photos (with permission). Unlike tutoring or therapy, PT results are VISIBLE. These photos become your portfolio and your most powerful marketing asset. Kayla Itsines' entire $400M business started from posting client transformation photos on Instagram.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build your personal brand on Instagram and TikTok while employed. Post 3-5 form correction videos, quick workout tips, and client wins per week. This costs nothing and builds an audience that follows YOU, not the gym. Joe Wicks broke through with 15-second recipe and workout clips.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Start taking private clients outside gym hours -- at their home, in a park, or at an independent studio. Charge 20-30% more than your gym rate since you keep 100%. This is the bridge: employed income covers your base, private clients prove demand for YOU specifically.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Once you have 15+ consistent private clients, leave the gym. Secure independent training space: rent gym floor ($20-80/hr or $800-3,000/mo sublease), train at client homes, or run outdoor boot camps. You now keep your full rate instead of the gym's 40-60% cut.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "3-6 months from certification to first private clients outside the gym. 12-18 months to build to 15+ consistent independent clients generating $3-6K/month. Kayla Itsines went from gym floor to park boot camps within a year. Joe Wicks spent 2-3 years as a struggling independent PT before his content took off.",
@@ -153,7 +177,12 @@
         "Trainer competed on price, offering $30/session when the area average was $60. Attracted bargain-hunting clients who cancelled frequently, haggled constantly, and never committed to packages. Worked twice the sessions for the same income and burned out physically. (Pattern: race to the bottom -- underpricing attracts uncommitted clients and destroys your body faster because you need double the volume)",
         "Experienced trainer with 20+ loyal clients never created an online presence. When a new gym opened nearby with trendy equipment and social media savvy trainers, clients slowly migrated. No content library or email list meant no way to win them back or attract replacements. (Pattern: invisible expertise -- being great in person but having zero digital footprint means one competitive threat can wipe out years of relationship building)",
         "Trainer tried to serve everyone: weight loss, powerlifting, rehab, seniors, athletes, prenatal. Never built a reputation for anything specific. Lost every specialist enquiry to a niche trainer and competed only on convenience and price for generalist clients. (Pattern: niche avoidance -- refusing to specialise means you are everyone's backup option and nobody's first choice)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 6,
+        "mid": 12,
+        "high": 18
+      }
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -161,27 +190,51 @@
       "actions": [
         {
           "text": "Stop selling individual sessions and start selling outcomes. Package 12-24 sessions into a named transformation program: '12-Week Body Recomposition' ($1,500-2,500) or '90-Day Strength Foundation' ($1,200-1,800). The name signals a result, not a time block. Jeff Nippard sells his Nippard Training System at $297 as a structured program, not a collection of random workouts.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Add online coaching as a parallel revenue stream. Use platforms like Trainerize, TrueCoach, or FitBudd to deliver custom programming, video form checks, and weekly check-ins at $150-500/month. Jonathan Goodman's PTDC teaches that 5-30 online clients at $100-500/month is the sweet spot for a solo trainer.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a diagnostic assessment (body composition scan, movement screen, lifestyle questionnaire) that positions you as a practitioner who prescribes a plan, not a trainer who counts reps. This justifies premium pricing because clients are buying your expertise, not your time.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Include supplementary materials in every package: workout tracking sheets, nutrition guidelines, progress photo protocols, and educational content explaining the WHY behind each phase. This increases perceived value and differentiates you from drop-in-session trainers.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Require upfront payment or deposits (50% upfront, 50% at week 6). Package buyers commit harder, show up more consistently, get better results, and generate better transformation photos. The results feed your marketing for the next round of clients.",
-          "courage": { "people": 1, "money": 3, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 3,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Layer in semi-private training (2-4 clients at once) at 60-70% of your 1:1 rate per person. Revenue per hour jumps 2-3x. Semi-private works especially well for PT because clients can share equipment and rotate through circuits while you coach form individually.",
-          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you are repeating the same first 4-6 weeks of programming with every new client. That repeated structure IS your package. Scott Laidler built his online coaching practice to GBP 235/month per client over 15 years of refining his method. Rosie Moore charges $385/month for accountability coaching packages.",
@@ -271,7 +324,12 @@
         "Online coaching trainer took on 40 clients at $150/month because the revenue looked great on paper. Could not keep up with weekly check-ins, program adjustments, and form reviews. Response times slipped from 24 hours to 5 days. Clients churned at 30%/month. Net revenue dropped below when they had 15 well-served clients. (Pattern: volume over quality -- scaling online coaching past your delivery capacity destroys retention faster than it builds revenue)",
         "Trainer offered unlimited messaging access as part of their package. Clients texted at all hours asking about food choices, supplement questions, and workout modifications. Trainer was 'working' 14 hours a day but only training 5 hours. Burned out in 4 months. (Pattern: no boundary packaging -- including unlimited access without defining response windows and scope creates a 24/7 job that pays for 20 hours)",
         "Trainer built beautiful packages with detailed PDFs, branded templates, and nutrition guides but never collected transformation photos or measurable data. After 6 months of packages, had zero case studies to market the next round. Each new package required the same cold-start marketing effort. (Pattern: delivery without documentation -- doing great work but failing to capture the proof that sells the next client)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 9,
+        "mid": 16,
+        "high": 24
+      }
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -279,27 +337,51 @@
       "actions": [
         {
           "text": "Take your proven 1:1 package curriculum and adapt it for groups of 8-20 participants. The content stays the same; the delivery shifts from personalised to cohort-based. '6-Week Summer Shred Challenge' at $297/person x 20 people = $5,940 per cohort vs $2,000 for a single 1:1 package. Kayla Itsines' BBG guides were essentially group programs sold at $52/person to millions.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Run your first group challenge as a beta at 40-50% price to validate the format and collect transformation testimonials. Record all sessions. These recordings become content (Rung 4) and the seed for your digital program (Rung 5). Shaun T's Insanity and Tony Horton's P90X were essentially recorded group workout programs.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Structure each group session with instruction (10 min), workout (35-40 min), and cool-down/Q&A (10 min). Unlike tutoring groups (which cap at 4-8), fitness groups SCALE better because the workout is the same for everyone with modifications for fitness levels. Bootcamps of 15-30 people are standard.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a cohort calendar tied to seasonal motivation: 'January New Year Challenge,' 'Summer Body Boot Camp,' 'Wedding Season Prep.' Seasonal framing creates urgency and repeat demand every quarter.",
-          "courage": { "people": 3, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Add a community component between sessions: a WhatsApp or Facebook group where participants share food photos, workout selfies, and progress updates. The social accountability and peer motivation dramatically increase completion rates and results, which feeds your marketing.",
-          "courage": { "people": 3, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Keep offering 1:1 coaching at a premium (3-5x the per-head group price) for clients who want personalised attention. The group program becomes your volume play; 1:1 becomes your premium play. This dual-track model is how most successful PT businesses operate at scale.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "2-4 months to design, beta test, and launch first group cohort. Most PTs can run 4-6 cohorts per year (each lasting 4-8 weeks), with each cohort generating $3-10K depending on group size and pricing. Kayla Itsines went from park boot camps (group programs) to BBG PDF sales within 2 years. Megan Roup's Sculpt Society and Anna Kaiser's AKT both started as group class formats before scaling digitally.",
@@ -383,7 +465,12 @@
         "Trainer ran online group challenges on Zoom but treated them like 1:1 sessions -- trying to correct every participant's form in real time, pausing the workout for individual questions, running 20 minutes over time. Participants felt frustrated by the stop-start pace and preferred following along with a recorded video. (Pattern: 1:1 delivery in group packaging -- not redesigning the session format for group dynamics where flow, energy, and modification tiers matter more than individual correction)",
         "Trainer built a thriving 20-person boot camp in a local park but never recorded sessions, never took transformation photos, and never asked participants to share on social media. After 2 successful cohorts, demand plateaued at the same 15-20 local people. No digital content meant no way to reach people outside walking distance. (Pattern: local ceiling -- running excellent in-person groups without creating any digital assets that extend reach beyond your immediate geography)",
         "Trainer priced their 4-week challenge at $47 to 'get lots of people in the door.' Got 60 sign-ups and could not manage the community, respond to questions, or track progress. Completion rate was 25%. Transformation results were poor. The low-commitment price attracted low-commitment participants. (Pattern: underpricing attracts undertrained clients -- pricing too low fills your cohort with people who are not invested enough to do the work, which produces poor results, which makes marketing the next cohort harder)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 11,
+        "mid": 20,
+        "high": 28
+      }
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -391,27 +478,51 @@
       "actions": [
         {
           "text": "Pick one primary platform (YouTube or Instagram Reels/TikTok) and publish 3-5 videos per week. Every client question is a content topic: 'Is cardio killing your gains?', 'The exercise you are doing wrong,' 'What I eat in a day to stay lean.' Jeff Cavaliere built Athlean-X to 14M+ subscribers by answering exactly these questions with science-backed content.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Repurpose your group program content into polished standalone videos. You already have the material from Rung 3. Film your best workout demonstrations, exercise breakdowns, and coaching cues as standalone content pieces. This is not extra work; it is repackaging.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a lead magnet: a free workout PDF, meal plan template, or '7-Day Challenge' that requires email signup. Build your email list from day one. Jeff Cavaliere's email list drives the majority of Athlean-X program sales. Joe Wicks' email list powered his cookbook launches.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Focus on searchable, evergreen content: 'How to bench press correctly,' 'Best exercises for lower back pain,' 'Full body workout no equipment.' Fitness content is searched more than discovered on feeds, making YouTube SEO especially powerful for PTs.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Use transformation photos and client stories as content pillars. 'How my client lost 20kg in 16 weeks -- the full breakdown' performs well because it combines proof with education. This content type is unique to PT and converts viewers to program buyers at high rates.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Collaborate with other fitness creators in adjacent niches. If you specialise in strength training, partner with a nutrition expert or a flexibility coach for cross-promotion. Guest on health and wellness podcasts where your target audience already listens.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "6-18 months of consistent publishing to reach 10,000+ followers and meaningful inbound leads. YouTube fitness channels grow steadily because content is evergreen and searchable. Jeff Nippard grew from a few thousand to 1M+ subscribers over 3 years (2015-2018). Joe Wicks spent 2+ years building his Instagram presence before his content business took off. Cavaliere built Athlean-X over a decade into a $30M+/year business.",
@@ -458,7 +569,7 @@
         },
         {
           "name": "Notion or Airtable content calendar",
-          "purpose": "Plan content topics, track publishing schedule, map content to funnel stages (awareness → lead magnet → paid product). Consistency requires a system",
+          "purpose": "Plan content topics, track publishing schedule, map content to funnel stages (awareness \u2192 lead magnet \u2192 paid product). Consistency requires a system",
           "cost": "Free to $10/month",
           "when": "When you commit to 3-5 videos per week. Without a calendar, consistency breaks down within 4-6 weeks."
         }
@@ -501,7 +612,12 @@
         "Trainer filmed themselves doing workouts with zero talking, zero explanation, and no on-screen text. Videos looked like security camera footage of someone exercising. Views were 20-50 per video. Meanwhile a less experienced trainer with engaging commentary, text overlays, and personality was getting 50K views on the same exercise. (Pattern: expertise without entertainment -- being a great trainer and being a great content creator are different skills. The camera demands energy, structure, and visual storytelling that the gym floor does not.)",
         "Trainer built 25K YouTube subscribers but never created a lead magnet, email list, or paid product. Earned $200/month in ad revenue. When they finally launched a $297 program, only 12 people bought because there was no email list to launch to and YouTube notifications reach 10-20% of subscribers. (Pattern: audience without assets -- building followers without building an email list and product pipeline means you have attention but no way to monetise it beyond ad pennies.)",
         "Trainer posted exclusively on Instagram Reels, got 100K followers, then Instagram changed its algorithm to favour longer content. Reach dropped 70% overnight. The trainer had no YouTube presence, no email list, and no website. Had to rebuild audience reach from scratch on a new format. (Pattern: single-platform dependency -- building your entire content business on one platform is building on rented land. One algorithm shift and you are homeless.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 17,
+        "mid": 29,
+        "high": 46
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -509,36 +625,60 @@
       "actions": [
         {
           "text": "Build or launch a subscription fitness app/platform ($9.99-29.99/month) that combines your workout programs, nutrition guidance, and community. Use existing platforms (Trainerize, Playbook, TrueCoach) or build custom. Kayla Itsines' Sweat app ($19.99/month) reached 450K+ paying subscribers. Jeff Cavaliere's Athlean-X memberships ($20-50/month tiers) generate 70% of his revenue.",
-          "courage": { "people": 5, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 5,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Seed the platform with your existing program library. You already have group program workouts (Rung 3) and content (Rung 4). Package them behind a paywall with live weekly workouts and community access as the differentiator. Sweat launched with BBG content Kayla had already created.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Offer tiered access: $9.99/month for workout library only, $19.99/month for workouts + nutrition + community, $49.99/month for everything + monthly live Q&A with you. Let members self-select their level of access.",
-          "courage": { "people": 5, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Launch to your email list first. Even 2,000 email subscribers can produce 100-200 founding members at $19.99/month = $2,000-4,000/month recurring. Joe Wicks launched The Body Coach App to his existing audience and hit 130,000+ paying subscribers in the first year.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create monthly content drops: new workout programs, seasonal challenges, nutrition updates, and guest trainer sessions to reduce churn. The app must feel alive and evolving. Sweat added new trainers (Kelsey Wells, Chontel Duncan) beyond Kayla to increase retention.",
-          "courage": { "people": 5, "money": 1, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 1,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Consider adding a physical community element: a private Facebook group or Discord for accountability partners, form check videos, and Q&A. The social layer increases retention because members feel connected to each other, not just to you.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         }
       ],
-      "time_estimate": "3-6 months to launch after building an audience of 5,000+ email subscribers or 50,000+ social followers. Reaching $10K/month recurring typically takes 6-18 months of active membership building. Kayla Itsines took 3 years from BBG PDF to Sweat app launch ($19.99/month → $100M+ ARR at peak). Joe Wicks' The Body Coach App reached GBP 25M ARR within 2 years of launch. Centr (Chris Hemsworth) grew to 700K subscribers post-acquisition.",
+      "time_estimate": "3-6 months to launch after building an audience of 5,000+ email subscribers or 50,000+ social followers. Reaching $10K/month recurring typically takes 6-18 months of active membership building. Kayla Itsines took 3 years from BBG PDF to Sweat app launch ($19.99/month \u2192 $100M+ ARR at peak). Joe Wicks' The Body Coach App reached GBP 25M ARR within 2 years of launch. Centr (Chris Hemsworth) grew to 700K subscribers post-acquisition.",
       "common_mistakes": [
         "Launching a membership before having an audience to seed it. You need at least 5,000-10,000 email subscribers or a highly engaged social audience to have enough founding members to create momentum. Launching to crickets kills the product.",
         "Making the app purely a workout library with no live or community element. A static video library is a course, not a membership. The live workouts, community accountability, and ongoing programming updates are what prevent members from cancelling after month 2.",
         "Trying to build the tech platform yourself. Use existing fitness platforms (Trainerize, Playbook, Everfit) or app builders (Glide, Adalo) unless you have $500K+ to invest in custom development. Kayla's Sweat was custom-built, but she had $17M/year in revenue before investing in it.",
         "Pricing too low out of imposter syndrome. $9.99/month for unlimited access to a proven trainer's programming, nutrition guidance, and community is a steal. Start at $14.99-19.99/month and test up. Sweat charges $19.99/month. Centr charges up to $29.99/month.",
-        "Not having a clear new-member journey that shows people what to do first. Without onboarding (fitness assessment → program recommendation → first workout), members feel overwhelmed by the library and churn in month 1."
+        "Not having a clear new-member journey that shows people what to do first. Without onboarding (fitness assessment \u2192 program recommendation \u2192 first workout), members feel overwhelmed by the library and churn in month 1."
       ],
       "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers become email subscribers via free workout PDFs; email subscribers become program buyers; program buyers upgrade to membership. This is the flywheel every major fitness brand runs. Additionally, free challenges (7-day or 14-day) serve as a low-friction entry point that converts to paid membership at 10-20%. Partnership with fitness equipment brands, supplement companies, and athleisure brands can provide co-marketing. App store optimisation matters: Sweat and Centr both rely heavily on App Store and Google Play organic discovery.",
       "pricing": "Individual programs (one-time): $39-297 per program (entry product that feeds the membership). App/platform subscription: $9.99-29.99/month, $99-199/year. Premium tier with live coaching: $49-99/month. At scale: 1,000 members at $19.99/month = $19,990/month recurring. Sweat peaked at 450K subscribers x $19.99/month = $100M+ ARR. The Body Coach App: 130K subscribers, GBP 25M ARR. Centr: 700K subscribers at $29.99/month. Athlean-X: 500K+ members, $20-50/month tiers.",
@@ -619,7 +759,12 @@
         "Trainer invested $80K in a custom-built fitness app before validating demand. Got 150 sign-ups in month one ($2,985/month at $19.99). Development costs took 3 years to recoup. Meanwhile a competitor launched on Trainerize ($99/month) with the same content, got 500 members, and switched to custom development only when revenue was $10K+/month. (Pattern: premature custom tech -- building before proving demand with a minimum viable platform. Use white-label first, migrate when economics demand it.)",
         "Trainer built a membership with great workouts but zero community. Members completed workouts alone, had no one to share progress with, and nothing keeping them from switching to Apple Fitness+ for $9.99/month. Churn was 15%/month. When the trainer added a Skool community with weekly live Q&As and accountability partners, churn dropped to 6%. (Pattern: content-only membership -- a workout library without community is a commodity that competes on price with billion-dollar companies. The community is the moat.)",
         "Trainer hit 2,000 members and tried to maintain the same personal touch -- responding to every community post, filming all content solo, managing customer support in their DMs. Quality dropped across everything. Members noticed slower responses and stale content. Churn spiked from 5% to 12%. The trainer was doing 60-hour weeks and burning out. (Pattern: founder bottleneck -- not hiring when the membership outgrows one person's capacity. The transition from solo creator to team leader is the hardest rung shift.)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 23,
+        "mid": 41,
+        "high": 64
+      }
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -627,27 +772,51 @@
       "actions": [
         {
           "text": "Document your training methodology into a replicable system with a name. What is YOUR method for programming? YOUR assessment protocol? YOUR periodisation approach? This is your intellectual property. ISSA codified exercise science into a certification and grew to $80M/year. NASM did the same and certifies 1.4M+ people.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a 'Certify in My Method' program ($2,000-5,000 per trainee) that teaches other trainers your approach. Include: your assessment framework, programming templates, coaching scripts, nutrition protocols, client management systems, and business setup guide. This is what Jonathan Goodman did with the Online Trainer Academy (65,000+ trainers mentored).",
-          "courage": { "people": 3, "money": 4, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 4,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track the results their clients get, and use those outcomes to market the full-price program. Sadie Lincoln (barre3) certified 300+ instructors. Anna Kaiser (AKT) requires instructor certification for her franchise model.",
-          "courage": { "people": 2, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create ongoing support for certified trainers: a private community, quarterly training updates, continuing education credits, and access to your programming library. Charge an annual renewal fee ($200-500/year) for continued certification and updated materials. NASM and ACE both require recertification every 2 years.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Consider the platform play: if enough trainers want your method, build a trainer marketplace that connects your certified trainers with clients. Alternatively, create a franchise or licensing model where certified trainers operate under your brand. Equinox, F45, and Orangetheory all operate certification-gated franchise models.",
-          "courage": { "people": 4, "money": 5, "business_commitment": 5 }
+          "courage": {
+            "people": 4,
+            "money": 5,
+            "business_commitment": 5
+          }
         },
         {
           "text": "Target the institutional market: gyms, corporate wellness programs, and fitness chains will pay $10K-100K/year to license a proven training methodology for their staff. This is often more scalable than individual certifications and provides recurring B2B revenue.",
-          "courage": { "people": 3, "money": 5, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 5,
+            "business_commitment": 4
+          }
         }
       ],
       "time_estimate": "12-24 months to design, beta test, and launch a certification program. Building to 50+ certified trainers typically takes 2-3 years. ISSA grew from $10M to $80M revenue over a decade. NASM has certified 1.4M+ individuals over 35+ years. At smaller scale, Sadie Lincoln (barre3) built to 300+ certified instructors and 50+ studios. The personal trainer certification market globally is $5.8 billion as of 2025.",
@@ -745,7 +914,12 @@
         "Trainer priced their certification at $500 to \"make it accessible.\" Attracted 100 trainees in year one, mostly beginners looking for a cheap credential to put on their Instagram bio. Few had the client base or business skills to actually use the certification. Completion rate was 40%. Only 10 of the 100 were actively training clients using the method a year later. Meanwhile, a competitor charging $4,000 had 25 trainees who were all actively practising, generating case studies, and referring new trainees. (Pattern: low price attracts low commitment -- cheap certifications attract credential collectors, not practitioners, which means your certified community produces weak results and weak referrals)",
         "Trainer built an excellent certification for individual trainers ($3,500 each, 30 trainees per year = $105K) but never explored the institutional market. A competitor with a weaker methodology but a B2B sales team landed a contract to train all 200 instructors at a gym chain for $150K per year, with a 3-year renewal. The individual certification model scales linearly; the institutional model scales exponentially. (Pattern: ignoring B2B while grinding B2C -- selling certifications one trainer at a time when gym chains, corporate wellness companies, and franchise operators would pay 10-50x more for a single licensing deal)",
         "Trainer launched a certification and franchise model simultaneously, spreading resources across both. The certification curriculum was half-finished, and the franchise operations manual was a rough draft. First franchise location struggled with inconsistent programming, the first certification cohort felt under-supported, and the trainer was firefighting both while trying to maintain their content and membership. Quality dropped across all rungs. (Pattern: premature franchise scaling -- trying to build both certification and franchise infrastructure at the same time before either is proven, diluting focus and quality across the entire business)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 35,
+        "mid": 59,
+        "high": 88
+      }
     }
   }
 }

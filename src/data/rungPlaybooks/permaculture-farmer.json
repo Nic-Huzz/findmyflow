@@ -212,7 +212,12 @@
         "Quit my job to farm full-time with 6 months of savings. Did not account for the fact that my first CSA would not pay me until April and my first market income would not start until June. Ran out of money in March and had to go back to part-time work, which meant I could not give the farm the hours it needed. (Pattern: Cash flow gap blindness)",
         "Priced my produce at grocery store rates because I felt guilty charging more. Sold beautiful organic heirloom tomatoes for $3/lb when the market rate for direct-sale organic is $5-$8/lb. Worked 50-hour weeks and netted $4/hour after expenses. My neighbour at the market charged double and sold out every week because her display was better. (Pattern: Underpricing from imposter syndrome)",
         "Built my entire business around one farmers market that suddenly changed management and tripled the booth fee. Lost 80% of my sales channel in one policy change. Had no CSA, no farm stand, no restaurant accounts, and no online presence as backup. (Pattern: Single channel dependency)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 12,
+        "mid": 18,
+        "high": 30
+      }
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -357,7 +362,12 @@
         "Designed a food forest for a client in my climate zone but on a south-facing slope with totally different microclimates than my own north-facing property. Half the plants I recommended were wrong for the site conditions. The client called me 8 months later when their fruit trees were dying. I had designed from my experience, not from their site. (Pattern: Projecting your site onto clients)",
         "Offered only verbal consultations because I thought the advice was what people were paying for. Clients nodded enthusiastically during our 2-hour site walk, then did nothing because they forgot 80% of what I said. The ones who hired other designers later told me those designers gave them written plans they could follow. I was giving $500 of advice but delivering $100 of value. (Pattern: No written deliverable)",
         "Got so busy with consulting that I neglected my own farm for two seasons. Weeds took over the food forest, my market garden production dropped 60%, and when a potential client visited my property for the first time they said 'this does not look like what I expected from your website photos.' My farm was supposed to sell my consulting, but it was selling the opposite message. (Pattern: Neglecting the living portfolio)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 18,
+        "mid": 27,
+        "high": 42
+      }
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -511,7 +521,12 @@
         "Tried to run workshops, farm tours, CSA deliveries, and market days all in the same week. By August I was sleeping 5 hours a night, my marriage was suffering, and my workshop quality was visibly declining. A participant said 'you seem exhausted and distracted' in a review. I had to cancel the last 3 workshops of the season. The farm was fine but I was broken. (Pattern: Stacking too many revenue streams simultaneously)",
         "Marketed my workshops only to the permaculture community on permies.com and local permaculture guilds. Got the same 15-20 people rotating through my workshops. The much bigger market \u2014 suburban homeowners who want a beautiful productive garden but have never heard the word permaculture \u2014 never knew I existed because I was not on Eventbrite, Facebook Events, or the local tourism board. (Pattern: Marketing to the converted instead of the curious)",
         "Priced my farm dinner at $35/person because I compared it to restaurant prices. After food costs ($12/person), setup and cleanup labour (6 hours), cooking (4 hours), and insurance, I netted $8/person for 20 guests. That is $160 for 15+ hours of work. The restaurant down the road charges $80/plate and does not grow any of the food. I was giving away the experience that makes farm dining magical. (Pattern: Restaurant pricing for a premium experience)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 24,
+        "mid": 36,
+        "high": 54
+      }
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -654,7 +669,12 @@
         "Stopped farming for 3 months to write a book because I wanted to 'do it properly.' My CSA members got neglected, my market garden was overrun with weeds, and my farm \u2014 the living proof of everything in the book \u2014 looked abandoned. When the book finally came out with photos of a beautiful farm, visitors arrived to find something very different. The book sold well but my local reputation took a hit. (Pattern: Letting content consume the thing the content is about)",
         "Built my entire audience on Instagram (12K followers) but never collected email addresses. When Instagram suppressed reach for small accounts in 2024, my engagement dropped 70% overnight. I had no way to contact my audience directly. My workshop announcements that used to get 30 signups now got 3. It took me a year to rebuild on email what I had lost on Instagram. (Pattern: Building on rented land instead of owned land)",
         "Created an online course for $497 after 6 months of filming and editing, then launched it to my 800 YouTube subscribers with zero email list. Sold 4 copies in the first month. The course was excellent but I had no warm audience to sell it to. I should have spent 12 more months building my email list to 2,000+ subscribers before creating the course. The order matters: audience first, product second. (Pattern: Building the product before the audience)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 30,
+        "mid": 48,
+        "high": 78
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -791,7 +811,12 @@
         "Created a $10/month membership that was basically a library of my old YouTube videos behind a paywall. Members quickly realised they were paying for content that was 80% available for free on my channel. The 20% that was exclusive was not enough to justify the monthly charge. Within 6 months I had 15 members and was spending more on the platform than I earned. The membership needed to offer something my free content could not: live interaction, personalised feedback, and community. (Pattern: Paywalling free content instead of creating new value)",
         "Offered a seed subscription add-on before testing logistics. First shipment went out to 30 members in January. Seeds arrived fine. Second shipment in March included live seedlings. Half arrived damaged because I used standard shipping instead of insulated priority mailers. Refund requests, angry emails, and 8 cancellations in one week. The seed add-on that was supposed to increase retention became the reason people left. (Pattern: Shipping live products without logistics testing)",
         "Ran the community, the farm, the CSA, the workshops, the consulting, and the YouTube channel all simultaneously. The membership got the least attention because it generated the least revenue per hour. Response times in the community stretched to 3-5 days. Members started answering each other's questions (which is good) but also started complaining about my absence (which is not). I was spread across 6 revenue streams and none of them were getting my best energy. (Pattern: Membership as an afterthought in an overloaded schedule)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 36,
+        "mid": 57,
+        "high": 90
+      }
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -939,7 +964,12 @@
         "Licensed my PDC curriculum to 5 teachers in different regions without any quality control mechanism. Two of them taught excellent courses. One modified the curriculum heavily and taught pseudoscience (crystal healing, astrology-based planting calendars) under my program's name. When his students posted online about the experience, it was associated with my brand. I had to revoke his license and publicly distance myself, but the damage was done. (Pattern: Licensing without quality control)",
         "Focused entirely on the in-person residential PDC and ignored the online opportunity. When a competitor launched a hybrid PDC (online theory + 5-day on-farm practicum) at the same price point, they captured students from 3 states who could not take 2 weeks off work for my fully residential format. My enrollment dropped 40% in one year while they scaled to 50+ students per cohort by removing the time barrier. I was gatekeeping access with an outdated delivery format. (Pattern: Residential-only in an online world)",
         "Built a beautiful Train-the-Trainer program and graduated 15 certified teachers in year one. Charged $3,000 per person ($45,000 total). But I included no ongoing licensing fee or annual renewal. Those 15 teachers went on to teach PDCs using my materials for years without any revenue flowing back to me. I had created 15 competitors instead of 15 licensees. The one-time fee model gives away your recurring revenue. (Pattern: One-time licensing without recurring revenue)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 48,
+        "mid": 75,
+        "high": 114
+      }
     }
   },
   "unique_vs_other_careers": "Permaculture farming differs from other experience careers in five structural ways: (1) Land is the barrier, not certification or skill. You need access to soil before you can earn anything. No yoga instructor or personal trainer faces this. (2) Seasonal cash flow creates 5-6 months of earning followed by 6-7 months of reduced income in temperate climates. The CSA pre-payment model partially solves this, but winter income still depends on content, consulting, and education. (3) The establishment timeline is the longest of any experience career. Market gardens take 1-3 years to reach full productivity. Tree crops take 7-15 years. Mark Shepard planted 250,000 trees over 15 years on his 106-acre farm. (4) The CSA model gives farming a natural pre-paid subscription mechanism that other careers must invent from scratch. Collecting $10K-$50K before the season starts is unique to agriculture. (5) The PDC is a globally standardised 72-hour certification with 50 years of history taught in 140+ countries, making Rung 6 more structured and credible than certifications in most other experience careers. The combination means permaculture has the slowest start but potentially the most diversified income once the system matures, with farms like Polyface Farm grossing $2M+/year across production, education, tours, and consulting.",

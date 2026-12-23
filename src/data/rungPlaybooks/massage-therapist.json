@@ -45,27 +45,51 @@
       "actions": [
         {
           "text": "Pick your specialisation before you leave the spa. Sports massage, deep tissue, prenatal, myofascial release, or medical massage. The generalist who does 'everything' competes on price with Massage Envy ($70-100/session). The specialist who does 'sports recovery for runners' has pricing power. Decide now.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Get your independent licensing and insurance sorted. Professional liability insurance costs $150-300/year (ABMP membership includes it). Register your business, get an EIN, and check your state's specific requirements for independent practice. This is not optional.",
-          "courage": { "people": 0, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Start building your client base while still employed. Tell every client you like working with: 'I am opening my own practice soon. I would love to keep working with you directly.' Most spa clients follow the therapist, not the brand. Begin collecting email addresses and phone numbers (check your employment contract for non-compete clauses first).",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Choose your practice model: home studio ($5-15K setup), shared suite rental ($500-1,500/month at a Sola Salons or similar), or mobile/outcall ($500-2K in portable equipment). Home-based has the lowest overhead. Shared suite looks most professional. Mobile charges the highest per-session rate (20-40% premium) but adds travel time.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Set your independent rates 20-50% above your spa's client price. If the spa charges clients $120 and pays you $42-60 (35-50% commission), you can charge $100-130 direct and the client still pays less while you earn 2-3x more. This is the core economic argument for going independent.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Book your first 10 independent clients in weeks 1-4. Use your existing spa relationships, local Facebook groups, Nextdoor, and Google Business Profile. Word of mouth is the dominant acquisition channel in massage therapy. Ask every satisfied client for one referral.",
-          "courage": { "people": 2, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "4-12 weeks to first independent clients; 3-6 months to fill 15-20 weekly sessions ($50-80K/year). The break-even point for a home-based or shared-suite practice is typically 3-6 months given startup costs of only $5-15K.",
@@ -87,18 +111,72 @@
       "unique_to_career": "The spa-to-independent transition is the most common entrepreneurial move in massage therapy; 36-45% of the profession is already self-employed. Unlike yoga (where the studio is the product) or tutoring (where the platform provides clients), massage clients follow the therapist's hands, not the brand. This means your client retention rate when going independent is unusually high, often 60-80% of your spa regulars will follow you. The other unique factor is the mobile option: a portable massage table ($200-800) lets you do house calls at premium rates with zero rent. No other experience career has this built-in mobile premium.",
       "pricing": "Spa Employee Take Home: $18-30/hr (35-50% of $50-85 client price, plus tips averaging 15-25%). Independent General: $80-140/hr for 60-minute sessions depending on market. Independent Specialist: $120-200/hr for sports, medical, myofascial, craniosacral. Mobile Outcall: $120-200/hr (20-40% premium over in-office, plus $20-60 travel fee). Medical Massage Insurance: $100-160/hr reimbursement when billing through a physician referral",
       "tools": [
-        {"name": "Massage table (stationary or portable)", "purpose": "Primary treatment surface for all hands-on work", "cost": "$200-800 portable, $1,500-4,000 hydraulic/electric stationary", "when": "Before first independent client. Portable if mobile/outcall, stationary if home studio or shared suite."},
-        {"name": "Online booking software (Vagaro, MassageBook, Square)", "purpose": "Client scheduling, intake forms, payment processing, no-show reduction", "cost": "$25-90/month depending on features", "when": "Before launching independent practice. Must be live on your website and Google Business Profile."},
-        {"name": "Linens, bolsters, and face cradle covers", "purpose": "Client comfort and hygiene compliance. Hot towels are a low-cost perceived-luxury upgrade.", "cost": "$300-600 initial setup, $50-100/month laundry and replacement", "when": "Day one. Buy 3-4 sets minimum to rotate between clients without laundry bottlenecks."},
-        {"name": "Professional liability insurance", "purpose": "Legal protection against injury claims. Required in most states for independent practice.", "cost": "$150-300/year (included with ABMP membership at $229/year)", "when": "Before seeing your first independent client. Non-negotiable."},
-        {"name": "Massage oils, lotions, and creams", "purpose": "Treatment medium. Hypoallergenic and unscented for clinical work, aromatherapy options for wellness.", "cost": "$50-150/month depending on client volume", "when": "Ongoing from day one. Buy in bulk from Biotone or Bon Vital to reduce per-session cost."},
-        {"name": "Hot stone set or cupping kit", "purpose": "Specialty add-on that justifies $20-40 session upgrades and differentiates from basic relaxation massage", "cost": "$80-250 for a quality set", "when": "After establishing a steady client base (month 2-3). Adds perceived value without significant body toll."}
+        {
+          "name": "Massage table (stationary or portable)",
+          "purpose": "Primary treatment surface for all hands-on work",
+          "cost": "$200-800 portable, $1,500-4,000 hydraulic/electric stationary",
+          "when": "Before first independent client. Portable if mobile/outcall, stationary if home studio or shared suite."
+        },
+        {
+          "name": "Online booking software (Vagaro, MassageBook, Square)",
+          "purpose": "Client scheduling, intake forms, payment processing, no-show reduction",
+          "cost": "$25-90/month depending on features",
+          "when": "Before launching independent practice. Must be live on your website and Google Business Profile."
+        },
+        {
+          "name": "Linens, bolsters, and face cradle covers",
+          "purpose": "Client comfort and hygiene compliance. Hot towels are a low-cost perceived-luxury upgrade.",
+          "cost": "$300-600 initial setup, $50-100/month laundry and replacement",
+          "when": "Day one. Buy 3-4 sets minimum to rotate between clients without laundry bottlenecks."
+        },
+        {
+          "name": "Professional liability insurance",
+          "purpose": "Legal protection against injury claims. Required in most states for independent practice.",
+          "cost": "$150-300/year (included with ABMP membership at $229/year)",
+          "when": "Before seeing your first independent client. Non-negotiable."
+        },
+        {
+          "name": "Massage oils, lotions, and creams",
+          "purpose": "Treatment medium. Hypoallergenic and unscented for clinical work, aromatherapy options for wellness.",
+          "cost": "$50-150/month depending on client volume",
+          "when": "Ongoing from day one. Buy in bulk from Biotone or Bon Vital to reduce per-session cost."
+        },
+        {
+          "name": "Hot stone set or cupping kit",
+          "purpose": "Specialty add-on that justifies $20-40 session upgrades and differentiates from basic relaxation massage",
+          "cost": "$80-250 for a quality set",
+          "when": "After establishing a steady client base (month 2-3). Adds perceived value without significant body toll."
+        }
       ],
       "education": [
-        {"name": "State massage therapy license (MBLEx exam)", "type": "license", "cost": "$5,000-20,000 for initial training (500-1,000 hours depending on state) plus $195 MBLEx exam fee", "time": "6-18 months for initial training program", "note": "Required before you can legally practice. 46 states regulate massage therapy. Training hours vary wildly: 500 in Texas/Florida, 1,000 in New York/Nebraska. This is the barrier to entry, not an optional credential."},
-        {"name": "ABMP or AMTA professional membership", "type": "membership", "cost": "$229/year (ABMP) or $235/year (AMTA)", "time": "Instant upon application", "note": "Includes professional liability insurance, CE discounts, and industry credibility. ABMP membership is essentially free when you factor in the insurance it includes."},
-        {"name": "Specialisation CE (sports massage, myofascial release, prenatal, medical)", "type": "continuing_education", "cost": "$200-2,000 per specialisation course", "time": "16-100 hours per specialisation", "note": "This is what separates a $80/hr generalist from a $150/hr specialist. Pick one niche and go deep before branching out. Most states require 12-24 CE hours per renewal cycle anyway."},
-        {"name": "CPT coding and medical billing training", "type": "continuing_education", "cost": "$200-500 for a comprehensive course", "time": "8-16 hours", "note": "Only needed if pursuing medical massage insurance billing. Unlocks $100-160/hr reimbursement rates but adds documentation overhead (SOAP notes, physician referrals)."}
+        {
+          "name": "State massage therapy license (MBLEx exam)",
+          "type": "license",
+          "cost": "$5,000-20,000 for initial training (500-1,000 hours depending on state) plus $195 MBLEx exam fee",
+          "time": "6-18 months for initial training program",
+          "note": "Required before you can legally practice. 46 states regulate massage therapy. Training hours vary wildly: 500 in Texas/Florida, 1,000 in New York/Nebraska. This is the barrier to entry, not an optional credential."
+        },
+        {
+          "name": "ABMP or AMTA professional membership",
+          "type": "membership",
+          "cost": "$229/year (ABMP) or $235/year (AMTA)",
+          "time": "Instant upon application",
+          "note": "Includes professional liability insurance, CE discounts, and industry credibility. ABMP membership is essentially free when you factor in the insurance it includes."
+        },
+        {
+          "name": "Specialisation CE (sports massage, myofascial release, prenatal, medical)",
+          "type": "continuing_education",
+          "cost": "$200-2,000 per specialisation course",
+          "time": "16-100 hours per specialisation",
+          "note": "This is what separates a $80/hr generalist from a $150/hr specialist. Pick one niche and go deep before branching out. Most states require 12-24 CE hours per renewal cycle anyway."
+        },
+        {
+          "name": "CPT coding and medical billing training",
+          "type": "continuing_education",
+          "cost": "$200-500 for a comprehensive course",
+          "time": "8-16 hours",
+          "note": "Only needed if pursuing medical massage insurance billing. Unlocks $100-160/hr reimbursement rates but adds documentation overhead (SOAP notes, physician referrals)."
+        }
       ],
       "startup_costs": "Home studio: $5,000-15,000 (table $500-2,000, linens and supplies $500-800, room setup $1,000-5,000, insurance $229, booking software $300-1,000/year, marketing $500-2,000). Shared suite (Sola Salons or similar): $500-1,500/month rent plus $2,000-5,000 initial setup. Mobile/outcall: $500-2,000 total (portable table $200-800, carry case, travel supplies, car expenses). All models: first 3-6 months operating expenses before full book. The mobile model has the lowest barrier, the shared suite looks most professional, the home studio has the best long-term margins.",
       "hours_per_week": "15-22 hands-on hours per week (4-6 sessions per day, 4-5 days). This is not a scheduling preference, it is a physical ceiling. Most therapists report quality degradation and injury risk above 25 hands-on hours per week. Add 5-10 hours for admin, marketing, laundry, and commute if mobile. Total working hours: 20-32 per week. The trap is filling your schedule to 25-30 hands-on hours for income, then burning out in 2-3 years. Sustainable practices cap at 18-22 hands-on hours and build income through pricing power, not volume.",
@@ -109,7 +187,12 @@
         "Built a successful mobile outcall practice doing $90K/year but spent 2 hours per day driving between clients. Factoring in travel time, effective hourly rate was $45/hr. Burned out from the driving, not the massage. (Pattern: mobile travel grind)",
         "Signed a lease for a treatment room at $1,800/month before having enough clients to cover it. Needed 15 sessions per week just to break even on rent. Panicked, started discounting on Groupon, attracted deal-seekers who never reboked at full price. Closed after 6 months. (Pattern: premature overhead)",
         "Had a thriving practice but never raised prices in 4 years. Started at $90/hr, still at $90/hr while costs increased 15-20%. Effectively took a pay cut every year. Too afraid of losing clients to increase rates, even though most would have stayed. (Pattern: price freeze fear)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 3,
+        "mid": 5,
+        "high": 8
+      }
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -117,27 +200,51 @@
       "actions": [
         {
           "text": "Stop selling 60-minute sessions and start selling outcomes. Package 6-12 sessions into a named treatment plan: 'Chronic Pain Recovery Protocol' (8 sessions, $960), 'Runner's Recovery Package' (6 sessions, $720), 'Prenatal Comfort Series' (10 sessions across trimesters, $1,200). The name signals a result, not a time block.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build an intake and assessment process that positions you as a clinical expert, not a relaxation provider. Postural assessment, range-of-motion testing, pain history questionnaire, and a written treatment plan. This professionalism justifies premium pricing and separates you from walk-in spas.",
-          "courage": { "people": 1, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Include take-home components in every package: stretching routines, self-massage techniques with foam rollers or tennis balls, ergonomic recommendations, and progress tracking. This extends your value between sessions and makes the package feel comprehensive.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Require upfront payment or a 50% deposit. Package buyers get better outcomes because they commit to the full protocol instead of dropping out after 3 sessions when the acute pain subsides. Frame it as: 'The full protocol is what gets lasting results, not a few sessions.'",
-          "courage": { "people": 2, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 1
+          }
         },
         {
           "text": "If you have the credentials, add medical massage billing to your packages. A physician-referred treatment plan for chronic back pain, billed to insurance at $100-160/session, can be packaged alongside cash-pay wellness sessions. The hybrid model maximises revenue per client.",
-          "courage": { "people": 1, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 1,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Create a 'maintenance plan' add-on for package completers: 1-2 sessions per month at a discounted rate ($90-120 vs $130-150 drop-in) to prevent regression. This converts one-time package buyers into recurring clients and feeds the membership rung.",
-          "courage": { "people": 1, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 1,
+            "money": 1,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "3-6 months of consistent per-session work before packaging. The trigger is when you notice you are running the same sequence of techniques across multiple clients with similar issues. That repeated protocol IS your package.",
@@ -159,17 +266,66 @@
       "unique_to_career": "Unlike tutoring (where the exam date creates urgency) or yoga (where there is no end point), massage packages sit at an interesting middle: clients come IN pain and want to leave WITHOUT pain. This gives you a built-in before-and-after arc that makes packaging natural. The pain itself creates urgency. The other unique factor is the medical billing option: if you can bill insurance for a physician-referred treatment plan, the package price shifts from the client's budget to the insurer's reimbursement rate, often $100-160/session. No other experience career on this ladder has an insurance billing pathway.",
       "pricing": "Basic Wellness Package: $500-900 for 6-8 sessions (general wellness, stress management). Clinical Treatment Package: $800-2,000 for 8-12 sessions (chronic pain, injury recovery, post-surgical). Sports Recovery Package: $600-1,500 for 6-10 sessions (pre/post-event, training cycle alignment). Prenatal Series: $800-1,500 for 8-12 sessions (spanning second and third trimesters). Monthly Maintenance Retainer: $150-350/month for 1-2 sessions plus self-care guidance",
       "tools": [
-        {"name": "Practice management software (Jane App, Cliniko, or ClinicSense)", "purpose": "Client records, SOAP notes, treatment plans, intake forms, progress tracking, and package billing. Replaces basic booking software from Rung 0.", "cost": "$50-150/month", "when": "Before launching your first package. You need treatment plan documentation and progress tracking to justify premium pricing."},
-        {"name": "Postural assessment tools (plumb line, goniometer, posture grid)", "purpose": "Clinical intake assessment that positions you as a treatment specialist, not a relaxation provider. Before-and-after photos with the grid are your best case study evidence.", "cost": "$50-200 for a basic set", "when": "Before first package client intake. The assessment IS the differentiator between a $80 massage and a $150 clinical session."},
-        {"name": "Foam rollers, lacrosse balls, and resistance bands (client take-home kits)", "purpose": "Self-care homework tools included in packages. Extends your value between sessions without adding hands-on hours.", "cost": "$15-30 per client kit, buy wholesale", "when": "Include in every package from the start. The take-home kit makes the package feel comprehensive and worth the premium."},
-        {"name": "SOAP note templates and outcome tracking forms", "purpose": "Clinical documentation for treatment protocols. Required for medical massage billing, valuable for all packages as proof of outcomes.", "cost": "Free to $30/month (built into Jane App/Cliniko, or use templates)", "when": "From the first package client. Without documentation, you cannot prove results or justify the clinical premium."},
-        {"name": "Anatomy reference tools (Muscle & Motion app, Trail Guide to the Body)", "purpose": "Client education during assessments and treatment plan discussions. Visual explanations build trust and compliance with the full protocol.", "cost": "$50-200 one-time", "when": "Useful from day one of packaging. Showing clients exactly what is happening builds perceived expertise."}
+        {
+          "name": "Practice management software (Jane App, Cliniko, or ClinicSense)",
+          "purpose": "Client records, SOAP notes, treatment plans, intake forms, progress tracking, and package billing. Replaces basic booking software from Rung 0.",
+          "cost": "$50-150/month",
+          "when": "Before launching your first package. You need treatment plan documentation and progress tracking to justify premium pricing."
+        },
+        {
+          "name": "Postural assessment tools (plumb line, goniometer, posture grid)",
+          "purpose": "Clinical intake assessment that positions you as a treatment specialist, not a relaxation provider. Before-and-after photos with the grid are your best case study evidence.",
+          "cost": "$50-200 for a basic set",
+          "when": "Before first package client intake. The assessment IS the differentiator between a $80 massage and a $150 clinical session."
+        },
+        {
+          "name": "Foam rollers, lacrosse balls, and resistance bands (client take-home kits)",
+          "purpose": "Self-care homework tools included in packages. Extends your value between sessions without adding hands-on hours.",
+          "cost": "$15-30 per client kit, buy wholesale",
+          "when": "Include in every package from the start. The take-home kit makes the package feel comprehensive and worth the premium."
+        },
+        {
+          "name": "SOAP note templates and outcome tracking forms",
+          "purpose": "Clinical documentation for treatment protocols. Required for medical massage billing, valuable for all packages as proof of outcomes.",
+          "cost": "Free to $30/month (built into Jane App/Cliniko, or use templates)",
+          "when": "From the first package client. Without documentation, you cannot prove results or justify the clinical premium."
+        },
+        {
+          "name": "Anatomy reference tools (Muscle & Motion app, Trail Guide to the Body)",
+          "purpose": "Client education during assessments and treatment plan discussions. Visual explanations build trust and compliance with the full protocol.",
+          "cost": "$50-200 one-time",
+          "when": "Useful from day one of packaging. Showing clients exactly what is happening builds perceived expertise."
+        }
       ],
       "education": [
-        {"name": "Advanced clinical assessment CE (orthopaedic testing, range of motion evaluation)", "type": "continuing_education", "cost": "$300-800", "time": "16-40 hours", "note": "The assessment skill is what transforms a session into a treatment plan. Without it, your package is just a bundle of massages. This is the highest-ROI CE investment at this rung."},
-        {"name": "Myofascial release or neuromuscular therapy certification", "type": "certification", "cost": "$1,500-4,000", "time": "60-200 hours over 3-12 months", "note": "Deep specialisation that justifies $150-200/session rates and makes treatment plans clinically defensible. Anatomy Trains (Tom Myers) or Advanced Myofascial Techniques (Til Luchau) are the gold standards."},
-        {"name": "Medical massage billing and CPT coding (if not done at Rung 0)", "type": "continuing_education", "cost": "$200-500", "time": "8-16 hours", "note": "Unlocks insurance billing for physician-referred packages. Changes the buyer from the client to the insurer. Worth learning even if you only bill a few cases per month."},
-        {"name": "Business and sales training for therapists", "type": "workshop", "cost": "$100-500", "time": "4-16 hours", "note": "Most therapists are trained in technique but not in presenting treatment plans, handling pricing objections, or converting single-session clients to packages. This soft skill gap is the real bottleneck at this rung."}
+        {
+          "name": "Advanced clinical assessment CE (orthopaedic testing, range of motion evaluation)",
+          "type": "continuing_education",
+          "cost": "$300-800",
+          "time": "16-40 hours",
+          "note": "The assessment skill is what transforms a session into a treatment plan. Without it, your package is just a bundle of massages. This is the highest-ROI CE investment at this rung."
+        },
+        {
+          "name": "Myofascial release or neuromuscular therapy certification",
+          "type": "certification",
+          "cost": "$1,500-4,000",
+          "time": "60-200 hours over 3-12 months",
+          "note": "Deep specialisation that justifies $150-200/session rates and makes treatment plans clinically defensible. Anatomy Trains (Tom Myers) or Advanced Myofascial Techniques (Til Luchau) are the gold standards."
+        },
+        {
+          "name": "Medical massage billing and CPT coding (if not done at Rung 0)",
+          "type": "continuing_education",
+          "cost": "$200-500",
+          "time": "8-16 hours",
+          "note": "Unlocks insurance billing for physician-referred packages. Changes the buyer from the client to the insurer. Worth learning even if you only bill a few cases per month."
+        },
+        {
+          "name": "Business and sales training for therapists",
+          "type": "workshop",
+          "cost": "$100-500",
+          "time": "4-16 hours",
+          "note": "Most therapists are trained in technique but not in presenting treatment plans, handling pricing objections, or converting single-session clients to packages. This soft skill gap is the real bottleneck at this rung."
+        }
       ],
       "startup_costs": "Minimal incremental cost above Rung 0. Practice management software upgrade: $25-100/month above basic booking. Assessment tools: $50-200 one-time. Client take-home kits: $15-30 per package client. Total additional investment: $500-1,500 to transition. The real cost is time invested in designing your treatment protocols, intake process, and package structure, roughly 20-40 hours of non-billable work. This is the highest-margin transition on the ladder because you are selling the same hands-on hours at a higher effective rate with minimal additional overhead.",
       "hours_per_week": "Same 15-22 hands-on hours per week, but now with 3-5 hours of additional clinical documentation, treatment planning, and intake assessments. The key shift is that your effective hourly rate increases 20-50% because package clients commit to full protocols instead of dropping in sporadically. A therapist doing 18 sessions per week in packages at $130/session earns $2,340/week versus $1,440/week at $80/session drop-in. Same body toll, 60% more income.",
@@ -179,7 +335,12 @@
         "Offered a 10-session package at a 25% discount to incentivise bulk buying. Clients bought the package, used 6 sessions, felt better, and never came back. Lost $600 in potential revenue per client. Switched to full-price packages with no discount and retention actually improved because clients committed to the whole protocol. (Pattern: discount devaluation)",
         "Built a beautiful treatment plan process but never actually presented it to clients, just kept doing single sessions because the sales conversation felt uncomfortable. Had the clinical skill to package but not the confidence to sell. Lost 2 years of potential income growth. (Pattern: sales avoidance)",
         "Copied another therapist's package structure without adapting it to their own specialisation or client base. The packages felt generic and clients did not see the value over individual sessions. The package needs to reflect YOUR proven protocol, not someone else's template. (Pattern: borrowed framework without ownership)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 6,
+        "mid": 9,
+        "high": 14
+      }
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -187,27 +348,51 @@
       "actions": [
         {
           "text": "Design a wellness workshop that teaches what you do between sessions: self-massage techniques, foam rolling protocols, stretching routines, ergonomic setups, and stress management practices. A 2-hour 'Office Worker Back Pain Workshop' for 10-20 people at $50-100/head is $500-2,000 per event and zero hands-on toll on your body.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Approach corporate wellness coordinators. Chair massage at corporate offices is the entry point ($325-1,000 per booking for 2-4 hours), but the real revenue is recurring wellness programs: monthly chair massage days plus quarterly workshops. 5-10 corporate contracts at $1,500-8,000/month each sustains a full business.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create a 4-6 week group wellness program: 'Stress-Free in Six Weeks' or 'Athletes Recovery Lab.' Combine group education sessions (posture, movement, self-care) with optional discounted 1:1 treatments. Charge $200-500 per participant for the program, then convert graduates to 1:1 packages.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Partner with yoga studios, gyms, and CrossFit boxes to run workshops in their space for their members. You provide the expertise; they provide the audience. Split revenue 70/30 or pay a flat room rental. This is zero-risk client acquisition.",
-          "courage": { "people": 2, "money": 1, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 1,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Run your first group program as a beta at 50% price to validate the format. Record it. These recordings become the seed for your online content (Rung 4) and self-paced courses (Rung 5).",
-          "courage": { "people": 3, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 3,
+            "money": 1,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Keep offering 1:1 packages at a premium (2-3x the per-head group price) for clients who want personalised treatment. The group program becomes your volume play and body-preservation strategy; 1:1 becomes your premium play.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "2-4 months to design and pilot first workshop. Corporate wellness contracts take 3-6 months to close but provide recurring revenue. Most therapists can run 2-4 workshops per month alongside their 1:1 practice.",
@@ -229,18 +414,72 @@
       "unique_to_career": "This is where the body ceiling forces creativity. A yoga instructor scales group classes by adding more mats in the room. A massage therapist cannot add more tables and more hands. Instead, the group play shifts from treatment to education: teaching self-massage, stretching, body mechanics, and wellness practices. The hands-off group format is not a compromise; it is the body-preservation strategy that extends your career from 5-7 years to 20+. Corporate wellness is also uniquely suited to massage because chair massage is the original corporate perk, and companies already understand the value proposition. No pitch needed.",
       "pricing": "Consumer Workshop: $50-150 per person for 2-3 hour workshops, 10-20 attendees. Corporate Chair Massage: $325-1,000 per on-site visit (2-4 hours). Corporate Wellness Contract: $1,500-8,000/month recurring for monthly sessions plus quarterly workshops. Group Wellness Program: $200-500 per participant for 4-6 week programs. Workshop Plus 1On1 Bundle: $300-600 (workshop ticket plus discounted follow-up session)",
       "tools": [
-        {"name": "Portable chair massage setup (ergonomic massage chair, carry bag)", "purpose": "Corporate on-site chair massage. Lightweight, sets up in 2 minutes, professional appearance. The entry point for corporate wellness contracts.", "cost": "$200-600 for a quality ergonomic chair", "when": "Before first corporate booking. Buy a commercial-grade chair (Earthlite Vortex or Stronglite Ergo Pro), not a cheap folding one. First impressions with HR matter."},
-        {"name": "Workshop presentation materials (projector/TV, foam rollers, tennis balls for attendees)", "purpose": "Group education tools so attendees can follow along with self-massage and stretching demonstrations in real time.", "cost": "$200-500 for a full workshop kit (10-20 sets of foam rollers, lacrosse balls, bands)", "when": "Before first consumer or corporate workshop. Buy in bulk. Attendees keep the tools, which extends your brand into their daily routine."},
-        {"name": "Event booking and payment platform (Eventbrite, Acuity, or Momence)", "purpose": "Workshop registration, payment collection, waitlists, and automated reminders. Separate from your 1:1 booking system.", "cost": "$0-50/month (Eventbrite takes a percentage; Acuity flat monthly)", "when": "Before promoting your first workshop. Never manage workshop signups via email or DMs."},
-        {"name": "Email marketing platform (Mailchimp, ConvertKit, or MailerLite)", "purpose": "Nurture workshop attendees into 1:1 package clients and future workshop registrants. The list is your most valuable asset for scaling groups.", "cost": "$0-30/month for under 1,000 subscribers", "when": "Before first workshop. Collect emails from day one. Every attendee who does not convert to 1:1 goes on the list for future workshops and the eventual online membership."},
-        {"name": "Corporate wellness proposal template and rate card", "purpose": "Professional-looking PDF proposal with pricing tiers, case studies, and testimonials. HR managers need a document to submit for budget approval.", "cost": "Free (Canva template) to $200 (designer)", "when": "Before approaching any corporate client. Without a polished proposal, you look like a freelancer, not a wellness provider."},
-        {"name": "Portable Bluetooth speaker and curated playlists", "purpose": "Sets the atmosphere for consumer workshops. Silence is awkward in a group setting. Calming background music makes self-massage practice feel like a wellness experience, not a lecture.", "cost": "$50-150", "when": "First consumer workshop. Small detail, big difference in attendee experience and reviews."}
+        {
+          "name": "Portable chair massage setup (ergonomic massage chair, carry bag)",
+          "purpose": "Corporate on-site chair massage. Lightweight, sets up in 2 minutes, professional appearance. The entry point for corporate wellness contracts.",
+          "cost": "$200-600 for a quality ergonomic chair",
+          "when": "Before first corporate booking. Buy a commercial-grade chair (Earthlite Vortex or Stronglite Ergo Pro), not a cheap folding one. First impressions with HR matter."
+        },
+        {
+          "name": "Workshop presentation materials (projector/TV, foam rollers, tennis balls for attendees)",
+          "purpose": "Group education tools so attendees can follow along with self-massage and stretching demonstrations in real time.",
+          "cost": "$200-500 for a full workshop kit (10-20 sets of foam rollers, lacrosse balls, bands)",
+          "when": "Before first consumer or corporate workshop. Buy in bulk. Attendees keep the tools, which extends your brand into their daily routine."
+        },
+        {
+          "name": "Event booking and payment platform (Eventbrite, Acuity, or Momence)",
+          "purpose": "Workshop registration, payment collection, waitlists, and automated reminders. Separate from your 1:1 booking system.",
+          "cost": "$0-50/month (Eventbrite takes a percentage; Acuity flat monthly)",
+          "when": "Before promoting your first workshop. Never manage workshop signups via email or DMs."
+        },
+        {
+          "name": "Email marketing platform (Mailchimp, ConvertKit, or MailerLite)",
+          "purpose": "Nurture workshop attendees into 1:1 package clients and future workshop registrants. The list is your most valuable asset for scaling groups.",
+          "cost": "$0-30/month for under 1,000 subscribers",
+          "when": "Before first workshop. Collect emails from day one. Every attendee who does not convert to 1:1 goes on the list for future workshops and the eventual online membership."
+        },
+        {
+          "name": "Corporate wellness proposal template and rate card",
+          "purpose": "Professional-looking PDF proposal with pricing tiers, case studies, and testimonials. HR managers need a document to submit for budget approval.",
+          "cost": "Free (Canva template) to $200 (designer)",
+          "when": "Before approaching any corporate client. Without a polished proposal, you look like a freelancer, not a wellness provider."
+        },
+        {
+          "name": "Portable Bluetooth speaker and curated playlists",
+          "purpose": "Sets the atmosphere for consumer workshops. Silence is awkward in a group setting. Calming background music makes self-massage practice feel like a wellness experience, not a lecture.",
+          "cost": "$50-150",
+          "when": "First consumer workshop. Small detail, big difference in attendee experience and reviews."
+        }
       ],
       "education": [
-        {"name": "Group facilitation and public speaking training", "type": "workshop", "cost": "$100-500", "time": "4-16 hours", "note": "Teaching a group is a completely different skill from treating a client 1:1. Most therapists are terrified of public speaking. Even a basic Toastmasters-style workshop massively reduces the anxiety and improves delivery. This is the number one skill gap at this rung."},
-        {"name": "Corporate wellness program design CE", "type": "continuing_education", "cost": "$200-600", "time": "8-24 hours", "note": "Learn how to structure ongoing wellness programs (not just one-off chair massage days) for corporate clients. Covers needs assessments, ROI reporting for HR, and recurring program design. This knowledge is what turns a $500 on-site visit into a $5,000/month contract."},
-        {"name": "Ergonomics and workplace wellness certification", "type": "certification", "cost": "$500-2,000", "time": "20-60 hours", "note": "Adds credibility with corporate clients and lets you offer ergonomic workstation assessments as part of your wellness program. HR managers love measurable deliverables like 'reduced employee back pain complaints by 40%' in their annual reports."},
-        {"name": "Basic video recording and editing skills", "type": "self_study", "cost": "$0-100 (YouTube tutorials, free editing software)", "time": "5-10 hours", "note": "Record every workshop from day one, even on a phone tripod. These recordings become online course modules at Rung 4 and 5. Learning basic editing now saves months of re-recording later."}
+        {
+          "name": "Group facilitation and public speaking training",
+          "type": "workshop",
+          "cost": "$100-500",
+          "time": "4-16 hours",
+          "note": "Teaching a group is a completely different skill from treating a client 1:1. Most therapists are terrified of public speaking. Even a basic Toastmasters-style workshop massively reduces the anxiety and improves delivery. This is the number one skill gap at this rung."
+        },
+        {
+          "name": "Corporate wellness program design CE",
+          "type": "continuing_education",
+          "cost": "$200-600",
+          "time": "8-24 hours",
+          "note": "Learn how to structure ongoing wellness programs (not just one-off chair massage days) for corporate clients. Covers needs assessments, ROI reporting for HR, and recurring program design. This knowledge is what turns a $500 on-site visit into a $5,000/month contract."
+        },
+        {
+          "name": "Ergonomics and workplace wellness certification",
+          "type": "certification",
+          "cost": "$500-2,000",
+          "time": "20-60 hours",
+          "note": "Adds credibility with corporate clients and lets you offer ergonomic workstation assessments as part of your wellness program. HR managers love measurable deliverables like 'reduced employee back pain complaints by 40%' in their annual reports."
+        },
+        {
+          "name": "Basic video recording and editing skills",
+          "type": "self_study",
+          "cost": "$0-100 (YouTube tutorials, free editing software)",
+          "time": "5-10 hours",
+          "note": "Record every workshop from day one, even on a phone tripod. These recordings become online course modules at Rung 4 and 5. Learning basic editing now saves months of re-recording later."
+        }
       ],
       "startup_costs": "Consumer workshops: $500-1,500 (workshop kits, event platform setup, venue rental for first few events, marketing materials). Corporate wellness: $500-2,000 (ergonomic chair, proposal design, networking costs, professional wardrobe). Venue rental for consumer workshops: $0-200/session if partnering with yoga studios or gyms (revenue split), $100-500/session for dedicated space. The smartest path is zero-venue-cost partnerships first: run workshops at yoga studios, gyms, and CrossFit boxes in exchange for revenue splits. This validates your format with zero overhead before committing to your own workshop space.",
       "hours_per_week": "10-15 hands-on 1:1 hours (reduced from 15-22) plus 4-8 hours of workshop delivery plus 5-10 hours of corporate relationship management, program design, and marketing. Total: 20-33 hours per week. The critical shift: group hours replace some 1:1 hours, reducing body toll while maintaining or increasing income. A therapist doing 12 hands-on 1:1 sessions ($1,560/week at $130/session) plus 2 workshops ($1,000-3,000/week) earns more than a full 1:1 schedule with 30-40% less physical strain.",
@@ -251,7 +490,12 @@
         "Spent $3,000 on marketing and venue rental for a public workshop series but only got 4 signups for the first event. Had not built a local following or email list first. The workshop was great but nobody knew about it. Cancelled the series after losing money on event two. (Pattern: audience before product inversion)",
         "Ran 6 successful corporate wellness workshops but never collected email addresses or testimonials from attendees. Had no way to convert workshop attendees into 1:1 clients or future workshop registrants. Each event was a dead end instead of a funnel. (Pattern: missing the capture step)",
         "Partnered with a gym to run workshops but agreed to a 50/50 revenue split when the gym provided only the space. Should have negotiated 80/20 or a flat room rental ($100-200). Gave away half the revenue for a room. (Pattern: partnership over-generosity)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 8,
+        "mid": 12,
+        "high": 18
+      }
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -259,27 +503,51 @@
       "actions": [
         {
           "text": "Pick YouTube as your primary platform and publish 2-3 videos per week demonstrating self-massage techniques, explaining pain conditions, and showing stretching routines. Every question a client asks in a session is a video topic. Massage Sloth built 342K subscribers and Rebel Massage built 400K subscribers with exactly this approach.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Turn your workshop recordings (Rung 3) into polished content. You already have the material. Edit the best demonstrations and explanations into 5-10 minute standalone videos. This is repurposing, not extra work.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Create a lead magnet: a free PDF guide ('5 Self-Massage Techniques for Desk Workers' or 'The Runner's Recovery Toolkit') that requires email signup. Build your email list from day one. This list becomes the sales channel for your membership and courses.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 1
+          }
         },
         {
           "text": "Focus on searchable, evergreen content: 'How to release a tight psoas', 'Self-massage for plantar fasciitis', 'Best stretches for lower back pain.' People search for pain solutions. Educational health content gets high YouTube CPMs ($3-8 per 1,000 views) because health advertisers pay premium rates.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Post short-form clips on Instagram Reels and TikTok showing quick techniques. These platforms drive discovery; YouTube drives depth and trust. Use short-form to capture attention, then funnel viewers to your YouTube channel and email list.",
-          "courage": { "people": 5, "money": 0, "business_commitment": 2 }
+          "courage": {
+            "people": 5,
+            "money": 0,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Collaborate with adjacent professionals: chiropractors, physical therapists, fitness coaches, and yoga teachers. Guest on health podcasts. Cross-promote with complementary creators. The massage therapy content niche is underserved relative to demand.",
-          "courage": { "people": 2, "money": 0, "business_commitment": 1 }
+          "courage": {
+            "people": 2,
+            "money": 0,
+            "business_commitment": 1
+          }
         }
       ],
       "time_estimate": "6-12 months of consistent publishing to reach 1,000-5,000 YouTube subscribers and meaningful inbound leads. Education and health channels grow slower but more sustainably than entertainment, and the audience is high-intent (people searching for pain solutions are ready to buy). Rebel Massage and Massage Sloth both took several years of consistent posting to reach 300K+ subscribers.",
@@ -300,18 +568,72 @@
       "unique_to_career": "Massage content has a unique advantage: the visual demonstration IS the value. A viewer can follow along with a self-massage video and get immediate relief. This creates an instant trust loop that no other experience career matches. A tutor demonstrating algebra on YouTube gives you the concept but not the personalised feedback. A yoga teacher on YouTube gives you the pose but not the adjustment. A massage therapist showing you how to release your own neck tension gives you the result in 5 minutes. This instant-relief dynamic drives higher engagement, higher trust, and faster conversion to paid products.",
       "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for health/wellness content (higher CPM than entertainment). Sponsorships: $500-5,000 per video at 10K-100K subscribers from massage supply companies, health brands, and CE providers. Lead Generation Value: Each email subscriber is worth $1-10/month in future course, membership, and CE sales. Content As Leverage: Content is not the primary revenue at this rung. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible and profitable.",
       "tools": [
-        {"name": "Camera setup (Sony ZV-1 or iPhone 15/16 Pro with tripod)", "purpose": "Recording technique demonstrations and educational content. Massage content requires clear overhead and side angles to show hand placement and pressure direction.", "cost": "$0 (phone you already have) to $800 (dedicated camera)", "when": "Before publishing first video. Start with your phone on a $30 tripod. Upgrade to a dedicated camera only after you have proven you will publish consistently for 3+ months."},
-        {"name": "Ring light or softbox lighting", "purpose": "Consistent, flattering lighting that shows muscle anatomy and hand technique clearly. Bad lighting makes technique demos unwatchable.", "cost": "$30-150", "when": "Before first video. The single biggest quality upgrade for minimal cost. Natural window light works as backup but is inconsistent."},
-        {"name": "Basic video editing software (DaVinci Resolve free, CapCut, or iMovie)", "purpose": "Trimming, adding text overlays for anatomy labels, and creating short-form clips from long-form content. Massage content needs on-screen labels showing muscle names and technique cues.", "cost": "$0 (DaVinci Resolve, CapCut) to $23/month (Adobe Premiere)", "when": "Before publishing. Start with free software. DaVinci Resolve handles everything a massage content creator needs."},
-        {"name": "Lavalier or shotgun microphone", "purpose": "Clear audio for verbal explanations during technique demonstrations. Viewers tolerate mediocre video but leave immediately with bad audio.", "cost": "$30-150 (Rode Wireless Go or similar)", "when": "Before first video. Audio quality matters more than video quality for educational content. A $30 lav mic is a 10x upgrade over phone built-in audio."},
-        {"name": "Email marketing platform with lead magnet delivery (ConvertKit or MailerLite)", "purpose": "Building and nurturing your email list from content viewers. Automated delivery of free PDF guides that capture emails from YouTube descriptions and social bios.", "cost": "$0-30/month for under 1,000 subscribers", "when": "Before publishing first video. Every video description should link to a free resource that captures an email. If you start content without an email capture system, you are building an audience you do not own."},
-        {"name": "Canva Pro or Figma (thumbnails and lead magnet PDFs)", "purpose": "YouTube thumbnails, Instagram graphics, and PDF lead magnets. Consistent visual branding across platforms.", "cost": "$0-13/month", "when": "Before first publish. Thumbnails are the single biggest factor in YouTube click-through rates. A bad thumbnail kills a great video."}
+        {
+          "name": "Camera setup (Sony ZV-1 or iPhone 15/16 Pro with tripod)",
+          "purpose": "Recording technique demonstrations and educational content. Massage content requires clear overhead and side angles to show hand placement and pressure direction.",
+          "cost": "$0 (phone you already have) to $800 (dedicated camera)",
+          "when": "Before publishing first video. Start with your phone on a $30 tripod. Upgrade to a dedicated camera only after you have proven you will publish consistently for 3+ months."
+        },
+        {
+          "name": "Ring light or softbox lighting",
+          "purpose": "Consistent, flattering lighting that shows muscle anatomy and hand technique clearly. Bad lighting makes technique demos unwatchable.",
+          "cost": "$30-150",
+          "when": "Before first video. The single biggest quality upgrade for minimal cost. Natural window light works as backup but is inconsistent."
+        },
+        {
+          "name": "Basic video editing software (DaVinci Resolve free, CapCut, or iMovie)",
+          "purpose": "Trimming, adding text overlays for anatomy labels, and creating short-form clips from long-form content. Massage content needs on-screen labels showing muscle names and technique cues.",
+          "cost": "$0 (DaVinci Resolve, CapCut) to $23/month (Adobe Premiere)",
+          "when": "Before publishing. Start with free software. DaVinci Resolve handles everything a massage content creator needs."
+        },
+        {
+          "name": "Lavalier or shotgun microphone",
+          "purpose": "Clear audio for verbal explanations during technique demonstrations. Viewers tolerate mediocre video but leave immediately with bad audio.",
+          "cost": "$30-150 (Rode Wireless Go or similar)",
+          "when": "Before first video. Audio quality matters more than video quality for educational content. A $30 lav mic is a 10x upgrade over phone built-in audio."
+        },
+        {
+          "name": "Email marketing platform with lead magnet delivery (ConvertKit or MailerLite)",
+          "purpose": "Building and nurturing your email list from content viewers. Automated delivery of free PDF guides that capture emails from YouTube descriptions and social bios.",
+          "cost": "$0-30/month for under 1,000 subscribers",
+          "when": "Before publishing first video. Every video description should link to a free resource that captures an email. If you start content without an email capture system, you are building an audience you do not own."
+        },
+        {
+          "name": "Canva Pro or Figma (thumbnails and lead magnet PDFs)",
+          "purpose": "YouTube thumbnails, Instagram graphics, and PDF lead magnets. Consistent visual branding across platforms.",
+          "cost": "$0-13/month",
+          "when": "Before first publish. Thumbnails are the single biggest factor in YouTube click-through rates. A bad thumbnail kills a great video."
+        }
       ],
       "education": [
-        {"name": "YouTube SEO and content strategy course (Ali Abdaal, Film Booth, or Think Media)", "type": "self_study", "cost": "$0-500", "time": "10-20 hours", "note": "Understanding YouTube search, thumbnails, retention, and algorithm is as important as the content itself. Health content grows through search, not virality. Learn how people find pain-related content and optimise for those queries."},
-        {"name": "On-camera presentation skills", "type": "self_study", "cost": "$0-200", "time": "5-10 hours plus ongoing practice", "note": "Most therapists are comfortable working in silence with clients but freeze on camera. Practice talking through techniques on camera for 2 weeks before publishing anything. The first 10 videos will feel awkward. That is normal."},
-        {"name": "Basic graphic design for thumbnails and lead magnets", "type": "self_study", "cost": "$0 (Canva tutorials)", "time": "3-5 hours", "note": "You do not need to be a designer. Learn the Canva thumbnail template approach: bold text, your face, contrast colors. This is a 2-hour skill that determines whether anyone clicks your video."},
-        {"name": "Copyright and medical disclaimer knowledge", "type": "self_study", "cost": "Free (ABMP resources, YouTube creator academy)", "time": "2-4 hours", "note": "Health content carries liability. Every video needs a disclaimer that content is educational, not medical advice. Understand what claims you can and cannot make, especially around pain treatment and medical conditions."}
+        {
+          "name": "YouTube SEO and content strategy course (Ali Abdaal, Film Booth, or Think Media)",
+          "type": "self_study",
+          "cost": "$0-500",
+          "time": "10-20 hours",
+          "note": "Understanding YouTube search, thumbnails, retention, and algorithm is as important as the content itself. Health content grows through search, not virality. Learn how people find pain-related content and optimise for those queries."
+        },
+        {
+          "name": "On-camera presentation skills",
+          "type": "self_study",
+          "cost": "$0-200",
+          "time": "5-10 hours plus ongoing practice",
+          "note": "Most therapists are comfortable working in silence with clients but freeze on camera. Practice talking through techniques on camera for 2 weeks before publishing anything. The first 10 videos will feel awkward. That is normal."
+        },
+        {
+          "name": "Basic graphic design for thumbnails and lead magnets",
+          "type": "self_study",
+          "cost": "$0 (Canva tutorials)",
+          "time": "3-5 hours",
+          "note": "You do not need to be a designer. Learn the Canva thumbnail template approach: bold text, your face, contrast colors. This is a 2-hour skill that determines whether anyone clicks your video."
+        },
+        {
+          "name": "Copyright and medical disclaimer knowledge",
+          "type": "self_study",
+          "cost": "Free (ABMP resources, YouTube creator academy)",
+          "time": "2-4 hours",
+          "note": "Health content carries liability. Every video needs a disclaimer that content is educational, not medical advice. Understand what claims you can and cannot make, especially around pain treatment and medical conditions."
+        }
       ],
       "startup_costs": "Minimal financial investment, significant time investment. Camera/phone setup: $0-800. Lighting: $30-150. Microphone: $30-150. Editing software: $0. Email platform: $0-30/month. Canva: $0-13/month. Total: $60-1,150 to start. The real cost is the 10-15 hours per week of content creation time (scripting, filming, editing, publishing, repurposing) on top of your existing practice. This is the rung where most therapists stall because the time investment feels uncompensated for 6-12 months. The payoff is deferred to Rung 5 and 6 where your audience becomes the sales channel.",
       "hours_per_week": "10-15 hands-on 1:1 hours plus 2-4 hours workshops plus 10-15 hours content creation (scripting 2-3 hrs, filming 2-3 hrs, editing 3-5 hrs, publishing and engagement 2-3 hrs). Total: 25-35 hours per week. The critical decision is whether to reduce 1:1 hours to make time for content or add content on top. Most successful massage content creators maintain 12-15 hands-on hours for income while dedicating mornings or one full day per week to batch-filming content. Batch filming (3-5 videos in one session) is essential, filming one video at a time is unsustainable.",
@@ -322,7 +644,12 @@
         "Built 3,000 YouTube subscribers but never created a lead magnet or email capture. All subscribers are on YouTube, which controls the algorithm. When YouTube changed recommendation patterns, views dropped 60%. Had no owned audience to fall back on. (Pattern: rented audience only)",
         "Created content about every massage modality (Swedish, deep tissue, hot stone, Thai, prenatal, sports, lymphatic) instead of going deep on one niche. Channel had no identity. Viewers searching for 'IT band release' found one video buried among 50 unrelated topics. (Pattern: content scatter)",
         "Started a YouTube channel and an Instagram and a TikTok and a podcast simultaneously. Spread across 4 platforms, produced mediocre content on all of them, grew none of them. Should have mastered YouTube first (searchable, evergreen) then repurposed to other platforms. (Pattern: platform sprawl)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 14,
+        "mid": 21,
+        "high": 30
+      }
     },
     "4_to_5": {
       "rung_from": "content",
@@ -330,27 +657,51 @@
       "actions": [
         {
           "text": "Create a membership community ($29-97/month) that combines your self-care video library, live monthly Q&A sessions, and a wellness community. Platforms like Circle, Mighty Networks, or Skool handle the infrastructure. Seed it with your workshop recordings (Rung 3) and content library (Rung 4).",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Offer tiered access: $29/month for self-care video library only, $67/month for library plus live monthly group sessions plus community, $97/month for everything plus a monthly 15-minute virtual check-in. Let members self-select their commitment level.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 2 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 2
+          }
         },
         {
           "text": "Build a self-paced online course as the entry product: 'The Complete Self-Massage Toolkit' or 'Pain-Free Office Worker in 30 Days' priced at $97-297. Host on Teachable, Thinkific, or Kajabi. This one-time purchase becomes the gateway to the monthly membership.",
-          "courage": { "people": 4, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 4,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "For massage therapists specifically: create an ongoing care plan membership where local clients pay $99-149/month for one monthly massage plus unlimited access to your online self-care library and community. Massage membership programs increase annual income by up to 30% and retain clients for an average of 2.4 years. 30 members at $99/month is $2,970/month recurring before any additional bookings.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "If you hold CE-eligible credentials, create continuing education courses for other therapists. NCBTMB-approved CE courses ($50-200 per course) have a built-in market because every therapist needs 12-24 CE hours every renewal cycle. This is recurring demand by regulation.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Launch to your email list first. Even 500 subscribers can produce 20-40 founding members. Add a monthly content drop (new technique videos, updated routines, guest expert sessions) to reduce churn. The membership must feel alive, not static.",
-          "courage": { "people": 4, "money": 1, "business_commitment": 2 }
+          "courage": {
+            "people": 4,
+            "money": 1,
+            "business_commitment": 2
+          }
         }
       ],
       "time_estimate": "3-6 months to launch after building an audience of 1,000+ email subscribers. Reaching $5K/month recurring typically takes 6-12 months of active membership building. The hybrid model (local hands-on membership + online self-care membership) can reach $5-10K/month faster because local members pay higher rates.",
@@ -372,18 +723,73 @@
       "unique_to_career": "Massage therapists have TWO distinct membership paths that most experience careers do not: (1) the local hands-on membership where clients prepay monthly for regular sessions (the Massage Envy model, but independent and without the franchise fee), and (2) the online education membership for other therapists via CE courses. Path 1 solves the booking volatility problem and creates predictable income. Path 2 leverages your expertise without any hands-on work. The body ceiling makes this split uniquely valuable: at Rung 1 you are limited to 4-6 sessions per day. At Rung 5, your local membership fills those sessions predictably while your online membership earns unlimited income on top.",
       "pricing": "Self Paced Course: $97-297 one-time (self-care toolkit for consumers or introductory CE for therapists). Consumer Membership: $29-97/month for online self-care library, community, and live sessions. Local Hybrid Membership: $99-149/month for one monthly massage plus online access (retention avg 2.4 years). Ce Course For Therapists: $50-200 per course for NCBTMB-approved continuing education. Revenue At Scale: 100 local members at $99/month = $9,900/month recurring. 200 online members at $47/month = $9,400/month recurring. Combined = $19,300/month.",
       "tools": [
-        {"name": "Online course and membership platform (Teachable, Kajabi, or Thinkific)", "purpose": "Hosts your self-paced courses, membership content library, and handles recurring billing. Some platforms include community features, reducing tool count.", "cost": "$39-199/month depending on platform and tier", "when": "Before launching any digital product. Choose based on whether you need course-only (Teachable), membership-community (Mighty Networks, Skool), or all-in-one (Kajabi). Most massage creators start with Teachable or Skool."},
-        {"name": "Community platform (Circle, Mighty Networks, Skool, or Discord)", "purpose": "Member interaction, live Q&A hosting, peer support, and reducing churn. The community is what keeps members paying month 3+. Without it, your membership is just a video library people cancel after watching.", "cost": "$33-99/month (Circle), $33/month (Mighty Networks), $99/month (Skool), free (Discord)", "when": "At membership launch. The community must be live from day one with founding members."},
-        {"name": "Live streaming tool (Zoom, StreamYard, or built-in platform features)", "purpose": "Monthly live Q&A sessions, group coaching calls, and member-only demonstrations. Live elements are the highest churn-reduction tool in memberships.", "cost": "$0-25/month (Zoom Pro)", "when": "At membership launch. Schedule monthly live sessions before you have members so the calendar is set when they join."},
-        {"name": "Local membership billing system (integrated into your practice management software)", "purpose": "Automated monthly billing for local hybrid members (massage + online access). Must handle appointment scheduling and recurring payments together.", "cost": "Usually included in Jane App, Cliniko, or ClinicSense subscription", "when": "Before offering local hybrid memberships. Manual invoicing for recurring memberships is an administrative nightmare at 20+ members."},
-        {"name": "NCBTMB Approved Provider application (if creating CE courses)", "purpose": "Official approval to offer continuing education credits. Without this, your courses are just education. With it, every licensed therapist in 46 states is a potential buyer because CE is mandatory.", "cost": "$300-500 application fee plus annual renewal", "when": "Before launching any CE-focused course. The approval process takes 4-8 weeks. Apply early."}
+        {
+          "name": "Online course and membership platform (Teachable, Kajabi, or Thinkific)",
+          "purpose": "Hosts your self-paced courses, membership content library, and handles recurring billing. Some platforms include community features, reducing tool count.",
+          "cost": "$39-199/month depending on platform and tier",
+          "when": "Before launching any digital product. Choose based on whether you need course-only (Teachable), membership-community (Mighty Networks, Skool), or all-in-one (Kajabi). Most massage creators start with Teachable or Skool."
+        },
+        {
+          "name": "Community platform (Circle, Mighty Networks, Skool, or Discord)",
+          "purpose": "Member interaction, live Q&A hosting, peer support, and reducing churn. The community is what keeps members paying month 3+. Without it, your membership is just a video library people cancel after watching.",
+          "cost": "$33-99/month (Circle), $33/month (Mighty Networks), $99/month (Skool), free (Discord)",
+          "when": "At membership launch. The community must be live from day one with founding members."
+        },
+        {
+          "name": "Live streaming tool (Zoom, StreamYard, or built-in platform features)",
+          "purpose": "Monthly live Q&A sessions, group coaching calls, and member-only demonstrations. Live elements are the highest churn-reduction tool in memberships.",
+          "cost": "$0-25/month (Zoom Pro)",
+          "when": "At membership launch. Schedule monthly live sessions before you have members so the calendar is set when they join."
+        },
+        {
+          "name": "Local membership billing system (integrated into your practice management software)",
+          "purpose": "Automated monthly billing for local hybrid members (massage + online access). Must handle appointment scheduling and recurring payments together.",
+          "cost": "Usually included in Jane App, Cliniko, or ClinicSense subscription",
+          "when": "Before offering local hybrid memberships. Manual invoicing for recurring memberships is an administrative nightmare at 20+ members."
+        },
+        {
+          "name": "NCBTMB Approved Provider application (if creating CE courses)",
+          "purpose": "Official approval to offer continuing education credits. Without this, your courses are just education. With it, every licensed therapist in 46 states is a potential buyer because CE is mandatory.",
+          "cost": "$300-500 application fee plus annual renewal",
+          "when": "Before launching any CE-focused course. The approval process takes 4-8 weeks. Apply early."
+        }
       ],
       "education": [
-        {"name": "Online course creation and instructional design", "type": "self_study", "cost": "$0-500 (free YouTube resources or a course like Ship30 or Course Creator Pro)", "time": "10-20 hours", "note": "Recording technique demos is not the same as designing a course. Learn module sequencing, learning outcomes, student progression, and completion optimisation. A well-designed 6-module course outperforms a 50-video content dump."},
-        {"name": "Community management and engagement strategies", "type": "self_study", "cost": "$0-200", "time": "5-10 hours", "note": "Dead communities kill memberships. Learn daily engagement tactics, welcome sequences, member spotlights, and how to seed conversations. The community needs 20-30 active members before it becomes self-sustaining."},
-        {"name": "NCBTMB Approved Provider requirements and application process", "type": "self_study", "cost": "Free (NCBTMB website)", "time": "5-10 hours for application preparation", "note": "Requires 5+ years professional experience OR completion of an NCBTMB-approved teacher-training program. The application requires detailed course outlines, learning objectives, assessment methods, and instructor credentials. Worth the effort because CE-approved courses have structural demand."},
-        {"name": "Email marketing automation (sequences, segmentation, launch strategies)", "type": "self_study", "cost": "$0-200", "time": "5-15 hours", "note": "Your launch sequence (3-5 emails over 7-10 days) determines whether your membership starts with 20 founding members or 3. Learn cart-open, social proof, deadline urgency, and FAQ objection-handling email structures."},
-        {"name": "Subscription pricing and retention psychology", "type": "self_study", "cost": "$0 (blogs, podcasts)", "time": "3-5 hours", "note": "Understand why members churn (months 2-3 is the danger zone), how to design an onboarding sequence that hooks new members, and how annual vs monthly pricing affects LTV. The difference between $29/month and $47/month membership pricing is massive at 100+ members."}
+        {
+          "name": "Online course creation and instructional design",
+          "type": "self_study",
+          "cost": "$0-500 (free YouTube resources or a course like Ship30 or Course Creator Pro)",
+          "time": "10-20 hours",
+          "note": "Recording technique demos is not the same as designing a course. Learn module sequencing, learning outcomes, student progression, and completion optimisation. A well-designed 6-module course outperforms a 50-video content dump."
+        },
+        {
+          "name": "Community management and engagement strategies",
+          "type": "self_study",
+          "cost": "$0-200",
+          "time": "5-10 hours",
+          "note": "Dead communities kill memberships. Learn daily engagement tactics, welcome sequences, member spotlights, and how to seed conversations. The community needs 20-30 active members before it becomes self-sustaining."
+        },
+        {
+          "name": "NCBTMB Approved Provider requirements and application process",
+          "type": "self_study",
+          "cost": "Free (NCBTMB website)",
+          "time": "5-10 hours for application preparation",
+          "note": "Requires 5+ years professional experience OR completion of an NCBTMB-approved teacher-training program. The application requires detailed course outlines, learning objectives, assessment methods, and instructor credentials. Worth the effort because CE-approved courses have structural demand."
+        },
+        {
+          "name": "Email marketing automation (sequences, segmentation, launch strategies)",
+          "type": "self_study",
+          "cost": "$0-200",
+          "time": "5-15 hours",
+          "note": "Your launch sequence (3-5 emails over 7-10 days) determines whether your membership starts with 20 founding members or 3. Learn cart-open, social proof, deadline urgency, and FAQ objection-handling email structures."
+        },
+        {
+          "name": "Subscription pricing and retention psychology",
+          "type": "self_study",
+          "cost": "$0 (blogs, podcasts)",
+          "time": "3-5 hours",
+          "note": "Understand why members churn (months 2-3 is the danger zone), how to design an onboarding sequence that hooks new members, and how annual vs monthly pricing affects LTV. The difference between $29/month and $47/month membership pricing is massive at 100+ members."
+        }
       ],
       "startup_costs": "Platform costs: $500-2,500/year (course + community + streaming tools). NCBTMB application: $300-500 if creating CE courses. Course production: 40-80 hours of content creation time (can repurpose Rung 3 workshop recordings and Rung 4 video content). Launch marketing: $200-500 (paid promotion to your email list and social audience). Total financial investment: $1,000-3,500 to launch. The real cost is the 80-120 hours of setup work over 2-3 months: platform configuration, course filming, community setup, pricing strategy, launch email sequence, and founding member recruitment. This is front-loaded work that pays recurring dividends.",
       "hours_per_week": "8-12 hands-on 1:1 hours (further reduced, now filled primarily by local membership clients) plus 2-4 hours content creation (reduced from Rung 4, now repurposing membership content) plus 5-10 hours membership management (community engagement, live sessions, member support, CE course updates). Total: 15-26 hours per week. The body toll is now at its lowest point in the entire career. A therapist with 30 local members seeing one session each per month (8 sessions per week), plus 100 online members requiring 5 hours per week of community and live work, is earning $12,000-15,000/month while only doing 8 hands-on hours per week. This is the rung where the body ceiling stops mattering.",
@@ -394,7 +800,12 @@
         "Priced the online membership at $15/month because it felt wrong to charge more for pre-recorded videos. At 50 members that is $750/month, barely covering platform costs. Meanwhile a competitor with similar content charged $67/month and earned $3,350 from the same 50 members. The live Q&A and community access justify the higher price, not just the videos. (Pattern: imposter pricing)",
         "Built a thriving online membership but neglected the local hybrid model. Could have had 30 local clients at $99/month ($2,970/month guaranteed, 2.4-year average retention) in addition to the online membership. The local hybrid is the highest-retention, lowest-churn membership model in massage because the hands-on session anchors the monthly value. (Pattern: ignoring the hybrid advantage)",
         "Got NCBTMB approval for a CE course but only promoted it on their own social media. Did not submit to the NCBTMB provider directory, did not reach out to massage schools, did not advertise in ABMP publications. The structural demand is there (every therapist MUST do CE) but you have to show up where therapists search for CE providers. (Pattern: build it and they will come)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 20,
+        "mid": 30,
+        "high": 42
+      }
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -402,27 +813,51 @@
       "actions": [
         {
           "text": "Document your treatment methodology into a replicable system. What is YOUR protocol for assessing clients? YOUR sequence of techniques for chronic pain? YOUR approach to combining modalities? This intellectual property is what you certify others in. Tom Myers did this with Structural Integration. Til Luchau did this with Advanced Myofascial Techniques.",
-          "courage": { "people": 0, "money": 0, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 0,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Build a certification program ($2,000-5,000 per trainee) that teaches other therapists your method. Include: assessment framework, treatment protocols, session scripts, business setup guide, and marketing templates. The program should produce competent practitioners, not just informed students.",
-          "courage": { "people": 3, "money": 3, "business_commitment": 4 }
+          "courage": {
+            "people": 3,
+            "money": 3,
+            "business_commitment": 4
+          }
         },
         {
           "text": "Get NCBTMB approval for your program so graduates earn CE credits. Becoming an NCBTMB Approved Provider requires 5+ years of professional experience OR completion of an NCBTMB-approved teacher-training program. The approval gives your certification credibility and regulatory value.",
-          "courage": { "people": 0, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 0,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Start with a beta cohort of 5-10 trainees at 50% price. Certify them, track their client outcomes, and use those results to market the full-price program. Quality control matters: if your certified therapists deliver poor results, your brand suffers.",
-          "courage": { "people": 2, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 2,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Create ongoing support for certified therapists: a private community, quarterly training updates, case supervision sessions, and access to your treatment protocols and marketing materials. Charge an annual renewal fee ($200-500/year) for continued certification and updated resources.",
-          "courage": { "people": 3, "money": 2, "business_commitment": 3 }
+          "courage": {
+            "people": 3,
+            "money": 2,
+            "business_commitment": 3
+          }
         },
         {
           "text": "Consider the clinic ownership or franchise route as an alternative or complement: open a multi-therapist practice ($25-75K startup for a 2-room studio) where your certified therapists deliver your method under your brand. A healthy multi-therapist studio nets 10-20% on $300-500K+ revenue. Massage Envy proves the model at $1.2M avg unit revenue, but independent multi-therapist practices keep far more margin without franchise fees.",
-          "courage": { "people": 3, "money": 5, "business_commitment": 5 }
+          "courage": {
+            "people": 3,
+            "money": 5,
+            "business_commitment": 5
+          }
         }
       ],
       "time_estimate": "12-24 months to design, get NCBTMB approval, beta test, and launch a certification program. Building to 50+ certified practitioners typically takes 2-3 years. Tom Myers and Til Luchau both took 10+ years to build global training empires, but they started before online education existed. With a content audience (Rung 4) and membership community (Rung 5), you can accelerate significantly.",
@@ -444,19 +879,79 @@
       "unique_to_career": "Massage therapy certification has two unique paths other experience careers lack: (1) the CE-mandated path, every therapist in 46 states MUST complete continuing education to maintain their license, so your certification is not competing for discretionary spending but fulfilling a regulatory requirement. This is structural demand that yoga and tutoring do not have. (2) The clinic/franchise path, where your certified therapists practice under your brand in physical locations you own or license. Tom Myers (Anatomy Trains) built a global training empire. Massage Envy built a $1.2M-per-unit franchise empire. These are both Rung 6 outcomes, just different expressions: one certifies individuals, the other certifies locations. The body ceiling that limited you at Rung 0-1 is now irrelevant. Your hands never touch a client. Your method does.",
       "pricing": "Individual Certification: $2,000-5,000 per trainee for 40-100 hour training program. Annual Renewal: $200-500/year for continued certification, updated protocols, and community access. Institutional Licensing: $5,000-50,000/year per school or clinic chain for curriculum use. Multi Therapist Practice: $300-500K+ annual revenue at 10-20% net margin for a 3-5 therapist studio. Franchise Ceiling: Massage Envy avg unit $1.21M revenue, ~$182K owner earnings; Hand & Stone avg $1.33M, ~$214K owner earnings",
       "tools": [
-        {"name": "Learning management system with certification tracking (Teachable Pro, Thinkific Plus, or custom LMS)", "purpose": "Delivers certification curriculum, tracks trainee progress, issues certificates, and manages cohort logistics. Must handle both online modules and in-person practical assessments.", "cost": "$99-399/month depending on platform tier and features", "when": "Before accepting first cohort. The LMS must be configured with the full curriculum, assessment rubrics, and certificate templates before trainees begin."},
-        {"name": "Video conferencing with breakout rooms (Zoom Business or Teams)", "purpose": "Live training sessions, supervised practice sessions, case consultations, and cohort group work. Breakout rooms are essential for paired technique practice in virtual training.", "cost": "$20-30/month", "when": "Before first cohort. Test breakout room workflows with beta testers before going live."},
-        {"name": "Legal entity and trademark registration", "purpose": "Protect your method name, certification brand, and training materials as intellectual property. Prevents others from copying your program or using your certification name.", "cost": "$500-3,000 (LLC formation, trademark filing, attorney consultation)", "when": "Before publicly announcing the certification. Once your method name is in the market without trademark protection, someone else can register it."},
-        {"name": "Practitioner directory and CRM for certified graduates", "purpose": "Public-facing directory where clients can find your certified practitioners. Also tracks renewal dates, CE compliance, and ongoing quality metrics.", "cost": "$50-200/month (custom website section or dedicated CRM like HoneyBook)", "when": "Before first cohort graduates. The directory is part of the value proposition: graduates get listed and receive client referrals from your brand."},
-        {"name": "Assessment rubrics and practical evaluation tools", "purpose": "Standardised grading criteria for hands-on technique evaluation, case study review, and clinical competency testing. Without formal assessment, your certification is meaningless.", "cost": "$0-500 (custom development time, possibly attorney review)", "when": "Before first cohort. The rubric must be ready before trainees start so expectations are clear from day one."},
-        {"name": "Multi-location practice management (if clinic route: Boulevard, Mindbody, or Vagaro Business)", "purpose": "If opening a multi-therapist practice: manages multiple practitioners, room scheduling, inventory, payroll, and client routing across locations.", "cost": "$100-500/month depending on number of practitioners and locations", "when": "Only if pursuing the clinic ownership path alongside or instead of individual certification. Not needed for the pure training/certification route."}
+        {
+          "name": "Learning management system with certification tracking (Teachable Pro, Thinkific Plus, or custom LMS)",
+          "purpose": "Delivers certification curriculum, tracks trainee progress, issues certificates, and manages cohort logistics. Must handle both online modules and in-person practical assessments.",
+          "cost": "$99-399/month depending on platform tier and features",
+          "when": "Before accepting first cohort. The LMS must be configured with the full curriculum, assessment rubrics, and certificate templates before trainees begin."
+        },
+        {
+          "name": "Video conferencing with breakout rooms (Zoom Business or Teams)",
+          "purpose": "Live training sessions, supervised practice sessions, case consultations, and cohort group work. Breakout rooms are essential for paired technique practice in virtual training.",
+          "cost": "$20-30/month",
+          "when": "Before first cohort. Test breakout room workflows with beta testers before going live."
+        },
+        {
+          "name": "Legal entity and trademark registration",
+          "purpose": "Protect your method name, certification brand, and training materials as intellectual property. Prevents others from copying your program or using your certification name.",
+          "cost": "$500-3,000 (LLC formation, trademark filing, attorney consultation)",
+          "when": "Before publicly announcing the certification. Once your method name is in the market without trademark protection, someone else can register it."
+        },
+        {
+          "name": "Practitioner directory and CRM for certified graduates",
+          "purpose": "Public-facing directory where clients can find your certified practitioners. Also tracks renewal dates, CE compliance, and ongoing quality metrics.",
+          "cost": "$50-200/month (custom website section or dedicated CRM like HoneyBook)",
+          "when": "Before first cohort graduates. The directory is part of the value proposition: graduates get listed and receive client referrals from your brand."
+        },
+        {
+          "name": "Assessment rubrics and practical evaluation tools",
+          "purpose": "Standardised grading criteria for hands-on technique evaluation, case study review, and clinical competency testing. Without formal assessment, your certification is meaningless.",
+          "cost": "$0-500 (custom development time, possibly attorney review)",
+          "when": "Before first cohort. The rubric must be ready before trainees start so expectations are clear from day one."
+        },
+        {
+          "name": "Multi-location practice management (if clinic route: Boulevard, Mindbody, or Vagaro Business)",
+          "purpose": "If opening a multi-therapist practice: manages multiple practitioners, room scheduling, inventory, payroll, and client routing across locations.",
+          "cost": "$100-500/month depending on number of practitioners and locations",
+          "when": "Only if pursuing the clinic ownership path alongside or instead of individual certification. Not needed for the pure training/certification route."
+        }
       ],
       "education": [
-        {"name": "NCBTMB Approved Provider or Teacher Trainer certification", "type": "certification", "cost": "$500-2,000 (application fees and required teacher-training course)", "time": "24-60 hours for teacher trainer course plus application processing (4-8 weeks)", "note": "The gold standard for credibility. NCBTMB approval means your certification counts toward mandatory CE hours in 46 states. Without it, your certification is a nice credential but does not fulfil a regulatory requirement. With it, you have structural demand."},
-        {"name": "Curriculum design and adult learning theory", "type": "self_study", "cost": "$0-500", "time": "10-20 hours", "note": "Teaching therapists is different from treating clients or creating content for consumers. Learn competency-based curriculum design, practical skills assessment, and how to structure a multi-week training that produces practitioners, not just informed students."},
-        {"name": "Business law for licensing and intellectual property", "type": "consultation", "cost": "$500-2,000 (attorney consultation, 2-4 hours)", "time": "2-4 hours plus ongoing as needed", "note": "Understand licensing agreements, liability limitations, quality control clauses, and what happens when a certified practitioner harms a client. Your certification creates a chain of accountability. Get legal counsel before the first cohort, not after the first incident."},
-        {"name": "Franchise and licensing business models", "type": "self_study", "cost": "$0-200 (books, podcasts, FDD research)", "time": "10-20 hours", "note": "Study how Massage Envy ($1.21M avg unit), Hand & Stone ($1.33M avg unit), and independent training empires like Tom Myers scale. Understand the difference between licensing your method (low overhead, high margin), opening clinics (high capital, operational complexity), and franchising (legal complexity, massive scale). Most massage therapists should start with individual certification and explore institutional licensing before attempting multi-location."},
-        {"name": "Advanced clinical specialisation to deepen your method", "type": "continuing_education", "cost": "$2,000-5,000", "time": "60-200 hours", "note": "Your certification is only as valuable as the method behind it. Continuing to deepen your clinical expertise (advanced craniosacral, visceral manipulation, structural integration) keeps your method evolving and gives you new material for annual certification updates."}
+        {
+          "name": "NCBTMB Approved Provider or Teacher Trainer certification",
+          "type": "certification",
+          "cost": "$500-2,000 (application fees and required teacher-training course)",
+          "time": "24-60 hours for teacher trainer course plus application processing (4-8 weeks)",
+          "note": "The gold standard for credibility. NCBTMB approval means your certification counts toward mandatory CE hours in 46 states. Without it, your certification is a nice credential but does not fulfil a regulatory requirement. With it, you have structural demand."
+        },
+        {
+          "name": "Curriculum design and adult learning theory",
+          "type": "self_study",
+          "cost": "$0-500",
+          "time": "10-20 hours",
+          "note": "Teaching therapists is different from treating clients or creating content for consumers. Learn competency-based curriculum design, practical skills assessment, and how to structure a multi-week training that produces practitioners, not just informed students."
+        },
+        {
+          "name": "Business law for licensing and intellectual property",
+          "type": "consultation",
+          "cost": "$500-2,000 (attorney consultation, 2-4 hours)",
+          "time": "2-4 hours plus ongoing as needed",
+          "note": "Understand licensing agreements, liability limitations, quality control clauses, and what happens when a certified practitioner harms a client. Your certification creates a chain of accountability. Get legal counsel before the first cohort, not after the first incident."
+        },
+        {
+          "name": "Franchise and licensing business models",
+          "type": "self_study",
+          "cost": "$0-200 (books, podcasts, FDD research)",
+          "time": "10-20 hours",
+          "note": "Study how Massage Envy ($1.21M avg unit), Hand & Stone ($1.33M avg unit), and independent training empires like Tom Myers scale. Understand the difference between licensing your method (low overhead, high margin), opening clinics (high capital, operational complexity), and franchising (legal complexity, massive scale). Most massage therapists should start with individual certification and explore institutional licensing before attempting multi-location."
+        },
+        {
+          "name": "Advanced clinical specialisation to deepen your method",
+          "type": "continuing_education",
+          "cost": "$2,000-5,000",
+          "time": "60-200 hours",
+          "note": "Your certification is only as valuable as the method behind it. Continuing to deepen your clinical expertise (advanced craniosacral, visceral manipulation, structural integration) keeps your method evolving and gives you new material for annual certification updates."
+        }
       ],
       "startup_costs": "Certification program: $5,000-15,000 (LMS setup and configuration, curriculum development time (100-200 hours), legal entity and trademark, NCBTMB application, beta cohort facilitation, marketing materials, practitioner directory build). Multi-therapist clinic (alternative path): $25,000-75,000 (lease deposit, build-out for 2-4 treatment rooms, equipment, furniture, insurance, hiring, initial operating capital for 3-6 months before breakeven). The certification path has dramatically lower capital requirements than the clinic path but requires more intellectual property development. Most successful certification creators spend 6-12 months documenting their method before accepting any trainees.",
       "hours_per_week": "0-5 hands-on 1:1 hours (optional, only for high-value demonstration or VIP clients) plus 10-20 hours training delivery (live sessions, cohort management, assessments, case supervision) plus 5-10 hours business development (marketing, institutional partnerships, curriculum updates, graduate support). Total: 15-35 hours per week with ZERO body ceiling constraint. At this rung, your income is completely decoupled from your physical capacity. A certification program with 2 cohorts of 10 trainees per year at $4,000 each is $80,000 from training alone, plus $2,000-5,000/year in renewal fees from each graduate, plus institutional licensing at $5,000-50,000/year per school. The hands never touch a client unless you choose to.",
@@ -467,7 +962,12 @@
         "Launched a certification for $1,200 and attracted 40 trainees in year one. Sounded great until the support burden crushed them: 40 people needing case supervision, assessment grading, and community management. At $1,200, the per-trainee revenue did not justify the support time. Raised price to $3,500, got 15 trainees, earned more total revenue, and delivered a better experience. (Pattern: volume over value pricing)",
         "Opened a multi-therapist clinic with 3 treatment rooms and hired 2 therapists. Did not build management systems, clinical protocols, or quality monitoring before hiring. Each therapist did their own thing, client experience was inconsistent, and online reviews suffered. The clinic is an operations business, not just a bigger version of solo practice. (Pattern: scaling without systems)",
         "Got NCBTMB approval for a CE certification but only marketed it through their own social media audience. Never approached massage schools for curriculum licensing, never exhibited at ABMP or AMTA conferences, never submitted to CE directories. The structural demand is enormous (every therapist needs CE) but you must actively distribute through institutional channels, not just organic social media. (Pattern: consumer marketing for an institutional product)"
-      ]
+      ],
+      "cumulative_months": {
+        "low": 32,
+        "mid": 48,
+        "high": 66
+      }
     }
   },
   "unique_vs_other_careers": "Three things make massage fundamentally different from yoga/PT/tutoring on the same ladder: (1) The body ceiling, 4-6 sessions per day is a hard physical limit, not a scheduling choice. A yoga instructor can teach 4 group classes of 30 people each. A massage therapist treats 4-6 people, period. (2) The licensing barrier, 500-1,000 hours of training plus state exams before you can legally practice. Yoga has no licensing requirement. (3) The mobile/outcall premium, massage can command 20-40% more for house calls because the convenience is real and the equipment is portable. The body ceiling makes ladder climbing not optional but survival-critical for career longevity.",
