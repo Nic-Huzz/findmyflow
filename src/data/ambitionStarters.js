@@ -14,55 +14,10 @@ export const MILESTONE_STARTERS = {
       { label: 'Runway', task_type: 'tier', tier_thresholds: [1, 3, 6, 12], gem_value: 10, sort_order: 4 },
       { label: 'Capital leverage', task_type: 'tier', tier_thresholds: [1, 2, 3, 4], gem_value: 10, sort_order: 5 },
     ],
-    tools: [
-      { label: 'Set up CRM', task_type: 'setup', gem_value: 5, sort_order: 0 },
-      { label: 'Build landing page', task_type: 'setup', gem_value: 5, sort_order: 1 },
-      { label: 'Create first ad', task_type: 'setup', gem_value: 5, sort_order: 2 },
-    ],
-    learning: [
-      {
-        label: 'Attraction offer',
-        subtitle: 'Something free or cheap that gets strangers to try you',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 0,
-        prefill: { description: 'Launch my attraction offer', kpiReason: 'To get strangers to try me', kpiLabel: 'Signups' },
-      },
-      {
-        label: 'Core offer with a price on it',
-        subtitle: 'The main thing you sell. Someone paid for it.',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 1,
-        prefill: { description: 'Sell my core offer', kpiReason: 'To prove someone will pay for this', kpiLabel: 'Buyers' },
-      },
-      {
-        label: 'Upsell offer',
-        subtitle: 'The next step for people who loved the first thing',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 2,
-        prefill: { description: 'Offer an upsell to existing buyers', kpiReason: 'People who want more after the core', kpiLabel: 'Upgrade rate' },
-      },
-      {
-        label: 'Downsell offer',
-        subtitle: 'A smaller version for people who aren\'t ready yet',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 3,
-        prefill: { description: 'Offer a smaller option', kpiReason: 'People who said no to the core', kpiLabel: 'Rescue rate' },
-      },
-      {
-        label: 'Continuity offer',
-        subtitle: 'Something people pay for every month',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 4,
-        prefill: { description: 'Launch a recurring offer', kpiReason: 'To earn money every month', kpiLabel: 'Subscribers' },
-      },
-      {
-        label: 'Best customer acquisition channel identified',
-        subtitle: 'You tried multiple channels and found the one that works',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 5,
-        prefill: { description: 'Test a customer acquisition channel', kpiReason: 'To find what works', kpiLabel: 'Cost per customer' },
-      },
-      {
-        label: 'Follow-on sell at an event',
-        subtitle: 'You made an offer at the end of an experience',
-        task_type: 'setup', creates_move: true, gem_value: 8, sort_order: 6,
-        prefill: { description: 'Make an offer at my event', kpiReason: 'To turn attendees into buyers', kpiLabel: 'Sales on the night' },
-      },
-    ],
+    // tools + learning removed: career playbook (via challengeGenerator) is the source of truth
+    // for all Get Paid tasks. Generic starters replaced by per-career, per-rung actions.
+    tools: [],
+    learning: [],
   },
   master_it: {
     core: [
