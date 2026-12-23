@@ -102,6 +102,16 @@
       ],
       "acquisition": "Instagram and Pinterest are the primary discovery channels for interior designers. Post before/after reveals, process content, and design tips 3-5 times per week. Build relationships with real estate agents for staging referrals. Join local BNI or networking groups where your target clients (homeowners, property developers, real estate investors) gather. Havenly and Decorilla offer platform-based work for building volume and reviews, though platform rates ($159-499/project) are lower than independent e-design pricing ($500-1,500/room).",
       "pricing": "E-design packages: $399-800 per room (independent), $159-499 (platform-based). First in-person projects: $1,500-5,000 per room. Home staging consultations: $300-1,500. Vacant staging: $1,500-5,000/month per property. Always quote procurement as a separate line item: either cost-plus (trade cost + 25-35% fee) or retail pricing (sell at list, keep the trade discount as margin). A $30,000 furnishing order at 30% markup generates $9,000 in procurement profit before design fees.",
+      "unit_economics": {
+        "unit": "room design project",
+        "price_range": [1500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2 rooms/mo)", "per_year": 24 },
+          { "label": "Part-time (5 rooms/mo)", "per_year": 60 },
+          { "label": "Full-time (8 rooms/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Interior design is the only service career with a built-in resale margin. The trade discount system means you earn on two revenue streams simultaneously: your design expertise and your purchasing power. A designer charging a $5,000 flat fee for a living room redesign who also procures $40,000 in furnishings at 35% markup earns $5,000 + $14,000 = $19,000 from a single project. No other service career has this dual-revenue structure.",
       "tools": [
         {
@@ -259,6 +269,16 @@
       ],
       "acquisition": "Convert your best project clients into retainer clients by showing the ongoing value: seasonal refreshes, procurement savings through your trade accounts, and priority access. For staging retainers, attend real estate networking events and offer a complimentary staging consultation for the agent's next listing. For property developer retainers, target boutique developers with 3-10 projects per year. Each retainer relationship should be anchored by a successful project that demonstrated your value.",
       "pricing": "Retainer-only: $1,500-3,000/mo (light, 10-15 hrs), $3,000-5,000/mo (standard, 20-25 hrs), $5,000-10,000/mo (full, unlimited access). Retainer + procurement: monthly design fee + 10-15% procurement fee on all purchases. Staging retainer: $3,000-6,000/mo covering 2-4 properties. Property developer retainer: $5,000-10,000/mo covering multiple projects. The procurement fee alone on a $50,000 furnishing order at 12% generates $6,000 on top of the retainer fee.",
+      "unit_economics": {
+        "unit": "monthly retainer",
+        "price_range": [2500, 7000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "1 retainer client", "per_year": 12 },
+          { "label": "2 retainer clients", "per_year": 24 },
+          { "label": "4 retainer clients", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Unlike web developers or copywriters whose retainers are purely time-based, interior design retainers include a procurement revenue stream that scales with client spending. A retainer client who buys $200,000 in furnishings through your trade accounts over a year generates $20,000-70,000 in procurement margin alone, independent of your design retainer fee. This makes interior design retainers among the most profitable in any service career, provided you actively manage the procurement relationship.",
       "tools": [
         {
@@ -393,6 +413,16 @@
       ],
       "acquisition": "Existing retainer and project clients are your first productized buyers. Publish packages on your website with clear pricing (or 'starting at' pricing). E-design packages attract remote clients nationwide who discover you through Instagram and Pinterest. Staging packages sell through real estate agent referral networks. The productized pricing removes the friction of custom quoting, which accelerates the sales cycle from weeks to days.",
       "pricing": "E-design package per room: $799-1,999 (premium independent), $399-799 (volume-focused). Design-in-a-Day: $3,500-7,500. Staging packages: $1,500-5,000 by property size. Virtual design subscription: $1,500-3,000/mo. All prices are design fees only; procurement markup (20-40% over trade) is additional revenue. A productized designer completing 8-10 e-design rooms per month at $999 each earns $8,000-10,000/mo in design fees plus $5,000-15,000/mo in procurement revenue.",
+      "unit_economics": {
+        "unit": "e-design package",
+        "price_range": [799, 1999],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Part-time (4 rooms/mo)", "per_year": 48 },
+          { "label": "Full-time (8 rooms/mo)", "per_year": 96 },
+          { "label": "Volume (12 rooms/mo)", "per_year": 144 }
+        ]
+      },
       "unique_to_career": "Interior design is uniquely suited to productization because the deliverable set is visually defined (mood board, floor plan, shopping list, 3D render) and the scope is bounded by physical space (one room = one package). Unlike consulting or coaching, where scope is abstract, a room has measurable dimensions, a finite number of furniture pieces, and a clear completion state. This makes interior design packages easy for clients to understand and compare, which is why platforms like Havenly proved the model at scale.",
       "tools": [
         {
@@ -534,6 +564,16 @@
       ],
       "acquisition": "Content IS the acquisition strategy at this rung. Instagram and Pinterest attract followers, your email list converts them to warm leads, and your productized packages convert leads to paying clients. Interior designers with content audiences report that inbound clients arrive pre-sold on their style, reducing the sales cycle from multiple consultations to a single discovery call. Sponsorship and affiliate revenue from furniture brands, paint companies, and design software adds $500-5,000/month as your audience grows.",
       "pricing": "Content does not change service pricing directly but enables premium positioning. Designers with established audiences charge 2-5x more because clients perceive them as authorities. Secondary revenue from content: brand sponsorships ($500-5,000 per post for furniture and home brands), affiliate commissions (5-15% on products linked in content), and speaking fees ($2,000-10,000 per event at design conferences and trade shows).",
+      "unit_economics": {
+        "unit": "monthly content revenue",
+        "price_range": [500, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (Instagram + Pinterest)", "per_year": 12 },
+          { "label": "Growing (sponsorships + affiliates)", "per_year": 12 },
+          { "label": "Established (speaking + brand deals)", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "Interior design is among the top 3 most visual content categories alongside food and fashion. Room transformations are inherently shareable and emotionally compelling. The long purchase cycle in interior design (6-18 months from inspiration to hiring a designer) means content builds a pipeline of future clients who are consuming your work long before they are ready to buy. Pinterest in particular is a search engine for design intent, making it the highest-ROI passive content channel for interior designers.",
       "tools": [
         {
@@ -675,6 +715,16 @@
       ],
       "acquisition": "Your email list and social audience are the primary buyers. Pinterest drives passive traffic to design products (6-12 month content lifespan per pin). Etsy provides marketplace distribution for templates and mood board kits, though with 15% fees. Cross-promote through YouTube tutorials that use your own templates. Interior design digital products benefit from seasonal spikes: January (New Year refresh), spring (pre-listing staging), and autumn (holiday decorating).",
       "pricing": "Room planning templates: $19-47. Mood board kits by style: $29-97. DIY e-design course: $97-497. Business course for designers: $197-997. Staging toolkit for agents: $97-297. Combined digital product income for established designers: $1,000-5,000/mo passive. Top creators in the interior design education space (Amber Interiors, Melissa Galt) generate $10,000+/mo from courses and digital products.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [19, 497],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (30 sales/mo)", "per_year": 360 },
+          { "label": "Growing (80 sales/mo)", "per_year": 960 },
+          { "label": "Established (200 sales/mo)", "per_year": 2400 }
+        ]
+      },
       "unique_to_career": "Interior design digital products have a unique visual advantage: they can be beautifully photographed and styled, making them inherently marketable on visual platforms. A mood board template pack styled in a beautiful flat-lay photograph sells itself. Additionally, interior design products serve two distinct buyer personas (homeowners wanting to DIY and designers wanting to systematise), giving you two non-competing revenue streams from the same skill set.",
       "tools": [
         {
@@ -833,6 +883,16 @@
       ],
       "acquisition": "At agency scale, inbound from your content and referral network are primary. Build strategic partnerships with contractors, architects, and real estate developers for mutual referrals. Host design events or showroom tours to generate qualified leads. Use your content library (portfolio case studies, process videos, before/after reveals) as the primary sales asset. The studio's reputation in a specific niche (luxury residential, boutique hospitality, multi-family development) becomes the strongest acquisition channel.",
       "pricing": "Studio project minimums: $15,000-50,000 design fee. Full-home projects: $30,000-150,000+ design fee. Procurement management: 20-40% markup over trade cost. Monthly retainers: $5,000-15,000. The studio model works when total project value (design fees + procurement margin) exceeds what you could earn solo by 2-3x. At Tier 2 (Studio, $400K-900K revenue), the founder's take should be $120,000-250,000 after team costs and overhead.",
+      "unit_economics": {
+        "unit": "studio project",
+        "price_range": [15000, 100000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Solo + assistant (1 project/mo)", "per_year": 12 },
+          { "label": "Studio (2 projects/mo)", "per_year": 24 },
+          { "label": "Full firm (4+ projects/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Interior design agencies have a scaling advantage unique to the profession: the procurement revenue stream scales with client spending, not with designer hours. A studio managing $2M in annual furnishing purchases at 30% markup generates $600,000 in procurement revenue before a single design hour is billed. This means interior design agencies can grow revenue faster than headcount, something that is impossible in pure service careers like copywriting or web development where revenue is directly proportional to billable hours.",
       "tools": [
         {

@@ -105,6 +105,16 @@
       ],
       "acquisition": "Studio teaching is your first acquisition channel: you are being paid to build a following. Every studio class is a free audition where 15-25 potential private clients see your teaching. After class, engage personally. Learn names. Ask what brought them to yoga. The students who stay after class to talk are your future private clients. Simultaneously, post short yoga clips (30-60 seconds) on Instagram Reels and TikTok. Yoga is inherently visual, and short-form content converts to local followers who become students. Community classes in parks and free events at local businesses (offer a free lunchtime yoga session at an office) are high-conversion because people experience your teaching before committing money. Referrals from existing students are the highest-converting channel once you have 10+ regulars.",
       "pricing": "Accept studio rates of $25-50/class as your starting baseline (this is industry standard, not a reflection of your worth). Set independent group class pricing at $15-20/person drop-in or $10-15/person for a class pack. Set private session rates at $75-125/hour to start (national average is $125-180, but start below market while building testimonials). After 3 months of consistent privates with good results, raise to $100-150/hour. Corporate yoga sessions: $100-200/session from the start, as companies expect to pay more. Your goal at this rung is not maximising rate but maximising the number of students who know your name and trust your teaching.",
+      "unit_economics": {
+        "unit": "group class",
+        "price_range": [15, 20],
+        "capacity_range": [8, 25],
+        "frequency_options": [
+          { "label": "Side hustle (3/wk)", "per_year": 156 },
+          { "label": "Part-time (6/wk)", "per_year": 312 },
+          { "label": "Full-time (10/wk)", "per_year": 520 }
+        ]
+      },
       "unique_to_career": "The 200-hour teacher training creates a certification moat that most experience careers lack. Everyone who teaches yoga paid $2,000-5,000 for the privilege, which means the profession self-selects for committed practitioners but also creates an oversupply of certified teachers competing for limited studio slots. The key insight: studios pay a flat rate ($25-75/class) regardless of whether 5 or 50 students attend. This means your earning power at a studio is capped. The moment you teach your own classes and charge per head, your income becomes uncapped. This is why the employed-to-per-session transition is THE most important rung in a yoga career.",
       "tools": [
         {
@@ -247,6 +257,16 @@
       ],
       "acquisition": "Your best package clients come from existing per-session students who have experienced your teaching and want deeper work. The pitch is simple: 'Based on what I see in your practice, I think an 8-week focused program would get you to [specific goal] much faster than weekly drop-ins.' Referrals from physiotherapists, chiropractors, and doctors are gold at this rung because they send clients with specific problems and insurance-level budgets. Partner with 2-3 local health practitioners and offer them a free session so they understand your approach. Corporate wellness programmes are another high-value channel: companies pay $1,500-5,000 for a 6-8 week employee wellness package. Approach HR departments with a proposal, not a flyer.",
       "pricing": "Individual private sessions: raise to $125-200/hour (you have proven results now). 8-session packages: $800-1,600 (targeting back pain, flexibility, stress). 12-week transformation programmes: $1,500-3,500 (comprehensive, with supplementary materials). Small group coaching (2-4 people): $40-80/person/session. Corporate packages: $1,500-5,000 for 6-8 week programmes. At 4 package clients per month averaging $1,200 each, plus continued group classes, you are earning $6,000-10,000/month.",
+      "unit_economics": {
+        "unit": "coaching package",
+        "price_range": [800, 1600],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2/mo)", "per_year": 24 },
+          { "label": "Part-time (4/mo)", "per_year": 48 },
+          { "label": "Full-time (8/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Yoga packaging differs from tutoring or PT packaging because the outcome is often subjective (stress reduction, flexibility, 'feeling better') rather than measurable (test score, weight loss). This means you need to create your own measurement framework: range-of-motion assessments, stress questionnaires, photo progress tracking. The teachers who succeed at this rung are the ones who make the intangible tangible. Also unique: yoga teachers can combine physical practice with breathwork, meditation, and lifestyle coaching into a holistic package that commands higher prices than pure movement instruction.",
       "tools": [
         {
@@ -387,6 +407,16 @@
       ],
       "acquisition": "Existing 1:1 clients are your first group members. The pitch: 'I am running a small group program in January that covers the same work we have been doing, plus the energy of practising with others.' Workshops and retreats sell through Instagram more than any other channel because yoga is visual and aspirational. Post behind-the-scenes content from retreats (the venue, the food, the sunset practice) and applications pour in. Email list is critical here: announce programs to your list first with early-bird pricing. For retreats specifically, platforms like BookRetreats.com and RetreatGuru.com drive discovery from people actively searching for yoga retreats. Local partnerships (wellness centres, health food stores, boutiques) can co-host workshops and cross-promote to their audiences.",
       "pricing": "Specialty workshops (2-3 hours): $35-75/person. Half-day immersions: $75-125/person. Weekend intensives: $200-400/person. Local weekend retreats (2 nights): $700-1,500/person. Destination retreats (5-7 nights): $1,500-5,000/person. 6-week online group programs: $197-497/person. 30-day challenges: $27-67/person. At 3 workshops per month (20 students at $55) plus one retreat per quarter (15 students at $1,500), group programming alone generates $60,000-90,000/year before 1:1 and class income.",
+      "unit_economics": {
+        "unit": "specialty workshop",
+        "price_range": [35, 75],
+        "capacity_range": [12, 25],
+        "frequency_options": [
+          { "label": "Side hustle (2/mo)", "per_year": 24 },
+          { "label": "Part-time (4/mo)", "per_year": 48 },
+          { "label": "Full-time (8/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "The retreat model is what makes yoga fundamentally different from most experience careers at the group program rung. Tutors do not run retreats. Personal trainers rarely do. But yoga retreats are a $20+ billion global market, and a single teacher can capture $20,000-50,000 net per retreat. The retreat combines yoga with travel, community, and transformation into an experience worth $1,500-5,000 per person. This is the rung where yoga teachers unlock revenue that studio teaching could never provide. Rachel Brathen built Island Yoga Aruba around this model. The retreat is also the ultimate testimonial generator: students return home raving about the experience and become your best salespeople.",
       "tools": [
         {
@@ -534,6 +564,16 @@
       ],
       "acquisition": "Content shifts your acquisition from outbound (finding students) to inbound (students finding you). YouTube SEO is exceptionally powerful for yoga: people literally search 'yoga for beginners 20 minutes' and find your class. Instagram Reels and TikTok drive discovery of your personality and teaching style, then viewers migrate to YouTube for full classes, then to your email list for deeper engagement. At this stage, you stop chasing individual clients and start building an audience that feeds all higher rungs. Adriene Mishler's entire FWFG subscription business ($20M+ estimated annual revenue) was built on the audience she grew through free YouTube content.",
       "pricing": "YouTube ad revenue: $3-8 CPM for yoga/wellness content (higher than entertainment). At 1M monthly views: $3,000-8,000/month in ad revenue alone. Brand sponsorships: $500-5,000 per video at 10K-100K subscribers, $5,000-25,000+ at 100K+ subscribers (Rachel Brathen commands $25,000+ per sponsored post). Content is not the primary revenue at this rung. It is the audience-building engine that makes the membership (Rung 5) and certification (Rung 6) rungs possible. Continue earning from privates, groups, and retreats while building reach.",
+      "unit_economics": {
+        "unit": "youtube video",
+        "price_range": [500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/wk)", "per_year": 52 },
+          { "label": "Part-time (2/wk)", "per_year": 104 },
+          { "label": "Full-time (3/wk)", "per_year": 156 }
+        ]
+      },
       "unique_to_career": "Yoga has a massive content advantage over other experience careers: a follow-along yoga video IS the experience. When a tutor teaches calculus on YouTube, you get a fraction of the value of a real tutoring session. When a yoga teacher leads a class on YouTube, you get 80-90% of the in-person experience. This is why yoga dominates YouTube's fitness and wellness category. It also means free content is a genuine substitute for paid classes, which is why the bridge to paid must offer something beyond the class itself: community, personalised feedback, structured progression, or premium production. Adriene solved this by keeping 750+ videos free on YouTube while offering 900+ exclusive videos, better organisation, and an ad-free experience on FWFG.",
       "tools": [
         {
@@ -681,6 +721,16 @@
       ],
       "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers become email subscribers via lead magnets; email subscribers get a free trial or founding member offer; free trial converts to paid membership. This is the flywheel. Adriene's model proves it at the highest scale: 13.4M free YouTube subscribers funnel into FWFG at even 1% conversion, generating an estimated $20M+ annually. For smaller creators, the funnel is the same at smaller numbers: 10,000 YouTube subscribers to 1,000 email list to 100 paying members. Additionally, your existing workshop and retreat students (Rung 3) become founding members. Annual '30-Day Challenge' events (free or paid) are the single best membership acquisition tool in yoga because they create daily practice habits that naturally lead to ongoing membership.",
       "pricing": "Entry-tier membership (video library only): $10-15/month or $99-129/year. Standard membership (library + live classes): $20-30/month or $199-279/year. Premium membership (library + live + coaching): $47-97/month. For comparison: FWFG is $12.99/month ($129.99/year), Alo Moves is $12.99/month ($129.99/year), Glo is $30/month ($245/year). At 300 members averaging $20/month, you earn $6,000/month recurring ($72,000/year) with minimal per-member cost. At 1,000 members, $20,000/month. The power of this rung is that revenue accumulates monthly rather than resetting to zero.",
+      "unit_economics": {
+        "unit": "member per month",
+        "price_range": [13, 30],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Small community (200 members)", "per_year": 2400 },
+          { "label": "Growing community (500 members)", "per_year": 6000 },
+          { "label": "Scaled community (1000 members)", "per_year": 12000 }
+        ]
+      },
       "unique_to_career": "Yoga memberships have a natural retention advantage over most experience career memberships: the practice is ongoing. You never 'graduate' from yoga. A tutoring student passes their exam and leaves. A yoga student's practice deepens indefinitely. This means lower churn and higher lifetime value per member. The challenge unique to yoga is that YouTube provides a very good free substitute (Adriene has 750+ free classes). Your paid membership must offer something the free content cannot: structured progression, community connection, personalised feedback, exclusive styles or series, and an ad-free, well-organised experience. Adriene solved this with FWFG's app-based, curated experience. Kassandra solved it with better filters and playlists on her app versus YouTube's chaotic interface.",
       "tools": [
         {
@@ -816,6 +866,16 @@
       ],
       "acquisition": "Your membership community (Rung 5) and content audience (Rung 4) are the primary source of YTT candidates. Members who have practised your method for months or years naturally want to learn it at a deeper level. Many of your audience members are already certified yoga teachers who want YOUR specific approach. Brett Larkin's pipeline: YouTube discovery to free content to email list to YTT application. Additionally, Yoga Alliance's directory and YTT comparison sites (Yoga Alliance, BookRetreats, YogaTrail) drive discovery from people actively searching for teacher training. Your graduate testimonials are your most powerful sales tool: '68% of our graduates report increased yoga revenue before completing the programme.' Instagram, podcast interviews, and guest teaching at yoga conferences position you as a thought leader whose method is worth learning.",
       "pricing": "200-hour YTT: $2,000-5,000 per trainee ($2,850 is the Brett Larkin benchmark for premium online). 300/500-hour advanced YTT: $3,400-5,000 per trainee. Specialty certifications (50-85hr): $500-2,500 per trainee. Annual continuing education workshops: $200-500 per attendee. Alumni community annual renewal: $100-300/year. Revenue at scale: 20 trainees per cohort at $2,850 = $57,000 per cohort. At 4-6 cohorts per year (mix of 200hr and specialty): $200,000-400,000 annually from certification alone. Brett Larkin at 4,000+ graduates over 11 years at $2,850 average represents $11.4M+ in cumulative YTT revenue, plus ongoing membership, content, and specialty programme income. This is the rung where yoga becomes a genuinely scalable business.",
+      "unit_economics": {
+        "unit": "teacher training cohort",
+        "price_range": [2000, 5000],
+        "capacity_range": [15, 25],
+        "frequency_options": [
+          { "label": "Side hustle (2/yr)", "per_year": 2 },
+          { "label": "Part-time (4/yr)", "per_year": 4 },
+          { "label": "Full-time (6/yr)", "per_year": 6 }
+        ]
+      },
       "unique_to_career": "Yoga teacher training is THE defining certification rung across all experience careers. No other experience career has an equivalent: personal trainers do not commonly run trainer-training programmes at this scale, tutors do not certify other tutors, massage therapists do not train other therapists. The 200-hour YTT is an established, Yoga Alliance-regulated product with consistent global demand. Every yoga student is a potential teacher trainee, which means your addressable market grows with every class you teach and every video you publish. The YTT also creates a network effect: each certified graduate teaches classes and credits your method, which drives more students to your content and training. Brett Larkin's 4,000+ graduates are 4,000 teachers out in the world teaching her method and implicitly marketing her brand. This flywheel does not exist at this scale in any other experience career.",
       "tools": [
         {

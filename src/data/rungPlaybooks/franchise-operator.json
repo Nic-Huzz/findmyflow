@@ -185,6 +185,16 @@
       "time_estimate": "6-12 months from initial research to doors open. FDD review and franchisee calls: 4-8 weeks. Financing: 60-90 days for SBA 7(a) approval. Site selection and lease negotiation: 2-4 months. Buildout and permitting: 3-6 months. Training: 3 weeks. Pre-opening marketing: 6-8 weeks before opening. The Joint reports average time from signing to opening of 6-9 months. Rushing this process to 'get open faster' is one of the most expensive mistakes in franchising.",
       "acquisition": "Pre-opening marketing is your most leveraged spend. The Joint's membership model means your first 100-200 members determine whether you break even in 3 months or 18 months. Tactics: local partnerships with gyms, yoga studios, and corporate wellness programs. Grand opening events with free first adjustments ($29 value). Google Ads and Facebook Ads targeting the 10,000-25,000 household territory. The Joint's 85% membership revenue model means every new member at $79/month is worth $948/year recurring. At $91K median net profit and ~700 active members per mature clinic, each active member contributes roughly $130/year to your bottom line. Pre-opening goal: convert 150+ members before month 3.",
       "pricing": "The Joint Chiropractic membership: $79/month for 4 adjustments, $69 military, $49 youth, $10 extra visit, $29 first visit. Membership drives 85% of revenue. Average ~700-800 active members per mature clinic at median AUV of $527K. The membership model provides predictable recurring revenue that traditional per-visit chiropractic practices lack. Comparable franchises: Massage Envy ~1,350 members at $75/month, Orangetheory ~750 members at $169/month. The Joint's lower price point means higher volume required but lower acquisition friction.",
+      "unit_economics": {
+        "unit": "franchise membership (per location)",
+        "price_range": [49, 79],
+        "capacity_range": [400, 800],
+        "frequency_options": [
+          { "label": "Ramping (400 members)", "per_year": 4800 },
+          { "label": "Median (700 members)", "per_year": 8400 },
+          { "label": "Top quartile (800+ members)", "per_year": 9600 }
+        ]
+      },
       "unique_to_career": "Unlike opening an independent business where your capital is at risk but you control the brand and system, a franchise operator's capital is at risk AND someone else controls the brand, the system, the territory, and your exit. The personal guarantee means your home, savings, and spouse's assets are collateral. The non-compete means if you fail, you cannot use the skills you developed in the same industry for 2 years within 25 miles. This is the highest-stakes entry point on any career ladder in FindMyFlow because the capital commitment is contractually locked for 10 years with no clean exit if the unit underperforms.",
       "tools": [
         {
@@ -336,6 +346,16 @@
       "time_estimate": "12-24 months from opening to hiring a manager, depending on ramp speed. The Joint's historical ramp to profitability was ~18 months (Year 1: -$95K loss, Year 2: $49K profit). Newer openings (2025-2026) are reporting ~3-month breakeven, which would accelerate the manager hire timeline to 9-12 months. The trigger is not time but performance: consistent AUV above $450K for 3+ consecutive months. Massage Envy franchisees report similar timelines: 12-18 months to reach a revenue level that supports a manager hire.",
       "acquisition": "At this rung, member acquisition shifts from launch-mode (grand opening events, heavy paid advertising) to steady-state growth. Focus on: Google Business Profile optimisation (The Joint clinics ranking in local search 3-pack convert at 15-25% higher rates), member referral programs ($10-$20 credit per referral), corporate wellness partnerships (employers offering The Joint as an employee benefit), community partnerships (gym cross-promotions, local business networking groups), and retention marketing (reducing monthly churn by 1-2% has more impact than adding 10 new members). Target: net positive membership growth of 15-25 members/month after stabilisation.",
       "pricing": "Same membership pricing as Rung 1 ($79/month, $69 military, $49 youth). At this rung, the focus shifts from pricing to unit economics: tracking cost per member acquisition ($50-$150 through paid channels, $10-$30 through referrals), lifetime value per member (average tenure 8-14 months = $632-$1,106 LTV at $79/month), and contribution margin per member after all variable costs. The manager hire changes your cost structure: at $450K AUV with a $45K manager, your effective owner profit drops from ~$91K to ~$46K, but you gain 30-40 hours/week of your time back \u2014 the prerequisite for scaling to unit 2.",
+      "unit_economics": {
+        "unit": "managed location (monthly revenue)",
+        "price_range": [35000, 45000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Stabilising ($35K/mo revenue)", "per_year": 12 },
+          { "label": "Median ($44K/mo revenue)", "per_year": 12 },
+          { "label": "Top performer ($55K/mo revenue)", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "In most careers, 'hiring your first employee' is a growth milestone. In franchise operations, hiring a manager is specifically about replacing yourself in daily operations so you can focus on opening unit 2. The franchise system provides operational playbooks that make this replacement more feasible than in an independent business \u2014 your manager follows the franchisor's system, not a system you invented. The unique challenge: franchise agreements often specify minimum owner involvement requirements. Check your agreement for 'owner-operator' clauses that may limit how absentee you can be.",
       "tools": [
         {
@@ -486,6 +506,16 @@
       "time_estimate": "6-12 months from decision to open unit 2 to doors open, plus 3-6 months of unit 1 proving stability first. Total timeline from manager hire to unit 2 opening: 9-18 months. The Joint's average multi-unit operator (3.4 units among 260 multi-unit franchisees operating 896 clinics) typically spaces unit openings 12-18 months apart. Faster expansion increases risk; slower expansion may forfeit territory to competitors. Massage Envy multi-unit operators report similar timelines of 12-24 months between unit openings.",
       "acquisition": "Unit 2 benefits from unit 1's brand presence but requires its own local marketing. Pre-opening tactics: transfer 50-100 members from unit 1's waitlist or overflow (if unit 1 is at capacity), cross-promote at unit 1 with 'new location closer to your home' messaging, leverage unit 1's Google reviews and social proof in unit 2's marketing, and execute the same grand opening playbook with $10K-$20K pre-opening marketing budget. At two units, you can begin employer-level corporate wellness partnerships (offering multiple convenient locations increases employer interest). Target: 100-150 pre-registered members at unit 2 opening.",
       "pricing": "Same membership pricing ($79/month base). At two units, you can begin tracking cross-unit metrics: members who visit both locations, referrals from unit 1 members to unit 2, and shared corporate accounts. Combined AUV target: $950K-$1.1M across two units (not 2x median, because unit 2 ramps slower). Combined net profit at stabilisation: $130K-$200K across two units, minus any area manager cost. The two-unit stage is typically less profitable per unit than a single optimised unit because of the split-attention effect.",
+      "unit_economics": {
+        "unit": "franchise location (annual revenue)",
+        "price_range": [475000, 550000],
+        "capacity_range": [2, 2],
+        "frequency_options": [
+          { "label": "Ramping (2 units, $475K avg AUV)", "per_year": 2 },
+          { "label": "Stabilised (2 units, $527K avg AUV)", "per_year": 2 },
+          { "label": "Top performer (2 units, $600K+ avg AUV)", "per_year": 2 }
+        ]
+      },
       "unique_to_career": "The second unit is the defining transition in franchise operations because it proves whether you are building a portfolio or just owning a job. The two-location trap \u2014 where the owner's attention splits and both units underperform \u2014 is specific to operator businesses and does not exist in solopreneur or content careers. The franchise system mitigates this with standardised operations, but it does not eliminate the management complexity. At The Joint, 70% of franchisees are multi-unit operators, suggesting the system is designed for this transition, but the 30% who remain single-unit may have learned the hard way that multi-unit was not for them.",
       "tools": [
         {
@@ -629,6 +659,16 @@
       "time_estimate": "2-4 years from unit 2 to operating 3-5 units. The Joint's average multi-unit operator runs 3.4 clinics, suggesting this is the natural equilibrium for many franchisees. Opening cadence: one new unit every 6-12 months after unit 2 is stable. At 5 units with $2.5M+ combined AUV and $300K+ combined net profit (at median performance), the portfolio reaches a scale that provides meaningful wealth-building potential. Orangetheory multi-unit operators report similar timelines: 3-4 years to reach 4-5 studios.",
       "acquisition": "At multi-unit scale, acquisition becomes systematic rather than clinic-by-clinic. Strategies: (1) centralised digital marketing with geo-targeting per location (reduce cost per acquisition by 20-40% versus individual clinic campaigns), (2) employer-based corporate wellness programs spanning multiple locations (employers prefer single-vendor contracts covering multiple employee locations), (3) community event sponsorships that build brand awareness across your territory, (4) Google Business Profile management across all locations with centralised review response, (5) consider acquiring underperforming clinics within your market rather than building new \u2014 faster ramp, existing membership base, potential for rapid improvement through your proven systems. The Joint's system contraction from 967 to 930 clinics means distressed units are available.",
       "pricing": "At multi-unit scale, your effective unit economics improve through shared services. Per-unit cost savings: shared accounting saves $500-$1,000/month per unit, shared marketing saves $300-$500/month per unit, volume purchasing on supplies saves 5-10%, and area manager cost ($65K-$90K) is spread across 3-5 units ($13K-$30K per unit instead of $65K-$90K at a single unit). Net effect: mature multi-unit operators at The Joint report 2-5% higher net profit margins per unit compared to single-unit operators, because overhead scales sublinearly while revenue scales linearly.",
+      "unit_economics": {
+        "unit": "franchise location (annual revenue)",
+        "price_range": [475000, 600000],
+        "capacity_range": [3, 5],
+        "frequency_options": [
+          { "label": "3 units ($1.5M combined AUV)", "per_year": 3 },
+          { "label": "4 units ($2.1M combined AUV)", "per_year": 4 },
+          { "label": "5 units ($2.6M+ combined AUV)", "per_year": 5 }
+        ]
+      },
       "unique_to_career": "The 3-5 unit stage is where franchise operations diverge permanently from solopreneurship. A solopreneur at this stage might have 10-15 employees and $500K-$1M revenue. A franchise operator has 20-40 employees, $1.5-$3M revenue, $1M-$2M+ in deployed capital, and an asset portfolio worth $1-2.5M. The franchise system's replicability is the accelerant: each new unit follows the same playbook, uses the same technology, and benefits from the same brand. The tradeoff is proportional exposure: 5 units means 5x the royalty payments (7% of gross revenue = $175K-$250K/year at median AUV), 5x the lease obligations, and 5x the personal guarantee exposure.",
       "tools": [
         {
@@ -772,6 +812,16 @@
       "time_estimate": "3-5 years from 5-unit portfolio to 6-10 unit regional operation. Opening cadence: one new unit every 4-8 months, with 50% of growth coming from acquisitions and 50% from new builds. The Joint's system has approximately 260 multi-unit franchisees operating 896 clinics (3.4 average), suggesting that growing beyond 5-6 units puts you in the top tier of system operators. Massage Envy and Orangetheory report similar timelines for regional operators: 4-6 years from first unit to 10+ units.",
       "acquisition": "At regional scale, acquisition strategy shifts to portfolio-level approaches: (1) employer wellness programs covering your entire territory (Fortune 500 companies with offices across your region), (2) regional digital marketing with per-location targeting and centralised management, (3) local PR and community presence across the region (charity events, health fairs, sports sponsorships), (4) strategic partnerships with health insurance providers for member referrals, (5) acquisition of competitor franchisees' portfolios when they exit. At 6-10 units, your combined marketing budget ($120K-$200K+ per year) provides negotiating power with media partners and advertising platforms.",
       "pricing": "At regional scale, the focus shifts from per-unit pricing to portfolio economics. Combined revenue target: $3.2M-$5.3M across 6-10 units at median AUV. Combined net profit: $550K-$910K at median performance. Total franchise fees: $400K-$600K/year. The key metric becomes net profit after all corporate overhead (district managers, shared services, holding company costs): target 12-18% net margin at the portfolio level. Comparison: Massage Envy regional operators with 8-10 units report $600K-$900K annual net income. The economic engine of multi-unit franchising is the gap between linear revenue growth and sublinear overhead growth.",
+      "unit_economics": {
+        "unit": "franchise location (annual revenue)",
+        "price_range": [475000, 600000],
+        "capacity_range": [6, 10],
+        "frequency_options": [
+          { "label": "6 units ($3.2M combined AUV)", "per_year": 6 },
+          { "label": "8 units ($4.2M combined AUV)", "per_year": 8 },
+          { "label": "10 units ($5.3M+ combined AUV)", "per_year": 10 }
+        ]
+      },
       "unique_to_career": "Regional franchise operation is essentially running a mid-sized company ($3-5M+ revenue, 40-60+ employees) within someone else's system. The unique tension: you have CEO-level responsibility (capital allocation, people development, strategic planning) but middle-management authority (the franchisor controls the brand, the system, pricing, and your territory). This tension is manageable when the franchisor is a good partner and the brand is growing. It becomes destructive when the franchisor makes decisions that hurt your portfolio \u2014 and at 6-10 units, the financial impact of bad franchisor decisions is magnified proportionally.",
       "tools": [
         {
@@ -915,6 +965,16 @@
       "time_estimate": "5-10 years from regional operator (6-10 units) to portfolio builder (15-25+ units). The growth can be accelerated significantly through acquisitions of distressed portfolios and PE capital infusion. Organic growth alone: 1-2 new units per year. With acquisition strategy: 5-8 units added per year during active growth phases. The PE exit window is typically year 8-12 from first unit opening, by which time the portfolio has 3-5 years of audited financials and a management team that can operate without the founder.",
       "acquisition": "At portfolio scale, member acquisition is fully systematised and operates through dedicated marketing infrastructure: (1) regional digital marketing team managing Google Ads, Meta Ads, and local SEO across all locations, (2) enterprise corporate wellness partnerships with regional employers, (3) strategic brand partnerships across the multi-brand portfolio (Joint members get Massage Envy discounts, etc.), (4) data-driven member lifecycle marketing (automated email/SMS for new member onboarding, win-back campaigns, upgrade offers), (5) community presence and PR across the region. The marketing function at this scale has its own director and budget ($500K-$1M+/year), and is measured on cost per acquisition, lifetime value, and churn metrics at the portfolio level.",
       "pricing": "At portfolio scale, the focus is enterprise-level financial metrics. Portfolio revenue target: $8-15M+ across 15-25 units. Combined net profit: $1.5-$3M+ after all corporate overhead. Total franchise fees: $800K-$1.5M+/year. The critical metric is adjusted EBITDA (earnings before interest, taxes, depreciation, amortisation, and add-backs for founder compensation and one-time costs) because this is what PE firms use for valuation. Target: 15-22% adjusted EBITDA margin at the portfolio level. At 4-6x EBITDA, a portfolio generating $2M EBITDA is valued at $8-$12M \u2014 transformational wealth for the founder.",
+      "unit_economics": {
+        "unit": "franchise location (annual revenue)",
+        "price_range": [475000, 650000],
+        "capacity_range": [15, 25],
+        "frequency_options": [
+          { "label": "15 units ($8M combined AUV)", "per_year": 15 },
+          { "label": "20 units ($11M combined AUV)", "per_year": 20 },
+          { "label": "25 units ($15M+ combined AUV)", "per_year": 25 }
+        ]
+      },
       "unique_to_career": "Portfolio-level franchise operation is one of the few career paths that creates multi-million-dollar enterprise value from an individual's operational excellence. Unlike tech startups (where the asset is intellectual property) or real estate investing (where the asset is property), a franchise portfolio's value is in the operational systems, management team, and cash flow. The unique irony: at this level, the franchisee's portfolio may be worth more than the franchisor's stock. The Joint's market cap at $6.41/share is approximately $60M \u2014 a portfolio of 25+ Joint clinics generating $2M+ EBITDA would represent a material portion of the brand's total system profitability. This creates a power dynamic where the largest franchisees effectively co-determine the brand's future.",
       "tools": [
         {

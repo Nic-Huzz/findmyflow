@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react'
 import { getLadderForExperience, computePersonalisedEstimate, convertToLocal, formatLocalAmount } from '../lib/earningBandEngine'
 import { getCareerMatches, getSoiByNaics } from '../lib/careerMatchEngine'
+import { getPlaybook } from '../data/rungPlaybooks/index'
 import './EconomicsScreen.css'
 
 const FREQUENCY_OPTIONS = {
@@ -251,34 +252,59 @@ export default function EconomicsScreen({
                               <span className="vs-econ-career-stat-value">{career.time_to_first_dollar}</span>
                             </div>
                           </div>
-                          {career.pricing && (
-                            <div className="vs-econ-career-pricing">
-                              {career.pricing.per_session && (
-                                <div className="vs-econ-career-price-row">
-                                  <span>Per session</span>
-                                  <span>{career.pricing.per_session}</span>
-                                </div>
-                              )}
-                              {career.pricing.group_program && career.pricing.group_program !== 'N/A' && (
-                                <div className="vs-econ-career-price-row">
-                                  <span>Program</span>
-                                  <span>{career.pricing.group_program}</span>
-                                </div>
-                              )}
-                            </div>
-                          )}
-                          <div className="vs-econ-career-wage">
-                            Median employed: ${career.bls_median_wage?.toLocaleString()}/yr
-                          </div>
+
+                          {/* Pricing: show playbook benchmarks when available */}
                           {(() => {
-                            const naics = suggestedNaics?.[0] || career.naics_code
-                            const soi = getSoiByNaics(naics)
-                            if (!soi) return null
+                            const bestSource = career.data_confidence?.best_source
+                            const playbook = (bestSource === 'playbook' || bestSource === 'both') ? getPlaybook(career.id) : null
+                            const benchmarks = playbook?.pricing_benchmarks
+                            const showGovt = bestSource !== 'playbook' || !benchmarks
+
                             return (
-                              <div className="vs-econ-career-soi">
-                                Self-employed in {soi.name.toLowerCase()}: ${soi.avg_net?.toLocaleString()}/yr avg
-                                {soi.pct_profitable && <span> ({Math.round(soi.pct_profitable)}% profitable)</span>}
-                              </div>
+                              <>
+                                {benchmarks && (
+                                  <div className="vs-econ-career-pricing">
+                                    {Object.entries(benchmarks).slice(0, 4).map(([key, value]) => (
+                                      <div key={key} className="vs-econ-career-price-row">
+                                        <span>{key.replace(/_/g, ' ')}</span>
+                                        <span>{value}</span>
+                                      </div>
+                                    ))}
+                                  </div>
+                                )}
+                                {!benchmarks && career.pricing && (
+                                  <div className="vs-econ-career-pricing">
+                                    {career.pricing.per_session && (
+                                      <div className="vs-econ-career-price-row">
+                                        <span>Per session</span>
+                                        <span>{career.pricing.per_session}</span>
+                                      </div>
+                                    )}
+                                    {career.pricing.group_program && career.pricing.group_program !== 'N/A' && (
+                                      <div className="vs-econ-career-price-row">
+                                        <span>Program</span>
+                                        <span>{career.pricing.group_program}</span>
+                                      </div>
+                                    )}
+                                  </div>
+                                )}
+                                {showGovt && career.bls_median_wage && (
+                                  <div className={`vs-econ-career-wage ${benchmarks ? 'vs-econ-career-wage-secondary' : ''}`}>
+                                    {benchmarks ? 'Government estimate: ' : 'Median employed: '}${career.bls_median_wage?.toLocaleString()}/yr
+                                  </div>
+                                )}
+                                {showGovt && (() => {
+                                  const naics = suggestedNaics?.[0] || career.naics_code
+                                  const soi = getSoiByNaics(naics)
+                                  if (!soi) return null
+                                  return (
+                                    <div className={`vs-econ-career-soi ${benchmarks ? 'vs-econ-career-soi-secondary' : ''}`}>
+                                      Self-employed in {soi.name.toLowerCase()}: ${soi.avg_net?.toLocaleString()}/yr avg
+                                      {soi.pct_profitable && <span> ({Math.round(soi.pct_profitable)}% profitable)</span>}
+                                    </div>
+                                  )
+                                })()}
+                              </>
                             )
                           })()}
                         </div>

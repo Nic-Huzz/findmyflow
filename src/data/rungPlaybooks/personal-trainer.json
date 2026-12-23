@@ -105,6 +105,16 @@
       ],
       "acquisition": "Start at a commercial gym where prospects walk through the door daily. Offer complimentary fitness assessments and induction sessions to convert gym members into training clients. Build your reputation through visible client results on the gym floor -- other members see transformations happening in real time, which is unique to PT (a tutor's student getting better grades is invisible to bystanders). Simultaneously build social media with form tips, workout clips, and client wins. When transitioning to independent, word-of-mouth from existing clients is the highest-converting channel. Tell every satisfied client: 'I am going independent -- same training, better price for both of us.' Referral incentives (one free session for every new client referred) work exceptionally well because PT clients talk to friends about their workouts. Local community: park boot camps are free marketing -- every passerby sees the session happening, which no other experience career gets.",
       "pricing": "Employed gym rate: $20-30/hr take-home after the gym's 40-60% cut. First independent clients: $50-80/hr in-person (20-30% above your gym rate). Premium positioning from day one is possible if you specialise: trainers who niche into post-natal, over-50s, or athletic performance can charge $80-120/hr even as independents. Do NOT undercut gym prices to poach clients -- charge MORE and justify it with personalised programming, flexible scheduling, and 100% attention.",
+      "unit_economics": {
+        "unit": "training session",
+        "price_range": [50, 80],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (10/wk)", "per_year": 520 },
+          { "label": "Part-time (15/wk)", "per_year": 780 },
+          { "label": "Full-time (25/wk)", "per_year": 1300 }
+        ]
+      },
       "unique_to_career": "The gym floor rent/split model is unique to PT and group fitness. No other experience career (tutoring, therapy, yoga) has such a formalised extraction of trainer revenue by the venue. This makes the employed-to-independent transition feel like a 40-60% pay rise overnight, even without raising rates. Additionally, PT is one of the few careers where your marketing happens in public -- people SEE you training clients at the gym, in the park, in the studio. This built-in visibility does not exist for a therapist or tutor working behind closed doors.",
       "tools": [
         {
@@ -247,6 +257,16 @@
       ],
       "acquisition": "Your best package clients come from per-session clients who already trust you and have seen results. The conversation is: 'You have been coming 3x/week for 2 months. Want to commit to a 12-week program where I design everything -- training, nutrition, recovery -- to get you to your goal faster?' Referrals accelerate here: one client's visible transformation generates 2-3 enquiries from their friends and colleagues. For online coaching clients, Instagram and TikTok content (form tips, myth-busting, client transformations) builds inbound demand. Jonathan Goodman's Online Trainer Academy teaches that most trainers can fill 10-20 online coaching spots within 3-6 months by converting existing in-person clients and their referral networks into online packages.",
       "pricing": "In-person packages: $1,200-3,000 for 12-24 session programs (works out to $75-125/session). Online coaching: $150-300/month standard, $300-600/month premium with weekly video calls and daily messaging. Semi-private (2-4 people): $200-500/person/month for 2-3x/week. High-ticket transformation packages (training + nutrition + accountability): $500-1,000+/month. Celebrity or executive tier: $1,000-5,000/month for white-glove service.",
+      "unit_economics": {
+        "unit": "coaching package",
+        "price_range": [1200, 3000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2/mo)", "per_year": 24 },
+          { "label": "Part-time (4/mo)", "per_year": 48 },
+          { "label": "Full-time (8/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "PT packaging is uniquely tied to body composition timelines. A 12-week package maps to a biological reality: meaningful muscle gain or fat loss takes 8-16 weeks. This gives packages a natural endpoint that tutoring (tied to exam dates) and therapy (open-ended) do not have. The trainer can point to exercise science and say 'this is how long your body needs' -- the timeline is not arbitrary, it is physiological. Additionally, nutrition integration at this rung is a major differentiator: trainers who add meal planning and macro coaching to their packages command 30-50% higher prices than those selling training alone.",
       "tools": [
         {
@@ -395,6 +415,16 @@
       ],
       "acquisition": "Existing 1:1 and package clients are your first group members: 'I am running a 6-week challenge starting January 15. Spots are limited to 20.' Scarcity is real because group dynamics degrade past 20-30 people. Social media is the primary scale channel: post the challenge announcement, share behind-the-scenes prep, feature past client transformations. Instagram Stories and Reels of group workout energy attract new participants who want that community feeling. Local partnerships (supplement shops, athleisure stores, healthy cafes) provide cross-promotion. Corporate wellness programs are a high-value channel: companies pay $5-15K for 8-12 week employee fitness challenges.",
       "pricing": "In-person boot camp: $15-25/person/session, or $200-500/person for a 4-8 week program. Online group challenge: $97-497/person for 4-8 weeks. Premium small group (4-6 people, semi-private): $300-600/person/month. Corporate wellness group programs: $5,000-15,000 per company engagement. Revenue per teaching hour: group = 3-8x higher than 1:1.",
+      "unit_economics": {
+        "unit": "group challenge cohort",
+        "price_range": [197, 497],
+        "capacity_range": [15, 25],
+        "frequency_options": [
+          { "label": "Side hustle (2/yr)", "per_year": 2 },
+          { "label": "Part-time (4/yr)", "per_year": 4 },
+          { "label": "Full-time (6/yr)", "per_year": 6 }
+        ]
+      },
       "unique_to_career": "PT group programs scale better than almost any other experience career because the workout itself is the product, not individual attention. A yoga class of 30 works because everyone does the same poses. A tutoring group of 30 fails because each student has different gaps. This means PT boot camps and challenges can accommodate 15-30+ people per session while maintaining quality, which is impossible for tutoring, therapy, or most coaching. Additionally, the transformation photo ecosystem creates a viral marketing loop unique to fitness: every participant who posts their before/after is a free advertisement for the next cohort.",
       "tools": [
         {
@@ -535,6 +565,16 @@
       ],
       "acquisition": "Content shifts your acquisition from outbound (finding clients at the gym) to inbound (clients finding you online). YouTube SEO is especially powerful for PT because people literally search 'how to fix anterior pelvic tilt' or 'best chest workout' and find your videos. Instagram and TikTok Reels attract followers through short-form tips that showcase your coaching ability in 30-60 seconds. Your email list from lead magnets becomes the primary sales channel for all higher rungs. At this stage, your content audience is global, breaking the geographic limit that defined Rungs 0-3.",
       "pricing": "YouTube ad revenue: $4-10 per 1,000 views for fitness content (higher CPM than entertainment). Sponsorships: $1,000-10,000+ per video at 50K-500K subscribers for fitness channels. Supplement partnerships and affiliate deals: 5-20% commission. Content is NOT the primary revenue -- it is the audience-building engine that makes Rung 5 (membership/app) and Rung 6 (certification) possible. Jeff Cavaliere's YouTube ad revenue is est. $2-4M/year, but his program and membership revenue is $25M+.",
+      "unit_economics": {
+        "unit": "youtube video",
+        "price_range": [1000, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2/wk)", "per_year": 104 },
+          { "label": "Part-time (3/wk)", "per_year": 156 },
+          { "label": "Full-time (5/wk)", "per_year": 260 }
+        ]
+      },
       "unique_to_career": "PT content has a massive advantage: fitness IS visual. A workout demonstration on YouTube shows the full product in a way that a therapist talking about CBT techniques or a tutor explaining calculus cannot. This means PT content converts to paid products at a higher rate because viewers can see the trainer's expertise, energy, and coaching style before buying. Additionally, the before/after transformation format is native to fitness content and creates the strongest social proof in any experience career. No other career has such a visually compelling 'proof of results' format.",
       "tools": [
         {
@@ -682,6 +722,16 @@
       ],
       "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers become email subscribers via free workout PDFs; email subscribers become program buyers; program buyers upgrade to membership. This is the flywheel every major fitness brand runs. Additionally, free challenges (7-day or 14-day) serve as a low-friction entry point that converts to paid membership at 10-20%. Partnership with fitness equipment brands, supplement companies, and athleisure brands can provide co-marketing. App store optimisation matters: Sweat and Centr both rely heavily on App Store and Google Play organic discovery.",
       "pricing": "Individual programs (one-time): $39-297 per program (entry product that feeds the membership). App/platform subscription: $9.99-29.99/month, $99-199/year. Premium tier with live coaching: $49-99/month. At scale: 1,000 members at $19.99/month = $19,990/month recurring. Sweat peaked at 450K subscribers x $19.99/month = $100M+ ARR. The Body Coach App: 130K subscribers, GBP 25M ARR. Centr: 700K subscribers at $29.99/month. Athlean-X: 500K+ members, $20-50/month tiers.",
+      "unit_economics": {
+        "unit": "member per month",
+        "price_range": [10, 30],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Small community (300 members)", "per_year": 3600 },
+          { "label": "Growing community (1000 members)", "per_year": 12000 },
+          { "label": "Scaled community (5000 members)", "per_year": 60000 }
+        ]
+      },
       "unique_to_career": "Fitness memberships have a unique retention advantage: the workout changes but the need never ends. Unlike tutoring memberships (where students graduate) or therapy (where the goal is to stop needing it), fitness is a lifelong practice. Members do not 'complete' their fitness journey, so churn is driven by engagement, not goal achievement. Additionally, fitness apps can leverage hardware integration (Apple Watch, heart rate monitors, smart scales) to create data-driven feedback loops that increase stickiness. No other experience career membership can connect to wearable devices that track real-time progress.",
       "tools": [
         {
@@ -829,6 +879,16 @@
       ],
       "acquisition": "Your membership community (Rung 5) is the primary source of certification candidates. Members who trained using your method and got results want to teach it to others. Your content audience includes aspiring trainers who want to replicate your success. Additionally, fitness industry conferences (IDEA World, IHRSA, CanFitPro) and trade publications (PTontheNet, Personal Trainer Magazine) are channels for reaching prospective trainees. The institutional route: approach gym chains, corporate wellness companies, and fitness franchises with a pitch to license your method for their trainers. The certification market is proven at scale: NASM ($100-250M/year), ISSA ($80M/year), ACE, NSCA, and ACSM collectively account for 52-55% of the $5.8 billion global market.",
       "pricing": "Individual certification: $2,000-5,000 per trainee for 8-16 week training program. Annual renewal: $200-500/year for continued certification and updated materials. Mentor/mastermind tier: $500-1,000/month for ongoing coaching and business development. Franchise model: $30K-100K+ startup fee per location (F45 model). Institutional licensing: $10,000-100,000/year per gym chain or corporate client. At scale: 100 trainees/year at $3,000 each = $300,000/year from certification alone, plus renewal fees.",
+      "unit_economics": {
+        "unit": "certification cohort",
+        "price_range": [2000, 5000],
+        "capacity_range": [10, 20],
+        "frequency_options": [
+          { "label": "Side hustle (2/yr)", "per_year": 2 },
+          { "label": "Part-time (4/yr)", "per_year": 4 },
+          { "label": "Full-time (6/yr)", "per_year": 6 }
+        ]
+      },
       "unique_to_career": "The fitness certification market is the most mature and highest-revenue certification ecosystem in any experience career. NASM alone has certified 1.4M+ people. The global market is $5.8 billion. This means the Rung 6 ceiling for PT is higher and more proven than for yoga teacher training, massage therapy certification, or any other experience ladder career. Additionally, fitness certifications have a unique advantage: they can be combined with franchise models (F45, Orangetheory, barre3) where the certification IS the entry requirement for operating a location. This creates a dual revenue stream (certification fees + ongoing franchise royalties) that no other experience career has achieved at the same scale.",
       "tools": [
         {

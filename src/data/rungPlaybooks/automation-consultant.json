@@ -115,6 +115,16 @@
       ],
       "acquisition": "Warm network outreach is fastest. Send personalised messages to contacts who run businesses with obvious manual processes. LinkedIn DMs pointing to a specific visible problem (look for companies hiring VAs, as these describe automatable work). Lead with the problem you solved, not the technology. Live build demos have a 60% close rate vs 20% for pitch-only calls. First touchpoint should be human, never automated, as mass automated cold email is detectable and destroys trust.",
       "pricing": "First projects: $500-$2,500 for single workflow automations. Alfaz Mahmud Rizve's rate calculator: starting from a $72K annual take-home target, the base day rate is $640/day ($80/hr). Charge per project or per sprint, not per hour, to keep the conversation on outcomes. Present ROI calculation in proposals: 'This automation saves your team 10 hrs/week at $60 loaded rate = $31,200/yr value. My fee is $2,500.' Value-based framing closes faster than hourly quotes.",
+      "unit_economics": {
+        "unit": "automation project",
+        "price_range": [500, 2500],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Unlike most freelance services, automation consulting has near-zero startup costs (self-hosted n8n is free, Make starts at $9/mo). Your first demo can be built in a weekend. But this also means massive supply-side competition at the entry level, so niche specificity and measurable ROI are your only differentiators. The AI specialisation premium is real: basic Zapier work gets $75-100/hr, AI-enhanced automation gets $140-225/hr.",
       "tools": [
         {
@@ -258,6 +268,16 @@
       ],
       "acquisition": "Referrals from existing clients have the highest conversion rate. Partnership channels with CPAs, web developers, and fractional COOs who serve your niche. After 2-3 successful projects, inbound begins from LinkedIn case studies. Zapier's Solution Partner Program (Platinum/Gold/Silver tiers, 31 listed partners as of Oct 2026) provides a formal referral directory, though partners set their own rates.",
       "pricing": "Retainers: $500-$1,500/mo for small business maintenance (uptime alerts, minor adjustments, monthly reporting), $1,500-$4,000/mo for mid-market managed ops (ongoing workflow additions, ROI reporting, quarterly reviews). Luhhu (Andrew Davison) charges $150/hr with Fractional Chief Automation Officer retainers from $5K-$15K/mo. Use Ishchuk.eu's formula: price at 10-25% of first-year value created. If your automation saves a client $60K/yr, retainer should be $500-$1,250/mo.",
+      "unit_economics": {
+        "unit": "monthly retainer client",
+        "price_range": [500, 4000],
+        "capacity_range": [3, 5],
+        "frequency_options": [
+          { "label": "Light (3 clients)", "per_year": 36 },
+          { "label": "Standard (4 clients)", "per_year": 48 },
+          { "label": "Full (5 clients)", "per_year": 60 }
+        ]
+      },
       "unique_to_career": "Automation retainers are structurally stickier than most consulting retainers because automations genuinely break when APIs change. This is not manufactured dependency. When Zapier updates its pricing (they did in 2025), when Make changes its operation limits, when OpenAI deprecates a model version, someone needs to fix the workflows. You become essential infrastructure, not optional advice. The lock-in is real and ethical.",
       "tools": [
         {
@@ -405,6 +425,16 @@
       ],
       "acquisition": "Niche authority content on LinkedIn showing specific outcomes with specific numbers. Referral partnerships with rev-share (10-20% of first engagement). Outbound showing a named, tangible outcome with a clear price. The audit is the wedge: low commitment for the client, high conversion to implementation for you. Zapier's Solution Partner Directory and Make's partner ecosystem provide formal listing channels.",
       "pricing": "Automation audit: $1,500-$3,000 (most common entry point). Single-workflow build: $2,000-$8,000. Multi-workflow implementation: $5,000-$15,000. Vertical template licensing: $5K-$12K setup + $500-$2K/mo. Payment terms: 50% upfront, 50% on delivery for projects. All-inclusive monthly packages: $1,500-$5,000/mo. The key pricing shift: you stop selling hours and start selling a defined outcome at a fixed price.",
+      "unit_economics": {
+        "unit": "productized package",
+        "price_range": [1500, 15000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Audit focus (3/mo)", "per_year": 36 },
+          { "label": "Balanced (2 audits + 1 build/mo)", "per_year": 36 },
+          { "label": "Full pipeline (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "The automation audit is the most natural productized offer in any consulting field because it has an inherently fixed scope (map current processes, identify automation opportunities, calculate ROI per opportunity, rank by impact and feasibility). The deliverable is concrete and standardised. And every audit naturally leads to implementation work, making it a self-funding sales tool with 60-80% conversion to paid implementation.",
       "tools": [
         {
@@ -544,6 +574,16 @@
       ],
       "acquisition": "Content attracts inbound leads who already trust your expertise, reducing sales cycle from weeks to days. YouTube tutorials demonstrating real automations rank well because the search intent is high-commercial. Newsletter + YouTube is the proven combo: YouTube for discovery, newsletter for nurture, audit for conversion. Liam Ottley's Skool community hit 336K+ members which feeds his paid programs.",
       "pricing": "Content itself is not directly priced at this stage. It is the acquisition engine for your productized services and the trust-building funnel for future digital products. Revenue continues from productized services ($5K-15K/mo) while content builds the audience asset. Sponsorship revenue becomes available at 10K+ newsletter subscribers or 50K+ YouTube subscribers ($500-2,000 per sponsorship).",
+      "unit_economics": {
+        "unit": "content-driven consulting lead",
+        "price_range": [5000, 15000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
+          { "label": "Growing audience (2 inbound/mo)", "per_year": 24 },
+          { "label": "Established audience (4 inbound/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Automation content has a structural advantage: you can show results in real-time. A live build demo where you create a working automation in 20 minutes is more compelling than any case study. This 'proof of work' content format does not exist in most consulting fields. The AI hype cycle also means search volume and audience appetite for 'how to actually use AI' content is at a historic peak in 2024-2026.",
       "tools": [
         {
@@ -684,6 +724,16 @@
       ],
       "acquisition": "Existing content audience is your primary distribution channel. Free community as top-of-funnel feeding paid community. Webinars and live build sessions as conversion events. Template packs sell through SEO (people search for 'n8n lead scoring template' or 'Make CRM automation template'). Email launch sequences to your newsletter list convert at 2-5% for courses.",
       "pricing": "Workflow templates: $49-199 each, bundles $197-497. Community membership: $97-197/mo. Signature course: $497-1,395 (self-paced) to $5,000-7,150 (cohort + mentorship, AAA Accelerator model). NoCode MBA's lifetime access model: $159 one-time for 66 courses. WealthFromAI's platform model: $47/mo or $397/yr. The economics: 100 course sales at $497 = $49,700, which requires fewer customer relationships than 10 consulting projects at $5,000.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [49, 1395],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Template focus (20 sales/mo)", "per_year": 240 },
+          { "label": "Course + templates (10 course + 15 templates/mo)", "per_year": 300 },
+          { "label": "Full product suite (20 course + 30 templates/mo)", "per_year": 600 }
+        ]
+      },
       "unique_to_career": "Automation templates are uniquely sellable as digital products because they are literally functional software that saves the buyer time immediately. A Zapier template is not a PDF guide; it is a working automation the buyer imports and customises. This tangible, instant-value format has lower refund rates and higher satisfaction than information-only courses. Platform marketplaces (n8n, Make) provide built-in distribution that does not exist for most consulting digital products.",
       "tools": [
         {
@@ -826,6 +876,16 @@
       ],
       "acquisition": "Inbound from content reputation and referral network. Conference speaking and industry partnerships. At agency level, one $250K deal requires very different acquisition than twenty $5K projects: longer sales cycles (3-6 months for enterprise), relationship-based selling, case studies with named clients, and often formal RFP processes. Your digital products and content serve as credibility proof that shortens enterprise sales cycles.",
       "pricing": "Implementation projects: $15,000-$75,000+. Department rollout: $45,000-$85,000. Fractional AI Lead retainer: $8,000-$25,000/mo (~2 days/week). AITP audit-to-build model: $60K audit + $250K+ implementation. Agency margins: solo consultants keep 80-90% margins; agencies with employees run 40-50% margins. The trade-off is scalability and exit value. Year 1 realistic: $10-20K/mo solo. Year 2 with first hires: $30-50K/mo. Year 3 established: $50-100K+/mo.",
+      "unit_economics": {
+        "unit": "agency engagement",
+        "price_range": [15000, 85000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early agency (1 project/mo)", "per_year": 12 },
+          { "label": "Growing agency (2 projects/mo)", "per_year": 24 },
+          { "label": "Established agency (3 projects/mo + retainers)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Automation agencies have a unique scaling advantage: the tool platforms (n8n, Make, Zapier) create natural specialisation lanes for team members. You can hire a Make specialist and an n8n specialist without them needing to know each other's tools, because clients are locked into their platform. This makes hiring and training simpler than in generalist consulting agencies. The flip side is Nick Saraev's warning: the agency model in pure automation installation may not survive as AI tools become self-service. The durable agency model combines strategic consulting (high-margin, hard to automate) with implementation (commoditising, easy to hire for).",
       "tools": [
         {

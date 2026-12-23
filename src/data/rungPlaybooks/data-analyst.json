@@ -116,6 +116,16 @@
       ],
       "acquisition": "Warm network first (60% of first contracts per industry surveys). LinkedIn outreach to founders, finance managers, and marketing leads at startups drowning in spreadsheets. Upwork with niche profile targeting specific industries. IT staffing agencies for embedded contracts (unique to data/tech roles, pays $60-100/hr through the agency). Data-specific job boards (DataJobs, Analytics Vidhya). Former employers who need ad hoc support after you leave.",
       "pricing": "Data cleaning/migration: $300-800. Single dashboard build: $1,000-3,000. Comprehensive analysis with recommendations: $2,500-6,000. Hourly: junior $40-65/hr, mid-level $65-120/hr (market average $93/hr), senior $120-200/hr. Never start below $65/hr for mid-level work. Project-based pricing is better than hourly from day one because data analysts get faster with experience and hourly rates penalise expertise.",
+      "unit_economics": {
+        "unit": "analytics project",
+        "price_range": [300, 6000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Unlike creative freelancers who build portfolios from scratch, data analysts leave corporate with YEARS of invisible proof. The bottleneck is not 'can I do the work' but 'can I sell what I already do.' Every dashboard you built, every report you automated, every analysis that changed a decision is a portfolio piece waiting to be anonymised. Additionally, data analysts can audit any prospect's analytics setup on the spot: 'You are collecting GA4 data but not tracking conversions. Your Shopify data is not connected to your ad spend. Here is what you are missing.' This audit-first approach gives you a concrete reason to reach out that most service freelancers lack.",
       "tools": [
         {
@@ -290,6 +300,16 @@
       ],
       "acquisition": "Upsell from project clients: every dashboard build should end with 'want me to keep this running and interpret the results monthly?' This is the highest-conversion sales pitch in data consulting because the need is obvious. Referrals from satisfied project clients. LinkedIn content showing before/after dashboard transformations with anonymised metrics. Startup CTOs and VPs of Marketing who just raised Series A/B and need fractional analytics support. Direct outreach to companies posting 'data analyst' job listings, offering fractional support at 40-60% of a full-time hire cost.",
       "pricing": "Basic dashboard maintenance + monthly refresh: $1,500-3,000/mo. Mid-level analytics support (maintenance + ad hoc + monthly narrative + call): $3,000-5,000/mo. Fractional analytics lead (strategic input + team mentoring + architecture decisions): $5,000-10,000/mo. Full embedded analytics function: $10,000-15,000/mo. The mid-market sweet spot is $3,000-5,000/mo per client, targeting 2-3 clients for $6-15K/mo total.",
+      "unit_economics": {
+        "unit": "monthly retainer client",
+        "price_range": [1500, 10000],
+        "capacity_range": [2, 3],
+        "frequency_options": [
+          { "label": "Light (2 clients)", "per_year": 24 },
+          { "label": "Standard (3 clients)", "per_year": 36 },
+          { "label": "Full (3 clients + ad hoc projects)", "per_year": 42 }
+        ]
+      },
       "unique_to_career": "Data analysts have the BEST natural retainer fit of any service freelancer because data work is never 'done.' Dashboards need refreshing, data quality degrades, new business questions emerge, schemas change when tools update. A copywriter has to invent retainer work (monthly blog posts, email sequences). A designer has to propose visual refreshes. A data analyst's retainer work IS the core deliverable: the same thing the client hired you for in the first place, delivered continuously. This means your retainer conversion rate is structurally higher than any other service career.",
       "tools": [
         {
@@ -451,6 +471,16 @@
       ],
       "acquisition": "Convert existing retainer clients to fixed-scope productised packages (most will prefer the predictability). Niche-specific content marketing showing anonymised client results. Partner with complementary agencies: Shopify agencies need analytics, SEO agencies need reporting, marketing agencies need attribution. Data-specific communities (dbt Slack, Analytics Engineering Slack, Locally Optimistic). Outbound to businesses posting data analyst job listings, offering a productised alternative at 30-50% of a full-time hire.",
       "pricing": "Template kit (self-serve, Gumroad): $49-97. Data audit with findings + dashboard + action plan: $299-499. Monthly analytics package (auto-refreshed dashboard + narrative + recommendations + call): $297-497/mo. Premium advisory (audit + ongoing optimisation + bi-weekly strategy calls): $750-1,500/mo. All prices fixed with defined deliverables, defined data sources, and one revision round. No hourly billing at this rung.",
+      "unit_economics": {
+        "unit": "monthly analytics package client",
+        "price_range": [297, 1500],
+        "capacity_range": [15, 25],
+        "frequency_options": [
+          { "label": "Growing (10 clients)", "per_year": 120 },
+          { "label": "Established (20 clients)", "per_year": 240 },
+          { "label": "Scaled (25 clients)", "per_year": 300 }
+        ]
+      },
       "unique_to_career": "Data analysts can productise MORE easily than any other service freelancer because their deliverable is inherently templatable and automatable. A copywriter's sales page requires deep brand immersion every time. A designer's visual identity requires creative interpretation. A data analyst's monthly analytics package is literally the same dashboard shell connected to a different data source with automated refresh. Marginal cost per additional client approaches zero once infrastructure is built. At 20 clients on the same Looker Studio template framework, you are spending 15-30 minutes per client per month on actual delivery. No other service career has this cost structure.",
       "tools": [
         {
@@ -617,6 +647,16 @@
       ],
       "acquisition": "YouTube and LinkedIn organic discovery. Data analyst content has an unfair advantage: viewers SEARCH for it. 'Learn SQL,' 'Excel VLOOKUP tutorial,' 'Power BI dashboard tutorial,' and 'data analyst portfolio' are high-intent, high-volume search queries with years of compounding tail. Creative freelancers must compete for algorithmic discovery on Instagram or TikTok. Data analysts get free, targeted, intent-driven traffic from Google and YouTube search. Guest on data podcasts (SuperDataScience, Analytics Power Hour, Avery Smith's Data Career Podcast). Publish on community platforms (Towards Data Science on Medium, Analytics Vidhya, dbt blog).",
       "pricing": "YouTube ad revenue: $500-4,000/mo for large channels (modest compared to entertainment niches). Newsletter sponsorship: $30-60 CPM for primary placement in data/tech newsletters. At 10K subscribers with 40% open rate, that is $120-240 per issue. Affiliate revenue from data tools (DataCamp, Tableau, dbt Cloud, Snowflake) adds $500-3,000/mo at 5K+ subscribers. Paid community membership: $29-49/mo. The real revenue at this rung is audience building for Rung 5 course sales, not direct content monetisation.",
+      "unit_economics": {
+        "unit": "content-driven consulting lead",
+        "price_range": [3000, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
+          { "label": "Growing audience (2 inbound/mo)", "per_year": 24 },
+          { "label": "Established audience (4 inbound/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Data analyst content has a structural unfair advantage: search-driven discovery. 'SQL tutorial,' 'Excel VLOOKUP,' 'how to become a data analyst,' and 'Power BI dashboard' are high-intent search queries that deliver free, targeted traffic year after year. A graphic designer or copywriter must compete for algorithmic discovery on social platforms where content has a 24-48 hour shelf life. A data analyst's YouTube tutorial from 3 years ago still ranks on Google and still drives subscribers today. This compounding search advantage means data analyst content creators build audience with less promotional effort than any other service career.",
       "tools": [
         {
@@ -784,6 +824,16 @@
       ],
       "acquisition": "Your email list and content audience are the primary sales channel. Digital products sell best when they solve the exact problem your free content diagnoses. YouTube tutorial shows what SQL can do, the course teaches how to do it systematically. Affiliate partnerships with other data educators (cross-promote complementary courses). Gumroad/Etsy for template discovery (low-ticket entry products that feed the email list). Data analyst job seekers are an enormous, motivated buyer audience: millions of people searching 'how to become a data analyst' every month.",
       "pricing": "Template packs (Excel dashboards, SQL query libraries, Power BI templates): $15-97. Self-paced mini-course: $97-197. Comprehensive flagship course (self-hosted): $247-699. Live cohort bootcamp: $497-997. Analyst Builder lifetime access: $226-249. Chandoo Excel School: $247. Chandoo Modern Data Analyst Course: $699. Community membership: $29-49/mo or $249-497/yr. Total digital product revenue potential: $3,000-50,000/mo depending on audience size and product mix.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [15, 997],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Template focus (30 sales/mo)", "per_year": 360 },
+          { "label": "Course + templates (15 course + 40 templates/mo)", "per_year": 660 },
+          { "label": "Full product suite (25 course + 50 templates/mo)", "per_year": 900 }
+        ]
+      },
       "unique_to_career": "Data analysts have UNIQUELY TEMPLATABLE knowledge products. SQL query templates, dashboard templates, ETL scripts, KPI framework spreadsheets, and data audit checklists deliver value on day one with ZERO interpretation. A copywriting template still requires creative judgment. A design template still requires visual taste. A data analyst's template works immediately when you plug in your data source. This makes the digital product market unusually strong because the buyer gets immediate, concrete value. Additionally, the buyer pool is 10-50x larger than most service careers because millions of employed professionals want to learn data skills for career advancement, not just aspiring freelancers.",
       "tools": [
         {
@@ -952,6 +1002,16 @@
       ],
       "acquisition": "Referrals from productised and retainer clients (highest conversion rate). Vendor partnerships as an implementation partner: dbt, Snowflake, Fivetran, Looker, BigQuery, Tableau all have partner programs that send leads to certified agencies. Industry conference speaking and workshop facilitation (establish thought leadership in your vertical). White-label analytics for marketing agencies, development agencies, and consulting firms that lack in-house analytics capabilities. Your content and digital product audience naturally surfaces enterprise leads who need more than a $397/mo package.",
       "pricing": "Boutique agency hourly: $150-250/hr. Enterprise/specialist: $250-500+/hr. Monthly retainer (ongoing analytics support): $4,000-12,000/mo. Project: data audit $5,000-15,000, pipeline/warehouse build $10,000-40,000, predictive modelling $8,000-25,000. Fractional analytics lead placement: $8,000-20,000/mo. The Solo + Subcontractors sweet spot is $300-750K/yr revenue with 40-60% margins after subcontractor costs.",
+      "unit_economics": {
+        "unit": "agency engagement",
+        "price_range": [4000, 40000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Solo + subs (3 retainers + 1 project/mo)", "per_year": 48 },
+          { "label": "Small team (5 retainers + 2 projects/mo)", "per_year": 84 },
+          { "label": "Full agency (8 retainers + 3 projects/mo)", "per_year": 132 }
+        ]
+      },
       "unique_to_career": "Data analytics agencies have a SCALING ADVANTAGE that no other service agency matches: infrastructure reuse. Once you build a standard data warehouse schema, standard ETL pipelines, and standard dashboard templates for one ecommerce client, 60-80% of that infrastructure carries over to the next ecommerce client. Setup drops from days to hours. A copywriting agency starts from scratch on voice and messaging for every client. A design agency starts from scratch on visual identity. A data analytics agency reuses the same infrastructure with different data sources plugged in. This means per-client delivery cost DECREASES as you add clients in the same vertical, creating margins that compound rather than stay flat. Additionally, the content and digital product arms (Rungs 4-5) continue generating revenue independently, creating a three-stream business model that is structurally more resilient than a pure agency.",
       "tools": [
         {

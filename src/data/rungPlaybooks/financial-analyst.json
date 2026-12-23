@@ -161,6 +161,16 @@
       ],
       "acquisition": "Your existing professional network is the primary source. Tell every business owner, accountant, lawyer, and banker you know that you are taking on consulting work. CPA and tax accountant referrals are the highest-converting channel \u2014 they see clients who need financial help but cannot afford a full-time CFO. Platforms (Toptal, Paro, CFO Share) for discovery projects. LinkedIn for visibility. 93% of fractional professionals win clients through referrals, not cold outreach.",
       "pricing": "First one-off projects: $500-2,500 for a standalone financial model, investor deck, or budget build. Hourly rate if forced to quote one: $100-175/hr (early freelance range). Position the first project as a diagnostic: 'I will build your 12-month cash flow forecast for $1,500 and show you where the gaps are.' This naturally leads to ongoing engagement. Avoid discounting to land the first project. The CPA referral partner who sent you the lead expects you to charge professional rates, not freelancer rates. A $1,500 financial model that prevents a $50,000 cash flow mistake is cheap, and framing it that way in the proposal anchors the value correctly.",
+      "unit_economics": {
+        "unit": "financial project",
+        "price_range": [500, 2500],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (3/mo)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Financial analysts transitioning to independent work have a cold-start advantage no other service career matches: their existing professional network of CPAs, attorneys, bankers, and former colleagues is the client pipeline. A web developer or graphic designer has to build an audience from zero. A financial analyst with 10 years of corporate experience already sits at the center of a referral web. Additionally, the first project itself is a diagnostic tool. A cash flow forecast or financial model reveals problems the client did not know they had, which creates the follow-on engagement organically. You are not selling a deliverable, you are selling the moment a business owner sees their own numbers laid out clearly for the first time.",
       "tools": [
         {
@@ -317,6 +327,16 @@
       ],
       "acquisition": "Referrals from CPAs, tax accountants, business attorneys, and bankers are the highest-converting channel. These professionals see clients who need CFO-level help every day. Build 3-5 strategic referral partnerships. Accelerator demo day lists and LinkedIn searches for founders posting about fundraising are strong outbound signals. Trigger events: fundraising, rapid hiring, finance manager departure, exit planning, cash flow crisis.",
       "pricing": "Monthly retainers: $3,000-5,000/month for a standard engagement (10-20 hrs/month) with clients in the $1-5M revenue range. Light engagements (5-10 hrs/month): $2,500-4,500/month. Onboarding fee: $2,000-5,000 as a one-time setup charge separate from the monthly retainer, covering the first 30-60 days of discovery, system access, and baseline reporting. The retainer should always be compared to the alternative: a full-time CFO at $150-350K total comp. At $5K/month ($60K/year), you are 60-80% cheaper than a hire, and the client gets someone with 15+ years of experience across multiple companies instead of one person learning on the job.",
+      "unit_economics": {
+        "unit": "monthly retainer client",
+        "price_range": [2500, 5000],
+        "capacity_range": [3, 5],
+        "frequency_options": [
+          { "label": "Light (3 clients)", "per_year": 36 },
+          { "label": "Standard (4 clients)", "per_year": 48 },
+          { "label": "Full (5 clients)", "per_year": 60 }
+        ]
+      },
       "unique_to_career": "The monthly financial close is a structural forcing function that no other service career has. Copywriters and designers must manufacture reasons for recurring work. Financial consultants have an inherently recurring calendar: books close every month, quarterly reporting has hard deadlines, annual budgets must be built, and tax filing has non-negotiable due dates. The retainer is not a sales tactic, it is the natural shape of the work. This means the conversation shifts from 'why should I keep paying you monthly?' to 'who is going to close my books next month if you stop?' The retention rate for fractional CFO retainers is significantly higher than other service retainers because the switching cost is real: a new CFO needs 30-60 days of onboarding to understand the client's financial landscape.",
       "tools": [
         {
@@ -477,6 +497,16 @@
       ],
       "acquisition": "Website with clear packages that attracts inbound leads. Referral partnerships (CPAs, attorneys, bankers) remain the core engine but now you can point partners to your site instead of explaining your services on every call. LinkedIn content demonstrates expertise to prospects who google you after a referral. Industry-specific webinars and speaking at conferences pull prospects who are already searching.",
       "pricing": "Tier 1 'Financial Foundations': $2,500-4,500/month (monthly close, reporting, KPI dashboard, one monthly call). Tier 2 'Strategic Partnership': $4,500-8,500/month (adds budgeting, margin analysis, scenario modeling, lender reporting, bi-weekly calls). Tier 3 'CFO Plus': $8,500-15,000/month or project-based (capital raises, M&A prep, turnaround advisory, board-level presentations). Onboarding fee remains at $2,000-5,000 across all tiers. Price tiers by client revenue band, not by your hours. A $5M ARR SaaS company pays more than a $1M services business even if the deliverables are identical, because the financial complexity and stakes are higher. Annual price escalation clauses tied to the client's revenue growth (e.g., retainer increases when client crosses $5M, $10M, $20M thresholds) prevent underpricing as the relationship matures.",
+      "unit_economics": {
+        "unit": "tiered retainer client",
+        "price_range": [2500, 15000],
+        "capacity_range": [4, 8],
+        "frequency_options": [
+          { "label": "Foundation tier focus (5 clients)", "per_year": 60 },
+          { "label": "Mixed tiers (6 clients)", "per_year": 72 },
+          { "label": "Premium mix (8 clients)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Financial consulting productizes more naturally than almost any other service career because the deliverables are inherently standardised. Every business needs the same monthly close, the same quarterly reporting cadence, and the same cash flow forecasting structure. The variation is in the complexity of the numbers, not the shape of the work. This means your templates, dashboards, and onboarding checklists transfer across clients with minimal customisation. A graphic designer's brand identity package must feel bespoke. A fractional CFO's monthly reporting package is expected to follow a standard structure, which is exactly what makes it scalable. The tiered pricing model also maps cleanly to client revenue bands, giving you a natural price escalation path that other service careers lack.",
       "tools": [
         {
@@ -633,6 +663,16 @@
       ],
       "acquisition": "Content itself becomes the acquisition engine. Financial teardowns and cash flow case studies do the pre-selling that outreach cannot. A post showing why a startup ran out of cash two months earlier than its model predicted, in language a non-finance founder understands, demonstrates competence without asking for anything. LinkedIn content + referral partnerships create a dual-channel inbound system. Only 19.2% of fractional professionals win clients through cold outreach \u2014 the rest is referrals and inbound.",
       "pricing": "Content itself does not generate significant direct revenue at this rung. LinkedIn does not monetize posts. Newsletter sponsorships for a finance-focused audience: $200-1,000/issue once you reach 5,000+ subscribers, though most fractional CFOs use the newsletter as a lead-gen tool rather than a revenue stream. Speaking fees at startup events and accelerators: $500-2,500 per talk, though many fractional CFOs speak for free because one talk to 50 founders is worth more in pipeline value than any speaking fee. The real revenue impact is indirect: content-driven inbound leads typically close at higher retainer rates ($5,000-8,000/month) than referral leads ($3,000-5,000/month) because the prospect has pre-qualified themselves through months of consuming your insights and arrives already trusting your expertise.",
+      "unit_economics": {
+        "unit": "content-driven retainer client",
+        "price_range": [5000, 8000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
+          { "label": "Growing audience (2 inbound/mo)", "per_year": 24 },
+          { "label": "Established audience (3 inbound/mo)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Financial content has a built-in urgency calendar that no other service career can match. Month-end close tips, quarterly planning content, year-end tax strategy, annual budgeting advice: each post is time-sensitive and the audience knows it. A graphic designer posting about brand strategy has no calendar pressure. A financial consultant posting 'Three things to check before your Q4 books close on December 31' has a hard deadline driving engagement. Additionally, financial literacy content for business owners occupies a massive gap: most founders cannot read their own P&L, do not understand the difference between profit and cash flow, and have never built a cash flow forecast. The educational content almost writes itself because the knowledge gap between you and your audience is wider than in any other service career.",
       "tools": [
         {
@@ -787,6 +827,16 @@
       ],
       "acquisition": "Your existing content audience and email list are the primary buyers. LinkedIn posts that teach a concept and link to the template that implements it convert at 2-5%. Partner with accelerators and incubators who can include your templates in their resource library. Affiliate partnerships with CPAs who recommend your templates to clients not ready for full fractional CFO services.",
       "pricing": "Individual templates (financial models, cash flow forecasts, board deck templates, KPI dashboards): $47-197 each. Template bundles (3-5 related templates): $297-497. Online courses for founders (financial literacy, Series A prep, cash flow management): $197-997. Fractional CFO practice-building kits for other finance professionals: $297-1,497. The Noble CFO charges $597-2,497 for comprehensive practice-building packages. Fractional CFO School charges $297-1,497 for certification and templates. High-value niche templates command premium pricing: a 'SaaS Metrics Dashboard Template' is worth more to a SaaS founder than a generic financial dashboard because it includes the specific metrics (MRR, churn, CAC, LTV) their investors ask for. Free lead magnets (CFO Readiness Assessment, Financial Health Scorecard) capture emails and qualify prospects for both services and products.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [47, 1497],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Template focus (15 sales/mo)", "per_year": 180 },
+          { "label": "Course + templates (8 course + 20 templates/mo)", "per_year": 336 },
+          { "label": "Full product suite (15 course + 30 templates/mo)", "per_year": 540 }
+        ]
+      },
       "unique_to_career": "Financial analysts have a unique dual-audience advantage for digital products that no other service career matches. Audience one: business owners who need financial tools (templates, dashboards, courses on reading their own numbers). Audience two: other finance professionals who want to go fractional (practice-building kits, engagement letter templates, pricing guides, onboarding checklists). The Noble CFO, Fractional CFO School, and The CFO Accelerator all built seven-figure education businesses selling to audience two. This meta-product path (teaching other finance professionals to do what you do) does not exist for most service careers because the credibility and experience bar is lower. A web developer can learn to freelance from a YouTube tutorial. A fractional CFO needs a structured transition system built by someone who has actually done it, which is why practice-building products command premium prices ($297-2,497) in this space.",
       "tools": [
         {
@@ -942,6 +992,16 @@
       ],
       "acquisition": "At agency scale, acquisition shifts to: (1) inbound from website and content engine, (2) strategic partnerships with accounting firms, law firms, and PE/VC funds who need CFO support for their portfolio companies, (3) platform presence on CFO Share, Toptal, and similar marketplaces for overflow work. Higher-value contracts justify LinkedIn ad spend and industry conference sponsorships. The firm brand starts to generate leads independent of the founder's personal brand.",
       "pricing": "Agency-level client engagements: $7,000-20,000/month per client, bundling bookkeeping, monthly reporting, cash flow forecasting, and strategic advisory. Solo fractional CFO engagements remain at $3,000-8,000/month for clients handled by individual team CFOs, with the firm taking 40-60% margin. Project-based work at agency scale: due diligence ($10,000-25,000), fundraising support ($10,000-20,000 + 1-3% success fee), M&A advisory ($15,000-50,000+). Revenue targets: 10-15 retainer clients at $7-12K/month average = $840K-2.16M annual revenue. Gross margins should target 50-65% after team compensation. The pricing shift at agency scale: you are selling the firm's combined expertise and depth of bench, not any individual's time. A client paying $15K/month gets a CFO, analyst, and controller for less than the cost of one full-time senior hire.",
+      "unit_economics": {
+        "unit": "agency retainer client",
+        "price_range": [7000, 20000],
+        "capacity_range": [10, 15],
+        "frequency_options": [
+          { "label": "Early firm (10 clients)", "per_year": 120 },
+          { "label": "Growing firm (12 clients)", "per_year": 144 },
+          { "label": "Established firm (15 clients)", "per_year": 180 }
+        ]
+      },
       "unique_to_career": "The financial consulting agency has a structural scaling advantage that most service agencies lack: the monthly close calendar guarantees recurring workload for the team. A design agency must constantly sell new projects to keep designers busy. A financial consulting firm has 15 retainer clients whose books close every month, whose quarterly reports are due on a fixed schedule, and whose annual budgets must be built every Q4. This predictable workload makes hiring, capacity planning, and cash flow management dramatically easier than in agencies that depend on project-based revenue. Additionally, the leverage model is clearer in finance than in any other service career: analysts do production (data entry, report assembly, model building), controllers do review and quality assurance, and CFOs do judgment and client relationships. The hierarchy maps directly to billing rates, making margin management straightforward.",
       "tools": [
         {

@@ -109,6 +109,16 @@
       ],
       "acquisition": "Follow 5 ideal-client companies on social, engage genuinely for 30+ days, then DM with a personalised offer. Post process work on Instagram/Behance to attract inbound. The spec redesign strategy (redesigning a real brand's identity and sharing the before/after publicly) generates inbound leads even without paid clients. Ask every happy client for one referral. Attend industry events where your target clients gather, not designer meetups.",
       "pricing": "Set a $2,500 minimum project fee (The Futur). Logo-only projects: $500-2,500. First brand identity packages: $2,500-5,000. Use Chris Do's value conversation: (1) What is the desired outcome? (2) How will you measure success? (3) What is that worth to your business? (4) Anchor at 10-20% of projected value. (5) Get verbal confirmation before writing a proposal. Never charge hourly. Will Paterson works exclusively at fixed rates because 'no one should be penalized for working too quickly or slowly.'",
+      "unit_economics": {
+        "unit": "brand identity project",
+        "price_range": [2500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (3/mo)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "The logo pricing gap ($5 on Fiverr vs $50,000 from a brand strategist) means graphic designers must learn to sell outcomes, not deliverables, earlier than any other service career. AI tools have made production-level design a commodity but dramatically increased the value of brand strategy, creative direction, and the ability to articulate WHY a design decision was made. Your first freelance project is not selling a logo, it is selling the confidence that this visual identity will represent their business for the next decade.",
       "tools": [
         {
@@ -260,6 +270,16 @@
       ],
       "acquisition": "After every successful project, ask: 'You mentioned needing X next quarter. Would a monthly arrangement make sense so I am always available when you need me?' Use a written comparison showing project-rate vs retainer-rate math. The best retainer pitch is not a pitch at all: it is the client asking 'can we just keep working together monthly?' because you delivered exceptional project work.",
       "pricing": "Light retainers (social assets, email graphics): $1,000-2,000/mo. Standard retainers (campaigns, landing pages, brand stewardship): $2,000-3,500/mo. Design system subscriptions (ongoing brand system management): $2,000-5,000/mo. Full creative retainers (packaging, presentations, strategy): $3,500-5,000+/mo. Charge your standard hourly rate (or higher) for overage hours beyond the retainer scope.",
+      "unit_economics": {
+        "unit": "monthly design retainer",
+        "price_range": [2000, 3500],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2 clients)", "per_year": 24 },
+          { "label": "Part-time (3 clients)", "per_year": 36 },
+          { "label": "Full-time (5 clients)", "per_year": 60 }
+        ]
+      },
       "unique_to_career": "Unlike web developers whose retainers center on maintenance and hosting, graphic design retainers are about brand guardianship. The designer becomes the keeper of visual consistency across every touchpoint. The modern evolution is the design system subscription, where you manage templates, asset libraries, and brand guidelines as a living system rather than trading hours for graphics. This positions you as a strategic partner, not a pixel pusher.",
       "tools": [
         {
@@ -407,6 +427,16 @@
       ],
       "acquisition": "Existing retainer clients are your first productized-service buyers. Package your most common retainer deliverables into a fixed monthly offering. Publish the package publicly on your website with clear pricing (or 'starting at' pricing). Content marketing (case studies showing before/after brand transformations with revenue impact) is the highest-converting acquisition channel for productized brand services.",
       "pricing": "Brand Identity Package: $3,497-10,000 (solo), $10,000-25,000 (with subcontractors). Brand-in-a-Day sprint: $3,000-7,500. Design subscription (DesignJoy model): $2,500-6,000/mo. Use value-based anchoring for enterprise clients: price at 10-20% of the projected business impact of the rebrand. Chris Do's framework: 'Price is what the client pays, cost is what it costs you to deliver, value is what it is worth to them. The three have nothing to do with each other.'",
+      "unit_economics": {
+        "unit": "brand identity package",
+        "price_range": [3497, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (3/mo)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "The brand identity package is graphic design's killer productized offer because every business needs one, the scope is naturally bounded (logo + guidelines + X collateral pieces), and the perceived value is enormous relative to delivery cost. No other service career has an equivalent: web developers must scope each project differently, copywriters price per word or project, but a brand identity package can be templated into a repeatable system while still feeling bespoke to each client.",
       "tools": [
         {
@@ -555,6 +585,16 @@
       ],
       "acquisition": "Content IS the acquisition method at this rung. Every video or post is a trust-building touchpoint. The funnel: free content (YouTube/Instagram) attracts audience, lead magnet (brand checklist/audit template) converts to email subscribers, email nurture builds trust, premium clients arrive pre-sold. Designers with content audiences report that inbound clients close 2-3x faster because trust is already established.",
       "pricing": "Content does not change your service pricing directly but enables premium positioning. Designers with established content audiences report being able to charge 2-5x more than equivalent designers without an audience, because clients perceive them as authorities. Content also opens secondary revenue: sponsored content ($500-5,000 per video for design-adjacent brands), affiliate partnerships (Adobe, Figma, Creative Market), and speaking fees ($2,000-10,000 per event).",
+      "unit_economics": {
+        "unit": "sponsored video or post",
+        "price_range": [500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Graphic design is one of the most visual content-friendly careers. Logo redesign videos, brand identity reveals, and design process timelapses are inherently engaging. The design community on YouTube and Instagram is massive and supportive. Unlike copywriters or consultants who must explain abstract value, designers can SHOW their work, making content creation a natural extension of the craft rather than a separate skill to learn.",
       "tools": [
         {
@@ -697,6 +737,16 @@
       ],
       "acquisition": "Your email list and social audience are the primary buyers. Launch sequence: tease the product to your list (2-3 emails), launch with a time-limited bonus, collect testimonials from early buyers, then optimise the sales page for evergreen organic traffic. Cross-promote on YouTube (tutorial using your own templates). Pinterest and SEO drive significant passive traffic for design products. Affiliate partnerships with other design educators can 2-3x launch revenue.",
       "pricing": "Template packs: $17-97 (Canva/social media), $47-197 (brand guide/presentation). Font families: $20-200 per license. Self-paced courses: $97-197. Courses with community: $270-500. Premium courses with live access: $500-800. Realistic income progression: $500-1,000/mo (months 1-6), $1,000-3,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience).",
+      "unit_economics": {
+        "unit": "template pack sale",
+        "price_range": [27, 97],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (20 sales/mo)", "per_year": 240 },
+          { "label": "Part-time (50 sales/mo)", "per_year": 600 },
+          { "label": "Full-time (100 sales/mo)", "per_year": 1200 }
+        ]
+      },
       "unique_to_career": "Graphic designers have more natural digital product options than almost any service career. Templates (Canva, Figma, Adobe), fonts, icon packs, mockup kits, texture libraries, brand guide templates, and design courses all leverage existing skills. The visual nature of design products makes them easy to market (screenshot the product, show before/after). And unlike coaching or consulting digital products, design assets can be created once and sold infinitely with zero marginal cost.",
       "tools": [
         {
@@ -862,6 +912,16 @@
       ],
       "acquisition": "At agency scale, inbound from content and referrals are the primary channels. Add LinkedIn outbound targeting your niche vertical decision-makers. Build strategic partnerships with complementary service providers (web developers, copywriters, marketing agencies) for mutual referrals. Use retargeting ads on website visitors. Host workshops or webinars to demonstrate expertise and generate qualified leads. The agency's content library (case studies, thought leadership, process videos) becomes the primary sales asset.",
       "pricing": "Agency project minimums: $10,000-25,000. Brand identity packages: $15,000-50,000+. Monthly retainers: $3,500-15,000/mo. Creative direction day rates: $2,500-5,000. Aim for 40-60% profit margins by keeping overhead low with contractors and systemised delivery. At 3-5 team members with $500K-2M annual revenue, the founder's take should be 30-40% of revenue after team costs if the agency is well-structured.",
+      "unit_economics": {
+        "unit": "agency project",
+        "price_range": [10000, 25000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Small agency (2/mo)", "per_year": 24 },
+          { "label": "Mid agency (4/mo)", "per_year": 48 },
+          { "label": "Full agency (6/mo)", "per_year": 72 }
+        ]
+      },
       "unique_to_career": "The graphic design agency model has a unique fork that does not exist in other service careers: you can choose the DesignJoy path (solo, $1M ARR, productized subscription, 6 hours/day) or the traditional agency path (team, creative direction, $500K-2M+ revenue). Both are valid. Chris Do chose traditional agency (Blind, $80M lifetime billings), Brett Williams chose solo subscription ($1M ARR). The key insight is that agency is a lifestyle choice, not an inevitable next step. Many graphic designers are better served staying at the productized or content rung and scaling through digital products rather than headcount.",
       "tools": [
         {

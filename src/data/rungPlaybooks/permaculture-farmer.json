@@ -128,6 +128,16 @@
       },
       "unique_to_career": "Unlike yoga instructors or personal trainers who start with a certification and immediately sell sessions, permaculture farmers must access land and build soil fertility before earning a cent. The startup timeline includes a biological establishment period (1-3 years for annual gardens, 7-15 years for tree crops) that no other experience career faces. The flip side is the CSA model: no yoga instructor can collect $10,000-$30,000 in pre-season payments from 20-50 members before delivering a single session. The CSA pre-payment model is unique to farming and solves the capital problem that stops most people from starting. Additionally, the WWOOF network provides a zero-cost apprenticeship path that does not exist in yoga, PT, or retreat facilitation. You can learn to farm for free while being fed and housed.",
       "pricing": "Farmers Market Gross: $200-$800/day for new vendors, $1,500-$3,000+ for established vendors. Booth Fees: $20-$84 per market day, or 6% of sales at some markets. CSA Share Price: $400-$1,100 per season (20-26 weeks), typically $20-$35/week. High Value Crops: Microgreens $15-$30/lb, salad mix $8-$14/lb, herbs $2-$4/bunch, garlic $8-$15/lb. Market Garden Gross Per Acre: $15,000-$25,000 (SARE average $15,623, top performers $50K+). First Year Revenue: $5,000-$30,000 depending on scale and market access",
+      "unit_economics": {
+        "unit": "CSA share or market day",
+        "price_range": [400, 1100],
+        "capacity_range": [20, 50],
+        "frequency_options": [
+          { "label": "Starting (20 CSA members)", "per_year": 20 },
+          { "label": "Growing (40 CSA members)", "per_year": 40 },
+          { "label": "Established (50 CSA + markets)", "per_year": 50 }
+        ]
+      },
       "tools": [
         {
           "name": "Broadfork",
@@ -292,6 +302,16 @@
       },
       "unique_to_career": "Permaculture consulting is unique because your farm IS the showroom. A web developer shows a portfolio website. A permaculture consultant walks clients through a living, producing ecosystem that they can taste, touch, and smell. This tangible proof creates higher trust and conversion than any digital portfolio. Additionally, permaculture design is inherently site-specific: every property has unique soil, water, sun exposure, and microclimates. This means every design is custom work, which prevents commoditisation and supports premium pricing. No two designs are alike, so clients cannot price-shop against templates or DIY kits the way they can with graphic design or web development.",
       "pricing": "Hourly Consultation: $100-$300/hr (Ben Falk: $225/hr, beginners: $75-$150/hr). Online Consultation: $525-$1,000 for a 60-90 minute virtual session with prep and follow-up. Basic Site Assessment: $250-$600 for a 2-hour site visit with written recommendations. Full Permaculture Design: $1,500-$10,000 depending on property size and complexity. Garden Coaching Package: $200-$500/month for 2-4 sessions (recurring revenue). Farm Tour Private: $3,000 for private groups up to 6 people (Ben Falk), $200+ per additional person",
+      "unit_economics": {
+        "unit": "consultation or design project",
+        "price_range": [250, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (2 projects/mo)", "per_year": 24 },
+          { "label": "Growing (4 projects/mo)", "per_year": 48 },
+          { "label": "Established (6 projects/mo)", "per_year": 72 }
+        ]
+      },
       "tools": [
         {
           "name": "Design software (Google Earth Pro + QGIS or CAD)",
@@ -444,6 +464,16 @@
       },
       "unique_to_career": "Permaculture farm workshops have a structural advantage that no other experience career can match: the farm changes with every season, so your 'classroom' is literally different every time someone visits. A spring workshop on seed starting, a summer workshop on food forest management, and an autumn workshop on harvest preservation are three completely different products on the same land. This seasonal variety means you never run out of workshop topics. Additionally, the farm-to-table dinner model combines agritourism with food production in a way unique to farming. You grow the food, cook the food, and serve the food in the place it was grown. No retreat facilitator, yoga instructor, or personal trainer can offer this vertically integrated experience.",
       "pricing": "Half Day Workshop: $45-$85 per person for 3-4 hour workshops. Full Day Workshop: $95-$150 per person for 6-8 hour intensive workshops. Farm Tour Standard: $15-$30 per person, group tours (15+) $12-$18/person. Farm Tour With Meal: $40-$75 per person for extended tour with farm-to-table lunch. Farm Dinner: $65-$125 per person for 20-30 guests. Multi Week Course: $300-$800 per person for 8-12 week group programs. Corporate Farm Day: $3,000-$10,000 per group for team-building experiences. Agritourism Annual Revenue: $44,000 average (USDA), $50K-$150K+ for established operations",
+      "unit_economics": {
+        "unit": "workshop or farm experience ticket",
+        "price_range": [45, 150],
+        "capacity_range": [10, 30],
+        "frequency_options": [
+          { "label": "Starting (2 events/mo, seasonal)", "per_year": 16 },
+          { "label": "Growing (4 events/mo, seasonal)", "per_year": 32 },
+          { "label": "Established (6 events/mo, year-round)", "per_year": 72 }
+        ]
+      },
       "tools": [
         {
           "name": "Portable PA system or Bluetooth speaker",
@@ -600,6 +630,16 @@
       },
       "unique_to_career": "Permaculture content has two structural advantages over other experience career content. First, farming content is inherently time-lapse content. A food forest transforming from bare ground to abundant production over 3-5 years is a visual narrative that viewers follow for years, creating long-term audience retention. Second, farming content serves an unusually wide audience: homeowners wanting to grow food, aspiring farmers wanting to start a business, environmentalists interested in regenerative land use, preppers focused on food security, and families wanting healthier eating. This multi-audience reach is broader than yoga (mostly health-focused) or retreat facilitation (mostly transformation-focused). Curtis Stone captures both the 'grow food' and 'make money farming' audiences with the same farm, which is why his channel grew to 600K+ subscribers.",
       "pricing": "Youtube Ad Revenue: $2-$8 CPM for gardening and permaculture content. Sponsorships: $500-$3,000 per video at 10K-50K subscribers (seed, tool, and soil brands). Book Royalties: $2-$5/unit for traditional publishing, $10-$20/unit for self-publishing, 5,000-50,000 units realistic with an audience. Online Course Sales: $97-$497 per course, with $1,997 for comprehensive programs (Jean-Martin Fortier Masterclass). Content As Leverage: Content is not the primary revenue. It is the audience-building engine that fills CSA memberships, workshops, consulting, and feeds the PDC certification pipeline at Rung 6. Monthly Content Revenue: $500-$3,000/month from ads + sponsors at 10K-50K subscribers, rising to $5,000-$15,000/month at 100K+",
+      "unit_economics": {
+        "unit": "online course sale",
+        "price_range": [97, 497],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (10 sales/mo)", "per_year": 120 },
+          { "label": "Growing (30 sales/mo)", "per_year": 360 },
+          { "label": "Established (80 sales/mo)", "per_year": 960 }
+        ]
+      },
       "tools": [
         {
           "name": "Camera setup (Sony ZV-E10 or iPhone 15/16 Pro)",
@@ -748,6 +788,16 @@
       },
       "unique_to_career": "Permaculture membership has a unique retention advantage: gardening is seasonal and recurring. Members do not 'finish' learning to garden the way they might 'finish' a yoga course. Every month brings new planting, harvesting, and management tasks that require guidance. This annual cycle means well-designed permaculture memberships have lower churn than most knowledge-based communities because the content is always immediately relevant to what the member is doing in their garden THIS WEEK. Additionally, the physical product layer (seed subscriptions, seedling boxes) creates switching costs that pure digital memberships lack. If your seeds are in a member's garden, they are unlikely to cancel.",
       "pricing": "Base Community Membership: $5-$15/month for community access, monthly calls, and content library. Premium Membership: $25-$50/month for personalised coaching, design feedback, and seasonal planning. Mastermind Tier: $97-$297/month for intensive group coaching for aspiring farmers. Seed Subscription Addon: $15-$30/month for curated seasonal seed packs. Annual Membership: $120-$500/year for base tier (offer 2 months free for annual commitment). Revenue At Scale: 200 members at $15/month = $3,000/month. 500 members at $20/month = $10,000/month. 100 base + 20 mastermind at $200/month = $5,500/month.",
+      "unit_economics": {
+        "unit": "membership subscriber",
+        "price_range": [15, 50],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (50 members)", "per_year": 600 },
+          { "label": "Growing (200 members)", "per_year": 2400 },
+          { "label": "Established (500 members)", "per_year": 6000 }
+        ]
+      },
       "tools": [
         {
           "name": "Community platform (Circle, Mighty Networks, or Skool)",
@@ -893,6 +943,16 @@
       },
       "unique_to_career": "The PDC is the most established certification in the experience career landscape. Created by Bill Mollison in 1974, it has been taught in over 140 countries to hundreds of thousands of students over 50 years. This means: (1) the certification has global recognition and credibility that you inherit when you teach it, (2) there is an established curriculum framework you can build on rather than inventing from scratch, (3) a global network of PDC teachers and graduates creates referral pathways that do not exist in other certifications, and (4) the 72-hour format is standardised, so students can compare your offering against others on value and specialisation, not just price. The downside of this structure is that anyone with a PDC and teaching certificate can technically offer a PDC, so differentiation through your farm, your niche, your results, and your teaching quality is essential. The best PDC teachers are not just teachers. They are farmers with productive land who can say 'everything I am teaching you is growing in the field behind this classroom.'",
       "pricing": "Online PDC: $497-$1,947 (Geoff Lawton online: $1,947, self-paced video libraries: $497-$597). In Person PDC Residential: $1,500-$3,100 for 10-14 day intensive with meals and accommodation. In Person PDC Non Residential: $800-$1,500 for weekend-format courses over 8-10 weekends. Specialised Certification: $800-$1,997 for niche courses (Jean-Martin Fortier Masterclass: $1,997). Teacher Training: $625-$1,200 for Permaculture Teacher Training programs. PDC Cohort Revenue: 20 students at $2,000 each = $40,000 per cohort, 2-4 cohorts per year = $80,000-$160,000. Institutional Licensing: $5,000-$25,000 per institution for curriculum licensing. Annual Alumni Renewal: $200-$500/year for continued access to community, resources, and directory listing",
+      "unit_economics": {
+        "unit": "PDC certification student",
+        "price_range": [1500, 3100],
+        "capacity_range": [15, 25],
+        "frequency_options": [
+          { "label": "Starting (2 cohorts/yr)", "per_year": 2 },
+          { "label": "Growing (3 cohorts/yr)", "per_year": 3 },
+          { "label": "Established (4 cohorts/yr)", "per_year": 4 }
+        ]
+      },
       "tools": [
         {
           "name": "Learning management system (Teachable, Thinkific, or Kajabi)",

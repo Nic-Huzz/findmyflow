@@ -106,6 +106,16 @@
       },
       "unique_to_career": "Unlike other event careers, chefs have a hard material cost floor. A DJ renting speakers pays once. A chef buying ingredients pays every single event. This means you MUST nail food cost percentage from day one. The 28-35% rule is not optional. Also, the private chef platform pipeline (Take a Chef, etc.) does not exist for DJs or event producers. These platforms handle marketing, booking, and payment while you build your brand. Use them.",
       "pricing": "Supper Club Per Head: $60-$120 for a multi-course dinner (drinks included or BYO). Private Chef Dinner: $145-$250 per person (through platforms), $100-$200 per person (direct). Private Chef Hourly: $65-$120/hr for meal prep and personal chef services. Platform Commission: Take a Chef and similar platforms take 15-30% commission. First Event Target Revenue: $800-$2,400 for a 12-person supper club at $70-$200/head",
+      "unit_economics": {
+        "unit": "supper club dinner",
+        "price_range": [800, 2400],
+        "capacity_range": [8, 16],
+        "frequency_options": [
+          { "label": "Monthly (1/mo)", "per_year": 12 },
+          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
+          { "label": "Weekly (4/mo)", "per_year": 48 }
+        ]
+      },
       "tools": [
         {
           "name": "Chef's knife set (Victorinox Fibrox or equivalent)",
@@ -270,6 +280,16 @@
       },
       "unique_to_career": "The pop-up-to-permanent pipeline is a proven, industry-recognized path that does not exist in other event careers. Ludo Lefebvre ran Ludobites pop-ups for years before opening Trois Mec. Maillards in San Francisco went from pop-up to permanent in the Outer Sunset. The residency model lets you test a concept, build a following, and de-risk a permanent location. No DJ or event producer has this equivalent. Also, wedding and corporate catering is the revenue backbone. Pop-ups build the brand. Catering pays the bills.",
       "pricing": "Pop Up Residency Split: Typically 70-80% to chef, 20-30% to venue (or flat kitchen fee of $200-$500/night). Wedding Catering Per Head: $80-$200+ per person (full service), $50-$80 (buffet style). Corporate Catering Per Head: $30-$100 per person depending on format. Private Dining Event: $500-$5,000 per event (depending on guest count and menu). Monthly Catering Revenue Target: $8,000-$25,000 at 4-10 events per month. Annual Catering Business Revenue: $100K-$500K for established single-operator or small-team caterers",
+      "unit_economics": {
+        "unit": "catering event",
+        "price_range": [2000, 8000],
+        "capacity_range": [20, 150],
+        "frequency_options": [
+          { "label": "Side hustle (2 events/mo)", "per_year": 24 },
+          { "label": "Part-time (4 events/mo)", "per_year": 48 },
+          { "label": "Full-time (8 events/mo)", "per_year": 96 }
+        ]
+      },
       "tools": [
         {
           "name": "Commercial-grade chafing dishes and hotel pans",
@@ -433,6 +453,16 @@
       },
       "unique_to_career": "Food content has a massive structural advantage: eating is universal. Everyone watches cooking content, not just people who want to become chefs. A copywriting tutorial only attracts aspiring copywriters. A recipe video attracts anyone who eats. This means food channels have larger addressable audiences and higher sponsorship rates than most career content. Also, the cookbook is a uniquely natural product for chefs. It is not forced. People expect chefs to write cookbooks the way they expect musicians to release albums.",
       "pricing": "Youtube Ad Revenue: $3-$8 CPM for cooking content, $8-$14 CPM for kitchen equipment reviews. Youtube Rpm: $2.50-$8.00 per 1,000 views for food channels. Sponsorships Per Video: $500-$5,000 at 10K-100K subscribers, $5,000-$25,000 at 100K+. Cookbook Self Published: $20-$35 retail, $15-$25 profit per unit, 5,000-50,000 units realistic with an audience. Cookbook Traditional Deal: $50K-$100K advance at 200K+ subscribers. Monthly Content Revenue Target: $1,000-$5,000/month from ads + sponsors at 20K-50K subscribers",
+      "unit_economics": {
+        "unit": "content piece (video/recipe post)",
+        "price_range": [50, 1000],
+        "capacity_range": [1000, 100000],
+        "frequency_options": [
+          { "label": "2 videos/week", "per_year": 104 },
+          { "label": "3 videos/week + monthly sponsor", "per_year": 168 },
+          { "label": "Daily shorts + 2 long-form/week", "per_year": 469 }
+        ]
+      },
       "tools": [
         {
           "name": "Camera (Sony ZV-1, iPhone 15 Pro, or similar)",
@@ -588,6 +618,16 @@
       },
       "unique_to_career": "Cooking memberships have a unique retention advantage: people cook every day. A fitness membership competes with motivation dips. A cooking membership integrates into a daily necessity. Also, chefs can add physical product layers (spice kits, sauces, ingredient boxes) that other creators cannot. This blended digital-physical model increases revenue per member and creates switching costs that pure content memberships lack. Sorted Food's Sidekick app and subscription boxes prove this hybrid model works at scale.",
       "pricing": "Meal Plan Subscription: $9.99-$19.99/month for digital plans, grocery lists, and video walkthroughs. Cooking Community Membership: $14.99-$49.99/month with live sessions and community. Structured Cooking Course: $97-$297 one-time (entry product that feeds the membership). Premium Membership Tier: $49-$97/month with 1:1 consultations and exclusive content. Physical Product Addon: $29-$59/month for spice kits, sauce subscriptions, or ingredient boxes. Revenue At Scale: 500 members at $14.99/month = $7,495/month. 2,000 members at $19.99/month = $39,980/month",
+      "unit_economics": {
+        "unit": "membership subscriber",
+        "price_range": [10, 50],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "200 members", "per_year": 2400 },
+          { "label": "500 members", "per_year": 6000 },
+          { "label": "2000 members", "per_year": 24000 }
+        ]
+      },
       "tools": [
         {
           "name": "Circle, Skool, or Mighty Networks (community platform)",
@@ -743,6 +783,16 @@
       },
       "unique_to_career": "Unlike yoga or PT certification (which trains people for a single modality), chef certification has two distinct paths: (1) the culinary education path (teach cooking technique, requires ACF-level credentialing), and (2) the business path (teach how to build a food business, requires proven results). Path 2 is the gap. Culinary schools teach knife skills. Nobody teaches 'how to go from line cook to profitable pop-up chef in 6 months.' The coaching programs that exist (Prepped For Profit, Chef Business Academy) prove the market. The franchise path also scales uniquely: Secret Food Tours expanded to 140+ cities by licensing local operators. A pop-up chef brand with a proven concept can replicate this model.",
       "pricing": "Individual Certification: $2,000-$5,000 per trainee for 8-16 week business accelerator program. Annual Renewal: $200-$500/year for continued access to templates, recipes, and community. Licensing Upfront: $5,000-$20,000 per city/territory for brand and concept licensing. Licensing Ongoing: 5-10% of revenue from licensed operators. Institutional Curriculum: $10,000-$50,000/year per culinary school or hospitality program. Train The Chef Cohort: 10 trainees at $3,500 each = $35,000 per cohort, 2-4 cohorts per year",
+      "unit_economics": {
+        "unit": "certification enrollment",
+        "price_range": [2000, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "2 cohorts/year (8 trainees each)", "per_year": 16 },
+          { "label": "4 cohorts/year (10 trainees each)", "per_year": 40 },
+          { "label": "4 cohorts + 3 city licenses/year", "per_year": 43 }
+        ]
+      },
       "tools": [
         {
           "name": "Teachable, Kajabi, or Thinkific (course/certification platform)",

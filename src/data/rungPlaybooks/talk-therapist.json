@@ -112,6 +112,16 @@
       ],
       "acquisition": "Psychology Today ($29.95/mo) is the primary client acquisition channel for new therapists. Optimise your profile with specific specialisations, a warm headshot, and clear language about who you help. Add 1-2 additional directories (TherapyDen, GoodTherapy). Build a simple website optimised for local SEO ('anxiety therapist in [your city]'). Join local networking groups where your ideal clients gather. Ask every existing client for a Google review. Insurance panel membership provides steady referrals but at lower per-session rates.",
       "pricing": "Private pay: $120-175/session for new practitioners, $150-250/session for experienced specialists. Insurance: $80-150/session depending on payer and CPT code. Sliding scale: offer 2-3 reduced-fee slots per week at $60-80/session for accessibility. Couples sessions: $150-300/session (typically 75-90 min). The first 3 months should focus on filling 10-15 weekly sessions at sustainable rates, not maximising per-session price.",
+      "unit_economics": {
+        "unit": "therapy session",
+        "price_range": [120, 250],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (8/wk)", "per_year": 400 },
+          { "label": "Part-time (15/wk)", "per_year": 750 },
+          { "label": "Full-time (25/wk)", "per_year": 1250 }
+        ]
+      },
       "unique_to_career": "Talk therapy is the only service career where the government regulates who can provide the service and at what level of training. You cannot freelance as a therapist without completing a master's degree, 2,000-4,000 supervised clinical hours, and passing a licensing exam. This barrier to entry means that once licensed, you face less competition than a freelance copywriter or designer. The supervision requirement also creates the foundation for the agency rung: experienced therapists can earn revenue by supervising associates, something built into the career's licensing structure.",
       "tools": [
         {
@@ -255,6 +265,16 @@
       ],
       "acquisition": "EAP contracts are obtained through direct outreach to employer HR departments or through EAP network companies (Lyra Health, Spring Health, ComPsych). Corporate wellness retainers sell through business networking events, chamber of commerce connections, and referrals from existing business-owner clients. Medical referral relationships build through sending introduction letters, attending local medical society events, and providing continuing education presentations to physician groups.",
       "pricing": "EAP sessions: $80-120/session (3-8 sessions per covered employee). Corporate wellness retainer: $2,000-5,000/mo covering a fixed number of sessions plus quarterly workshops. High-net-worth retainer: $1,500-3,000/mo for priority scheduling and crisis access. Organisational consulting: $200-400/hr for team dynamics, leadership coaching, and conflict resolution (clearly scoped as consulting, not therapy).",
+      "unit_economics": {
+        "unit": "monthly retainer or EAP contract",
+        "price_range": [2000, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "1 corporate retainer", "per_year": 12 },
+          { "label": "2 retainers + EAP", "per_year": 24 },
+          { "label": "3 retainers + EAP + HNW", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Talk therapy has a built-in retainer structure that does not exist in other service careers: the EAP contract. EAP programs are employer-paid mental health benefits that guarantee a flow of referred clients at pre-negotiated session rates. While the per-session rate is lower than private pay, the client acquisition cost is zero because the EAP company handles matching. No other service career has an equivalent institutional referral pipeline where employers pay for their employees to use your services.",
       "tools": [
         {
@@ -384,6 +404,16 @@
       ],
       "acquisition": "Existing individual clients are your first group participants. Announce groups to your caseload and ask for referrals. Market groups through Psychology Today (separate listing), your website, and referral partners. Supervision clients come through state licensing board directories, graduate program career offices, and professional association job boards. Therapy intensives market well through specialisation directories and professional referral networks.",
       "pricing": "8-week group program: $200-500/person (6-10 participants, $1,200-5,000 per cohort). Couples intensive (3 days): $2,000-5,000. Individual therapy intensive (full day): $500-2,000. Structured 6-session package: $1,200-3,000. Clinical supervision: $150-250/hr, typically $600-1,000/mo per supervisee. Corporate workshop series (4 sessions): $2,000-5,000 per workshop. All prices are fixed with defined scope, duration, and outcomes.",
+      "unit_economics": {
+        "unit": "group therapy cohort",
+        "price_range": [200, 500],
+        "capacity_range": [6, 10],
+        "frequency_options": [
+          { "label": "1 group + supervision (ongoing)", "per_year": 6 },
+          { "label": "2 groups + intensives", "per_year": 12 },
+          { "label": "3 groups + intensives + supervision", "per_year": 18 }
+        ]
+      },
       "unique_to_career": "Talk therapy has two productized offerings that are unique to the profession. First, group therapy: regulated by licensing boards, reimbursable by insurance, and clinically validated as equivalent to individual therapy for many conditions. Second, clinical supervision: a mandatory requirement for every new therapist to achieve independent licensure, creating guaranteed demand. No other service career has a government-mandated supervision pipeline that generates revenue for experienced practitioners.",
       "tools": [
         {
@@ -519,6 +549,16 @@
       ],
       "acquisition": "Content attracts inbound client inquiries at a lower cost than paid directories. A well-optimised website with 10-20 blog posts targeting therapy-related search terms can generate 5-15 monthly inquiries. Podcast guest appearances on mental health and wellness shows build authority. Newsletter content nurtures warm leads who are not ready for therapy today but will be in 3-12 months. At this rung, content supplements directory listings (Psychology Today) as a client acquisition channel.",
       "pricing": "Content does not change session pricing but enables premium positioning. Therapists with established content platforms can charge $200-350/session (top of market) because clients arrive pre-sold on their expertise. Secondary revenue: podcast sponsorships ($500-2,000/episode for therapy-adjacent brands like mental health apps, journals, or wellness products), speaking fees ($1,000-5,000 per event at conferences and corporate wellness programs), and affiliate revenue from recommending therapy tools and books.",
+      "unit_economics": {
+        "unit": "monthly content revenue",
+        "price_range": [500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early stage (blog + email list)", "per_year": 12 },
+          { "label": "Growing (podcast + sponsorships)", "per_year": 12 },
+          { "label": "Established (speaking + affiliates)", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "Therapist content exists in a unique ethical framework. Unlike a designer or copywriter who can share any client work, therapists are bound by HIPAA, confidentiality, and licensing board ethics rules. This constraint actually becomes an advantage: therapists who create content within ethical boundaries are perceived as more trustworthy and professional. Additionally, mental health content has consistently growing demand as stigma decreases, making it one of the fastest-growing content categories with an audience that is actively seeking help.",
       "tools": [
         {
@@ -646,6 +686,16 @@
       ],
       "acquisition": "Your email list and content audience are the primary buyers. For client-facing products (workbooks, courses), market through your website, Psychology Today profile, and social media. For therapist-facing products (practice courses, group curricula, supervision resources), market through professional associations, therapist Facebook groups, and professional conference presentations. Affiliate partnerships with EHR platforms (SimplePractice, TherapyNotes) and directory sites can amplify reach.",
       "pricing": "Therapy worksheet packs: $19-47. Self-guided psychoeducation courses: $97-497. Practice-building courses for therapists: $497-2,997. Group therapy facilitator guides: $197-497. Therapist membership community: $47-97/mo. Combined digital product income: $2,000-10,000/mo depending on audience size and product mix. Top therapist educators (The Entrepreneurial Therapist, McCance Method) generate $20,000+/mo from courses and programs.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [19, 997],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (30 sales/mo)", "per_year": 360 },
+          { "label": "Growing (80 sales/mo)", "per_year": 960 },
+          { "label": "Established (200 sales/mo)", "per_year": 2400 }
+        ]
+      },
       "unique_to_career": "Therapists face a unique constraint on digital products that no other service career has: the clinical-educational boundary. A designer can teach anything about design without licensing concerns. A therapist's digital product must be clearly educational (psychoeducation) rather than clinical (treatment). This constraint limits product types but also creates a moat: clinical credibility makes therapist-created mental health content more trustworthy than generic self-help, commanding premium pricing. Additionally, the therapist-to-therapist education market (practice-building, clinical training, supervision) is high-margin and undersupplied.",
       "tools": [
         {
@@ -803,6 +853,16 @@
       ],
       "acquisition": "At group practice scale, inbound from content, directory listings, and insurance panel referrals fill associate caseloads. Each new associate should be credentialed with your existing insurance panels before their start date. Build referral relationships with physicians, psychiatrists, and school counsellors who can refer to any clinician in your practice. The practice brand (not just your personal brand) needs its own Psychology Today profile, Google Business listing, and website. Hosting workshops, free community events, and speaking at local organisations generates awareness for the practice.",
       "pricing": "Associate split model: practice keeps 30-40% of session revenue. At $130/session average (blended insurance + private pay), the practice earns $39-52/session per associate. An associate seeing 25 clients/week generates $3,900-5,200/month for the practice. Group practice session rates: $100-175 (insurance-based), $150-250 (private pay). Supervision fees for external supervisees (not employed associates): $150-250/hr. Owner income at 3-5 associates: $180,000-400,000/year including owner's own clinical work.",
+      "unit_economics": {
+        "unit": "associate therapist revenue share",
+        "price_range": [3900, 5200],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "2 associates", "per_year": 24 },
+          { "label": "3 associates", "per_year": 36 },
+          { "label": "5 associates", "per_year": 60 }
+        ]
+      },
       "unique_to_career": "The group practice model in therapy is unique because the licensing structure creates a built-in workforce pipeline. Every new therapist graduating with a master's degree needs 2,000-4,000 supervised hours before independent licensure. This means there is a constant supply of qualified, motivated associate therapists who need a supervisor (you) and a practice to work in (yours). No other service career has a government-mandated apprenticeship system that feeds directly into the agency model. The challenge is retention: once associates achieve independent licensure, many leave to start their own practices, so the supervision pipeline must be continuous.",
       "tools": [
         {

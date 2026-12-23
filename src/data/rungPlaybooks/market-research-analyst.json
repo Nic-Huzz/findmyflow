@@ -115,6 +115,16 @@
       ],
       "acquisition": "Warm network is fastest: former agency colleagues, ex-clients who changed companies, LinkedIn connections in your niche. Second: LinkedIn content showing mini-insights about your niche's market (not generic 'thought leadership'). Third: Upwork/Contra for initial traction with buyer-intent clients. Fourth: direct cold outreach targeting companies with observable research needs (hiring posts, funding, product pivots). Companies are bypassing agencies and finding independents directly through networks.",
       "pricing": "First projects: $1,500-5,000 (competitive audit, voice-of-customer study, market sizing). Hourly equivalent at this stage: $50-100/hr. First year realistic income if full-time freelance: $3K-8K/month. Prior agency experience commands 30-50% premium over career-changers. Fixed-fee projects are essential from day one because MR clients judge value by insight quality, not hours logged.",
+      "unit_economics": {
+        "unit": "research project",
+        "price_range": [1500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (3/mo)", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Unlike generic consulting, market research has a proof-of-work problem: clients cannot evaluate quality until after delivery. Your portfolio must demonstrate analytical thinking, not just data collection. MR clients often need you to jump mid-stream into existing projects with minimal ramp-up (Kathryn Korostoff, Greenbook). Adaptability matters more than credentials. Also, the ability to audit a company's competitive landscape using public data gives you a concrete outreach hook ('I noticed your top 3 competitors all launched X this quarter') that most service freelancers lack.",
       "tools": [
         {
@@ -256,6 +266,16 @@
       ],
       "acquisition": "Referrals from project clients (highest conversion). Partnership channels: VCs who need portfolio company market intelligence, product agencies who need research partners, management consultants who subcontract research. After 3-5 successful engagements, LinkedIn case studies generate inbound. The CI retainer sells best when anchored to something clients already track (competitor pricing, feature releases, market share shifts).",
       "pricing": "Entry retainer: $500-800/month (monthly competitor summary, 3-5 competitors tracked). Mid retainer: $1,500-2,500/month (weekly briefings + monthly strategy call + quarterly deep-dive). Premium retainer: $3,000-5,000/month (daily monitoring + weekly synthesis + strategy partner + ad-hoc requests). Hourly equivalent at this stage: $100-200/hr. Target MRR: $5K-15K/month with 3-8 retainer clients. Retainers can be partially automated with monitoring tools (Crayon, Klue, Semrush, custom alerts), letting you deliver more value per hour than purely manual consulting.",
+      "unit_economics": {
+        "unit": "monthly retainer client",
+        "price_range": [500, 5000],
+        "capacity_range": [3, 8],
+        "frequency_options": [
+          { "label": "Light (3 clients)", "per_year": 36 },
+          { "label": "Standard (5 clients)", "per_year": 60 },
+          { "label": "Full (8 clients)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Market research retainers have a natural 'monitoring' component that most consulting doesn't. Competitive intelligence is inherently ongoing because markets change. This is your biggest advantage: the work never 'finishes'. Unlike a copywriter's content retainer (which must be manufactured) or a web developer's maintenance plan (which is technical upkeep), your retainer delivers genuine ongoing strategic value because the competitive landscape literally shifts every week. Also, MR retainers can be partially automated with monitoring tools, letting you scale monitoring across more clients without proportional time increase.",
       "tools": [
         {
@@ -396,6 +416,16 @@
       ],
       "acquisition": "Niche authority content on LinkedIn (share anonymized insights from your productized work), referral partnerships with complementary service providers (branding agencies, product consultants, VC analysts). Productized model converts better because prospects evaluate a known package with clear deliverables rather than an ambiguous proposal. Cold outreach works well here: 'We publish a monthly competitive intelligence report for [industry]. Here's a sample.'",
       "pricing": "Market Entry Audit: $3,000-5,000 fixed (2-week turnaround). Monthly CI Report: $497-997/month per client (standardized format, partially automated). Quarterly Industry Benchmark: $1,500-2,500/quarter. Customer Research Sprint: $5,000-8,000 fixed (3-week scope). Target revenue: $10K-25K/month with 10-20 productized clients. The margin advantage is real: traditional qual delivers ~30% gross margin while AI-augmented delivery pushes margins to 60-75% (ESOMAR 2026).",
+      "unit_economics": {
+        "unit": "productized research package",
+        "price_range": [497, 8000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "CI report focus (8 monthly clients)", "per_year": 96 },
+          { "label": "Mixed (10 CI + 2 audits/mo)", "per_year": 144 },
+          { "label": "Full pipeline (15 CI + 3 audits/mo)", "per_year": 216 }
+        ]
+      },
       "unique_to_career": "Market research has a rare productization advantage: competitive intelligence and industry benchmarks are inherently subscription-worthy because markets change constantly. Unlike a web developer's productized service (which delivers a fixed outcome), a MR analyst's productized service delivers recurring intelligence. This is closer to a subscription data product than typical consulting. The $150B MR industry's top 6 firms (Nielsen, Kantar, Ipsos) charge $50K-750K/year for syndicated research. Your productized service sits in the massive gap between DIY AI tools ($59/report) and enterprise syndicated research ($50K+/year). That gap is growing as AI compresses the bottom and enterprise consolidates the top.",
       "tools": [
         {
@@ -543,6 +573,16 @@
       ],
       "acquisition": "Content attracts inbound leads who already trust your expertise, reducing sales cycles from weeks to days. Newsletter subscribers convert to clients at 2-5x the rate of cold outreach. Industry events (ESOMAR, Quirk's, Greenbook IIeX) provide speaking opportunities that amplify content reach. Guest appearances on research industry podcasts build credibility with exactly the right audience. The MR industry has well-established professional communities (ESOMAR 60,000+ members, Insights Association, Greenbook directory) that amplify good content organically.",
       "pricing": "Newsletter free tier: $0 (lead generation and trust-building). Newsletter paid tier: $10-30/month or $100-300/year. Consulting from content leads: same as productized rates but with 50-70% shorter sales cycles. Speaking fees: $2,000-5,000 per conference talk (once established). Sponsored content/webinars: $1,000-5,000 per sponsor once audience is established. The real ROI is the pipeline: a single annual 'State of' report can generate $50-200K in consulting leads.",
+      "unit_economics": {
+        "unit": "content-driven consulting lead",
+        "price_range": [3000, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
+          { "label": "Growing audience (2 inbound/mo)", "per_year": 24 },
+          { "label": "Established audience (4 inbound/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Market research content has a built-in credibility advantage: you can share real data, charts, and analysis that demonstrates expertise in ways copywriters or designers cannot. Original research content (surveys, data analysis, trend reports) is the highest-trust form of thought leadership. The MR industry also has well-established professional communities (ESOMAR, Insights Association, Greenbook) that amplify good content. Critically, the educator gap is real: 72% of insights buyers now use generative AI in research (ESOMAR 2026, up from 23% in 2023), and they desperately need guidance on methodology, quality control, and when AI output is trustworthy. The first independent to teach this systematically wins the category.",
       "tools": [
         {
@@ -670,6 +710,16 @@
       ],
       "acquisition": "Existing content audience (newsletter, LinkedIn followers), product-led content (share one template free, upsell the full pack), webinars demonstrating your methodology, partnerships with complementary educators (product management courses, startup accelerators, MBA programs). The MR digital product space is significantly less crowded than copywriting or web development courses. Industry partnerships: Greenbook, Quirk's, and ESOMAR all feature vendor content that could include your products.",
       "pricing": "Template pack: $47-197 (survey library, analysis frameworks, report templates). Signature methodology course: $297-997. Community membership: $47-97/month. Annual benchmark/data report: $497-1,500/year. Meta-product (freelance MR business-building): $297-1,497. Target product revenue: $3K-10K/month once established. The gap between MRII/UGA certificate programs ($3,500+) and free YouTube tutorials is massive and unfilled by any independent creator.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [47, 1497],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Template focus (20 sales/mo)", "per_year": 240 },
+          { "label": "Course + templates (8 course + 15 templates/mo)", "per_year": 276 },
+          { "label": "Full suite (12 course + 25 templates + community)", "per_year": 444 }
+        ]
+      },
       "unique_to_career": "Market research digital products have a structural advantage: they can include real datasets, benchmark data, and industry-specific frameworks that maintain value over time when updated annually. The gap between enterprise syndicated research ($50K+) and free Google resources is massive and largely unfilled by independent creators. MR templates have a natural upsell to consulting: buyers who use your competitive analysis template often realize they need help interpreting results. The meta-product opportunity (teaching others to freelance in MR) is uniquely open: no dominant educator exists at Rung 4-6 for this career, unlike virtually every other service career on the ladder.",
       "tools": [
         {
@@ -812,6 +862,16 @@
       ],
       "acquisition": "Inbound from content and reputation, referral partnerships with VCs, product agencies, and management consultants. Conference presence at ESOMAR, Quirk's, Greenbook IIeX. At agency level, enterprise sales cycles are 3-6 months. The agency model works best when positioned as a 'fractional insights department' for mid-market companies ($10M-500M revenue) that can't justify a full internal research team but have outgrown DIY tools. 65% of mid-market firms now use fractional or hybrid service models (2026 data).",
       "pricing": "CI retainer (agency tier): $5,000-10,000/month per client. Market entry package: $10,000-25,000 per study. Custom primary research: $15,000-50,000 per project. Enterprise CI annual: $50,000-150,000/year. Agency target revenue: $50K-100K+/month. First analyst hire: $55,000-75,000/year salary. At agency scale, effective margins should be 40-60% on retainer work and 50-75% on AI-augmented productized work.",
+      "unit_economics": {
+        "unit": "agency engagement",
+        "price_range": [5000, 50000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early agency (5 retainers + 1 project/mo)", "per_year": 72 },
+          { "label": "Growing agency (8 retainers + 2 projects/mo)", "per_year": 120 },
+          { "label": "Established agency (12 retainers + 3 projects/mo)", "per_year": 180 }
+        ]
+      },
       "unique_to_career": "MR agencies have an unusual scaling advantage: much of the execution work (data collection, transcription, coding, basic analysis) can be delegated to junior analysts or automated with AI, while the strategic layer (study design, interpretation, recommendations) stays with senior staff. This creates better margins than agencies where every deliverable requires senior time. The $150B MR industry is consolidating at the top (big 6 firms) while fragmenting at the bottom (AI tools), creating a growing middle-market opportunity for specialized boutiques. ESOMAR 2026 data confirms: research software is up 10.3% and now represents 41.9% of the $164.6B industry, while traditional market research fell 0.7% after inflation. The agencies winning are those treating AI as margin expander, not threat.",
       "tools": [
         {

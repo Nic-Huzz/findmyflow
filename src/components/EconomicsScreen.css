@@ -347,6 +347,12 @@
   color: var(--text-muted);
 }
 
+.vs-econ-career-wage-secondary,
+.vs-econ-career-soi-secondary {
+  opacity: 0.6;
+  font-size: 0.7rem;
+}
+
 .vs-econ-divider {
   display: flex;
   align-items: center;

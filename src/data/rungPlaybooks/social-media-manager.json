@@ -112,6 +112,16 @@
       ],
       "acquisition": "Instagram DMs with personalized Loom audits are the highest-converting channel for new SMMs. Find prospects by searching hashtags in your target niche, browsing local business directories, and looking for businesses running Facebook/Instagram ads but posting inconsistently on organic. Facebook groups for small business owners (search '[your city] small business owners') are goldmines. Upwork works but margins are thin due to platform fees and global competition. The relationship-first approach works best: follow the prospect, engage genuinely with their posts for 1-2 weeks, then DM with a specific observation and offer.",
       "pricing": "First clients: $500-1,000/month per platform. Single-platform management (e.g., Instagram only: 12-16 posts/month + Stories + community management + monthly report). Do not charge hourly. Frame as a monthly investment with specific deliverables. Offer a 30-day trial at a slight discount ($400-800) with a clear upsell path to ongoing management.",
+      "unit_economics": {
+        "unit": "monthly platform management",
+        "price_range": [500, 1000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2 clients)", "per_year": 24 },
+          { "label": "Part-time (4 clients)", "per_year": 48 },
+          { "label": "Full-time (6 clients)", "per_year": 72 }
+        ]
+      },
       "unique_to_career": "Unlike other freelance services, your work is immediately public and visible. Every prospect can visit your client's Instagram and see exactly what you've done. This means your first 2-3 clients ARE your portfolio, there's no separate portfolio to build. But it also means bad work is visible too. The 30-day free trial strategy works uniquely well here because the prospect can literally watch their account improve in real-time before paying.",
       "tools": [
         {
@@ -261,6 +271,16 @@
       ],
       "acquisition": "Convert existing project clients first, they already trust you and have seen results. Ask every happy client for one referral ('Who's one business owner friend who's frustrated with their social media?'). Post your client results on your own social media with permission. One strong case study showing 'grew this account from 500 to 5,000 followers in 90 days' is worth more than 100 cold pitches. Local business networking groups and BNI chapters are underrated for SMMs because every small business owner needs social media help.",
       "pricing": "Standard retainer: $1,000-2,000/month per platform for content creation + scheduling + community management + monthly reporting. Multi-platform discount: 2 platforms at $1,500-3,000/month, 3 platforms at $2,000-4,000/month. Premium retainer with video content (Reels/TikToks): add $500-1,000/month. Never price below $750/month for any retainer, even as a beginner, because the communication overhead makes sub-$750 retainers unprofitable.",
+      "unit_economics": {
+        "unit": "monthly retainer per client",
+        "price_range": [1500, 3000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2 clients)", "per_year": 24 },
+          { "label": "Part-time (4 clients)", "per_year": 48 },
+          { "label": "Full-time (6 clients)", "per_year": 72 }
+        ]
+      },
       "unique_to_career": "Social media management is one of the few service careers where retainers are the DEFAULT model, not something you graduate into. Social media is inherently ongoing, so there's no natural project endpoint. This is a massive advantage: you don't need to 'sell' the concept of monthly billing, clients expect it. The challenge is that because the work is visible and ongoing, clients develop strong opinions about your creative choices. Weekly content approval workflows are essential to prevent the 'can you change the caption?' cycle that destroys your margins.",
       "tools": [
         {
@@ -403,6 +423,16 @@
       ],
       "acquisition": "Your productized packages sell themselves when your pricing page is clear and your case studies show specific results. Lead with a free social media audit (use a standardized audit template, takes 30 minutes) to capture emails and qualify prospects. Create a 'Profile Funnel' on your own social media: every piece of content you post should demonstrate the expertise behind your packages. Referrals from existing package clients are the highest-converting source because they can explain exactly what they get.",
       "pricing": "Three-tier packages are the industry standard. Starter: $997-1,500/mo (1 platform, 12-16 posts, basic Stories, monthly report). Growth: $1,997-3,000/mo (2-3 platforms, 20-24 posts, Reels/TikToks, community management, bi-weekly reporting). Pro: $3,497-5,000/mo (3-4 platforms, 30+ posts, daily Stories, video content, full community management, weekly reporting, strategy calls). Add-ons: paid ads management (+$500-1,500/mo + ad spend), influencer coordination (+$500-1,000/mo), content shoots (+$500-2,000 per session).",
+      "unit_economics": {
+        "unit": "monthly smm package",
+        "price_range": [1997, 3000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (3 clients)", "per_year": 36 },
+          { "label": "Part-time (5 clients)", "per_year": 60 },
+          { "label": "Full-time (8 clients)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Social media management is uniquely suited to productization because the deliverables are inherently countable (posts, Stories, Reels) and the platforms are standardized. Unlike copywriting or consulting where every project has unique scope, '20 posts per month on Instagram' means roughly the same thing for every client. The danger is that this countability makes clients hyper-focused on volume ('why did I only get 19 posts this month?') rather than results. Package descriptions should lead with outcomes (engagement growth, follower growth, lead generation) and list deliverables as the method, not the product.",
       "tools": [
         {
@@ -551,6 +581,16 @@
       ],
       "acquisition": "Content IS the acquisition channel. Focus on SEO-driven YouTube tutorials (these compound for years), platform-specific tips content on your specialist platform, and email list growth through free resources. Guest appearances on marketing podcasts expand reach to adjacent audiences. Your existing client results become content (with permission): 'How we grew this restaurant's Instagram from 800 to 12,000 followers in 6 months' is both a case study and a YouTube video.",
       "pricing": "Content doesn't generate direct revenue initially. Monetization pathways during the content phase: (1) Inbound client leads from content visibility (your productized packages become easier to sell), (2) Affiliate revenue from tools you recommend (scheduling tools, Canva, etc.), (3) Sponsored content from SaaS tools targeting SMMs once you hit 5,000+ subscribers, (4) Community membership ($19-49/mo) once you have 500+ engaged followers. Total revenue during content-building phase should come primarily from your existing productized service clients.",
+      "unit_economics": {
+        "unit": "sponsored post or affiliate commission",
+        "price_range": [300, 2000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2/mo)", "per_year": 24 },
+          { "label": "Part-time (4/mo)", "per_year": 48 },
+          { "label": "Full-time (8/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Social media managers have a unique meta-advantage in the content phase: you already know how to create content, grow accounts, and optimize for algorithms because that's literally your job. This means your learning curve for building your own audience is dramatically shorter than other service careers pivoting to content. The flip side is that your audience (other SMMs and aspiring SMMs) are sophisticated content consumers who can spot lazy content instantly. You need to share insights from real client work, not rehash platform blog posts they've already read.",
       "tools": [
         {
@@ -699,6 +739,16 @@
       ],
       "acquisition": "Launch to your email list and community first. Run a free 5-day challenge or masterclass series leading up to open enrollment. Use scarcity (enrollment window, early bird pricing, limited cohort size). Post-launch, sell via evergreen webinar funnels and YouTube content that naturally leads to the product. Student testimonials and transformation stories become your best marketing. Vanessa Lau's $8M in revenue came primarily from her YouTube -> email -> course pipeline.",
       "pricing": "Template packs: $27-55 (Notion templates, content calendar spreadsheets, caption formula guides). Mini-courses: $97-197 (specific skill: 'Instagram Reels Mastery', 'Client Onboarding System'). Flagship course: $497-997 one-time or $297/month for 3-4 months (comprehensive SMM business building). Membership/community: $29-97/month (ongoing access to templates, training updates, group coaching). Course + community bundle: $997-1,997/year. Live cohort premium: 2-3x self-paced price for direct access and accountability.",
+      "unit_economics": {
+        "unit": "course sale",
+        "price_range": [497, 997],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (5 sales/mo)", "per_year": 60 },
+          { "label": "Part-time (15 sales/mo)", "per_year": 180 },
+          { "label": "Full-time (30 sales/mo)", "per_year": 360 }
+        ]
+      },
       "unique_to_career": "SMM digital products have a built-in obsolescence problem that other service careers don't face. Platform algorithms change quarterly, new features launch constantly, and best practices shift rapidly. This means: (1) courses need regular content updates (budget 2-4 hours/month for maintenance), (2) 'evergreen' courses lose credibility fast if screenshots show old interfaces, and (3) membership/community models often work better than one-time courses because ongoing access justifies ongoing updates. The upside is that this constant change creates perpetual demand for education. There's always something new to teach.",
       "tools": [
         {
@@ -850,6 +900,16 @@
       ],
       "acquisition": "At the agency level, your content and digital products are the top of the funnel. Prospects discover you through YouTube/podcast content, buy a course or template pack, then inquire about done-for-you services when they realize they'd rather hire someone than do it themselves. Add cold email outreach with case studies (use Instantly or Lemlist), LinkedIn prospecting targeting marketing directors at mid-size companies, and a formal referral program (10-15% of first month's retainer to referrers). Consider hiring a dedicated salesperson when you hit $15-20K/month in agency revenue so you can focus on operations and quality.",
       "pricing": "Agency packages: Starter ($1,500-2,500/mo for 1-2 platforms, basic content), Growth ($3,000-5,000/mo for 3 platforms, video content, community management), Enterprise ($5,000-10,000+/mo for full-service multi-platform with strategy, paid social, influencer coordination). Charge 2-3x what you'd charge as a solo freelancer because the client gets team redundancy (no single point of failure), faster turnaround, and broader platform coverage. Add-on services at agency level: paid ad management (15-20% of ad spend or $1,000-3,000/mo minimum), influencer campaign management ($2,000-5,000 per campaign), social media crisis management ($200-500/hr retainer).",
+      "unit_economics": {
+        "unit": "agency client retainer",
+        "price_range": [3000, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Small agency (5 clients)", "per_year": 60 },
+          { "label": "Mid agency (10 clients)", "per_year": 120 },
+          { "label": "Full agency (20 clients)", "per_year": 240 }
+        ]
+      },
       "unique_to_career": "SMM agencies face a unique challenge: social media content requires brand voice consistency that's harder to maintain across a team than other deliverables. A client can tell when their 'voice' changes from one content creator to another. The solution is extensive brand voice documentation (tone, vocabulary, emoji usage, caption structure) and a review process where the strategist ensures consistency. The other unique factor is that AI tools are compressing the production layer. One AI-augmented content creator in 2026 produces what 2-3 people produced in 2023 (caption writing, image generation, hashtag research, scheduling). This means SMM agencies can run leaner teams but need to position on strategy and community management, not just content volume, to justify their pricing.",
       "tools": [
         {

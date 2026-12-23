@@ -99,6 +99,16 @@
       ],
       "acquisition": "Instagram (visual hype + FOMO Stories from past events), WhatsApp/SMS groups (direct conversion, 90%+ open rates), Eventbrite/ticket platform discovery, local Facebook groups, venue cross-promotion, flyering in relevant scenes, street team ambassadors, micro-influencer gifted tickets (5-10 local accounts with 1K-10K followers). The FOMO loop: last event's UGC content -> this event's ticket sales. 92% of consumers trust peer content over brand ads.",
       "pricing": "First events: $15-30/ticket for 50-100 capacity. Target $20-25/head average. Early bird (first 20%): 30% discount. VIP tier at 2x GA price for 10-15% of capacity. Breakeven example: 80 capacity, $1,500 venue + $500 sound + $500 talent + $500 misc = $3,000 costs. Need 120-150 tickets at $20-25 average (accounting for comps and no-shows, sell 100% capacity). Sponsor $500-1K offsets risk.",
+      "unit_economics": {
+        "unit": "ticketed event",
+        "price_range": [1500, 5000],
+        "capacity_range": [50, 200],
+        "frequency_options": [
+          { "label": "Monthly (1/mo)", "per_year": 12 },
+          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
+          { "label": "Weekly (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Unlike every other career where your first dollar comes from delivering a service or creating content, your first dollar in events comes from selling a PROMISE of an experience that hasn't happened yet. You're asking strangers to pay for something that doesn't exist, on a specific date, at a specific place. This is why the FOMO flywheel matters so much: proof from past events is the only thing that converts skeptical ticket buyers.",
       "tools": [
         {
@@ -255,6 +265,16 @@
       ],
       "acquisition": "Email/SMS blasts to your owned list (highest conversion). Instagram Stories recap from last event (FOMO loop). Venue cross-promotion to their existing audience. Local press and blog coverage. Partnerships with complementary event brands (e.g., a food event partners with a music night). Loyalty program: stamp card or digital loyalty for repeat attendees. Ambassador program: give 5-10 regulars a referral link with commission or free entry.",
       "pricing": "Recurring night tickets: $20-50/head depending on format. Supper clubs/seated: $50-120/head (includes food). Comedy/music: $15-35/head. VIP tables: $200-500 for groups of 4-6. Door revenue target for sustainable residency: $2-5K gross per event. With sponsorship: $3-8K total revenue per event. At 2-4 events/month: $8-32K/month gross revenue.",
+      "unit_economics": {
+        "unit": "recurring event night",
+        "price_range": [3000, 8000],
+        "capacity_range": [100, 500],
+        "frequency_options": [
+          { "label": "Monthly (1/mo)", "per_year": 12 },
+          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
+          { "label": "Weekly (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "This is where event production diverges from every other career. You're not just getting better at a skill (like a freelancer becoming a retainer client). You're becoming a VENUE BRAND. The room is your instrument. The relationship with the venue manager is your moat. No other career has this physical-space dependency. Daybreaker started as a single morning rave in NYC and built to 60+ cities by owning the brand and licensing the format, not by owning venues.",
       "tools": [
         {
@@ -411,6 +431,16 @@
       "acquisition": "Content extends your reach beyond your local scene. TikTok aftermovies reach people who've never heard of you. YouTube scene documentaries build trust with potential sponsors. Podcast interviews create reciprocal promotion with every guest. Newsletter grows your owned list between events. All content funnels back to: event ticket sales + sponsorship pitch deck + membership sign-ups.",
       "unique_to_career": "In event production, your attendees CREATE your content for free. No other career has this built-in content engine. A web developer's clients don't post Instagram Stories about their website. But every person at your event is a potential content creator broadcasting your brand to their network. The job at this rung is to ORCHESTRATE that organic content creation, not replace it with your own.",
       "pricing": "Content at this stage generates $0 directly. Its value is in audience building: email list growth, social proof, and sponsor interest. If sponsoring content (not events), expect $500-2,000 per sponsored post at 5-10K followers. The real ROI is in reduced ticket marketing costs for future events.",
+      "unit_economics": {
+        "unit": "content piece (aftermovie/post)",
+        "price_range": [0, 2000],
+        "capacity_range": [1000, 50000],
+        "frequency_options": [
+          { "label": "2 posts/week + monthly aftermovie", "per_year": 116 },
+          { "label": "Daily posts + bi-weekly aftermovie", "per_year": 390 },
+          { "label": "Daily posts + weekly podcast", "per_year": 417 }
+        ]
+      },
       "tools": [
         {
           "name": "CapCut / DaVinci Resolve",
@@ -564,6 +594,16 @@
       ],
       "acquisition": "Convert existing event attendees: announce membership at peak emotional moment (during/after a great event, not via cold email). Offer founding member pricing (30-50% off locked in forever). Use scarcity: limited founding member spots. Email nurture sequence after first event attendance -> second event -> membership offer. Referral program: members get a free month for each friend who signs up.",
       "pricing": "Membership tiers: Free (email list) -> $10-20/mo basic (early access + content) -> $30-50/mo premium (priority entry + members-only events + merch) -> $100+/mo VIP (all access + backstage + programming input). Annual plans at 15-20% discount to reduce churn. ARPU target: $15-25/month. At 300 members: $4,500-7,500/month recurring revenue. At 1,000 members: $15K-25K/month. This is what breaks the feast-or-famine cycle.",
+      "unit_economics": {
+        "unit": "membership subscriber",
+        "price_range": [15, 50],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "200 members", "per_year": 2400 },
+          { "label": "500 members", "per_year": 6000 },
+          { "label": "1000 members", "per_year": 12000 }
+        ]
+      },
       "unique_to_career": "Event membership solves the fundamental problem unique to this career: revenue concentration on single nights. A service business has monthly retainers. A creator has ad revenue. But an event producer's income is zero between events. Membership creates the recurring revenue layer that makes event production a sustainable career instead of a stressful hustle. 77% of media organizations say events are a top revenue driver, and the smartest ones are wrapping memberships around them.",
       "tools": [
         {
@@ -713,6 +753,16 @@
       ],
       "acquisition": "Your membership community is the first pipeline: active members who want to run their own events. Speaking at industry conferences (SXSW, IMEX, BizBash) positions you as the authority. Content documenting your journey (Rung 3) attracts aspiring event producers. Partner with venue networks who want trained promoters for their spaces. University and hospitality school partnerships for curriculum integration.",
       "pricing": "Workshop: $500-1K per person (1-2 days). Full certification program: $2K-5K per person (8-12 weeks). Licensed operator: $5K-25K initial fee + 10-20% ongoing royalty on gross revenue. Consulting: $500-1K/hour or $5K-15K/day for established brands. Speaking: $5K-50K+ per keynote depending on audience size and brand recognition. At 4 cohorts/year with 15 students at $3K each: $180K/year from certification alone, plus licensing royalties.",
+      "unit_economics": {
+        "unit": "certification enrollment",
+        "price_range": [2000, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "2 cohorts/year (10 students each)", "per_year": 20 },
+          { "label": "4 cohorts/year (15 students each)", "per_year": 60 },
+          { "label": "6 cohorts/year (20 students each) + licensing", "per_year": 120 }
+        ]
+      },
       "unique_to_career": "Event certification has a geographic moat that no other career's Rung 5 has. A copywriting course competes with every other copywriting course online. But a licensed event brand in Melbourne doesn't compete with the same brand in London. Each city is its own market. This is why Secret Food Tours can operate in 140+ cities simultaneously. The franchise model is uniquely powerful for events because the FORMAT is replicable but the LOCATION makes each one unique.",
       "tools": [
         {

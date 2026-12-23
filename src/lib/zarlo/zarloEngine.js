@@ -9,6 +9,10 @@ import { supabase } from '../supabaseClient'
 import { getPageContent, getChallengeTabContent, ROUTING_OPTIONS, SOUTH_MODE, isPublicRoute, PUBLIC_FLOW_CONTENT } from './zarloPageContent'
 import { generateZarloWheelContext, getWheelSummary, analyzeGapsAndOpportunities } from '../wheelAlignment'
 import { computeLevel, SKILL_THRESHOLDS, getNextThreshold, formatSkillsForPrompt } from '../../hooks/useSkills'
+import { getPlaybook, getTransition } from '../../data/rungPlaybooks/index'
+import PLAYBOOKS from '../../data/rungPlaybooks/index'
+import { CAREER_TO_LADDER } from '../../data/careerLadders'
+import { getSkillsForTransition } from '../../data/guruStackTriggerMap'
 
 // ============================================
 // DOME OF SAFETY - lightweight summary for Zarlo prompt
@@ -448,6 +452,7 @@ export async function getUserContext(userId) {
       wheelData,
       { data: briefData },
       { data: domeChallenges },
+      { data: careerQuests },
     ] = await Promise.all([
       supabase.from('nervous_system_responses').select('id').eq('user_id', userId).limit(1),
       supabase.from('nikigai_clusters').select('id').eq('user_id', userId).limit(1),
@@ -461,6 +466,8 @@ export async function getUserContext(userId) {
       supabase.from('zarlo_briefs').select('brief').eq('user_id', userId).maybeSingle(),
       // Dome of Safety: completed challenges with dimension data
       supabase.from('groan_challenges').select('id, dimension_values, predicted_difficulty, experienced_difficulty').eq('user_id', userId).eq('status', 'completed').not('dimension_values', 'is', null),
+      // Active quests with career data for playbook injection
+      supabase.from('quests').select('id, label, career_id').eq('user_id', userId).eq('status', 'active').eq('is_current_job', false).not('career_id', 'is', null),
     ])
 
     // Also fetch healing_intentions voices (combined with NS checkins for accurate count)
@@ -516,6 +523,8 @@ export async function getUserContext(userId) {
       zarloBrief: briefData?.brief || null,
       // Dome of Safety summary
       domeSummary: computeDomeSummary(domeChallenges),
+      // Career playbook context (for active quests with career_id)
+      careerPlaybook: buildCareerPlaybookContext(careerQuests),
     }
   } catch (err) {
     console.error('Error getting user context:', err)
@@ -939,6 +948,92 @@ function buildDomeSection(domeSummary) {
   return s
 }
 
+/**
+ * Build career playbook context from active quests with career_id.
+ * Returns compact summaries suitable for Zarlo prompt injection.
+ */
+function buildCareerPlaybookContext(careerQuests) {
+  if (!careerQuests?.length) return null
+
+  const summaries = []
+  for (const quest of careerQuests.slice(0, 2)) { // max 2 quests to limit tokens
+    const playbook = getPlaybook(quest.career_id)
+    if (!playbook) continue
+
+    const ladderType = CAREER_TO_LADDER[quest.career_id] || 'service'
+    // Find first available transition (mirrors seedPlaybookTasks fallback)
+    const transitionKey = playbook.rung_transitions?.['0_to_1']
+      ? '0_to_1'
+      : playbook.rung_transitions?.['1_to_2']
+        ? '1_to_2'
+        : Object.keys(playbook.rung_transitions || {})[0]
+    if (!transitionKey) continue
+    const transition = getTransition(quest.career_id, transitionKey)
+    if (!transition) continue
+
+    const actions = (transition.actions || []).slice(0, 3).map(a => {
+      const text = typeof a === 'string' ? a : (a.text || '')
+      return text.length > 100 ? text.slice(0, 97) + '...' : text
+    }).filter(Boolean)
+
+    const mistakes = (transition.common_mistakes || []).slice(0, 2)
+    const failures = (transition.failure_patterns || []).slice(0, 1)
+    const guruSkills = getSkillsForTransition(quest.career_id, transitionKey, PLAYBOOKS)
+
+    summaries.push({
+      questLabel: quest.label,
+      careerId: quest.career_id,
+      ladderType,
+      rungFrom: transition.rung_from || 'employed',
+      rungTo: transition.rung_to || 'unknown',
+      pricing: transition.pricing ? transition.pricing.slice(0, 200) : null,
+      topActions: actions,
+      mistakes,
+      failures,
+      guruSkills: guruSkills.map(s => s.skill).slice(0, 3),
+    })
+  }
+
+  return summaries.length > 0 ? summaries : null
+}
+
+/**
+ * Build the CAREER PLAYBOOK section for Zarlo prompt.
+ * Follows the same pattern as buildDomeSection.
+ */
+function buildPlaybookSection(careerPlaybook) {
+  if (!careerPlaybook?.length) return ''
+
+  let s = '\n\nCAREER PLAYBOOK:'
+  for (const pb of careerPlaybook) {
+    s += `\n"${pb.questLabel}" (${pb.careerId}, ${pb.ladderType} ladder)`
+    s += `\nStage: ${pb.rungFrom} heading to ${pb.rungTo}`
+    if (pb.pricing) {
+      s += `\nPricing: ${pb.pricing}`
+    }
+    if (pb.topActions.length > 0) {
+      s += `\nTop actions right now:`
+      pb.topActions.forEach((a, i) => { s += `\n ${i + 1}. ${a}` })
+    }
+    if (pb.mistakes.length > 0) {
+      s += `\nCommon mistakes at this stage: ${pb.mistakes.join('. ')}`
+    }
+    if (pb.failures.length > 0) {
+      s += `\nFailure pattern: ${pb.failures[0]}`
+    }
+    if (pb.guruSkills.length > 0) {
+      s += `\nGuru Stack skills available: ${pb.guruSkills.join(', ')}`
+    }
+  }
+  s += '\nPLAYBOOK RULES:'
+  s += '\n- Reference specific actions or pricing when the user asks about their career path.'
+  s += '\n- If they seem stuck, mention a common mistake at their stage. Frame it as "people at this stage often..."'
+  s += '\n- Never dump the whole playbook. One insight at a time.'
+  s += '\n- If a failure pattern matches what they describe, name it gently.'
+  s += '\n- Never say "playbook" or "ladder" to the user. Say "people who do this for a living" or "at your stage."'
+  return s
+}
+
 function computeWeeklyCountdown(recentActions) {
   // Days remaining in the week (Mon-Sun)
   const now = new Date()
@@ -1037,7 +1132,7 @@ INTERIOR SCOREBOARD RULES:
 - If zone of excellence warning exists, name it: "You're good at [quest] but your body keeps telling you it's not the thing"
 - Never lecture about scores. Mention them like a friend who noticed something.
 ${scoreboardSection}
-${buildDomeSection(userContext?.domeSummary)}
+${buildDomeSection(userContext?.domeSummary)}${buildPlaybookSection(userContext?.careerPlaybook)}
 
 WHAT YOU KNOW:
 ${briefSection}

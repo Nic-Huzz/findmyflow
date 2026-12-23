@@ -129,6 +129,16 @@
       ],
       "acquisition": "Platform algorithm is your primary acquisition channel. YouTube: SEO-driven discovery (titles, thumbnails, keywords). TikTok: algorithm distributes based on content quality, not audience size. Newsletter: cross-promote from social, use lead magnets, guest on podcasts. Podcast: appear on other podcasts as a guest, cross-promote. The key insight from Ali Abdaal: YouTube is a search engine, so title and thumbnail matter more than the video itself for discovery. Sahil Bloom's growth loop: publish thread on Twitter, tease in newsletter, newsletter subscribers engage on Twitter, new followers discover newsletter. Roberto Blake's system: live streams become evergreen YouTube content, which gets clipped to short-form via Opus Clip, which grows Instagram and LinkedIn without duplicating effort.",
       "pricing": "First digital products: $27-97 for templates, toolkits, checklists, and ebooks. First mini-course or workshop: $97-197. First full course: $197-497. Roberto Blake's early products were under $50. The goal at this stage is not revenue maximisation but proof of concept and testimonials. Kajabi data: courses average $4,200/month revenue but only after an established audience. Start small, validate demand, then raise prices with each relaunch.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [27, 497],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (10 sales/mo)", "per_year": 120 },
+          { "label": "Growing (50 sales/mo)", "per_year": 600 },
+          { "label": "Established (200 sales/mo)", "per_year": 2400 }
+        ]
+      },
       "unique_to_career": "Unlike service careers where you can get paid in week 1, creators work for FREE for 6-18 months building an audience before earning a single dollar. The first dollar requires an existential amount of patience. Jay Clouse earned $29K in his first year and took 4 years to reach six figures. Ali Abdaal posted for 6 months with almost no views. Roberto Blake published 1,000+ videos before hitting consistent income. The Kajabi 2025 report found that platform payouts dropped 33%, affiliate marketing fell 36%, and brand deals declined 52%, while owned digital products grew. This means the content-to-digital-product transition is becoming MORE important, not less, as platform-dependent revenue shrinks.",
       "tools": [
         {
@@ -339,6 +349,16 @@
       ],
       "acquisition": "Your email list and digital product buyers are the primary pipeline. After someone buys a $47 template and gets results, offer coaching as the next step. Ali Abdaal: free YouTube content sells $799 course, course buyers upgrade to $4,995 Accelerator. Jay Clouse: newsletter readers buy courses, course grads join The Lab community with coaching access. Roberto Blake's system: live stream viewers become Awesome Creator Academy members, academy members upgrade to coaching packages. The funnel is always: free content builds trust, digital product proves value, coaching delivers personalised transformation.",
       "pricing": "1-on-1 sessions: $200-500/session. Structured 4-session packages: $500-1,500. Structured 8-12 session packages: $1,000-3,000. VIP intensive days: $1,000-2,500. Group coaching cohorts (10-30 people): $500-2,000/person. Ali Abdaal's Accelerator: $4,995 for 12 months (this is a premium outlier backed by a 6.7M subscriber audience). Monthly potential with 5-10 active clients: $3,000-15,000/month. Roberto Blake's coaching contributes $100K+/year to his overall revenue.",
+      "unit_economics": {
+        "unit": "coaching session or package",
+        "price_range": [200, 3000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (3 clients/mo)", "per_year": 36 },
+          { "label": "Growing (8 clients/mo)", "per_year": 96 },
+          { "label": "Full (10 clients/mo)", "per_year": 120 }
+        ]
+      },
       "unique_to_career": "For creators, coaching is NOT the core business. It is a learning lab. You are not building a coaching practice, you are extracting the insights needed to build a scalable membership. The coaching phase should last 6-18 months, not forever. Pat Flynn explicitly taught that coaching is the bridge between digital products and recurring revenue. Roberto Blake treats his coaching calls and live office hours as dual-purpose: delivering value to clients while simultaneously creating content and refining his academy curriculum. This dual-use model is unique to creators because they can turn every coaching interaction into public content that attracts more coaching clients.",
       "tools": [
         {
@@ -517,6 +537,16 @@
       ],
       "acquisition": "Your email list, digital product buyers, and coaching alumni are the pipeline. The funnel: free content (awareness) -> email list (trust) -> digital product (proof) -> coaching (transformation) -> membership (belonging). Pat Flynn's SPI Pro community grew from his existing podcast and course audience. Roberto Blake's Awesome Creator Academy converts from his YouTube audience. Jay Clouse converts newsletter readers to course buyers to Lab members. Sahil Bloom's model is different: newsletter sponsorships fund growth, and the audience feeds his agencies and fund, proving there are multiple viable paths at this rung.",
       "pricing": "Monthly: $27-97/month. Annual: $250-2,000/year. Jay Clouse's The Lab: $699/year (Basic access to course library) to $1,999/year (Standard, full community and live sessions). Roberto Blake's Awesome Creator Academy: community membership tier within his product suite. Launch pricing with founding member discount (20-30% off): builds critical mass quickly. First year revenue target: $50K-150K ARR with 100-300 members. Mature: $200K-500K ARR with 300-1,000 members. Patreon reality check: median creator earns under $100/month, so platform memberships without an external audience are brutal.",
+      "unit_economics": {
+        "unit": "membership subscriber",
+        "price_range": [27, 97],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Starting (50 members)", "per_year": 600 },
+          { "label": "Growing (200 members)", "per_year": 2400 },
+          { "label": "Established (500 members)", "per_year": 6000 }
+        ]
+      },
       "unique_to_career": "The membership is where creator revenue becomes recurring and sustainable for the first time. Digital products are lumpy (launch-dependent). Coaching is capped by your time. Membership is the first rung where revenue grows while your effort stays roughly flat. But it also requires a mindset shift: you are no longer a content creator, you are a community leader. Pat Flynn sold SPI in April 2026 to Liz Wilcox after 18 years, partly because his attention had shifted to other projects (Deep Pocket Monster). This proves community requires sustained commitment, not just initial setup. Jay Clouse's 2025 year-in-review transparently shared an 8% revenue decline, showing that even successful memberships face retention pressure. The honest lesson: memberships compound when managed, but they decay when neglected.",
       "tools": [
         {
@@ -696,6 +726,16 @@
       ],
       "acquisition": "Your membership community is the primary pipeline. Certified practitioners should be your most successful members who want to teach others. Secondary: professionals in adjacent fields who want to add your methodology to their existing practice. Brendon Burchard's certified coaches came from his existing audience of coaches and consultants who wanted a proven framework to add to their practice. The certification sells itself when your method has visible, public results from your digital products, coaching, and community.",
       "pricing": "Per trainee: $2,000-6,000. Brendon Burchard's CHPC: $2,000-6,000, thousands certified over his career. First pilot cohort (10-20 trainees): $20,000-100,000 total. Annual revenue from 2-4 cohorts of 20-50 trainees: $100K-500K/year. License renewals: $500-2,000/year per certified practitioner. With 100+ active licensees: $50K-200K/year in pure recurring revenue on top of certification fees. Network effect: each certified practitioner feeds your content, digital product, and membership revenue as they promote the methodology to their own audiences.",
+      "unit_economics": {
+        "unit": "certification trainee",
+        "price_range": [2000, 6000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Pilot (10 trainees/yr)", "per_year": 10 },
+          { "label": "Growing (40 trainees/yr)", "per_year": 40 },
+          { "label": "Established (100 trainees/yr)", "per_year": 100 }
+        ]
+      },
       "unique_to_career": "Certification is the final leverage point: you are no longer trading time for money OR even managing a community day-to-day. You are licensing intellectual property. Every certified practitioner becomes a distribution node for your method. Brendon Burchard's Certified High Performance Coaching program has trained thousands of coaches who each charge $200-500/session using his method. The certification earns upfront ($2-6K per trainee) and compounds as the network grows. Very few creators reach this rung because it requires a genuinely differentiated methodology, years of proof, a large enough audience, and the kind of brand authority that cannot be shortcut. This rung is also the most defensible: once you have hundreds of certified practitioners teaching your method, you have built a network effect that is nearly impossible for competitors to replicate.",
       "tools": [
         {

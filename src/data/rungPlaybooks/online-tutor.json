@@ -102,6 +102,16 @@
       },
       "unique_vs_other_experience_careers": "Unlike yoga or PT, there is zero equipment or space cost. You need a webcam and subject knowledge. This makes the barrier to entry extremely low, but it also means more competition. Your differentiator is not the subject knowledge (many people know calculus), it is your ability to diagnose where a student is stuck and explain it in a way that clicks. Teaching ability is the product.",
       "pricing": "Platform Rates: $15-35/hr general subjects, $50-150/hr test prep (before platform commission). Independent Rates: $40-85/hr general, $100-300/hr test prep specialists. Language Tutoring: $10-50/hr depending on language and platform (Cambly $10-12/hr, Preply $15-50/hr, italki similar). Music Lessons: $30-80/hr depending on instrument and level",
+      "unit_economics": {
+        "unit": "tutoring hour",
+        "price_range": [40, 150],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (5/wk)", "per_year": 250 },
+          { "label": "Part-time (10/wk)", "per_year": 500 },
+          { "label": "Full-time (20/wk)", "per_year": 1000 }
+        ]
+      },
       "unique_to_career": "Unlike yoga or PT, there is zero equipment or space cost. You need a webcam and subject knowledge. This makes the barrier to entry extremely low, but it also means more competition. Your differentiator is not the subject knowledge (many people know calculus), it is your ability to diagnose where a student is stuck and explain it in a way that clicks. Teaching ability is the product.",
       "tools": [
         {
@@ -251,6 +261,16 @@
       },
       "unique_vs_other_experience_careers": "In yoga/PT, the coaching package is a '12-week transformation program.' In tutoring, the package is defined by the exam date or academic milestone. The external deadline (SAT date, school term, college application) creates natural urgency that yoga does not have. This is an advantage: you do not need to manufacture urgency, the calendar does it for you.",
       "pricing": "Basic Package: $500-1,500 for 10-12 sessions (academic subjects). Premium Test Prep: $2,000-8,000 for 20-40 session packages (SAT/ACT/GRE/LSAT/MCAT). Elite College Prep: $10,000-200,000 (Crimson Education model, full admissions consulting + tutoring). Language Packages: $300-1,200 for 3-6 month structured programs. Monthly Retainer: $500-2,000/month for ongoing weekly sessions with supplementary materials",
+      "unit_economics": {
+        "unit": "coaching package",
+        "price_range": [500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (2 packages/mo)", "per_year": 24 },
+          { "label": "Part-time (4 packages/mo)", "per_year": 48 },
+          { "label": "Full-time (8 packages/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "In yoga/PT, the coaching package is a '12-week transformation program.' In tutoring, the package is defined by the exam date or academic milestone. The external deadline (SAT date, school term, college application) creates natural urgency that yoga does not have. This is an advantage: you do not need to manufacture urgency, the calendar does it for you.",
       "tools": [
         {
@@ -407,6 +427,16 @@
       },
       "unique_vs_other_experience_careers": "Unlike yoga or PT group classes (which max out at 15-30 people in a room), tutoring groups work best SMALL (4-8). But the advantage is that tutoring groups can run entirely online via Zoom, meaning zero venue cost and students from anywhere. A yoga instructor needs a studio; a tutor needs a Zoom link. Also, tutoring cohorts have natural repeat demand tied to exam calendars (SAT dates, school terms, language certification dates), which yoga classes do not.",
       "pricing": "Small Group Per Head: $97-497 per student for 4-8 week programs. Workshop Intensive: $50-150 per student for single-day or weekend workshops. Cohort Total Revenue: $800-4,000 per cohort of 4-8 students. Premium Cohort: $997-2,500 per student for comprehensive exam prep with 1:1 add-ons. Comparison To 1 On 1: Revenue per teaching hour: group = 3-5x higher than 1:1",
+      "unit_economics": {
+        "unit": "group cohort seat",
+        "price_range": [197, 997],
+        "capacity_range": [4, 8],
+        "frequency_options": [
+          { "label": "1 cohort/quarter", "per_year": 4 },
+          { "label": "2 cohorts/quarter", "per_year": 8 },
+          { "label": "Monthly cohorts", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "Unlike yoga or PT group classes (which max out at 15-30 people in a room), tutoring groups work best SMALL (4-8). But the advantage is that tutoring groups can run entirely online via Zoom, meaning zero venue cost and students from anywhere. A yoga instructor needs a studio; a tutor needs a Zoom link. Also, tutoring cohorts have natural repeat demand tied to exam calendars (SAT dates, school terms, language certification dates), which yoga classes do not.",
       "tools": [
         {
@@ -549,6 +579,16 @@
       },
       "unique_vs_other_experience_careers": "This is where tutors have a MASSIVE advantage over yoga instructors and PTs. Teaching IS content. A yoga instructor demonstrating a pose on YouTube is showing a fraction of the experience. A tutor explaining a concept on YouTube is showing 90% of the experience. This means: (1) educational content converts to paid products at a higher rate, (2) the content itself builds the trust needed for premium pricing, (3) platforms like Udemy and Skillshare let you monetise teaching content directly (Jose Portilla: $13-26M est. from Udemy alone).",
       "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for education content (higher CPM than entertainment). Sponsorships: $500-5,000 per video at 10K-100K subscribers for education channels. Lead Generation Value: Each email subscriber is worth $1-5/month in future course and membership sales. Content As Leverage: Content is not the revenue. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible.",
+      "unit_economics": {
+        "unit": "monthly content revenue",
+        "price_range": [300, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (ad revenue only)", "per_year": 12 },
+          { "label": "Growing (ads + sponsorships)", "per_year": 12 },
+          { "label": "Established (ads + sponsors + leads)", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "This is where tutors have a MASSIVE advantage over yoga instructors and PTs. Teaching IS content. A yoga instructor demonstrating a pose on YouTube is showing a fraction of the experience. A tutor explaining a concept on YouTube is showing 90% of the experience. This means: (1) educational content converts to paid products at a higher rate, (2) the content itself builds the trust needed for premium pricing, (3) platforms like Udemy and Skillshare let you monetise teaching content directly (Jose Portilla: $13-26M est. from Udemy alone).",
       "tools": [
         {
@@ -704,6 +744,16 @@
       },
       "unique_vs_other_experience_careers": "Yoga memberships sell ongoing practice (you need to keep doing yoga). Tutoring memberships sell ongoing learning (there is always a next level, next exam, next subject). This means tutoring memberships have natural progression built in: a student starts with algebra, moves to calculus, then to test prep. The 'graduation' problem (students leaving when they pass their exam) can be solved by offering broader educational content, study skills, or exam prep for the next level. Also, tutoring memberships can serve both students AND parents (parent workshops, homework help strategies), doubling the addressable market.",
       "pricing": "Self Paced Course: $97-497 one-time (entry product that feeds the membership). Premium Course: $997-4,997 (cohort-based with live support, e.g. Ali Abdaal's PTYA at $1,495-4,997). Membership Tiers: $27-97/month for community + content + live support. Annual Plans: $247-797/year (offer 2 months free for annual commitment). Revenue At Scale: 200 members at $67/month = $13,400/month recurring. Amy Porterfield: $85M+ total. Jose Portilla: $13-26M est. from courses.",
+      "unit_economics": {
+        "unit": "membership subscriber",
+        "price_range": [47, 97],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (50 members)", "per_year": 600 },
+          { "label": "Growing (200 members)", "per_year": 2400 },
+          { "label": "Established (500 members)", "per_year": 6000 }
+        ]
+      },
       "unique_to_career": "Yoga memberships sell ongoing practice (you need to keep doing yoga). Tutoring memberships sell ongoing learning (there is always a next level, next exam, next subject). This means tutoring memberships have natural progression built in: a student starts with algebra, moves to calculus, then to test prep. The 'graduation' problem (students leaving when they pass their exam) can be solved by offering broader educational content, study skills, or exam prep for the next level. Also, tutoring memberships can serve both students AND parents (parent workshops, homework help strategies), doubling the addressable market.",
       "tools": [
         {
@@ -854,6 +904,16 @@
       },
       "unique_vs_other_experience_careers": "Yoga teacher training (YTT) is the closest analogy: Brett Larkin has certified 4,000+ teachers through her online YTT program. But tutoring certification has two routes that yoga does not: (1) the franchise route (Kumon, Mathnasium, Huntington), where you license a physical location model, and (2) the platform route (Thinkific, Teachable), where your method becomes the infrastructure other educators build on. Both routes can reach venture scale. Crimson Education (tutoring + admissions) hit unicorn status ($1B+ valuation). No yoga certification business has done this.",
       "pricing": "Individual Certification: $2,000-5,000 per trainee for 6-12 week training program. Annual Renewal: $200-500/year for continued certification and updated materials. Franchise Model: $70K-230K startup (Kumon model, includes training, materials, territory). Curriculum Licensing: $10,000-100,000/year per institution. Train The Trainer Cohort: 10 trainees at $3,000 each = $30,000 per cohort, 2-4 cohorts per year",
+      "unit_economics": {
+        "unit": "certification trainee",
+        "price_range": [2000, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "1 cohort/yr (10 trainees)", "per_year": 10 },
+          { "label": "2 cohorts/yr (20 trainees)", "per_year": 20 },
+          { "label": "4 cohorts/yr (40 trainees)", "per_year": 40 }
+        ]
+      },
       "unique_to_career": "Yoga teacher training (YTT) is the closest analogy: Brett Larkin has certified 4,000+ teachers through her online YTT program. But tutoring certification has two routes that yoga does not: (1) the franchise route (Kumon, Mathnasium, Huntington), where you license a physical location model, and (2) the platform route (Thinkific, Teachable), where your method becomes the infrastructure other educators build on. Both routes can reach venture scale. Crimson Education (tutoring + admissions) hit unicorn status ($1B+ valuation). No yoga certification business has done this.",
       "tools": [
         {

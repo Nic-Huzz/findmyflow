@@ -110,6 +110,16 @@
       },
       "unique_vs_other_experience_careers": "Unlike yoga or tutoring, animal training has the before/after video advantage. A reactive dog transformed into a calm companion in 30 days is undeniable visual proof of your skill. No other experience career has this built-in marketing asset. Also unlike tutoring, local SEO is critical because clients search geographically ('dog trainer near me'), not by subject. And unlike yoga, you need zero physical space to start: clients come to you, or you go to their home.",
       "pricing": "Employed Rates: $12-18/hr at PetSmart/Petco, $15-25/hr at independent facilities. Private Session: $75-150/session (45-60 min), $100-250/session for behaviour specialists. Platform Rates: Rover/Thumbtack: $50-100/session before 15-40% platform commission. Online Session: $30-75/session for virtual consultations (lower overhead, broader reach)",
+      "unit_economics": {
+        "unit": "private training session",
+        "price_range": [75, 150],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (5/wk)", "per_year": 260 },
+          { "label": "Part-time (10/wk)", "per_year": 520 },
+          { "label": "Full-time (20/wk)", "per_year": 1040 }
+        ]
+      },
       "unique_to_career": "Unlike yoga or tutoring, animal training has the before/after video advantage. A reactive dog transformed into a calm companion in 30 days is undeniable visual proof of your skill. No other experience career has this built-in marketing asset. Also unlike tutoring, local SEO is critical because clients search geographically ('dog trainer near me'), not by subject. And unlike yoga, you need zero physical space to start: clients come to you, or you go to their home.",
       "tools": [
         {
@@ -260,6 +270,16 @@
       },
       "unique_vs_other_experience_careers": "Board-and-train is the unique high-ticket model that does not exist in tutoring, yoga, or any other experience career. The animal stays with you full-time for 2-6 weeks. This creates natural scarcity (you can only board 2-4 dogs at once), justifies premium pricing ($1,500-8,000), and produces the most dramatic before/after transformations for your portfolio. Additionally, the external deadline in animal training is behaviour urgency ('my dog bit someone' or 'we have a baby coming in 3 months'), which creates natural buyer urgency without you needing to manufacture it.",
       "pricing": "Basic Package: $400-800 for 4-6 session puppy basics or obedience program. Behaviour Package: $800-1,500 for 6-10 session reactive/aggressive dog program. Board And Train: $1,500-5,000 suburban, $2,500-8,000 urban, for 2-6 week programs. Premium Package: $2,000-4,000 for comprehensive behaviour modification with follow-up. Monthly Retainer: $300-600/month for ongoing weekly sessions with homework support",
+      "unit_economics": {
+        "unit": "training package",
+        "price_range": [400, 1500],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (3/mo)", "per_year": 36 },
+          { "label": "Part-time (6/mo)", "per_year": 72 },
+          { "label": "Full-time (10/mo)", "per_year": 120 }
+        ]
+      },
       "unique_to_career": "Board-and-train is the unique high-ticket model that does not exist in tutoring, yoga, or any other experience career. The animal stays with you full-time for 2-6 weeks. This creates natural scarcity (you can only board 2-4 dogs at once), justifies premium pricing ($1,500-8,000), and produces the most dramatic before/after transformations for your portfolio. Additionally, the external deadline in animal training is behaviour urgency ('my dog bit someone' or 'we have a baby coming in 3 months'), which creates natural buyer urgency without you needing to manufacture it.",
       "tools": [
         {
@@ -418,6 +438,16 @@
       },
       "unique_vs_other_experience_careers": "Unlike yoga or tutoring group classes, dog training group classes include a live, unpredictable animal. This means: (1) class size must be smaller (6-8 vs 15-30 for yoga), (2) safety screening is mandatory, (3) the socialisation component IS part of the product (dogs learn to behave around other dogs, which cannot happen in private sessions), and (4) the visual spectacle of 6-8 dogs learning together creates compelling social media content. The puppy pipeline ensures consistent demand: new puppies need training every single month, year-round. No yoga studio or tutoring centre has this built-in demand renewal.",
       "pricing": "Puppy Class Per Dog: $150-300 per dog for 6-week program (6-8 dogs per class). Obedience Class: $200-400 per dog for 6-8 week intermediate/advanced program. Agility Intro: $150-250 per dog for 6-week agility foundations. Workshop Intensive: $50-100 per dog for single-day workshop (recall clinic, loose-leash walking). Cohort Total Revenue: $1,200-3,200 per cohort of 6-8 dogs. Comparison To Private: Revenue per teaching hour: group = 3-5x higher than private sessions",
+      "unit_economics": {
+        "unit": "group class cohort",
+        "price_range": [150, 300],
+        "capacity_range": [6, 8],
+        "frequency_options": [
+          { "label": "Side hustle (1/mo)", "per_year": 12 },
+          { "label": "Part-time (2/mo)", "per_year": 24 },
+          { "label": "Full-time (4/mo)", "per_year": 48 }
+        ]
+      },
       "unique_to_career": "Unlike yoga or tutoring group classes, dog training group classes include a live, unpredictable animal. This means: (1) class size must be smaller (6-8 vs 15-30 for yoga), (2) safety screening is mandatory, (3) the socialisation component IS part of the product (dogs learn to behave around other dogs, which cannot happen in private sessions), and (4) the visual spectacle of 6-8 dogs learning together creates compelling social media content. The puppy pipeline ensures consistent demand: new puppies need training every single month, year-round. No yoga studio or tutoring centre has this built-in demand renewal.",
       "tools": [
         {
@@ -567,6 +597,16 @@
       },
       "unique_vs_other_experience_careers": "Dog training has two massive content advantages over other experience careers. First, dogs are inherently entertaining and emotionally engaging. A dog learning a trick or overcoming fear generates views that a tutoring session or yoga flow cannot match. Pet content is one of the most-watched categories on every platform. Second, the before/after transformation is the most shareable content format. Reactive dog Day 1 vs Day 30 is an undeniable visual story. No yoga instructor or tutor has this built-in viral mechanic. This means dog trainers can build content audiences faster than most other experience careers.",
       "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for dog training content (pet niche CPM is mid-range). Sponsorships: $500-5,000 per video at 10K-100K subscribers from pet brands. Affiliate Income: $500-3,000/month from recommended training tools, treats, leashes, harnesses. Lead Generation Value: Each email subscriber is worth $1-5/month in future course, membership, and program sales. Content As Leverage: Content is not the revenue. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible. McCann Dogs: 90% of $2.4M revenue comes through YouTube, not FROM YouTube ads.",
+      "unit_economics": {
+        "unit": "youtube video",
+        "price_range": [500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Side hustle (1/wk)", "per_year": 52 },
+          { "label": "Part-time (2/wk)", "per_year": 104 },
+          { "label": "Full-time (3/wk)", "per_year": 156 }
+        ]
+      },
       "unique_to_career": "Dog training has two massive content advantages over other experience careers. First, dogs are inherently entertaining and emotionally engaging. A dog learning a trick or overcoming fear generates views that a tutoring session or yoga flow cannot match. Pet content is one of the most-watched categories on every platform. Second, the before/after transformation is the most shareable content format. Reactive dog Day 1 vs Day 30 is an undeniable visual story. No yoga instructor or tutor has this built-in viral mechanic. This means dog trainers can build content audiences faster than most other experience careers.",
       "tools": [
         {
@@ -723,6 +763,16 @@
       },
       "unique_vs_other_experience_careers": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy \u2192 obedience \u2192 sport/agility \u2192 tricks \u2192 competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
       "pricing": "Self Paced Course: $97-497 one-time (entry product that feeds the membership). Premium Course: $297-997 (structured program with community support, e.g. Susan Garrett's Home School the Dog at $297). Membership Tiers: $27-97/month for community + content + live support. Fenzi Model: Bronze $65, Silver $130, Gold $260 per 6-week term (tiered personalisation). Annual Plans: $247-797/year (offer 2 months free for annual commitment to reduce churn). Revenue At Scale: 200 members at $67/month = $13,400/month recurring. Fenzi: $3.5-6M/year with 45,000-80,000 subscribers.",
+      "unit_economics": {
+        "unit": "member per month",
+        "price_range": [27, 97],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Small community (100 members)", "per_year": 1200 },
+          { "label": "Growing community (500 members)", "per_year": 6000 },
+          { "label": "Scaled community (2000 members)", "per_year": 24000 }
+        ]
+      },
       "unique_to_career": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy \u2192 obedience \u2192 sport/agility \u2192 tricks \u2192 competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
       "tools": [
         {
@@ -880,6 +930,16 @@
       },
       "unique_vs_other_experience_careers": "Dog training certification has two routes that most experience careers lack: (1) the franchise route, where your method becomes a replicable business-in-a-box with physical locations (Tip Top K9: $612K avg gross per location, Bark Busters: 300+ territories, Zoom Room: franchise model). No yoga or tutoring certification has achieved this franchise scale in the US. (2) The branded network route (Victoria Stilwell's VSPDT), where certified trainers use your brand to build their own businesses while paying you annual fees and driving awareness of your name. This creates a self-reinforcing flywheel: more certified trainers = more brand visibility = more certification candidates = more clients for everyone in the network. Karen Pryor's clicker training methodology has influenced an entire generation of trainers, proving that a training philosophy can become an industry standard.",
       "pricing": "Individual Certification: $2,000-6,600 per trainee (Karen Pryor: $5,600-6,600, plus $999 prerequisite course). Annual Renewal: $200-500/year for continued certification, updated materials, and network access. Franchise Model: $50K-150K startup fee + 6-10% royalty (Tip Top K9 model, $612K avg gross revenue per location). Curriculum Licensing: $5,000-50,000/year per institution (shelters, pet stores, vet clinics). Train The Trainer Cohort: 10 trainees at $4,000 each = $40,000 per cohort, 2-4 cohorts per year. Branded Network: Annual membership fee of $500-2,000 for certified trainers to use your brand and access referral network",
+      "unit_economics": {
+        "unit": "certification cohort",
+        "price_range": [2000, 6600],
+        "capacity_range": [8, 12],
+        "frequency_options": [
+          { "label": "Side hustle (1/yr)", "per_year": 1 },
+          { "label": "Part-time (2/yr)", "per_year": 2 },
+          { "label": "Full-time (4/yr)", "per_year": 4 }
+        ]
+      },
       "unique_to_career": "Dog training certification has two routes that most experience careers lack: (1) the franchise route, where your method becomes a replicable business-in-a-box with physical locations (Tip Top K9: $612K avg gross per location, Bark Busters: 300+ territories, Zoom Room: franchise model). No yoga or tutoring certification has achieved this franchise scale in the US. (2) The branded network route (Victoria Stilwell's VSPDT), where certified trainers use your brand to build their own businesses while paying you annual fees and driving awareness of your name. This creates a self-reinforcing flywheel: more certified trainers = more brand visibility = more certification candidates = more clients for everyone in the network. Karen Pryor's clicker training methodology has influenced an entire generation of trainers, proving that a training philosophy can become an industry standard.",
       "tools": [
         {

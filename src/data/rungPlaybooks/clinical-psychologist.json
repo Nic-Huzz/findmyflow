@@ -111,6 +111,16 @@
       ],
       "acquisition": "Physician referrals (paediatricians, psychiatrists, neurologists) are the primary source of testing referrals. School counsellor and special education coordinator relationships generate child/adolescent evaluation referrals. Attorney relationships drive forensic referrals. Psychology Today listing ($29.95/mo) with testing services highlighted. Build a website with dedicated testing/evaluation pages optimised for local SEO: 'ADHD testing in [city]', 'psychological evaluation [city]'. Join your state psychological association and attend forensic psychology conferences for professional networking.",
       "pricing": "Therapy sessions: $175-300 (private pay), $120-175 (insurance). Comprehensive psychological evaluation: $2,000-4,000 (private pay). ADHD evaluation: $1,000-2,000. Neuropsychological evaluation: $2,500-6,000. Forensic evaluation: $2,500-10,000 (standard), $5,000-60,000+ (complex custody or criminal). Expert witness testimony: $350-600/hr (newer expert), $600-1,500/hr (established). The goal is to build a practice where testing and forensic work generate 40-60% of revenue at premium rates, with therapy filling the remaining hours.",
+      "unit_economics": {
+        "unit": "psychological evaluation",
+        "price_range": [2000, 4000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Part-time (2 evals/mo)", "per_year": 24 },
+          { "label": "Half-and-half (4 evals/mo)", "per_year": 48 },
+          { "label": "Testing-focused (6 evals/mo)", "per_year": 72 }
+        ]
+      },
       "unique_to_career": "Clinical psychology is the only service career where the entry barrier (doctoral degree, 5-7 years) creates a legally protected scope of practice. Only doctoral-level psychologists can administer and interpret most psychological tests (WAIS, MMPI, Rorschach, neuropsychological batteries). This legal protection means your testing services have zero competition from master's-level therapists, coaches, or unlicensed practitioners. The doctoral barrier is the moat.",
       "tools": [
         {
@@ -274,6 +284,16 @@
       ],
       "acquisition": "School district contracts: contact special education directors with a proposal outlining your evaluation services, turnaround time, and pricing. Attorney retainers: attend local bar association events, present continuing legal education seminars on psychological assessment in legal proceedings, and build relationships through 1-2 pro bono consultations. Corporate assessment: contact law enforcement agencies, security firms, and HR departments directly with pre-employment screening proposals. Insurance IME contracts: register with IME scheduling companies (ExamWorks, MES Solutions) and workers' compensation carriers.",
       "pricing": "School district evaluation contract: $1,200-2,500/evaluation, 3-5 per month ($3,600-12,500/mo). Attorney forensic retainer: $3,000-8,000/mo for case consultation plus per-evaluation fees. IME evaluations: $1,500-4,000 per assessment. Corporate pre-employment screening: $300-800/candidate. Executive assessment: $2,000-5,000/evaluation. Expert witness testimony: $350-600/hr (preparation), $450-800+/hr (testimony). Fitness-for-duty evaluations: $1,500-3,500.",
+      "unit_economics": {
+        "unit": "monthly retainer or contract",
+        "price_range": [3000, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "1 school district contract", "per_year": 12 },
+          { "label": "District + attorney retainer", "per_year": 24 },
+          { "label": "District + attorney + corporate", "per_year": 36 }
+        ]
+      },
       "unique_to_career": "Clinical psychology retainers are anchored by assessment services that no other service career can provide. School districts legally need psychological evaluations for special education placement. Courts legally need forensic evaluations for custody, competency, and criminal cases. Law enforcement agencies legally need pre-employment psychological screening. These are not optional services; they are legally mandated, creating guaranteed demand that is resistant to economic cycles. The doctoral degree is both the barrier and the moat.",
       "tools": [
         {
@@ -422,6 +442,16 @@
       ],
       "acquisition": "Existing referral sources (physicians, schools, attorneys) are your first productised-package buyers. Publish fixed-price evaluation packages on your website with clear descriptions of what is included. School districts and paediatric practices refer to psychologists with clear, predictable pricing. Create separate landing pages for each evaluation type optimised for local SEO: 'ADHD testing [city]', 'autism evaluation [city]', 'neuropsychological testing [city]'. The fixed pricing on your website allows parents and patients to plan financially before contacting you.",
       "pricing": "ADHD evaluation package: $1,500-2,500. Learning disability assessment: $1,500-3,500. Autism spectrum evaluation: $2,000-5,000. Gifted identification: $1,000-2,000. Neuropsychological evaluation: $3,000-6,000. Bariatric/pre-surgical evaluation: $500-1,000. Therapy intensive (full day): $500-2,000. Group program (8-12 weeks): $200-600/person. Postdoctoral supervision: $200-300/hr ($800-1,200/mo per supervisee).",
+      "unit_economics": {
+        "unit": "evaluation package",
+        "price_range": [1500, 5000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Part-time (3 evals/mo)", "per_year": 36 },
+          { "label": "Full-time (6 evals/mo)", "per_year": 72 },
+          { "label": "High volume (8 evals/mo)", "per_year": 96 }
+        ]
+      },
       "unique_to_career": "Clinical psychology has the most naturally productised premium service of any career: the psychological evaluation. Unlike therapy (which is open-ended), an evaluation has a defined scope (referral question), standardised methods (test battery), a concrete deliverable (written report), and a clear completion point (feedback session). This makes evaluations easier to package, price, and sell than any service in therapy, consulting, or coaching. A single ADHD evaluation package at $2,000 generates more revenue in 8-10 hours than 10 therapy sessions at $175 each in 10 hours, with a more predictable workload.",
       "tools": [
         {
@@ -569,6 +599,16 @@
       ],
       "acquisition": "Content attracts both direct client inquiries and professional referrals. Assessment-focused blog posts rank for high-intent search terms ('ADHD testing near me', 'psychological evaluation cost'). Professional presentations generate referral relationships with physicians, attorneys, and other mental health providers. Email list content nurtures parents and adults considering evaluation who are not ready to schedule yet. At this rung, content supplements referral networks as an acquisition channel.",
       "pricing": "Content does not change evaluation or therapy pricing directly but enables premium positioning. Psychologists with published articles, speaking engagements, and content audiences command the top of the market for both clinical services and expert witness work. Expert witnesses with published work and media appearances can charge $600-1,500+/hr versus $350-500/hr for comparable but less visible colleagues. Speaking fees: $1,000-5,000 for professional conferences, $2,000-10,000 for corporate or legal events.",
+      "unit_economics": {
+        "unit": "monthly content revenue",
+        "price_range": [500, 10000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (blog + local SEO)", "per_year": 12 },
+          { "label": "Growing (speaking + articles)", "per_year": 12 },
+          { "label": "Established (expert witness premium)", "per_year": 12 }
+        ]
+      },
       "unique_to_career": "Clinical psychologists have a unique content advantage in the forensic and expert witness space. Published articles, professional presentations, and media commentary build a verifiable record of expertise that directly impacts expert witness qualification and hourly rates. In legal proceedings, an expert witness's publications and professional visibility are explicitly evaluated during qualification. Content creation is not just marketing; it is credential building that directly increases your per-hour expert witness rate.",
       "tools": [
         {
@@ -710,6 +750,16 @@
       ],
       "acquisition": "Professional networks and conference connections are the primary buyers for psychologist-facing products. Market CE courses through state psychological association newsletters, professional listservs, and LinkedIn. For public-facing products, your email list and content audience are the primary buyers. Partner with EHR platforms (SimplePractice, TherapyNotes) for affiliate promotion. Publish free sample content (one template, one worksheet, one course module) to demonstrate quality before selling the full product.",
       "pricing": "Report templates: $47-297 per template pack. CE courses: $49-199 per course (APA-approved commands premium). Professional training workshops: $200-500/participant (live), $197-997 (self-paced). Forensic assessment training: $497-1,997. Psychoeducation courses for public: $97-497. Therapy toolkit for clinicians: $29-97. Combined digital product income: $2,000-10,000/mo for established psychologists with professional audiences.",
+      "unit_economics": {
+        "unit": "digital product sale",
+        "price_range": [47, 997],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "Early (20 sales/mo)", "per_year": 240 },
+          { "label": "Growing (50 sales/mo)", "per_year": 600 },
+          { "label": "Established (100 sales/mo)", "per_year": 1200 }
+        ]
+      },
       "unique_to_career": "Clinical psychologists have a unique digital product advantage: the CE requirement. Every psychologist in the US must complete 20-40 continuing education hours every 1-2 years. This creates guaranteed, recurring demand for professional training courses. An APA-approved CE course can sell for years with minimal updates. No other service career has an equivalent government-mandated continuing education market that guarantees demand for professional training products.",
       "tools": [
         {
@@ -868,6 +918,16 @@
       ],
       "acquisition": "At group practice scale, referral networks are the primary acquisition channel. Build relationships with school districts (special education evaluations), paediatric practices (ADHD and developmental evaluations), neurologists (neuropsychological testing), and attorney networks (forensic evaluations). Each new psychologist or postdoc should be introduced to existing referral sources. The practice website should have dedicated pages for each evaluation type with clear fixed pricing. Professional association membership, conference presentations, and published research generate practice-wide referrals.",
       "pricing": "Postdoctoral resident compensation: $50,000-70,000/yr salary. Practice bills at full psychologist rates ($1,500-5,000/evaluation) under supervising psychologist's license. Associate therapist split: practice keeps 30-40% of session revenue. Forensic evaluation billing: $5,000-15,000/evaluation (practice rate). Expert witness testimony: $450-1,000/hr billed through the practice. Multi-psychologist practice revenue: $500K-1.5M with 3-5 clinicians. Testing-focused practices achieve 30-45% profit margins versus 20-35% for therapy-focused practices.",
+      "unit_economics": {
+        "unit": "postdoctoral resident net revenue",
+        "price_range": [80000, 180000],
+        "capacity_range": [1, 1],
+        "frequency_options": [
+          { "label": "1 postdoc resident", "per_year": 1 },
+          { "label": "2 postdoc residents", "per_year": 2 },
+          { "label": "3 postdoc + therapists", "per_year": 3 }
+        ]
+      },
       "unique_to_career": "Clinical psychology has the most economically advantageous supervision pipeline of any service career. Postdoctoral residents legally must work under a supervising psychologist for 1-2 years, earning modest salaries ($50,000-70,000) while generating evaluation revenue at full psychologist rates ($1,500-5,000 per evaluation). This creates a margin structure where the practice earns $80,000-180,000 in net revenue per resident after their compensation. No other service career has an equivalent: master's-level therapy associates generate thinner margins because their services are priced lower. The testing moat plus the postdoctoral pipeline is what makes psychology group practices among the most profitable agency models in any service career.",
       "tools": [
         {
