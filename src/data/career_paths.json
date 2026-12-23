@@ -1717,6 +1717,44 @@
         "playbook_pricing": "high",
         "best_source": "playbook"
       }
+    },
+    {
+      "id": "franchise-operator",
+      "label": "Franchise Operator",
+      "soc_code": null,
+      "naics_code": null,
+      "career_type": "direct",
+      "speed_to_rung_2": "slow",
+      "ai_exposure": 0,
+      "ai_exposure_note": "No SOC code for franchise operators. Operations are physical, local, and relationship-driven.",
+      "remote_deliverable": false,
+      "barrier_gate": "hard",
+      "barrier_education": "none",
+      "barrier_license": false,
+      "time_to_first_dollar": "months",
+      "revenue_models": [
+        "membership",
+        "session_fees",
+        "product_sales"
+      ],
+      "business_type": "operator",
+      "bls_median_wage": null,
+      "soi_avg_net": null,
+      "soi_pct_profitable": null,
+      "soi_naics_label": null,
+      "monetisation_quadrant": "worth_investing",
+      "monetisation_quadrant_note": "High capital barrier ($100K-500K+), slow ramp (12-24 months to breakeven), but proven systems with predictable unit economics. Multi-unit operators can reach $500K-2M+ annual income.",
+      "augmentation_pct": null,
+      "automation_pct": null,
+      "augmentation_note": "N/A — franchise operations are physical, local, and people-dependent. AI assists with marketing and analytics but not core delivery.",
+      "data_confidence": {
+        "bls_wage": "low",
+        "bls_note": "No SOC code for franchise operators. BLS tracks the industry employees, not the owner.",
+        "soi_income": "low",
+        "soi_note": "SOI captures the industry average, not the franchise unit economics.",
+        "playbook_pricing": "high",
+        "best_source": "playbook"
+      }
     }
   ]
 }

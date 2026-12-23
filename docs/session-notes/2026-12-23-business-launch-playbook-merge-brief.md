@@ -2,16 +2,21 @@
 
 ## Read First
 1. This doc (the merge vision)
-2. `docs/session-notes/2026-12-23-career-playbook-agent-brief.md` — what the playbook system is
+2. `docs/session-notes/2026-12-23-career-playbook-agent-brief.md` — what the playbook system is (UPDATED: dimensions + trigger map already built)
 3. `~/.claude/skills/business-launch/SKILL.md` — the business launch pipeline
 4. `~/.claude/skills/business-launch/references/scoring.md` — challenge chunking + scoring
 5. `docs/features/niche-formula-spec.md` — full niche/position spec with data model
 6. `docs/features/audience-intelligence-research.md` — SparkToro research + dimension tagging
+7. `src/data/guruStackTriggerMap.js` — 26 keyword→skill entries already mapping playbook actions to 24 Guru Stack skills
 
-## What Exists (Two Systems, Same Problem)
+## What Exists (Two Systems, Same Problem — Data Prep DONE)
 
-### System A: Career Rung Playbooks (built Dec 23)
-33 JSON playbooks covering 46 careers. Each has rung transitions with: actions (what to do), tools (what to set up), education, pricing, acquisition channels, failure patterns, startup costs, hours/week, risk profiles. 2.4MB of researched, sourced data.
+### System A: Career Rung Playbooks (built Dec 22-23, FULLY ENRICHED)
+33 JSON playbooks covering 46 careers. ~3MB of researched, sourced data. **All data prep is complete:**
+- 1,233 actions, all tagged as `{text, courage: {people, money, business_commitment}}` — 0 untagged
+- 192 transitions, all with `cumulative_months` — 0 errors
+- 1,024 tools, 737 education items, 788 failure patterns, 548 source URLs
+- QA audit: 0 errors, 0 warnings across all 33 files
 
 **Gives:** Career-specific HOW. "You're a retreat facilitator at rung 1. Here are the 5-7 things successful retreat facilitators did."
 
@@ -20,8 +25,19 @@
 
 **Gives:** Offer-specific WHAT. "Here's your attraction offer (Free with Consumption), your core (Continuity via Bonus), your upsell (Classic), your lead channels (from SparkToro), and your chunked action list."
 
+### System C: Guru Stack Trigger Map (built Dec 23, COMPLETE)
+`src/data/guruStackTriggerMap.js` — 26 keyword→skill entries mapping playbook action text to 24 Guru Stack skills. Functions: `getSkillsForAction(text)`, `getSkillsForTransition(careerId, transition)`, `hasSkillMatch(text)`. When a user gets "Create a landing page," the system already knows to route to `/landing-page-copy`. Includes `/niche-analysis` and `/business-launch`.
+
+**Gives:** Automatic skill routing. "This action can be executed with help from [these skills]."
+
 ### The Gap
-Neither system knows about the other. The playbook doesn't know about Hormozi offer types. The business launch doesn't know about career-specific actions. The user gets generic challenges from business-launch OR career-specific actions from playbooks, but never both merged.
+The playbook data is enriched and the skill routing exists, but nothing is WIRED together. No UI shows playbook actions as courage challenges. No loop_scores tracking. No merge logic combining playbook + business-launch output. No get_paid milestone seeded from playbook data.
+
+### What Does NOT Need Building (already done)
+- ~~Dimension-tag playbook actions~~ — DONE. All 1,233 actions have {people, money, business_commitment}.
+- ~~Map actions to skills~~ — DONE. guruStackTriggerMap.js covers 24 skills.
+- ~~Add challenge_category to actions~~ — NOT NEEDED. The playbook field structure IS the category: actions→Build/Test, tools→Setup, acquisition→System, education→master_it.
+- ~~Cumulative time estimates~~ — DONE. All 192 transitions have cumulative_months.
 
 ## The Merge Vision
 
@@ -184,12 +200,24 @@ One agent reads both systems, designs the merge data model, implements the chall
 **Pro:** Parallelizable. Each agent has a focused scope.
 **Con:** Coordination overhead. Risk of incompatible data shapes.
 
-### Option C (Recommended): Agent 1 Does Data Prep, Agent 2 Does Integration
-- **Agent 1:** Dimension-tag all 1,200 playbook actions (auto-tag People/Money/Biz, leave Vulnerability/Stakes/Rarity/Identity/Context as null for user-rating). Add challenge_category field (Setup/Build/Test/System/Measure) to each action. This is a data enrichment task — no UI, no integration.
-- **Agent 2:** Reads the enriched playbooks + business-launch skill output. Builds the merge logic, challenge generator, loop_scores integration, and get_paid UI.
+### Option C (Recommended, UPDATED): Single Agent Does Integration
+Data prep (Option A's blocker) is DONE. Dimensions tagged, trigger map built, QA passed. Only integration remains.
 
-**Pro:** Agent 1 is a contained, parallelizable data task. Agent 2 gets clean input and builds the integration holistically.
-**Con:** Agent 1 needs clear dimension tagging guidelines (provided in this doc + audience-intelligence-research.md).
+**One agent reads:**
+1. This merge brief
+2. The playbook agent brief (for data shape + API surface)
+3. The business-launch skill (for pipeline output shape)
+4. `guruStackTriggerMap.js` (for skill routing)
+
+**Then builds:**
+1. `loop_scores` Supabase migration (table + computed columns on quests + RLS)
+2. Challenge generator: merge playbook actions + business-launch output, deduplicated
+3. get_paid milestone UI in /game: seeded from playbook, scored via loop_scores
+4. Skill routing in MCP: when user starts a Build challenge, suggest the matched guru skill via trigger map
+5. Micro-rating UX: 5 user-rated dimensions post-challenge (only on get_paid track)
+
+**Pro:** One agent, full context, no coordination overhead. Data is clean and ready.
+**Con:** Large scope — but each piece is well-defined with existing data to work from.
 
 ## Key Files
 

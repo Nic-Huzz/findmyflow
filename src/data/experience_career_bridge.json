@@ -93,6 +93,12 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "Tip Top K9 ($612K avg unit revenue), Camp Bow Wow, Dogtopia"
     }
   ],
   "sub-ordeal-2015": [
@@ -173,6 +179,12 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "Massage Envy ($1.21M AUV), Hand & Stone, Elements Massage"
     }
   ],
   "sub-breathwork-2015": [
@@ -301,6 +313,12 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "F45, Orangetheory, CrossFit affiliate"
     }
   ],
   "exp-cycling": [
@@ -366,6 +384,12 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "F45, Orangetheory, Anytime Fitness"
     }
   ],
   "exp-horse-riding": [
@@ -532,6 +556,12 @@
       "career_id": "nature-wellness-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "CorePower Yoga, YogaSix studio franchises"
     }
   ],
   "exp-baking": [
@@ -544,6 +574,12 @@
       "career_id": "food-nutrition-content-creator",
       "career_type": "content",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "Subway, Crumbl Cookies, Nothing Bundt Cakes"
     }
   ],
   "exp-new-cuisine": [
@@ -556,6 +592,12 @@
       "career_id": "chef-caterer",
       "career_type": "direct",
       "strength": "secondary"
+    },
+    {
+      "career_id": "franchise-operator",
+      "career_type": "direct",
+      "strength": "secondary",
+      "note": "Restaurant and food service franchises"
     }
   ],
   "exp-gardening": [

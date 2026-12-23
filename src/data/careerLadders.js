@@ -1,7 +1,7 @@
 /**
  * careerLadders.js — Per-career business model ladders
  *
- * 4 ladder types (Experience, Service, Creator, Event) with a shared pool of 15 rungs.
+ * 5 ladder types (Experience, Service, Creator, Event, Operator) with a shared pool of 22 rungs.
  * Each career from career_paths.json maps to exactly one ladder type.
  * The universal ladder in moneyModelLadder.js is the fallback for unmapped careers.
  *
@@ -26,13 +26,21 @@ export const LADDER_RUNGS = [
   { id: 'agency',            label: 'Agency / Team',       dealSize: '$5-20K/mo' },
   { id: 'certification',     label: 'Certification',       dealSize: '$2K-5K/trainee' },
   { id: 'returns_capital',   label: 'Returns on Capital',  dealSize: 'variable' },
+  // Operator ladder rungs
+  { id: 'research',          label: 'Due Diligence',       dealSize: '$0 (research phase)' },
+  { id: 'first_unit',        label: 'First Unit',          dealSize: '$400-800K/yr revenue' },
+  { id: 'manager_hired',     label: 'Manager Hired',       dealSize: '$400-800K/yr (semi-absentee)' },
+  { id: 'second_unit',       label: 'Second Unit',         dealSize: '$800K-1.5M/yr combined' },
+  { id: 'multi_unit',        label: 'Multi-Unit (3-5)',    dealSize: '$1.5-4M/yr combined' },
+  { id: 'regional',          label: 'Regional (5-10+)',    dealSize: '$4-10M/yr combined' },
+  { id: 'portfolio',         label: 'Portfolio Operator',  dealSize: '$10M+/yr multi-brand' },
 ]
 
 // Index for fast lookup
 const RUNG_BY_ID = {}
 LADDER_RUNGS.forEach(r => { RUNG_BY_ID[r.id] = r })
 
-// ── 4 ladder types ──
+// ── 5 ladder types ──
 // Array order = progression order. Breakpoint = the key transition where you stop trading time for money.
 export const CAREER_LADDERS = {
   service: {
@@ -96,10 +104,29 @@ export const CAREER_LADDERS = {
     },
     breakpoint: { from: 'ticket_event', to: 'venue_series', insight: 'Stop renting, start owning the brand or space' },
   },
+  operator: {
+    label: 'Operator Ladder',
+    tagline: 'The system is the instrument.',
+    description: 'Buy a proven model, then scale it.',
+    rungs: ['research', 'first_unit', 'manager_hired', 'second_unit', 'multi_unit', 'regional', 'portfolio'],
+    rungNotes: {
+      research: 'Due diligence, FDD analysis, territory scouting',
+      first_unit: 'Single location, owner-operator',
+      manager_hired: 'Step out of daily ops',
+      second_unit: 'Prove you can replicate',
+      multi_unit: '3-5 locations, area developer',
+      regional: '5-10+ units, corporate relationship',
+      portfolio: 'Multiple brands, real estate play',
+    },
+    breakpoint: { from: 'first_unit', to: 'manager_hired', insight: 'Stop working IN the business, start working ON it' },
+  },
 }
 
-// ── Career → ladder type mapping (all 46 careers from career_paths.json) ──
+// ── Career → ladder type mapping (all 47 careers from career_paths.json) ──
 export const CAREER_TO_LADDER = {
+  // Operator careers (1) — franchise / license / dealership
+  'franchise-operator':         'operator',
+
   // Service careers (16) — project_fees / retainer / wage dominant
   'freelance-web-developer':    'service',
   'freelance-copywriter':       'service',
@@ -196,7 +223,7 @@ export function getRungById(rungId) {
 
 /**
  * Get all career IDs on a given ladder type.
- * @param {'service'|'experience'|'creator'|'event'} ladderType
+ * @param {'service'|'experience'|'creator'|'event'|'operator'} ladderType
  * @returns {string[]}
  */
 export function getCareersByLadder(ladderType) {

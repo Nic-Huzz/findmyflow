@@ -3,7 +3,7 @@ import { MILESTONE_STARTERS } from '../data/ambitionStarters'
 import { LIVING_COSTS } from '../data/livingCosts'
 import { getPlaybook } from '../data/rungPlaybooks/index'
 import { CAREER_TO_LADDER } from '../data/careerLadders'
-import { generateChallenges, challengesToTaskRows } from './challengeGenerator'
+import { generateChallenges, challengesToTaskRows, computeOfferScoreFromTasks, OFFER_PIECE_LABELS } from './challengeGenerator'
 
 const PER_PATH_TYPES = ['master_it', 'get_paid']
 const GLOBAL_TYPES = ['live_well', 'regulate', 'be_it', 'live_there']
@@ -667,4 +667,78 @@ export async function getLoopScores(userId, questId) {
     }
   }
   return result
+}
+
+/**
+ * Seed loop scores (0/0/0) for a quest if none exist yet.
+ * Called on first visit so the LoopScoreBar always renders.
+ * Returns true if scores were seeded, false if they already existed.
+ */
+export async function seedLoopScoresIfNeeded(userId, questId) {
+  if (!userId || !questId) return false
+
+  const { data: existing } = await supabase
+    .from('loop_scores')
+    .select('id')
+    .eq('user_id', userId)
+    .eq('quest_id', questId)
+    .limit(1)
+
+  if (existing && existing.length > 0) return false
+
+  // Seed all three loops at 0
+  for (const loopType of ['position', 'offer', 'flywheel']) {
+    await supabase.from('loop_scores').insert({
+      user_id: userId,
+      quest_id: questId,
+      loop_type: loopType,
+      score: 0,
+      source: 'seed',
+    })
+  }
+  return true
+}
+
+/**
+ * Recompute offer score from the current state of get_paid learning tasks.
+ * Finds the get_paid milestone for a quest, reads all learning tasks,
+ * checks the 6 offer pieces, computes the score, and writes to loop_scores.
+ *
+ * Call this after toggling a get_paid learning task.
+ */
+export async function recomputeOfferScore(userId, questId) {
+  if (!userId || !questId) return null
+
+  // Find the get_paid milestone for this quest
+  const { data: milestone } = await supabase
+    .from('ambition_milestones')
+    .select('id')
+    .eq('user_id', userId)
+    .eq('quest_id', questId)
+    .eq('milestone_type', 'get_paid')
+    .maybeSingle()
+
+  if (!milestone) return null
+
+  // Fetch all learning tasks for this milestone
+  const { data: tasks } = await supabase
+    .from('milestone_tasks')
+    .select('label, completed_at, trunk_type')
+    .eq('milestone_id', milestone.id)
+    .eq('trunk_type', 'learning')
+
+  if (!tasks) return null
+
+  // Compute offer score from the 6 offer piece tasks
+  const score = computeOfferScoreFromTasks(tasks)
+
+  // Build axis_scores breakdown for visibility
+  const axisScores = {}
+  for (const [pieceKey, label] of Object.entries(OFFER_PIECE_LABELS)) {
+    const task = tasks.find(t => t.label === label)
+    axisScores[pieceKey] = task?.completed_at ? 1 : 0
+  }
+
+  // Write the new score
+  return writeLoopScore(userId, questId, 'offer', score, axisScores, null, 'auto')
 }

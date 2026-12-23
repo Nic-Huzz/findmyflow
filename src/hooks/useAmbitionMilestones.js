@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '../lib/supabaseClient'
-import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel, computeBranchesInRange, getLoopScores, saveDimensionRatings } from '../lib/ambitionService'
+import { seedMilestonesForQuest, seedGlobalMilestones, toggleSetupTask, setTierLevel, computeBranchesInRange, getLoopScores, saveDimensionRatings, seedLoopScoresIfNeeded, recomputeOfferScore } from '../lib/ambitionService'
 import { hapticLight } from '../lib/haptics'
 
 export default function useAmbitionMilestones(userId) {
@@ -115,24 +115,37 @@ export default function useAmbitionMilestones(userId) {
     computeBranchesInRange(userId).then(() => fetchAll())
   }, [userId, seeded]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Fetch loop scores when selected quest changes
+  // Fetch loop scores when selected quest changes (seed 0/0/0 on first visit)
   useEffect(() => {
     if (!userId || !selectedQuestId) {
       setLoopScores({ position: null, offer: null, flywheel: null })
       return
     }
-    getLoopScores(userId, selectedQuestId).then(setLoopScores)
+    ;(async () => {
+      await seedLoopScoresIfNeeded(userId, selectedQuestId)
+      const scores = await getLoopScores(userId, selectedQuestId)
+      setLoopScores(scores)
+    })()
   }, [userId, selectedQuestId])
 
   // Toggle a setup task (guarded against rapid double-tap)
+  // After toggle, recompute offer score if this is a get_paid quest task
   const handleToggleTask = useCallback(async (taskId) => {
     if (togglingRef.current.has(taskId)) return Promise.resolve()
     togglingRef.current.add(taskId)
     hapticLight()
     await toggleSetupTask(taskId)
     await fetchAll()
+
+    // Recompute offer score if the toggled task belongs to a get_paid milestone
+    if (userId && selectedQuestId) {
+      await recomputeOfferScore(userId, selectedQuestId)
+      const scores = await getLoopScores(userId, selectedQuestId)
+      setLoopScores(scores)
+    }
+
     togglingRef.current.delete(taskId)
-  }, [fetchAll])
+  }, [fetchAll, userId, selectedQuestId])
 
   const handleSetTierLevel = useCallback(async (taskId, newCount) => {
     hapticLight()
