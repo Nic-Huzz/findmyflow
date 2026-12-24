@@ -291,7 +291,7 @@ notes TEXT, created_at
 | Choose Lead Magnet | hormozi-leads | `save_launch_phase(phase:'lead_gen')` | `business_launch_outputs` | lead_magnet type + description |
 | Choose Leads Strategy | hormozi-leads | `save_launch_phase(phase:'lead_gen')` | `business_launch_outputs` | channel, rule_of_100_action |
 | Set Pricing | hormozi-offers | `save_launch_phase(phase:'offer')` | `business_launch_outputs` | pricing (update existing) |
-| Create Content Plan | content-strategy | `save_content_plan` | `crm_content_plans` | plan data |
+| Create Content Plan | content-strategy | `save_content_plan` | `crm_content_plans` (header: week_start) + `crm_content_items` (items: content_type, phase, context, post_day) | Plan header + individual content items |
 | Build Landing Page | landing-page-copy | `save_landing_page` | `crm_pages` | name, page_type, generated_copy |
 | Publish First 3 Posts | social-content | `save_content` | `content_history` | content, content_type, platform |
 | Start Warm Outreach | dm-copy | `save_outreach_draft` + `log_touchpoint` | `crm_contacts` | outreach_status, last_message |
