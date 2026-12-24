@@ -1412,7 +1412,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   // ── Meditation (onboarding, between category reveal and path definition) ──
   const meditation = useMeditationRecorder()
   const [meditationPhase, setMeditationPhase] = useState(null) // null | 'recording' | 'processing' | 'done'
-  const [meditationResults, setMeditationResults] = useState(null)
+  const [_meditationResults, setMeditationResults] = useState(null)
 
   // ── Path definition (onboarding) ──────────────────────────────
   const [pathDefQuests, setPathDefQuests] = useState([])
@@ -1420,9 +1420,9 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [_economicsData, setEconomicsData] = useState(null)
   // ── Hour 2 interactive data ──────────────────────────────────
   const [placeData, setPlaceData] = useState(null)
-  const [dimensionData, setDimensionData] = useState(null)
+  const [_dimensionData, setDimensionData] = useState(null)
   const [frequencyData, setFrequencyData] = useState(null)
-  const [moneyData, setMoneyData] = useState(null)
+  const [_moneyData, setMoneyData] = useState(null)
   const [personaName, setPersonaName] = useState('')
   // Map of quest.id → precursor_level id (e.g. 'not_yet', 'been_paid')
   const [questPrecursors, setQuestPrecursors] = useState({})

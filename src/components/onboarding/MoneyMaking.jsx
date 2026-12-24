@@ -25,12 +25,12 @@ export default function MoneyMaking({
   questId,
   questLabel,
   dreamLocation,
-  ladderType,
-  careerMatches,
-  precursorLevel,
+  _ladderType,
+  _careerMatches,
+  _precursorLevel,
   deliveryFrequency,
   suggestedNaics,
-  domeIds,
+  _domeIds,
   onComplete,
 }) {
   const [step, setStep] = useState(0) // 0=runway, 1=ladder, 2=path type, 3=result
@@ -51,7 +51,7 @@ export default function MoneyMaking({
     // Try to import career-specific ladder from careerLadders.js (Plan A)
     // Fallback to MONEY_MODEL_LADDER if not available
     return MONEY_MODEL_LADDER
-  }, [ladderType])
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Compute earning estimate
   const estimate = useMemo(() => {
@@ -91,6 +91,12 @@ export default function MoneyMaking({
     setSaving(false)
     onComplete(data)
   }
+
+  // Auto-save when step=3 and no estimate (must be before early returns for Rules of Hooks)
+  const shouldAutoSave = step === 3 && !estimate && !saving
+  useEffect(() => {
+    if (shouldAutoSave) handleSave()
+  }, [shouldAutoSave]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Q1: Runway
   if (step === 0) {
@@ -195,12 +201,6 @@ export default function MoneyMaking({
       </div>
     )
   }
-
-  // Result — if estimate is null, trigger save via effect to avoid setState-during-render
-  const shouldAutoSave = step === 3 && !estimate && !saving
-  useEffect(() => {
-    if (shouldAutoSave) handleSave()
-  }, [shouldAutoSave]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (step === 3 && !estimate) {
     return null

@@ -19,7 +19,7 @@ export default function MeditationScreen({
   isRecording,
   duration,
   audioLevel,
-  chunkCount,
+  _chunkCount,
 }) {
   // Generate waveform bar heights from audioLevel
   const barHeights = useMemo(() => {
