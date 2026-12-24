@@ -191,6 +191,122 @@ Or split into a separate `crm_action` tool if `log_progress` gets too big.
 
 ---
 
+## Verified Table Schemas (from live Supabase, Dec 24 2026)
+
+### `crm_contacts` — the contact list
+```
+id UUID PK, user_id UUID FK, name TEXT NOT NULL,
+email TEXT, phone TEXT, company TEXT,
+lifecycle_stage TEXT DEFAULT 'lead',  -- lead/opportunity/customer/evangelist
+source TEXT DEFAULT 'Other',
+tags TEXT[], notes TEXT,
+social_handle TEXT, platform TEXT,
+engagement_type TEXT, outreach_status TEXT,
+priority INT, temperature TEXT,
+last_message TEXT, outreach_status_entered_at TIMESTAMPTZ,
+project TEXT DEFAULT 'findmyflow',
+created_at, updated_at
+```
+
+### `crm_email_sequences` — email sequence metadata
+```
+id UUID PK, user_id UUID FK, name TEXT NOT NULL,
+sequence_type TEXT DEFAULT 'nurture',  -- cold/welcome/nurture/launch/re-engagement/post-purchase
+description TEXT, status TEXT DEFAULT 'draft',
+steps_count INT DEFAULT 0, subscribers_count INT DEFAULT 0,
+open_rate NUMERIC DEFAULT 0, click_rate NUMERIC DEFAULT 0,
+created_at, updated_at
+```
+
+### `crm_email_steps` — individual emails in a sequence
+```
+id UUID PK, sequence_id UUID FK, user_id UUID FK,
+step_number INT NOT NULL, subject TEXT NOT NULL, body TEXT,
+delay_days INT DEFAULT 1,
+sent_count INT DEFAULT 0, open_count INT DEFAULT 0, click_count INT DEFAULT 0,
+created_at, updated_at
+```
+
+### `crm_pages` — landing pages
+```
+id UUID PK, user_id UUID FK, project_id UUID,
+name TEXT NOT NULL, page_type TEXT NOT NULL, url TEXT,
+description TEXT, status TEXT DEFAULT 'draft',
+visitors INT DEFAULT 0, conversions INT DEFAULT 0, conversion_rate NUMERIC,
+generated_copy JSONB DEFAULT '{}',
+created_at, updated_at
+```
+
+### `sales_deals` — pipeline deals
+```
+id UUID PK, user_id UUID FK, project_id UUID,
+contact_name TEXT NOT NULL, contact_email TEXT, contact_phone TEXT, contact_id UUID,
+source TEXT DEFAULT 'Manual', product_type TEXT NOT NULL,
+value INT DEFAULT 0, status TEXT DEFAULT 'lead',  -- lead/qualified/proposal/negotiation/won/lost
+probability INT DEFAULT 30,
+expected_close_date DATE, actual_close_date DATE,
+notes TEXT, conversation_screenshot_url TEXT,
+pain_score INT, trust_score INT, urgency_score INT, fit_score INT,
+lead_total_score INT DEFAULT 0, lead_temperature VARCHAR DEFAULT 'cold',
+stage_history JSONB DEFAULT '[]',
+last_contact_date DATE, next_follow_up_date DATE, contact_count INT DEFAULT 0,
+meeting_scheduled_at TIMESTAMPTZ, meeting_showed BOOLEAN,
+is_continuity BOOLEAN DEFAULT false, continuity_status TEXT,
+monthly_value NUMERIC, churn_reason TEXT,
+offer_category TEXT, offer_type TEXT, experience_id UUID,
+created_at, updated_at
+```
+
+### `content_history` — generated content
+```
+id UUID PK, user_id UUID FK, project_id UUID,
+content TEXT NOT NULL, content_type TEXT NOT NULL, platform TEXT NOT NULL,
+scheduled_day TEXT, scheduled_date DATE,
+status TEXT DEFAULT 'draft',  -- draft/approved/scheduled/posted
+posted_at TIMESTAMPTZ, engagement_data JSONB DEFAULT '{}',
+voice_profile_id UUID, source TEXT DEFAULT 'single',
+content_intent TEXT DEFAULT 'give', cta_type TEXT, cta_text TEXT,
+funnel_stage_target TEXT, experience_id UUID,
+created_at, updated_at
+```
+
+### `deal_outcomes` — win/loss tracking
+```
+id UUID PK, user_id UUID FK, deal_id UUID,
+outcome TEXT NOT NULL,  -- won/lost
+primary_reason TEXT, secondary_reasons TEXT[],
+competitor_mentioned TEXT,
+price_factor BOOLEAN, timing_factor BOOLEAN, fit_factor BOOLEAN,
+notes TEXT, created_at
+```
+
+---
+
+## Execution Map: Each Sell Out Step → What MCP Writes
+
+| Sell Out Step | Guru Skill | MCP Write Action | Table | Key Fields |
+|---|---|---|---|---|
+| Build Core Offer | hormozi-offers | `save_launch_phase(phase:'offer')` | `business_launch_outputs` | grand_slam_name, pricing, guarantee |
+| Package Offer Stack | hormozi-offers | `save_launch_phase(phase:'revenue')` | `business_launch_outputs` | attraction/upsell/downsell/continuity types |
+| Choose Lead Magnet | hormozi-leads | `save_launch_phase(phase:'lead_gen')` | `business_launch_outputs` | lead_magnet type + description |
+| Choose Leads Strategy | hormozi-leads | `save_launch_phase(phase:'lead_gen')` | `business_launch_outputs` | channel, rule_of_100_action |
+| Set Pricing | hormozi-offers | `save_launch_phase(phase:'offer')` | `business_launch_outputs` | pricing (update existing) |
+| Create Content Plan | content-strategy | `save_content_plan` | `crm_content_plans` | plan data |
+| Build Landing Page | landing-page-copy | `save_landing_page` | `crm_pages` | name, page_type, generated_copy |
+| Publish First 3 Posts | social-content | `save_content` | `content_history` | content, content_type, platform |
+| Start Warm Outreach | dm-copy | `save_outreach_draft` + `log_touchpoint` | `crm_contacts` | outreach_status, last_message |
+| Add First Contacts | — | `create_contact` | `crm_contacts` | name, email, source, lifecycle_stage |
+| Create Email Sequence | email-sequence | `save_email_sequence` | `crm_email_sequences` + `crm_email_steps` | name, type, steps with subject/body/delay |
+| Set Up Sales Pipeline | — | `create_deal` | `sales_deals` | contact_name, product_type, value, status |
+| Save Sales Script | hormozi-offers | `save_content` | `content_history` | content (script text), content_type='script' |
+| Design Upsell | hormozi-offers | `save_launch_phase(phase:'revenue')` | `business_launch_outputs` | upsell type + price |
+| Design Downsell | hormozi-offers | `save_launch_phase(phase:'revenue')` | `business_launch_outputs` | downsell type + price |
+| Design Continuity | hormozi-models | `save_launch_phase(phase:'revenue')` | `business_launch_outputs` | continuity type + price |
+
+Every step produces a database record. Nothing stays in chat.
+
+---
+
 ## Implementation Order
 
 1. Deploy V1 MCP (4 tools) — get the execution dashboard working
