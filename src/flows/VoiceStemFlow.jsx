@@ -34,6 +34,12 @@ import MeditationScreen from '../components/onboarding/MeditationScreen'
 import FacilitatorPanel from '../components/onboarding/FacilitatorPanel'
 import { processMeditationTranscript } from '../lib/meditationPipeline'
 import { mergeExtractionToGame } from '../lib/meditationToGameData'
+import PlaceFlow from '../components/onboarding/PlaceFlow'
+import DimensionPicker from '../components/onboarding/DimensionPicker'
+import FrequencyPicker from '../components/onboarding/FrequencyPicker'
+import MoneyMaking from '../components/onboarding/MoneyMaking'
+import CommitScreen from '../components/onboarding/CommitScreen'
+import GoldenCircle from '../components/onboarding/GoldenCircle'
 
 const STORAGE_KEY = 'voice_stems_session'
 const MAX_STEM_SECONDS = 30
@@ -1352,7 +1358,13 @@ function EssenceReveal({ results, blendResult, essenceName, onEssenceNameChange,
  * 'signup_gate'     — auth gate (onboarding)
  * 'choose_quests'   — quest selection (onboarding)
  * 'path_definition' — per-quest path definition (onboarding)
+ * 'place'            — dream location + branch scoring (onboarding, hour 2)
+ * 'dimension_picker' — current + dream dimensions (onboarding, hour 2)
+ * 'frequency'        — delivery frequency (onboarding, hour 2)
+ * 'money_making'     — runway + ladder + path type + estimate (onboarding, hour 2)
+ * 'commit'           — 1-3 weekly commitments (onboarding, hour 2)
  * 'avatar'          — Pixar avatar generation (both modes, at end)
+ * 'golden_circle'    — final visualization (onboarding, hour 2)
  * 'download_app'    — app download links (onboarding)
  * 'final_results'   — summary (workshop)
  */
@@ -1406,6 +1418,12 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
   const [_economicsData, setEconomicsData] = useState(null)
+  // ── Hour 2 interactive data ──────────────────────────────────
+  const [placeData, setPlaceData] = useState(null)
+  const [dimensionData, setDimensionData] = useState(null)
+  const [frequencyData, setFrequencyData] = useState(null)
+  const [moneyData, setMoneyData] = useState(null)
+  const [personaName, setPersonaName] = useState('')
   // Map of quest.id → precursor_level id (e.g. 'not_yet', 'been_paid')
   const [questPrecursors, setQuestPrecursors] = useState({})
   // Save precursors for ALL paths (not just the picked one) when user exits the picker
@@ -1522,6 +1540,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
       if (saved.categoryResults) setCategoryResults(saved.categoryResults)
       if (saved.selectedQuestLabel) setSelectedQuestLabel(saved.selectedQuestLabel)
       if (saved.avatar_generated) setAvatarGenerated(true)
+      if (saved.placeData) setPlaceData(saved.placeData)
+      if (saved.dimensionData) setDimensionData(saved.dimensionData)
+      if (saved.frequencyData) setFrequencyData(saved.frequencyData)
+      if (saved.moneyData) setMoneyData(saved.moneyData)
+      if (saved.personaName) setPersonaName(saved.personaName)
       // pathDefDone: if avatar_generated or categoryResults exists and pathDefQuests were saved, path def was completed
       if (saved.avatar_generated && saved.pathDefQuests?.length > 0) setPathDefDone(true)
     }
@@ -1583,15 +1606,23 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     } else if (saved.archetype_generated || saved.completed) {
       // archetype_generated = true is set after Stage 1 (which includes archetype)
       if (saved.avatar_generated) {
-        // Avatar done — go to final destination
-        setScreen(isOnboarding ? 'download_app' : 'final_results')
+        // Avatar done — go to golden circle (onboarding) or final (workshop)
+        setScreen(isOnboarding ? 'golden_circle' : 'final_results')
       } else if (saved.categoryResults) {
         if (isOnboarding && saved.pathDefQuests?.length > 0) {
           setPathDefQuests(saved.pathDefQuests)
           setPathDefIndex(saved.pathDefQuests.length === 1 ? 0 : -1)
         }
-        // Economics screen skipped in onboarding — go straight to path definition
-        setScreen(isOnboarding ? 'path_definition' : 'final_results')
+        // Resume to the furthest completed stage in hour 2 interactive block
+        if (isOnboarding) {
+          if (saved.moneyData) setScreen('commit')
+          else if (saved.frequencyData) setScreen('money_making')
+          else if (saved.dimensionData) setScreen('frequency')
+          else if (saved.placeData) setScreen('dimension_picker')
+          else setScreen('place')
+        } else {
+          setScreen('final_results')
+        }
       } else if (isOnboarding && saved.pathDefQuests?.length > 0) {
         // Past choose quests, need category stems
         setPathDefQuests(saved.pathDefQuests)
@@ -1661,6 +1692,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         if (data.name) setParticipantName(data.name)
         if (data.email) setParticipantEmail(data.email)
         if (data.avatar_generated) setAvatarGenerated(true)
+        if (data.placeData) setPlaceData(data.placeData)
+        if (data.dimensionData) setDimensionData(data.dimensionData)
+        if (data.frequencyData) setFrequencyData(data.frequencyData)
+        if (data.moneyData) setMoneyData(data.moneyData)
+        if (data.personaName) setPersonaName(data.personaName)
         if (data.avatar_generated && data.pathDefQuests?.length > 0) setPathDefDone(true)
 
         // Allow &screen= override to jump to a specific step
@@ -1677,14 +1713,22 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
 
         // Navigate to the correct resume point
         if (data.avatar_generated) {
-          setScreen(isOnboarding ? 'download_app' : 'final_results')
+          setScreen(isOnboarding ? 'golden_circle' : 'final_results')
         } else if (data.categoryResults) {
           if (isOnboarding && data.pathDefQuests?.length > 0) {
             setPathDefQuests(data.pathDefQuests)
             setPathDefIndex(data.pathDefQuests.length === 1 ? 0 : -1)
           }
-          // Economics screen skipped in onboarding — go straight to path definition
-          setScreen(isOnboarding ? 'path_definition' : 'final_results')
+          // Resume to the furthest completed stage in hour 2 interactive block
+          if (isOnboarding) {
+            if (data.moneyData) setScreen('commit')
+            else if (data.frequencyData) setScreen('money_making')
+            else if (data.dimensionData) setScreen('frequency')
+            else if (data.placeData) setScreen('dimension_picker')
+            else setScreen('place')
+          } else {
+            setScreen('final_results')
+          }
         } else if (isOnboarding && data.pathDefQuests?.length > 0) {
           // Past choose quests, need category stems
           setPathDefQuests(data.pathDefQuests)
@@ -2279,8 +2323,8 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     }
 
     setMeditationPhase('done')
-    // Continue to path definition screen
-    setScreen('path_definition')
+    // Continue to place screen (hour 2 interactive block)
+    setScreen('place')
   }
 
   // ── Render ─────────────────────────────────────────────────────
@@ -2657,7 +2701,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (user?.id) {
                 const { data: quests } = await supabase
                   .from('quests')
-                  .select('id, label, dome_node_ids, branch')
+                  .select('id, label, dome_node_ids, branch, precursor_level')
                   .eq('user_id', user.id)
                   .is('precursor_level', null)
                   .order('created_at', { ascending: true })
@@ -2863,7 +2907,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
               if (pathDefQuests.length === 0 && user?.id) {
                 const { data: quests } = await supabase
                   .from('quests')
-                  .select('id, label, is_current_job, dome_node_ids, branch')
+                  .select('id, label, is_current_job, dome_node_ids, branch, precursor_level')
                   .eq('user_id', user.id)
                   .is('precursor_level', null)
                   .order('created_at', { ascending: true })
@@ -2896,7 +2940,7 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                 <button
                   className="vs-btn vs-btn-ghost"
                   style={{ marginTop: 12 }}
-                  onClick={() => setScreen('path_definition')}
+                  onClick={() => setScreen('place')}
                 >
                   Skip (no meditation)
                 </button>
@@ -3003,6 +3047,89 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
           />
         )}
 
+        {/* PLACE FLOW — Stage 19 (onboarding, hour 2) */}
+        {screen === 'place' && (
+          <PlaceFlow
+            questId={pathDefQuests[pathDefIndex]?.id}
+            onComplete={(data) => {
+              setPlaceData(data)
+              saveSession({ placeData: data })
+              setScreen('dimension_picker')
+            }}
+          />
+        )}
+
+        {/* DIMENSION PICKER — Stage 20 (onboarding, hour 2) */}
+        {screen === 'dimension_picker' && (
+          <DimensionPicker
+            questId={pathDefQuests[pathDefIndex]?.id}
+            precursorLevel={pathDefQuests[pathDefIndex]?.precursor_level || 'not_yet'}
+            onComplete={(data) => {
+              setDimensionData(data)
+              saveSession({ dimensionData: data })
+              setScreen('frequency')
+            }}
+          />
+        )}
+
+        {/* FREQUENCY PICKER — Stage 21 (onboarding, hour 2) */}
+        {screen === 'frequency' && (
+          <FrequencyPicker
+            questId={pathDefQuests[pathDefIndex]?.id}
+            ladderType={null /* Plan A: get from careerLadders.js */}
+            onComplete={(data) => {
+              setFrequencyData(data)
+              saveSession({ frequencyData: data })
+              setScreen('money_making')
+            }}
+          />
+        )}
+
+        {/* MONEY MAKING — Stage 22 (onboarding, hour 2) */}
+        {screen === 'money_making' && (
+          <MoneyMaking
+            questId={pathDefQuests[pathDefIndex]?.id}
+            questLabel={pathDefQuests[pathDefIndex]?.label || 'this path'}
+            dreamLocation={placeData?.dreamLocation || 'bali'}
+            ladderType={null /* Plan A: get from careerLadders.js */}
+            careerMatches={[]}
+            precursorLevel={pathDefQuests[pathDefIndex]?.precursor_level || 'not_yet'}
+            deliveryFrequency={frequencyData?.deliveryFrequency}
+            suggestedNaics={categoryResults?.suggestedNaics || null}
+            domeIds={pathDefQuests[pathDefIndex]?.dome_node_ids || []}
+            onComplete={(data) => {
+              setMoneyData(data)
+              saveSession({ moneyData: data })
+              setScreen('commit')
+            }}
+          />
+        )}
+
+        {/* COMMIT — Stage 23 (onboarding, hour 2) */}
+        {screen === 'commit' && (
+          <CommitScreen
+            questId={pathDefQuests[pathDefIndex]?.id}
+            userId={user?.id}
+            onComplete={(data) => {
+              saveSession({ committedMoves: data.committedMoves })
+              setScreen('avatar')
+            }}
+          />
+        )}
+
+        {/* GOLDEN CIRCLE — Stage 25 (onboarding, after avatar) */}
+        {screen === 'golden_circle' && (
+          <GoldenCircle
+            pathLabel={pathDefQuests[pathDefIndex]?.label}
+            categoryName={categoryResults?.categoryName}
+            protectiveVoiceName={stage2Results?.protectiveVoice?.name || stage2Results?.protectivePattern}
+            protectiveRule={stage2Results?.rule || stage2Results?.protectiveRule}
+            avatarUrl={(() => { try { return JSON.parse(localStorage.getItem('voice_stems_session'))?.avatar_url } catch { return null } })()}
+            personaName={personaName || essenceName}
+            onContinue={() => setScreen('download_app')}
+          />
+        )}
+
         {/* NUDGE DARES (workshop only) */}
         {screen === 'nudges' && categoryResults && (
           <NudgeCards
@@ -3030,8 +3157,18 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
         {screen === 'avatar' && (
           <AvatarScreen
             stage4Results={stage4Results}
-            onSkip={() => setScreen(isOnboarding ? 'download_app' : 'final_results')}
+            onSkip={() => setScreen(isOnboarding ? 'golden_circle' : 'final_results')}
             onGenerated={() => setAvatarGenerated(true)}
+            essenceName={essenceName}
+            onPersonaNameSave={(name) => {
+              setPersonaName(name)
+              saveSession({ personaName: name })
+              // Save to quest
+              const qid = pathDefQuests[pathDefIndex]?.id
+              if (qid) {
+                supabase.from('quests').update({ persona_name: name }).eq('id', qid)
+              }
+            }}
           />
         )}
 
