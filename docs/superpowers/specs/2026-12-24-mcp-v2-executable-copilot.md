@@ -307,6 +307,112 @@ Every step produces a database record. Nothing stays in chat.
 
 ---
 
+## Rung-Based CRM Customisation
+
+The CRM section of the co-pilot adapts based on the user's current rung. Claude doesn't show pipeline to someone running events. Claude doesn't show event capacity to a freelancer.
+
+### V2 CRM Features (scope)
+
+| Feature | Tables | V2? | Why |
+|---|---|---|---|
+| **Contacts** (add, lifecycle stage, source, follow-up) | `crm_contacts` | YES | Universal — every rung needs a contact list |
+| **Pipeline** (lead → proposal → won/lost) | `sales_deals` | YES | Core for pipeline-based rungs, useful for event-based |
+| **Email Sequences** (write to existing fields) | `crm_email_sequences` + `crm_email_steps` | YES | Use existing tables when that feature is built |
+| **Content** (save generated content) | `content_history` | YES | Use existing table when content features are added |
+| Warm Outreach (status tracking, DM drafts) | `crm_contacts` outreach fields | V3 | Nice-to-have, contacts covers the basics |
+| Landing Pages (tracker, copy storage) | `crm_pages` | V3 | Low priority until user has traffic |
+| Expenses (monthly tracker) | `project_expenses` | V3 | Useful but not blocking |
+| Reports (revenue, funnel, P&L) | Multiple | V3 | Co-pilot gap section covers the basics |
+| Ascension (value ladder) | `sales_deals` | V3 | Needs deal volume first |
+| Smart Alerts | Multiple | V3 | Nudges in `get_next_step` cover this |
+
+### What Each Rung Sees
+
+**Event-based rungs** (per_session, group_program, ticket_event, venue_series):
+
+```
+[avatar] Playful Rebel · Breathwork · Rung 2
+
+NEXT EVENTS
+  Sat 10am — Breathwork at Potato Head (8/12 spots)  [Log attendance →]
+  Tue 6pm — Yin Yoga in park (3/10 spots)
+
+CONTACTS (12)  ·  3 leads  ·  7 clients  ·  2 referrers
+  ⚠ Sarah — no follow-up 18 days              [Draft DM →]
+  ⚠ Mike — attended 2x, never bought package   [Draft offer →]
+
+THIS MONTH  $1,200 revenue  ·  2 events  ·  24 people
+  Referral rate: 58% (↑12% from last month)
+
+EXECUTION DASHBOARD
+  🔧 Setup (2/5)  🏗️ Build (0/3)  🧪 Test (0/2)  🔄 System (0/3)  📊 Measure (0/1)
+
+🔒 "If I charge more, people won't come"      [Clear →]
+```
+
+**Pipeline-based rungs** (freelance_project, retainer, coaching_package):
+
+```
+[avatar] Playful Rebel · Web Dev · Rung 2
+
+PIPELINE
+  2 leads  ·  1 proposal ($5K)  ·  1 active ($2.5K)
+  ⚠ Mike — proposal sent 12 days ago          [Draft follow-up →]
+
+CONTACTS (8)  ·  5 leads  ·  2 clients  ·  1 referrer
+
+THIS MONTH  $2,500 revenue  ·  1 project  ·  $7.5K pipeline
+
+EXECUTION DASHBOARD
+  🔧 Setup (3/4)  🏗️ Build (1/3)  🧪 Test (0/2)  🔄 System (0/2)  📊 Measure (0/1)
+```
+
+**Growth-based rungs** (content, digital_product, membership):
+
+```
+[avatar] Playful Rebel · Yoga Content · Rung 4
+
+AUDIENCE
+  Email list: 450 (↑32 this month)
+  Content: 12 posts this month
+
+MEMBERS (45 active)
+  Churn: 2 this month (4.4%)  ·  Renewals due: 5 this week
+  ⚠ 3 members inactive 30+ days               [Draft re-engagement →]
+
+THIS MONTH  $1,350 recurring  ·  $200 digital sales
+
+EXECUTION DASHBOARD
+  🔧 Setup (4/4)  🏗️ Build (2/4)  🧪 Test (1/2)  🔄 System (2/5)  📊 Measure (0/2)
+```
+
+The header and execution dashboard stay the same across all rungs. Only the middle CRM section adapts based on what kind of business the rung implies.
+
+### Rung → View Type Mapping
+
+```typescript
+const RUNG_VIEW_TYPE: Record<string, string> = {
+  employed: 'minimal',
+  per_session: 'event',
+  coaching_package: 'pipeline',
+  group_program: 'event',
+  freelance_project: 'pipeline',
+  retainer: 'pipeline',
+  productized: 'pipeline',
+  ticket_event: 'event',
+  venue_series: 'event',
+  content: 'growth',
+  digital_product: 'growth',
+  membership: 'growth',
+  certification: 'pipeline',
+  agency: 'pipeline',
+}
+```
+
+This mapping determines which CRM section renders in the co-pilot artifact. The MCP doesn't need to implement the views — Claude reads the rung, looks up the view type, and renders the right artifact sections.
+
+---
+
 ## Implementation Order
 
 1. Deploy V1 MCP (4 tools) — get the execution dashboard working
