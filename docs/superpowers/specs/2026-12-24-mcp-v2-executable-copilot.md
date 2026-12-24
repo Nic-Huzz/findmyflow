@@ -1,0 +1,205 @@
+# MCP V2: Executable Co-Pilot
+
+**Date:** 2026-12-24
+**Status:** Vision captured, not yet designed
+**Depends on:** V1 MCP (4 tools) deployed and working
+**Reference:** Shaun Kay Ops Manager system at `/Users/nichuzz/creations/Clients/Coding/Shaun/claude-project/SPEC.md` — proven pattern for CRM-through-Claude
+
+---
+
+## Vision
+
+V1 shows the execution dashboard and loads guru skills. V2 makes every action item EXECUTABLE — Claude doesn't just advise, it builds the thing with you and saves the result to the app's database. The user does the work in Claude, it shows up in the game.
+
+---
+
+## V2 Features (all approved)
+
+### 1. Name + Avatar Header
+
+Show at the top of every co-pilot artifact:
+
+```
+[avatar]  Playful Rebel
+           Breathwork Facilitation
+           Rung 2 · Experience Ladder
+```
+
+Data: `user_stage_progress.hero_avatar_url` + `lead_flow_profiles.custom_essence_name` + `quests.label` + `user_career_progress.current_rung` + ladder_type from `careerLadders.js`
+
+### 2. CRM Built Through Claude
+
+When user reaches "Add First Contacts" on the execution dashboard, Claude asks "who are your first 5 potential clients?" and creates `crm_contacts` rows directly.
+
+**MCP action:** `create_contact`
+```json
+{ "action": "create_contact", "name": "Sarah", "email": "sarah@email.com",
+  "source": "referral", "pipeline_stage": "lead", "quest_id": "uuid",
+  "notes": "Met at breathwork session, interested in private package" }
+```
+Writes to `crm_contacts` table (already exists in the app).
+
+### 3. Pipeline Tracking Per Person
+
+Each contact has a pipeline stage: Lead → Opportunity → Customer → Evangelist. Claude moves them through stages as the user reports conversations.
+
+**MCP action:** `update_contact_stage`
+```json
+{ "action": "update_contact_stage", "contact_id": "uuid", 
+  "new_stage": "opportunity", "notes": "Had discovery call, interested in 8-week package" }
+```
+
+### 4. Person Lookup
+
+"Tell me about Sarah" → Claude returns everything about one person:
+- How they found you (acquisition event)
+- Pipeline stage + days at current stage
+- What they've paid (revenue from moves/acquisition events)
+- Referrals they've made
+- Last touchpoint
+- Suggested action
+
+**MCP tool:** `lookup_contact`
+```json
+{ "action": "lookup_contact", "query": "Sarah" }
+```
+Searches `crm_contacts` by name, returns enriched view with linked `acquisition_events` and `monopoly_moves`.
+
+### 5. Warm Outreach Drafts
+
+When user reaches "Start Warm Outreach" on execution dashboard, Claude loads `/dm-copy` guru skill WITH the contact's data.
+
+Flow: Claude reads contact list → picks contacts at "lead" stage with no recent touchpoint → drafts personalised DMs → user approves → Claude marks as "contacted"
+
+**MCP action:** `log_touchpoint`
+```json
+{ "action": "log_touchpoint", "contact_id": "uuid", 
+  "type": "dm", "platform": "instagram", "notes": "Sent DM about upcoming retreat" }
+```
+
+### 6. Stale Pipeline Alerts
+
+Co-pilot artifact shows contacts stuck at a stage for 14+ days:
+
+```
+⚠ STALE PIPELINE
+Sarah — Lead for 21 days, no touchpoint since Dec 3
+Mike — Opportunity for 18 days, no follow-up after consult
+[Draft follow-up for Sarah →]
+```
+
+**MCP computation:** Query `crm_contacts` where `updated_at < 14 days ago` and `pipeline_stage NOT IN ('customer', 'evangelist')`. Return top 5 stale contacts sorted by days stuck.
+
+### 7. Lead Velocity
+
+Co-pilot shows:
+```
+THIS WEEK: 4 new leads (↑2 from last week)
+THIS MONTH: 12 clients, $4,200 revenue
+Referral rate: 58% (benchmark: 46%) ✓
+```
+
+**Data:** Already available from `acquisition_events` in `get_game_state`. Add week-over-week comparison by querying current week vs previous week counts.
+
+### 8. Email Sequence Execution
+
+When user reaches "Create Welcome Email Sequence," Claude loads `/email-sequence` guru skill, writes the emails, then SAVES them:
+
+**MCP action:** `save_email_sequence`
+```json
+{ "action": "save_email_sequence", "quest_id": "uuid",
+  "name": "Welcome Sequence",
+  "steps": [
+    { "delay_days": 0, "subject": "Welcome to the journey", "body": "..." },
+    { "delay_days": 3, "subject": "What to expect", "body": "..." },
+    { "delay_days": 7, "subject": "Your first step", "body": "..." }
+  ]
+}
+```
+Writes to `crm_email_sequences` + `crm_email_steps` tables (already exist in the app).
+
+### 9. Week-Over-Week Deltas
+
+Every number on the co-pilot artifact shows a delta:
+```
+$4,200 revenue (↑$1,800 from last month)
+3 moves (↓1 from last week)
+58% referral rate (steady)
+```
+
+**Implementation:** Requires temporal snapshots. Options:
+- **A. Scorecard tab (Shaun's approach):** A `copilot_snapshots` table where the MCP writes a row each session with key metrics. Deltas computed from last snapshot.
+- **B. Computed from raw data:** Query acquisition_events, monopoly_moves, milestone_tasks for current period vs previous period. No new table needed but heavier queries.
+
+Recommendation: B for V2 (no new table), A for V3 if performance matters.
+
+---
+
+## Outputs + Actions Audit: Where Does Each Output Live?
+
+| Action Item | Current Output | Executable Version | Storage |
+|---|---|---|---|
+| Build landing page | Copy in chat (lost) | Save to `crm_pages` with URL + copy | Existing table |
+| Create email sequence | Emails in chat (lost) | Save to `crm_email_sequences` + steps | Existing table |
+| Add contacts | User opens app | Claude creates `crm_contacts` rows | Existing table |
+| Draft lead magnet | Outline in chat (lost) | Save to `business_launch_outputs.lead_gen` | New table (migration ready) |
+| Write offer pitch | Pitch in chat (lost) | Save to `business_launch_outputs.offer` | New table |
+| Draft sales script | Script in chat (lost) | Save to `crm_scripts` or `crm_generated_assets` | Existing table |
+| Content plan | Plan in chat (lost) | Save to `crm_weekly_tasks` or content calendar | Existing table |
+| Warm outreach DMs | DMs in chat (lost) | Save drafts + log touchpoints on contacts | Existing table |
+| Log a move | Already executable | `log_progress.log_move` → `monopoly_moves` | V1 tool |
+| Mark sell out step | Already executable | `log_progress.mark_sellout_step` | V1 tool |
+
+**Key insight:** Most storage tables already exist from the CRM system built in the Scale portal. The MCP just needs write access to them. No new tables required for most features.
+
+---
+
+## Data Hosting Question: Google Sheets vs Supabase vs Claude Docs
+
+| Option | Pros | Cons |
+|---|---|---|
+| **Supabase (current)** | App renders it, MCP reads/writes it, RLS security, relational | User can't see raw data without the app |
+| **Google Sheets (Shaun's model)** | User can see/edit directly, familiar, shareable | No RLS, manual sync needed, schema fragile |
+| **Claude Docs** | Lives right in the conversation, visual, updatable | No programmatic read, can't query, ephemeral |
+
+**Recommendation:** Keep Supabase as the data layer. The app renders it. The MCP reads/writes it. Claude Docs show the co-pilot view (execution dashboard). Don't add Google Sheets — it's complexity for complexity's sake. The user interacts through Claude (MCP) and the app. They don't need a third interface.
+
+If the user specifically asks to see their contacts in a spreadsheet, Claude can generate a Claude Doc table from the CRM data. But it's a view, not the source of truth.
+
+---
+
+## New MCP Actions for V2
+
+Add to `log_progress` tool:
+
+```typescript
+// CRM actions
+{ action: 'create_contact', name, email?, source, pipeline_stage, quest_id?, notes? }
+{ action: 'update_contact_stage', contact_id, new_stage, notes? }
+{ action: 'log_touchpoint', contact_id, type, platform?, notes? }
+{ action: 'lookup_contact', query }  // search by name, returns enriched view
+
+// Asset creation actions  
+{ action: 'save_email_sequence', quest_id, name, steps[] }
+{ action: 'save_landing_page', quest_id, url?, copy, status? }
+{ action: 'save_outreach_draft', contact_id, message, platform }
+{ action: 'save_content_plan', quest_id, plan_data }
+{ action: 'save_sales_script', quest_id, script_text, framework? }
+```
+
+Or split into a separate `crm_action` tool if `log_progress` gets too big.
+
+---
+
+## Implementation Order
+
+1. Deploy V1 MCP (4 tools) — get the execution dashboard working
+2. Add header (name + avatar) to co-pilot artifact instructions
+3. Add `create_contact` + `update_contact_stage` + `lookup_contact` to MCP
+4. Add `save_email_sequence` + `save_landing_page` to MCP
+5. Add stale pipeline alerts + lead velocity to `get_next_step` response
+6. Add `log_touchpoint` + warm outreach flow
+7. Add week-over-week deltas
+8. Add person lookup as rich response
+
+Each step is independently shippable. User gets value at every step.
