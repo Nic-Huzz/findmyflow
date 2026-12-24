@@ -1,0 +1,96 @@
+/* Facilitator Confidence Panel — V1 dashboard during meditation recording */
+.facilitator-panel {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 480px;
+  width: 100%;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border-default);
+  padding: 12px 16px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 110;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.facilitator-panel-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.facilitator-waveform {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 32px;
+  flex-shrink: 0;
+  width: 80px;
+}
+
+.facilitator-waveform-bar {
+  width: 3px;
+  border-radius: 1.5px;
+  background: var(--color-success);
+  transition: height 0.12s ease-out;
+}
+
+.facilitator-waveform-bar.facilitator-waveform-bar--silent {
+  background: var(--text-faint);
+}
+
+.facilitator-timer {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  min-width: 56px;
+  text-align: center;
+}
+
+.facilitator-chunk-badge {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg-muted);
+  padding: 2px 8px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.facilitator-transcript-preview {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  max-height: 60px;
+  overflow-y: auto;
+  word-break: break-word;
+}
+
+.facilitator-transcript-preview.facilitator-transcript-preview--empty {
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+.facilitator-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.facilitator-status-dot--recording {
+  background: var(--color-danger);
+  animation: facilitator-blink 1.5s ease-in-out infinite;
+}
+
+.facilitator-status-dot--idle {
+  background: var(--text-faint);
+}
+
+@keyframes facilitator-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
