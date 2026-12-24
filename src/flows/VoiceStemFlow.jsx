@@ -859,7 +859,8 @@ function NudgeCards({ nudges, categoryName, onContinue }) {
 }
 
 // Avatar generation screen
-function AvatarScreen({ stage4Results, onSkip, onGenerated }) {
+function AvatarScreen({ stage4Results, onSkip, onGenerated, essenceName, onPersonaNameSave }) {
+  const [personaName, setPersonaName] = useState(essenceName || '')
   const [photo, setPhoto] = useState(null)
   const [preview, setPreview] = useState(null)
   const [generating, setGenerating] = useState(false)
@@ -947,7 +948,26 @@ Create a dynamic pose and scene background that embodies this essence. The chara
         {generatedUrl ? (
           <div className="vs-avatar-result">
             <img src={generatedUrl} alt="Your essence avatar" className="vs-avatar-image" />
-            <button className="vs-btn-primary" onClick={onSkip} style={{ marginTop: 20 }}>Done</button>
+            {essenceName && (
+              <div className="vs-avatar-persona">
+                <p style={{ color: 'var(--vs-muted)', fontSize: '0.85rem', margin: '16px 0 8px', textAlign: 'center' }}>
+                  This is your essence name. Keep it or give yourself a new one.
+                </p>
+                <input
+                  className="vs-input"
+                  type="text"
+                  value={personaName}
+                  onChange={(e) => setPersonaName(e.target.value)}
+                  placeholder="Your persona name"
+                  maxLength={40}
+                  style={{ textAlign: 'center', fontSize: '1.1rem', fontWeight: 700, marginBottom: 16 }}
+                />
+              </div>
+            )}
+            <button className="vs-btn-primary" onClick={() => {
+              if (onPersonaNameSave && personaName.trim()) onPersonaNameSave(personaName.trim())
+              onSkip()
+            }} style={{ marginTop: essenceName ? 4 : 20 }}>Done</button>
           </div>
         ) : preview ? (
           <div className="vs-avatar-preview-wrap">
