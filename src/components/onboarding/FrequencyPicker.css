@@ -1,0 +1,75 @@
+/* FrequencyPicker — Stage 21: Delivery frequency */
+
+.vs-freq {
+  width: 100%;
+  max-width: 480px;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-freq-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vs-freq-title {
+  color: var(--vs-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.vs-freq-desc {
+  color: var(--vs-muted);
+  font-size: 0.9rem;
+  margin: 0 0 24px;
+  line-height: 1.5;
+}
+
+.vs-freq-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.vs-freq-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.vs-freq-option:hover {
+  border-color: var(--vs-pink);
+}
+
+.vs-freq-option.vs-freq-selected {
+  border-color: var(--vs-pink);
+  background: rgba(217, 70, 239, 0.15);
+}
+
+.vs-freq-option strong {
+  color: var(--vs-text);
+  font-size: 0.95rem;
+}
+
+.vs-freq-option.vs-freq-selected strong {
+  color: var(--vs-pink);
+}
+
+.vs-freq-option span {
+  color: var(--vs-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}

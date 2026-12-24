@@ -1,0 +1,92 @@
+/* CommitScreen — Stage 23: Weekly commitment */
+
+.vs-commit {
+  width: 100%;
+  max-width: 480px;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-commit-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vs-commit-title {
+  color: var(--vs-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.vs-commit-desc {
+  color: var(--vs-muted);
+  font-size: 0.9rem;
+  margin: 0 0 24px;
+  line-height: 1.5;
+}
+
+.vs-commit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.vs-commit-input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vs-commit-num {
+  color: var(--vs-gold);
+  font-size: 0.9rem;
+  font-weight: 800;
+  min-width: 20px;
+}
+
+.vs-commit-input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  color: var(--vs-text);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.vs-commit-input:focus {
+  border-color: var(--vs-pink);
+}
+
+.vs-commit-input::placeholder {
+  color: var(--vs-muted);
+}
+
+.vs-commit-add {
+  background: none;
+  border: none;
+  color: var(--vs-muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 4px 0;
+  transition: color 0.15s;
+}
+
+.vs-commit-add:hover {
+  color: var(--vs-pink);
+}
+
+.vs-commit-count {
+  color: var(--vs-muted);
+  font-size: 0.8rem;
+  text-align: center;
+  margin-bottom: 16px;
+}

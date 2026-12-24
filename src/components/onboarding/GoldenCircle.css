@@ -1,0 +1,212 @@
+/* GoldenCircle — Stage 25: Final visualization */
+
+.vs-golden {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-golden-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* The circle visualization */
+.vs-golden-viz {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin-bottom: 24px;
+}
+
+/* Outer ring — path */
+.vs-golden-outer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 3px solid var(--vs-gold);
+  box-shadow: 0 0 20px rgba(255, 184, 0, 0.2), inset 0 0 20px rgba(255, 184, 0, 0.05);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 16px;
+}
+
+.vs-golden-outer-text {
+  text-align: center;
+  max-width: 200px;
+}
+
+.vs-golden-path {
+  color: var(--vs-gold);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: block;
+}
+
+.vs-golden-category {
+  color: var(--vs-text);
+  font-size: 0.65rem;
+  font-weight: 500;
+  display: block;
+  margin-top: 2px;
+  opacity: 0.7;
+}
+
+/* Middle ring — protective voice */
+.vs-golden-middle {
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 60, 172, 0.4);
+  box-shadow: 0 0 15px rgba(255, 60, 172, 0.1);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 16px;
+}
+
+.vs-golden-middle-text {
+  text-align: center;
+  max-width: 160px;
+}
+
+.vs-golden-voice {
+  color: var(--vs-pink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: block;
+}
+
+.vs-golden-rule {
+  color: var(--vs-muted);
+  font-size: 0.6rem;
+  font-style: italic;
+  display: block;
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* Inner ring — avatar + persona */
+.vs-golden-inner {
+  position: absolute;
+  top: 95px;
+  left: 95px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 2px solid var(--vs-text);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--vs-bg);
+}
+
+.vs-golden-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.vs-golden-avatar-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--vs-glass);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.vs-golden-persona {
+  color: var(--vs-text);
+  font-size: 0.7rem;
+  font-weight: 700;
+  margin-top: 4px;
+  text-align: center;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Quote */
+.vs-golden-quote {
+  color: var(--vs-text);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  margin-bottom: 24px;
+  max-width: 340px;
+}
+
+.vs-golden-quote em {
+  color: var(--vs-gold);
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* Actions */
+.vs-golden-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+@media (max-width: 380px) {
+  .vs-golden-viz {
+    width: 280px;
+    height: 280px;
+  }
+
+  .vs-golden-outer {
+    width: 280px;
+    height: 280px;
+  }
+
+  .vs-golden-middle {
+    top: 44px;
+    left: 44px;
+    width: 192px;
+    height: 192px;
+  }
+
+  .vs-golden-inner {
+    top: 83px;
+    left: 83px;
+    width: 114px;
+    height: 114px;
+  }
+
+  .vs-golden-avatar {
+    width: 64px;
+    height: 64px;
+  }
+
+  .vs-golden-avatar-placeholder {
+    width: 64px;
+    height: 64px;
+    font-size: 1.6rem;
+  }
+}

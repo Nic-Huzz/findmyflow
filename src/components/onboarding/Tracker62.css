@@ -1,0 +1,43 @@
+/* Tracker62 — Monopoly moves counter per quest */
+
+.vs-tracker62 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--bg-surface, var(--vs-glass));
+  border: 1px solid var(--border-default, var(--vs-glass-border));
+  border-radius: 10px;
+}
+
+.vs-tracker62-bar {
+  flex: 1;
+  height: 6px;
+  background: var(--bg-muted, rgba(255, 255, 255, 0.08));
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.vs-tracker62-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--gradient-bar, linear-gradient(90deg, #FF3CAC, #E040FB, #FFB800));
+  transition: width 0.4s ease;
+  min-width: 2px;
+}
+
+.vs-tracker62-count {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary, var(--vs-muted));
+  white-space: nowrap;
+}
+
+.vs-tracker62-count strong {
+  color: var(--accent-gold, var(--vs-gold));
+}
+
+.vs-tracker62-label {
+  font-size: 0.7rem;
+  color: var(--text-muted, var(--vs-muted));
+}

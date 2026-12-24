@@ -1,0 +1,137 @@
+/* PlaceFlow — Stage 19: Dream location + branch scoring */
+
+.vs-place {
+  width: 100%;
+  max-width: 480px;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-place-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vs-place-title {
+  color: var(--vs-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.vs-place-desc {
+  color: var(--vs-muted);
+  font-size: 0.9rem;
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+/* Branch scoring */
+.vs-place-branches {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.vs-place-branch {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vs-place-branch-label {
+  color: var(--vs-text);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.vs-place-branch-q {
+  color: var(--vs-muted);
+  font-size: 0.8rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.vs-place-branch-options {
+  display: flex;
+  gap: 8px;
+}
+
+.vs-place-score-btn {
+  flex: 1;
+  padding: 10px 8px;
+  border-radius: 10px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  color: var(--vs-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  text-align: center;
+}
+
+.vs-place-score-btn:hover {
+  border-color: var(--vs-pink);
+}
+
+.vs-place-score-btn.vs-place-score-selected {
+  border-color: var(--vs-pink);
+  background: rgba(217, 70, 239, 0.15);
+  color: var(--vs-pink);
+}
+
+/* DreamLocationPicker dark theme override */
+.vs-place .dlp {
+  padding: 0;
+}
+
+.vs-place .dlp-title {
+  color: var(--vs-text);
+}
+
+.vs-place .dlp-subtitle {
+  color: var(--vs-muted);
+}
+
+.vs-place .dlp-section-label {
+  color: var(--vs-muted);
+}
+
+.vs-place .dlp-option {
+  border-color: var(--vs-glass-border);
+  background: var(--vs-glass);
+}
+
+.vs-place .dlp-option:active {
+  border-color: var(--vs-pink);
+}
+
+.vs-place .dlp-option-label {
+  color: var(--vs-text);
+}
+
+.vs-place .dlp-option-cost {
+  color: var(--vs-muted);
+}
+
+.vs-place .dlp-dont-know {
+  color: var(--vs-muted);
+}
+
+.vs-place .dlp-fallback-text {
+  color: var(--vs-muted);
+}
+
+/* Shared keyframe — defined here, reused by DimensionPicker, FrequencyPicker, etc.
+   Duplicate @keyframes with identical bodies are harmless in CSS,
+   but keep this file as the canonical definition. */
+@keyframes vs-fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,243 @@
+/* MoneyMaking — Stage 22: 4-screen money flow */
+
+.vs-money {
+  width: 100%;
+  max-width: 480px;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-money-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vs-money-title {
+  color: var(--vs-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.vs-money-desc {
+  color: var(--vs-muted);
+  font-size: 0.9rem;
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+/* Runway input */
+.vs-money-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.vs-money-currency {
+  color: var(--vs-muted);
+  font-size: 1.1rem;
+  font-weight: 700;
+  min-width: 32px;
+}
+
+.vs-money-input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  color: var(--vs-text);
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: inherit;
+  outline: none;
+}
+
+.vs-money-input:focus {
+  border-color: var(--vs-pink);
+}
+
+.vs-money-input::placeholder {
+  color: var(--vs-muted);
+  font-weight: 400;
+}
+
+.vs-money-runway-hint {
+  color: var(--vs-muted);
+  font-size: 0.8rem;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.vs-money-runway-months {
+  color: var(--vs-gold);
+  font-weight: 700;
+}
+
+/* Options (path type) */
+.vs-money-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vs-money-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.vs-money-option:hover {
+  border-color: var(--vs-pink);
+}
+
+.vs-money-option strong {
+  color: var(--vs-text);
+  font-size: 0.95rem;
+}
+
+.vs-money-option span {
+  color: var(--vs-muted);
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+.vs-money-option-muted strong {
+  color: var(--vs-muted);
+}
+
+/* Ladder */
+.vs-money-ladder {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+.vs-money-rung {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--vs-glass-border);
+  border-bottom: none;
+  background: var(--vs-glass);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition: all 0.15s;
+}
+
+.vs-money-rung:first-child {
+  border-bottom: 1.5px solid var(--vs-glass-border);
+  border-radius: 0 0 12px 12px;
+}
+
+.vs-money-rung:last-child {
+  border-radius: 12px 12px 0 0;
+}
+
+.vs-money-rung:hover,
+.vs-money-rung-selected {
+  border-color: var(--vs-pink);
+  background: rgba(217, 70, 239, 0.1);
+}
+
+.vs-money-rung-num {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  min-width: 16px;
+  padding-top: 2px;
+}
+
+.vs-money-rung-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.vs-money-rung-info strong {
+  color: var(--vs-text);
+  font-size: 0.9rem;
+}
+
+.vs-money-rung-deal {
+  color: var(--vs-gold);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.vs-money-rung-desc {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  margin-top: 2px;
+}
+
+/* Result */
+.vs-money-result {
+  background: var(--vs-glass);
+  border: 1px solid var(--vs-glass-border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.vs-money-result-main {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--vs-gold);
+}
+
+.vs-money-result-local {
+  font-size: 0.95rem;
+  color: var(--vs-muted);
+  margin-top: 2px;
+}
+
+.vs-money-result-formula {
+  font-size: 0.8rem;
+  color: var(--vs-muted);
+  margin-top: 4px;
+}
+
+.vs-money-covers {
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 12px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.vs-money-covers-yes {
+  background: rgba(255, 184, 0, 0.1);
+  color: var(--vs-gold);
+}
+
+.vs-money-covers-no {
+  background: rgba(255, 90, 110, 0.1);
+  color: var(--color-danger);
+}
+
+.vs-money-runway {
+  font-size: 0.85rem;
+  color: var(--vs-muted);
+  text-align: center;
+  margin-top: 10px;
+}
+
+.vs-money-runway strong {
+  color: var(--vs-gold);
+}

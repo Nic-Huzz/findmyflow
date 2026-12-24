@@ -1,0 +1,171 @@
+/* DimensionPicker — Stage 20: Current + dream dimensions */
+
+.vs-dims {
+  width: 100%;
+  max-width: 480px;
+  animation: vs-fadeUp 0.4s ease;
+}
+
+.vs-dims-label {
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.vs-dims-title {
+  color: var(--vs-text);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.vs-dims-desc {
+  color: var(--vs-muted);
+  font-size: 0.9rem;
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+/* Dimension list */
+.vs-dims-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.vs-dims-row {
+  background: var(--vs-glass);
+  border: 1px solid var(--vs-glass-border);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.vs-dims-row-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.vs-dims-row-icon {
+  font-size: 1.1rem;
+}
+
+.vs-dims-row-name {
+  color: var(--vs-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.vs-dims-row-question {
+  color: var(--vs-muted);
+  font-size: 0.78rem;
+  margin: 0 0 6px;
+  line-height: 1.4;
+}
+
+.vs-dims-tier-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.vs-dims-tier-label {
+  color: var(--vs-muted);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.vs-dims-tiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.vs-dims-tier-btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  color: var(--vs-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.vs-dims-tier-btn:hover {
+  border-color: var(--vs-pink);
+}
+
+.vs-dims-tier-btn.vs-dims-tier-current {
+  border-color: var(--vs-blue);
+  background: rgba(44, 181, 245, 0.15);
+  color: var(--vs-blue);
+}
+
+.vs-dims-tier-btn.vs-dims-tier-dream {
+  border-color: var(--vs-gold);
+  background: rgba(255, 184, 0, 0.15);
+  color: var(--vs-gold);
+}
+
+/* Numeric input for people/money */
+.vs-dims-numeric-input {
+  width: 100px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--vs-glass-border);
+  background: var(--vs-glass);
+  color: var(--vs-text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: inherit;
+  outline: none;
+}
+
+.vs-dims-numeric-input:focus {
+  border-color: var(--vs-pink);
+}
+
+.vs-dims-numeric-input::placeholder {
+  color: var(--vs-muted);
+}
+
+/* Legend */
+.vs-dims-legend {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.vs-dims-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--vs-muted);
+}
+
+.vs-dims-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.vs-dims-legend-dot.current {
+  background: var(--vs-blue);
+}
+
+.vs-dims-legend-dot.dream {
+  background: var(--vs-gold);
+}
