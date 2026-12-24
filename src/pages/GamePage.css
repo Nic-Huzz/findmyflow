@@ -12,11 +12,12 @@
 
 .game-content {
   flex: 1;
-  overflow-y: auto;
+  overflow: hidden;
   padding-bottom: 72px; /* space for tab bar */
   /* Needed so .game-quests can fill height for absolute L2 positioning */
   display: flex;
   flex-direction: column;
+  min-height: 0;
 }
 
 /* ── Tab Bar ── */

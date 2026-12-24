@@ -259,6 +259,124 @@
   display: inline;
 }
 
+/* ——— Business Pipeline ——— */
+.game-home-pipeline {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.game-home-pipeline .game-home-pipeline-title {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.game-home-pipeline .game-home-pipeline-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 6px;
+}
+
+.game-home-pipeline .game-home-pipeline-connector {
+  width: 20px;
+  height: 2px;
+  background: var(--border-default);
+  flex-shrink: 0;
+}
+
+.game-home-pipeline .game-home-pipeline-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+/* not_started: dim dot */
+.game-home-pipeline .game-home-pipeline-dot.not_started {
+  background: transparent;
+  border: 2px solid var(--text-faint);
+  opacity: 0.4;
+}
+
+/* designed: outlined accent dot */
+.game-home-pipeline .game-home-pipeline-dot.designed {
+  background: transparent;
+  border: 2px solid var(--accent-primary);
+  box-shadow: 0 0 6px var(--accent-primary-bg);
+}
+
+/* tested, confirmed, live: filled gold dot with check */
+.game-home-pipeline .game-home-pipeline-dot.tested,
+.game-home-pipeline .game-home-pipeline-dot.confirmed,
+.game-home-pipeline .game-home-pipeline-dot.live {
+  background: var(--accent-gold);
+  border: 2px solid var(--accent-gold);
+  box-shadow: 0 0 8px var(--accent-gold-bg);
+}
+
+/* Check mark pseudo-element for tested+ states */
+.game-home-pipeline .game-home-pipeline-dot.tested::after,
+.game-home-pipeline .game-home-pipeline-dot.confirmed::after,
+.game-home-pipeline .game-home-pipeline-dot.live::after {
+  content: '\2713';
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--bg-page);
+  line-height: 1;
+}
+
+.game-home-pipeline .game-home-pipeline-labels {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 12px;
+}
+
+.game-home-pipeline .game-home-pipeline-label {
+  width: 20px;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-faint);
+  letter-spacing: 0.3px;
+}
+
+/* Space labels to match dots + connectors (20px dot + 20px connector between) */
+.game-home-pipeline .game-home-pipeline-label:not(:first-child) {
+  margin-left: 20px;
+}
+
+.game-home-pipeline .game-home-pipeline-summary {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.game-home-pipeline .game-home-pipeline-summary-item {
+  color: var(--text-secondary);
+}
+
+.game-home-pipeline .game-home-pipeline-empty {
+  font-size: 12px;
+  font-style: italic;
+  color: var(--text-faint);
+  text-align: center;
+}
+
 /* ——— Equalizer ——— */
 .game-home-equalizer-wrapper {
   margin-bottom: 8px;

@@ -111,15 +111,62 @@
         "Trying to manage accounts from your phone without scheduling tools. Content batching with a scheduler (create a week's content in one sitting) is the operational foundation of this entire career."
       ],
       "acquisition": "Instagram DMs with personalized Loom audits are the highest-converting channel for new SMMs. Find prospects by searching hashtags in your target niche, browsing local business directories, and looking for businesses running Facebook/Instagram ads but posting inconsistently on organic. Facebook groups for small business owners (search '[your city] small business owners') are goldmines. Upwork works but margins are thin due to platform fees and global competition. The relationship-first approach works best: follow the prospect, engage genuinely with their posts for 1-2 weeks, then DM with a specific observation and offer.",
+      "acquisition_actions": [
+        {
+          "text": "Send personalised Loom audits via Instagram DM to 10 prospects/week",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Search niche hashtags to find businesses with weak organic social",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Browse local business directories for prospects running ads but not organic",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Join 3 local Facebook groups for small business owners",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Follow prospects and engage with their posts for 1-2 weeks before DMing",
+          "frequency": "weekly",
+          "type": "relationship"
+        },
+        {
+          "text": "Set up Upwork profile with niche SMM positioning",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "First clients: $500-1,000/month per platform. Single-platform management (e.g., Instagram only: 12-16 posts/month + Stories + community management + monthly report). Do not charge hourly. Frame as a monthly investment with specific deliverables. Offer a 30-day trial at a slight discount ($400-800) with a clear upsell path to ongoing management.",
       "unit_economics": {
         "unit": "monthly platform management",
-        "price_range": [500, 1000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          1000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2 clients)", "per_year": 24 },
-          { "label": "Part-time (4 clients)", "per_year": 48 },
-          { "label": "Full-time (6 clients)", "per_year": 72 }
+          {
+            "label": "Side hustle (2 clients)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4 clients)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (6 clients)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "Unlike other freelance services, your work is immediately public and visible. Every prospect can visit your client's Instagram and see exactly what you've done. This means your first 2-3 clients ARE your portfolio, there's no separate portfolio to build. But it also means bad work is visible too. The 30-day free trial strategy works uniquely well here because the prospect can literally watch their account improve in real-time before paying.",
@@ -128,42 +175,42 @@
           "name": "Buffer",
           "purpose": "Post scheduling and basic analytics across platforms",
           "cost": "$6/channel/mo (free tier: 3 channels)",
-          "when": "Day 1 \u2014 schedule your first batch of posts instead of posting manually"
+          "when": "Day 1 — schedule your first batch of posts instead of posting manually"
         },
         {
           "name": "Canva Pro",
           "purpose": "Graphic design templates, brand kits, Magic Resize for multi-platform",
           "cost": "$13/mo (free tier available)",
-          "when": "Day 1 \u2014 create scroll-stopping visuals without hiring a designer"
+          "when": "Day 1 — create scroll-stopping visuals without hiring a designer"
         },
         {
           "name": "CapCut",
           "purpose": "Short-form video editing for Reels and TikTok",
           "cost": "Free (Pro $8/mo)",
-          "when": "Week 1 \u2014 edit client Reels with trending templates and auto-captions"
+          "when": "Week 1 — edit client Reels with trending templates and auto-captions"
         },
         {
           "name": "ChatGPT or Claude",
           "purpose": "Caption drafts, hashtag research, content calendar brainstorming",
           "cost": "$20/mo (free tiers available)",
-          "when": "Day 1 \u2014 cut caption-writing time by 60-70% while keeping brand voice"
+          "when": "Day 1 — cut caption-writing time by 60-70% while keeping brand voice"
         },
         {
           "name": "Metricool",
           "purpose": "Scheduling + competitor analytics + hashtag tracking",
           "cost": "Free for 1 brand (Pro $18/mo)",
-          "when": "Week 2 \u2014 show prospects competitor benchmarks in your free audit"
+          "when": "Week 2 — show prospects competitor benchmarks in your free audit"
         },
         {
           "name": "Loom",
           "purpose": "Record personalized video audits for cold outreach",
           "cost": "Free (25 videos), $15/mo unlimited",
-          "when": "Week 1 \u2014 record and send your first prospect audit video"
+          "when": "Week 1 — record and send your first prospect audit video"
         }
       ],
       "education": [
         {
-          "name": "Latasha James \u2014 Freelance SMM Roadmap",
+          "name": "Latasha James — Freelance SMM Roadmap",
           "type": "course",
           "cost": "$97",
           "time": "5.5 hours (53 lessons)",
@@ -184,7 +231,7 @@
           "note": "Good signal for LinkedIn profile, covers fundamentals, but real-world client work teaches more"
         },
         {
-          "name": "YouTube \u2014 Rachel Pedersen's channel",
+          "name": "YouTube — Rachel Pedersen's channel",
           "type": "free content",
           "cost": "Free",
           "time": "Ongoing",
@@ -270,15 +317,57 @@
         "Underestimating the emotional labor of community management. Responding to DMs, handling negative comments, and monitoring brand mentions is invisible work that eats hours. Price it in or exclude it explicitly."
       ],
       "acquisition": "Convert existing project clients first, they already trust you and have seen results. Ask every happy client for one referral ('Who's one business owner friend who's frustrated with their social media?'). Post your client results on your own social media with permission. One strong case study showing 'grew this account from 500 to 5,000 followers in 90 days' is worth more than 100 cold pitches. Local business networking groups and BNI chapters are underrated for SMMs because every small business owner needs social media help.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch retainer to each project client after delivering measurable results",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask every happy client for one business-owner referral",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Post client results on your own social media with permission",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Publish one strong case study showing follower/engagement growth",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Attend local business networking groups or BNI chapters",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Standard retainer: $1,000-2,000/month per platform for content creation + scheduling + community management + monthly reporting. Multi-platform discount: 2 platforms at $1,500-3,000/month, 3 platforms at $2,000-4,000/month. Premium retainer with video content (Reels/TikToks): add $500-1,000/month. Never price below $750/month for any retainer, even as a beginner, because the communication overhead makes sub-$750 retainers unprofitable.",
       "unit_economics": {
         "unit": "monthly retainer per client",
-        "price_range": [1500, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2 clients)", "per_year": 24 },
-          { "label": "Part-time (4 clients)", "per_year": 48 },
-          { "label": "Full-time (6 clients)", "per_year": 72 }
+          {
+            "label": "Side hustle (2 clients)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4 clients)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (6 clients)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "Social media management is one of the few service careers where retainers are the DEFAULT model, not something you graduate into. Social media is inherently ongoing, so there's no natural project endpoint. This is a massive advantage: you don't need to 'sell' the concept of monthly billing, clients expect it. The challenge is that because the work is visible and ongoing, clients develop strong opinions about your creative choices. Weekly content approval workflows are essential to prevent the 'can you change the caption?' cycle that destroys your margins.",
@@ -287,36 +376,36 @@
           "name": "Later or Planoly",
           "purpose": "Visual content calendar with drag-and-drop grid planning",
           "cost": "$25-40/mo per brand",
-          "when": "Client 2-3 \u2014 upgrade from Buffer when visual planning and multi-client management matter"
+          "when": "Client 2-3 — upgrade from Buffer when visual planning and multi-client management matter"
         },
         {
           "name": "AgencyAnalytics",
           "purpose": "White-label client dashboards pulling from all social platforms",
           "cost": "$12/client campaign/mo",
-          "when": "Client 3+ \u2014 replace manual Google Sheet reports with live dashboards clients can check anytime"
+          "when": "Client 3+ — replace manual Google Sheet reports with live dashboards clients can check anytime"
         },
         {
           "name": "Notion or ClickUp",
           "purpose": "Client content approval workflows and SOPs",
           "cost": "$8-10/user/mo (free tiers available)",
-          "when": "Client 2 \u2014 systematize the approval cycle so you stop chasing approvals via text message"
+          "when": "Client 2 — systematize the approval cycle so you stop chasing approvals via text message"
         },
         {
           "name": "Stripe or PayPal Subscriptions",
           "purpose": "Automated recurring billing to eliminate invoice chasing",
           "cost": "2.9% + $0.30 per transaction",
-          "when": "Client 1 \u2014 set up recurring billing before your first retainer starts, never send manual invoices"
+          "when": "Client 1 — set up recurring billing before your first retainer starts, never send manual invoices"
         },
         {
           "name": "Canva Pro Teams",
           "purpose": "Shared brand kits so clients can review designs in-context",
           "cost": "$13/user/mo",
-          "when": "Client 3+ \u2014 when managing multiple brand identities and need separate kits per client"
+          "when": "Client 3+ — when managing multiple brand identities and need separate kits per client"
         }
       ],
       "education": [
         {
-          "name": "Latasha James \u2014 SMM Accelerator",
+          "name": "Latasha James — SMM Accelerator",
           "type": "course",
           "cost": "$497",
           "time": "Self-paced, ~20 hours",
@@ -349,7 +438,7 @@
       "risk_profile": "Low-moderate risk. Recurring revenue provides stability but client concentration is the danger. If 60%+ of your income comes from one client and they leave, you're in trouble. The industry average SMM client lifespan is 6-12 months, so churn is constant. Mitigation: never let one client exceed 30% of revenue, maintain an outreach pipeline even when fully booked, and lock in 3-month minimum contracts with 30-day notice clauses.",
       "failure_patterns": [
         "My biggest client (60% of revenue) got acquired and the new marketing director brought their own agency. Lost $3,200/month overnight with no pipeline because I'd stopped outreach when I was 'fully booked.' Took 2 months to recover. Now I always keep 2-3 leads warm even when my calendar is full. (Pattern: client concentration risk)",
-        "Kept saying yes to 'small extras' \u2014 a few LinkedIn posts here, a Pinterest board there, event coverage on a Saturday. Never updated the contract or price. By month 4, I was delivering $3,000 worth of work on a $1,500 retainer. When I tried to raise the price, the client threatened to leave because 'nothing changed.' (Pattern: scope creep without contract updates)",
+        "Kept saying yes to 'small extras' — a few LinkedIn posts here, a Pinterest board there, event coverage on a Saturday. Never updated the contract or price. By month 4, I was delivering $3,000 worth of work on a $1,500 retainer. When I tried to raise the price, the client threatened to leave because 'nothing changed.' (Pattern: scope creep without contract updates)",
         "Skipped monthly reporting because I was 'too busy creating content.' Client had no idea their engagement was up 40%. When they questioned the invoice, I had no data to show. They cancelled and I realized: if you can't prove your value with numbers, the client assumes there is none. (Pattern: invisible value from skipping reports)",
         "Took on a client in an industry I knew nothing about (medical devices). Spent 3x the normal research time, still produced generic content because I didn't understand their audience. The content looked fine but generated zero leads because the messaging was off. Lost the client in 2 months. Now I only take clients in industries where I have at least surface-level knowledge or genuine curiosity. (Pattern: niche mismatch)"
       ],
@@ -422,15 +511,57 @@
         "Not including an explicit 'what's NOT included' section in package descriptions. Paid ads management, influencer outreach, and event coverage are common scope-creep requests that need to be listed as add-ons or excluded."
       ],
       "acquisition": "Your productized packages sell themselves when your pricing page is clear and your case studies show specific results. Lead with a free social media audit (use a standardized audit template, takes 30 minutes) to capture emails and qualify prospects. Create a 'Profile Funnel' on your own social media: every piece of content you post should demonstrate the expertise behind your packages. Referrals from existing package clients are the highest-converting source because they can explain exactly what they get.",
+      "acquisition_actions": [
+        {
+          "text": "Build a free social media audit template (30 min to deliver)",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Publish clear pricing page on your website with 3-tier packages",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post content demonstrating expertise behind your packages",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Collect emails from free audit leads",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Ask package clients for referrals explaining exactly what they get",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Three-tier packages are the industry standard. Starter: $997-1,500/mo (1 platform, 12-16 posts, basic Stories, monthly report). Growth: $1,997-3,000/mo (2-3 platforms, 20-24 posts, Reels/TikToks, community management, bi-weekly reporting). Pro: $3,497-5,000/mo (3-4 platforms, 30+ posts, daily Stories, video content, full community management, weekly reporting, strategy calls). Add-ons: paid ads management (+$500-1,500/mo + ad spend), influencer coordination (+$500-1,000/mo), content shoots (+$500-2,000 per session).",
       "unit_economics": {
         "unit": "monthly smm package",
-        "price_range": [1997, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1997,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (3 clients)", "per_year": 36 },
-          { "label": "Part-time (5 clients)", "per_year": 60 },
-          { "label": "Full-time (8 clients)", "per_year": 96 }
+          {
+            "label": "Side hustle (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Part-time (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Full-time (8 clients)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Social media management is uniquely suited to productization because the deliverables are inherently countable (posts, Stories, Reels) and the platforms are standardized. Unlike copywriting or consulting where every project has unique scope, '20 posts per month on Instagram' means roughly the same thing for every client. The danger is that this countability makes clients hyper-focused on volume ('why did I only get 19 posts this month?') rather than results. Package descriptions should lead with outcomes (engagement growth, follower growth, lead generation) and list deliverables as the method, not the product.",
@@ -439,42 +570,42 @@
           "name": "Later (Business or Agency plan)",
           "purpose": "Multi-brand scheduling, visual planner, linkin.bio, team collaboration",
           "cost": "$40-80/mo",
-          "when": "Productization start \u2014 need multi-brand management and team features for consistent package delivery"
+          "when": "Productization start — need multi-brand management and team features for consistent package delivery"
         },
         {
           "name": "AgencyAnalytics or DashThis",
           "purpose": "White-label automated reports with custom branding",
           "cost": "$12-25/client campaign/mo",
-          "when": "Package launch \u2014 automated reporting is non-negotiable for productized delivery at scale"
+          "when": "Package launch — automated reporting is non-negotiable for productized delivery at scale"
         },
         {
           "name": "Canva Pro (Teams)",
           "purpose": "Template library with brand kits per client, team sharing",
           "cost": "$13/user/mo",
-          "when": "Day 1 of productization \u2014 build your 50+ reusable template library that makes onboarding fast"
+          "when": "Day 1 of productization — build your 50+ reusable template library that makes onboarding fast"
         },
         {
           "name": "Dubsado or HoneyBook",
           "purpose": "Proposals, contracts, automated onboarding, recurring invoicing in one system",
           "cost": "$20-40/mo",
-          "when": "Package launch \u2014 replace manual proposals with self-serve package selection and automated contracts"
+          "when": "Package launch — replace manual proposals with self-serve package selection and automated contracts"
         },
         {
           "name": "Loomly",
           "purpose": "Content calendar with built-in approval workflows and post idea suggestions",
           "cost": "$42/mo (Base 10 for 2 users, 10 accounts)",
-          "when": "Client 5+ \u2014 when approval bottlenecks threaten your delivery timeline across multiple packages"
+          "when": "Client 5+ — when approval bottlenecks threaten your delivery timeline across multiple packages"
         },
         {
           "name": "Zapier or Make",
           "purpose": "Connect scheduling, reporting, billing, and CRM tools into automated workflows",
           "cost": "$20-30/mo",
-          "when": "Month 2 of productization \u2014 automate onboarding sequences, report delivery, and renewal reminders"
+          "when": "Month 2 of productization — automate onboarding sequences, report delivery, and renewal reminders"
         }
       ],
       "education": [
         {
-          "name": "Vanessa Lau \u2014 BOSSGRAM Academy",
+          "name": "Vanessa Lau — BOSSGRAM Academy",
           "type": "course + community",
           "cost": "$997/year",
           "time": "Self-paced + live calls",
@@ -495,7 +626,7 @@
           "note": "Agency-specific playbooks for packaging, pricing, and pitching. Includes proposal templates and case study frameworks"
         },
         {
-          "name": "Greg Hickman \u2014 System.ly (Productized Service framework)",
+          "name": "Greg Hickman — System.ly (Productized Service framework)",
           "type": "course",
           "cost": "$997-2,000",
           "time": "8-12 weeks",
@@ -580,15 +711,57 @@
         "Stopping after 20 videos because growth is slow. Content compounds. Months 1-6 feel like shouting into a void. Months 6-12 is when YouTube SEO and algorithmic recommendations start working."
       ],
       "acquisition": "Content IS the acquisition channel. Focus on SEO-driven YouTube tutorials (these compound for years), platform-specific tips content on your specialist platform, and email list growth through free resources. Guest appearances on marketing podcasts expand reach to adjacent audiences. Your existing client results become content (with permission): 'How we grew this restaurant's Instagram from 800 to 12,000 followers in 6 months' is both a case study and a YouTube video.",
+      "acquisition_actions": [
+        {
+          "text": "Publish SEO-driven YouTube tutorials on social media strategy",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post platform-specific tips on your specialist social channel",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Offer free resource with each content piece to grow email list",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Guest on marketing podcasts to reach adjacent audiences",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Turn client results into YouTube case study videos (with permission)",
+          "frequency": "monthly",
+          "type": "content"
+        }
+      ],
       "pricing": "Content doesn't generate direct revenue initially. Monetization pathways during the content phase: (1) Inbound client leads from content visibility (your productized packages become easier to sell), (2) Affiliate revenue from tools you recommend (scheduling tools, Canva, etc.), (3) Sponsored content from SaaS tools targeting SMMs once you hit 5,000+ subscribers, (4) Community membership ($19-49/mo) once you have 500+ engaged followers. Total revenue during content-building phase should come primarily from your existing productized service clients.",
       "unit_economics": {
         "unit": "sponsored post or affiliate commission",
-        "price_range": [300, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          300,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Social media managers have a unique meta-advantage in the content phase: you already know how to create content, grow accounts, and optimize for algorithms because that's literally your job. This means your learning curve for building your own audience is dramatically shorter than other service careers pivoting to content. The flip side is that your audience (other SMMs and aspiring SMMs) are sophisticated content consumers who can spot lazy content instantly. You need to share insights from real client work, not rehash platform blog posts they've already read.",
@@ -597,42 +770,42 @@
           "name": "Riverside.fm or Descript",
           "purpose": "Record and edit podcast/YouTube content with AI-powered editing",
           "cost": "$15-25/mo",
-          "when": "Month 1 of content \u2014 record your first YouTube video or podcast episode without a learning curve"
+          "when": "Month 1 of content — record your first YouTube video or podcast episode without a learning curve"
         },
         {
           "name": "TubeBuddy or vidIQ",
           "purpose": "YouTube SEO, keyword research, thumbnail A/B testing",
           "cost": "$8-50/mo (free tiers available)",
-          "when": "Video 1 \u2014 optimize titles and tags from day one so your content is discoverable"
+          "when": "Video 1 — optimize titles and tags from day one so your content is discoverable"
         },
         {
           "name": "ConvertKit or Beehiiv",
           "purpose": "Email list building with landing pages, automations, and segmentation",
           "cost": "$0-30/mo (free up to 1,000-2,500 subs)",
-          "when": "Week 1 \u2014 start collecting emails before you have a product to sell. The list is the asset"
+          "when": "Week 1 — start collecting emails before you have a product to sell. The list is the asset"
         },
         {
           "name": "Skool or Circle",
           "purpose": "Community platform for free group that becomes your conversion engine",
           "cost": "$99/mo (Skool), $39/mo (Circle starter)",
-          "when": "Month 3-6 \u2014 once you have 200+ engaged followers who want to go deeper than free content"
+          "when": "Month 3-6 — once you have 200+ engaged followers who want to go deeper than free content"
         },
         {
           "name": "Opus Clip or Vizard",
           "purpose": "AI-powered long-form to short-form video repurposing",
           "cost": "$15-30/mo",
-          "when": "Month 2 \u2014 automatically clip your YouTube videos into TikTok/Reels/Shorts to multiply distribution"
+          "when": "Month 2 — automatically clip your YouTube videos into TikTok/Reels/Shorts to multiply distribution"
         },
         {
           "name": "SparkToro",
           "purpose": "Audience research to find where your target audience congregates online",
           "cost": "$50/mo (free tier: 5 searches/mo)",
-          "when": "Month 1 \u2014 identify which podcasts, YouTube channels, and communities your ideal audience follows for guest pitching"
+          "when": "Month 1 — identify which podcasts, YouTube channels, and communities your ideal audience follows for guest pitching"
         }
       ],
       "education": [
         {
-          "name": "Ali Abdaal \u2014 Part-Time YouTuber Academy",
+          "name": "Ali Abdaal — Part-Time YouTuber Academy",
           "type": "course",
           "cost": "$997-1,497",
           "time": "6 weeks + community",
@@ -660,7 +833,7 @@
           "note": "Study how successful creators grew their newsletters. Email is the owned channel that survives algorithm changes"
         }
       ],
-      "startup_costs": "$100-400/month. Recording/editing tool ($15-25), SEO tool ($8-50), email platform ($0-30), community platform ($0-99), repurposing tool ($15-30), plus a decent microphone ($50-100 one-time) and lighting ($30-50 one-time). Most tools have free tiers that work fine for the first 3-6 months. The biggest investment is time, not money \u2014 10-15 hours per week of content creation on top of your existing client work.",
+      "startup_costs": "$100-400/month. Recording/editing tool ($15-25), SEO tool ($8-50), email platform ($0-30), community platform ($0-99), repurposing tool ($15-30), plus a decent microphone ($50-100 one-time) and lighting ($30-50 one-time). Most tools have free tiers that work fine for the first 3-6 months. The biggest investment is time, not money — 10-15 hours per week of content creation on top of your existing client work.",
       "hours_per_week": "10-15 hours dedicated to content creation on top of 25-35 hours of client work. Batch recording (3-4 hrs for 2-3 videos or episodes), editing and production (3-4 hrs), writing and email (2-3 hrs), community engagement (1-2 hrs), distribution and repurposing (1-2 hrs). The key is batching: record 3-4 videos in one day, edit throughout the week, repurpose into short-form clips automatically. Do not try to create content daily alongside client work.",
       "risk_profile": "Moderate risk, primarily time investment. You're building a media asset that takes 6-18 months to generate meaningful returns while maintaining your service income. The risk is creator burnout: producing content for clients all day then producing content for yourself at night. Mitigation: treat your content day as sacred (block it in your calendar like a client), start with one platform only, and repurpose aggressively rather than creating net-new content for each channel. If you stop after 3 months because it feels slow, you've invested 150+ hours with nothing to show. Commit to 12 months minimum.",
       "failure_patterns": [
@@ -738,15 +911,57 @@
         "Competing on templates alone. The SMM template market is flooded (Canva, Notion, Google Sheets templates are everywhere for free). Your unique value is the STRATEGY and EXPERIENCE behind the templates, packaged as a course or guided program."
       ],
       "acquisition": "Launch to your email list and community first. Run a free 5-day challenge or masterclass series leading up to open enrollment. Use scarcity (enrollment window, early bird pricing, limited cohort size). Post-launch, sell via evergreen webinar funnels and YouTube content that naturally leads to the product. Student testimonials and transformation stories become your best marketing. Vanessa Lau's $8M in revenue came primarily from her YouTube -> email -> course pipeline.",
+      "acquisition_actions": [
+        {
+          "text": "Launch to email list and community first with enrollment window",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Run a free 5-day challenge or masterclass leading to open enrollment",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Use scarcity (early bird pricing, limited cohort size) in launches",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up evergreen webinar funnel for post-launch sales",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Collect student testimonials and transformation stories after each cohort",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "Template packs: $27-55 (Notion templates, content calendar spreadsheets, caption formula guides). Mini-courses: $97-197 (specific skill: 'Instagram Reels Mastery', 'Client Onboarding System'). Flagship course: $497-997 one-time or $297/month for 3-4 months (comprehensive SMM business building). Membership/community: $29-97/month (ongoing access to templates, training updates, group coaching). Course + community bundle: $997-1,997/year. Live cohort premium: 2-3x self-paced price for direct access and accountability.",
       "unit_economics": {
         "unit": "course sale",
-        "price_range": [497, 997],
-        "capacity_range": [1, 1],
+        "price_range": [
+          497,
+          997
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (5 sales/mo)", "per_year": 60 },
-          { "label": "Part-time (15 sales/mo)", "per_year": 180 },
-          { "label": "Full-time (30 sales/mo)", "per_year": 360 }
+          {
+            "label": "Side hustle (5 sales/mo)",
+            "per_year": 60
+          },
+          {
+            "label": "Part-time (15 sales/mo)",
+            "per_year": 180
+          },
+          {
+            "label": "Full-time (30 sales/mo)",
+            "per_year": 360
+          }
         ]
       },
       "unique_to_career": "SMM digital products have a built-in obsolescence problem that other service careers don't face. Platform algorithms change quarterly, new features launch constantly, and best practices shift rapidly. This means: (1) courses need regular content updates (budget 2-4 hours/month for maintenance), (2) 'evergreen' courses lose credibility fast if screenshots show old interfaces, and (3) membership/community models often work better than one-time courses because ongoing access justifies ongoing updates. The upside is that this constant change creates perpetual demand for education. There's always something new to teach.",
@@ -755,61 +970,61 @@
           "name": "Teachable, Kajabi, or Skool",
           "purpose": "Course hosting, community, payment processing, student management",
           "cost": "$39-149/mo",
-          "when": "Pre-launch \u2014 set up your course platform and test the checkout flow before you announce anything"
+          "when": "Pre-launch — set up your course platform and test the checkout flow before you announce anything"
         },
         {
           "name": "Loom or Tella",
           "purpose": "Screen-recorded course lessons with face overlay",
           "cost": "$15-25/mo",
-          "when": "Course creation \u2014 record lessons showing real tools, real accounts, and real workflows rather than slides"
+          "when": "Course creation — record lessons showing real tools, real accounts, and real workflows rather than slides"
         },
         {
           "name": "Gumroad or Lemonsqueezy",
           "purpose": "Sell template packs and low-ticket digital products with zero setup friction",
           "cost": "Free (10% transaction fee) or $10/mo (5% fee)",
-          "when": "First product \u2014 sell your $27-55 template pack before investing in a full course platform"
+          "when": "First product — sell your $27-55 template pack before investing in a full course platform"
         },
         {
           "name": "Deadline Funnel",
           "purpose": "Authentic evergreen countdown timers for course enrollment scarcity",
           "cost": "$49-99/mo",
-          "when": "Post-launch \u2014 convert your live launch into an evergreen funnel with real deadline-driven urgency"
+          "when": "Post-launch — convert your live launch into an evergreen funnel with real deadline-driven urgency"
         },
         {
           "name": "Testimonial.to or Senja",
           "purpose": "Collect and display video/text testimonials from students and clients",
           "cost": "$20-50/mo",
-          "when": "Beta cohort \u2014 collect student transformation stories immediately, they become your best marketing asset"
+          "when": "Beta cohort — collect student transformation stories immediately, they become your best marketing asset"
         }
       ],
       "education": [
         {
-          "name": "Vanessa Lau \u2014 BOSSGRAM Academy (study as a business model)",
+          "name": "Vanessa Lau — BOSSGRAM Academy (study as a business model)",
           "type": "case study",
           "cost": "$997/year (or study free content about her launch process)",
           "time": "Ongoing",
           "note": "Study HOW she sells, not just what she teaches. Her launch sequences, webinar structure, and pricing evolution are a masterclass in course business building"
         },
         {
-          "name": "Amy Porterfield \u2014 Digital Course Academy",
+          "name": "Amy Porterfield — Digital Course Academy",
           "type": "course",
           "cost": "$997-2,000",
           "time": "12 weeks",
           "note": "Gold standard for course creation methodology. Not SMM-specific but the launch and funnel frameworks translate directly"
         },
         {
-          "name": "Pat Flynn \u2014 Smart Passive Income (Podcast + YouTube)",
+          "name": "Pat Flynn — Smart Passive Income (Podcast + YouTube)",
           "type": "free content",
           "cost": "Free",
           "time": "Ongoing",
           "note": "Honest, long-running documentation of building a digital product business. Good for realistic expectations on timeline and revenue"
         },
         {
-          "name": "Latasha James \u2014 course ecosystem (study as a business model)",
+          "name": "Latasha James — course ecosystem (study as a business model)",
           "type": "case study",
           "cost": "$55-497 across products",
           "time": "Study the product ladder structure",
-          "note": "Best example of a working SMM product ladder: $55 toolbox \u2192 $97 roadmap \u2192 $497 accelerator. Study the pricing and positioning between tiers"
+          "note": "Best example of a working SMM product ladder: $55 toolbox → $97 roadmap → $497 accelerator. Study the pricing and positioning between tiers"
         }
       ],
       "startup_costs": "$150-500/month. Course platform ($39-149), sales page tools ($0-49), email marketing upgrade ($30-50), testimonial collection ($20-50), payment processing (transaction fees). Plus one-time costs: screen recording setup ($50-100 for good mic + lighting if not already owned), course outline and curriculum design (10-20 hours of your time). The biggest hidden cost is the 40-80 hours to create a flagship course. Price that into your launch revenue target.",
@@ -899,15 +1114,57 @@
         "Neglecting your digital product and content arm when scaling the agency. The courses and content are your lead generation engine. Agencies that stop producing educational content see their inbound pipeline dry up within 6-12 months."
       ],
       "acquisition": "At the agency level, your content and digital products are the top of the funnel. Prospects discover you through YouTube/podcast content, buy a course or template pack, then inquire about done-for-you services when they realize they'd rather hire someone than do it themselves. Add cold email outreach with case studies (use Instantly or Lemlist), LinkedIn prospecting targeting marketing directors at mid-size companies, and a formal referral program (10-15% of first month's retainer to referrers). Consider hiring a dedicated salesperson when you hit $15-20K/month in agency revenue so you can focus on operations and quality.",
+      "acquisition_actions": [
+        {
+          "text": "Publish YouTube/podcast content to attract inbound agency leads",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Set up cold email outreach with case studies via Instantly or Lemlist",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Prospect marketing directors on LinkedIn at mid-size companies",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Create formal referral program (10-15% of first month to referrers)",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Consider hiring a salesperson when hitting $15-20K/mo agency revenue",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Agency packages: Starter ($1,500-2,500/mo for 1-2 platforms, basic content), Growth ($3,000-5,000/mo for 3 platforms, video content, community management), Enterprise ($5,000-10,000+/mo for full-service multi-platform with strategy, paid social, influencer coordination). Charge 2-3x what you'd charge as a solo freelancer because the client gets team redundancy (no single point of failure), faster turnaround, and broader platform coverage. Add-on services at agency level: paid ad management (15-20% of ad spend or $1,000-3,000/mo minimum), influencer campaign management ($2,000-5,000 per campaign), social media crisis management ($200-500/hr retainer).",
       "unit_economics": {
         "unit": "agency client retainer",
-        "price_range": [3000, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          3000,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small agency (5 clients)", "per_year": 60 },
-          { "label": "Mid agency (10 clients)", "per_year": 120 },
-          { "label": "Full agency (20 clients)", "per_year": 240 }
+          {
+            "label": "Small agency (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Mid agency (10 clients)",
+            "per_year": 120
+          },
+          {
+            "label": "Full agency (20 clients)",
+            "per_year": 240
+          }
         ]
       },
       "unique_to_career": "SMM agencies face a unique challenge: social media content requires brand voice consistency that's harder to maintain across a team than other deliverables. A client can tell when their 'voice' changes from one content creator to another. The solution is extensive brand voice documentation (tone, vocabulary, emoji usage, caption structure) and a review process where the strategist ensures consistency. The other unique factor is that AI tools are compressing the production layer. One AI-augmented content creator in 2026 produces what 2-3 people produced in 2023 (caption writing, image generation, hashtag research, scheduling). This means SMM agencies can run leaner teams but need to position on strategy and community management, not just content volume, to justify their pricing.",
@@ -916,37 +1173,37 @@
           "name": "Sprout Social or Hootsuite Business",
           "purpose": "Enterprise-grade scheduling, social listening, team collaboration, unified inbox",
           "cost": "$99-249/seat/mo",
-          "when": "Agency launch \u2014 the team needs one platform for all client accounts with role-based permissions and approval workflows"
+          "when": "Agency launch — the team needs one platform for all client accounts with role-based permissions and approval workflows"
         },
         {
           "name": "Asana or ClickUp (Team plan)",
           "purpose": "Project management across team members, clients, and deliverables",
           "cost": "$11-19/user/mo",
-          "when": "Hire 1 \u2014 coordinate content pipelines, approval deadlines, and team capacity across all accounts"
+          "when": "Hire 1 — coordinate content pipelines, approval deadlines, and team capacity across all accounts"
         },
         {
           "name": "AgencyAnalytics (Agency plan)",
           "purpose": "White-label dashboards, automated reports, multi-client management",
           "cost": "$18-25/client campaign/mo (volume discounts)",
-          "when": "Client 5+ \u2014 automate reporting across all accounts so your team isn't building manual reports"
+          "when": "Client 5+ — automate reporting across all accounts so your team isn't building manual reports"
         },
         {
           "name": "Slack (Pro) or Teams",
           "purpose": "Internal team communication + client channels with organized context",
           "cost": "$8/user/mo",
-          "when": "Hire 1 \u2014 separate client communication from team communication with dedicated channels"
+          "when": "Hire 1 — separate client communication from team communication with dedicated channels"
         },
         {
           "name": "Gusto or Deel",
           "purpose": "Contractor payments, tax documents, compliance for remote team",
           "cost": "$6-49/contractor/mo",
-          "when": "Contractor 2+ \u2014 automate payments and tax compliance instead of manual PayPal transfers"
+          "when": "Contractor 2+ — automate payments and tax compliance instead of manual PayPal transfers"
         },
         {
           "name": "Instantly or Lemlist",
           "purpose": "Cold email outreach at scale with personalization and deliverability",
           "cost": "$30-97/mo",
-          "when": "Month 3 of agency \u2014 add outbound pipeline alongside inbound from content when you need predictable lead flow"
+          "when": "Month 3 of agency — add outbound pipeline alongside inbound from content when you need predictable lead flow"
         }
       ],
       "education": [
@@ -958,7 +1215,7 @@
           "note": "Practical agency-specific guide covering hiring, client delivery, pricing at scale, and operations. Written by people who actually run SMM agencies"
         },
         {
-          "name": "Jason Swenk \u2014 Agency Playbook",
+          "name": "Jason Swenk — Agency Playbook",
           "type": "course + podcast",
           "cost": "Free podcast, course $997-5,000",
           "time": "Ongoing",
@@ -979,7 +1236,7 @@
           "note": "Step-by-step SMM agency blueprint covering niching, pricing, hiring, and client acquisition. Good for validating your agency model against industry patterns"
         },
         {
-          "name": "Latasha James \u2014 A Journey Social (study as an agency model)",
+          "name": "Latasha James — A Journey Social (study as an agency model)",
           "type": "case study",
           "cost": "Study publicly available content",
           "time": "Ongoing",

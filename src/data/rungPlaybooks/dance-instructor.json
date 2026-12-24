@@ -122,6 +122,33 @@
         "Quitting your studio job too early. The studio provides stable income, student pipeline, and credibility. The transition to fully independent should happen when your own classes consistently earn more than your studio pay."
       ],
       "acquisition": "Dance communities are relationship-driven. Your first students come from: (1) students at the studio where you currently teach who want more of your style, (2) social media clips that showcase your teaching energy and choreography, (3) word of mouth within the local dance scene. Post consistently on Instagram and TikTok. Dance content is algorithmic gold: short, visual, emotional, shareable. Tag your location. Use trending songs. Film student reactions and progress. One strong clip can fill a class overnight in ways that flyers and ads cannot match.",
+      "acquisition_actions": [
+        {
+          "text": "Invite students from the studio where you currently teach",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Post short choreography clips on Instagram Reels and TikTok",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Tag your location in every social media post",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Film student reactions and progress for social proof",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Use trending songs in your dance clips",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": {
         "drop_in": "$15-25/person per class",
         "monthly_unlimited": "$60-100/month (4 classes/week)",
@@ -131,12 +158,27 @@
       },
       "unit_economics": {
         "unit": "group class",
-        "price_range": [15, 25],
-        "capacity_range": [10, 25],
+        "price_range": [
+          15,
+          25
+        ],
+        "capacity_range": [
+          10,
+          25
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/wk)", "per_year": 104 },
-          { "label": "Part-time (5/wk)", "per_year": 260 },
-          { "label": "Full-time (10/wk)", "per_year": 520 }
+          {
+            "label": "Side hustle (2/wk)",
+            "per_year": 104
+          },
+          {
+            "label": "Part-time (5/wk)",
+            "per_year": 260
+          },
+          {
+            "label": "Full-time (10/wk)",
+            "per_year": 520
+          }
         ]
       },
       "unique_to_career": "Dance has a content advantage no other experience career matches. A yoga instructor's Instagram clip shows a pose. A PT's clip shows an exercise. A dance instructor's clip shows choreography set to trending music that people want to learn and share. This makes social media the primary acquisition channel from rung 1, not just rung 4. Also, pop-up and outdoor classes are viable in dance (parks, rooftops, beach) in ways they are not for most experience careers, keeping overhead near zero while building a following.",
@@ -293,6 +335,38 @@
         "Taking on too many private clients and burning out. Private coaching is higher-margin but physically demanding. Cap at 15-20 private sessions per week. The goal is to transition some of this energy into group programs (rung 3), not to fill every hour with 1:1 work."
       ],
       "acquisition": "Your best coaching clients come from three sources: (1) your existing group class students who want to go deeper, (2) competition dance parents seeking an edge for their child, (3) referrals from other dance teachers who do not offer privates. For competition prep specifically, attend local dance competitions as an audience member, network with parents and studio owners, and offer a free workshop at competition events. Wedding first dance packages are found through wedding planners, venues, and wedding expos. The competition circuit is the single richest source of high-ticket coaching clients in dance.",
+      "acquisition_actions": [
+        {
+          "text": "Upsell existing group class students to private coaching",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend local dance competitions to network with parents",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Offer a free workshop at competition events",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Build referral relationships with other dance teachers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Connect with wedding planners and wedding venues",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Film before-and-after student transformation videos",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": {
         "single_private": "$60-150/hr (general), $80-250/hr (competition prep, ballroom/Latin highest)",
         "competition_prep_package": "$1,500-3,000 for 12-week cycle (12-16 sessions + choreography)",
@@ -303,12 +377,27 @@
       },
       "unit_economics": {
         "unit": "coaching package",
-        "price_range": [1500, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (3/mo)", "per_year": 36 },
-          { "label": "Full-time (6/mo)", "per_year": 72 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (3/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Full-time (6/mo)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "Dance coaching has a revenue stream that no other experience career has: choreography commissions. When you create a competition routine, a showcase piece, or a wedding dance, you are selling intellectual property on top of teaching. This is pure creative work that commands premium pricing. Additionally, the competition circuit creates recurring demand: competition dancers need new routines every season, prep for regionals, nationals, and worlds. This built-in calendar of events drives repeat package purchases in a way that yoga or PT coaching does not naturally produce.",
@@ -465,6 +554,38 @@
         "Trying to run retreats before you have a loyal community. A retreat requires 15-30 committed people willing to travel and pay $1,000+. Build the community through local intensives and online engagement first. Retreats are a rung 3 capstone, not a starting point."
       ],
       "acquisition": "Existing coaching clients and group class students are your first intensive attendees. For touring workshops, partner with studio owners in target cities who handle local promotion in exchange for venue and a revenue share. Social media drives workshop sign-ups more than any other channel in dance: post clips of past workshop energy, student transformations, and choreography highlights. Instagram stories and TikTok behind-the-scenes content create FOMO that fills workshops. For retreats, your email list and existing community are the primary channels. The competition circuit also drives intensive demand: 'Pre-Nationals Boot Camp' sells itself to competition families.",
+      "acquisition_actions": [
+        {
+          "text": "Invite existing coaching clients and group students first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Partner with studio owners in target cities for touring workshops",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post clips of past workshop energy on Instagram stories/TikTok",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post student transformation highlights from workshops",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Email your list about upcoming workshops and retreats",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Market 'Pre-Nationals Boot Camp' to competition families",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": {
         "single_workshop": "$35-75/person for 90-min to 2-hr session",
         "weekend_intensive": "$150-400/person for 2-day program",
@@ -475,12 +596,27 @@
       },
       "unit_economics": {
         "unit": "workshop intensive",
-        "price_range": [35, 75],
-        "capacity_range": [20, 50],
+        "price_range": [
+          35,
+          75
+        ],
+        "capacity_range": [
+          20,
+          50
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Dance intensives have two advantages over yoga/PT group programs: (1) the performance element. Every intensive can culminate in a filmed performance or showcase, which creates shareable content and emotional payoff that a 'yoga retreat' cannot match. (2) the touring model. Dance workshops travel naturally. Studio owners in every city want to bring in guest choreographers. This creates a circuit that scales your reach without overhead. 1MILLION has held workshops in 22 countries. Kyle Hanagami tours with Velocity Dance Convention reaching thousands of young dancers annually. No yoga teacher or PT has an equivalent touring infrastructure.",
@@ -636,6 +772,38 @@
         "Trying to create a viral dance challenge before having an audience. Viral challenges work when you already have reach or when a musician promotes it. Focus on consistent, valuable content first. Virality is a bonus, not a strategy."
       ],
       "acquisition": "Content flips your acquisition from outbound to inbound. Instead of finding students, students find you. Dance content on TikTok and Instagram Reels reaches people who would never walk into your local studio. YouTube tutorials rank in search for years ('how to dance hip hop beginner' gets searched constantly). Your content audience is global, which matters because it feeds the online membership at rung 5. At this stage, your in-person classes, workshops, and touring intensives benefit from content-driven demand. Students travel to attend workshops with creators they follow online.",
+      "acquisition_actions": [
+        {
+          "text": "Post dance tutorials on YouTube for search-driven discovery",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post short-form clips on TikTok and Instagram Reels",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a lead magnet (free class or challenge) for email capture",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Drive content viewers to email signup",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Pitch dancewear brands for sponsorships and deals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "List on STEEZY, CLI Studios as a platform instructor",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": {
         "youtube_ad_revenue": "$0-3 per 1,000 views (often $0 due to music rights claims on dance videos)",
         "brand_sponsorships": "$500-5,000 per video at 10K-100K subscribers, $5,000-50,000+ at 500K+",
@@ -645,12 +813,27 @@
       },
       "unit_economics": {
         "unit": "sponsored video or brand deal",
-        "price_range": [500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/wk)", "per_year": 52 },
-          { "label": "Part-time (3/wk)", "per_year": 156 },
-          { "label": "Full-time (5/wk)", "per_year": 260 }
+          {
+            "label": "Side hustle (1/wk)",
+            "per_year": 52
+          },
+          {
+            "label": "Part-time (3/wk)",
+            "per_year": 156
+          },
+          {
+            "label": "Full-time (5/wk)",
+            "per_year": 260
+          }
         ]
       },
       "unique_to_career": "Dance has the single biggest content advantage of any experience career. Dance is inherently visual, emotional, set to music, and shareable. A dance clip can go viral in ways that a yoga flow, a tutoring explanation, or a PT exercise demonstration simply cannot. TikTok was literally built on dance challenges. This means: (1) the content rung can arrive earlier in the dance ladder than in any other experience career, (2) content and teaching are almost the same activity (film your class, post clips), (3) collaboration with musicians creates unique cross-promotion opportunities, (4) the viral ceiling is orders of magnitude higher than other experience careers. The tradeoff: music rights mean YouTube ad revenue is often $0, so the content rung is about audience building, not direct ad revenue.",
@@ -807,6 +990,28 @@
         "Neglecting the community element. Dance is social. Dancers want to share progress, get feedback, and connect with other dancers. Build community features (challenges, progress sharing, member spotlights, practice partners) into the membership. This is what keeps members beyond the first month."
       ],
       "acquisition": "Your content audience (rung 4) is the primary funnel. Social media followers become email subscribers via free class or challenge. Email subscribers become membership trial users. Trial users who experience a live class and community convert to paying members. Additionally, your in-person workshop and intensive attendees (rung 3) become online members who want to continue learning between live events. The funnel works both ways: online members travel to attend your in-person workshops, and workshop attendees join the online community. This creates a flywheel that STEEZY and 1MILLION both leverage: online platform awareness drives in-person workshop attendance, and vice versa.",
+      "acquisition_actions": [
+        {
+          "text": "Funnel social media followers to email list via free class",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Convert email subscribers to membership trial users",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Convert in-person workshop attendees to online members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Host live classes for online members to drive retention",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": {
         "monthly_membership": "$20-30/month for class library + live weekly classes + community",
         "annual_plan": "$180-300/year (2 months free incentive)",
@@ -816,12 +1021,27 @@
       },
       "unit_economics": {
         "unit": "member per month",
-        "price_range": [20, 30],
-        "capacity_range": [1, 1],
+        "price_range": [
+          20,
+          30
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small community (100 members)", "per_year": 1200 },
-          { "label": "Growing community (500 members)", "per_year": 6000 },
-          { "label": "Scaled community (1000 members)", "per_year": 12000 }
+          {
+            "label": "Small community (100 members)",
+            "per_year": 1200
+          },
+          {
+            "label": "Growing community (500 members)",
+            "per_year": 6000
+          },
+          {
+            "label": "Scaled community (1000 members)",
+            "per_year": 12000
+          }
         ]
       },
       "unique_to_career": "Dance memberships have a retention advantage: dance is a practice, not a destination. Unlike tutoring (where you pass the exam and leave) or PT (where the injury heals), dance practice is lifelong. Members who love dancing will stay for years, not months. Additionally, dance memberships can serve multiple demographics simultaneously: teens learning choreography, adults doing dance fitness, competition dancers drilling technique, and hobbyists learning social dances. This breadth of audience is wider than yoga or PT memberships. The challenge is filming high-quality dance content (you need good mirrors, lighting, sound, and camera angles), but the production investment pays off across hundreds or thousands of members.",
@@ -977,6 +1197,33 @@
         "Pricing too low because you feel unqualified to train other teachers. If you have 5+ years of teaching experience, a proven methodology, and documented student outcomes, your certification has genuine value. The AMA Train the Trainer charges $2,895. Zumba generates billions from their ecosystem. Your specialised method certification at $2,000-5,000 is fair."
       ],
       "acquisition": "Your membership community (rung 5) is the primary source of certification candidates. Members who love your method and want to teach it are your first cohort. Your content audience includes aspiring dance instructors who want to replicate your success. Studio owners looking for structured class formats are institutional buyers. Dance conventions and conferences (Dance Teacher Summit, DancerPalooza, World of Dance) are channels for reaching prospective trainees. Social media content showing certified instructors teaching and succeeding is the strongest long-term marketing. Zumba's model proves the ceiling: $225 certification + $40-50/month network x 100,000+ instructors = billions in ecosystem revenue.",
+      "acquisition_actions": [
+        {
+          "text": "Announce certification to your membership community first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Post content showing certified instructors teaching and succeeding",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pitch studio owners looking for structured class formats",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend dance conventions (Dance Teacher Summit, DancerPalooza)",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Email your list about certification enrolment",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": {
         "individual_certification": "$2,000-5,000 per trainee for 4-8 week training program",
         "instructor_network_monthly": "$40-75/month for new choreography, music, class plans, community",
@@ -987,12 +1234,27 @@
       },
       "unit_economics": {
         "unit": "certification cohort",
-        "price_range": [2000, 5000],
-        "capacity_range": [8, 15],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          8,
+          15
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/yr)", "per_year": 2 },
-          { "label": "Part-time (3/yr)", "per_year": 3 },
-          { "label": "Full-time (4/yr)", "per_year": 4 }
+          {
+            "label": "Side hustle (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Part-time (3/yr)",
+            "per_year": 3
+          },
+          {
+            "label": "Full-time (4/yr)",
+            "per_year": 4
+          }
         ]
       },
       "unique_to_career": "Dance certification has the clearest franchise precedent of any experience career. Zumba built a global empire: $225 certification + $40-50/month instructor network x 100,000+ instructors. 305 Fitness licenses its format to other cities. Jazzercise operates as a franchise model. No yoga certification, PT certification, or tutoring certification has achieved this scale of recurring revenue from an instructor network. The key insight: in dance, the choreography and music refresh constantly (new songs, new moves, new trends), which creates natural demand for ongoing instructor support. Yoga poses do not change. SAT math does not change. But dance trends change every month, which means your certified instructors NEED your monthly content to stay current. This built-in obsolescence of choreography is the engine that drives certification recurring revenue in dance.",

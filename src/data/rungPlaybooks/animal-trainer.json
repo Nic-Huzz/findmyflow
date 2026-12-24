@@ -102,6 +102,53 @@
         "Relying only on word-of-mouth without building a Google presence. Word-of-mouth is powerful, but it is slow. Local SEO compounds. The trainer who ranks #1 for 'dog trainer [city]' gets 3-5x more inbound inquiries than the one at #5."
       ],
       "acquisition": "Local SEO is the primary channel: Google Business Profile, neighbourhood-specific website pages ('dog training in [suburb]'), and 50+ reviews. Vet clinic referrals are the highest-trust channel. Social media (Instagram Reels, TikTok) with before/after transformation videos generates inbound DMs. Local Facebook groups for dog owners in your area. Partnering with groomers, dog walkers, pet stores, and dog daycares for cross-referrals. Free workshops at dog parks or pet stores to demonstrate your method and collect leads. Cost per lead: $25-40 for group classes, $85-120 for board-and-train, but conversion rates are high because pet owners search with strong intent.",
+      "acquisition_actions": [
+        {
+          "text": "Claim and optimise Google Business Profile with photos",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create neighbourhood-specific pages on your website",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Ask every client to leave a Google review after sessions",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Drop off referral cards at 5 local vet clinics",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Post before/after transformation Reels on Instagram weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post before/after transformation clips on TikTok weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Join and post in local dog owner Facebook groups",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Partner with groomers, dog walkers, and pet stores for cross-referrals",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Host a free workshop at a dog park or pet store to collect leads",
+          "frequency": "monthly",
+          "type": "outreach"
+        }
+      ],
       "pricing_benchmarks": {
         "employed_rates": "$12-18/hr at PetSmart/Petco, $15-25/hr at independent facilities",
         "private_session": "$75-150/session (45-60 min), $100-250/session for behaviour specialists",
@@ -112,12 +159,27 @@
       "pricing": "Employed Rates: $12-18/hr at PetSmart/Petco, $15-25/hr at independent facilities. Private Session: $75-150/session (45-60 min), $100-250/session for behaviour specialists. Platform Rates: Rover/Thumbtack: $50-100/session before 15-40% platform commission. Online Session: $30-75/session for virtual consultations (lower overhead, broader reach)",
       "unit_economics": {
         "unit": "private training session",
-        "price_range": [75, 150],
-        "capacity_range": [1, 1],
+        "price_range": [
+          75,
+          150
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (5/wk)", "per_year": 260 },
-          { "label": "Part-time (10/wk)", "per_year": 520 },
-          { "label": "Full-time (20/wk)", "per_year": 1040 }
+          {
+            "label": "Side hustle (5/wk)",
+            "per_year": 260
+          },
+          {
+            "label": "Part-time (10/wk)",
+            "per_year": 520
+          },
+          {
+            "label": "Full-time (20/wk)",
+            "per_year": 1040
+          }
         ]
       },
       "unique_to_career": "Unlike yoga or tutoring, animal training has the before/after video advantage. A reactive dog transformed into a calm companion in 30 days is undeniable visual proof of your skill. No other experience career has this built-in marketing asset. Also unlike tutoring, local SEO is critical because clients search geographically ('dog trainer near me'), not by subject. And unlike yoga, you need zero physical space to start: clients come to you, or you go to their home.",
@@ -187,11 +249,11 @@
       "hours_per_week": "5-15 hrs/week side hustle while employed. 3-5 sessions/week at 1-1.5 hrs each = 5-8 hrs delivery. Add 2-4 hrs for travel between homes, 1-2 hrs for social media/admin, 1-2 hrs for filming and editing clips. Full-time jump at 15-20 sessions/week = 25-35 hrs including travel.",
       "risk_profile": "Very low. You keep your employed position while building private clients on evenings and weekends. Total sunk cost if you quit: $500-2,500 in credential and equipment. No lease, no inventory, no employees. The credential and experience transfer to any future animal-related career. Main risk is opportunity cost of evenings and weekends spent building.",
       "failure_patterns": [
-        "Trainer spent 8 months getting certified (KPA + CPDT-KA) before taking a single private client. By the time they finished, they had no savings left and no pipeline. Got a retail job instead. 'I thought I needed to be fully qualified before charging anyone.' (Pattern: Credential Perfectionism \u2014 using education as a procrastination shield against selling)",
-        "Left PetSmart after 2 years, launched as 'All Animals Welcome' generalist. Posted on Craigslist, got zero inquiries for 3 months. Went back to PetSmart. Meanwhile, a trainer who started the same month but branded as 'Reactive Dog Specialist [City]' was fully booked within 8 weeks. (Pattern: Niche Avoidance \u2014 fear of excluding clients leads to attracting none)",
-        "Built a great Instagram following (2,000 followers in 4 months) but never set up Google Business Profile. Got lots of likes, almost zero bookings. Clients do not book from Instagram likes. They book from 'dog trainer near me' with 50 reviews. (Pattern: Vanity Metrics \u2014 optimising for engagement instead of bookings)",
-        "Charged $40/session to 'be competitive with PetSmart.' Attracted clients who cancelled constantly, didn't do homework, and left bad reviews when their dog didn't magically improve. Burned out in 5 months. 'I thought low prices would get me more clients.' They did. The wrong ones. (Pattern: Race to the Bottom \u2014 low pricing attracts low-commitment clients who produce the worst outcomes)",
-        "Had 10 regular private clients, was making $3K/month on the side. Husband said it was 'just a hobby' because she did not track revenue or file taxes properly. When she wanted to go full-time, she had no financial proof it was viable. Partner vetoed the transition. (Pattern: Invisible Business \u2014 not treating side income as a real business from day one)"
+        "Trainer spent 8 months getting certified (KPA + CPDT-KA) before taking a single private client. By the time they finished, they had no savings left and no pipeline. Got a retail job instead. 'I thought I needed to be fully qualified before charging anyone.' (Pattern: Credential Perfectionism — using education as a procrastination shield against selling)",
+        "Left PetSmart after 2 years, launched as 'All Animals Welcome' generalist. Posted on Craigslist, got zero inquiries for 3 months. Went back to PetSmart. Meanwhile, a trainer who started the same month but branded as 'Reactive Dog Specialist [City]' was fully booked within 8 weeks. (Pattern: Niche Avoidance — fear of excluding clients leads to attracting none)",
+        "Built a great Instagram following (2,000 followers in 4 months) but never set up Google Business Profile. Got lots of likes, almost zero bookings. Clients do not book from Instagram likes. They book from 'dog trainer near me' with 50 reviews. (Pattern: Vanity Metrics — optimising for engagement instead of bookings)",
+        "Charged $40/session to 'be competitive with PetSmart.' Attracted clients who cancelled constantly, didn't do homework, and left bad reviews when their dog didn't magically improve. Burned out in 5 months. 'I thought low prices would get me more clients.' They did. The wrong ones. (Pattern: Race to the Bottom — low pricing attracts low-commitment clients who produce the worst outcomes)",
+        "Had 10 regular private clients, was making $3K/month on the side. Husband said it was 'just a hobby' because she did not track revenue or file taxes properly. When she wanted to go full-time, she had no financial proof it was viable. Partner vetoed the transition. (Pattern: Invisible Business — not treating side income as a real business from day one)"
       ],
       "cumulative_months": {
         "low": 3,
@@ -261,6 +323,43 @@
         "Trying to serve every type of animal or behaviour issue simultaneously. The trainer who offers 'Reactive Dog Reset Program' earns 3x more than the one who offers 'general dog training.' Specialised packages command premium prices."
       ],
       "acquisition": "Your best package clients come from per-session clients who saw results and want the full transformation. Vet referrals become even more valuable here: vets refer behaviour cases that need structured intervention, not one-off sessions. Before/after video portfolios on Instagram and TikTok sell packages without you pitching. Google Ads for '[city] board and train' and '[city] reactive dog training' have strong buyer intent (lead cost $85-120 for board-and-train, but $2,000+ per client justifies it). School partnerships equivalent: partner with puppy adoption events, shelters, and breed-specific rescue groups for warm leads.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch packages to existing per-session clients who saw results",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask vets to refer behaviour cases needing structured intervention",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post before/after video portfolio on Instagram and TikTok",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Run Google Ads for '[city] board and train' keywords",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Run Google Ads for '[city] reactive dog training' keywords",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Partner with puppy adoption events and shelters for warm leads",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Partner with breed-specific rescue groups for referrals",
+          "frequency": "setup",
+          "type": "relationship"
+        }
+      ],
       "pricing_benchmarks": {
         "basic_package": "$400-800 for 4-6 session puppy basics or obedience program",
         "behaviour_package": "$800-1,500 for 6-10 session reactive/aggressive dog program",
@@ -272,12 +371,27 @@
       "pricing": "Basic Package: $400-800 for 4-6 session puppy basics or obedience program. Behaviour Package: $800-1,500 for 6-10 session reactive/aggressive dog program. Board And Train: $1,500-5,000 suburban, $2,500-8,000 urban, for 2-6 week programs. Premium Package: $2,000-4,000 for comprehensive behaviour modification with follow-up. Monthly Retainer: $300-600/month for ongoing weekly sessions with homework support",
       "unit_economics": {
         "unit": "training package",
-        "price_range": [400, 1500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          400,
+          1500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (3/mo)", "per_year": 36 },
-          { "label": "Part-time (6/mo)", "per_year": 72 },
-          { "label": "Full-time (10/mo)", "per_year": 120 }
+          {
+            "label": "Side hustle (3/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Part-time (6/mo)",
+            "per_year": 72
+          },
+          {
+            "label": "Full-time (10/mo)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "Board-and-train is the unique high-ticket model that does not exist in tutoring, yoga, or any other experience career. The animal stays with you full-time for 2-6 weeks. This creates natural scarcity (you can only board 2-4 dogs at once), justifies premium pricing ($1,500-8,000), and produces the most dramatic before/after transformations for your portfolio. Additionally, the external deadline in animal training is behaviour urgency ('my dog bit someone' or 'we have a baby coming in 3 months'), which creates natural buyer urgency without you needing to manufacture it.",
@@ -308,7 +422,7 @@
         },
         {
           "name": "Board-and-train facility setup",
-          "purpose": "Dedicated space or room in your home with crate, exercise pen, cameras. Wyze cameras let owners watch their dog remotely \u2014 massive trust builder.",
+          "purpose": "Dedicated space or room in your home with crate, exercise pen, cameras. Wyze cameras let owners watch their dog remotely — massive trust builder.",
           "cost": "$200-1,000 (crates, pens, cameras, cleaning supplies)",
           "when": "When launching board-and-train offer"
         },
@@ -354,11 +468,11 @@
       "hours_per_week": "25-40 hrs/week full-time. 15-20 package sessions/week at 1-1.5 hrs = 20-30 hrs delivery + travel. Board-and-train adds daily care hours (feeding, exercise, training) = 2-4 hrs/day per dog boarded. Admin, marketing, and content: 5-8 hrs/week. This is the rung where most trainers hit a time ceiling and realise they cannot scale by adding more sessions.",
       "risk_profile": "Moderate. You are now full-time with no employer safety net. If you lose 3-4 package clients simultaneously, monthly income drops 30-50%. Board-and-train adds liability risk: a dog could escape, fight, or get injured in your care. Liability insurance ($400-800/year) is not optional. Financial exposure if everything stops: 1-2 months of living expenses before pipeline recovers. The credential, case studies, and Google reviews you built are permanent assets.",
       "failure_patterns": [
-        "Trainer launched board-and-train from her apartment without proper setup. Second dog she boarded chewed through a door frame and escaped into the hallway. Owner threatened to sue. She shut down B&T permanently and went back to sessions only. 'I thought I could just keep them in my spare room.' (Pattern: Underestimating Boarding Infrastructure \u2014 board-and-train requires purpose-built space, not an afterthought)",
-        "Sold 6-session puppy packages at $350 (less per session than her drop-in rate of $75). Clients loved the deal but she was earning less per hour than before. Worked more, earned less, burned out. 'I thought packages were supposed to be discounted.' (Pattern: Discount Packaging \u2014 pricing packages lower than drop-in rate instead of higher destroys the entire economics)",
-        "Had 15 private clients, launched packages, but let old clients keep booking single sessions. Never transitioned them. After 6 months, 60% of revenue was still per-session. Too busy to market packages to new clients. Stuck in the worst of both worlds. (Pattern: Transition Paralysis \u2014 cannot say no to existing session clients to make room for package clients)",
-        "Completed a reactive dog board-and-train, dog performed beautifully at handover. Owner texted 3 weeks later: dog back to old behaviour. No follow-up protocol existed. Owner left a 1-star Google review. 'Your training didn't stick.' Three more bad reviews from B&T clients killed her pipeline. (Pattern: No Handover System \u2014 selling a transformation without teaching the owner how to maintain it)",
-        "Trainer tried to run puppy packages, reactive dog B&T, agility prep, and service dog foundation all at the same time. Quality dropped across the board. Never built a reputation in any one area. Meanwhile, a competitor who only did reactive dogs had a 6-week waitlist. (Pattern: Generalist Trap at Scale \u2014 the same niche-avoidance from Rung 0 becomes fatal at Rung 1 because packages require depth, not breadth)"
+        "Trainer launched board-and-train from her apartment without proper setup. Second dog she boarded chewed through a door frame and escaped into the hallway. Owner threatened to sue. She shut down B&T permanently and went back to sessions only. 'I thought I could just keep them in my spare room.' (Pattern: Underestimating Boarding Infrastructure — board-and-train requires purpose-built space, not an afterthought)",
+        "Sold 6-session puppy packages at $350 (less per session than her drop-in rate of $75). Clients loved the deal but she was earning less per hour than before. Worked more, earned less, burned out. 'I thought packages were supposed to be discounted.' (Pattern: Discount Packaging — pricing packages lower than drop-in rate instead of higher destroys the entire economics)",
+        "Had 15 private clients, launched packages, but let old clients keep booking single sessions. Never transitioned them. After 6 months, 60% of revenue was still per-session. Too busy to market packages to new clients. Stuck in the worst of both worlds. (Pattern: Transition Paralysis — cannot say no to existing session clients to make room for package clients)",
+        "Completed a reactive dog board-and-train, dog performed beautifully at handover. Owner texted 3 weeks later: dog back to old behaviour. No follow-up protocol existed. Owner left a 1-star Google review. 'Your training didn't stick.' Three more bad reviews from B&T clients killed her pipeline. (Pattern: No Handover System — selling a transformation without teaching the owner how to maintain it)",
+        "Trainer tried to run puppy packages, reactive dog B&T, agility prep, and service dog foundation all at the same time. Quality dropped across the board. Never built a reputation in any one area. Meanwhile, a competitor who only did reactive dogs had a 6-week waitlist. (Pattern: Generalist Trap at Scale — the same niche-avoidance from Rung 0 becomes fatal at Rung 1 because packages require depth, not breadth)"
       ],
       "cumulative_months": {
         "low": 6,
@@ -428,6 +542,43 @@
         "Running one cohort and stopping. Group classes need repetition to refine. The third cohort is always dramatically better than the first. Commit to at least 4-6 runs before evaluating."
       ],
       "acquisition": "Existing private clients are your first group members: 'I am running a Puppy School starting January 15. Would you like to refer any friends with new puppies?' The free Puppy Social Hour converts leads at 20-30%. Vet clinics become a major referral channel: they see new puppy owners every day and can recommend your group class by name. Local SEO pages for 'puppy class [city]' and 'dog training classes [city]' capture search intent. Social media: film 30-second clips of group class highlights (dogs learning together, owners laughing, graduation day) and post as Reels/TikToks. Partner with shelters and rescue organisations to offer discounted 'New Adopter' classes, which builds goodwill and fills seats.",
+      "acquisition_actions": [
+        {
+          "text": "Invite existing private clients to your first group class",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask clients to refer friends with new puppies",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Host a free Puppy Social Hour to convert leads (20-30% rate)",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask vet clinics to recommend your group class by name",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Create local SEO pages for 'puppy class [city]'",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Film 30-second group class highlight Reels/TikToks",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Partner with shelters for discounted 'New Adopter' classes",
+          "frequency": "setup",
+          "type": "relationship"
+        }
+      ],
       "pricing_benchmarks": {
         "puppy_class_per_dog": "$150-300 per dog for 6-week program (6-8 dogs per class)",
         "obedience_class": "$200-400 per dog for 6-8 week intermediate/advanced program",
@@ -440,12 +591,27 @@
       "pricing": "Puppy Class Per Dog: $150-300 per dog for 6-week program (6-8 dogs per class). Obedience Class: $200-400 per dog for 6-8 week intermediate/advanced program. Agility Intro: $150-250 per dog for 6-week agility foundations. Workshop Intensive: $50-100 per dog for single-day workshop (recall clinic, loose-leash walking). Cohort Total Revenue: $1,200-3,200 per cohort of 6-8 dogs. Comparison To Private: Revenue per teaching hour: group = 3-5x higher than private sessions",
       "unit_economics": {
         "unit": "group class cohort",
-        "price_range": [150, 300],
-        "capacity_range": [6, 8],
+        "price_range": [
+          150,
+          300
+        ],
+        "capacity_range": [
+          6,
+          8
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (4/mo)", "per_year": 48 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Unlike yoga or tutoring group classes, dog training group classes include a live, unpredictable animal. This means: (1) class size must be smaller (6-8 vs 15-30 for yoga), (2) safety screening is mandatory, (3) the socialisation component IS part of the product (dogs learn to behave around other dogs, which cannot happen in private sessions), and (4) the visual spectacle of 6-8 dogs learning together creates compelling social media content. The puppy pipeline ensures consistent demand: new puppies need training every single month, year-round. No yoga studio or tutoring centre has this built-in demand renewal.",
@@ -515,10 +681,10 @@
       "hours_per_week": "30-45 hrs/week. Group classes: 4-6 cohorts/week at 1-1.5 hrs each = 6-9 hrs delivery. Private packages continue: 10-15 sessions/week = 12-18 hrs. Free lead generation events: 2-4 hrs/month. Admin, cohort management, email marketing: 5-8 hrs/week. Class prep and venue setup: 2-3 hrs/week. This is the rung where you start needing an assistant for admin or class setup.",
       "risk_profile": "Moderate. Venue commitment is the main new risk: a 6-month lease at $500/mo = $3,000 exposure if classes don't fill. Dog-on-dog incident in class creates liability and reputation risk (one bad incident can shut down group classes permanently). Seasonal demand fluctuation: January-February and May-June are busy; August and November are slow. If you rely solely on group classes, slow months hit hard. Mitigation: keep running private packages and board-and-train alongside group classes so no single revenue stream dominates.",
       "failure_patterns": [
-        "Trainer rented a beautiful indoor space at $1,200/month, launched a Puppy School, got 3 dogs in the first cohort. Revenue: $600. Rent: $1,200. Kept the space for 4 months hoping it would fill. Lost $2,400 before giving up the lease. 'I thought the space would sell itself.' (Pattern: Premature Overhead \u2014 signing a venue lease before proving demand with outdoor or borrowed-space cohorts first)",
-        "Ran a group class with 10 dogs, one of which was dog-reactive (owner lied on intake form). Reactive dog lunged at a puppy in class, puppy yelped, owner screamed, 4 families left and demanded refunds. One left a public 1-star review describing the incident. 'I trusted the intake form.' (Pattern: Insufficient Screening \u2014 written intake forms do not catch liars. A 5-minute phone call or in-person eval does)",
-        "Launched 3 different class types simultaneously: Puppy School, Advanced Obedience, and Agility Intro. Each got 2-3 dogs. None were profitable. Could not sustain the energy to market and run three half-empty classes. Shut all three down after 2 months. Meanwhile, a competitor ran ONE Puppy School program relentlessly and had a waitlist. (Pattern: Class Proliferation \u2014 launching multiple programs before one is proven and full)",
-        "Ran excellent group classes but never collected emails or ran follow-up marketing. Each cohort ended and those families disappeared. Had to find 6-8 entirely new dogs every 6 weeks. Zero compounding. The trainer next suburb over ran a free Puppy Social once a month and had a permanent waitlist. (Pattern: No Flywheel \u2014 treating each cohort as a one-off instead of building a lead generation engine that feeds the next cohort)"
+        "Trainer rented a beautiful indoor space at $1,200/month, launched a Puppy School, got 3 dogs in the first cohort. Revenue: $600. Rent: $1,200. Kept the space for 4 months hoping it would fill. Lost $2,400 before giving up the lease. 'I thought the space would sell itself.' (Pattern: Premature Overhead — signing a venue lease before proving demand with outdoor or borrowed-space cohorts first)",
+        "Ran a group class with 10 dogs, one of which was dog-reactive (owner lied on intake form). Reactive dog lunged at a puppy in class, puppy yelped, owner screamed, 4 families left and demanded refunds. One left a public 1-star review describing the incident. 'I trusted the intake form.' (Pattern: Insufficient Screening — written intake forms do not catch liars. A 5-minute phone call or in-person eval does)",
+        "Launched 3 different class types simultaneously: Puppy School, Advanced Obedience, and Agility Intro. Each got 2-3 dogs. None were profitable. Could not sustain the energy to market and run three half-empty classes. Shut all three down after 2 months. Meanwhile, a competitor ran ONE Puppy School program relentlessly and had a waitlist. (Pattern: Class Proliferation — launching multiple programs before one is proven and full)",
+        "Ran excellent group classes but never collected emails or ran follow-up marketing. Each cohort ended and those families disappeared. Had to find 6-8 entirely new dogs every 6 weeks. Zero compounding. The trainer next suburb over ran a free Puppy Social once a month and had a permanent waitlist. (Pattern: No Flywheel — treating each cohort as a one-off instead of building a lead generation engine that feeds the next cohort)"
       ],
       "cumulative_months": {
         "low": 8,
@@ -588,6 +754,28 @@
         "Only posting polished tutorial content. The raw, authentic moments (the dog that did not listen, the frustrated owner who broke through, the emotional graduation) outperform polished tutorials on social media. Show the real work."
       ],
       "acquisition": "Content shifts your acquisition from outbound (finding clients) to inbound (clients finding you). YouTube SEO is especially powerful for dog training: owners literally search 'how to stop my dog from [behaviour]' and find your videos. The email list from lead magnets becomes the core asset. At this stage, your in-person services continue to generate revenue while your content builds an audience that feeds all higher rungs. Brand partnerships become viable: pet food, toy, and equipment companies sponsor dog training creators at 10K+ subscribers.",
+      "acquisition_actions": [
+        {
+          "text": "Optimise YouTube videos for '[behaviour] dog training' searches",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a lead magnet (free Puppy Survival Guide) for email capture",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Add email signup CTA to every video",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Pitch pet food and equipment companies for sponsorships at 10K+ subs",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing_benchmarks": {
         "youtube_ad_revenue": "$3-8 per 1,000 views for dog training content (pet niche CPM is mid-range)",
         "sponsorships": "$500-5,000 per video at 10K-100K subscribers from pet brands",
@@ -599,12 +787,27 @@
       "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for dog training content (pet niche CPM is mid-range). Sponsorships: $500-5,000 per video at 10K-100K subscribers from pet brands. Affiliate Income: $500-3,000/month from recommended training tools, treats, leashes, harnesses. Lead Generation Value: Each email subscriber is worth $1-5/month in future course, membership, and program sales. Content As Leverage: Content is not the revenue. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible. McCann Dogs: 90% of $2.4M revenue comes through YouTube, not FROM YouTube ads.",
       "unit_economics": {
         "unit": "youtube video",
-        "price_range": [500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/wk)", "per_year": 52 },
-          { "label": "Part-time (2/wk)", "per_year": 104 },
-          { "label": "Full-time (3/wk)", "per_year": 156 }
+          {
+            "label": "Side hustle (1/wk)",
+            "per_year": 52
+          },
+          {
+            "label": "Part-time (2/wk)",
+            "per_year": 104
+          },
+          {
+            "label": "Full-time (3/wk)",
+            "per_year": 156
+          }
         ]
       },
       "unique_to_career": "Dog training has two massive content advantages over other experience careers. First, dogs are inherently entertaining and emotionally engaging. A dog learning a trick or overcoming fear generates views that a tutoring session or yoga flow cannot match. Pet content is one of the most-watched categories on every platform. Second, the before/after transformation is the most shareable content format. Reactive dog Day 1 vs Day 30 is an undeniable visual story. No yoga instructor or tutor has this built-in viral mechanic. This means dog trainers can build content audiences faster than most other experience careers.",
@@ -680,10 +883,10 @@
       "hours_per_week": "35-50 hrs/week. In-person services continue: 20-30 hrs/week (keep the revenue flowing). Content creation: 8-15 hrs/week (1-2 videos/week at 3-5 hrs each including filming, editing, thumbnails, descriptions). Social media management: 3-5 hrs/week (repurposing long-form into Reels/TikTok). Email marketing: 1-2 hrs/week. This is the hardest rung for time because you are running two businesses simultaneously: service delivery and content creation.",
       "risk_profile": "Low financial risk, high time risk. No significant capital required. The risk is spending 6-12 months creating content that gets zero traction. YouTube growth is slow for education channels (100-500 subscribers in first 6 months is normal). If you stop creating after 3 months because 'it's not working,' you lose those 3 months of effort with nothing to show. The content itself has near-zero resale value. But if you persist, the content compounds: a good training video gets views for years. McCann Dogs' earliest videos still generate leads today.",
       "failure_patterns": [
-        "Trainer quit her in-person clients to 'focus on content full-time.' Revenue went to zero. YouTube ad revenue after 6 months: $47/month. Couldn't pay rent. Went back to employed work at a facility. 'I thought the content would replace my income faster.' (Pattern: Premature Content Jump \u2014 stopping service income before content income exists. Content takes 12-24 months to generate meaningful revenue)",
-        "Published 50 videos in 6 months. Generic titles: 'Dog Training Session with Max', 'Training Update Week 12', 'Working with a Reactive Dog.' Zero search traffic because nobody searches for those phrases. Meanwhile, a trainer who published 20 videos with titles like 'How to Stop Your Puppy Biting Your Hands in 3 Days' had 50K subscribers. (Pattern: Creating for Yourself, Not for Search \u2014 making content you want to make instead of content people are searching for)",
-        "Built a YouTube channel to 5,000 subscribers, but never created a lead magnet or collected emails. YouTube algorithm changed, views dropped 60% overnight. No email list to fall back on. Had to rebuild reach from scratch. 'I thought my subscriber count was my audience.' (Pattern: Platform Dependency \u2014 building on rented land without owning a direct audience via email)",
-        "Tried to post on YouTube, TikTok, Instagram, Facebook, and a blog simultaneously. Quality was mediocre everywhere. Each platform got 1 piece of content per week instead of YouTube getting 2-3 strong pieces. None of the platforms hit critical mass. Quit content entirely after 8 months. (Pattern: Platform Sprawl \u2014 spreading attention across 5 platforms instead of mastering one first)"
+        "Trainer quit her in-person clients to 'focus on content full-time.' Revenue went to zero. YouTube ad revenue after 6 months: $47/month. Couldn't pay rent. Went back to employed work at a facility. 'I thought the content would replace my income faster.' (Pattern: Premature Content Jump — stopping service income before content income exists. Content takes 12-24 months to generate meaningful revenue)",
+        "Published 50 videos in 6 months. Generic titles: 'Dog Training Session with Max', 'Training Update Week 12', 'Working with a Reactive Dog.' Zero search traffic because nobody searches for those phrases. Meanwhile, a trainer who published 20 videos with titles like 'How to Stop Your Puppy Biting Your Hands in 3 Days' had 50K subscribers. (Pattern: Creating for Yourself, Not for Search — making content you want to make instead of content people are searching for)",
+        "Built a YouTube channel to 5,000 subscribers, but never created a lead magnet or collected emails. YouTube algorithm changed, views dropped 60% overnight. No email list to fall back on. Had to rebuild reach from scratch. 'I thought my subscriber count was my audience.' (Pattern: Platform Dependency — building on rented land without owning a direct audience via email)",
+        "Tried to post on YouTube, TikTok, Instagram, Facebook, and a blog simultaneously. Quality was mediocre everywhere. Each platform got 1 piece of content per week instead of YouTube getting 2-3 strong pieces. None of the platforms hit critical mass. Quit content entirely after 8 months. (Pattern: Platform Sprawl — spreading attention across 5 platforms instead of mastering one first)"
       ],
       "cumulative_months": {
         "low": 14,
@@ -753,6 +956,23 @@
         "Trying to build the platform yourself. Teachable, Thinkific, Circle, Skool, or Kajabi handle everything. Susan Garrett uses a custom-branded platform; you do not need that at launch. Build your teaching, not your tech."
       ],
       "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers become email subscribers via the free Puppy Survival Guide; email subscribers become course buyers; course buyers upgrade to membership. This is the flywheel. Additionally, existing in-person clients become founding members who provide video submissions and testimonials. The dog training membership market is proven: Fenzi Dog Sports Academy ($3.5-6M), Susan Garrett's ecosystem (Recallers, Home School the Dog, Agility Nation), and McCann Dogs' online programs demonstrate that dog owners will pay for ongoing online training communities.",
+      "acquisition_actions": [
+        {
+          "text": "Announce membership to your email list from YouTube subscribers",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Convert existing in-person clients to founding members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Offer a free Puppy Survival Guide to email list to drive upgrades",
+          "frequency": "monthly",
+          "type": "content"
+        }
+      ],
       "pricing_benchmarks": {
         "self_paced_course": "$97-497 one-time (entry product that feeds the membership)",
         "premium_course": "$297-997 (structured program with community support, e.g. Susan Garrett's Home School the Dog at $297)",
@@ -761,19 +981,34 @@
         "annual_plans": "$247-797/year (offer 2 months free for annual commitment to reduce churn)",
         "revenue_at_scale": "200 members at $67/month = $13,400/month recurring. Fenzi: $3.5-6M/year with 45,000-80,000 subscribers."
       },
-      "unique_vs_other_experience_careers": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy \u2192 obedience \u2192 sport/agility \u2192 tricks \u2192 competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
+      "unique_vs_other_experience_careers": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy → obedience → sport/agility → tricks → competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
       "pricing": "Self Paced Course: $97-497 one-time (entry product that feeds the membership). Premium Course: $297-997 (structured program with community support, e.g. Susan Garrett's Home School the Dog at $297). Membership Tiers: $27-97/month for community + content + live support. Fenzi Model: Bronze $65, Silver $130, Gold $260 per 6-week term (tiered personalisation). Annual Plans: $247-797/year (offer 2 months free for annual commitment to reduce churn). Revenue At Scale: 200 members at $67/month = $13,400/month recurring. Fenzi: $3.5-6M/year with 45,000-80,000 subscribers.",
       "unit_economics": {
         "unit": "member per month",
-        "price_range": [27, 97],
-        "capacity_range": [1, 1],
+        "price_range": [
+          27,
+          97
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small community (100 members)", "per_year": 1200 },
-          { "label": "Growing community (500 members)", "per_year": 6000 },
-          { "label": "Scaled community (2000 members)", "per_year": 24000 }
+          {
+            "label": "Small community (100 members)",
+            "per_year": 1200
+          },
+          {
+            "label": "Growing community (500 members)",
+            "per_year": 6000
+          },
+          {
+            "label": "Scaled community (2000 members)",
+            "per_year": 24000
+          }
         ]
       },
-      "unique_to_career": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy \u2192 obedience \u2192 sport/agility \u2192 tricks \u2192 competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
+      "unique_to_career": "Dog training memberships have a unique advantage: the content is inherently visual and progress is measurable. Members submit videos of their dog performing behaviours, the community cheers progress, and the trainer provides personalised feedback. This video-feedback loop does not exist in tutoring memberships (you cannot film a student doing math) and barely exists in yoga (progress is slower and less visible). Dog training also has natural progression: puppy → obedience → sport/agility → tricks → competition, giving members a reason to stay for years. The 'graduation problem' (members leaving when their dog is trained) is real but solvable through sport, trick, and enrichment content that gives trained dogs new challenges.",
       "tools": [
         {
           "name": "Teachable / Thinkific / Kajabi",
@@ -846,11 +1081,11 @@
       "hours_per_week": "25-40 hrs/week (shifts from delivery to creation). Course content production: 8-15 hrs/week during build phase, dropping to 3-5 hrs/week in maintenance. Live Q&A sessions: 2-4 hrs/week. Community management: 3-5 hrs/week (responding to video submissions, moderating forum, running challenges). Email marketing: 2-3 hrs/week. In-person services continue but reduce: 10-15 hrs/week as online revenue grows. This is the rung where you stop trading time for money and start building recurring income.",
       "risk_profile": "Moderate-high. Course creation requires 40-100 hours of upfront work before any revenue. If launch fails (common for first-timers), that time is lost. Platform costs are $200-400/month running whether you have 10 members or 1,000. Churn is the primary ongoing risk: dog training memberships have natural graduation (dog is trained, owner leaves). Without progressive content (sport, tricks, enrichment), monthly churn can reach 10-15%, meaning you must constantly acquire new members just to stay flat. If you stop creating content and running live sessions, the community dies within 2-3 months.",
       "failure_patterns": [
-        "Trainer spent 4 months building a 60-lesson video course. Priced at $497. Launched to an email list of 300 people. Sold 4 copies ($1,988). Couldn't understand why. The course was excellent but the audience was too small. 'I thought if I built it they would come.' (Pattern: Building Before Audience \u2014 investing months in product creation before building a large enough audience to sell to. Minimum viable audience for a course launch is 1,000+ email subscribers)",
-        "Launched a $47/month membership, got 80 founding members. Pumped out content for 3 months. Month 4, life got busy, missed two live Q&As, posted no new content for 3 weeks. 40 members cancelled. By month 6, down to 25 members and dreading the obligation. Shut it down. 'It felt like a treadmill I couldn't get off.' (Pattern: Membership Burnout \u2014 underestimating the content treadmill of a membership model. Memberships require consistent new content forever, unlike a one-time course)",
-        "Created a 'Complete Dog Training Masterclass' covering puppies, obedience, behaviour, agility, and tricks. 80 hours of content. Too broad to market to anyone specific. 'Who is this for?' was unanswerable. A competitor launched 'Reactive Dog Recovery Program' (10 lessons, $297) and outsold the masterclass 5:1. (Pattern: Scope Creep \u2014 building a comprehensive encyclopedia instead of solving one painful problem for one specific person)",
-        "Had 200 members paying $67/month ($13,400 MRR). Stopped doing in-person training entirely. YouTube posting dropped to once a month. Within 8 months, no new members were joining because the content pipeline that fed the membership had dried up. Membership slowly bled to 60 members. 'I thought the membership would sustain itself.' (Pattern: Cutting the Feed Line \u2014 stopping the content and service work that generates awareness and trust, thinking the membership is self-sustaining. It never is)",
-        "Launched Gold/Silver/Bronze tiers. Gold ($260) included personalised video feedback. Got 15 Gold members. Each submitted 2-3 videos per week. That's 30-45 personalised video reviews per week on top of everything else. Couldn't keep up. Quality dropped. Gold members complained and downgraded to Bronze. 'I didn't do the math on how much time Gold tier would take.' (Pattern: Uncosted Tiers \u2014 pricing personalised feedback without calculating the time cost per member. 15 Gold members at 3 videos each = 45 reviews/week = a full-time job just for one tier)"
+        "Trainer spent 4 months building a 60-lesson video course. Priced at $497. Launched to an email list of 300 people. Sold 4 copies ($1,988). Couldn't understand why. The course was excellent but the audience was too small. 'I thought if I built it they would come.' (Pattern: Building Before Audience — investing months in product creation before building a large enough audience to sell to. Minimum viable audience for a course launch is 1,000+ email subscribers)",
+        "Launched a $47/month membership, got 80 founding members. Pumped out content for 3 months. Month 4, life got busy, missed two live Q&As, posted no new content for 3 weeks. 40 members cancelled. By month 6, down to 25 members and dreading the obligation. Shut it down. 'It felt like a treadmill I couldn't get off.' (Pattern: Membership Burnout — underestimating the content treadmill of a membership model. Memberships require consistent new content forever, unlike a one-time course)",
+        "Created a 'Complete Dog Training Masterclass' covering puppies, obedience, behaviour, agility, and tricks. 80 hours of content. Too broad to market to anyone specific. 'Who is this for?' was unanswerable. A competitor launched 'Reactive Dog Recovery Program' (10 lessons, $297) and outsold the masterclass 5:1. (Pattern: Scope Creep — building a comprehensive encyclopedia instead of solving one painful problem for one specific person)",
+        "Had 200 members paying $67/month ($13,400 MRR). Stopped doing in-person training entirely. YouTube posting dropped to once a month. Within 8 months, no new members were joining because the content pipeline that fed the membership had dried up. Membership slowly bled to 60 members. 'I thought the membership would sustain itself.' (Pattern: Cutting the Feed Line — stopping the content and service work that generates awareness and trust, thinking the membership is self-sustaining. It never is)",
+        "Launched Gold/Silver/Bronze tiers. Gold ($260) included personalised video feedback. Got 15 Gold members. Each submitted 2-3 videos per week. That's 30-45 personalised video reviews per week on top of everything else. Couldn't keep up. Quality dropped. Gold members complained and downgraded to Bronze. 'I didn't do the math on how much time Gold tier would take.' (Pattern: Uncosted Tiers — pricing personalised feedback without calculating the time cost per member. 15 Gold members at 3 videos each = 45 reviews/week = a full-time job just for one tier)"
       ],
       "cumulative_months": {
         "low": 20,
@@ -920,6 +1155,33 @@
         "Ignoring the institutional market. Shelters, veterinary clinics, pet store chains, and dog daycare franchises actively seek proven training curricula. This is often more scalable than individual certifications and creates recurring licensing revenue."
       ],
       "acquisition": "Your membership community (Rung 5) is the primary source of certification candidates. Members who have seen your method work want to learn it professionally. Your content audience includes aspiring dog trainers who want to replicate your success. Additionally, existing professional dog trainers seek continuing education and advanced certifications. Conferences (APDT, IAABC, PPG) and industry publications (The APDT Chronicle, Whole Dog Journal) are channels for reaching professional audiences. Victoria Stilwell's model shows the network effect: certified trainers use her brand, which builds her brand further, which attracts more certification candidates.",
+      "acquisition_actions": [
+        {
+          "text": "Announce certification to your membership community first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Post content showing certified trainers' success stories",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Attend APDT, IAABC, and PPG conferences for professional leads",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish in APDT Chronicle and Whole Dog Journal",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Pitch curriculum licensing to shelters, pet stores, and vet clinics",
+          "frequency": "monthly",
+          "type": "outreach"
+        }
+      ],
       "pricing_benchmarks": {
         "individual_certification": "$2,000-6,600 per trainee (Karen Pryor: $5,600-6,600, plus $999 prerequisite course)",
         "annual_renewal": "$200-500/year for continued certification, updated materials, and network access",
@@ -932,12 +1194,27 @@
       "pricing": "Individual Certification: $2,000-6,600 per trainee (Karen Pryor: $5,600-6,600, plus $999 prerequisite course). Annual Renewal: $200-500/year for continued certification, updated materials, and network access. Franchise Model: $50K-150K startup fee + 6-10% royalty (Tip Top K9 model, $612K avg gross revenue per location). Curriculum Licensing: $5,000-50,000/year per institution (shelters, pet stores, vet clinics). Train The Trainer Cohort: 10 trainees at $4,000 each = $40,000 per cohort, 2-4 cohorts per year. Branded Network: Annual membership fee of $500-2,000 for certified trainers to use your brand and access referral network",
       "unit_economics": {
         "unit": "certification cohort",
-        "price_range": [2000, 6600],
-        "capacity_range": [8, 12],
+        "price_range": [
+          2000,
+          6600
+        ],
+        "capacity_range": [
+          8,
+          12
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/yr)", "per_year": 1 },
-          { "label": "Part-time (2/yr)", "per_year": 2 },
-          { "label": "Full-time (4/yr)", "per_year": 4 }
+          {
+            "label": "Side hustle (1/yr)",
+            "per_year": 1
+          },
+          {
+            "label": "Part-time (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Full-time (4/yr)",
+            "per_year": 4
+          }
         ]
       },
       "unique_to_career": "Dog training certification has two routes that most experience careers lack: (1) the franchise route, where your method becomes a replicable business-in-a-box with physical locations (Tip Top K9: $612K avg gross per location, Bark Busters: 300+ territories, Zoom Room: franchise model). No yoga or tutoring certification has achieved this franchise scale in the US. (2) The branded network route (Victoria Stilwell's VSPDT), where certified trainers use your brand to build their own businesses while paying you annual fees and driving awareness of your name. This creates a self-reinforcing flywheel: more certified trainers = more brand visibility = more certification candidates = more clients for everyone in the network. Karen Pryor's clicker training methodology has influenced an entire generation of trainers, proving that a training philosophy can become an industry standard.",
@@ -1020,11 +1297,11 @@
       "hours_per_week": "30-50 hrs/week but fundamentally different work. Certification cohort delivery: 10-15 hrs/week during active cohorts (teaching, mentoring, evaluating). Business operations: 10-15 hrs/week (marketing, sales, legal, finance). Network management: 5-8 hrs/week (supporting certified trainers, running network events, quality control). Content/thought leadership: 5-10 hrs/week (conference prep, publishing, maintaining industry presence). Direct client training: 0-5 hrs/week (you may keep a small client load for case study development and to stay sharp, but it is no longer your primary income).",
       "risk_profile": "High. This is a business-building rung with significant capital at risk. Legal costs are non-recoverable if the certification does not launch. Reputation risk is amplified: if certified trainers under your brand deliver poor results or harm animals, YOUR brand suffers. Quality control across a distributed network is the hardest operational challenge. Franchise model adds financial liability (FDD compliance, territory disputes, franchisee lawsuits). The 2-3 year timeline to reach 50+ certified trainers means sustained investment before the flywheel spins. If you launch and only certify 5-10 people in the first year, the program may not be financially viable. Mitigation: start with the certification model (lower risk) before considering franchise (higher risk, higher reward).",
       "failure_patterns": [
-        "Trainer built a 'Train the Trainer' program based on her 3 years of private training experience. Charged $2,000. Graduated 8 trainers. Two of them had bad client outcomes (one dog bite incident). Word spread that her certification produced undertrained trainers. Had to shut down the program and rebuild her personal reputation. 'I certified them too soon. I did not have enough experience to know what they did not know.' (Pattern: Premature Certification \u2014 certifying others before you have enough depth to build a truly rigorous program. 100+ successful cases minimum before teaching others)",
-        "Created a beautiful 40-module certification course. Priced at $4,000. Launched to audience of 5,000 email subscribers. Got 3 sign-ups. The problem: aspiring dog trainers earning $15-25/hr do not have $4,000 lying around. Competitor offered a $997 entry course with $3,000 advanced certification after proving competence. Outsold 10:1. (Pattern: Price Barrier Without Ladder \u2014 asking for the full commitment upfront instead of building a pathway where trainees self-select into higher investment as they progress)",
-        "Built a branded trainer network of 25 certified trainers across 3 states. Did not enforce quality standards. Trainer #19 was caught using shock collars on a client's dog while operating under the positive-reinforcement brand. Went viral on local Facebook groups. Entire brand was associated with the incident. 12 trainers left the network. 'I thought the certification itself would ensure quality.' (Pattern: Certification Without Enforcement \u2014 quality control requires ongoing observation, evaluation, and the willingness to revoke certification. Without teeth, the brand is only as strong as its weakest certified trainer)",
-        "Spent $45,000 on franchise legal setup (FDD, attorney, territory mapping). Signed 2 franchisees in year one. Each paid $50K franchise fee. Net: $55K in fees minus $45K in legal = $10K profit for a year of full-time work building the franchise infrastructure. Franchisees struggled to fill classes in their territories. 'The franchise model only works at scale. At 2 locations, it is a money pit.' (Pattern: Premature Franchise Scale \u2014 jumping to the franchise model before proving the business-in-a-box works in multiple markets. Need 3-5 company-owned or pilot locations succeeding before selling franchises)",
-        "Launched a certification and licensing program simultaneously. Sold individual certifications ($3,500 each) AND institutional licenses ($15K/year) to shelters and pet stores. Could not support both. Individual trainees needed hands-on mentoring. Institutional clients needed customised curriculum and account management. Quality suffered in both. Revenue was split. Neither channel hit critical mass. (Pattern: Split Focus \u2014 trying to serve individual and institutional markets simultaneously before either one is proven and self-sustaining)"
+        "Trainer built a 'Train the Trainer' program based on her 3 years of private training experience. Charged $2,000. Graduated 8 trainers. Two of them had bad client outcomes (one dog bite incident). Word spread that her certification produced undertrained trainers. Had to shut down the program and rebuild her personal reputation. 'I certified them too soon. I did not have enough experience to know what they did not know.' (Pattern: Premature Certification — certifying others before you have enough depth to build a truly rigorous program. 100+ successful cases minimum before teaching others)",
+        "Created a beautiful 40-module certification course. Priced at $4,000. Launched to audience of 5,000 email subscribers. Got 3 sign-ups. The problem: aspiring dog trainers earning $15-25/hr do not have $4,000 lying around. Competitor offered a $997 entry course with $3,000 advanced certification after proving competence. Outsold 10:1. (Pattern: Price Barrier Without Ladder — asking for the full commitment upfront instead of building a pathway where trainees self-select into higher investment as they progress)",
+        "Built a branded trainer network of 25 certified trainers across 3 states. Did not enforce quality standards. Trainer #19 was caught using shock collars on a client's dog while operating under the positive-reinforcement brand. Went viral on local Facebook groups. Entire brand was associated with the incident. 12 trainers left the network. 'I thought the certification itself would ensure quality.' (Pattern: Certification Without Enforcement — quality control requires ongoing observation, evaluation, and the willingness to revoke certification. Without teeth, the brand is only as strong as its weakest certified trainer)",
+        "Spent $45,000 on franchise legal setup (FDD, attorney, territory mapping). Signed 2 franchisees in year one. Each paid $50K franchise fee. Net: $55K in fees minus $45K in legal = $10K profit for a year of full-time work building the franchise infrastructure. Franchisees struggled to fill classes in their territories. 'The franchise model only works at scale. At 2 locations, it is a money pit.' (Pattern: Premature Franchise Scale — jumping to the franchise model before proving the business-in-a-box works in multiple markets. Need 3-5 company-owned or pilot locations succeeding before selling franchises)",
+        "Launched a certification and licensing program simultaneously. Sold individual certifications ($3,500 each) AND institutional licenses ($15K/year) to shelters and pet stores. Could not support both. Individual trainees needed hands-on mentoring. Institutional clients needed customised curriculum and account management. Quality suffered in both. Revenue was split. Neither channel hit critical mass. (Pattern: Split Focus — trying to serve individual and institutional markets simultaneously before either one is proven and self-sustaining)"
       ],
       "cumulative_months": {
         "low": 32,

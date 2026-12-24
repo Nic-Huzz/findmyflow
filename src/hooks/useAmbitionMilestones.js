@@ -9,6 +9,7 @@ export default function useAmbitionMilestones(userId) {
   const [locks, setLocks] = useState([])
   const [quests, setQuests] = useState([])
   const [loopScores, setLoopScores] = useState({ position: null, offer: null, flywheel: null })
+  const [launchOutputs, setLaunchOutputs] = useState([])
   const [selectedQuestId, setSelectedQuestIdRaw] = useState(() => {
     try { return localStorage.getItem('ambition_selected_quest') || null } catch { return null }
   })
@@ -70,6 +71,13 @@ export default function useAmbitionMilestones(userId) {
       setLocks([])
     }
 
+    // Fetch business launch outputs (all quests, filtered in component)
+    const { data: lo } = await supabase
+      .from('business_launch_outputs')
+      .select('quest_id, phase, status, output, updated_at')
+      .eq('user_id', userId)
+    setLaunchOutputs(lo || [])
+
     setMilestones(ms || [])
     setLoading(false)
   }, [userId])
@@ -91,10 +99,25 @@ export default function useAmbitionMilestones(userId) {
     const EXPECTED_GLOBALS = 4 // live_well, regulate, be_it, live_there — count matches GLOBAL_TYPES in ambitionService.js
     const missingGlobals = globalTypes.size < EXPECTED_GLOBALS
 
-    if (unseeded.length > 0 || missingGlobals) {
+    // Also check for quests that have career_id but no playbook tasks yet
+    // (career_id was set after milestones were already seeded)
+    const needsPlaybook = quests.filter(q => {
+      if (!q.career_id || unseeded.some(u => u.id === q.id)) return false
+      const questMilestones = milestones.filter(m => m.quest_id === q.id)
+      const getPaidMs = questMilestones.find(m => m.milestone_type === 'get_paid')
+      if (!getPaidMs) return false
+      const hasPbTasks = tasks.some(t => t.milestone_id === getPaidMs.id && t.source === 'playbook')
+      return !hasPbTasks
+    })
+
+    if (unseeded.length > 0 || missingGlobals || needsPlaybook.length > 0) {
       (async () => {
         for (const q of unseeded) {
           await seedMilestonesForQuest(userId, q.id, q.career_id || null)
+        }
+        for (const q of needsPlaybook) {
+          // Re-run seed which upserts milestones and adds playbook tasks
+          await seedMilestonesForQuest(userId, q.id, q.career_id)
         }
         if (missingGlobals) {
           await seedGlobalMilestones(userId)
@@ -105,7 +128,7 @@ export default function useAmbitionMilestones(userId) {
     } else {
       setSeeded(true)
     }
-  }, [userId, quests, milestones, loading, seeded, fetchAll])
+  }, [userId, quests, milestones, tasks, loading, seeded, fetchAll])
 
   // Compute "Branches in range" once on load (auto-track for Live There)
   const branchesComputed = useRef(false)
@@ -116,16 +139,24 @@ export default function useAmbitionMilestones(userId) {
   }, [userId, seeded]) // eslint-disable-line react-hooks/exhaustive-deps
 
   // Fetch loop scores when selected quest changes (seed 0/0/0 on first visit)
+  const seedingRef = useRef(false)
   useEffect(() => {
     if (!userId || !selectedQuestId) {
       setLoopScores({ position: null, offer: null, flywheel: null })
       return
     }
+    let cancelled = false
     ;(async () => {
-      await seedLoopScoresIfNeeded(userId, selectedQuestId)
+      if (!seedingRef.current) {
+        seedingRef.current = true
+        await seedLoopScoresIfNeeded(userId, selectedQuestId)
+        seedingRef.current = false
+      }
+      if (cancelled) return
       const scores = await getLoopScores(userId, selectedQuestId)
-      setLoopScores(scores)
+      if (!cancelled) setLoopScores(scores)
     })()
+    return () => { cancelled = true; seedingRef.current = false }
   }, [userId, selectedQuestId])
 
   // Toggle a setup task (guarded against rapid double-tap)
@@ -179,7 +210,7 @@ export default function useAmbitionMilestones(userId) {
   }, [locks])
 
   return {
-    milestones, tasks, locks, quests, loading, loopScores,
+    milestones, tasks, locks, quests, loading, loopScores, launchOutputs,
     selectedQuestId, setSelectedQuestId,
     getActiveMilestones, getTasksForMilestone, getLocksForMilestone,
     toggleTask: handleToggleTask,

@@ -104,12 +104,27 @@
       "pricing": "E-design packages: $399-800 per room (independent), $159-499 (platform-based). First in-person projects: $1,500-5,000 per room. Home staging consultations: $300-1,500. Vacant staging: $1,500-5,000/month per property. Always quote procurement as a separate line item: either cost-plus (trade cost + 25-35% fee) or retail pricing (sell at list, keep the trade discount as margin). A $30,000 furnishing order at 30% markup generates $9,000 in procurement profit before design fees.",
       "unit_economics": {
         "unit": "room design project",
-        "price_range": [1500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2 rooms/mo)", "per_year": 24 },
-          { "label": "Part-time (5 rooms/mo)", "per_year": 60 },
-          { "label": "Full-time (8 rooms/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2 rooms/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (5 rooms/mo)",
+            "per_year": 60
+          },
+          {
+            "label": "Full-time (8 rooms/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Interior design is the only service career with a built-in resale margin. The trade discount system means you earn on two revenue streams simultaneously: your design expertise and your purchasing power. A designer charging a $5,000 flat fee for a living room redesign who also procures $40,000 in furnishings at 35% markup earns $5,000 + $14,000 = $19,000 from a single project. No other service career has this dual-revenue structure.",
@@ -118,25 +133,25 @@
           "name": "SketchUp Pro",
           "purpose": "3D modelling, space planning, client walk-throughs",
           "cost": "$349/yr",
-          "when": "Before first paid project \u2014 free version works for basic plans"
+          "when": "Before first paid project — free version works for basic plans"
         },
         {
           "name": "Canva Pro",
           "purpose": "Mood boards, client presentations, social content",
           "cost": "$130/yr",
-          "when": "Day one \u2014 fastest way to produce polished mood boards"
+          "when": "Day one — fastest way to produce polished mood boards"
         },
         {
           "name": "Morpholio Board",
           "purpose": "Digital mood boards with auto-sourced pricing and specs",
           "cost": "Free tier / $12/mo pro",
-          "when": "When building e-design packages \u2014 clients love the interactive boards"
+          "when": "When building e-design packages — clients love the interactive boards"
         },
         {
           "name": "Procurist",
-          "purpose": "Trade account aggregator \u2014 apply to 500+ manufacturer programs from one dashboard",
+          "purpose": "Trade account aggregator — apply to 500+ manufacturer programs from one dashboard",
           "cost": "Free for designers",
-          "when": "Before first client \u2014 trade accounts take 2-4 weeks to approve"
+          "when": "Before first client — trade accounts take 2-4 weeks to approve"
         },
         {
           "name": "Floorplanner",
@@ -164,7 +179,7 @@
           "type": "online business course",
           "cost": "$2,000-5,000",
           "time": "Self-paced, ~40 hours",
-          "note": "Best ROI for the business side \u2014 pricing, trade accounts, client management. Galt's designers average 35-50% profit margins."
+          "note": "Best ROI for the business side — pricing, trade accounts, client management. Galt's designers average 35-50% profit margins."
         },
         {
           "name": "Havenly or Decorilla designer application",
@@ -181,21 +196,53 @@
           "note": "Opens the staging revenue stream. Many agents specifically require certified stagers."
         }
       ],
-      "startup_costs": "$2,000-8,000. Includes design software subscriptions ($500-800/yr), portfolio photography ($300-1,000 for first 3 shoots), basic website ($200-500 Squarespace), trade show/market attendance ($500-1,500), and initial staging inventory deposit if pursuing staging ($1,000-3,000). No office required \u2014 most solo designers work from home and meet clients on-site.",
+      "startup_costs": "$2,000-8,000. Includes design software subscriptions ($500-800/yr), portfolio photography ($300-1,000 for first 3 shoots), basic website ($200-500 Squarespace), trade show/market attendance ($500-1,500), and initial staging inventory deposit if pursuing staging ($1,000-3,000). No office required — most solo designers work from home and meet clients on-site.",
       "hours_per_week": "10-20 hours alongside employment. E-design can be done evenings/weekends. In-person client meetings and site visits require daytime flexibility 1-2 days per week. Expect 50-60% of time on non-design tasks (sourcing, procurement, client communication) in the first year.",
-      "risk_profile": "Low-medium. No inventory required unless staging. E-design has near-zero overhead. Biggest financial risk is underpricing and working for free after accounting for sourcing hours. No licensing required for residential decorating in most states (commercial/structural work requires NCIDQ). Revenue is lumpy \u2014 projects come in waves \u2014 so maintain 3 months of expenses as buffer.",
+      "risk_profile": "Low-medium. No inventory required unless staging. E-design has near-zero overhead. Biggest financial risk is underpricing and working for free after accounting for sourcing hours. No licensing required for residential decorating in most states (commercial/structural work requires NCIDQ). Revenue is lumpy — projects come in waves — so maintain 3 months of expenses as buffer.",
       "failure_patterns": [
         "Designer spent 6 months building a $12,000 website and custom brand identity before having a single client. Ran out of savings before landing first project. By the time the site launched, they had no portfolio to put on it. (Pattern: over-investing in brand before revenue)",
         "Charged $75/hr for a full-home project, spent 180 hours over 4 months, earned $13,500 but could have earned $25,000+ on a flat-fee model for the same scope. Client kept adding 'quick questions' that ate 40+ unbilled hours. (Pattern: hourly pricing death spiral)",
         "Took on a luxury client with a $200K budget as their second-ever project. Couldn't manage the contractor relationships, missed procurement deadlines, and the project went 3 months over schedule. Client left a devastating review. Lost confidence for a year. (Pattern: jumping to luxury before building project management skills)",
         "Passed all trade discounts through to clients as a 'transparent pricing' differentiator. Charged design fees only. After 18 months, realised their effective hourly rate was $32/hr because sourcing and procurement consumed 60% of project time with zero markup. (Pattern: giving away the procurement profit engine)",
-        "Built a thriving e-design business doing 15 rooms/month at $500 each. Never raised prices or transitioned to in-person work. Burned out from volume after 2 years \u2014 $7,500/mo revenue but working 60-hour weeks on templated deliverables with no creative fulfilment. (Pattern: scaling volume instead of value)"
+        "Built a thriving e-design business doing 15 rooms/month at $500 each. Never raised prices or transitioned to in-person work. Burned out from volume after 2 years — $7,500/mo revenue but working 60-hour weeks on templated deliverables with no creative fulfilment. (Pattern: scaling volume instead of value)"
       ],
       "cumulative_months": {
         "low": 3,
         "mid": 6,
         "high": 12
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Post before/after reveals on Instagram 3-5 times per week",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post design tips and process content on Pinterest weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build relationships with 3-5 real estate agents for staging referrals",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Join a local BNI or networking group with your target clients",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create a profile on Havenly or Decorilla for platform-based work",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create a Houzz Pro portfolio profile",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ]
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -271,12 +318,27 @@
       "pricing": "Retainer-only: $1,500-3,000/mo (light, 10-15 hrs), $3,000-5,000/mo (standard, 20-25 hrs), $5,000-10,000/mo (full, unlimited access). Retainer + procurement: monthly design fee + 10-15% procurement fee on all purchases. Staging retainer: $3,000-6,000/mo covering 2-4 properties. Property developer retainer: $5,000-10,000/mo covering multiple projects. The procurement fee alone on a $50,000 furnishing order at 12% generates $6,000 on top of the retainer fee.",
       "unit_economics": {
         "unit": "monthly retainer",
-        "price_range": [2500, 7000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2500,
+          7000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "1 retainer client", "per_year": 12 },
-          { "label": "2 retainer clients", "per_year": 24 },
-          { "label": "4 retainer clients", "per_year": 48 }
+          {
+            "label": "1 retainer client",
+            "per_year": 12
+          },
+          {
+            "label": "2 retainer clients",
+            "per_year": 24
+          },
+          {
+            "label": "4 retainer clients",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Unlike web developers or copywriters whose retainers are purely time-based, interior design retainers include a procurement revenue stream that scales with client spending. A retainer client who buys $200,000 in furnishings through your trade accounts over a year generates $20,000-70,000 in procurement margin alone, independent of your design retainer fee. This makes interior design retainers among the most profitable in any service career, provided you actively manage the procurement relationship.",
@@ -285,19 +347,19 @@
           "name": "Studio Designer (or Design Manager)",
           "purpose": "Project management, procurement tracking, time billing, and client invoicing in one platform built for interior designers",
           "cost": "$39-79/mo",
-          "when": "Before taking on retainer clients \u2014 you need billable hours and procurement tracking from day one"
+          "when": "Before taking on retainer clients — you need billable hours and procurement tracking from day one"
         },
         {
           "name": "DesignFiles",
           "purpose": "Client-facing project portal with mood boards, product selections, and proposal generation",
           "cost": "$49-99/mo",
-          "when": "When presenting retainer proposals \u2014 clients can browse and approve selections asynchronously"
+          "when": "When presenting retainer proposals — clients can browse and approve selections asynchronously"
         },
         {
           "name": "Ivy (by Houzz)",
-          "purpose": "Trade purchasing, invoicing, and markup management \u2014 auto-calculates margins on every PO",
+          "purpose": "Trade purchasing, invoicing, and markup management — auto-calculates margins on every PO",
           "cost": "$59/mo",
-          "when": "When procurement volume exceeds $5,000/month \u2014 manual spreadsheet tracking becomes error-prone"
+          "when": "When procurement volume exceeds $5,000/month — manual spreadsheet tracking becomes error-prone"
         },
         {
           "name": "SketchUp Pro + Enscape",
@@ -309,12 +371,12 @@
           "name": "Dubsado or HoneyBook",
           "purpose": "CRM, contracts, retainer billing automation, and client onboarding workflows",
           "cost": "$20-40/mo",
-          "when": "When managing 3+ retainer clients \u2014 automates recurring invoices and contract renewals"
+          "when": "When managing 3+ retainer clients — automates recurring invoices and contract renewals"
         }
       ],
       "education": [
         {
-          "name": "Interior Design Business Academy \u2014 Retainer Module (Melissa Galt)",
+          "name": "Interior Design Business Academy — Retainer Module (Melissa Galt)",
           "type": "recommended",
           "cost": "$500-1,500 (module)",
           "time": "10-15 hours",
@@ -339,16 +401,43 @@
       "hours_per_week": "25-40 hours. Retainer clients expect consistent availability during business hours 3-5 days per week. Typical split: 40% design and creative work, 30% procurement and vendor management, 20% client communication and presentations, 10% business development and lead nurturing. The procurement coordination time increases significantly at this rung.",
       "risk_profile": "Medium. Retainer income is more predictable than project-based work but interior design retainers churn faster than software retainers because client needs are seasonal. Losing one of three retainer clients means losing 33% of income overnight. Procurement liability increases: if you order $40,000 in custom furniture and the client cancels, you may be stuck with restocking fees or non-returnable items. Mitigate with clear contracts, 50% deposits on all procurement, and maintaining 2-3 active lead channels alongside retainer work.",
       "failure_patterns": [
-        "Signed a retainer with a developer client at $2,500/month but didn't define scope limits. Developer started sending design requests for model units, common areas, and signage \u2014 60+ hours/month of work for a rate that assumed 15 hours. Couldn't renegotiate without losing the relationship. (Pattern: undefined retainer scope)",
+        "Signed a retainer with a developer client at $2,500/month but didn't define scope limits. Developer started sending design requests for model units, common areas, and signage — 60+ hours/month of work for a rate that assumed 15 hours. Couldn't renegotiate without losing the relationship. (Pattern: undefined retainer scope)",
         "Built entire income around 2 retainer clients at $5,000/month each. One client sold their portfolio and the other paused renovations during a market downturn. Went from $10,000/month to zero in 6 weeks with no active pipeline. (Pattern: retainer concentration without pipeline maintenance)",
-        "Offered 'transparent pricing' on procurement \u2014 showed clients trade costs and charged a flat 10% coordination fee. Clients started sourcing directly from manufacturers by name-dropping the designer's trade account. Lost $15,000+ in annual procurement margin. (Pattern: over-transparency destroying the procurement advantage)",
+        "Offered 'transparent pricing' on procurement — showed clients trade costs and charged a flat 10% coordination fee. Clients started sourcing directly from manufacturers by name-dropping the designer's trade account. Lost $15,000+ in annual procurement margin. (Pattern: over-transparency destroying the procurement advantage)",
         "Took on a staging retainer with a high-volume agent (8 listings/month) without inventory capacity. Couldn't stage more than 3 properties simultaneously. Agent moved to a competitor stager within 2 months. (Pattern: promising retainer capacity you cannot deliver)"
       ],
       "cumulative_months": {
         "low": 6,
         "mid": 10,
         "high": 18
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Pitch ongoing retainer to your best project clients at project end",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend 2 real estate networking events per month for staging leads",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Offer a complimentary staging consultation for agents' next listing",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Target boutique property developers with 3-10 projects per year",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Show each project client the ongoing value of seasonal refreshes",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ]
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -415,45 +504,60 @@
       "pricing": "E-design package per room: $799-1,999 (premium independent), $399-799 (volume-focused). Design-in-a-Day: $3,500-7,500. Staging packages: $1,500-5,000 by property size. Virtual design subscription: $1,500-3,000/mo. All prices are design fees only; procurement markup (20-40% over trade) is additional revenue. A productized designer completing 8-10 e-design rooms per month at $999 each earns $8,000-10,000/mo in design fees plus $5,000-15,000/mo in procurement revenue.",
       "unit_economics": {
         "unit": "e-design package",
-        "price_range": [799, 1999],
-        "capacity_range": [1, 1],
+        "price_range": [
+          799,
+          1999
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Part-time (4 rooms/mo)", "per_year": 48 },
-          { "label": "Full-time (8 rooms/mo)", "per_year": 96 },
-          { "label": "Volume (12 rooms/mo)", "per_year": 144 }
+          {
+            "label": "Part-time (4 rooms/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8 rooms/mo)",
+            "per_year": 96
+          },
+          {
+            "label": "Volume (12 rooms/mo)",
+            "per_year": 144
+          }
         ]
       },
       "unique_to_career": "Interior design is uniquely suited to productization because the deliverable set is visually defined (mood board, floor plan, shopping list, 3D render) and the scope is bounded by physical space (one room = one package). Unlike consulting or coaching, where scope is abstract, a room has measurable dimensions, a finite number of furniture pieces, and a clear completion state. This makes interior design packages easy for clients to understand and compare, which is why platforms like Havenly proved the model at scale.",
       "tools": [
         {
           "name": "DesignFiles or Mydoma Studio",
-          "purpose": "Productized e-design delivery platform \u2014 client portal, mood boards, floor plans, shopping lists, and invoicing in one workflow",
+          "purpose": "Productized e-design delivery platform — client portal, mood boards, floor plans, shopping lists, and invoicing in one workflow",
           "cost": "$49-149/mo",
-          "when": "Before launching your first productized package \u2014 the client experience IS the product"
+          "when": "Before launching your first productized package — the client experience IS the product"
         },
         {
           "name": "Planner 5D or Cedreo",
-          "purpose": "Fast 3D floor plans and renders for productized packages \u2014 faster output than SketchUp for standardised deliverables",
+          "purpose": "Fast 3D floor plans and renders for productized packages — faster output than SketchUp for standardised deliverables",
           "cost": "$7-30/mo",
-          "when": "When speed matters more than custom detail \u2014 productized packages need 2-3 day turnaround, not 2-week render cycles"
+          "when": "When speed matters more than custom detail — productized packages need 2-3 day turnaround, not 2-week render cycles"
         },
         {
           "name": "Notion or Asana (templated)",
-          "purpose": "SOPs and checklists for each productized package \u2014 ensures consistent delivery across every client",
+          "purpose": "SOPs and checklists for each productized package — ensures consistent delivery across every client",
           "cost": "Free-$10/mo",
-          "when": "Before taking on more than 5 productized clients per month \u2014 without SOPs you will miss steps and deliver inconsistently"
+          "when": "Before taking on more than 5 productized clients per month — without SOPs you will miss steps and deliver inconsistently"
         },
         {
           "name": "Flodesk or Mailchimp",
           "purpose": "Email marketing for package launches, seasonal promotions, and nurturing leads from Instagram into package buyers",
           "cost": "$38/mo (Flodesk flat rate)",
-          "when": "When you have 500+ Instagram followers or email subscribers \u2014 the launch channel for every new package"
+          "when": "When you have 500+ Instagram followers or email subscribers — the launch channel for every new package"
         },
         {
           "name": "Loom",
-          "purpose": "Async video walkthroughs for e-design package deliverables \u2014 clients watch you explain the design rationale instead of scheduling a call",
+          "purpose": "Async video walkthroughs for e-design package deliverables — clients watch you explain the design rationale instead of scheduling a call",
           "cost": "Free tier / $15/mo",
-          "when": "Immediately \u2014 a 5-minute Loom replacing a 30-minute presentation call saves 10+ hours/month at scale"
+          "when": "Immediately — a 5-minute Loom replacing a 30-minute presentation call saves 10+ hours/month at scale"
         }
       ],
       "education": [
@@ -491,7 +595,7 @@
       "risk_profile": "Low-medium. Productized packages have predictable scope and pricing, reducing the risk of scope creep that destroys margins on custom work. The main risk is commoditisation: if your e-design package looks identical to Havenly's, you compete on price rather than value. Differentiate through personal brand, niche focus, or premium deliverable quality. Staging packages carry inventory risk if you own furniture rather than renting. Cash flow improves because productized packages are typically paid upfront, unlike custom projects with milestone billing.",
       "failure_patterns": [
         "Priced e-design packages at $299/room to 'compete with Havenly.' At that price point, each room required 8-10 hours of work for $30/hour effective rate after software costs. Couldn't raise prices because existing clients expected the low rate and left negative reviews when pricing increased. (Pattern: racing to the bottom on productized pricing)",
-        "Built 12 different package options (by room type, style, budget tier) trying to serve everyone. Clients were overwhelmed by choice and kept asking 'which package is right for me?' \u2014 turning a productized sale into a custom consultation. Simplified to 3 packages and conversions doubled. (Pattern: over-segmenting packages instead of simplifying)",
+        "Built 12 different package options (by room type, style, budget tier) trying to serve everyone. Clients were overwhelmed by choice and kept asking 'which package is right for me?' — turning a productized sale into a custom consultation. Simplified to 3 packages and conversions doubled. (Pattern: over-segmenting packages instead of simplifying)",
         "Created beautiful SOPs and delivery systems but never updated them. Used the same mood board templates for 18 months. Regular clients noticed recycled elements and felt they were getting 'cookie-cutter' design. Lost 3 retainer clients who wanted fresh creative. (Pattern: letting productization kill creativity)",
         "Launched a Design-in-a-Day intensive at $5,000 but didn't screen clients for readiness. First client hadn't measured their rooms, didn't have a budget range, and couldn't make decisions under time pressure. The 'intensive day' turned into a week of follow-up. (Pattern: not qualifying clients for high-intensity productized formats)"
       ],
@@ -499,7 +603,34 @@
         "low": 8,
         "mid": 14,
         "high": 22
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Email existing retainer and project clients about new packages",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish packages on your website with clear pricing",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Promote e-design packages on Instagram to attract remote clients",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Promote staging packages through your real estate agent network",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Post e-design package examples on Pinterest for nationwide reach",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -566,45 +697,60 @@
       "pricing": "Content does not change service pricing directly but enables premium positioning. Designers with established audiences charge 2-5x more because clients perceive them as authorities. Secondary revenue from content: brand sponsorships ($500-5,000 per post for furniture and home brands), affiliate commissions (5-15% on products linked in content), and speaking fees ($2,000-10,000 per event at design conferences and trade shows).",
       "unit_economics": {
         "unit": "monthly content revenue",
-        "price_range": [500, 10000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early (Instagram + Pinterest)", "per_year": 12 },
-          { "label": "Growing (sponsorships + affiliates)", "per_year": 12 },
-          { "label": "Established (speaking + brand deals)", "per_year": 12 }
+          {
+            "label": "Early (Instagram + Pinterest)",
+            "per_year": 12
+          },
+          {
+            "label": "Growing (sponsorships + affiliates)",
+            "per_year": 12
+          },
+          {
+            "label": "Established (speaking + brand deals)",
+            "per_year": 12
+          }
         ]
       },
       "unique_to_career": "Interior design is among the top 3 most visual content categories alongside food and fashion. Room transformations are inherently shareable and emotionally compelling. The long purchase cycle in interior design (6-18 months from inspiration to hiring a designer) means content builds a pipeline of future clients who are consuming your work long before they are ready to buy. Pinterest in particular is a search engine for design intent, making it the highest-ROI passive content channel for interior designers.",
       "tools": [
         {
           "name": "Canva Pro or Adobe Express",
-          "purpose": "Social media content creation \u2014 carousel posts, Reels covers, Pinterest pins, and branded templates",
+          "purpose": "Social media content creation — carousel posts, Reels covers, Pinterest pins, and branded templates",
           "cost": "$130/yr (Canva) or $100/yr (Adobe)",
-          "when": "Day one of content creation \u2014 visual consistency across platforms is non-negotiable for a design brand"
+          "when": "Day one of content creation — visual consistency across platforms is non-negotiable for a design brand"
         },
         {
           "name": "Later or Planoly",
           "purpose": "Social media scheduling, visual grid planning, and analytics for Instagram and Pinterest",
           "cost": "$25-45/mo",
-          "when": "When posting 3+ times per week \u2014 batch-creating and scheduling saves 5-8 hours/week versus posting manually"
+          "when": "When posting 3+ times per week — batch-creating and scheduling saves 5-8 hours/week versus posting manually"
         },
         {
           "name": "Tailwind",
-          "purpose": "Pinterest-specific scheduling and analytics \u2014 SmartLoop recirculates top pins, Tribes amplify reach in design communities",
+          "purpose": "Pinterest-specific scheduling and analytics — SmartLoop recirculates top pins, Tribes amplify reach in design communities",
           "cost": "$15-40/mo",
-          "when": "When Pinterest becomes a priority channel \u2014 Tailwind's pin scheduling and community features are uniquely powerful for interior design content"
+          "when": "When Pinterest becomes a priority channel — Tailwind's pin scheduling and community features are uniquely powerful for interior design content"
         },
         {
           "name": "Flodesk or ConvertKit",
           "purpose": "Email list management, automated welcome sequences, and lead magnet delivery",
           "cost": "$38/mo (Flodesk) or $29+/mo (ConvertKit)",
-          "when": "When you have a lead magnet ready \u2014 an email list is the only owned audience channel that doesn't depend on algorithm changes"
+          "when": "When you have a lead magnet ready — an email list is the only owned audience channel that doesn't depend on algorithm changes"
         },
         {
           "name": "Lightroom Mobile or VSCO",
           "purpose": "Photo editing with consistent presets for portfolio and content photography",
           "cost": "$10/mo (Lightroom) or $30/yr (VSCO)",
-          "when": "Before posting any project photography \u2014 consistent editing presets create a recognisable visual brand across all platforms"
+          "when": "Before posting any project photography — consistent editing presets create a recognisable visual brand across all platforms"
         }
       ],
       "education": [
@@ -639,18 +785,45 @@
       ],
       "startup_costs": "$1,500-4,000 incremental. Includes content creation tools ($300-600/yr), social scheduling platform ($300-500/yr), email marketing platform ($400-500/yr), lead magnet design and setup ($200-500), improved lighting and tripod for content filming ($200-500), and initial Pinterest and Instagram advertising budget for audience growth ($300-1,000). The main cost is time: expect 8-15 hours/week on content creation until you build a batch workflow.",
       "hours_per_week": "35-50 hours total (design work + content). Content creation adds 8-15 hours/week on top of client work. Typical split: 30% client design and delivery, 25% content creation and posting, 20% procurement and vendor management, 15% community engagement and audience growth, 10% email marketing and lead nurturing. Batch-creating content (1 day filming, 1 day editing per week) is more efficient than daily content creation.",
-      "risk_profile": "Medium. Content creation is a long-term investment: 6-12 months before it generates meaningful inbound leads. The risk is spending those months without seeing ROI while still needing to maintain client revenue. Platform dependency is real \u2014 Instagram algorithm changes in 2023-2024 reduced organic reach by 30-50% for many creators. Diversify across Instagram, Pinterest, and email to reduce single-platform risk. The upside is significant: designers with established content audiences report 70-90% of new clients arriving pre-sold, reducing sales time and enabling premium pricing.",
+      "risk_profile": "Medium. Content creation is a long-term investment: 6-12 months before it generates meaningful inbound leads. The risk is spending those months without seeing ROI while still needing to maintain client revenue. Platform dependency is real — Instagram algorithm changes in 2023-2024 reduced organic reach by 30-50% for many creators. Diversify across Instagram, Pinterest, and email to reduce single-platform risk. The upside is significant: designers with established content audiences report 70-90% of new clients arriving pre-sold, reducing sales time and enabling premium pricing.",
       "failure_patterns": [
-        "Posted beautiful finished room photos 5x/week for 8 months with zero design process content. Got likes from other designers but zero client inquiries. Homeowner clients don't follow designers for pretty rooms \u2014 they follow for the expertise and decision-making that makes them feel confident hiring you. (Pattern: portfolio content instead of authority content)",
-        "Went all-in on Instagram Reels and ignored Pinterest entirely. After 6 months, had 12,000 Instagram followers but only 2 client inquiries \u2014 followers were mostly other designers and design enthusiasts, not buyers. Meanwhile, a competitor with 800 Pinterest followers was getting 15 inquiries/month because Pinterest users are actively planning projects. (Pattern: chasing vanity metrics on the wrong platform)",
-        "Built an email list of 2,000 subscribers but never emailed them. After 4 months of silence, sent a launch email for a new package \u2014 60% unsubscribe rate. The list was dead. Consistent weekly value emails (design tips, behind-the-scenes, seasonal trends) keep subscribers engaged and buying. (Pattern: building a list without nurturing it)",
-        "Created content that was too educational and detailed \u2014 15-minute YouTube videos breaking down colour theory and spatial planning. Attracted aspiring designers who wanted to DIY, not homeowners willing to hire. Shortened content to 60-second tips that demonstrated expertise without replacing the need for a designer. (Pattern: teaching your way out of clients)"
+        "Posted beautiful finished room photos 5x/week for 8 months with zero design process content. Got likes from other designers but zero client inquiries. Homeowner clients don't follow designers for pretty rooms — they follow for the expertise and decision-making that makes them feel confident hiring you. (Pattern: portfolio content instead of authority content)",
+        "Went all-in on Instagram Reels and ignored Pinterest entirely. After 6 months, had 12,000 Instagram followers but only 2 client inquiries — followers were mostly other designers and design enthusiasts, not buyers. Meanwhile, a competitor with 800 Pinterest followers was getting 15 inquiries/month because Pinterest users are actively planning projects. (Pattern: chasing vanity metrics on the wrong platform)",
+        "Built an email list of 2,000 subscribers but never emailed them. After 4 months of silence, sent a launch email for a new package — 60% unsubscribe rate. The list was dead. Consistent weekly value emails (design tips, behind-the-scenes, seasonal trends) keep subscribers engaged and buying. (Pattern: building a list without nurturing it)",
+        "Created content that was too educational and detailed — 15-minute YouTube videos breaking down colour theory and spatial planning. Attracted aspiring designers who wanted to DIY, not homeowners willing to hire. Shortened content to 60-second tips that demonstrated expertise without replacing the need for a designer. (Pattern: teaching your way out of clients)"
       ],
       "cumulative_months": {
         "low": 14,
         "mid": 23,
         "high": 34
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Post Instagram content 3-5 times per week consistently",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create Pinterest boards by room type, style, and colour palette",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build an email list with a free design style quiz or checklist",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Send weekly value emails to your subscriber list",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pursue sponsorship and affiliate deals with furniture brands",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -717,45 +890,60 @@
       "pricing": "Room planning templates: $19-47. Mood board kits by style: $29-97. DIY e-design course: $97-497. Business course for designers: $197-997. Staging toolkit for agents: $97-297. Combined digital product income for established designers: $1,000-5,000/mo passive. Top creators in the interior design education space (Amber Interiors, Melissa Galt) generate $10,000+/mo from courses and digital products.",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [19, 497],
-        "capacity_range": [1, 1],
+        "price_range": [
+          19,
+          497
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early (30 sales/mo)", "per_year": 360 },
-          { "label": "Growing (80 sales/mo)", "per_year": 960 },
-          { "label": "Established (200 sales/mo)", "per_year": 2400 }
+          {
+            "label": "Early (30 sales/mo)",
+            "per_year": 360
+          },
+          {
+            "label": "Growing (80 sales/mo)",
+            "per_year": 960
+          },
+          {
+            "label": "Established (200 sales/mo)",
+            "per_year": 2400
+          }
         ]
       },
       "unique_to_career": "Interior design digital products have a unique visual advantage: they can be beautifully photographed and styled, making them inherently marketable on visual platforms. A mood board template pack styled in a beautiful flat-lay photograph sells itself. Additionally, interior design products serve two distinct buyer personas (homeowners wanting to DIY and designers wanting to systematise), giving you two non-competing revenue streams from the same skill set.",
       "tools": [
         {
           "name": "Teachable, Kajabi, or Thinkific",
-          "purpose": "Course hosting platform for DIY design courses and designer business courses \u2014 handles payments, drip content, and student management",
+          "purpose": "Course hosting platform for DIY design courses and designer business courses — handles payments, drip content, and student management",
           "cost": "$39-149/mo",
-          "when": "When launching your first course ($97+) \u2014 Gumroad works for templates but courses need a dedicated learning platform"
+          "when": "When launching your first course ($97+) — Gumroad works for templates but courses need a dedicated learning platform"
         },
         {
           "name": "Gumroad or Payhip",
           "purpose": "Selling digital downloads (templates, mood board kits, style guides) with minimal setup and automatic delivery",
           "cost": "Free + transaction fees (Gumroad 10%, Payhip 5%)",
-          "when": "Day one of digital product sales \u2014 the fastest way to list and sell a template pack"
+          "when": "Day one of digital product sales — the fastest way to list and sell a template pack"
         },
         {
           "name": "Canva Pro (template creation)",
-          "purpose": "Create editable design templates that customers can customise \u2014 mood boards, room planners, style guides sold as Canva template links",
+          "purpose": "Create editable design templates that customers can customise — mood boards, room planners, style guides sold as Canva template links",
           "cost": "$130/yr",
-          "when": "For template products specifically \u2014 Canva template links let buyers customise your designs in their own Canva account"
+          "when": "For template products specifically — Canva template links let buyers customise your designs in their own Canva account"
         },
         {
           "name": "Interact or Typeform",
           "purpose": "Design style quizzes as lead magnets that segment your email list and recommend specific digital products or services",
           "cost": "$27-53/mo (Interact) or $25/mo (Typeform)",
-          "when": "When your product catalogue has 3+ items \u2014 a quiz recommends the right product and captures email addresses simultaneously"
+          "when": "When your product catalogue has 3+ items — a quiz recommends the right product and captures email addresses simultaneously"
         },
         {
           "name": "Etsy Shop",
-          "purpose": "Marketplace distribution for design templates, printables, and mood board kits \u2014 built-in traffic from Etsy's search engine",
+          "purpose": "Marketplace distribution for design templates, printables, and mood board kits — built-in traffic from Etsy's search engine",
           "cost": "$0.20/listing + 6.5% transaction fee",
-          "when": "After validating 2-3 products on your own site \u2014 Etsy provides incremental volume but with lower margins and less brand control"
+          "when": "After validating 2-3 products on your own site — Etsy provides incremental volume but with lower margins and less brand control"
         }
       ],
       "education": [
@@ -764,7 +952,7 @@
           "type": "recommended",
           "cost": "$200-997",
           "time": "15-25 hours",
-          "note": "Learn launch strategy, pricing psychology, and evergreen sales funnels. The course creation process is the same regardless of niche \u2014 the design-specific application is in what you teach, not how you sell it."
+          "note": "Learn launch strategy, pricing psychology, and evergreen sales funnels. The course creation process is the same regardless of niche — the design-specific application is in what you teach, not how you sell it."
         },
         {
           "name": "SEO Fundamentals for Pinterest and Google",
@@ -788,12 +976,12 @@
           "note": "Etsy's search algorithm rewards specific, keyword-rich titles and tags. Learning Etsy SEO can double template sales within 2-3 months."
         }
       ],
-      "startup_costs": "$1,000-3,000 incremental. Includes course platform ($500-1,800/yr), digital product marketplace fees ($200-500/yr), quiz or lead magnet tool ($300-650/yr), video recording equipment if creating courses ($200-500), and initial paid promotion budget for product launches ($200-500). Template products have near-zero marginal cost \u2014 the investment is in creation time (20-40 hours per product) rather than cash outlay.",
+      "startup_costs": "$1,000-3,000 incremental. Includes course platform ($500-1,800/yr), digital product marketplace fees ($200-500/yr), quiz or lead magnet tool ($300-650/yr), video recording equipment if creating courses ($200-500), and initial paid promotion budget for product launches ($200-500). Template products have near-zero marginal cost — the investment is in creation time (20-40 hours per product) rather than cash outlay.",
       "hours_per_week": "35-50 hours total across services + products + content. Digital product work adds 5-10 hours/week initially (creation phase) dropping to 2-5 hours/week for maintenance. Typical split: 25% client design and delivery, 25% content creation, 20% digital product creation and optimisation, 15% email marketing and launches, 10% procurement and vendor management, 5% product support and updates. The goal is to shift the ratio from 80% service / 20% product toward 50/50 over 12-18 months.",
-      "risk_profile": "Low. Digital products have near-zero marginal cost and no inventory risk. The main risk is investing 40+ hours creating a course nobody buys \u2014 validate demand with a low-ticket template ($19-47) before building a full course ($197-497). Revenue is initially small but compounds: a $47 template generating 10 sales/month ($470/mo) is modest, but 10 templates doing the same creates a $4,700/mo passive income baseline. Platform risk exists on Etsy (algorithm and fee changes) but is mitigated by selling on your own site simultaneously.",
+      "risk_profile": "Low. Digital products have near-zero marginal cost and no inventory risk. The main risk is investing 40+ hours creating a course nobody buys — validate demand with a low-ticket template ($19-47) before building a full course ($197-497). Revenue is initially small but compounds: a $47 template generating 10 sales/month ($470/mo) is modest, but 10 templates doing the same creates a $4,700/mo passive income baseline. Platform risk exists on Etsy (algorithm and fee changes) but is mitigated by selling on your own site simultaneously.",
       "failure_patterns": [
         "Spent 3 months building a comprehensive $497 'Design Your Dream Home' course with 40 video lessons before testing demand. Launched to an email list of 300 subscribers and sold 4 copies ($1,988). The same 3 months could have produced 6 template products at $47 each generating recurring monthly sales. (Pattern: building the big course before validating with small products)",
-        "Created generic 'interior design templates' on Etsy competing with 10,000+ identical listings. Got buried on page 50 of search results. Rebranded as 'Mid-Century Modern Living Room Mood Board Template for 1,200 sqft Apartments' and sales tripled \u2014 niche specificity wins in crowded marketplaces. (Pattern: generic products in a saturated marketplace)",
+        "Created generic 'interior design templates' on Etsy competing with 10,000+ identical listings. Got buried on page 50 of search results. Rebranded as 'Mid-Century Modern Living Room Mood Board Template for 1,200 sqft Apartments' and sales tripled — niche specificity wins in crowded marketplaces. (Pattern: generic products in a saturated marketplace)",
         "Priced a room planning template pack at $9 to 'get volume.' Sold 200 copies in 3 months ($1,800) but attracted buyers who expected free revisions and sent 50+ support emails. Raised price to $47, sold 60 copies ($2,820), and support emails dropped to near zero because buyers valued the product. (Pattern: underpricing attracts high-maintenance buyers)",
         "Built all digital products for homeowners and ignored the designer-to-designer market. A $197 'Client Onboarding System for Interior Designers' template pack would have sold to a smaller but higher-intent audience with zero competition, compared to the crowded homeowner template space. (Pattern: overlooking the B2B product opportunity)"
       ],
@@ -801,7 +989,34 @@
         "low": 20,
         "mid": 32,
         "high": 46
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Launch first template pack to your email list",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Create Etsy shop for design templates and mood board kits",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Optimise Pinterest pins linking to digital product pages",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Cross-promote products in YouTube tutorials using your templates",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Time product launches for seasonal spikes (Jan, spring, autumn)",
+          "frequency": "per_event",
+          "type": "content"
+        }
+      ]
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -885,50 +1100,65 @@
       "pricing": "Studio project minimums: $15,000-50,000 design fee. Full-home projects: $30,000-150,000+ design fee. Procurement management: 20-40% markup over trade cost. Monthly retainers: $5,000-15,000. The studio model works when total project value (design fees + procurement margin) exceeds what you could earn solo by 2-3x. At Tier 2 (Studio, $400K-900K revenue), the founder's take should be $120,000-250,000 after team costs and overhead.",
       "unit_economics": {
         "unit": "studio project",
-        "price_range": [15000, 100000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15000,
+          100000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Solo + assistant (1 project/mo)", "per_year": 12 },
-          { "label": "Studio (2 projects/mo)", "per_year": 24 },
-          { "label": "Full firm (4+ projects/mo)", "per_year": 48 }
+          {
+            "label": "Solo + assistant (1 project/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Studio (2 projects/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full firm (4+ projects/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Interior design agencies have a scaling advantage unique to the profession: the procurement revenue stream scales with client spending, not with designer hours. A studio managing $2M in annual furnishing purchases at 30% markup generates $600,000 in procurement revenue before a single design hour is billed. This means interior design agencies can grow revenue faster than headcount, something that is impossible in pure service careers like copywriting or web development where revenue is directly proportional to billable hours.",
       "tools": [
         {
           "name": "Studio Designer or Design Manager",
-          "purpose": "Full studio management \u2014 multi-project tracking, team time billing, procurement POs, vendor management, and client invoicing across all active projects",
+          "purpose": "Full studio management — multi-project tracking, team time billing, procurement POs, vendor management, and client invoicing across all active projects",
           "cost": "$79-199/mo (scales with team size)",
-          "when": "Before hiring your first team member \u2014 the studio needs a single source of truth for all projects, hours, and procurement"
+          "when": "Before hiring your first team member — the studio needs a single source of truth for all projects, hours, and procurement"
         },
         {
           "name": "AutoCAD or Revit",
           "purpose": "Professional-grade drafting for commercial, hospitality, and new construction projects that require architectural-quality documentation",
           "cost": "$1,775/yr (AutoCAD) or $2,545/yr (Revit)",
-          "when": "When taking on commercial or new construction projects \u2014 residential SketchUp workflows don't meet contractor and architect expectations at this level"
+          "when": "When taking on commercial or new construction projects — residential SketchUp workflows don't meet contractor and architect expectations at this level"
         },
         {
           "name": "Monday.com or ClickUp (team plan)",
           "purpose": "Team task management, project timelines, workload balancing, and client-facing project dashboards",
           "cost": "$8-16/seat/mo",
-          "when": "When managing 2+ team members \u2014 spreadsheets and Slack threads cannot coordinate a multi-project studio"
+          "when": "When managing 2+ team members — spreadsheets and Slack threads cannot coordinate a multi-project studio"
         },
         {
           "name": "QuickBooks or Xero",
           "purpose": "Accounting, payroll, contractor payments, procurement cost tracking, and profit margin analysis across the studio",
           "cost": "$30-80/mo",
-          "when": "Before hiring employees \u2014 you need proper bookkeeping separating design revenue, procurement revenue, and operating expenses"
+          "when": "Before hiring employees — you need proper bookkeeping separating design revenue, procurement revenue, and operating expenses"
         },
         {
           "name": "Dropbox Business or Google Workspace",
           "purpose": "Centralised file storage for project assets, vendor specs, client contracts, and team collaboration across all active projects",
           "cost": "$15-20/user/mo",
-          "when": "When the team exceeds 2 people \u2014 personal cloud storage becomes a liability when multiple designers need access to project files"
+          "when": "When the team exceeds 2 people — personal cloud storage becomes a liability when multiple designers need access to project files"
         }
       ],
       "education": [
         {
-          "name": "Interior Design Firm Management (Melissa Galt \u2014 Scaling Module)",
+          "name": "Interior Design Firm Management (Melissa Galt — Scaling Module)",
           "type": "recommended",
           "cost": "$1,500-3,000",
           "time": "20-30 hours",
@@ -957,8 +1187,8 @@
         }
       ],
       "startup_costs": "$10,000-30,000 incremental. Includes studio management software upgrade ($1,000-2,400/yr), professional CAD software ($1,775-2,545/yr), team project management tools ($500-1,500/yr), accounting and payroll setup ($500-1,000), entity structuring and legal ($1,500-3,000), office or co-working space if needed ($3,000-12,000/yr), team equipment and software licenses ($2,000-5,000), professional liability insurance upgrade ($1,500-3,000/yr), and initial hiring costs for first team member ($2,000-5,000 in recruitment and onboarding). The largest ongoing cost is team compensation: a junior designer at $45,000-65,000/yr or a project manager at $55,000-75,000/yr.",
-      "hours_per_week": "45-55 hours. The founder role shifts dramatically: 20% design (creative direction only), 25% business development and client relationships, 20% team management and project oversight, 15% financial management and procurement oversight, 10% content and marketing, 10% operations and systems improvement. The trap is spending 60% on design because you enjoy it \u2014 the studio needs you in the CEO seat, not the designer seat.",
-      "risk_profile": "Medium-high. Fixed costs increase significantly with employees, office space, and software licenses. A studio with 2 employees and office space has $15,000-25,000/month in overhead before any revenue. Interior design project pipelines are lumpy \u2014 a 2-month gap between major projects can burn through reserves fast. Cash flow management becomes critical: procurement deposits, milestone billing, and retainer income must be structured to cover fixed costs. Professional liability increases with team members making design decisions in your name. The upside is substantial: a well-run studio at $500K-1M revenue can generate $100,000-250,000 in owner take with procurement margins providing the financial cushion that pure service firms lack.",
+      "hours_per_week": "45-55 hours. The founder role shifts dramatically: 20% design (creative direction only), 25% business development and client relationships, 20% team management and project oversight, 15% financial management and procurement oversight, 10% content and marketing, 10% operations and systems improvement. The trap is spending 60% on design because you enjoy it — the studio needs you in the CEO seat, not the designer seat.",
+      "risk_profile": "Medium-high. Fixed costs increase significantly with employees, office space, and software licenses. A studio with 2 employees and office space has $15,000-25,000/month in overhead before any revenue. Interior design project pipelines are lumpy — a 2-month gap between major projects can burn through reserves fast. Cash flow management becomes critical: procurement deposits, milestone billing, and retainer income must be structured to cover fixed costs. Professional liability increases with team members making design decisions in your name. The upside is substantial: a well-run studio at $500K-1M revenue can generate $100,000-250,000 in owner take with procurement margins providing the financial cushion that pure service firms lack.",
       "failure_patterns": [
         "Hired a full-time junior designer at $55,000/yr when the studio had one large project and two small ones. The large project ended 3 months later and there wasn't enough work to keep the junior busy. Paid 4 months of salary ($18,000+) with minimal billable output before converting to contractor. (Pattern: hiring for peak load instead of base load)",
         "Refused to let the junior designer present to clients or make sourcing decisions independently. Reviewed every fabric swatch, approved every vendor email, and attended every site visit. The junior quit after 8 months saying 'I'm not learning anything, I'm just executing your selections.' The studio was back to solo with wasted training investment. (Pattern: micromanaging instead of building a trusted team)",
@@ -970,7 +1200,34 @@
         "low": 32,
         "mid": 50,
         "high": 70
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Build strategic partnerships with contractors and architects",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Host design events or showroom tours for qualified leads",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Use portfolio case studies and process videos as sales assets",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Develop a niche reputation (luxury residential, boutique hospitality)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Maintain content and digital product arms as lead generators",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     }
   }
 }

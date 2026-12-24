@@ -192,15 +192,57 @@
         "Charging hourly instead of per-video or per-project. Hourly pricing punishes efficiency and caps income."
       ],
       "acquisition": "Three parallel channels: (1) Free Edit Auditions to 10K-100K subscriber creators with weak editing, sending 60-second re-edits that demonstrate your style, with 40-60% conversion after 4-6 attempts. (2) Freelance platforms (Upwork, Fiverr, Contra) with niche-specific profiles and tailored proposals. (3) Creator communities (Discord servers, r/NewTubers, r/VideoEditing, Facebook groups for YouTubers) where you contribute genuine editing advice before pitching.",
+      "acquisition_actions": [
+        {
+          "text": "Send free 60-second re-edits to 10K-100K subscriber creators weekly",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up niche-specific profiles on Upwork, Fiverr, and Contra",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Join creator Discord servers and r/NewTubers for warm leads",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Run 10-a-day outreach to businesses posting weak video content",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Contribute genuine editing advice in creator communities before pitching",
+          "frequency": "weekly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Start at $150-$300 per long-form YouTube video or $50-$100 per short-form clip as a beginner. Parker Walbeck's approach: charge between your 'very happy' and 'extremely happy' price, then raise rates every 3-5 clients. If prospects consistently say yes without negotiating, you are underpriced. Never charge hourly at this stage; per-video pricing rewards speed as you improve.",
       "unit_economics": {
         "unit": "video edit",
-        "price_range": [150, 300],
-        "capacity_range": [1, 1],
+        "price_range": [
+          150,
+          300
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (4/mo)", "per_year": 48 },
-          { "label": "Part-time (8/mo)", "per_year": 96 },
-          { "label": "Full-time (16/mo)", "per_year": 192 }
+          {
+            "label": "Side hustle (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Part-time (8/mo)",
+            "per_year": 96
+          },
+          {
+            "label": "Full-time (16/mo)",
+            "per_year": 192
+          }
         ]
       },
       "unique_to_career": "The Free Edit Audition is unique to video editing and is the single most effective acquisition strategy at this rung. Unlike copywriters or designers who send proposals, video editors can literally re-edit a creator's existing content and show the before/after. The showreel (not a portfolio PDF) is the gatekeeper: 60 seconds, best work first, niche-specific. AI tools (CapCut, Descript) are simultaneously making basic editing easier for creators to DIY, which means freelance editors must position on storytelling, retention editing, and creative judgment rather than mechanical cuts.",
@@ -338,15 +380,57 @@
         "Skipping the branded delivery workflow. Editors using Frame.io or similar review tools retain clients longer because the switching cost increases."
       ],
       "acquisition": "Convert existing project clients first by proposing retainers after 2-3 successful deliveries. Then target agencies as a subcontract editor for overflow work. LinkedIn cold outreach to marketing managers and content directors at creator brands (like Ali Abdaal's Sparkle Studios or similar operations). The YouTube retainer boom means there are millions of channels uploading weekly content, each one a potential recurring client.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch named monthly packages to project clients after 2-3 deliveries",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Target YouTube creators uploading weekly as retainer prospects",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Request referrals at peak client happiness after a high-performing video",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Approach agencies as subcontract editor for overflow work",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Cold-outreach marketing managers on LinkedIn at creator brands",
+          "frequency": "weekly",
+          "type": "outreach"
+        }
+      ],
       "pricing": "Entry retainers at $1,500-$2,500/month for 4 long-form videos. Mid-tier at $2,500-$3,500/month for 4 long-form + social cutdowns. A freelance YouTube editor with established presence charges $2,500-$3,000/month for 4 long-form edits plus approximately 20 shorts, with some adding 10% revenue share on AdSense. Premium retainers for dedicated full-time editing run $5,000-$10,000/month per channel. Always price per deliverable package, never per hour.",
       "unit_economics": {
         "unit": "monthly editing retainer",
-        "price_range": [1500, 2500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          2500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1 client)", "per_year": 12 },
-          { "label": "Part-time (2 clients)", "per_year": 24 },
-          { "label": "Full-time (3 clients)", "per_year": 36 }
+          {
+            "label": "Side hustle (1 client)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2 clients)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (3 clients)",
+            "per_year": 36
+          }
         ]
       },
       "unique_to_career": "The YouTube creator economy has created the strongest retainer market in any service career. Weekly upload schedules mean creators need a consistent editor who understands their brand voice, pacing style, and audience retention patterns. This is fundamentally different from design or copywriting retainers because the editor becomes integral to the creator's production pipeline. File delivery workflow (using Frame.io for timecoded feedback, standardised folder structures, proxy file systems) becomes a genuine switching-cost moat that other service careers lack.",
@@ -488,15 +572,52 @@
         "Mixing creator and corporate/brand portfolios in the same productized offering. Maintain separate package presences; the buyer psychology and price sensitivity are completely different."
       ],
       "acquisition": "Existing retainer clients naturally convert to productised packages (grandfather their pricing if needed). Publish fixed pricing on your website to attract inbound leads, since published pricing filters out budget shoppers. Approach the brand/corporate market for higher margins, as corporate content teams are accustomed to subscription-based creative services. Competitor benchmarking: Vidchops ($495-$995/mo), Video Husky ($549-$2,749/mo), Tasty Edits ($80-$95/video) define market expectations.",
+      "acquisition_actions": [
+        {
+          "text": "Publish fixed pricing on website to attract inbound leads",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Grandfather existing retainer clients into new package pricing",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Approach brand/corporate market for higher-margin subscriptions",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Benchmark pricing against Vidchops and Video Husky publicly",
+          "frequency": "setup",
+          "type": "content"
+        }
+      ],
       "pricing": "Entry tier: $495-$995/month for 4-8 short-form videos with defined scope (Vidchops benchmark). Mid tier: $1,500-$2,500/month for mixed long-form + short-form packages. Premium tier: $2,500-$4,000/month for dedicated editing with weekly cadence, priority turnaround, and brand kit management. Pay-per-video productized option: $80-$95 per short-form clip with 2-day turnaround (Tasty Edits model). Annual prepayment at 10-15% discount for cash flow stability.",
       "unit_economics": {
         "unit": "monthly editing subscription",
-        "price_range": [1500, 2500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          2500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (3 clients)", "per_year": 36 },
-          { "label": "Part-time (5 clients)", "per_year": 60 },
-          { "label": "Full-time (8 clients)", "per_year": 96 }
+          {
+            "label": "Side hustle (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Part-time (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Full-time (8 clients)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Video editing has the most mature productized service market of any creative field. Companies like Vidchops, Video Husky, Tasty Edits, and EditClub have proven the subscription editing model works at scale. This means the playbook is well-documented but competition is real. The moat at this rung is brand-specific editing intelligence (knowing a creator's pacing, humour style, audience retention patterns) combined with a bulletproof delivery workflow. AI tools become your leverage here, not a threat: use Descript for rough assembly, CapCut for rapid social cutdowns, and AI captioning to multiply throughput while charging the same fixed price.",
@@ -625,15 +746,57 @@
         "Working 10-12 hour days without boundaries, burning out by running client work and content creation simultaneously without a sustainable schedule."
       ],
       "acquisition": "Content itself becomes the acquisition channel for both future digital product customers and higher-value editing clients. Start a podcast or collaborate with other editing YouTubers (Hayden and Jordan frequently cross-pollinate audiences). Guest appearances on existing channels in the filmmaking/creator space. The YouTube algorithm favours editing content because it has high watch time (editors watch full breakdowns) and strong engagement (comments asking technical questions).",
+      "acquisition_actions": [
+        {
+          "text": "Start YouTube channel with editing process and creative breakdowns",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build email list with free lead magnets (LUT packs, project files)",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Collaborate with other editing YouTubers for cross-promotion",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Guest on filmmaking/creator podcasts and YouTube channels",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Let client work directly inform educational content (with permission)",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Content monetises indirectly at this stage: YouTube AdSense ($4-$15 RPM for education niche content), sponsorships from editing tool companies (Artlist, Epidemic Sound, Frame.io, Adobe), and affiliate revenue from gear and software recommendations. Direct income is secondary to building the audience asset that powers Rung 5. Maintain productized editing services as primary income throughout this transition.",
       "unit_economics": {
         "unit": "sponsored video",
-        "price_range": [500, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (4/mo)", "per_year": 48 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Video editors have a massive natural advantage at the content rung: their content IS their portfolio. Every tutorial, breakdown, or behind-the-scenes video demonstrates editing skill in real-time. This creates a virtuous cycle that copywriters, designers, and consultants cannot replicate: the content itself proves competence. The YouTube editing education space is well-established (Parker Walbeck, Hayden Hillier-Smith, Jordan Orme, Film Riot, Peter McKinnon) but there is always room for a unique editing philosophy or niche specialisation.",
@@ -776,15 +939,62 @@
         "Failing to continuously update course content as software and AI tools evolve. Outdated tutorials kill word-of-mouth."
       ],
       "acquisition": "Existing audience is the primary channel. YouTube tutorials that use your presets/LUTs in real edits create natural product placement. Viral giveaways of free preset sample packs grow email lists. Free mini-courses or workshop recordings convert to paid courses. Affiliate partnerships with other editing educators for cross-promotion. Stock footage sales on platforms like Shutterstock or Pond5 as a passive entry-level digital product.",
+      "acquisition_actions": [
+        {
+          "text": "Survey audience for specific pain points before building products",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Sell LUT/preset packs on Gumroad and Motion Array marketplaces",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Launch course to email list with pre-sale or beta cohort first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Create YouTube tutorials that naturally feature your products",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Run viral giveaways of free preset sample packs to grow email list",
+          "frequency": "monthly",
+          "type": "capture"
+        },
+        {
+          "text": "Collect student testimonials from beta cohort immediately",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "LUT/preset packs: $15-$50 per pack, bundled at $80-$115 (Peter McKinnon benchmark). Transition/motion graphics packs: $10-$50 on marketplaces, 70% royalty on Motion Array. Courses: $97 (mini/focused), $297-$497 (comprehensive), $797-$997 (premium with community access). Cohort-based programmes: $1,500-$3,000. Template marketplace passive income: $290-$410/month average with 20-50 files.",
       "unit_economics": {
         "unit": "lut/preset pack sale",
-        "price_range": [15, 50],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15,
+          50
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (30 sales/mo)", "per_year": 360 },
-          { "label": "Part-time (80 sales/mo)", "per_year": 960 },
-          { "label": "Full-time (200 sales/mo)", "per_year": 2400 }
+          {
+            "label": "Side hustle (30 sales/mo)",
+            "per_year": 360
+          },
+          {
+            "label": "Part-time (80 sales/mo)",
+            "per_year": 960
+          },
+          {
+            "label": "Full-time (200 sales/mo)",
+            "per_year": 2400
+          }
         ]
       },
       "unique_to_career": "Video editors have the richest digital product ecosystem of any creative career. LUT packs, colour grading presets, transition packs, sound effects, motion graphics templates, and project file bundles are all natural extensions of daily editing work. Peter McKinnon demonstrates this perfectly: 16 products (LUTs from $15, presets from $20, master bundle at $115) with zero recurring revenue, all leveraging his 6M subscriber audience. The asset creation is a byproduct of client work, since every custom LUT or transition you build for a client can be generalised into a sellable product. No other service career has this many natural product-market fits at the digital product rung.",
@@ -943,15 +1153,57 @@
         "Trying to scale both the agency and the content/digital product arm simultaneously. Focus on one growth engine at a time."
       ],
       "acquisition": "Agency clients come from the brand/corporate market via LinkedIn outreach, referrals from digital product customers who outgrow DIY editing, and inbound from your content platform. Direct agency partnerships for white-label overflow work. Target: 8-12 clients at $5,000-$10,000/month per client for a lean agency, or 4-6 enterprise clients at $15,000-$25,000/month for a premium boutique. Your content audience and digital product customer base provide a unique acquisition advantage that cold-start agencies lack.",
+      "acquisition_actions": [
+        {
+          "text": "Publish content to attract brand/corporate inbound agency leads",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pitch direct agency partnerships for white-label overflow work",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Recruit junior editors from course student and product customer base",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Target 8-12 clients at $5-10K/mo via LinkedIn and referrals",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "White-label additional services (thumbnails, strategy) as upsells",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "1 editor + project manager: $5,000-$10,000/month per client. Senior + junior editor + PM: $9,000-$16,000/month. Full creative team (editors + motion + thumbnails + strategy): $15,000-$25,000+/month. White-label services for other agencies: 60-70% of retail rate for guaranteed volume. Per-video agency rates: $500-$2,500 per long-form video, $150-$500 per short-form clip. Always price on team + outcome, never on hours.",
       "unit_economics": {
         "unit": "agency client retainer",
-        "price_range": [5000, 10000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          5000,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small agency (3 clients)", "per_year": 36 },
-          { "label": "Mid agency (6 clients)", "per_year": 72 },
-          { "label": "Full agency (10 clients)", "per_year": 120 }
+          {
+            "label": "Small agency (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Mid agency (6 clients)",
+            "per_year": 72
+          },
+          {
+            "label": "Full agency (10 clients)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "Video editing agencies scale differently from other creative agencies because the work is inherently sequential and time-bound (you cannot batch-edit a weekly YouTube show like you can batch-write blog posts). This means the editor-to-client ratio is the binding constraint, and AI tools that reduce per-video editing time directly increase agency profitability without raising headcount. The agencies winning in 2026 combine human editorial judgment with AI-powered rough assembly, auto-captioning, and long-to-short repurposing to serve 2-3x more clients per editor than manual-only shops. Your content platform and digital product customer base also create a talent pipeline: course students become potential junior editor hires who already understand your methodology.",

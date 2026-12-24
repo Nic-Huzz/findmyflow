@@ -101,6 +101,43 @@
         "Training only during the season. Off-season is where skill development happens and where parents are most willing to invest in private coaching. Build your calendar around the full annual cycle, not just competition months."
       ],
       "acquisition": "Start at the source: youth sports clubs, academies, and local gyms where athletes and parents already congregate. Offer to run a free 30-minute speed clinic at a local club's practice to demonstrate your coaching style and collect parent contact info. School athletic directors and PE teachers are underused referral channels. Online, coaching marketplaces (CoachUp, TeachMe.To) provide inbound leads while you build direct referrals. Local Facebook parent groups for youth sports leagues convert well because the buyer (the parent) has immediate context. One former D1 football player built a client base of 600 athletes by coaching at different community facilities before opening his own space.",
+      "acquisition_actions": [
+        {
+          "text": "Offer to run a free 30-min speed clinic at a local youth sports club",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Collect parent contact info at every club practice and game",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Tell every parent at the club you now offer private coaching",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask your first 5 happy clients for explicit referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "List on CoachUp, TeachMe.To, and Thumbtack for inbound leads",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Connect with school athletic directors and PE teachers for referrals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post in local Facebook parent groups for youth sports leagues",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing_benchmarks": {
         "entry_level_private": "$30-50/hr for new coaches or discounted intro sessions",
         "established_private": "$65-120/hr for experienced coaches (US national median ~$75/hr for 60-min session)",
@@ -112,12 +149,27 @@
       "pricing": "Entry Level Private: $30-50/hr for new coaches or discounted intro sessions. Established Private: $65-120/hr for experienced coaches (US national median ~$75/hr for 60-min session). Elite Specialist: $150-250+/hr for former pros, college prep specialists, or premium sports (golf, tennis). Platform Rates After Commission: $25-40/hr effective (CoachUp, Thumbtack take 15-25%). Semi Private Per Athlete: $25-45/hr per athlete in groups of 3-6 (coach earns $100-270/hr total)",
       "unit_economics": {
         "unit": "coaching session",
-        "price_range": [65, 120],
-        "capacity_range": [1, 6],
+        "price_range": [
+          65,
+          120
+        ],
+        "capacity_range": [
+          1,
+          6
+        ],
         "frequency_options": [
-          { "label": "Side hustle (10 sessions/week)", "per_year": 520 },
-          { "label": "Part-time (15 sessions/week)", "per_year": 780 },
-          { "label": "Full-time (25 sessions/week)", "per_year": 1300 }
+          {
+            "label": "Side hustle (10 sessions/week)",
+            "per_year": 520
+          },
+          {
+            "label": "Part-time (15 sessions/week)",
+            "per_year": 780
+          },
+          {
+            "label": "Full-time (25 sessions/week)",
+            "per_year": 1300
+          }
         ]
       },
       "unique_to_career": "Unlike yoga or PT, the barrier to entry can be as low as an open field and some cones. Speed and agility training requires zero facility cost. But the flip side is that every former athlete thinks they can coach, so competition is high at the entry level. Your differentiator is not your playing history, it is your ability to diagnose movement, communicate corrections, and produce measurable improvements. The parent is buying results for their child, not a workout.",
@@ -261,6 +313,33 @@
         "Failing to document results between packages. At this rung, you need case studies: 'Athlete A dropped 0.4 seconds off their 40-yard dash in 8 weeks' or 'Team B went from 0-8 to 6-2 after one off-season training cycle.' Without proof, you cannot justify $1,000-2,000 packages."
       ],
       "acquisition": "Your best package clients come from per-session athletes who saw results and whose parents want structured, long-term development. The seasonal calendar does most of the selling: 'Off-season training starts June 1, spots are limited to 6 athletes per group.' School coaches become a referral channel here: offer to run a free pre-season conditioning session for a school team, then convert individual athletes to paid packages. Club directors and league administrators will promote your packages to their membership if you offer a club discount (10%) or run a free clinic. At this stage, your before-and-after metrics do the selling better than any ad.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch seasonal packages to existing per-session athletes and parents",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Offer a free pre-season conditioning session at a school team practice",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask club directors to promote packages to their membership",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Share before-and-after athlete metrics as social proof to parents",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Build referral relationships with school coaches",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing_benchmarks": {
         "basic_seasonal_package": "$350-800 for 10-20 sessions across a training block",
         "premium_training_package": "$960-2,400 for 8-12 week comprehensive programs (2-3x/week)",
@@ -273,12 +352,27 @@
       "pricing": "Basic Seasonal Package: $350-800 for 10-20 sessions across a training block. Premium Training Package: $960-2,400 for 8-12 week comprehensive programs (2-3x/week). College Prep Package: $1,500-5,000 for 3-6 month intensive recruiting preparation. Semi Private Package: $600-1,200 per athlete for 8-12 week semi-private (3-6 athletes). Off Season Elite: $1,299 for 8-week daily coached training (high-commitment athletes). Monthly Retainer: $400-800/month for ongoing weekly training with programming",
       "unit_economics": {
         "unit": "training package",
-        "price_range": [600, 2400],
-        "capacity_range": [1, 6],
+        "price_range": [
+          600,
+          2400
+        ],
+        "capacity_range": [
+          1,
+          6
+        ],
         "frequency_options": [
-          { "label": "5 active packages at a time", "per_year": 15 },
-          { "label": "10 active packages at a time", "per_year": 30 },
-          { "label": "20 active packages (mix 1:1 + semi-private)", "per_year": 60 }
+          {
+            "label": "5 active packages at a time",
+            "per_year": 15
+          },
+          {
+            "label": "10 active packages at a time",
+            "per_year": 30
+          },
+          {
+            "label": "20 active packages (mix 1:1 + semi-private)",
+            "per_year": 60
+          }
         ]
       },
       "unique_to_career": "Sports coaching packages have a natural advantage over yoga or PT packages: external deadlines. The SAT has a test date; the yoga retreat does not. Similarly, tryout dates, season openers, and college showcase tournaments create urgency that the coach does not need to manufacture. 'Your tryout is March 15, we start January 6, that is 10 weeks' is a package that sells itself. The seasonal cycle also means package renewal is built in: off-season package leads to pre-season package leads to in-season maintenance.",
@@ -428,6 +522,38 @@
         "Only running summer camps. School holidays (winter break, spring break, long weekends) are camp opportunities. After-school clinics (1-2 hours, 2x/week) run year-round. Weekend workshops for specific skills (goalkeeping, hitting, pitching) fill schedule gaps."
       ],
       "acquisition": "Camps and clinics are both a product and a marketing channel. Every camp attendee's parent is a potential package buyer. Schools and recreation departments actively seek camp providers for their facilities during holidays and off-hours. Approach them in January for summer camp slots. Youth sports league directors will promote your camps to their entire membership in exchange for a league discount (10-15%). Local businesses (sports stores, physio clinics, nutrition shops) will sponsor camps in exchange for signage and flyer distribution. Online, camp registration platforms (ActivityHero, CampDoc) provide inbound family discovery. One youth soccer academy model shows $60K+ first-year revenue from camps and group programs alone with rented venues.",
+      "acquisition_actions": [
+        {
+          "text": "Partner with schools and rec departments to host camps at their venues",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Register on camp platforms like ActivityHero and CampDoc",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Ask youth sports league directors to promote camps to membership",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Approach local sports stores and physio clinics for camp sponsorship",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Collect parent emails and reviews at every camp for future marketing",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Offer league discount (10-15%) to partner organisations",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing_benchmarks": {
         "single_day_clinic": "$50-100 per athlete for 2-4 hour specialist clinic",
         "multi_day_camp": "$175-400 per athlete for 3-5 day camp (3-4 hours/day)",
@@ -440,12 +566,27 @@
       "pricing": "Single Day Clinic: $50-100 per athlete for 2-4 hour specialist clinic. Multi Day Camp: $175-400 per athlete for 3-5 day camp (3-4 hours/day). Premium Elite Camp: $500-1,200 per athlete for week-long intensive with film analysis. Weekly Academy Monthly: $120-250/month per athlete for 2x/week group training. Camp Revenue Per Week: $4,000-16,000 for 20-40 athletes at $200-400/head. School Partnership Split: Coach keeps 70-80% of revenue, school provides facility and promotion",
       "unit_economics": {
         "unit": "camp/clinic week",
-        "price_range": [4000, 16000],
-        "capacity_range": [20, 40],
+        "price_range": [
+          4000,
+          16000
+        ],
+        "capacity_range": [
+          20,
+          40
+        ],
         "frequency_options": [
-          { "label": "4 camp weeks/year + monthly academy", "per_year": 16 },
-          { "label": "8 camp weeks/year + weekly academy", "per_year": 60 },
-          { "label": "10 camp weeks/year + 3 academy groups", "per_year": 166 }
+          {
+            "label": "4 camp weeks/year + monthly academy",
+            "per_year": 16
+          },
+          {
+            "label": "8 camp weeks/year + weekly academy",
+            "per_year": 60
+          },
+          {
+            "label": "10 camp weeks/year + 3 academy groups",
+            "per_year": 166
+          }
         ]
       },
       "unique_to_career": "Camps are the sports coaching equivalent of yoga retreats, but with three advantages: (1) parents EXPECT to pay for sports camps during school holidays, so there is zero sales friction, (2) camps have natural repeat demand because every school holiday is a camp opportunity, and (3) youth sports camps can be marketed to age groups, meaning one coach can run separate camps for 8-10s, 11-13s, and 14-16s, tripling capacity without tripling space. The camp-to-academy pipeline is also unique: a child attends a week-long camp, the parent sees improvement, and they sign up for the year-round weekly academy.",
@@ -594,6 +735,38 @@
         "Ignoring the parent audience. For youth sports, the parent is the buyer. Content that helps parents understand what good coaching looks like, how to support their athlete's development, and what to look for in a training program builds trust with the person who writes the check."
       ],
       "acquisition": "Content shifts your acquisition from local to global. YouTube and Instagram allow coaches anywhere in the world to find your drills and training methods. But the primary value of content for a sports coach is LOCAL authority: when a parent in your area searches 'best youth soccer training [your city],' your YouTube channel and Instagram full of real coaching footage makes you the obvious choice. Content also creates referral ammunition: parents share your drill videos in their team group chats, which is free marketing to your exact target audience. Sports betting and fantasy partnerships pay $500-5,000+ per integration for analysis content, adding a revenue layer unique to sports.",
+      "acquisition_actions": [
+        {
+          "text": "Post 3-5 drill demo and athlete transformation videos per week",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Repurpose camp and session footage into YouTube and Instagram content",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a free PDF training plan as email list lead magnet",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Title videos with searchable sport-specific queries parents look for",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Guest on sports parenting podcasts and local sports radio",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Collaborate with coaches in adjacent sports for cross-promotion",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing_benchmarks": {
         "youtube_ad_revenue": "$4-8 RPM for sports coaching content (higher than entertainment, lower than finance)",
         "sponsorships": "$500-5,000 per video at 10K-100K subscribers from sports equipment, supplement, and training brands",
@@ -605,12 +778,27 @@
       "pricing": "Youtube Ad Revenue: $4-8 RPM for sports coaching content (higher than entertainment, lower than finance). Sponsorships: $500-5,000 per video at 10K-100K subscribers from sports equipment, supplement, and training brands. Affiliate Income: $200-2,000/month from equipment recommendations (cones, bands, training gear, coaching software). Lead Generation Value: Each email subscriber is worth $2-10/month in future camp, package, and membership sales. Content As Leverage: Content is not the main revenue. It is the authority-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible.",
       "unit_economics": {
         "unit": "content piece (drill video/breakdown)",
-        "price_range": [50, 2000],
-        "capacity_range": [1000, 100000],
+        "price_range": [
+          50,
+          2000
+        ],
+        "capacity_range": [
+          1000,
+          100000
+        ],
         "frequency_options": [
-          { "label": "3 videos/week", "per_year": 156 },
-          { "label": "5 videos/week + monthly sponsor", "per_year": 272 },
-          { "label": "Daily clips + 2 long-form/week", "per_year": 469 }
+          {
+            "label": "3 videos/week",
+            "per_year": 156
+          },
+          {
+            "label": "5 videos/week + monthly sponsor",
+            "per_year": 272
+          },
+          {
+            "label": "Daily clips + 2 long-form/week",
+            "per_year": 469
+          }
         ]
       },
       "unique_to_career": "Sports coaching content has a unique advantage: results are visual and measurable. A yoga instructor demonstrating a pose shows the pose. A sports coach showing an athlete's sprint form improving over 8 weeks shows transformation. Before-and-after athletic performance is inherently compelling content. Additionally, sports content has natural virality: highlight clips, impressive athletic feats, and dramatic improvement montages get shared in ways that PT exercises or meditation content do not. Jomboy Media built 2M+ subscribers with pure sports analysis. Thinking Basketball built a devoted following with NBA film breakdowns.",
@@ -754,6 +942,33 @@
         "Trying to build custom software instead of using existing coaching platforms. TrainHeroic, CoachNow, TrueCoach, and Skool handle programming delivery, video analysis, payments, and community. Build your coaching, not your tech stack."
       ],
       "acquisition": "Your content audience (Rung 4) feeds the membership. YouTube viewers and Instagram followers become email subscribers via free training plans; email subscribers try one-time marketplace programs; program buyers upgrade to the full membership. Existing local clients who move, age out, or want supplementary online coaching between sessions are natural members. The TrainHeroic Marketplace provides built-in discovery: 2.1M athletes browsing coach programs. Cross-promotion with other coaches in complementary sports or positions expands reach. At scale, some online sports coaches manage 200-500+ remote athletes through app-based programming at $29-79/month each.",
+      "acquisition_actions": [
+        {
+          "text": "Launch membership to email list and existing camp/package clients first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List training programs on TrainHeroic Marketplace for discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Offer former local clients who moved away as founding online members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Cross-promote with coaches in complementary sports or positions",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Drop seasonal program updates to retain members year-round",
+          "frequency": "monthly",
+          "type": "content"
+        }
+      ],
       "pricing_benchmarks": {
         "training_program_one_time": "$20-97 for a single training block (via TrainHeroic Marketplace or Gumroad)",
         "basic_membership": "$19-39/month for training programs and community access",
@@ -766,12 +981,27 @@
       "pricing": "Training Program One Time: $20-97 for a single training block (via TrainHeroic Marketplace or Gumroad). Basic Membership: $19-39/month for training programs and community access. Premium Membership: $49-79/month for programs plus live coaching calls and video analysis. Vip Tier: $97-149/month for programs, calls, and monthly 1:1 video review. Annual Plans: $199-599/year (offer 2 months free for annual commitment). Revenue At Scale: 150 members at $49/month = $7,350/month recurring. Top TrainHeroic coaches manage 200-500+ remote athletes.",
       "unit_economics": {
         "unit": "membership subscriber",
-        "price_range": [19, 79],
-        "capacity_range": [1, 1],
+        "price_range": [
+          19,
+          79
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "50 members", "per_year": 600 },
-          { "label": "150 members", "per_year": 1800 },
-          { "label": "500 members", "per_year": 6000 }
+          {
+            "label": "50 members",
+            "per_year": 600
+          },
+          {
+            "label": "150 members",
+            "per_year": 1800
+          },
+          {
+            "label": "500 members",
+            "per_year": 6000
+          }
         ]
       },
       "unique_to_career": "Online sports coaching memberships have a retention advantage over yoga or PT memberships: the athletic calendar. Members do not wonder 'should I keep paying?' because the next season is always approaching. Off-season membership transitions seamlessly to pre-season, then in-season, then back to off-season. The cycle is infinite. Additionally, training apps (TrainHeroic, CoachNow) provide built-in delivery infrastructure that yoga and PT memberships lack: programmed workouts, video analysis tools, progress tracking, and athlete communication, all in one platform. The technology is purpose-built for this exact use case.",
@@ -921,6 +1151,33 @@
         "Ignoring quality control. If certified coaches deliver poor results, your brand suffers. Include evaluation requirements, annual recertification, and observable competency standards. The certification should be hard to get and meaningful to hold."
       ],
       "acquisition": "Your membership community (Rung 5) is the primary source of certification candidates. Coaches who follow your content and use your programs want to learn your full system. Aspiring coaches in your audience see your methodology working and want the credentials. Additionally, the institutional market actively seeks proven coaching curricula: school athletic departments, parks and recreation programs, youth sports leagues, and club organisations need structured coach training. Conference presentations (NSCA National Conference, iSport360 events, local coaching clinics) position you as the methodological authority. Parisi Speed School proves the ceiling: 200+ locations, $2.4M average unit revenue, built entirely on a certified speed training methodology.",
+      "acquisition_actions": [
+        {
+          "text": "Present at NSCA National Conference and local coaching clinics",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Recruit certification candidates from your membership community",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Pitch institutional licensing to school athletic departments",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Approach parks and rec programs and youth sports organisations",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Collect certified coach athlete outcomes as marketing proof",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing_benchmarks": {
         "individual_certification": "$1,500-5,000 per trainee for 6-12 week program",
         "annual_renewal": "$200-500/year for continued certification and updated materials",
@@ -933,12 +1190,27 @@
       "pricing": "Individual Certification: $1,500-5,000 per trainee for 6-12 week program. Annual Renewal: $200-500/year for continued certification and updated materials. Methodology License: $200-500/month per coach for ongoing system access and updates. Franchise Model: $25,000-50,000 franchise fee plus 6-10% royalty (Parisi model). Institutional Licensing: $5,000-25,000/year per school, club, or organisation. Train The Trainer Cohort: 8 trainees at $3,000 each = $24,000 per cohort, 2-4 cohorts per year",
       "unit_economics": {
         "unit": "certification enrollment",
-        "price_range": [1500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "2 cohorts/year (8 trainees each)", "per_year": 16 },
-          { "label": "4 cohorts/year (10 trainees each)", "per_year": 40 },
-          { "label": "4 cohorts + 5 institutional licenses/year", "per_year": 45 }
+          {
+            "label": "2 cohorts/year (8 trainees each)",
+            "per_year": 16
+          },
+          {
+            "label": "4 cohorts/year (10 trainees each)",
+            "per_year": 40
+          },
+          {
+            "label": "4 cohorts + 5 institutional licenses/year",
+            "per_year": 45
+          }
         ]
       },
       "unique_to_career": "Sports coaching certification has a scaling advantage that yoga teacher training (YTT) does not: the franchise model. Yoga studios are aesthetic, location-dependent businesses. Speed training facilities need a field and some cones. This dramatically lower facility requirement means your certified coaches can launch faster and in more locations. Parisi Speed School has 200+ franchised locations; no yoga certification has achieved this scale. Additionally, the institutional market (schools, clubs, recreation departments) actively purchases coaching curricula, creating a B2B revenue stream that individual yoga or PT certifications rarely access. The ceiling is venture-scale: IMG Academy is valued in the billions.",

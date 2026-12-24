@@ -70,7 +70,7 @@
     "2_to_3": "A solopreneur launches a second product or service line. A franchise operator opens a second unit with $200K-$400K additional capital, encountering the two-location trap where attention splits and both units underperform. The franchise playbook helps but does not eliminate this risk.",
     "3_to_4": "A solopreneur builds systems and hires a small team. A franchise operator builds a multi-unit management layer with area managers and standardised reporting across 3-5 units. The franchise system provides operational templates; the solopreneur must create their own.",
     "4_to_5": "A solopreneur becomes a CEO with 10-20 employees. A franchise operator becomes a regional operator with 6-10+ units, a district manager, shared services (accounting, HR, marketing), and $3-5M+ in deployed capital. The complexity and capital requirements are orders of magnitude higher.",
-    "5_to_6": "A solopreneur at scale has built a business worth $1-5M. A franchise operator with a 10+ unit portfolio has built a $3-10M+ asset. The franchise operator can also diversify across brands, acquire distressed units, or become a master franchisor \u2014 options unavailable to most solopreneurs."
+    "5_to_6": "A solopreneur at scale has built a business worth $1-5M. A franchise operator with a 10+ unit portfolio has built a $3-10M+ asset. The franchise operator can also diversify across brands, acquire distressed units, or become a master franchisor — options unavailable to most solopreneurs."
   },
   "commitment_spectrum": {
     "license": {
@@ -111,7 +111,7 @@
       "rung_to": "first_unit",
       "actions": [
         {
-          "text": "Read the complete Franchise Disclosure Document (FDD) cover to cover before signing anything. The FDD is a 200-400+ page legal document that every franchisor must provide at least 14 days before you sign or pay anything. Focus on Item 7 (total investment), Item 19 (financial performance representations), Item 20 (outlets opened/closed), and Item 21 (financial statements). The Joint's FDD reveals that bottom-quartile clinics lose $19,413/year \u2014 a fact the sales process will not emphasise. If the FDD has no Item 19, the franchisor is choosing not to disclose financial performance data, which is a red flag.",
+          "text": "Read the complete Franchise Disclosure Document (FDD) cover to cover before signing anything. The FDD is a 200-400+ page legal document that every franchisor must provide at least 14 days before you sign or pay anything. Focus on Item 7 (total investment), Item 19 (financial performance representations), Item 20 (outlets opened/closed), and Item 21 (financial statements). The Joint's FDD reveals that bottom-quartile clinics lose $19,413/year — a fact the sales process will not emphasise. If the FDD has no Item 19, the franchisor is choosing not to disclose financial performance data, which is a red flag.",
           "courage": {
             "people": 0,
             "money": 1,
@@ -120,7 +120,7 @@
           }
         },
         {
-          "text": "Call 20-30 existing franchisees listed in Item 20 of the FDD, including franchisees who left the system in the last 3 years. Ask: What is your actual revenue and profit? What costs surprised you? Would you do it again? What does the franchisor not tell you? The Joint's Item 20 shows the system contracted from 967 to 930 clinics \u2014 the franchisees who left know why. Franchisees who left the system are the most honest source of information and the one the franchisor hopes you will not contact.",
+          "text": "Call 20-30 existing franchisees listed in Item 20 of the FDD, including franchisees who left the system in the last 3 years. Ask: What is your actual revenue and profit? What costs surprised you? Would you do it again? What does the franchisor not tell you? The Joint's Item 20 shows the system contracted from 967 to 930 clinics — the franchisees who left know why. Franchisees who left the system are the most honest source of information and the one the franchisor hopes you will not contact.",
           "courage": {
             "people": 2,
             "money": 0,
@@ -165,7 +165,7 @@
           }
         },
         {
-          "text": "Have a franchise attorney review the franchise agreement before signing. This is NOT your regular business attorney \u2014 franchise law is a speciality. The attorney will explain the personal guarantee (unlimited, joint-and-several, survives bankruptcy, often requires spousal signature), the non-compete (typically 2 years, 25-mile radius post-termination), the transfer restrictions (franchisor approval required, transfer fee, right of first refusal), and the renewal terms. Budget $2,000-$5,000 for franchise attorney review. This is the most important $5,000 you will spend.",
+          "text": "Have a franchise attorney review the franchise agreement before signing. This is NOT your regular business attorney — franchise law is a speciality. The attorney will explain the personal guarantee (unlimited, joint-and-several, survives bankruptcy, often requires spousal signature), the non-compete (typically 2 years, 25-mile radius post-termination), the transfer restrictions (franchisor approval required, transfer fee, right of first refusal), and the renewal terms. Budget $2,000-$5,000 for franchise attorney review. This is the most important $5,000 you will spend.",
           "courage": {
             "people": 1,
             "money": 2,
@@ -176,23 +176,70 @@
       ],
       "common_mistakes": [
         "Believing the franchise sales pitch without reading the FDD. Franchise development representatives are salespeople compensated on signed agreements. The FDD is the legal truth; the sales presentation is marketing. The Joint's sales process emphasises median AUV of $527K but the FDD shows bottom-quartile clinics at $303K with net losses.",
-        "Modelling finances at median or top-quartile performance. If your financial plan requires median performance to service debt, you have a 50% chance of failure by definition. Model at bottom-quartile and ensure you can survive 18-24 months at that level. The Joint's 5-year ramp shows Year 1 at -$95K loss \u2014 your capital reserves must cover this.",
+        "Modelling finances at median or top-quartile performance. If your financial plan requires median performance to service debt, you have a 50% chance of failure by definition. Model at bottom-quartile and ensure you can survive 18-24 months at that level. The Joint's 5-year ramp shows Year 1 at -$95K loss — your capital reserves must cover this.",
         "Underestimating total capital requirements by trusting FDD Item 7 minimums. The Joint shows $245,250 minimum investment, but realistic total capital needed is $400K-$600K including adequate working capital. The difference between the FDD minimum and actual requirement is where most undercapitalised franchisees fail.",
         "Not talking to franchisees who left the system. Item 20 of every FDD lists franchisees who exited in the last year. These are the most valuable calls you will make. They will tell you about territorial encroachment, marketing fund misuse, hidden fees, and operational problems that current franchisees are contractually discouraged from discussing publicly.",
-        "Signing the franchise agreement without a franchise-specialised attorney. General business attorneys do not understand franchise law. The personal guarantee alone \u2014 unlimited, joint-and-several, surviving bankruptcy, with spousal signature \u2014 means your family's entire net worth is at risk, not just your investment.",
+        "Signing the franchise agreement without a franchise-specialised attorney. General business attorneys do not understand franchise law. The personal guarantee alone — unlimited, joint-and-several, surviving bankruptcy, with spousal signature — means your family's entire net worth is at risk, not just your investment.",
         "Choosing a franchise based on the brand you like as a consumer rather than the unit economics you can achieve as an operator. Loving The Joint as a patient does not mean it is the best investment for your capital, market, and risk tolerance."
       ],
       "time_estimate": "6-12 months from initial research to doors open. FDD review and franchisee calls: 4-8 weeks. Financing: 60-90 days for SBA 7(a) approval. Site selection and lease negotiation: 2-4 months. Buildout and permitting: 3-6 months. Training: 3 weeks. Pre-opening marketing: 6-8 weeks before opening. The Joint reports average time from signing to opening of 6-9 months. Rushing this process to 'get open faster' is one of the most expensive mistakes in franchising.",
       "acquisition": "Pre-opening marketing is your most leveraged spend. The Joint's membership model means your first 100-200 members determine whether you break even in 3 months or 18 months. Tactics: local partnerships with gyms, yoga studios, and corporate wellness programs. Grand opening events with free first adjustments ($29 value). Google Ads and Facebook Ads targeting the 10,000-25,000 household territory. The Joint's 85% membership revenue model means every new member at $79/month is worth $948/year recurring. At $91K median net profit and ~700 active members per mature clinic, each active member contributes roughly $130/year to your bottom line. Pre-opening goal: convert 150+ members before month 3.",
+      "acquisition_actions": [
+        {
+          "text": "Partner with local gyms, yoga studios, and wellness programs",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Host a grand opening event with free first adjustments",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Run Google Ads targeting your 10K-25K household territory",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Run Facebook Ads targeting local households",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Set up corporate wellness partnerships with local employers",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Target converting 150+ members before month 3",
+          "frequency": "setup",
+          "type": "capture"
+        }
+      ],
       "pricing": "The Joint Chiropractic membership: $79/month for 4 adjustments, $69 military, $49 youth, $10 extra visit, $29 first visit. Membership drives 85% of revenue. Average ~700-800 active members per mature clinic at median AUV of $527K. The membership model provides predictable recurring revenue that traditional per-visit chiropractic practices lack. Comparable franchises: Massage Envy ~1,350 members at $75/month, Orangetheory ~750 members at $169/month. The Joint's lower price point means higher volume required but lower acquisition friction.",
       "unit_economics": {
         "unit": "franchise membership (per location)",
-        "price_range": [49, 79],
-        "capacity_range": [400, 800],
+        "price_range": [
+          49,
+          79
+        ],
+        "capacity_range": [
+          400,
+          800
+        ],
         "frequency_options": [
-          { "label": "Ramping (400 members)", "per_year": 4800 },
-          { "label": "Median (700 members)", "per_year": 8400 },
-          { "label": "Top quartile (800+ members)", "per_year": 9600 }
+          {
+            "label": "Ramping (400 members)",
+            "per_year": 4800
+          },
+          {
+            "label": "Median (700 members)",
+            "per_year": 8400
+          },
+          {
+            "label": "Top quartile (800+ members)",
+            "per_year": 9600
+          }
         ]
       },
       "unique_to_career": "Unlike opening an independent business where your capital is at risk but you control the brand and system, a franchise operator's capital is at risk AND someone else controls the brand, the system, the territory, and your exit. The personal guarantee means your home, savings, and spouse's assets are collateral. The non-compete means if you fail, you cannot use the skills you developed in the same industry for 2 years within 25 miles. This is the highest-stakes entry point on any career ladder in FindMyFlow because the capital commitment is contractually locked for 10 years with no clean exit if the unit underperforms.",
@@ -217,7 +264,7 @@
         },
         {
           "name": "Google Maps / ESRI Demographics",
-          "purpose": "territory analysis \u2014 household count, income levels, competition mapping, traffic patterns for site selection",
+          "purpose": "territory analysis — household count, income levels, competition mapping, traffic patterns for site selection",
           "cost": "free (Google Maps) to $500/report (ESRI Business Analyst Online)",
           "when": "during site selection phase, before signing a lease"
         },
@@ -266,10 +313,10 @@
         "Read the FDD summary but skipped the full 300-page document. Missed that the franchise agreement contained no exclusive territory protection. Six months after opening, the franchisor approved another location 2.5 miles away. Both clinics underperformed because the territory could not support two units. Filed a complaint but the franchise agreement explicitly allowed it. (Pattern: skipped_the_fdd)",
         "Used ROBS to roll $180K of 401K retirement savings into the franchise investment. The clinic underperformed for 2 years, never reaching breakeven. Had to close, losing the entire retirement fund plus $80K in additional debt. At age 52, retirement savings were gone and the non-compete prevented working in the industry for 2 years. Spouse's signature on the personal guarantee meant both partners' credit was destroyed. (Pattern: franchise_destroyed_marriage)",
         "Budgeted exactly to the FDD Item 7 minimum of $245K. Ran out of cash in month 9 when the clinic was doing $22K/month revenue against $28K/month expenses. Could not fund marketing to accelerate membership growth because there was no reserve capital. Closed in month 14. The difference between survival and failure was $60K in additional working capital that was never budgeted. (Pattern: undercapitalized_at_signing)",
-        "Talked to 5 franchisees during due diligence \u2014 all recommended by the franchisor's development team. All 5 were top-quartile performers. Concluded the franchise was a safe investment. After opening, discovered that the median experience was far less profitable and the bottom quartile was losing money. The due diligence sample was not random; it was curated by the sales team. (Pattern: survivorship_bias_in_due_diligence)"
+        "Talked to 5 franchisees during due diligence — all recommended by the franchisor's development team. All 5 were top-quartile performers. Concluded the franchise was a safe investment. After opening, discovered that the median experience was far less profitable and the bottom quartile was losing money. The due diligence sample was not random; it was curated by the sales team. (Pattern: survivorship_bias_in_due_diligence)"
       ],
       "funding_options": "SBA 7(a) loan: most common franchise financing, prime + 2.25-4.75%, 10-20% down payment, 10-25 year term, personal guarantee mandatory for anyone with 20%+ ownership, 60-90 day approval timeline. ROBS (Rollback as Business Startup): use 401K/IRA funds, requires $50K-$75K minimum balance, C-Corp entity required, no loan payments but ~50% of ROBS businesses fail within 5 years per SBA data. HELOC: 7-9% rates, home as collateral, fastest access but puts your residence at risk. Franchisor financing: some brands offer in-house lending or preferred lender programs. The Joint partners with several SBA-approved lenders. Conventional bank loans: harder to qualify, lower rates, typically require 2+ years of business experience. Net worth requirements: The Joint requires $150K-$300K liquid capital; Orangetheory requires $500K+ net worth.",
-      "exit_value": "At first-unit stage with 12-18 months of operating history, resale value depends entirely on performance. A Joint clinic at median AUV ($527K) with $91K net profit sells for approximately $250K-$450K (2.5-5x EBITDA). A bottom-quartile clinic ($303K AUV, negative profit) sells at distressed pricing: $51K-$68K per clinic in documented bulk sales. Individual listings on BizBuySell range from $250K-$560K depending on profitability and remaining lease term. The franchisor has right of first refusal on all transfers and charges a transfer fee. Your exit requires franchisor approval, buyer qualification, and payment of the transfer fee \u2014 you cannot sell freely.",
+      "exit_value": "At first-unit stage with 12-18 months of operating history, resale value depends entirely on performance. A Joint clinic at median AUV ($527K) with $91K net profit sells for approximately $250K-$450K (2.5-5x EBITDA). A bottom-quartile clinic ($303K AUV, negative profit) sells at distressed pricing: $51K-$68K per clinic in documented bulk sales. Individual listings on BizBuySell range from $250K-$560K depending on profitability and remaining lease term. The franchisor has right of first refusal on all transfers and charges a transfer fee. Your exit requires franchisor approval, buyer qualification, and payment of the transfer fee — you cannot sell freely.",
       "commitment_spectrum_level": "single_unit",
       "cumulative_months": {
         "low": 6,
@@ -309,7 +356,7 @@
           }
         },
         {
-          "text": "Implement financial controls before stepping out of daily operations: dual-signature requirements for expenses over $500, weekly P&L reviews, daily deposit verification, inventory counts, and time clock monitoring. Manager theft is a documented pattern in franchise operations \u2014 not because managers are dishonest, but because without controls, the temptation increases and detection decreases. Set up QuickBooks or Xero alerts for unusual transactions.",
+          "text": "Implement financial controls before stepping out of daily operations: dual-signature requirements for expenses over $500, weekly P&L reviews, daily deposit verification, inventory counts, and time clock monitoring. Manager theft is a documented pattern in franchise operations — not because managers are dishonest, but because without controls, the temptation increases and detection decreases. Set up QuickBooks or Xero alerts for unusual transactions.",
           "courage": {
             "people": 2,
             "money": 1,
@@ -318,7 +365,7 @@
           }
         },
         {
-          "text": "Transition from owner-operator to owner-overseer over 8-12 weeks. Week 1-2: manager shadows you. Week 3-4: manager leads, you shadow. Week 5-6: you work 3 days/week, manager runs the other 4. Week 7-8: you work 2 days/week. Week 9-12: you visit weekly for P&L review and team meeting. Do not go from 50 hours/week to zero overnight \u2014 the transition must be gradual to identify gaps in the manager's capabilities.",
+          "text": "Transition from owner-operator to owner-overseer over 8-12 weeks. Week 1-2: manager shadows you. Week 3-4: manager leads, you shadow. Week 5-6: you work 3 days/week, manager runs the other 4. Week 7-8: you work 2 days/week. Week 9-12: you visit weekly for P&L review and team meeting. Do not go from 50 hours/week to zero overnight — the transition must be gradual to identify gaps in the manager's capabilities.",
           "courage": {
             "people": 2,
             "money": 0,
@@ -338,29 +385,71 @@
       ],
       "common_mistakes": [
         "Hiring a manager before the clinic's AUV can support the salary. At The Joint, a clinic manager at $45K/year requires roughly $450K+ AUV to maintain profitability. Hiring at $350K AUV means the manager's salary consumes most or all of the net profit, and you are paying someone to do work that was generating income when you did it yourself.",
-        "Hiring a friend or family member as clinic manager instead of the most qualified candidate. This is the most common and most damaging management mistake in franchise operations. When performance issues arise \u2014 and they will \u2014 the personal relationship prevents honest feedback and eventual termination. Business relationships and personal relationships require different dynamics.",
+        "Hiring a friend or family member as clinic manager instead of the most qualified candidate. This is the most common and most damaging management mistake in franchise operations. When performance issues arise — and they will — the personal relationship prevents honest feedback and eventual termination. Business relationships and personal relationships require different dynamics.",
         "Stepping out of daily operations without financial controls. The pattern 'trusted the wrong person, no systems' appears in franchise failure data repeatedly. Even with an honest manager, without controls you cannot detect problems until they are severe. Implement automated reporting, dual signatures, and weekly financial reviews before stepping back.",
-        "Not documenting the processes that made the clinic successful. Everything in your head \u2014 member sales approach, scheduling optimisation, staff motivation techniques \u2014 must be written down before transferring to a manager. What is not documented cannot be replicated.",
+        "Not documenting the processes that made the clinic successful. Everything in your head — member sales approach, scheduling optimisation, staff motivation techniques — must be written down before transferring to a manager. What is not documented cannot be replicated.",
         "Going from 50 hours/week to near-zero overnight once the manager starts. The first 90 days of a new manager require 15-20 hours/week of oversight and coaching. Dropping to zero immediately creates a performance gap that may take months to detect and correct."
       ],
       "time_estimate": "12-24 months from opening to hiring a manager, depending on ramp speed. The Joint's historical ramp to profitability was ~18 months (Year 1: -$95K loss, Year 2: $49K profit). Newer openings (2025-2026) are reporting ~3-month breakeven, which would accelerate the manager hire timeline to 9-12 months. The trigger is not time but performance: consistent AUV above $450K for 3+ consecutive months. Massage Envy franchisees report similar timelines: 12-18 months to reach a revenue level that supports a manager hire.",
       "acquisition": "At this rung, member acquisition shifts from launch-mode (grand opening events, heavy paid advertising) to steady-state growth. Focus on: Google Business Profile optimisation (The Joint clinics ranking in local search 3-pack convert at 15-25% higher rates), member referral programs ($10-$20 credit per referral), corporate wellness partnerships (employers offering The Joint as an employee benefit), community partnerships (gym cross-promotions, local business networking groups), and retention marketing (reducing monthly churn by 1-2% has more impact than adding 10 new members). Target: net positive membership growth of 15-25 members/month after stabilisation.",
-      "pricing": "Same membership pricing as Rung 1 ($79/month, $69 military, $49 youth). At this rung, the focus shifts from pricing to unit economics: tracking cost per member acquisition ($50-$150 through paid channels, $10-$30 through referrals), lifetime value per member (average tenure 8-14 months = $632-$1,106 LTV at $79/month), and contribution margin per member after all variable costs. The manager hire changes your cost structure: at $450K AUV with a $45K manager, your effective owner profit drops from ~$91K to ~$46K, but you gain 30-40 hours/week of your time back \u2014 the prerequisite for scaling to unit 2.",
+      "acquisition_actions": [
+        {
+          "text": "Optimise Google Business Profile for local search 3-pack",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Launch member referral program ($10-$20 credit per referral)",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Pitch corporate wellness partnerships to local employers",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up gym cross-promotions and business networking groups",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Run retention marketing to reduce monthly churn by 1-2%",
+          "frequency": "monthly",
+          "type": "outreach"
+        }
+      ],
+      "pricing": "Same membership pricing as Rung 1 ($79/month, $69 military, $49 youth). At this rung, the focus shifts from pricing to unit economics: tracking cost per member acquisition ($50-$150 through paid channels, $10-$30 through referrals), lifetime value per member (average tenure 8-14 months = $632-$1,106 LTV at $79/month), and contribution margin per member after all variable costs. The manager hire changes your cost structure: at $450K AUV with a $45K manager, your effective owner profit drops from ~$91K to ~$46K, but you gain 30-40 hours/week of your time back — the prerequisite for scaling to unit 2.",
       "unit_economics": {
         "unit": "managed location (monthly revenue)",
-        "price_range": [35000, 45000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          35000,
+          45000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Stabilising ($35K/mo revenue)", "per_year": 12 },
-          { "label": "Median ($44K/mo revenue)", "per_year": 12 },
-          { "label": "Top performer ($55K/mo revenue)", "per_year": 12 }
+          {
+            "label": "Stabilising ($35K/mo revenue)",
+            "per_year": 12
+          },
+          {
+            "label": "Median ($44K/mo revenue)",
+            "per_year": 12
+          },
+          {
+            "label": "Top performer ($55K/mo revenue)",
+            "per_year": 12
+          }
         ]
       },
-      "unique_to_career": "In most careers, 'hiring your first employee' is a growth milestone. In franchise operations, hiring a manager is specifically about replacing yourself in daily operations so you can focus on opening unit 2. The franchise system provides operational playbooks that make this replacement more feasible than in an independent business \u2014 your manager follows the franchisor's system, not a system you invented. The unique challenge: franchise agreements often specify minimum owner involvement requirements. Check your agreement for 'owner-operator' clauses that may limit how absentee you can be.",
+      "unique_to_career": "In most careers, 'hiring your first employee' is a growth milestone. In franchise operations, hiring a manager is specifically about replacing yourself in daily operations so you can focus on opening unit 2. The franchise system provides operational playbooks that make this replacement more feasible than in an independent business — your manager follows the franchisor's system, not a system you invented. The unique challenge: franchise agreements often specify minimum owner involvement requirements. Check your agreement for 'owner-operator' clauses that may limit how absentee you can be.",
       "tools": [
         {
           "name": "The Joint's proprietary clinic management software",
-          "purpose": "member management, scheduling, visit tracking, revenue reporting \u2014 mandatory franchisor-provided system",
+          "purpose": "member management, scheduling, visit tracking, revenue reporting — mandatory franchisor-provided system",
           "cost": "$599/month tech fee (included in ongoing franchise costs)",
           "when": "from day one; this is the system of record for all clinic operations"
         },
@@ -395,7 +484,7 @@
           "type": "required",
           "cost": "included in franchise fees",
           "time": "ongoing (annual conference, webinars, field visits)",
-          "note": "Most franchise systems provide ongoing training through annual conventions, regional meetings, and field consultant visits. The Joint provides ongoing support through Franchise Business Consultants. Attend every session \u2014 the peer learning from other franchisees is as valuable as the formal training."
+          "note": "Most franchise systems provide ongoing training through annual conventions, regional meetings, and field consultant visits. The Joint provides ongoing support through Franchise Business Consultants. Attend every session — the peer learning from other franchisees is as valuable as the formal training."
         },
         {
           "name": "Leadership and management training (Dale Carnegie, Situational Leadership)",
@@ -420,8 +509,8 @@
         }
       ],
       "startup_costs": "Budget $60K-$100K for the manager transition: clinic manager salary for first 6 months ($22K-$40K, the period where you are still partially involved and the ROI is lowest), payroll and HR setup costs ($500-$1,000), security and monitoring systems ($1,000-$3,000), SOP documentation time (40-60 hours of your time), training materials ($500-$1,000), and operating capital buffer for the profit reduction during transition ($30K-$50K, because net profit drops by the manager's salary before the second unit opens). This is not 'new' money but reallocated from your existing operational cash flow.",
-      "hours_per_week": "Transitioning from 50-70 hours/week to 10-20 hours/week over 8-12 weeks. Post-transition: 10-15 hours/week \u2014 weekly P&L review meeting with manager (2 hours), weekly team meeting attendance (1 hour), financial and operations dashboard review (3-4 hours), strategic planning and marketing oversight (2-3 hours), franchisor relationship management (1-2 hours). The freed time (30-40 hours/week) is the capital you invest in researching and planning unit 2.",
-      "risk_profile": "Medium risk. The capital is already deployed (unit 1 is operating), so the incremental risk is the manager's salary ($45K-$80K/year) and the potential for performance decline during the transition. If the manager underperforms, your fallback is returning to owner-operator mode \u2014 painful but not catastrophic. The real risk is manager theft or incompetence that goes undetected due to poor financial controls. Documented franchise failure pattern: 'trusted wrong person, no systems.' Mitigate by implementing financial controls BEFORE the transition, not after a problem surfaces.",
+      "hours_per_week": "Transitioning from 50-70 hours/week to 10-20 hours/week over 8-12 weeks. Post-transition: 10-15 hours/week — weekly P&L review meeting with manager (2 hours), weekly team meeting attendance (1 hour), financial and operations dashboard review (3-4 hours), strategic planning and marketing oversight (2-3 hours), franchisor relationship management (1-2 hours). The freed time (30-40 hours/week) is the capital you invest in researching and planning unit 2.",
+      "risk_profile": "Medium risk. The capital is already deployed (unit 1 is operating), so the incremental risk is the manager's salary ($45K-$80K/year) and the potential for performance decline during the transition. If the manager underperforms, your fallback is returning to owner-operator mode — painful but not catastrophic. The real risk is manager theft or incompetence that goes undetected due to poor financial controls. Documented franchise failure pattern: 'trusted wrong person, no systems.' Mitigate by implementing financial controls BEFORE the transition, not after a problem surfaces.",
       "failure_patterns": [
         "Hired a clinic manager at $55K/year when the clinic was doing $380K AUV. The manager's salary plus employer taxes and benefits consumed all net profit. Operated at breakeven for 8 months, then had to let the manager go and return to owner-operator mode, losing 8 months of time and $35K in salary costs. The clinic's AUV was simply too low to support management overhead. (Pattern: the_model_was_the_owner)",
         "Hired a manager and immediately stopped visiting the clinic, checking in only via monthly P&L reports. After 6 months, discovered the manager had been offering unauthorized discounts to friends and family, waiving first-visit fees without documentation, and skimming cash from drop-in visits. Total losses: $12K in revenue plus the cost of termination and rehiring. The P&L showed declining revenue but the owner attributed it to seasonality. (Pattern: manager_theft_no_controls)",
@@ -505,34 +594,76 @@
       ],
       "time_estimate": "6-12 months from decision to open unit 2 to doors open, plus 3-6 months of unit 1 proving stability first. Total timeline from manager hire to unit 2 opening: 9-18 months. The Joint's average multi-unit operator (3.4 units among 260 multi-unit franchisees operating 896 clinics) typically spaces unit openings 12-18 months apart. Faster expansion increases risk; slower expansion may forfeit territory to competitors. Massage Envy multi-unit operators report similar timelines of 12-24 months between unit openings.",
       "acquisition": "Unit 2 benefits from unit 1's brand presence but requires its own local marketing. Pre-opening tactics: transfer 50-100 members from unit 1's waitlist or overflow (if unit 1 is at capacity), cross-promote at unit 1 with 'new location closer to your home' messaging, leverage unit 1's Google reviews and social proof in unit 2's marketing, and execute the same grand opening playbook with $10K-$20K pre-opening marketing budget. At two units, you can begin employer-level corporate wellness partnerships (offering multiple convenient locations increases employer interest). Target: 100-150 pre-registered members at unit 2 opening.",
+      "acquisition_actions": [
+        {
+          "text": "Transfer 50-100 members from unit 1 waitlist to unit 2",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Cross-promote unit 2 at unit 1 ('new location closer to you')",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Leverage unit 1's Google reviews in unit 2's marketing",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Execute grand opening playbook with $10K-$20K marketing budget",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Pitch employer-level corporate wellness (multiple locations)",
+          "frequency": "setup",
+          "type": "outreach"
+        }
+      ],
       "pricing": "Same membership pricing ($79/month base). At two units, you can begin tracking cross-unit metrics: members who visit both locations, referrals from unit 1 members to unit 2, and shared corporate accounts. Combined AUV target: $950K-$1.1M across two units (not 2x median, because unit 2 ramps slower). Combined net profit at stabilisation: $130K-$200K across two units, minus any area manager cost. The two-unit stage is typically less profitable per unit than a single optimised unit because of the split-attention effect.",
       "unit_economics": {
         "unit": "franchise location (annual revenue)",
-        "price_range": [475000, 550000],
-        "capacity_range": [2, 2],
+        "price_range": [
+          475000,
+          550000
+        ],
+        "capacity_range": [
+          2,
+          2
+        ],
         "frequency_options": [
-          { "label": "Ramping (2 units, $475K avg AUV)", "per_year": 2 },
-          { "label": "Stabilised (2 units, $527K avg AUV)", "per_year": 2 },
-          { "label": "Top performer (2 units, $600K+ avg AUV)", "per_year": 2 }
+          {
+            "label": "Ramping (2 units, $475K avg AUV)",
+            "per_year": 2
+          },
+          {
+            "label": "Stabilised (2 units, $527K avg AUV)",
+            "per_year": 2
+          },
+          {
+            "label": "Top performer (2 units, $600K+ avg AUV)",
+            "per_year": 2
+          }
         ]
       },
-      "unique_to_career": "The second unit is the defining transition in franchise operations because it proves whether you are building a portfolio or just owning a job. The two-location trap \u2014 where the owner's attention splits and both units underperform \u2014 is specific to operator businesses and does not exist in solopreneur or content careers. The franchise system mitigates this with standardised operations, but it does not eliminate the management complexity. At The Joint, 70% of franchisees are multi-unit operators, suggesting the system is designed for this transition, but the 30% who remain single-unit may have learned the hard way that multi-unit was not for them.",
+      "unique_to_career": "The second unit is the defining transition in franchise operations because it proves whether you are building a portfolio or just owning a job. The two-location trap — where the owner's attention splits and both units underperform — is specific to operator businesses and does not exist in solopreneur or content careers. The franchise system mitigates this with standardised operations, but it does not eliminate the management complexity. At The Joint, 70% of franchisees are multi-unit operators, suggesting the system is designed for this transition, but the 30% who remain single-unit may have learned the hard way that multi-unit was not for them.",
       "tools": [
         {
           "name": "Multi-unit dashboard (Google Data Studio, Tableau, or franchise POS reporting)",
-          "purpose": "side-by-side KPI comparison across units \u2014 member count, revenue, cancellations, staff utilisation, net profit by location",
+          "purpose": "side-by-side KPI comparison across units — member count, revenue, cancellations, staff utilisation, net profit by location",
           "cost": "free (Google Data Studio) to $70/month (Tableau)",
           "when": "before unit 2 opens; the dashboard must be live from day one"
         },
         {
           "name": "Slack or Microsoft Teams",
-          "purpose": "communication hub for both clinic managers \u2014 daily check-ins, issue escalation, shared SOPs, and photo documentation of operational standards",
+          "purpose": "communication hub for both clinic managers — daily check-ins, issue escalation, shared SOPs, and photo documentation of operational standards",
           "cost": "free tier or $7-$12/month per user",
           "when": "when managing remote staff across 2+ locations; replaces owner being physically present"
         },
         {
           "name": "LastPass or 1Password Business",
-          "purpose": "shared credential management for both clinic managers \u2014 POS systems, franchisor portals, vendor accounts, banking",
+          "purpose": "shared credential management for both clinic managers — POS systems, franchisor portals, vendor accounts, banking",
           "cost": "$4-$8/month per user",
           "when": "before granting any system access to unit 2 manager; centralised credential control is a security essential"
         },
@@ -555,7 +686,7 @@
           "type": "recommended",
           "cost": "$500-$2,000 (conference registration plus travel)",
           "time": "2-3 days annually",
-          "note": "The IFA Multi-Unit Franchising Conference in Las Vegas brings together operators running 2-100+ units across all franchise brands. The peer networking alone \u2014 learning from operators who have made the mistakes you are about to make \u2014 is worth the cost."
+          "note": "The IFA Multi-Unit Franchising Conference in Las Vegas brings together operators running 2-100+ units across all franchise brands. The peer networking alone — learning from operators who have made the mistakes you are about to make — is worth the cost."
         },
         {
           "name": "Commercial real estate basics for multi-unit operators",
@@ -577,11 +708,11 @@
       "risk_profile": "High risk. Total capital at risk across two units: $500K-$1M+. The two-location trap is the highest-probability failure mode: attention splits, both units underperform, and the combined debt service on two SBA loans becomes unmanageable. The Joint's data shows 70% of franchisees are multi-unit, suggesting the model supports expansion, but the 5-year ramp data (Year 1: -$95K) means unit 2 will likely be cash-flow negative for 6-18 months while unit 1 must carry the load. If unit 1's performance dips during the expansion period, the combined financial stress can trigger a downward spiral. Mitigation: do not open unit 2 until unit 1 is stable and self-sufficient for 3-6 months, maintain 6-9 months of combined working capital, and hire the unit 2 manager before opening.",
       "failure_patterns": [
         "Opened unit 2 twelve months after unit 1 when unit 1 was doing $420K AUV. During the 6-month unit 2 buildout, the owner spent 60% of their time on the new location. Unit 1's AUV dropped to $350K as the manager could not maintain standards without owner support. Unit 2 opened weak at $18K/month revenue. Combined monthly cash burn exceeded $12K. Sold both units at a loss within 18 months. The owner had two underperforming units instead of one strong one. (Pattern: two_location_trap)",
-        "Signed a 3-unit area development agreement with The Joint at the franchisor's annual convention, committed to opening units 2 and 3 within 24 months. Unit 1 was at $480K AUV \u2014 solid but not exceptional. The contractual opening deadline forced premature site selection for unit 2, resulting in a B-grade location. Unit 2 underperformed at $280K AUV. The penalty for missing the unit 3 deadline was loss of the development territory. (Pattern: scaled_before_systems)",
+        "Signed a 3-unit area development agreement with The Joint at the franchisor's annual convention, committed to opening units 2 and 3 within 24 months. Unit 1 was at $480K AUV — solid but not exceptional. The contractual opening deadline forced premature site selection for unit 2, resulting in a B-grade location. Unit 2 underperformed at $280K AUV. The penalty for missing the unit 3 deadline was loss of the development territory. (Pattern: scaled_before_systems)",
         "Opened unit 2 in a location 5 miles from unit 1 to make management easier. Within 6 months, 80 members had transferred from unit 1 to unit 2 (closer to their home). Unit 1's AUV dropped by $75K while unit 2 ramped slowly. The combined AUV was barely higher than unit 1's pre-expansion number, but costs had doubled. Net result: same revenue, twice the overhead. (Pattern: second_location_mortality)",
         "Assumed unit 2 would generate the same profit margin as mature unit 1. Borrowed against unit 1's cash flow for unit 2's investment. Unit 2 took 18 months to break even (matching historical Joint averages), during which unit 1's cash flow was entirely consumed by unit 2's losses and both units' debt service. Had to inject $80K personal savings to survive the ramp period. (Pattern: ran_out_of_runway)"
       ],
-      "funding_options": "SBA 7(a) for unit 2 using unit 1's 12-24 month operating history as qualification. Lenders view profitable unit 1 operations favorably \u2014 expect better terms than unit 1 financing. Some operators use unit 1's cash flow to self-fund a portion of unit 2 (reducing SBA loan size and monthly payments). The Joint's multi-unit discount ($10K off franchise fee) reduces upfront costs slightly. Alternative: acquire an existing underperforming Joint clinic at distressed pricing ($51K-$68K in bulk sales, $250K-$560K individually) instead of building from scratch \u2014 eliminates buildout time and provides immediate cash flow, though often with inherited problems (bad lease terms, deferred maintenance, negative brand reputation in the area).",
+      "funding_options": "SBA 7(a) for unit 2 using unit 1's 12-24 month operating history as qualification. Lenders view profitable unit 1 operations favorably — expect better terms than unit 1 financing. Some operators use unit 1's cash flow to self-fund a portion of unit 2 (reducing SBA loan size and monthly payments). The Joint's multi-unit discount ($10K off franchise fee) reduces upfront costs slightly. Alternative: acquire an existing underperforming Joint clinic at distressed pricing ($51K-$68K in bulk sales, $250K-$560K individually) instead of building from scratch — eliminates buildout time and provides immediate cash flow, though often with inherited problems (bad lease terms, deferred maintenance, negative brand reputation in the area).",
       "exit_value": "A two-unit portfolio with consistent combined AUV of $1M+ is worth $400K-$800K (3-5x combined EBITDA). Two-unit portfolios are more attractive to buyers than single units because: (1) they demonstrate scalable management systems, (2) they provide diversification across locations, and (3) they are the minimum size that institutional buyers consider. Documented Joint resale data: AZ/NM multi-unit deal closed at $268K per clinic, which is higher per-unit than typical single-clinic sales, confirming the portfolio premium.",
       "commitment_spectrum_level": "area_development",
       "cumulative_months": {
@@ -650,23 +781,65 @@
         }
       ],
       "common_mistakes": [
-        "Trying to manage 3-5 units without an area manager. The owner who personally oversees each clinic manager at 3+ units becomes the bottleneck. Decisions wait for the owner's attention, problems escalate slowly, and performance drifts because no one is watching daily operations. The area manager hire is not optional at this stage \u2014 it is structural.",
+        "Trying to manage 3-5 units without an area manager. The owner who personally oversees each clinic manager at 3+ units becomes the bottleneck. Decisions wait for the owner's attention, problems escalate slowly, and performance drifts because no one is watching daily operations. The area manager hire is not optional at this stage — it is structural.",
         "Opening units too quickly to 'capture territory' before proving the management layer works. Opening unit 3 before unit 2 is stable creates a cascade effect where all units underperform simultaneously. Stagger openings by 6-12 months and require each unit to reach defined performance milestones before committing to the next.",
         "Not tracking the hidden costs of multi-unit operations. At 3+ units, costs that did not exist at 1-2 units appear: area manager salary, centralised accounting, legal counsel for multi-state compliance, workers' compensation across locations, travel costs between units, and corporate insurance. These overhead costs can consume 10-20% of combined net profit if not planned for.",
         "Allowing inconsistency across units. When each manager runs their clinic differently, member experience varies and the owner's brand reputation becomes unpredictable. The franchisor's system provides baseline consistency, but multi-unit operators must enforce additional standards above the franchise minimum.",
         "Ignoring the franchisor's strategic moves. At 3+ units, you are increasingly dependent on the franchisor's brand health. The Joint's stock (JYNT) at $6.41 near its 52-week low with negative comp sales every quarter since Q3 2025 is a system-level risk factor. A declining brand affects all your units regardless of your operational excellence."
       ],
       "time_estimate": "2-4 years from unit 2 to operating 3-5 units. The Joint's average multi-unit operator runs 3.4 clinics, suggesting this is the natural equilibrium for many franchisees. Opening cadence: one new unit every 6-12 months after unit 2 is stable. At 5 units with $2.5M+ combined AUV and $300K+ combined net profit (at median performance), the portfolio reaches a scale that provides meaningful wealth-building potential. Orangetheory multi-unit operators report similar timelines: 3-4 years to reach 4-5 studios.",
-      "acquisition": "At multi-unit scale, acquisition becomes systematic rather than clinic-by-clinic. Strategies: (1) centralised digital marketing with geo-targeting per location (reduce cost per acquisition by 20-40% versus individual clinic campaigns), (2) employer-based corporate wellness programs spanning multiple locations (employers prefer single-vendor contracts covering multiple employee locations), (3) community event sponsorships that build brand awareness across your territory, (4) Google Business Profile management across all locations with centralised review response, (5) consider acquiring underperforming clinics within your market rather than building new \u2014 faster ramp, existing membership base, potential for rapid improvement through your proven systems. The Joint's system contraction from 967 to 930 clinics means distressed units are available.",
+      "acquisition": "At multi-unit scale, acquisition becomes systematic rather than clinic-by-clinic. Strategies: (1) centralised digital marketing with geo-targeting per location (reduce cost per acquisition by 20-40% versus individual clinic campaigns), (2) employer-based corporate wellness programs spanning multiple locations (employers prefer single-vendor contracts covering multiple employee locations), (3) community event sponsorships that build brand awareness across your territory, (4) Google Business Profile management across all locations with centralised review response, (5) consider acquiring underperforming clinics within your market rather than building new — faster ramp, existing membership base, potential for rapid improvement through your proven systems. The Joint's system contraction from 967 to 930 clinics means distressed units are available.",
+      "acquisition_actions": [
+        {
+          "text": "Run centralised digital marketing with geo-targeting per location",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pitch employer-based corporate wellness spanning multiple locations",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Sponsor community events across your territory",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Manage Google Business Profiles across all locations",
+          "frequency": "weekly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Evaluate acquiring underperforming clinics in your market",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "At multi-unit scale, your effective unit economics improve through shared services. Per-unit cost savings: shared accounting saves $500-$1,000/month per unit, shared marketing saves $300-$500/month per unit, volume purchasing on supplies saves 5-10%, and area manager cost ($65K-$90K) is spread across 3-5 units ($13K-$30K per unit instead of $65K-$90K at a single unit). Net effect: mature multi-unit operators at The Joint report 2-5% higher net profit margins per unit compared to single-unit operators, because overhead scales sublinearly while revenue scales linearly.",
       "unit_economics": {
         "unit": "franchise location (annual revenue)",
-        "price_range": [475000, 600000],
-        "capacity_range": [3, 5],
+        "price_range": [
+          475000,
+          600000
+        ],
+        "capacity_range": [
+          3,
+          5
+        ],
         "frequency_options": [
-          { "label": "3 units ($1.5M combined AUV)", "per_year": 3 },
-          { "label": "4 units ($2.1M combined AUV)", "per_year": 4 },
-          { "label": "5 units ($2.6M+ combined AUV)", "per_year": 5 }
+          {
+            "label": "3 units ($1.5M combined AUV)",
+            "per_year": 3
+          },
+          {
+            "label": "4 units ($2.1M combined AUV)",
+            "per_year": 4
+          },
+          {
+            "label": "5 units ($2.6M+ combined AUV)",
+            "per_year": 5
+          }
         ]
       },
       "unique_to_career": "The 3-5 unit stage is where franchise operations diverge permanently from solopreneurship. A solopreneur at this stage might have 10-15 employees and $500K-$1M revenue. A franchise operator has 20-40 employees, $1.5-$3M revenue, $1M-$2M+ in deployed capital, and an asset portfolio worth $1-2.5M. The franchise system's replicability is the accelerant: each new unit follows the same playbook, uses the same technology, and benefits from the same brand. The tradeoff is proportional exposure: 5 units means 5x the royalty payments (7% of gross revenue = $175K-$250K/year at median AUV), 5x the lease obligations, and 5x the personal guarantee exposure.",
@@ -715,7 +888,7 @@
           "type": "recommended",
           "cost": "$500-$2,000",
           "time": "1-2 weeks",
-          "note": "Understanding portfolio-level financial modelling \u2014 how to project cash flow across 5-10 units with staggered opening dates, variable ramp rates, and shared overhead \u2014 is essential for making sound expansion decisions."
+          "note": "Understanding portfolio-level financial modelling — how to project cash flow across 5-10 units with staggered opening dates, variable ramp rates, and shared overhead — is essential for making sound expansion decisions."
         },
         {
           "name": "Executive leadership development (EOS, Scaling Up, or similar)",
@@ -726,8 +899,8 @@
         }
       ],
       "startup_costs": "Budget $200K-$400K per additional unit (units 3-5): franchise fee $29,900 each, buildout $77K-$190K, equipment $62K-$130K, working capital $50K-$75K, pre-opening marketing $10K-$20K. Additional portfolio-level costs: area manager hire $65K-$90K/year, shared services setup $5K-$15K, corporate entity structuring $5K-$10K, multi-unit insurance $3K-$6K premium over individual policies. Total capital deployed at 5 units: $1.5M-$3M. The capital recycling effect (using mature unit cash flow for new unit working capital) reduces external financing needs by $50K-$100K per new unit.",
-      "hours_per_week": "25-35 hours/week in a strategic role: 5-8 hours area manager supervision and performance review, 4-6 hours financial oversight (weekly P&L reviews, cash flow management, investor/lender reporting), 4-6 hours growth planning (site selection, lease negotiation, new unit pipeline), 3-5 hours franchisor relationship management and industry networking, 3-5 hours people development (hiring for new units, promoting internal candidates, building bench strength), 2-4 hours administrative and compliance. You should NOT be solving daily operational problems at this stage \u2014 that is the area manager's job.",
-      "risk_profile": "High risk, high reward. Total capital at risk: $1.5M-$3M+ across 3-5 units. The portfolio effect provides some diversification (one underperforming unit can be offset by strong performers), but the common failure mode is systemic: a poor area manager, a brand-level decline, or an economic downturn affects ALL units simultaneously. The Joint's negative comp sales since Q3 2025 is a system-level risk that multi-unit operators cannot escape. Personal guarantee exposure at 5 units exceeds most operators' net worth. The reward: 5 units at median performance ($527K AUV, $91K net profit each) generates $455K combined net profit on $2.5M deployed capital \u2014 an 18% cash-on-cash return, plus the asset value of the portfolio ($1.5-2.5M).",
+      "hours_per_week": "25-35 hours/week in a strategic role: 5-8 hours area manager supervision and performance review, 4-6 hours financial oversight (weekly P&L reviews, cash flow management, investor/lender reporting), 4-6 hours growth planning (site selection, lease negotiation, new unit pipeline), 3-5 hours franchisor relationship management and industry networking, 3-5 hours people development (hiring for new units, promoting internal candidates, building bench strength), 2-4 hours administrative and compliance. You should NOT be solving daily operational problems at this stage — that is the area manager's job.",
+      "risk_profile": "High risk, high reward. Total capital at risk: $1.5M-$3M+ across 3-5 units. The portfolio effect provides some diversification (one underperforming unit can be offset by strong performers), but the common failure mode is systemic: a poor area manager, a brand-level decline, or an economic downturn affects ALL units simultaneously. The Joint's negative comp sales since Q3 2025 is a system-level risk that multi-unit operators cannot escape. Personal guarantee exposure at 5 units exceeds most operators' net worth. The reward: 5 units at median performance ($527K AUV, $91K net profit each) generates $455K combined net profit on $2.5M deployed capital — an 18% cash-on-cash return, plus the asset value of the portfolio ($1.5-2.5M).",
       "failure_patterns": [
         "Opened 5 clinics in 3 years, faster than the management team could absorb. Units 4 and 5 were launched with undertrained managers. The area manager was overwhelmed supervising 5 locations with 2 inexperienced managers. Quality dropped at all 5 units. Combined AUV fell 15% from portfolio peak. Had to close unit 5 and sell unit 4 at a loss to stabilise the remaining 3. Total loss on units 4 and 5: approximately $350K. (Pattern: scaled_before_systems)",
         "Built a 4-unit portfolio to $1.8M combined AUV. Then The Joint approved a competitor franchisee to open 2 clinics within the operator's trade area. Combined with the new competitor locations, the operator's AUV dropped 12% across all 4 units. The franchise agreement explicitly allowed this. Filed a formal complaint with the franchisor; received a form letter response. (Pattern: territorial_encroachment)",
@@ -784,7 +957,7 @@
           }
         },
         {
-          "text": "Negotiate with the franchisor from a position of strength. At 6-10 units, you are likely one of the larger franchisees in your state or region. Request: a seat on the Franchise Advisory Council, territorial protection commitments, reduced royalty rates for high-performing units, early access to new market opportunities, and input on brand strategy decisions. Your 6-10 units represent $3-5M+ in system revenue and $200K-$350K+ in annual royalties to the franchisor \u2014 that is leverage.",
+          "text": "Negotiate with the franchisor from a position of strength. At 6-10 units, you are likely one of the larger franchisees in your state or region. Request: a seat on the Franchise Advisory Council, territorial protection commitments, reduced royalty rates for high-performing units, early access to new market opportunities, and input on brand strategy decisions. Your 6-10 units represent $3-5M+ in system revenue and $200K-$350K+ in annual royalties to the franchisor — that is leverage.",
           "courage": {
             "people": 3,
             "money": 0,
@@ -807,22 +980,64 @@
         "Expanding to 10 units in a single franchise brand without hedging brand risk. If the franchisor makes poor strategic decisions, raises fees, allows territorial encroachment, or suffers brand damage, all 10 units are affected. Diversification across 2-3 complementary franchise brands reduces this concentration risk.",
         "Neglecting the franchise relationship at scale. Large franchisees who do not engage with the franchisor's advisory councils, regional meetings, and development team lose the ability to influence system decisions that affect their portfolio. At 6-10 units, you are a stakeholder, not just an operator.",
         "Underinvesting in management development. At regional scale, your expansion is limited by your bench of trained managers, not by capital or territory availability. Every strong clinic manager takes 6-12 months to develop. If you do not have 2-3 managers in development at all times, you cannot sustain 6-12 month opening cadence.",
-        "Ignoring the total royalty and fee burden at scale. At 10 Joint clinics with median AUV ($527K each), you pay approximately $369K/year in royalties (7%), $106K/year in ad fund (2%), and $72K/year in tech fees ($599/month each) \u2014 a total of $547K/year in franchise fees before rent, labor, or any other costs. This extraction rate must be justified by the brand value and system support you receive. If it is not, the math of independent operation or brand switching becomes compelling."
+        "Ignoring the total royalty and fee burden at scale. At 10 Joint clinics with median AUV ($527K each), you pay approximately $369K/year in royalties (7%), $106K/year in ad fund (2%), and $72K/year in tech fees ($599/month each) — a total of $547K/year in franchise fees before rent, labor, or any other costs. This extraction rate must be justified by the brand value and system support you receive. If it is not, the math of independent operation or brand switching becomes compelling."
       ],
       "time_estimate": "3-5 years from 5-unit portfolio to 6-10 unit regional operation. Opening cadence: one new unit every 4-8 months, with 50% of growth coming from acquisitions and 50% from new builds. The Joint's system has approximately 260 multi-unit franchisees operating 896 clinics (3.4 average), suggesting that growing beyond 5-6 units puts you in the top tier of system operators. Massage Envy and Orangetheory report similar timelines for regional operators: 4-6 years from first unit to 10+ units.",
       "acquisition": "At regional scale, acquisition strategy shifts to portfolio-level approaches: (1) employer wellness programs covering your entire territory (Fortune 500 companies with offices across your region), (2) regional digital marketing with per-location targeting and centralised management, (3) local PR and community presence across the region (charity events, health fairs, sports sponsorships), (4) strategic partnerships with health insurance providers for member referrals, (5) acquisition of competitor franchisees' portfolios when they exit. At 6-10 units, your combined marketing budget ($120K-$200K+ per year) provides negotiating power with media partners and advertising platforms.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch Fortune 500 employer wellness programs across your region",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Run regional digital marketing with per-location targeting",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pursue local PR (charity events, health fairs, sponsorships)",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Build strategic partnerships with health insurance providers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Evaluate acquisition of competitor franchisee portfolios",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "At regional scale, the focus shifts from per-unit pricing to portfolio economics. Combined revenue target: $3.2M-$5.3M across 6-10 units at median AUV. Combined net profit: $550K-$910K at median performance. Total franchise fees: $400K-$600K/year. The key metric becomes net profit after all corporate overhead (district managers, shared services, holding company costs): target 12-18% net margin at the portfolio level. Comparison: Massage Envy regional operators with 8-10 units report $600K-$900K annual net income. The economic engine of multi-unit franchising is the gap between linear revenue growth and sublinear overhead growth.",
       "unit_economics": {
         "unit": "franchise location (annual revenue)",
-        "price_range": [475000, 600000],
-        "capacity_range": [6, 10],
+        "price_range": [
+          475000,
+          600000
+        ],
+        "capacity_range": [
+          6,
+          10
+        ],
         "frequency_options": [
-          { "label": "6 units ($3.2M combined AUV)", "per_year": 6 },
-          { "label": "8 units ($4.2M combined AUV)", "per_year": 8 },
-          { "label": "10 units ($5.3M+ combined AUV)", "per_year": 10 }
+          {
+            "label": "6 units ($3.2M combined AUV)",
+            "per_year": 6
+          },
+          {
+            "label": "8 units ($4.2M combined AUV)",
+            "per_year": 8
+          },
+          {
+            "label": "10 units ($5.3M+ combined AUV)",
+            "per_year": 10
+          }
         ]
       },
-      "unique_to_career": "Regional franchise operation is essentially running a mid-sized company ($3-5M+ revenue, 40-60+ employees) within someone else's system. The unique tension: you have CEO-level responsibility (capital allocation, people development, strategic planning) but middle-management authority (the franchisor controls the brand, the system, pricing, and your territory). This tension is manageable when the franchisor is a good partner and the brand is growing. It becomes destructive when the franchisor makes decisions that hurt your portfolio \u2014 and at 6-10 units, the financial impact of bad franchisor decisions is magnified proportionally.",
+      "unique_to_career": "Regional franchise operation is essentially running a mid-sized company ($3-5M+ revenue, 40-60+ employees) within someone else's system. The unique tension: you have CEO-level responsibility (capital allocation, people development, strategic planning) but middle-management authority (the franchisor controls the brand, the system, pricing, and your territory). This tension is manageable when the franchisor is a good partner and the brand is growing. It becomes destructive when the franchisor makes decisions that hurt your portfolio — and at 6-10 units, the financial impact of bad franchisor decisions is magnified proportionally.",
       "tools": [
         {
           "name": "EOS (Entrepreneurial Operating System) implementation",
@@ -861,7 +1076,7 @@
           "type": "recommended",
           "cost": "$3,000-$15,000",
           "time": "1-4 weeks",
-          "note": "At regional scale, the operational skills that built the portfolio are no longer sufficient. Executive skills \u2014 strategic planning, capital allocation, organisational design, and leadership development \u2014 become the bottleneck. These programs are expensive but high-ROI for operators making $500K+ annually."
+          "note": "At regional scale, the operational skills that built the portfolio are no longer sufficient. Executive skills — strategic planning, capital allocation, organisational design, and leadership development — become the bottleneck. These programs are expensive but high-ROI for operators making $500K+ annually."
         },
         {
           "name": "Mergers and acquisitions basics for franchise operators",
@@ -882,7 +1097,7 @@
       "hours_per_week": "25-35 hours/week in an executive role: 6-8 hours strategic planning and capital allocation, 5-7 hours district manager oversight and people development, 4-6 hours financial review and lender/investor management, 3-5 hours franchisor relationship and industry networking, 3-5 hours growth pipeline (site selection, acquisitions, new brand evaluation), 2-4 hours administrative and legal. You should be working ON the business, not IN it. If you are still making daily operational decisions, the management organisation is not mature enough.",
       "risk_profile": "High risk, high reward with portfolio diversification. Total capital at risk: $3M-$5M+ across 6-10 units. Personal guarantee exposure likely exceeds personal net worth. However, portfolio diversification across locations reduces single-unit risk: one underperforming clinic is offset by 5-9 performing clinics. The systemic risks are: brand-level decline (all units affected), economic downturn (consumer spending on wellness is discretionary), and regulatory changes (scope of practice, labor laws). The reward: 10 units at median performance generates $900K+ annual net profit, with portfolio asset value of $3-5M. This is generational wealth territory for franchise operators.",
       "failure_patterns": [
-        "Built an 8-unit portfolio generating $700K combined net profit. The franchisor then mandated participation in a national advertising campaign that required $25K per unit in local execution costs \u2014 $200K total \u2014 with no opt-out. The campaign did not drive measurable local traffic. Combined with the ongoing 2% ad fund contribution, total marketing extraction exceeded $300K/year. Net profit dropped to $400K, a 43% decline caused entirely by franchisor-mandated costs. (Pattern: franchisor_profits_from_your_costs)",
+        "Built an 8-unit portfolio generating $700K combined net profit. The franchisor then mandated participation in a national advertising campaign that required $25K per unit in local execution costs — $200K total — with no opt-out. The campaign did not drive measurable local traffic. Combined with the ongoing 2% ad fund contribution, total marketing extraction exceeded $300K/year. Net profit dropped to $400K, a 43% decline caused entirely by franchisor-mandated costs. (Pattern: franchisor_profits_from_your_costs)",
         "Regional operator with 7 units tried to exit the system after growing frustrated with franchisor policies. Discovered that the franchise agreement's non-compete clause (2 years, 25 miles from ANY unit) effectively prevented working in the industry across the entire metro area. The personal guarantee survived termination. Could not sell at fair value because the franchisor exercised right of first refusal at a discounted price. The exit that should have been a $2M+ liquidity event netted $800K after franchisor fees, transfer costs, and forced discounts. (Pattern: franchisor_controls_your_exit)",
         "Operated 6 units successfully for 5 years. Marriage deteriorated under the stress of managing a $3M+ business with personal guarantees on all units. Divorce required splitting the franchise portfolio. Franchisor consent was required for any ownership change, adding months to an already painful process. The personal guarantee required both spouses' signatures, meaning the divorce settlement had to address liability for all 6 units. Total legal costs for the divorce and franchise restructuring: $150K+. (Pattern: franchise_destroyed_marriage)",
         "Built a 9-unit portfolio with $4.5M combined AUV. Wanted to diversify into a second franchise brand. The Joint's franchise agreement contained a non-compete clause covering 'competitive businesses.' Franchisor argued that a Massage Envy location was competitive. Had to either risk litigation or abandon the diversification strategy, remaining fully concentrated in a single brand during a period of negative comp sales. (Pattern: non_compete_career_trap)"
@@ -960,22 +1175,64 @@
         "Attempting to transition from operator to portfolio builder without hiring a VP of operations. The founder who managed 10 units through personal oversight cannot manage 20 units the same way. A VP of operations ($120K-$180K plus bonus) is the hire that enables the founder to focus on strategy, capital allocation, and exit positioning. Without this hire, the portfolio plateaus at 10-12 units.",
         "Ignoring the contractual traps in the franchise agreement when planning a PE exit. Franchise agreements typically require franchisor approval for any ownership transfer, including PE investment. Some franchise agreements have change-of-control provisions that trigger transfer fees, right of first refusal, or even termination. Review every franchise agreement with a franchise attorney before initiating PE discussions.",
         "Building a portfolio without audited financials. PE firms and institutional buyers require 2-3 years of audited financial statements. If your financial reporting has been informal (bookkeeper, not CPA firm), you need 12-18 months to establish the audit trail before you can credibly approach institutional buyers. This is a common 'hidden timeline' that delays exit plans by 1-2 years.",
-        "Neglecting the human element. At 100+ employees, turnover, morale, and culture become make-or-break factors. High turnover in front-line staff (which costs $3K-$5K per turnover event in hiring and training) compounds at scale. A portfolio with 25 units and 15% monthly staff turnover is spending $200K+/year just replacing employees. Building a retention-focused culture is not soft \u2014 it is directly tied to portfolio profitability and exit valuation."
+        "Neglecting the human element. At 100+ employees, turnover, morale, and culture become make-or-break factors. High turnover in front-line staff (which costs $3K-$5K per turnover event in hiring and training) compounds at scale. A portfolio with 25 units and 15% monthly staff turnover is spending $200K+/year just replacing employees. Building a retention-focused culture is not soft — it is directly tied to portfolio profitability and exit valuation."
       ],
       "time_estimate": "5-10 years from regional operator (6-10 units) to portfolio builder (15-25+ units). The growth can be accelerated significantly through acquisitions of distressed portfolios and PE capital infusion. Organic growth alone: 1-2 new units per year. With acquisition strategy: 5-8 units added per year during active growth phases. The PE exit window is typically year 8-12 from first unit opening, by which time the portfolio has 3-5 years of audited financials and a management team that can operate without the founder.",
       "acquisition": "At portfolio scale, member acquisition is fully systematised and operates through dedicated marketing infrastructure: (1) regional digital marketing team managing Google Ads, Meta Ads, and local SEO across all locations, (2) enterprise corporate wellness partnerships with regional employers, (3) strategic brand partnerships across the multi-brand portfolio (Joint members get Massage Envy discounts, etc.), (4) data-driven member lifecycle marketing (automated email/SMS for new member onboarding, win-back campaigns, upgrade offers), (5) community presence and PR across the region. The marketing function at this scale has its own director and budget ($500K-$1M+/year), and is measured on cost per acquisition, lifetime value, and churn metrics at the portfolio level.",
-      "pricing": "At portfolio scale, the focus is enterprise-level financial metrics. Portfolio revenue target: $8-15M+ across 15-25 units. Combined net profit: $1.5-$3M+ after all corporate overhead. Total franchise fees: $800K-$1.5M+/year. The critical metric is adjusted EBITDA (earnings before interest, taxes, depreciation, amortisation, and add-backs for founder compensation and one-time costs) because this is what PE firms use for valuation. Target: 15-22% adjusted EBITDA margin at the portfolio level. At 4-6x EBITDA, a portfolio generating $2M EBITDA is valued at $8-$12M \u2014 transformational wealth for the founder.",
+      "acquisition_actions": [
+        {
+          "text": "Hire a regional digital marketing team for all locations",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Secure enterprise corporate wellness partnerships",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Build strategic brand partnerships across the portfolio",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Set up automated member lifecycle email/SMS marketing",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Invest in community presence and PR across the region",
+          "frequency": "monthly",
+          "type": "content"
+        }
+      ],
+      "pricing": "At portfolio scale, the focus is enterprise-level financial metrics. Portfolio revenue target: $8-15M+ across 15-25 units. Combined net profit: $1.5-$3M+ after all corporate overhead. Total franchise fees: $800K-$1.5M+/year. The critical metric is adjusted EBITDA (earnings before interest, taxes, depreciation, amortisation, and add-backs for founder compensation and one-time costs) because this is what PE firms use for valuation. Target: 15-22% adjusted EBITDA margin at the portfolio level. At 4-6x EBITDA, a portfolio generating $2M EBITDA is valued at $8-$12M — transformational wealth for the founder.",
       "unit_economics": {
         "unit": "franchise location (annual revenue)",
-        "price_range": [475000, 650000],
-        "capacity_range": [15, 25],
+        "price_range": [
+          475000,
+          650000
+        ],
+        "capacity_range": [
+          15,
+          25
+        ],
         "frequency_options": [
-          { "label": "15 units ($8M combined AUV)", "per_year": 15 },
-          { "label": "20 units ($11M combined AUV)", "per_year": 20 },
-          { "label": "25 units ($15M+ combined AUV)", "per_year": 25 }
+          {
+            "label": "15 units ($8M combined AUV)",
+            "per_year": 15
+          },
+          {
+            "label": "20 units ($11M combined AUV)",
+            "per_year": 20
+          },
+          {
+            "label": "25 units ($15M+ combined AUV)",
+            "per_year": 25
+          }
         ]
       },
-      "unique_to_career": "Portfolio-level franchise operation is one of the few career paths that creates multi-million-dollar enterprise value from an individual's operational excellence. Unlike tech startups (where the asset is intellectual property) or real estate investing (where the asset is property), a franchise portfolio's value is in the operational systems, management team, and cash flow. The unique irony: at this level, the franchisee's portfolio may be worth more than the franchisor's stock. The Joint's market cap at $6.41/share is approximately $60M \u2014 a portfolio of 25+ Joint clinics generating $2M+ EBITDA would represent a material portion of the brand's total system profitability. This creates a power dynamic where the largest franchisees effectively co-determine the brand's future.",
+      "unique_to_career": "Portfolio-level franchise operation is one of the few career paths that creates multi-million-dollar enterprise value from an individual's operational excellence. Unlike tech startups (where the asset is intellectual property) or real estate investing (where the asset is property), a franchise portfolio's value is in the operational systems, management team, and cash flow. The unique irony: at this level, the franchisee's portfolio may be worth more than the franchisor's stock. The Joint's market cap at $6.41/share is approximately $60M — a portfolio of 25+ Joint clinics generating $2M+ EBITDA would represent a material portion of the brand's total system profitability. This creates a power dynamic where the largest franchisees effectively co-determine the brand's future.",
       "tools": [
         {
           "name": "Full-service CPA firm with franchise specialisation",
@@ -1021,7 +1278,7 @@
           "type": "recommended",
           "cost": "$5,000-$20,000/year",
           "time": "monthly meetings plus annual retreats",
-          "note": "At portfolio scale, your peer group is not other franchisees \u2014 it is other business owners running $10M+ companies. EO (Entrepreneurs' Organization) requires $1M+ revenue. YPO (Young Presidents' Organization) requires $3M+ company. The strategic perspectives from non-franchise business owners broaden your decision-making lens."
+          "note": "At portfolio scale, your peer group is not other franchisees — it is other business owners running $10M+ companies. EO (Entrepreneurs' Organization) requires $1M+ revenue. YPO (Young Presidents' Organization) requires $3M+ company. The strategic perspectives from non-franchise business owners broaden your decision-making lens."
         },
         {
           "name": "Board governance and institutional investor management",
@@ -1039,13 +1296,13 @@
         }
       ],
       "startup_costs": "Budget $3M-$8M+ for portfolio scale (15-25 units): 5-15 additional units at $200K-$450K each via organic openings, or $51K-$268K each via distressed acquisitions. Corporate infrastructure: VP Operations ($120K-$180K/year), CFO ($100K-$150K/year), HR Director ($80K-$110K/year), Marketing Director ($80K-$120K/year), 3-4 District Managers ($65K-$90K each), corporate office ($2K-$5K/month). Professional services: CPA firm ($50K-$150K/year), legal counsel ($60K-$240K/year), M&A advisory ($10K-$25K retainer plus success fee). Technology and BI: $12K-$60K/year. PE capital infusion ($2M-$10M) can fund 50-70% of this expansion, with the founder retaining 20-40% equity and operating authority.",
-      "hours_per_week": "30-40 hours/week in a CEO/executive role: 8-10 hours strategic planning, capital allocation, and growth pipeline management, 6-8 hours VP/director-level meetings and performance reviews, 4-6 hours financial review, investor/lender management, and board preparation (if PE-backed), 4-6 hours franchisor relationship, industry events, and advisory council, 3-5 hours portfolio optimisation (acquisition analysis, underperforming unit turnaround, exit positioning), 3-5 hours people development and culture. This is a full-time executive position, not a passive investment. The common fantasy of 'passive franchise income' at this level is a myth \u2014 the CEO role at a $10M+ franchise portfolio is as demanding as any corporate executive position.",
-      "risk_profile": "Very high capital at risk ($3M-$8M+), moderate operational risk through diversification. At 15-25 units across 2-3 brands, single-unit failure is absorbed by portfolio performance. The existential risks are: (1) macroeconomic downturn affecting all discretionary wellness spending, (2) PE partner misalignment on strategy or exit timeline, (3) key person risk (if the founder is incapacitated and the management team cannot sustain performance), (4) regulatory changes affecting franchise law or the specific industry, (5) systemic brand decline across your primary franchise. The reward: a $10M+ enterprise that generates $1.5-3M annual profit and can be sold for $8-15M in a PE exit, creating generational wealth. At portfolio scale, the financial outcome is binary: transformational wealth creation or catastrophic loss. The personal guarantee exposure across 15-25 units is essentially irrelevant because the amounts far exceed any individual's ability to repay \u2014 the guarantee is a legal formality, not a practical risk management tool.",
+      "hours_per_week": "30-40 hours/week in a CEO/executive role: 8-10 hours strategic planning, capital allocation, and growth pipeline management, 6-8 hours VP/director-level meetings and performance reviews, 4-6 hours financial review, investor/lender management, and board preparation (if PE-backed), 4-6 hours franchisor relationship, industry events, and advisory council, 3-5 hours portfolio optimisation (acquisition analysis, underperforming unit turnaround, exit positioning), 3-5 hours people development and culture. This is a full-time executive position, not a passive investment. The common fantasy of 'passive franchise income' at this level is a myth — the CEO role at a $10M+ franchise portfolio is as demanding as any corporate executive position.",
+      "risk_profile": "Very high capital at risk ($3M-$8M+), moderate operational risk through diversification. At 15-25 units across 2-3 brands, single-unit failure is absorbed by portfolio performance. The existential risks are: (1) macroeconomic downturn affecting all discretionary wellness spending, (2) PE partner misalignment on strategy or exit timeline, (3) key person risk (if the founder is incapacitated and the management team cannot sustain performance), (4) regulatory changes affecting franchise law or the specific industry, (5) systemic brand decline across your primary franchise. The reward: a $10M+ enterprise that generates $1.5-3M annual profit and can be sold for $8-15M in a PE exit, creating generational wealth. At portfolio scale, the financial outcome is binary: transformational wealth creation or catastrophic loss. The personal guarantee exposure across 15-25 units is essentially irrelevant because the amounts far exceed any individual's ability to repay — the guarantee is a legal formality, not a practical risk management tool.",
       "failure_patterns": [
         "Built a 12-unit portfolio with $6M combined AUV and $850K annual net profit. Brought in a PE firm at a $4.5M valuation (5.3x EBITDA). The PE firm's growth plan required opening 8 units in 24 months. The accelerated expansion diluted management attention. 4 of the 8 new units underperformed. The PE firm exercised its contractual right to replace the founder as CEO. The founder retained 25% equity but lost operational control of the business they built over 8 years. (Pattern: systemic_power_imbalance)",
         "Regional operator with 15 units across one franchise brand. The franchisor was acquired by a private equity firm that immediately raised royalty rates by 1%, increased technology fees, and mandated expensive renovations across all units. Combined annual cost increase: $280K. The franchise agreement allowed these changes. The operator's options: comply (destroying profitability), sell (at a depressed valuation because every operator in the system faced the same headwinds), or litigate (against a PE-backed corporation with unlimited legal resources). Most operators chose to comply and absorb the costs. (Pattern: franchisor_profits_from_your_costs)",
-        "Portfolio operator wanted to exit after 10 years but discovered the franchise agreement's right of first refusal allowed the franchisor to match any buyer's offer. After spending 18 months finding a PE buyer at 5x EBITDA, the franchisor exercised ROFR at the same price \u2014 then offered the portfolio to a preferred operator at a 15% discount. The founder received the agreed price but lost the preferred PE deal structure (management rollover, earnout, and equity participation). The right of first refusal cost approximately $1.2M in forgone deal terms. (Pattern: franchisor_controls_your_exit)",
-        "Operated 18 units for 12 years, generating $1.5M annual net profit. The cumulative personal toll: two failed relationships (partners could not tolerate the financial stress and time commitment), chronic health issues from stress, and no vacations longer than 5 days in a decade. Sold the portfolio at age 55 for $7.5M. After taxes, loan payoffs, and divorce settlements, retained $2.8M \u2014 a strong financial outcome, but the human cost calculated per hour of sacrifice was far below what the numbers suggested. When asked if they would do it again, answered: 'I would have bought 10 rental properties instead.' (Pattern: family_finances_destroyed)",
+        "Portfolio operator wanted to exit after 10 years but discovered the franchise agreement's right of first refusal allowed the franchisor to match any buyer's offer. After spending 18 months finding a PE buyer at 5x EBITDA, the franchisor exercised ROFR at the same price — then offered the portfolio to a preferred operator at a 15% discount. The founder received the agreed price but lost the preferred PE deal structure (management rollover, earnout, and equity participation). The right of first refusal cost approximately $1.2M in forgone deal terms. (Pattern: franchisor_controls_your_exit)",
+        "Operated 18 units for 12 years, generating $1.5M annual net profit. The cumulative personal toll: two failed relationships (partners could not tolerate the financial stress and time commitment), chronic health issues from stress, and no vacations longer than 5 days in a decade. Sold the portfolio at age 55 for $7.5M. After taxes, loan payoffs, and divorce settlements, retained $2.8M — a strong financial outcome, but the human cost calculated per hour of sacrifice was far below what the numbers suggested. When asked if they would do it again, answered: 'I would have bought 10 rental properties instead.' (Pattern: family_finances_destroyed)",
         "Built a 20-unit portfolio and wanted to bring in a minority PE investor for further expansion. The franchise agreement contained a change-of-control clause requiring franchisor approval for any ownership change exceeding 25%. The franchisor conditioned approval on the PE investor agreeing to additional unit commitments and a reduced royalty discount the operator had previously negotiated. The PE deal collapsed because the investor would not accept franchisor-imposed conditions. The operator remained trapped: too large to easily sell piecemeal, too constrained by franchise agreements to bring in institutional capital. (Pattern: contractual_trap_cant_afford_to_leave)"
       ],
       "funding_options": "At portfolio scale, institutional capital becomes the primary growth engine. Private equity: PE firms specialising in franchises (Franchise Group, Princeton Equity Group, Roark Capital) invest $2M-$10M+ for majority or significant minority stakes. Typical structure: 60-80% PE ownership, founder retains 20-40% with operational role, 3-5 year hold, 2-3x target return. Mezzanine debt: $1M-$5M subordinated debt at 12-18% interest, used to fund acquisitions without diluting equity. Institutional lending: bank credit facilities of $2M-$10M secured against the portfolio's combined cash flow and assets. SBA 504 loans: for real estate acquisition at portfolio scale. Seller financing: when acquiring distressed portfolios, 20-40% seller financing at 6-8% over 5-7 years reduces upfront capital requirements. The key insight: at portfolio scale, the cost of capital drops because lenders and investors have confidence in diversified cash flows. A 15-unit portfolio generating $1.5M net profit can borrow at 7-9% while a single-unit operator pays 10-13%.",

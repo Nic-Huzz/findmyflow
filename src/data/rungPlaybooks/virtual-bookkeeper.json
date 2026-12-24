@@ -111,22 +111,69 @@
         "Skipping the CPA partnership approach and relying only on social media or cold outreach. 58% of small businesses find their bookkeeper through referrals. CPAs are the single highest-converting referral source because they see the problem (messy books) every tax season."
       ],
       "acquisition": "CPA and tax accountant referral partnerships are the primary acquisition channel. Build relationships with 3-5 local CPAs by offering to handle their clients' monthly bookkeeping, making tax season painless for the CPA and creating a steady referral pipeline. Beyond CPA partnerships: QuickBooks ProAdvisor directory listing, Google Business Profile, LinkedIn, local Facebook business groups, and BNI-style networking groups. Robinson teaches 'marketing without selling' through organic relationships and community engagement. Von Fumetti's 7-Channel System adds paid ads (Facebook, Google) for faster results. The key insight: bookkeeping clients do not browse portfolios. They ask their accountant, their lawyer, or their business friend. Be the name those people mention.",
+      "acquisition_actions": [
+        {
+          "text": "Approach 3-5 local CPAs and offer to handle their bookkeeping overflow",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Get listed on QuickBooks ProAdvisor directory",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Set up Google Business Profile for local search visibility",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post in local Facebook business groups about bookkeeping services",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Join BNI-style networking groups for referrals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Set up LinkedIn profile targeting small business owners",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "First cleanup/catch-up project: $500-1,500 for 3-6 months of backlogged books. First ongoing monthly client: $300-500/month for a small business with under 100 transactions. QuickBooks setup projects: $750-2,000. Never price below $250/month for ongoing monthly work, even for your first client. Amy Hooke's Pricing For Profit framework: price based on your profit goals, not what you think the market will bear.",
       "unit_economics": {
         "unit": "cleanup project",
-        "price_range": [500, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (3/mo)", "per_year": 36 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (3/mo)",
+            "per_year": 36
+          }
         ]
       },
       "unique_to_career": "Unlike creative services, there is no portfolio to show. Your credibility comes from certifications (QuickBooks ProAdvisor), testimonials, and your CPA referral partners vouching for you. The discovery call IS your audition: clients judge you by the quality of your questions about their business, not by samples of previous work. Also unique: your first project naturally converts to ongoing monthly work. A cleanup is not a one-off deliverable like a logo design. Once books are current, the client needs someone to keep them current every month.",
       "tools": [
         {
           "name": "QuickBooks Online",
-          "purpose": "Core cloud accounting platform \u2014 transaction recording, bank reconciliation, invoicing, financial reports. Industry standard for small business bookkeeping.",
+          "purpose": "Core cloud accounting platform — transaction recording, bank reconciliation, invoicing, financial reports. Industry standard for small business bookkeeping.",
           "cost": "Free for ProAdvisors via Wholesale Pricing program (retail $35-235/mo per client)",
           "when": "Day one. Clients expect QBO proficiency. Get ProAdvisor certified before your first engagement."
         },
@@ -264,15 +311,62 @@
         "Treating CPA referrals as a one-time ask instead of an ongoing relationship. Schedule quarterly check-ins with your referring CPAs. Update them on mutual clients. Send them a holiday gift. This relationship is your most valuable business asset."
       ],
       "acquisition": "Referrals from existing clients and CPA partners become the primary channel at this stage. Build a pipeline of warm leads through ongoing relationships. Position yourself around the outcome: clean books on time, every time, so the owner can focus on their business and their accountant can file without headaches. Secondary channels: QuickBooks ProAdvisor directory optimised with reviews, Google Business Profile with client testimonials, and local business networking groups. At this stage, most bookkeepers can fill their capacity through referrals alone without needing paid ads.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch monthly retainer to every cleanup client upon completion",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask every happy client for one referral quarterly",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Provide a one-sentence description clients can forward for referrals",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Optimise QuickBooks ProAdvisor listing with client reviews",
+          "frequency": "monthly",
+          "type": "capture"
+        },
+        {
+          "text": "Schedule quarterly check-ins with referring CPAs",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Collect Google testimonials from retainer clients",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "Monthly retainers: $300-600/mo for basic bookkeeping (under 100 transactions), $600-1,200/mo for full monthly close with financial statements, $1,200-2,500/mo for advisory-level service. Cleanup add-ons for new clients: 1.5-2x the monthly rate per month of backlog. Always charge an onboarding fee ($500-1,500) separate from the monthly retainer to cover the initial setup, software configuration, and historical data review.",
       "unit_economics": {
         "unit": "monthly client",
-        "price_range": [300, 2500],
-        "capacity_range": [5, 8],
+        "price_range": [
+          300,
+          2500
+        ],
+        "capacity_range": [
+          5,
+          8
+        ],
         "frequency_options": [
-          { "label": "Part-time (5 clients)", "per_year": 60 },
-          { "label": "Full-time (8 clients)", "per_year": 96 },
-          { "label": "Full + overflow (10 clients)", "per_year": 120 }
+          {
+            "label": "Part-time (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Full-time (8 clients)",
+            "per_year": 96
+          },
+          {
+            "label": "Full + overflow (10 clients)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "The retainer transition is easier in bookkeeping than almost any other service career because the work is inherently monthly. Books must close every month. Financial statements must be produced. Bank accounts must be reconciled. You do not need to 'sell' the retainer concept: you just need to show the client why doing this monthly is better than scrambling at tax time. The natural recurring cadence is bookkeeping's single biggest structural advantage over project-based service careers like design, copywriting, or web development.",
@@ -339,7 +433,7 @@
       ],
       "startup_costs": "Incremental $200-600/month above Rung 0. Practice management software ($36-80/mo), upgraded accounting software tiers, engagement letter/proposal tool ($79-399/mo), professional development. E&O insurance renewal ($300-600/year). Revenue at this stage ($2,000-5,000/mo) comfortably covers these costs. No new capital investment required.",
       "hours_per_week": "15-30 hours/week with 5-8 retainer clients. Each monthly client takes 4-10 hours/month depending on complexity. Add 3-5 hours/week for client communication, document chasing, and admin. Add 2-4 hours/week for marketing, CPA relationship maintenance, and discovery calls. This is the stage where most bookkeepers transition from side hustle to primary income and reduce or leave their day job.",
-      "risk_profile": "Low financial risk, moderate operational risk. Recurring revenue provides predictable income (the structural advantage of bookkeeping). The main risk is client concentration: losing 1-2 clients from a base of 5-8 creates a meaningful income drop. Scope creep is the silent profit killer \u2014 clients pile on 'quick questions' and out-of-scope requests that eat margins. Engagement letters and clear scope boundaries are your defence. Reputational risk increases as you handle more sensitive financial data across more businesses.",
+      "risk_profile": "Low financial risk, moderate operational risk. Recurring revenue provides predictable income (the structural advantage of bookkeeping). The main risk is client concentration: losing 1-2 clients from a base of 5-8 creates a meaningful income drop. Scope creep is the silent profit killer — clients pile on 'quick questions' and out-of-scope requests that eat margins. Engagement letters and clear scope boundaries are your defence. Reputational risk increases as you handle more sensitive financial data across more businesses.",
       "failure_patterns": [
         "Kept every client on hourly billing because switching felt uncomfortable. As I got faster, my effective hourly rate dropped from $45 to $28 because I was doing the same work in half the time. Meanwhile my friend who switched to fixed pricing was making $65/hour effective rate on the same type of clients. I was literally penalising myself for being good. (Pattern: Efficiency Penalty From Hourly Billing)",
         "Never wrote engagement letters for my first 6 clients. One client started asking me to do payroll, then sales tax, then 'just review this contract'. When I finally tried to set boundaries, they said 'but you've always done this.' Lost the client when I tried to charge extra. No written scope meant no leg to stand on. (Pattern: No Written Scope Creep Defence)",
@@ -415,15 +509,57 @@
         "Not tracking which tier most clients buy. If 80% buy your cheapest tier, either your middle tier is overpriced or you are attracting the wrong clients. Adjust the tiers based on actual purchase patterns."
       ],
       "acquisition": "Website with clear packages that attracts inbound leads who self-qualify on price and business type. QuickBooks ProAdvisor directory optimised for your chosen niche. Google Business Profile with industry-specific reviews. CPA referrals now targeted to CPAs who serve your niche (a construction bookkeeper partners with CPAs who specialise in contractor tax). Standardised services are easier to market because the message is specific: 'Monthly bookkeeping for restaurants' beats 'bookkeeping for small businesses' in every channel.",
+      "acquisition_actions": [
+        {
+          "text": "Publish packages and pricing on your website for inbound self-qualifying",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Optimise QuickBooks ProAdvisor listing for your chosen niche",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Collect industry-specific reviews on Google Business Profile",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Target CPA referrals from accountants who serve your niche",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Reposition website and marketing for niche-specific messaging",
+          "frequency": "setup",
+          "type": "content"
+        }
+      ],
       "pricing": "Starter/Compliance packages: $500-900/mo fixed for basic monthly bookkeeping. Growth/Management packages: $1,000-2,200/mo fixed for full monthly close plus reporting. Strategic/CFO-lite packages: $2,500-5,000+/mo for financial dashboards, cash flow forecasting, and monthly advisory calls. Niche premium: construction ($800-2,000/mo), restaurants ($600-1,500/mo per location), e-commerce ($1,000-2,500/mo). Cleanup onboarding projects remain separate: $1,000-5,000 depending on backlog depth.",
       "unit_economics": {
         "unit": "monthly client",
-        "price_range": [500, 5000],
-        "capacity_range": [8, 15],
+        "price_range": [
+          500,
+          5000
+        ],
+        "capacity_range": [
+          8,
+          15
+        ],
         "frequency_options": [
-          { "label": "Starter focus (8 clients)", "per_year": 96 },
-          { "label": "Mixed tiers (12 clients)", "per_year": 144 },
-          { "label": "Full capacity (15 clients)", "per_year": 180 }
+          {
+            "label": "Starter focus (8 clients)",
+            "per_year": 96
+          },
+          {
+            "label": "Mixed tiers (12 clients)",
+            "per_year": 144
+          },
+          {
+            "label": "Full capacity (15 clients)",
+            "per_year": 180
+          }
         ]
       },
       "unique_to_career": "Productised bookkeeping is easier to scope than most service careers because the deliverables are concrete and predictable: reconciled accounts, financial statements, specific reports. There is no 'unlimited revisions' problem like in design. The monthly close has a defined endpoint. The risk is not ambiguity of deliverables but scope creep into adjacent work: payroll processing, tax prep, HR questions, general business advice. The engagement letter must clearly separate what is included from what is an add-on service at additional cost.",
@@ -573,15 +709,62 @@
         "Trying to build a personal brand instead of a niche authority brand. Business owners do not care about your personality. They care about whether you understand their industry's financial challenges."
       ],
       "acquisition": "Content itself becomes the acquisition engine. Free educational content builds trust with business owners who do not yet know they need a bookkeeper (or who are unhappy with their current one). Email list captures warm leads. Discovery calls convert leads into clients. The flywheel: content attracts audience, audience joins email list, email nurtures trust, trust converts to clients who then refer more clients. At scale, inbound from content can fully replace outbound networking and paid ads.",
+      "acquisition_actions": [
+        {
+          "text": "Start YouTube channel answering niche-specific bookkeeping questions",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Offer a free niche resource (tax checklist, chart of accounts template)",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Post consistently on LinkedIn and niche Facebook groups",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Share anonymised client success stories and before/after case studies",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Repurpose client FAQs into blog posts and videos",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Include a clear CTA on every piece of content",
+          "frequency": "weekly",
+          "type": "capture"
+        }
+      ],
       "pricing": "Content creation at this stage is a marketing investment, not a revenue stream. The return shows up as higher-quality inbound leads, faster sales cycles, and the ability to charge premium rates because prospects arrive pre-sold on your expertise. Some bookkeepers monetise content directly through ad revenue or sponsorships, but this is secondary to the client acquisition value. The real monetisation comes at the next rung (digital products).",
       "unit_economics": {
         "unit": "content-driven client lead",
-        "price_range": [500, 2500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          2500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
-          { "label": "Growing audience (2 inbound/mo)", "per_year": 24 },
-          { "label": "Established audience (4 inbound/mo)", "per_year": 48 }
+          {
+            "label": "Early audience (1 inbound/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Growing audience (2 inbound/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Established audience (4 inbound/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Bookkeeping content has a structural advantage: the subject matter is inherently practical and searchable. Business owners Google 'how to do bookkeeping for my restaurant' or 'QuickBooks setup for contractors' every day. Unlike creative fields where content must be entertaining to attract attention, bookkeeping content can be purely educational and still generate leads because the audience is actively searching for solutions to financial pain. The downside: bookkeeping content is not shareable or viral. Nobody forwards 'how to reconcile your bank account'. Growth is steady and search-driven, not explosive and social-driven.",
@@ -718,15 +901,62 @@
         "Neglecting to build an evergreen sales funnel after launch. Most course creators do a big launch, then stop selling. Set up an automated email sequence that sells your product to new subscribers year-round."
       ],
       "acquisition": "Your existing content audience and email list are the primary buyers. Product launches to your list drive initial sales. Evergreen funnels (automated email sequences for new subscribers) drive ongoing sales. SEO-optimised content pages serve as permanent sales channels. Affiliate partnerships with other bookkeeping educators or CPA course creators can expand reach. Ben Robinson's Bookkeeper Launch grew to 17,000+ students primarily through Facebook ads driving to free webinars, proving that bookkeeping education has strong paid acquisition economics.",
+      "acquisition_actions": [
+        {
+          "text": "Launch digital products to your email list first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List template packs on Etsy and Gumroad for marketplace discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Set up evergreen email funnel selling products to new subscribers",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create affiliate partnerships with other bookkeeping educators",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Drive Facebook ads to free webinar for course pre-sales",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Collect buyer testimonials for social proof on sales pages",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "Entry-level templates and spreadsheets: $5-99 (Etsy, Gumroad). Starter kits and bundles: $47-240. Self-paced courses: $197-497. Courses with community: $497-997. Courses with coaching: $997-2,500+. Premium 'build a bookkeeping business' programs: $2,499-4,999 (Robinson's tier). Memberships: $19-49/month. The economics shift: service revenue has a time ceiling (you can only serve so many clients), while digital product revenue scales without additional labour per sale.",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [5, 4999],
-        "capacity_range": [1, 1],
+        "price_range": [
+          5,
+          4999
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Template focus (30 sales/mo)", "per_year": 360 },
-          { "label": "Course + templates (10 course + 25 templates/mo)", "per_year": 420 },
-          { "label": "Full suite (premium course + community + templates)", "per_year": 600 }
+          {
+            "label": "Template focus (30 sales/mo)",
+            "per_year": 360
+          },
+          {
+            "label": "Course + templates (10 course + 25 templates/mo)",
+            "per_year": 420
+          },
+          {
+            "label": "Full suite (premium course + community + templates)",
+            "per_year": 600
+          }
         ]
       },
       "unique_to_career": "Bookkeeping digital products have a unique dual audience: business owners who want to manage their own books (templates, courses on QuickBooks), AND aspiring bookkeepers who want to start a bookkeeping business (business-building courses). Most service careers only have the client audience. The aspiring-bookkeeper audience is larger, more willing to pay premium prices for courses, and was the market that made Ben Robinson, Amy Hooke, and Bill Von Fumetti into educators. This dual audience means your content strategy can serve both and your product ladder can branch into two paths.",
@@ -870,15 +1100,62 @@
         "Not having a quality control process. Every file your team completes should go through a QA review before delivery to the client. One error in a client's books destroys trust that took months to build. Trust is the product, and your team is now delivering it on your behalf."
       ],
       "acquisition": "At agency scale, acquisition shifts to a multi-channel model: inbound marketing (website, content, SEO) plus strategic CPA/accountant partnerships plus client referrals plus directory presence. Higher-value agency contracts ($1,500-5,000/month) can justify paid ad spend (Google Ads for 'bookkeeping for contractors [city]'). The firm's reputation and niche authority replace the founder's personal network as the primary lead source. Advisory services and CFO-level engagements typically come from upselling existing bookkeeping clients, not from cold acquisition.",
+      "acquisition_actions": [
+        {
+          "text": "Drive inbound via website, content, and SEO for agency clients",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build strategic CPA/accountant partnerships for high-value referrals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Collect referrals from existing bookkeeping clients",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Maintain Google Business and directory presence for lead gen",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Upsell advisory/CFO-lite services to your best existing clients",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Run Google Ads for niche queries (e.g. 'bookkeeping for contractors')",
+          "frequency": "monthly",
+          "type": "content"
+        }
+      ],
       "pricing": "Standard bookkeeping packages: $500-2,000/month per client. Advisory/CFO-lite packages: $2,000-5,000/month. Enterprise or complex clients: $5,000-10,000+/month. Firm pricing must account for: bookkeeper labour ($20-35/hr junior, $35-55/hr senior), practice management software ($30-80/user/month), professional insurance, training time, and QA overhead. Target gross margin: 50-65% on bookkeeping services, 70-80% on advisory. A firm growing from pure bookkeeping ($500-1,500/mo average) to bookkeeping-plus-advisory ($2,000-5,000/mo average) can grow from $500K to $1.3M+ revenue with the same client count.",
       "unit_economics": {
         "unit": "monthly client",
-        "price_range": [500, 10000],
-        "capacity_range": [20, 50],
+        "price_range": [
+          500,
+          10000
+        ],
+        "capacity_range": [
+          20,
+          50
+        ],
         "frequency_options": [
-          { "label": "Small firm (20 clients)", "per_year": 240 },
-          { "label": "Growing firm (35 clients)", "per_year": 420 },
-          { "label": "Established firm (50 clients)", "per_year": 600 }
+          {
+            "label": "Small firm (20 clients)",
+            "per_year": 240
+          },
+          {
+            "label": "Growing firm (35 clients)",
+            "per_year": 420
+          },
+          {
+            "label": "Established firm (50 clients)",
+            "per_year": 600
+          }
         ]
       },
       "unique_to_career": "The bookkeeping agency model has a structural advantage over most service agencies: the work is predictable, recurring, and standardisable. Unlike a design agency where every project is custom, bookkeeping follows the same monthly rhythm for every client. This makes it easier to train junior staff, build SOPs, and maintain quality at scale. The disadvantage: the trust requirement means client handoffs from founder to team must be managed carefully. Clients hired YOU, not your firm. The transition requires the founder to stay visible in the relationship (quarterly calls, annual reviews) while the team handles day-to-day delivery. The advisory upsell (fractional CFO services) is the key margin lever because advisory work commands 3-5x bookkeeping rates and positions the founder as the strategic brain of the firm.",

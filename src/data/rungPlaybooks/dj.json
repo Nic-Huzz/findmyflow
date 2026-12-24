@@ -113,15 +113,57 @@
         "Ignoring music production because 'I'm a DJ, not a producer.' In 2026, the DJs who command the highest fees almost universally produce their own tracks. Disclosure, Peggy Gou, Fisher all crossed over from pure DJing to production. Your tracks on Beatport are your calling card for bookings."
       ],
       "acquisition": "Your own night IS your acquisition strategy at this rung. Every event is a live audition for the crowd, the venue, and other promoters who might book you. Build a mailing list from your events using a simple sign-up sheet or QR code at the door. Post short clips (15-30 seconds) of your best moments on Instagram and TikTok after every set. Send demo mixes to 5-10 local venues and promoters per month via a private SoundCloud or Mixcloud link (not a mass email attachment). Attend other promoters' events and build genuine relationships before asking for bookings. Andrew Duffield (Club Ready DJ School): getting booked is part of the curriculum because it's the skill most DJs neglect.",
+      "acquisition_actions": [
+        {
+          "text": "Build a mailing list with a sign-up sheet or QR code at the door",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Post 15-30 second clips of best moments on Instagram and TikTok",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Send demo mixes to 5-10 local venues and promoters monthly",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend other promoters' events and build genuine relationships",
+          "frequency": "weekly",
+          "type": "relationship"
+        },
+        {
+          "text": "List events on Eventbrite or Resident Advisor",
+          "frequency": "per_event",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Your own night at a small venue: aim to clear $500-1,500/night after costs once attendance stabilizes. Guest slots at other promoters' nights: $150-400/set for a local with a following. Bar/lounge warm-up sets: $100-250/night. Don't DJ for free unless it's strategic (opening for a name DJ, your own launch night with no cover charge to build the crowd). The first goal is not profit but proving you can fill a room consistently.",
       "unit_economics": {
         "unit": "event night",
-        "price_range": [500, 1500],
-        "capacity_range": [50, 200],
+        "price_range": [
+          500,
+          1500
+        ],
+        "capacity_range": [
+          50,
+          200
+        ],
         "frequency_options": [
-          { "label": "Monthly (1/mo)", "per_year": 12 },
-          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
-          { "label": "Weekly (4/mo)", "per_year": 48 }
+          {
+            "label": "Monthly (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Bi-weekly (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Weekly (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "DJing is the only event career where you can literally create your own stage. An event producer needs to book talent. A tour guide needs a destination. A chef needs a kitchen. A DJ needs a USB stick and a sound system, and any bar or warehouse becomes a venue. This zero-infrastructure requirement means the barrier to running your own night is almost purely social (can you bring a crowd?) rather than capital-intensive. Additionally, the promoter-DJ hybrid model means you earn both the performance fee and the promotion margin, a double income stream that pure performers and pure promoters miss.",
@@ -291,15 +333,72 @@
         "Ignoring the production dual track. The booking fee ladder from $300 to $50,000 is almost entirely gated by whether you have original releases. A DJ with 5 tracks on Beatport Top 100 commands 5-10x the fee of a DJ with identical mixing skills but no releases."
       ],
       "acquisition": "At this rung, your brand series IS your acquisition engine. Build a dedicated Instagram, TikTok, and email list for your night, separate from your personal DJ accounts. Film every event and post the best 15-60 second clips. Create Boiler Room-style filmed sets (DJ in foreground, crowd behind) and post full sets on YouTube and Mixcloud. Boiler Room built 7 million subscribers with this exact format. Submit your tracks to music blogs, Spotify playlist curators, and Beatport editorial. Connect with booking agencies by demonstrating consistent attendance numbers, social growth, and original releases. The agency won't come to you, but they'll respond to a DJ who can show 'I fill 300 people every Thursday and I have 3 tracks in Beatport Top 100.'",
+      "acquisition_actions": [
+        {
+          "text": "Build a dedicated Instagram and email list for your night series",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Film every event and post the best 15-60 second clips",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Create Boiler Room-style filmed sets for YouTube and Mixcloud",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post full sets on YouTube and Mixcloud",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Submit tracks to music blogs and Beatport editorial",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Submit to Spotify playlist curators",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Connect with booking agencies showing attendance + release data",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Create a Resident Advisor artist profile",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Branded series with consistent attendance: $2,000-5,000/event guaranteed plus door/bar split. Guest headlining at other venues in your region: $1,000-3,000/night. Opening for international touring DJs at major venues: $500-1,500 (lower fee, higher exposure). Festival warm-up slots: $500-2,000. At this rung, aim for $3,000-8,000/month from club work alone, before production royalties.",
       "unit_economics": {
         "unit": "branded event night",
-        "price_range": [2000, 5000],
-        "capacity_range": [150, 500],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          150,
+          500
+        ],
         "frequency_options": [
-          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
-          { "label": "Weekly (4/mo)", "per_year": 48 },
-          { "label": "Weekly + guest slots (6/mo)", "per_year": 72 }
+          {
+            "label": "Bi-weekly (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Weekly (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Weekly + guest slots (6/mo)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "The venue series rung is where DJing diverges most sharply from other event careers. A chef can build a restaurant brand, but they need a full kitchen and staff. An event producer builds a brand around other people's talent. A DJ builds a brand around THEMSELVES as the talent, the curator, and the promoter simultaneously. This triple role means your brand equity compounds faster because every element (the music, the crowd, the visual identity) is under your creative control. The residency model also creates something unique in live entertainment: a weekly appointment where people come specifically for YOU, not for a one-off event. This is closer to a TV show's weekly audience than a traditional concert model.",
@@ -462,15 +561,67 @@
         "Not capturing email addresses from content viewers. Social platforms control your reach. An email list of 5,000 engaged fans is worth more than 50,000 Instagram followers because you can announce events, releases, and products directly without algorithmic filtering."
       ],
       "acquisition": "Content becomes the bridge between local following and international bookings. Your filmed sets serve as audition tapes for promoters in other cities and countries. Upload full sets with tracklists to YouTube (DJs search for mixes by genre, BPM, and mood). Post clips on Instagram and TikTok with location tags for the venues and cities you want to play. Submit mixes to established podcast series and radio shows in your genre. Boiler Room's model proves it: a single filmed set reaching millions can change a DJ's booking tier overnight. Additionally, original music releases on Spotify and Beatport drive playlist placements that bring in audiences who have never seen you live, creating demand for bookings in cities you have never visited.",
+      "acquisition_actions": [
+        {
+          "text": "Film DJ sets and post full-length mixes on YouTube and Mixcloud",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post 15-60 second clips on Instagram Reels and TikTok",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Start a YouTube channel with weekly uploads",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a lead magnet (free mix download or exclusive tracklist)",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Build an email list from content viewers",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Release original tracks on Beatport and Spotify consistently",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Collaborate with other DJs and producers for cross-audience reach",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Content itself generates modest direct revenue at this stage. YouTube ad revenue for a DJ channel: $200-1,000/month at 10,000-50,000 subscribers. Mixcloud Pro subscriptions: minimal. Beatport/Spotify royalties from original releases: $100-2,000/month depending on catalog and playlist placement. Brand partnerships (equipment companies send free gear, small sponsorships): $0-5,000/year. The real value is not content revenue but the booking fee increase. A DJ with 50,000 YouTube subscribers and 3 viral clips commands 2-5x the booking fee of an equally skilled DJ with no online presence.",
       "unit_economics": {
         "unit": "content piece (video/mix)",
-        "price_range": [50, 500],
-        "capacity_range": [1000, 50000],
+        "price_range": [
+          50,
+          500
+        ],
+        "capacity_range": [
+          1000,
+          50000
+        ],
         "frequency_options": [
-          { "label": "Weekly videos (4/mo)", "per_year": 48 },
-          { "label": "2x/week videos + monthly mix", "per_year": 108 },
-          { "label": "Daily clips + weekly long-form", "per_year": 365 }
+          {
+            "label": "Weekly videos (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "2x/week videos + monthly mix",
+            "per_year": 108
+          },
+          {
+            "label": "Daily clips + weekly long-form",
+            "per_year": 365
+          }
         ]
       },
       "unique_to_career": "DJs have the most naturally content-friendly live performance format of any event career. A filmed DJ set IS the content, with no editing required. A yoga class needs careful framing and privacy considerations. A cooking event needs close-up shots and recipe overlays. A DJ set needs one wide shot of the DJ, the lights, and the crowd, plus a clean audio feed. This means DJs can create professional-quality content from every single performance at near-zero marginal cost. Additionally, the DJ mix format creates 1-2 hour content pieces that drive deep engagement (average watch time on popular DJ set YouTube channels is 15-30 minutes), and full tracklists create discoverability for every artist featured in the mix.",
@@ -640,15 +791,72 @@
         "Not using the community for feedback on new tracks and event concepts. Your paying members are your most engaged fans. Test new material with them before public release. Their feedback improves your music AND makes them feel invested in your success."
       ],
       "acquisition": "Every piece of free content funnels toward the membership. End every YouTube set with a CTA: 'Exclusive edits and unreleased tracks on my Patreon, link in description.' Pin the membership link on Instagram and TikTok profiles. Announce new sample packs during live sets and on your email list. Offer a free month or a free sample pack download to email subscribers as a conversion tool. At events, QR codes on merch stands linking to the membership page. The key insight: your most dedicated fans are already paying for your events and buying your merch. The membership packages what they already want (more of your music, closer access) into a recurring relationship.",
+      "acquisition_actions": [
+        {
+          "text": "Launch Patreon with tiered membership (edits, unreleased tracks)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create and sell sample packs on Splice",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Sell sample packs and edit packs on Gumroad",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Build a private Discord or Telegram fan community",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "End every YouTube video with a CTA to membership",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post QR codes at events linking to membership page",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Offer free month or free sample pack to email subscribers",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Launch print-on-demand merch store (Shopify + Printful)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Patreon/membership tiers: $5/month (community access, monthly mix), $15/month (community + 4 exclusive edits/month), $25-50/month (all previous + unreleased tracks, stems, early release access, event presales). Sample packs on own site: $20-50/pack. Sample packs on Splice: $0.035/download royalty. Merch: $25-50/item at 40-60% margin. Target: $2,000-5,000/month recurring from membership + $500-2,000/month from sample pack royalties, on top of booking fees.",
       "unit_economics": {
         "unit": "membership subscriber",
-        "price_range": [15, 50],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15,
+          50
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "100 members", "per_year": 1200 },
-          { "label": "300 members", "per_year": 3600 },
-          { "label": "500 members", "per_year": 6000 }
+          {
+            "label": "100 members",
+            "per_year": 1200
+          },
+          {
+            "label": "300 members",
+            "per_year": 3600
+          },
+          {
+            "label": "500 members",
+            "per_year": 6000
+          }
         ]
       },
       "unique_to_career": "DJs have a membership advantage no other event career shares: the edit and remix culture. DJs routinely create exclusive edits of tracks specifically for club play, and other DJs actively seek out these edits. This means your membership audience includes both fans AND fellow DJs who want your exclusive edits as performance tools. A yoga instructor's membership is fan-only. A DJ's membership serves fans (who want exclusive music and access) AND professionals (who want your edits and production tools), doubling the addressable market. Additionally, sample packs create passive income that scales with your reputation: as your name grows from content and events, more producers discover and download your packs without any additional marketing effort.",
@@ -812,15 +1020,62 @@
         "Not leveraging your existing community and membership as the first student cohort. Your Rung 4 members are pre-qualified: they already pay you, engage with your content, and want to learn from you. Launch the certification to them first at a founding-member discount, get testimonials, then market to cold audiences."
       ],
       "acquisition": "Your existing audience (content viewers, event attendees, community members) is your primary student pipeline. Promote the course in every DJ set via QR codes and event announcements. Email your list a free mini-course or masterclass as a lead magnet (Phil Morse model: free value demonstrates teaching quality, then pitch the full course). Partner with equipment retailers (Pioneer, Guitar Center, Sweetwater) who sell gear to beginners who then need education. Create a free YouTube series that solves one specific problem ('How to read a room in 5 steps') and funnel viewers to the paid comprehensive course. Alumni success stories are your best marketing: 'Student X went from zero to weekly residency in 4 months.'",
+      "acquisition_actions": [
+        {
+          "text": "Promote the course in every DJ set via QR codes and announcements",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Email your list a free mini-course as a lead magnet",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Partner with equipment retailers (Pioneer, Guitar Center)",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Create a free YouTube series to funnel viewers to paid course",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Share alumni success stories as ongoing marketing",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Launch to existing community members first at founding discount",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": "Self-paced online courses: $97-497 per course (Digital DJ Tips model). All-access course library: $697-997 lifetime. Cohort-based mentorship (4-8 weeks, 10-20 students): $500-2,000 per student. 1-on-1 coaching: $100-300/hour. Pro DJ Certification (4-month program): $1,500-3,000. DJ school franchise fee: $5,000-15,000 setup. Monthly membership for ongoing learning community: $27-97/month. At scale, Phil Morse's Digital DJ Tips serves 30,000+ students. Even at conservative conversion rates, education revenue can exceed performing income.",
       "unit_economics": {
         "unit": "certification enrollment",
-        "price_range": [500, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "2 cohorts/year (10 students each)", "per_year": 20 },
-          { "label": "4 cohorts/year (15 students each)", "per_year": 60 },
-          { "label": "6 cohorts/year (20 students each)", "per_year": 120 }
+          {
+            "label": "2 cohorts/year (10 students each)",
+            "per_year": 20
+          },
+          {
+            "label": "4 cohorts/year (15 students each)",
+            "per_year": 60
+          },
+          {
+            "label": "6 cohorts/year (20 students each)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "DJ education has a structural advantage over teaching most other event careers: the student can practice at home with a $329 controller and free software. A yoga teacher certification requires studio space. A chef certification requires a kitchen. A tour guide certification requires locations. DJ students need a laptop, a controller, and headphones. This low practice-barrier means your online course can serve students globally without any physical infrastructure. Additionally, the DJ equipment ecosystem means every controller purchase creates a potential student: Pioneer sells millions of controllers per year, and every buyer is a potential customer for your 'How to DJ on the DDJ-FLX4' course. Phil Morse's controller-specific courses exploit this exact demand chain.",

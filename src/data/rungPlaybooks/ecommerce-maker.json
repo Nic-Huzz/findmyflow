@@ -110,15 +110,72 @@
         "Spending money on Instagram ads or Etsy ads before having conversion-ready listings. Paid traffic to bad listings is burning money. Fix your photos, descriptions, and pricing first, then amplify what works."
       ],
       "acquisition": "Etsy search is the primary acquisition engine at this stage, responsible for 50-70% of sales for well-optimised shops. Local craft fairs provide immediate sales and customer feedback without shipping complexity (average $200-800 per show for beginners). Instagram and Pinterest drive supplementary traffic: Pinterest is particularly powerful for handmade products because pins have a 3-6 month discovery lifespan versus 24-48 hours for Instagram posts. Facebook Marketplace and local buy/sell groups work for lower-priced items in your geographic area. Word of mouth from early customers is your most valuable channel because handmade buyers are enthusiastic recommenders. Ask every customer for a review (Etsy shops with 50+ reviews see significantly higher conversion rates).",
+      "acquisition_actions": [
+        {
+          "text": "Optimise Etsy shop SEO (titles, tags, descriptions)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Apply to 1 local craft fair per month",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post product photos on Instagram weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pin 5 product images to Pinterest weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "List products on Facebook Marketplace",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post in local buy/sell Facebook groups",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Ask every customer for an Etsy review after purchase",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Ask early customers for word-of-mouth referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Start with the full cost formula and never go below it. Small items (candles, soap, jewelry under $30): price for $15-30 retail, targeting 50-60% gross margin after materials, labor, and fees. Mid-range items ($30-100): target 55-65% gross margin. Premium/custom items ($100+): target 60-70% gross margin. Etsy fees consume 10-12% of every sale (listing fee $0.20, transaction fee 6.5%, payment processing 3% + $0.25). First custom orders should be priced 20-30% above your standard items for the communication and design overhead. Never compete on price with mass-produced imports. Your price IS your positioning.",
       "unit_economics": {
         "unit": "product sale",
-        "price_range": [15, 100],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15,
+          100
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (20 orders/mo)", "per_year": 240 },
-          { "label": "Growing (60 orders/mo)", "per_year": 720 },
-          { "label": "Established (150 orders/mo)", "per_year": 1800 }
+          {
+            "label": "Starting (20 orders/mo)",
+            "per_year": 240
+          },
+          {
+            "label": "Growing (60 orders/mo)",
+            "per_year": 720
+          },
+          {
+            "label": "Established (150 orders/mo)",
+            "per_year": 1800
+          }
         ]
       },
       "unique_to_career": "The hobby-to-business identity shift is uniquely painful for makers because most started their craft for personal joy, creative expression, or stress relief. Putting a price tag on something you do for love feels like betraying it. This emotional resistance causes chronic underpricing that no other service career experiences at this intensity. A web developer never agonises over charging for code, but a pottery maker genuinely struggles to charge $45 for a mug they spent 2 hours making. The other unique factor is that your first boss is not a client but an algorithm: Etsy's search engine determines who sees your products, making Etsy SEO a prerequisite skill that copywriters, coaches, and designers never need to learn.",
@@ -282,15 +339,57 @@
         "Not enforcing minimum order quantities. Fulfilling 50 tiny orders of 2 units each costs far more in shipping, packaging, and admin than 10 orders of 10 units. Set minimums ($100-150 first order, $75-100 reorder) and enforce them."
       ],
       "acquisition": "Faire is the dominant wholesale acquisition channel for handmade brands, connecting you with 800,000+ independent retailers. Local outreach to boutiques and gift shops within driving distance provides your first accounts. Trade shows (National Stationery Show, NY Now, Renegade Craft Fair wholesale days) connect you with serious buyers at scale. Your existing Etsy reviews and social media presence serve as credibility proof when approaching retailers. Gift shop buyers frequently browse Etsy and Instagram for new products to stock, so your direct-to-consumer presence does double duty as a wholesale discovery tool.",
+      "acquisition_actions": [
+        {
+          "text": "Create a Faire wholesale profile",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Visit 5 local boutiques and gift shops to pitch wholesale",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Apply to 1 trade show per quarter (NY Now, Renegade Craft)",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Share Etsy reviews and social media links with retailers",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Keep Instagram and Etsy active as wholesale discovery tools",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Wholesale: 50% of retail price (keystone), with minimum orders of $100-150 for first orders and $75-100 for reorders. Payment terms: prepay or net-15 for new accounts, net-30 for established accounts with 3+ reorders. Consignment: 60/40 or 50/50 split. Custom orders: retail price + 20-50% premium for design time, communication, and revision rounds. Example: a soap bar retailing at $12 wholesales at $6, with COGS of $2-3 per bar (materials + labor + packaging), yielding $3-4 gross profit per bar on wholesale and $8-9 on retail. Volume makes wholesale viable despite thinner per-unit margins.",
       "unit_economics": {
         "unit": "wholesale order",
-        "price_range": [100, 500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          100,
+          500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (5 accounts, 2 orders/mo each)", "per_year": 120 },
-          { "label": "Growing (15 accounts, 2 orders/mo each)", "per_year": 360 },
-          { "label": "Established (30 accounts, 2 orders/mo each)", "per_year": 720 }
+          {
+            "label": "Starting (5 accounts, 2 orders/mo each)",
+            "per_year": 120
+          },
+          {
+            "label": "Growing (15 accounts, 2 orders/mo each)",
+            "per_year": 360
+          },
+          {
+            "label": "Established (30 accounts, 2 orders/mo each)",
+            "per_year": 720
+          }
         ]
       },
       "unique_to_career": "Wholesale for handmade products has a unique constraint that manufactured products do not face: production capacity. When a retailer orders 200 units, you physically have to make them. This creates a tension between growing wholesale accounts and maintaining direct-to-consumer sales. Many makers solve this by reserving certain products for wholesale (high-volume, simpler designs that batch efficiently) and keeping complex or custom pieces for direct retail at higher margins. The Faire marketplace has also fundamentally changed wholesale access for makers: before Faire, getting into retail required trade shows and cold calls. Now a maker with strong photos and reviews can be discovered by retailers worldwide from their home studio.",
@@ -446,15 +545,62 @@
         "Trying to batch produce before documenting your process. Batch production without SOPs leads to inconsistent quality, wasted materials, and frustration. Document the exact steps, measurements, and timing for each product before scaling production volume."
       ],
       "acquisition": "Your email list becomes the primary acquisition channel for repeat purchases (highest conversion rate, lowest cost). Etsy continues to drive new customer discovery. Instagram and Pinterest drive awareness to both platforms. SEO on your Shopify site builds over 6-12 months and eventually provides free organic traffic. Subscription boxes create automatic recurring revenue. Wholesale accounts (from Rung 2) provide B2B volume. The goal at this rung is diversified acquisition: no single channel should represent more than 40% of your revenue, because platform dependency is the single biggest risk for handmade businesses.",
+      "acquisition_actions": [
+        {
+          "text": "Send a weekly email to your subscriber list",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post on Instagram and Pinterest to drive traffic",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Optimise Shopify site SEO for organic search",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Pitch your products to 2 subscription box curators",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Maintain Etsy shop for new customer discovery",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Audit revenue channel mix (no channel > 40%)",
+          "frequency": "monthly",
+          "type": "capture"
+        }
+      ],
       "pricing": "Standardised product line: price for 55-65% gross margin after all costs (materials, labor, packaging, shipping materials, platform fees). Subscription boxes: $30-60/mo priced to include 1.5-2x retail value of products inside (perceived value matters for retention). Shopify direct pricing can be 5-10% higher than Etsy pricing because you are not competing in a marketplace search result. Bundle pricing (3 candles for $48 instead of $18 each) increases average order value by 25-40%. Limited edition releases at 10-20% premium over standard line create urgency and train customers to buy quickly.",
       "unit_economics": {
         "unit": "direct or subscription order",
-        "price_range": [30, 60],
-        "capacity_range": [1, 1],
+        "price_range": [
+          30,
+          60
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (50 orders/mo)", "per_year": 600 },
-          { "label": "Growing (150 orders/mo)", "per_year": 1800 },
-          { "label": "Established (400 orders/mo)", "per_year": 4800 }
+          {
+            "label": "Starting (50 orders/mo)",
+            "per_year": 600
+          },
+          {
+            "label": "Growing (150 orders/mo)",
+            "per_year": 1800
+          },
+          {
+            "label": "Established (400 orders/mo)",
+            "per_year": 4800
+          }
         ]
       },
       "unique_to_career": "The Etsy-to-own-website transition is uniquely challenging for makers because Etsy's search algorithm does the marketing work for you. Moving to Shopify means you must generate your own traffic through content, email, social media, and SEO. No other service career faces this specific transition because freelancers and coaches are not dependent on a marketplace algorithm for discovery. The upside is massive: owning your customer data, keeping 97%+ of revenue instead of 88-90%, and building a brand asset that is sellable. Etsy shops are nearly worthless in a sale because the traffic belongs to Etsy. A Shopify brand with an email list and recurring revenue is a sellable business.",
@@ -611,15 +757,62 @@
         "Ignoring Pinterest as a maker content platform. Pinterest drives 5-10x more website traffic per follower than Instagram for product-based businesses because pins are searchable for months, not hours. Many makers overlook Pinterest entirely and leave significant traffic on the table."
       ],
       "acquisition": "Content IS the acquisition strategy at this rung. YouTube videos attract subscribers who become customers. Instagram Reels and TikTok drive rapid awareness and follower growth. Pinterest drives sustained traffic to your shop over months. Each platform feeds the email list, which feeds product sales. Brand sponsorships add direct revenue while your audience grows. The most effective maker content strategy is the content-to-commerce loop: free process video attracts viewer, viewer follows and joins email list, email converts viewer to product buyer, buyer photographs product and shares on social media, social post attracts new viewers. This loop compounds over time.",
+      "acquisition_actions": [
+        {
+          "text": "Post 1 YouTube making process video per week",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post Instagram Reels and TikToks of your process",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Pin content to Pinterest for long-tail traffic",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Add email list signup CTA to every content piece",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Pitch brands for sponsorship collaborations",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Include product links in video descriptions",
+          "frequency": "per_event",
+          "type": "content"
+        }
+      ],
       "pricing": "YouTube ad revenue: $4-12 per 1,000 views (craft RPM averages $6-10). At 100K monthly views: $600-1,000/mo. Brand sponsorships: $200-500/post at 10K followers, $500-2,000 at 50K, $2,000-5,000+ at 100K. Affiliate commissions on craft supplies: 5-15% per sale, typically $200-1,000/mo at 50K+ monthly views. Instagram/TikTok sponsored posts: $100-300 at 10K followers, $300-1,000 at 50K. The real value: content viewers convert to product customers at 2-5x higher lifetime value than marketplace-discovered customers because of the trust and connection built through process content.",
       "unit_economics": {
         "unit": "sponsorship or content deal",
-        "price_range": [200, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          200,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (2 deals/mo)", "per_year": 24 },
-          { "label": "Growing (4 deals/mo)", "per_year": 48 },
-          { "label": "Established (8 deals/mo)", "per_year": 96 }
+          {
+            "label": "Starting (2 deals/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Growing (4 deals/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Established (8 deals/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Maker content has a structural advantage that no other service career can replicate: the physical transformation from raw materials to beautiful finished product is inherently satisfying and shareable. The visual and auditory pleasure of watching craft processes (pottery wheel, wax pouring, metal forging, fabric cutting) generates ASMR-like engagement that copywriting, coaching, or consulting content can never match. This is why craft YouTube channels achieve above-average engagement rates and why TikTok's algorithm aggressively promotes process videos. The craft itself IS the content, meaning content creation does not require additional creative work beyond documenting what you already do.",
@@ -776,15 +969,62 @@
         "Stopping physical product sales when digital products take off. The two businesses are complementary: physical products provide content material and credibility, digital products provide scalable income. The strongest maker businesses maintain both."
       ],
       "acquisition": "Your email list (built from content and free patterns) is the primary sales channel with the highest conversion rate. Etsy search provides marketplace discovery for patterns and templates. Pinterest drives passive long-tail traffic to pattern listings (craft patterns are one of the most-searched Pinterest categories). YouTube videos demonstrating the finished result of a pattern are the highest-converting sales tool: 'Want to make this exact sweater? Pattern link in the description.' Ravelry (for fiber arts) and craft-specific forums provide niche community discovery. Each physical product you sell is also a billboard for your digital products: include a card in every package with a QR code to your patterns or course.",
+      "acquisition_actions": [
+        {
+          "text": "Email your list about new patterns and digital products",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List patterns on Etsy for marketplace discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Pin pattern listings to Pinterest weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create YouTube videos showing the finished result of each pattern",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post patterns on Ravelry or craft-specific forums",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Include QR code to digital products in every physical order",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "Individual patterns: $3-12 depending on complexity and craft type. Pattern bundles (10-20 patterns): $29-67. SVG/cut files: $3-8 each, bundles $15-40. Procreate brushes and digital tools: $5-25 per pack. Self-paced courses: $20-100 (beginner), $97-297 (comprehensive). Courses with community: $197-497. Premium courses with live coaching: $297-997. Combined digital product potential: $1,000-5,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience). Top maker educators report six-figure annual digital product revenue.",
       "unit_economics": {
         "unit": "digital pattern, template, or course sale",
-        "price_range": [3, 297],
-        "capacity_range": [1, 1],
+        "price_range": [
+          3,
+          297
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (30 sales/mo)", "per_year": 360 },
-          { "label": "Growing (100 sales/mo)", "per_year": 1200 },
-          { "label": "Established (300 sales/mo)", "per_year": 3600 }
+          {
+            "label": "Starting (30 sales/mo)",
+            "per_year": 360
+          },
+          {
+            "label": "Growing (100 sales/mo)",
+            "per_year": 1200
+          },
+          {
+            "label": "Established (300 sales/mo)",
+            "per_year": 3600
+          }
         ]
       },
       "unique_to_career": "The pattern or template as a digital product is the most natural digital-physical bridge in any service career. Every physical item you make contains the instructions for someone else to make it too. A carpenter can sell woodworking plans, but a maker can sell crochet patterns, sewing patterns, candle formulas, soap recipes, pottery glazing guides, and jewelry-making tutorials. The digital product library grows automatically as you create new physical products: every new candle scent is a potential formula to sell, every new knitting design is a pattern to list. No other service career generates digital products as a natural byproduct of doing the core physical work.",
@@ -949,15 +1189,62 @@
         "Scaling into a studio lease and equipment before the revenue justifies it. A $2,000/mo studio requires $24K/yr in additional fixed costs. Ensure your monthly revenue exceeds $8,000-10,000 before committing to a dedicated space. Many successful maker brands operate from home studios or shared spaces well past $200K/yr in revenue."
       ],
       "acquisition": "At studio or brand scale, inbound from content and email list drive the highest-margin direct sales. Wholesale through Faire and direct retailer relationships provide volume. Your brand's Instagram and YouTube presence generates inbound inquiries for custom and wholesale work. Amazon Handmade provides additional marketplace discovery at scale. PR and press coverage (local media, craft publications, lifestyle blogs) becomes viable at this level because you have a compelling brand story. Trade shows (NY Now, Renegade Craft Fair, National Stationery Show) connect you with large retailers and press. At this rung, your personal content brand and your product brand operate as parallel engines, each reinforcing the other.",
+      "acquisition_actions": [
+        {
+          "text": "Drive direct sales through email list and content",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Maintain Faire and direct retailer relationships",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post consistently on Instagram and YouTube",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "List products on Amazon Handmade",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Pitch your brand story to local media and craft publications",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend 1 trade show per quarter (NY Now, Renegade, NSS)",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Studio production pricing should maintain or increase retail margins through production efficiency: batch manufacturing reduces per-unit cost by 30-50% while retail prices stay the same, increasing gross margin from 50-60% to 60-75%. Wholesale accounts at scale: minimum orders of $250-500. Manufacturing partnerships: negotiate per-unit costs at 20-35% of retail for standardised products. Digital products and courses maintain 85-95% margins regardless of scale. Target revenue mix: $3,000-8,000/mo physical product direct sales, $2,000-5,000/mo digital products, $2,000-5,000/mo wholesale, $500-2,000/mo content and sponsorships. Total revenue target: $8,000-20,000/mo with 35-50% overall margins.",
       "unit_economics": {
         "unit": "blended order (direct + wholesale + digital)",
-        "price_range": [30, 500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          30,
+          500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (200 orders/mo)", "per_year": 2400 },
-          { "label": "Growing (400 orders/mo)", "per_year": 4800 },
-          { "label": "Studio scale (800 orders/mo)", "per_year": 9600 }
+          {
+            "label": "Starting (200 orders/mo)",
+            "per_year": 2400
+          },
+          {
+            "label": "Growing (400 orders/mo)",
+            "per_year": 4800
+          },
+          {
+            "label": "Studio scale (800 orders/mo)",
+            "per_year": 9600
+          }
         ]
       },
       "unique_to_career": "Handmade ecommerce is the only service career where scaling production inherently threatens brand authenticity. A copywriter can hire other writers without customers caring, but a maker's customers often believe they are buying something 'handmade by you personally.' This means the transition to team production requires deliberate brand storytelling: showing the studio, introducing team members, emphasising quality control and craft values. Brands that handle this transparency well (like Jono Pandolfi Ceramics, which openly shows their team of 20+ artisans) actually strengthen customer loyalty. Brands that try to hide the team behind a solo-maker facade eventually get exposed and lose trust. The honest path is also the most effective path.",

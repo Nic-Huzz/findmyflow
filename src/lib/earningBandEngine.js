@@ -299,6 +299,8 @@ export function computePersonalisedEstimate(questEconomics) {
     annualLow = monthly * 12 * 0.08
     annualHigh = monthly * 12 * 0.18
     formula = `${frequency}/month combined revenue x 12 months (8-18% owner profit)`
+  } else if (businessModel) {
+    formula = `No estimate available for this business model yet.`
   }
 
   // Location threshold

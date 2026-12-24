@@ -3,10 +3,10 @@
   "ladder_type": "event",
   "ladder_note": "Event ladder is unique: revenue happens on ONE night (feast or famine), venue relationships are the moat, UGC from attendees IS your marketing, sponsorship is a parallel revenue stream from Rung 1 onward, and weather/COVID/cancellation risk means you can lose everything in a single bad night. The FOMO loop (Instagram Stories from last event -> ticket sales for next event) is the core growth engine no other ladder has.",
   "sources": [
-    "Priya Parker (The Art of Gathering, Thrive Labs \u2014 gathering design methodology)",
-    "Radha Agrawal (Daybreaker, 800K+ community, 60+ cities \u2014 morning rave to membership)",
-    "Nico Jacquart (Secret Food Tours, 140+ cities, 300K guests/yr, $55M revenue \u2014 event-to-franchise)",
-    "Catherine Kontos (Retreat Boss \u2014 retreat production certification program)",
+    "Priya Parker (The Art of Gathering, Thrive Labs — gathering design methodology)",
+    "Radha Agrawal (Daybreaker, 800K+ community, 60+ cities — morning rave to membership)",
+    "Nico Jacquart (Secret Food Tours, 140+ cities, 300K guests/yr, $55M revenue — event-to-franchise)",
+    "Catherine Kontos (Retreat Boss — retreat production certification program)",
     "Ticket Fairy (Event industry analytics, venue-promoter deal benchmarks 2026)",
     "Eventbrite (Platform data: 850K active creators, 83M paid tickets, $39.17 avg ticket 2024)"
   ],
@@ -21,7 +21,7 @@
   "unique_vs_other_careers": "Event production is the only career where your entire revenue happens on a single night. A bad turnout means you lose money, not just earn less. This feast-or-famine pattern means cash flow management is survival skill #1. Unlike service or creator careers where you build recurring client relationships or audiences gradually, events require you to sell out BEFORE the date or eat the fixed costs (venue, sound, staff, talent). The upside: every event generates its own marketing through attendee UGC (92% of consumers trust peer content over brand ads), creating a FOMO flywheel where last event's Instagram Stories sell next event's tickets. Sponsorship is a parallel revenue stream from Rung 1 onward (37% of organizers attribute 40-60% of revenue to sponsors), which no other ladder has this early. The moat is venue relationships and brand reputation in a specific scene, not individual skill or content catalog.",
   "pricing_benchmarks": {
     "ticket_pricing": "Small events (50-200 people): $15-40/head. Mid-size (200-500): $30-80/head. Large events (500-2000): $50-150/head. Festivals/conferences: $100-500+. Eventbrite platform average: $39.17/ticket (2024). Smaller organizers average $19, larger events average $59. 60% of organizers raised ticket prices in 2025. VIP/premium tiers typically 2-3x general admission.",
-    "venue_deals": "Four deal structures: (1) Flat rental \u2014 pay fixed fee, keep 100% of ticket revenue. Best for proven events. Small venues $500-2K, mid $2-5K, large $5-15K per night. (2) Door split \u2014 venue and promoter split ticket revenue. 80/20 artist-favor when you have proven draw, 50/50 for unproven. (3) Versus deal \u2014 guarantee against percentage, whichever is higher. Common for touring shows. (4) Four-wall \u2014 promoter rents empty room, brings everything (staff, sound, box office). Highest risk, highest margin.",
+    "venue_deals": "Four deal structures: (1) Flat rental — pay fixed fee, keep 100% of ticket revenue. Best for proven events. Small venues $500-2K, mid $2-5K, large $5-15K per night. (2) Door split — venue and promoter split ticket revenue. 80/20 artist-favor when you have proven draw, 50/50 for unproven. (3) Versus deal — guarantee against percentage, whichever is higher. Common for touring shows. (4) Four-wall — promoter rents empty room, brings everything (staff, sound, box office). Highest risk, highest margin.",
     "sponsorship_rates": "Events clear $8-60 CPM, premium activations $80-200+ CPM. Local events (1,000+ attendees): title sponsor $5K-25K, session/stage sponsor $3K-10K, booth/activation $1-5K. Major metro premium: title sponsor $20K-50K+. Per-attendee pricing: $5-25/attendee for top-tier packages. 75% of organizers saw 5%+ YoY sponsorship growth in 2025.",
     "membership_rates": "Event community memberships: $8-20/month for niche cultural events. VIP annual passes: $200-500/year. Daybreaker+ model: $29.99/month or $299/year. Priority access tiers: free (email list) -> $10-20/mo (early access + merch) -> $50-100/mo (VIP + backstage). Festival season passes: $200-1,000+.",
     "certification_rates": "Event methodology certification: $2K-5K per trainee for multi-day programs. Franchise licensing: $5K-25K initial + 10-20% ongoing royalty. Secret Food Tours model: operator agreements per city with revenue share. Retreat facilitation certification (Catherine Kontos model): $3K-8K per cohort. Speaking fees for established event methodology creators: $10K-50K+ per keynote (Priya Parker commands top-tier rates)."
@@ -98,15 +98,82 @@
         "Not collecting contact information from every single attendee. If you can't reach them directly for the next event, you're starting from zero every time."
       ],
       "acquisition": "Instagram (visual hype + FOMO Stories from past events), WhatsApp/SMS groups (direct conversion, 90%+ open rates), Eventbrite/ticket platform discovery, local Facebook groups, venue cross-promotion, flyering in relevant scenes, street team ambassadors, micro-influencer gifted tickets (5-10 local accounts with 1K-10K followers). The FOMO loop: last event's UGC content -> this event's ticket sales. 92% of consumers trust peer content over brand ads.",
+      "acquisition_actions": [
+        {
+          "text": "Post event hype content and FOMO Stories on Instagram",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Send event announcements via WhatsApp/SMS groups",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List event on Eventbrite for ticket platform discovery",
+          "frequency": "per_event",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post in 3 local Facebook groups about the event",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Arrange cross-promotion with the venue",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Flyer in relevant local scenes",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Recruit 3-5 street team ambassadors",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Gift tickets to 5-10 local micro-influencers (1K-10K followers)",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Repost best attendee UGC content after each event",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Create a branded hashtag and encourage attendee UGC",
+          "frequency": "setup",
+          "type": "capture"
+        }
+      ],
       "pricing": "First events: $15-30/ticket for 50-100 capacity. Target $20-25/head average. Early bird (first 20%): 30% discount. VIP tier at 2x GA price for 10-15% of capacity. Breakeven example: 80 capacity, $1,500 venue + $500 sound + $500 talent + $500 misc = $3,000 costs. Need 120-150 tickets at $20-25 average (accounting for comps and no-shows, sell 100% capacity). Sponsor $500-1K offsets risk.",
       "unit_economics": {
         "unit": "ticketed event",
-        "price_range": [1500, 5000],
-        "capacity_range": [50, 200],
+        "price_range": [
+          1500,
+          5000
+        ],
+        "capacity_range": [
+          50,
+          200
+        ],
         "frequency_options": [
-          { "label": "Monthly (1/mo)", "per_year": 12 },
-          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
-          { "label": "Weekly (4/mo)", "per_year": 48 }
+          {
+            "label": "Monthly (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Bi-weekly (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Weekly (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Unlike every other career where your first dollar comes from delivering a service or creating content, your first dollar in events comes from selling a PROMISE of an experience that hasn't happened yet. You're asking strangers to pay for something that doesn't exist, on a specific date, at a specific place. This is why the FOMO flywheel matters so much: proof from past events is the only thing that converts skeptical ticket buyers.",
@@ -171,7 +238,7 @@
           "note": "Research your city's requirements BEFORE booking a venue. Unlicensed events get shut down and you lose everything. Noise ordinances vary block by block."
         },
         {
-          "name": "Priya Parker \u2014 The Art of Gathering (book)",
+          "name": "Priya Parker — The Art of Gathering (book)",
           "type": "book",
           "cost": "$15-20",
           "time": "1 week",
@@ -189,9 +256,9 @@
       "hours_per_week": "5-15 hours/week in planning phase (2-4 weeks before event), spiking to 30-50 hours in the final week. Event day itself: 12-16 hours. Post-event (wrap-up, accounting, content posting): 5-10 hours over 2-3 days. If running monthly events, averages to 15-20 hours/week with intense spikes around event dates. This is NOT a steady-hours career.",
       "risk_profile": "HIGH. Event production has the highest single-night financial risk of any career ladder. A rained-out outdoor event, a headline act cancellation, or a slow ticket sales week can mean losing your entire investment. Mitigants: start small (50-100 capacity), secure sponsors to offset fixed costs, build an owned audience list (not just social followers), always carry event cancellation insurance, and never bet money you cannot afford to lose on a single night. The feast-or-famine cycle breaks many first-time promoters within 3-5 events.",
       "failure_patterns": [
-        "Threw a 300-person warehouse party as my first event because I 'knew everyone.' Sold 47 tickets. Lost $4,200 on venue + sound + security deposits. My friends said they'd come but didn't buy tickets. Learned that verbal commitments mean nothing \u2014 only pre-sales count. (Pattern: oversizing-first-event)",
+        "Threw a 300-person warehouse party as my first event because I 'knew everyone.' Sold 47 tickets. Lost $4,200 on venue + sound + security deposits. My friends said they'd come but didn't buy tickets. Learned that verbal commitments mean nothing — only pre-sales count. (Pattern: oversizing-first-event)",
         "Ran a successful monthly for 8 months at a bar, then the bar changed management and cancelled our residency with 2 weeks notice. Lost our entire brand because it was named after the venue, not our own brand. Had to start from scratch. (Pattern: venue-dependent-brand)",
-        "Spent $2K on Facebook/Instagram ads for a club night. Got 300 'interested' on the event page. 22 people actually showed up. Event page engagement is vanity \u2014 only ticket sales and email list signups are real. (Pattern: vanity-metrics-over-presales)",
+        "Spent $2K on Facebook/Instagram ads for a club night. Got 300 'interested' on the event page. 22 people actually showed up. Event page engagement is vanity — only ticket sales and email list signups are real. (Pattern: vanity-metrics-over-presales)",
         "Partner and I did a 50/50 handshake deal. I brought the audience, they brought the venue connection. When we made money they wanted more, when we lost money they disappeared. No written agreement meant no recourse. (Pattern: handshake-partnership-blowup)",
         "Booked an outdoor food market for 500 people. Perfect weather forecast all week. Downpour started 2 hours before gates. No rain plan, no tent, no refund policy. Lost $8K and 200 angry ticket holders. Now I never do outdoor without a weather contingency budget equal to 30% of total costs. (Pattern: no-weather-contingency)"
       ],
@@ -264,15 +331,67 @@
         "Ignoring the venue staff. Sound engineers, bartenders, and door staff can make or break your event. Tip well, treat them as partners, and they'll go the extra mile on your nights."
       ],
       "acquisition": "Email/SMS blasts to your owned list (highest conversion). Instagram Stories recap from last event (FOMO loop). Venue cross-promotion to their existing audience. Local press and blog coverage. Partnerships with complementary event brands (e.g., a food event partners with a music night). Loyalty program: stamp card or digital loyalty for repeat attendees. Ambassador program: give 5-10 regulars a referral link with commission or free entry.",
+      "acquisition_actions": [
+        {
+          "text": "Send email/SMS blast to your owned list before each event",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Post Instagram Stories recap from last event (FOMO loop)",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Arrange venue cross-promotion to their audience",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Pitch local press and blogs for event coverage",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Partner with 1 complementary event brand per quarter",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Set up a loyalty stamp card or digital program",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Give 5-10 regulars a referral link with commission or free entry",
+          "frequency": "setup",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Recurring night tickets: $20-50/head depending on format. Supper clubs/seated: $50-120/head (includes food). Comedy/music: $15-35/head. VIP tables: $200-500 for groups of 4-6. Door revenue target for sustainable residency: $2-5K gross per event. With sponsorship: $3-8K total revenue per event. At 2-4 events/month: $8-32K/month gross revenue.",
       "unit_economics": {
         "unit": "recurring event night",
-        "price_range": [3000, 8000],
-        "capacity_range": [100, 500],
+        "price_range": [
+          3000,
+          8000
+        ],
+        "capacity_range": [
+          100,
+          500
+        ],
         "frequency_options": [
-          { "label": "Monthly (1/mo)", "per_year": 12 },
-          { "label": "Bi-weekly (2/mo)", "per_year": 24 },
-          { "label": "Weekly (4/mo)", "per_year": 48 }
+          {
+            "label": "Monthly (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Bi-weekly (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Weekly (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "This is where event production diverges from every other career. You're not just getting better at a skill (like a freelancer becoming a retainer client). You're becoming a VENUE BRAND. The room is your instrument. The relationship with the venue manager is your moat. No other career has this physical-space dependency. Daybreaker started as a single morning rave in NYC and built to 60+ cities by owning the brand and licensing the format, not by owning venues.",
@@ -359,7 +478,7 @@
         "Built 'Vinyl Sundays' at a bar for 14 months. Bar got sold to new owners who wanted to run their own programming. Lost the name, lost the slot, lost the sound system we'd stored there. We owned nothing. The venue owned the equity we'd built. (Pattern: zero-brand-portability)",
         "Ran a supper club series, 60 seats, $85/head. Health inspector showed up at event 4 because a neighbour complained about commercial cooking smells from a residential kitchen. Shut us down, $2K fine, 60 refunds. Didn't know we needed a temporary food establishment permit for a pop-up. (Pattern: permit-blindspot)",
         "My sound engineer no-showed 2 hours before a 250-person event. No backup. Spent 45 minutes trying to figure out the venue's PA system. First band went on 40 minutes late to terrible sound. 23 one-star reviews on Google the next day. Never again: I now have 2 backup engineers in my phone and a basic sound check I can run myself. (Pattern: single-point-vendor-failure)",
-        "Co-promoted with another brand to 'combine audiences.' They brought 15 people, we brought 180. Split the door 50/50 per our agreement. Paid them $2K for bringing 15 people. Co-promotion only works if both sides have PROVEN, MEASURABLE draw \u2014 not just Instagram followers. (Pattern: co-promotion-audience-mismatch)"
+        "Co-promoted with another brand to 'combine audiences.' They brought 15 people, we brought 180. Split the door 50/50 per our agreement. Paid them $2K for bringing 15 people. Co-promotion only works if both sides have PROVEN, MEASURABLE draw — not just Instagram followers. (Pattern: co-promotion-audience-mismatch)"
       ],
       "cumulative_months": {
         "low": 6,
@@ -429,16 +548,68 @@
         "Waiting until your events are 'big enough' to invest in content. The small, intimate events often make the best content because they feel exclusive and authentic."
       ],
       "acquisition": "Content extends your reach beyond your local scene. TikTok aftermovies reach people who've never heard of you. YouTube scene documentaries build trust with potential sponsors. Podcast interviews create reciprocal promotion with every guest. Newsletter grows your owned list between events. All content funnels back to: event ticket sales + sponsorship pitch deck + membership sign-ups.",
+      "acquisition_actions": [
+        {
+          "text": "Create and post TikTok aftermovies after each event",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post YouTube scene documentaries or interviews",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Record podcast interviews with scene figures",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Grow your email newsletter between events",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Funnel all content viewers to ticket sales page",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Update your sponsorship pitch deck with content reach",
+          "frequency": "monthly",
+          "type": "capture"
+        },
+        {
+          "text": "Drive membership sign-ups through content CTAs",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "unique_to_career": "In event production, your attendees CREATE your content for free. No other career has this built-in content engine. A web developer's clients don't post Instagram Stories about their website. But every person at your event is a potential content creator broadcasting your brand to their network. The job at this rung is to ORCHESTRATE that organic content creation, not replace it with your own.",
       "pricing": "Content at this stage generates $0 directly. Its value is in audience building: email list growth, social proof, and sponsor interest. If sponsoring content (not events), expect $500-2,000 per sponsored post at 5-10K followers. The real ROI is in reduced ticket marketing costs for future events.",
       "unit_economics": {
         "unit": "content piece (aftermovie/post)",
-        "price_range": [0, 2000],
-        "capacity_range": [1000, 50000],
+        "price_range": [
+          0,
+          2000
+        ],
+        "capacity_range": [
+          1000,
+          50000
+        ],
         "frequency_options": [
-          { "label": "2 posts/week + monthly aftermovie", "per_year": 116 },
-          { "label": "Daily posts + bi-weekly aftermovie", "per_year": 390 },
-          { "label": "Daily posts + weekly podcast", "per_year": 417 }
+          {
+            "label": "2 posts/week + monthly aftermovie",
+            "per_year": 116
+          },
+          {
+            "label": "Daily posts + bi-weekly aftermovie",
+            "per_year": 390
+          },
+          {
+            "label": "Daily posts + weekly podcast",
+            "per_year": 417
+          }
         ]
       },
       "tools": [
@@ -593,15 +764,57 @@
         "Pricing too low out of fear. At $5/month you need 1,000 members to make $5K. At $30/month you need 167. Price for the value you deliver, not for what feels 'safe.'"
       ],
       "acquisition": "Convert existing event attendees: announce membership at peak emotional moment (during/after a great event, not via cold email). Offer founding member pricing (30-50% off locked in forever). Use scarcity: limited founding member spots. Email nurture sequence after first event attendance -> second event -> membership offer. Referral program: members get a free month for each friend who signs up.",
+      "acquisition_actions": [
+        {
+          "text": "Announce membership at peak emotional moment during events",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Offer founding member pricing (30-50% off, locked in)",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Limit founding member spots to create scarcity",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Set up email nurture: first event -> second event -> membership offer",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Launch a referral program (free month per friend signup)",
+          "frequency": "setup",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Membership tiers: Free (email list) -> $10-20/mo basic (early access + content) -> $30-50/mo premium (priority entry + members-only events + merch) -> $100+/mo VIP (all access + backstage + programming input). Annual plans at 15-20% discount to reduce churn. ARPU target: $15-25/month. At 300 members: $4,500-7,500/month recurring revenue. At 1,000 members: $15K-25K/month. This is what breaks the feast-or-famine cycle.",
       "unit_economics": {
         "unit": "membership subscriber",
-        "price_range": [15, 50],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15,
+          50
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "200 members", "per_year": 2400 },
-          { "label": "500 members", "per_year": 6000 },
-          { "label": "1000 members", "per_year": 12000 }
+          {
+            "label": "200 members",
+            "per_year": 2400
+          },
+          {
+            "label": "500 members",
+            "per_year": 6000
+          },
+          {
+            "label": "1000 members",
+            "per_year": 12000
+          }
         ]
       },
       "unique_to_career": "Event membership solves the fundamental problem unique to this career: revenue concentration on single nights. A service business has monthly retainers. A creator has ad revenue. But an event producer's income is zero between events. Membership creates the recurring revenue layer that makes event production a sustainable career instead of a stressful hustle. 77% of media organizations say events are a top revenue driver, and the smartest ones are wrapping memberships around them.",
@@ -656,7 +869,7 @@
           "type": "self-study",
           "cost": "Free (Profitwell/Paddle blog, Lenny Rachitsky's benchmarks)",
           "time": "1-2 weeks",
-          "note": "Learn LTV:CAC ratios, monthly churn benchmarks (5-8% monthly is normal for consumer communities), cohort analysis, and the 'engagement wall' \u2014 most members churn within 90 days if they don't attend 2+ events."
+          "note": "Learn LTV:CAC ratios, monthly churn benchmarks (5-8% monthly is normal for consumer communities), cohort analysis, and the 'engagement wall' — most members churn within 90 days if they don't attend 2+ events."
         },
         {
           "name": "Exclusive experience design",
@@ -752,15 +965,57 @@
         "Forgetting that your own events are the proof that makes the certification credible. The day you stop running events to focus only on teaching, your authority starts to decay."
       ],
       "acquisition": "Your membership community is the first pipeline: active members who want to run their own events. Speaking at industry conferences (SXSW, IMEX, BizBash) positions you as the authority. Content documenting your journey (Rung 3) attracts aspiring event producers. Partner with venue networks who want trained promoters for their spaces. University and hospitality school partnerships for curriculum integration.",
+      "acquisition_actions": [
+        {
+          "text": "Recruit first certification trainees from active members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Apply to speak at industry conferences (SXSW, IMEX, BizBash)",
+          "frequency": "monthly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Publish content documenting your event journey",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Partner with venue networks seeking trained promoters",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Reach out to university/hospitality school partnerships",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Workshop: $500-1K per person (1-2 days). Full certification program: $2K-5K per person (8-12 weeks). Licensed operator: $5K-25K initial fee + 10-20% ongoing royalty on gross revenue. Consulting: $500-1K/hour or $5K-15K/day for established brands. Speaking: $5K-50K+ per keynote depending on audience size and brand recognition. At 4 cohorts/year with 15 students at $3K each: $180K/year from certification alone, plus licensing royalties.",
       "unit_economics": {
         "unit": "certification enrollment",
-        "price_range": [2000, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "2 cohorts/year (10 students each)", "per_year": 20 },
-          { "label": "4 cohorts/year (15 students each)", "per_year": 60 },
-          { "label": "6 cohorts/year (20 students each) + licensing", "per_year": 120 }
+          {
+            "label": "2 cohorts/year (10 students each)",
+            "per_year": 20
+          },
+          {
+            "label": "4 cohorts/year (15 students each)",
+            "per_year": 60
+          },
+          {
+            "label": "6 cohorts/year (20 students each) + licensing",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "Event certification has a geographic moat that no other career's Rung 5 has. A copywriting course competes with every other copywriting course online. But a licensed event brand in Melbourne doesn't compete with the same brand in London. Each city is its own market. This is why Secret Food Tours can operate in 140+ cities simultaneously. The franchise model is uniquely powerful for events because the FORMAT is replicable but the LOCATION makes each one unique.",
@@ -836,7 +1091,7 @@
           "type": "self-study",
           "cost": "Free (SCORE mentors, SBA resources)",
           "time": "Ongoing",
-          "note": "If licensing your event format in other countries, understand: currency conversion for royalties, local event regulations, cultural adaptation of your format, timezone management for support. Secret Food Tours operates in 60+ countries \u2014 their ops manual accounts for all of this."
+          "note": "If licensing your event format in other countries, understand: currency conversion for royalties, local event regulations, cultural adaptation of your format, timezone management for support. Secret Food Tours operates in 60+ countries — their ops manual accounts for all of this."
         }
       ],
       "startup_costs": "$5,000-20,000 to launch a certification/franchise program. Breakdown: franchise attorney $2,000-5,000 (one-time), course platform setup $500-2,000, curriculum development (your time, 100-200 hours), brand standards documentation (your time, 40-80 hours), marketing for first cohort $1,000-3,000, pilot cohort execution costs $500-2,000. The key difference from other rungs: most of this cost is YOUR TIME, not cash outlay. The 100-200 hours of curriculum development is the real investment. But once built, the marginal cost of each new cohort or licensee is near-zero, making this the highest-margin rung on the entire ladder.",
@@ -844,7 +1099,7 @@
       "risk_profile": "LOW-MEDIUM. Certification and licensing have the lowest per-unit financial risk on the ladder because students/licensees pay upfront and your costs are largely fixed (platform, your time). The REPUTATIONAL risk is the real exposure: if your first cohort of licensees fail publicly, your brand takes the hit. A bad event in Melbourne with your brand name on it damages your reputation in every city. Mitigants: extremely selective initial licensee vetting (say no to 80% of applicants), mandatory training completion before brand usage, right to revoke license for quality violations, and start with 3-5 cities maximum before expanding. The other risk is DISTRACTION: teaching about events is seductive because it's lower-stress than producing them, but if you stop producing, your authority decays and the certification loses its credibility anchor.",
       "failure_patterns": [
         "Built a 12-week event production certification, priced at $2,500. Enrolled 8 people in cohort 1. By week 6, only 3 were still showing up. The other 5 wanted a 'course' they could watch passively, not a certification that required them to actually produce a real event as their capstone. Should have screened harder for commitment level and made the capstone requirement crystal clear before enrollment. (Pattern: passive-learner-attrition)",
-        "Licensed my event brand to operators in 4 cities within the first year. Two were great. One was mediocre. One was terrible \u2014 showed up late, underinvested in production, blamed us when ticket sales were low. Getting rid of the bad operator took 6 months of legal back-and-forth because our licensing agreement didn't have clear termination clauses. Now every agreement has 3 clear termination triggers and a 30-day cure period. (Pattern: bad-operator-no-exit-clause)",
+        "Licensed my event brand to operators in 4 cities within the first year. Two were great. One was mediocre. One was terrible — showed up late, underinvested in production, blamed us when ticket sales were low. Getting rid of the bad operator took 6 months of legal back-and-forth because our licensing agreement didn't have clear termination clauses. Now every agreement has 3 clear termination triggers and a 30-day cure period. (Pattern: bad-operator-no-exit-clause)",
         "Stopped running my own events to focus on the certification full-time because the margins were better. Within 18 months, my certification enrollments dropped 60%. New applicants would ask 'when was your last event?' and I didn't have a good answer. Went back to running quarterly flagship events specifically to maintain credibility. The certification sells BECAUSE I still produce. (Pattern: credibility-decay-from-not-producing)",
         "Created a city licensing model at $10K initial + 15% ongoing royalty. First 3 operators were profitable and happy. Then I discovered operator #2 was running unauthorized pop-up events under our brand name without reporting revenue. They'd figured out the brand had value and were extracting it without paying royalties. Had to implement mandatory ticketing through our platform (where we could see real numbers) and add audit rights to the agreement. (Pattern: licensee-revenue-hiding)",
         "Priced my speaking at $5K and did 15 talks in a year. Exhausting, barely profitable after travel costs. Realized I was selling 'event production tips' generically instead of 'my specific methodology for building a 6-figure recurring event brand.' When I narrowed my talk to a signature framework with clear before/after case studies, the same conferences offered $15-25K because I was selling transformation, not information. (Pattern: commodity-speaking-vs-methodology-speaking)"

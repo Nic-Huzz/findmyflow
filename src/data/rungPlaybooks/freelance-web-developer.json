@@ -113,15 +113,57 @@
         "Skipping contracts and deposit collection. This is the number one source of non-payment and scope creep horror stories across all web design communities."
       ],
       "acquisition": "Start with warm outreach: friends, former coworkers, local businesses you personally visit. Send 10 targeted cold emails per week to businesses with visibly outdated websites (check mobile responsiveness, load speed, SSL). Attend industry events where your target clients gather, not freelancer meetups. Join communities where your niche clients hang out (e.g., SaaS founder Slack groups, restaurant owner Facebook groups). Kyle Prinsloo built his entire business through niche community presence before cold outreach.",
+      "acquisition_actions": [
+        {
+          "text": "Contact 10 businesses in your immediate network",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Send 10 targeted cold emails per week to outdated websites",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Visit local businesses with broken or outdated websites",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend industry events where target clients gather",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Join communities where your niche clients hang out",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "First projects: $500-2,000 to build confidence and testimonials. After 3-5 projects: $2,000-5,000 for a standard small business site. Ran Segall's value-based approach: price based on the outcome to the client's business, not your hours. A landing page that drives $50K in leads is worth $3-5K, not $500.",
       "unit_economics": {
         "unit": "website project",
-        "price_range": [500, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (3/mo)", "per_year": 36 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (3/mo)",
+            "per_year": 36
+          }
         ]
       },
       "unique_to_career": "Unlike copywriters or designers who start with a blank deliverable, web developers can audit any business's existing website on the spot: broken mobile layout, slow load time, no SSL, outdated CMS. This makes cold outreach tangible ('here's what's broken') rather than abstract ('here's what I could write for you'). The audit-first approach gives you a concrete reason to reach out that other service freelancers lack.",
@@ -272,15 +314,47 @@
         "Hosting clients on your own server without understanding the liability. Use managed WordPress hosting (WP Engine, Flywheel, Cloudways) or Webflow's native hosting to offload infrastructure risk."
       ],
       "acquisition": "Every completed project is a retainer lead. Pitch the maintenance plan during the final delivery meeting when client satisfaction peaks. Josh Hall's proven sequence: deliver site, demo the maintenance plan during handoff, send the 'What Happens Next' email 2 weeks later. Ask satisfied project clients for referrals with specific language: 'Who else do you know who needs a website that actually works?' Troy Dean: referrals from retainer clients are 3x more likely to convert than cold leads.",
+      "acquisition_actions": [
+        {
+          "text": "Pitch maintenance plan during the final delivery meeting",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Send 'What Happens Next' email 2 weeks after site launch",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask satisfied project clients for referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Basic maintenance: $80-99/month (hosting, updates, backups, security, 30 min support). Standard: $99-150/month (adds content edits, monthly reports, 1 hr support). Premium/Growth: $150-300/month (adds SEO monitoring, monthly strategy call, priority support). Development retainers for active clients: $1,000-5,000/month. Josh Hall: keep maintenance under $300; above that, it's a development retainer with different scope.",
       "unit_economics": {
         "unit": "monthly maintenance plan",
-        "price_range": [99, 150],
-        "capacity_range": [1, 1],
+        "price_range": [
+          99,
+          150
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (5 clients)", "per_year": 60 },
-          { "label": "Part-time (10 clients)", "per_year": 120 },
-          { "label": "Full-time (20 clients)", "per_year": 240 }
+          {
+            "label": "Side hustle (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Part-time (10 clients)",
+            "per_year": 120
+          },
+          {
+            "label": "Full-time (20 clients)",
+            "per_year": 240
+          }
         ]
       },
       "unique_to_career": "Web development is the only service career where the deliverable literally requires ongoing technical maintenance. Websites need plugin updates, security patches, hosting management, SSL renewals, and CMS upgrades. This isn't manufactured recurring revenue like a copywriter's 'monthly content retainer,' it's a genuine technical necessity. Josh Hall calls maintenance plans 'the web designer's unfair advantage' because every other service freelancer has to convince clients they need ongoing work. Web developers just have to explain what breaks if they stop.",
@@ -423,15 +497,47 @@
         "Charging too little because you're pricing on time instead of outcomes. A 'Website in a Day' at $4,500 sounds expensive until you realize your old 6-week custom project at the same price earned you $18/hour."
       ],
       "acquisition": "Niche selection drives acquisition at this rung. Once you're 'the Webflow person for SaaS companies' or 'the WordPress expert for restaurants,' your marketing writes itself. Build expertise within one niche community. Create case studies showing the specific, repeatable outcome with before/after metrics (load time, conversion rate, mobile score). Your productized landing page should let someone click 'Buy Now' without a call. Brad Hussey: direct purchase capability is the litmus test for true productization.",
+      "acquisition_actions": [
+        {
+          "text": "Build case studies with before/after metrics per niche",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Publish productized landing page with 'Buy Now' button",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post in your niche community to build expertise",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Website sprints: $2,500-6,000 depending on complexity and niche premium. Landing page packages: $1,500-3,000. Three-tier pricing works well: Tier 1 Landing Page ($1,500), Tier 2 Full Site ($3,500), Tier 3 Site + Copy + SEO ($6,000). Brad Hussey's ConvertKit setup example: $2,500 for a one-day engagement. The key metric is effective hourly rate: a $4,500 site built in 2 days = $280/hr effective, far above what hourly billing achieves.",
       "unit_economics": {
         "unit": "website sprint package",
-        "price_range": [2500, 6000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2500,
+          6000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (3/mo)", "per_year": 36 },
-          { "label": "Full-time (4/mo)", "per_year": 48 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (3/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Full-time (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Web developers can productize around specific platforms in a way other service careers cannot. A 'Webflow site for SaaS companies' or 'Shopify store for DTC brands' has a natural scope boundary defined by the platform's capabilities. The design sprint format (1-5 day intensive) also maps perfectly to web development because websites have a natural 'done' state that copy or strategy work lacks. Additionally, the deliverable is immediately visible and testable, which makes case studies and before/after comparisons trivially easy to produce.",
@@ -572,15 +678,52 @@
         "Not having a clear content-to-offer pipeline. Every piece of content should answer a question that your productized service or future course solves. Random content doesn't compound."
       ],
       "acquisition": "Content becomes your client acquisition engine for both service work and future products. Share project breakdowns, design process time-lapses, before/after case studies, and tool tutorials. For web developers specifically, screen recordings of live builds perform exceptionally well on YouTube. Josh Hall's podcast drives both Web Designer Pro memberships and referrals to his guest experts. The YouTube + email list combination is the proven path for web design educators (Segall, Hall, Hussey all use this exact stack).",
+      "acquisition_actions": [
+        {
+          "text": "Post weekly YouTube videos of your design/dev process",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Share project walkthroughs and before/after case studies",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build an email list with a free mini email course",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Post screen recordings of live builds on YouTube",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Content itself doesn't generate significant direct revenue at this stage. YouTube ad revenue for a web design channel: $500-2,000/month at 50-100K subscribers (Flux Academy estimates). Sponsorships from web tools (Webflow, hosting companies, design tools): $500-3,000/episode at scale. The real value is building the audience that purchases your digital products at the next rung. Josh Hall: his podcast drove more course sales than any paid advertising.",
       "unit_economics": {
         "unit": "sponsored video or post",
-        "price_range": [500, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (4/mo)", "per_year": 48 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Web development content has an inherent visual advantage: you can screen-record your actual work process, show before/after website transformations, and demonstrate tools in real time. This makes content creation more natural for web developers than for copywriters (who can't easily show 'writing') or consultants (who can't show 'thinking'). Additionally, the web development tool ecosystem (Webflow, WordPress, Figma, Framer) constantly releases updates, providing an endless stream of tutorial content topics that other service careers don't have.",
@@ -730,15 +873,52 @@
         "Stopping client work too early. Maintain productized service income while building the product business. Josh Hall ran his web design business alongside Web Designer Pro for years before transitioning fully to education."
       ],
       "acquisition": "Your content audience IS your customer base. Email list is the primary sales channel: Ran Segall's 20,000+ subscribers drive course launches. Launch sequence: free webinar or workshop demonstrating one key concept, then offer the full course. YouTube SEO brings ongoing organic discovery for years after publishing. Josh Hall's podcast episodes continue driving Pro memberships months after airing. Template marketplaces (Webflow Marketplace, Creative Market, Gumroad) provide passive discovery for lower-ticket products.",
+      "acquisition_actions": [
+        {
+          "text": "Pre-sell first course to existing audience via waitlist",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Launch to your email list first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List templates on Webflow/Creative Market/Gumroad marketplaces",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Use YouTube SEO for ongoing organic course discovery",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Individual courses: $200-700 self-paced (Flux Academy model: $695/course). Course bundles: $1,000-3,500 (Flux bundle: $1,785 for 3 courses). Membership/community: $49-100/month or $500-1,700/year (Josh Hall Pro: $49/mo; Flux tiers: $197-$1,667/yr). Templates and UI kits: $29-299 per product. Live cohort bootcamps: $500-2,000 (Brad Hussey's Productize Bootcamp). Low-ticket entry products: $27-97 to build the customer relationship before upselling premium courses.",
       "unit_economics": {
         "unit": "course sale",
-        "price_range": [200, 700],
-        "capacity_range": [1, 1],
+        "price_range": [
+          200,
+          700
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (5 sales/mo)", "per_year": 60 },
-          { "label": "Part-time (15 sales/mo)", "per_year": 180 },
-          { "label": "Full-time (40 sales/mo)", "per_year": 480 }
+          {
+            "label": "Side hustle (5 sales/mo)",
+            "per_year": 60
+          },
+          {
+            "label": "Part-time (15 sales/mo)",
+            "per_year": 180
+          },
+          {
+            "label": "Full-time (40 sales/mo)",
+            "per_year": 480
+          }
         ]
       },
       "unique_to_career": "Web developers have a massive advantage in digital products because they can sell tools AND education. A copywriter can sell courses about copywriting, but a web developer can sell Webflow templates, Figma UI kits, WordPress starter themes, component libraries, code snippets, AND courses about how to use them. The tool ecosystem creates product categories that don't exist for other service careers. Additionally, web development students have higher willingness to pay because they're investing in a skill that directly generates income.",
@@ -888,15 +1068,47 @@
         "Losing the client relationship quality that built your reputation. The founder should stay in client-facing roles (strategy, kickoff, final review) and delegate production, not the reverse."
       ],
       "acquisition": "Agency clients come from the reputation built in rungs 1-5. Referrals from satisfied retainer and project clients are the primary source. Your content and digital products attract higher-budget clients who want a team, not a solo freelancer. Troy Dean: the agency model works best when you position as a strategic partner ('we grow your business online') not a vendor ('we build websites'). Josh Hall's agency attracted premium clients because his podcast demonstrated expertise without hard selling.",
+      "acquisition_actions": [
+        {
+          "text": "Drive inbound from content reputation and digital products",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Leverage referrals from satisfied retainer and project clients",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Position as strategic partner, not vendor",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Boutique agency (2-5 people): $100-200/hr effective rate, $5,000-25,000/project. Small business sites: $6,000-12,000. Complex projects (e-commerce, custom CMS, animations): $15,000-50,000+. Monthly retainers for agency clients: $1,000-5,000/month for active development, $150-500/month for maintenance. The key pricing shift: you're now selling the team's combined capability, not your individual hours. Marc Hyde's agency charges 2-3x what he charged solo because the team delivers more, faster.",
       "unit_economics": {
         "unit": "agency project",
-        "price_range": [5000, 25000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          5000,
+          25000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small agency (2/mo)", "per_year": 24 },
-          { "label": "Mid agency (4/mo)", "per_year": 48 },
-          { "label": "Full agency (6/mo)", "per_year": 72 }
+          {
+            "label": "Small agency (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Mid agency (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full agency (6/mo)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "The web development agency transition has a unique structural advantage: your maintenance plan clients become the financial foundation. With 30-50 maintenance clients at $99-150/month, you have $3,000-7,500/month in recurring revenue before taking on a single new project. This baseline doesn't exist for copywriting, design, or consulting agencies that must generate all revenue from active projects. Additionally, the first hire decision is clearer for web developers: hire a developer if you're the designer/strategist, or hire a project manager if you're the technical founder. Troy Dean's proven sequence: care plan manager first, then production support, then sales.",

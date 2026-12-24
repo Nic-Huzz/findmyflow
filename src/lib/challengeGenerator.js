@@ -191,13 +191,9 @@ export function generateChallenges({
   }
 
   // ── Step 3: Seed playbook acquisition as SYSTEM challenges ──
-  if (trans?.acquisition) {
-    const acqItems = Array.isArray(trans.acquisition)
-      ? trans.acquisition
-      : (typeof trans.acquisition === 'object' ? Object.values(trans.acquisition).flat() : [])
-
-    for (const item of acqItems) {
-      const text = typeof item === 'string' ? item : (item.text || item.channel || '')
+  if (trans?.acquisition_actions && Array.isArray(trans.acquisition_actions)) {
+    for (const item of trans.acquisition_actions) {
+      const text = item.text || ''
       if (!text) continue
 
       // SparkToro validation: if we have channels, skip playbook channels not validated
@@ -219,6 +215,8 @@ export function generateChallenges({
         courage: null,
         suggestedSkills: getSkillsForAction(text).map(s => s.skill),
         sortOrder: result.system.length,
+        frequency: item.frequency || null,
+        acquisitionType: item.type || null,
       })
     }
   }

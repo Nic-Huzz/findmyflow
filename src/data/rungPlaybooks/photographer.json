@@ -121,12 +121,27 @@
       "pricing": "Portrait sessions: $200-500 (1 hour, 10-20 edited images). Mini sessions (seasonal, 15-20 minutes): $150-250. Headshots: $150-350 per person. First weddings: $1,500-2,500 (build to $3,000-5,000 within 10 bookings). Commercial half-day: $750-1,500. Real estate: $150-350 per property. Always include a print/album upsell: the session fee gets you in the door, prints and products increase average order value by 40-100%. Sue Bryce's IPS (In-Person Sales) model: show images on a large screen and sell prints/wall art in person, with average sale values of $1,500-3,000 per portrait session.",
       "unit_economics": {
         "unit": "photo shoot",
-        "price_range": [200, 2500],
-        "capacity_range": [1, 2],
+        "price_range": [
+          200,
+          2500
+        ],
+        "capacity_range": [
+          1,
+          2
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2 shoots/week)", "per_year": 104 },
-          { "label": "Part-time (4 shoots/week)", "per_year": 208 },
-          { "label": "Full-time (6 shoots/week)", "per_year": 312 }
+          {
+            "label": "Side hustle (2 shoots/week)",
+            "per_year": 104
+          },
+          {
+            "label": "Part-time (4 shoots/week)",
+            "per_year": 208
+          },
+          {
+            "label": "Full-time (6 shoots/week)",
+            "per_year": 312
+          }
         ]
       },
       "unique_to_career": "Photography is the only service career with a built-in apprenticeship pipeline: second-shooting. You earn $200-500 per event while learning from an experienced photographer, building your portfolio with real client work, and getting referrals when the lead photographer is overbooked. No copywriter, designer, or developer has this equivalent. The flip side is the equipment investment ($3,000-6,000 minimum) and the irreplaceable-moment pressure, particularly for weddings and events. A web developer can fix a bug after launch. A photographer cannot reshoot a first kiss.",
@@ -212,7 +227,34 @@
         "low": 3,
         "mid": 5,
         "high": 12
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Second-shoot for established photographers in your genre",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post daily on Instagram with location and vendor tags",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Offer 3-5 discounted portfolio-building sessions at 50% rate",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Build relationships with 3-5 wedding vendors (planners, venues)",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Partner with local businesses for cross-promotional styled shoots",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ]
     },
     "1_to_2": {
       "rung_from": "freelance_project",
@@ -288,12 +330,27 @@
       "pricing": "Social media content retainer (1 shoot day/mo, 15-30 images): $1,000-3,000/mo. Corporate headshot program (ongoing team coverage): $500-1,500/mo. Product photography retainer (set SKU count): $2,500-10,000/mo. Real estate photography retainer (set properties/mo): $500-2,000/mo. Event coverage retainer (monthly corporate events): $1,500-4,000/mo. Commercial photography retainer (12-month term): $8,500+/mo. Charge a premium overage rate (125-150% of pro-rated retainer rate) for shoots beyond the agreed scope.",
       "unit_economics": {
         "unit": "monthly retainer client",
-        "price_range": [1000, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          1000,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "2 retainer clients", "per_year": 24 },
-          { "label": "4 retainer clients", "per_year": 48 },
-          { "label": "6 retainer clients", "per_year": 72 }
+          {
+            "label": "2 retainer clients",
+            "per_year": 24
+          },
+          {
+            "label": "4 retainer clients",
+            "per_year": 48
+          },
+          {
+            "label": "6 retainer clients",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "Photography retainers differ from other service retainers because every shoot produces a tangible, visible asset the client can immediately use. A copywriter's retainer produces drafts that need approval and iteration. A designer's retainer produces concepts that evolve. A photographer's retainer produces finished images after every shoot day, making the value immediately visible and renewal conversations easy. The challenge unique to photography is that retainer work requires physical presence, limiting you to one client per shoot day, which caps the number of retainers you can serve before needing associates.",
@@ -378,7 +435,29 @@
         "low": 6,
         "mid": 9,
         "high": 18
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Send follow-up email within 48 hours proposing monthly retainer",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Walk into local businesses with a printed lookbook of your work",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Reach out to HR departments for corporate headshot retainers",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Deliver exceptional project work so clients ask for monthly service",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ]
     },
     "2_to_3": {
       "rung_from": "retainer",
@@ -446,12 +525,27 @@
       "pricing": "Mini sessions: $150-350 per 15-20 minute session. Mini session memberships: $400-800/year for quarterly sessions. Brand Photography Day: $2,000-5,000 (full day, 50-100+ images). Corporate Headshot Day: $2,500-5,000 minimum ($150-250 per person). Wedding collections: Tier 1 $3,000-4,000, Tier 2 $5,000-6,000, Tier 3 $7,000-10,000+. Album add-ons: $800-2,500. IPS print sales (Sue Bryce model): $1,500-3,000 average sale per portrait session. The effective hourly rate on a well-run mini session day ($5,000-10,000 in 6-8 hours) exceeds most hourly photography rates.",
       "unit_economics": {
         "unit": "productized session day",
-        "price_range": [3000, 10000],
-        "capacity_range": [1, 30],
+        "price_range": [
+          3000,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          30
+        ],
         "frequency_options": [
-          { "label": "Seasonal minis (4 days/year) + weekly brand days", "per_year": 56 },
-          { "label": "Monthly minis + bi-weekly brand days", "per_year": 36 },
-          { "label": "Weekly productized days (weddings + brand)", "per_year": 52 }
+          {
+            "label": "Seasonal minis (4 days/year) + weekly brand days",
+            "per_year": 56
+          },
+          {
+            "label": "Monthly minis + bi-weekly brand days",
+            "per_year": 36
+          },
+          {
+            "label": "Weekly productized days (weddings + brand)",
+            "per_year": 52
+          }
         ]
       },
       "unique_to_career": "The mini-session model is the most natural productized offer in any service career. No other profession has an equivalent: a fixed time slot, fixed price, fixed deliverable, seasonal scarcity, and built-in volume economics. A graphic designer cannot do 30 'mini logos' in a day. A copywriter cannot write 30 'mini sales pages.' But a photographer can shoot 30 families in 30 fifteen-minute slots because the camera does not get tired and the setup remains constant. This volume-day model gives photographers a unique path to high single-day revenue that other service careers must build over weeks or months.",
@@ -536,7 +630,39 @@
         "low": 8,
         "mid": 12,
         "high": 22
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Announce mini sessions on Instagram with behind-the-scenes Reels",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Email your client list about upcoming mini session dates",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Promote Brand Photography Days on LinkedIn to entrepreneurs",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Reach out to HR departments for Headshot Day bookings",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "List wedding collections on The Knot and WeddingWire",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post in local Facebook groups about upcoming session events",
+          "frequency": "per_event",
+          "type": "content"
+        }
+      ]
     },
     "3_to_4": {
       "rung_from": "productized",
@@ -604,12 +730,27 @@
       "pricing": "Content does not change your service pricing directly but enables premium positioning. Photographers with established content audiences command 2-5x higher rates than equivalent photographers without an audience because clients perceive them as authorities. Secondary revenue from content: YouTube ad revenue ($500-2,000/mo at 50-100K subscribers), brand sponsorships from camera and software companies ($500-5,000 per video), affiliate partnerships (camera gear, editing software, presets), and speaking fees ($2,000-10,000 per event). Peter McKinnon's estimated YouTube ad revenue alone: $9K-28K/month.",
       "unit_economics": {
         "unit": "content piece (video/post)",
-        "price_range": [100, 5000],
-        "capacity_range": [1000, 100000],
+        "price_range": [
+          100,
+          5000
+        ],
+        "capacity_range": [
+          1000,
+          100000
+        ],
         "frequency_options": [
-          { "label": "Weekly YouTube + 3 Reels/week", "per_year": 208 },
-          { "label": "2 YouTube/week + daily Reels", "per_year": 469 },
-          { "label": "Daily content across platforms", "per_year": 365 }
+          {
+            "label": "Weekly YouTube + 3 Reels/week",
+            "per_year": 208
+          },
+          {
+            "label": "2 YouTube/week + daily Reels",
+            "per_year": 469
+          },
+          {
+            "label": "Daily content across platforms",
+            "per_year": 365
+          }
         ]
       },
       "unique_to_career": "Photography is the single most content-friendly service career. The work IS visual content. A behind-the-scenes timelapse of a portrait session, a before-and-after edit, or a dramatic lighting setup is inherently engaging in ways that a copywriter explaining sentence structure or an accountant explaining tax code can never match. The camera you use for client work is the same camera you use to create content. No other service career has this dual-use overlap. Peter McKinnon proved this: his photography and filmmaking skills were the content, not separate from it.",
@@ -694,7 +835,29 @@
         "low": 14,
         "mid": 21,
         "high": 34
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Post 'How I shot this' Reels on Instagram weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Publish YouTube tutorials on photography techniques",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a free preset pack or posing guide as email lead magnet",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Send weekly nurture emails to your subscriber list",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -762,12 +925,27 @@
       "pricing": "Lightroom presets: $15-47 (single pack), $47-97 (bundle), $97-197 (master collection). Mobile presets: $9-27 (broader market, lower price point). Photography courses: $97-299 (self-paced), $297-500 (with community), $500-2,500 (with mentorship or live access). In-person workshops: $500-2,000 per attendee, 10-20 attendees = $5,000-40,000 per event. Business templates and tools: $27-97 individually, $97-197 bundled. Sue Bryce courses on CreativeLive: $99-299. Jenna Kutcher's first course: $2,500 (premium with mentorship). Realistic income progression: $500-1,000/mo (months 1-6), $1,000-5,000/mo (months 6-12), $5,000-20,000/mo (12+ months with multiple products and an established audience).",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [27, 500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          27,
+          500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "50 preset sales + 5 course sales/mo", "per_year": 660 },
-          { "label": "100 preset sales + 10 course sales/mo", "per_year": 1320 },
-          { "label": "200 preset sales + 20 course sales + 2 workshops/yr", "per_year": 2642 }
+          {
+            "label": "50 preset sales + 5 course sales/mo",
+            "per_year": 660
+          },
+          {
+            "label": "100 preset sales + 10 course sales/mo",
+            "per_year": 1320
+          },
+          {
+            "label": "200 preset sales + 20 course sales + 2 workshops/yr",
+            "per_year": 2642
+          }
         ]
       },
       "unique_to_career": "Lightroom presets are the single most frictionless digital product in any service career. Every photographer already creates presets as part of their editing workflow. Packaging and selling them requires no additional skill, no course creation, no filming, and no ongoing delivery. The preset pack already exists on your computer. This is not true for any other service career: a copywriter cannot package their 'writing style' into a sellable file. A web developer cannot package their 'coding approach' into a one-click product. A photographer can literally export their editing workflow and sell it. This zero-friction-to-first-product advantage makes photography the fastest service career to reach digital product revenue.",
@@ -846,7 +1024,39 @@
         "low": 20,
         "mid": 30,
         "high": 46
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Sell Lightroom presets on your own website",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "List preset packs and templates on Etsy and Creative Market",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create Pinterest pins linking to digital product pages",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Promote presets in YouTube tutorials ('link in description')",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Launch courses via email with free webinar or mini-workshop",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Announce workshops on Instagram and email list",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ]
     },
     "5_to_6": {
       "rung_from": "digital_product",
@@ -923,18 +1133,33 @@
       "pricing": "Associate wedding bookings: charge client $3,000-6,000, pay associate $800-2,000, keep $1,200-4,000 margin. Studio portrait sessions: $300-800, with associate delivery at $100-250 per session. Corporate headshot days: $2,500-5,000 per company, margin 50-60% after associate pay. Commercial retainers: $5,000-15,000/mo with associate delivery. Studio revenue targets: $200K-500K/yr with 3-5 photographers. Profit margins: 35-50% for well-run studios after team costs, editing, software, and overhead. The founder's income at stable agency scale should be 25-35% of revenue from operations, plus separate income from digital products and content.",
       "unit_economics": {
         "unit": "agency booking",
-        "price_range": [3000, 6000],
-        "capacity_range": [1, 300],
+        "price_range": [
+          3000,
+          6000
+        ],
+        "capacity_range": [
+          1,
+          300
+        ],
         "frequency_options": [
-          { "label": "2 photographers (5 bookings/mo)", "per_year": 60 },
-          { "label": "3 photographers (8 bookings/mo)", "per_year": 96 },
-          { "label": "5 photographers (15 bookings/mo)", "per_year": 180 }
+          {
+            "label": "2 photographers (5 bookings/mo)",
+            "per_year": 60
+          },
+          {
+            "label": "3 photographers (8 bookings/mo)",
+            "per_year": 96
+          },
+          {
+            "label": "5 photographers (15 bookings/mo)",
+            "per_year": 180
+          }
         ]
       },
       "unique_to_career": "Photography is the only service career with a built-in talent pipeline that feeds directly into agency staffing. The second-shooter-to-associate path means you have been evaluating potential team members for years before hiring them. No copywriting or design agency has this equivalent. The associate model is also uniquely suited to photography because clients hire a brand, not a person: 'I want Pat Cori Photography to shoot my wedding' works whether Pat or an associate holds the camera. This brand-over-individual dynamic is harder to achieve in service careers where the deliverable is more personal (coaching, consulting, copywriting). The flip side is that the photographer must relinquish creative control, which is psychologically difficult for artists, making this the hardest rung transition emotionally despite being the most structured operationally.",
       "tools": [
         {
-          "name": "Studio Management Platform (Sprout Studio, T\u00e1ve, or Studio Ninja)",
+          "name": "Studio Management Platform (Sprout Studio, Táve, or Studio Ninja)",
           "purpose": "Full-studio CRM: lead tracking, automated workflows, contract signing, invoice scheduling, and task assignment across multiple photographers. HoneyBook works for solo; studio platforms handle multi-photographer booking calendars and associate assignment",
           "cost": "$25-60/mo",
           "when": "Before onboarding first associate photographer"
@@ -1021,7 +1246,34 @@
         "low": 32,
         "mid": 48,
         "high": 70
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Add LinkedIn outreach for corporate and commercial contracts",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Build referral partnerships with event planners and agencies",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Build referral partnerships with venue managers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Leverage wedding vendor relationships for associate team referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Build a photographer network directory for client discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ]
     }
   }
 }

@@ -112,15 +112,57 @@
         "Not choosing between direct response and brand copywriting. These are fundamentally different ladders with different client types, pricing models, and income trajectories."
       ],
       "acquisition": "Start with your personal network (Cattoni's #1 recommendation), then follow and pitch brands you admire by offering specific improvements to their existing copy. Join industry communities with job boards (The Copywriter Club, Copy Posse community, SaaS-specific Slack groups). After 2-3 clients, referrals become your primary channel. Jacob McMillen built to #1 Google ranking for 'copywriter' through content, but that is a Rung 3-4 strategy. At Rung 0-1, warm outreach and community engagement convert fastest.",
+      "acquisition_actions": [
+        {
+          "text": "Tell friends, former colleagues, and social contacts you write copy",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Follow and pitch brands you admire with specific improvements",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Join industry communities with job boards (Copywriter Club, Copy Posse)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Join SaaS-specific Slack groups or niche communities",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "After 2-3 clients, ask for referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Start at $200-500 per small project (single email, ad variations, short landing page). Move to $500-1,000 for one-off projects with basic scope within 2-3 months. Alex Cattoni's pricing ladder starts at $500-1,000 for Rung 1 and progresses to $1,500-3,000 for strategic projects with research. Never charge hourly at this stage. Project-based pricing separates professional copywriting from commodity writing.",
       "unit_economics": {
         "unit": "copy project",
-        "price_range": [200, 1000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          200,
+          1000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Unlike web developers or designers who can show visual portfolios immediately, copywriters must demonstrate business impact. The spec rewrite strategy (rewriting a real brand's existing copy with tracked improvements) is unique to this career. Additionally, the direct-response vs brand copy fork happens at this rung and determines the entire income trajectory. No other service career has this binary split so early.",
@@ -293,15 +335,52 @@
         "Not tracking revenue attribution. Without metrics, you cannot negotiate hybrid retainer + royalty deals, which is where the real income multiplication happens in copywriting."
       ],
       "acquisition": "Your best retainer clients come from project clients who loved your work. After every successful project, send a 'What happens next?' proposal outlining ongoing copy needs. Build case studies from every project showing measurable impact (conversion rates, revenue attributed, open rates). Use these case studies to attract higher-value prospects through content and referrals. The Copywriter Club podcast consistently shows that 80%+ of retainer work comes from referrals and repeat business, not cold outreach.",
+      "acquisition_actions": [
+        {
+          "text": "After every project, send a 'What happens next?' proposal",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Build case studies from every project with measurable impact",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Share case studies to attract higher-value prospects",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Ask satisfied clients for referrals",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Retainers of $1,000-2,500/month for junior copywriters, $2,500-5,000/month for mid-level, and $5,000-15,000/month for senior DR specialists. A typical $4,000/month retainer covers 4 blog posts, 2 emails, and 1 landing page. For direct-response work, hybrid models add 1-5% of attributed revenue on top of the base retainer. Per-email pricing ranges from $300-500 for single emails to $500-1,000 for high-strategy sequence emails.",
       "unit_economics": {
         "unit": "monthly retainer",
-        "price_range": [2500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1 client)", "per_year": 12 },
-          { "label": "Part-time (2 clients)", "per_year": 24 },
-          { "label": "Full-time (4 clients)", "per_year": 48 }
+          {
+            "label": "Side hustle (1 client)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2 clients)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (4 clients)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Copywriting is the only service career where you can legitimately add royalty clauses to retainer agreements. The hybrid retainer model (base fee + 2-5% of attributed sales) does not exist in web development, design, or other service careers because those deliverables are harder to tie directly to revenue. This means a $3,000/month retainer for a brand doing $500K/month in email-attributed sales becomes $3,000 + $10,000-25,000/month in royalties.",
@@ -457,15 +536,52 @@
         "Skipping the email sequence niche. Email is the highest-margin productized deliverable because a 5-email welcome sequence can generate $50K+ in annual revenue for the client, justifying $2,500-5,000 pricing for 10-15 hours of work."
       ],
       "acquisition": "Existing retainer clients may upgrade to productized packages when they see the improved structure and predictability. New clients find you through case studies showing specific, repeatable outcomes (e.g., 'This welcome sequence generated 23% more revenue than the previous one'). Premium positioning naturally attracts clients who value and can afford productized pricing. At this rung, inbound from content (Rung 4) starts becoming viable as a lead source.",
+      "acquisition_actions": [
+        {
+          "text": "Upgrade existing retainer clients to productized packages",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish case studies showing specific repeatable outcomes",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Position with premium pricing to attract the right clients",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Begin building inbound from content (Rung 4 prep)",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Email welcome sequence (6 emails) $2,497 fixed. Monthly content package (4 emails + 2 social ads + 1 landing page) $2,497-4,997. Launch copy package (sales page + 5-email sequence + 3 ad variations) $5,000-12,000. Automated nurture sequence (10-15 emails) $3,500-12,000. All prices are fixed with defined deliverables, timeline, and one revision round included.",
       "unit_economics": {
         "unit": "email sequence package",
-        "price_range": [2497, 4997],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2497,
+          4997
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (4/mo)", "per_year": 48 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (4/mo)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Email sequences are the copywriter's secret productization weapon. No other service career has a deliverable that is simultaneously high-value to the client (email drives 36:1 ROI per DMA data), highly repeatable in structure (welcome, nurture, launch sequences follow predictable patterns), and naturally bounded in scope (number of emails, subject lines, one revision round). This is why email specialists are the most common successfully productized copywriters.",
@@ -621,15 +737,62 @@
         "Writing content for other copywriters instead of for potential clients. Unless you are pivoting to education (Rung 5), write for the people who buy copy, not the people who write it."
       ],
       "acquisition": "Content attracts inbound client leads while you build toward digital product revenue. Newsletter sponsorship CPMs run $30-60 for primary placement and $50-300 in high-value B2B niches. At 5,000+ subscribers, a weekly copywriting newsletter can generate $500-2,000/month in sponsorship revenue alone. Guest on podcasts, collaborate with complementary creators (designers, developers, marketers), and cross-promote to accelerate growth.",
+      "acquisition_actions": [
+        {
+          "text": "Start a weekly newsletter with copywriting breakdowns",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post consistently on one platform (newsletter or Twitter)",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Share client work with real metrics publicly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build to 1,000 engaged email subscribers",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Guest on podcasts and collaborate with other creators",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Cross-promote with complementary creators (designers, devs)",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Newsletter sponsorship: $30-60 CPM for primary placement, $15-30 CPM for secondary. At 10K subscribers with 40% open rate (4K opens), a primary sponsor placement earns $120-240 per issue. Paid newsletter subscriptions: $7-10/month for creator-led, $19-29/month for B2B. Affiliate revenue from recommending tools (email platforms, design tools, copywriting courses) adds $500-3,000/month at 5K+ subscribers.",
       "unit_economics": {
         "unit": "newsletter issue with sponsor",
-        "price_range": [120, 240],
-        "capacity_range": [1, 1],
+        "price_range": [
+          120,
+          240
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (4/mo + affiliates)", "per_year": 48 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (4/mo + affiliates)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Copywriters have a structural advantage at the content rung: their core skill IS content creation. A web developer's content about code requires a different skill (teaching); a copywriter's content about copywriting IS copywriting. Harry Dry's Marketing Examples demonstrates this perfectly -- every post is simultaneously content AND a demonstration of the skill being taught. This means the content rung is lower-friction for copywriters than for any other service career.",
@@ -785,15 +948,52 @@
         "Trying to sell to other copywriters when your real audience is business owners who need copy. The education market (selling to copywriters) is smaller but higher-margin; the client market (selling to business owners) is larger but requires different positioning."
       ],
       "acquisition": "Your email list is the primary sales channel. Digital products sell best when they solve the exact problem your free content diagnoses. Copyhackers' model: free blog content diagnoses the problem, then courses sell the solution. Newsletter sponsorship and affiliate revenue from Rung 4 covers costs while digital product revenue scales. Evergreen funnels (automated email sequences selling digital products) can generate consistent monthly revenue without launches.",
+      "acquisition_actions": [
+        {
+          "text": "Launch to your email list first",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Use newsletter content to diagnose problems products solve",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Set up evergreen email funnels selling digital products",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Pre-sell products to your list before building them",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": "Swipe files and template packs $19-97 (95-99% margin). Mini-courses and playbooks $97-197. Comprehensive copywriting courses $497-997. Premium programs with coaching $1,997-2,997 (Cattoni's Launch Pad). Membership models $97/month or $997/year (Copyhackers' Copy School). Newsletter paid subscriptions $7-10/month for creator-led content. Total digital product revenue potential: $5,000-50,000/month depending on audience size and product mix.",
       "unit_economics": {
         "unit": "course sale",
-        "price_range": [497, 997],
-        "capacity_range": [1, 1],
+        "price_range": [
+          497,
+          997
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (5 sales/mo)", "per_year": 60 },
-          { "label": "Part-time (15 sales/mo)", "per_year": 180 },
-          { "label": "Full-time (40 sales/mo)", "per_year": 480 }
+          {
+            "label": "Side hustle (5 sales/mo)",
+            "per_year": 60
+          },
+          {
+            "label": "Part-time (15 sales/mo)",
+            "per_year": 180
+          },
+          {
+            "label": "Full-time (40 sales/mo)",
+            "per_year": 480
+          }
         ]
       },
       "unique_to_career": "Copywriters selling copywriting courses face a unique meta-test: your sales page IS your credential. If the sales page for your copywriting course does not convert, it disproves your entire value proposition. This creates a natural quality filter that does not exist in other careers. Additionally, copywriting swipe files and email templates are among the highest-margin digital products because they require zero ongoing maintenance and the demand is evergreen.",
@@ -959,15 +1159,47 @@
         "Scaling too fast by hiring full-time employees before revenue is consistent. Start with 2-3 specialist contractors on a per-project basis before converting anyone to salary."
       ],
       "acquisition": "Inbound from your content and digital products (Rungs 4-5) feeds the agency pipeline. The agency handles delivery while you focus on sales, strategy, and the content arm that generates leads. Referrals from satisfied agency clients compound with referrals from your audience. At this rung, your personal brand, digital products, and agency are three distinct revenue streams that reinforce each other.",
+      "acquisition_actions": [
+        {
+          "text": "Drive inbound from content and digital product audience",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Convert referrals from satisfied agency clients",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Keep personal brand content arm running for lead gen",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Boutique copy agency: $120-200/hr effective rate, $4,000-10,000/month retainers. Mid-tier full-service: $175-275/hr, $8,000-20,000/month retainers. Top-tier specialist: $250-500/hr, $18,000-50,000/month retainers. Project pricing: landing pages $2,000-5,000, sales pages $7,500-25,000, launch packages $15,000-50,000+. The agency model works when you can deliver at 2-3x your personal rate while paying writers 30-40% of project revenue.",
       "unit_economics": {
         "unit": "agency retainer client",
-        "price_range": [4000, 10000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          4000,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small agency (3 clients)", "per_year": 36 },
-          { "label": "Mid agency (6 clients)", "per_year": 72 },
-          { "label": "Full agency (10 clients)", "per_year": 120 }
+          {
+            "label": "Small agency (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Mid agency (6 clients)",
+            "per_year": 72
+          },
+          {
+            "label": "Full agency (10 clients)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "Copy agencies have a unique scaling advantage: the deliverable is text, which is infinitely reproducible with SOPs and quality frameworks. Unlike design agencies (where visual taste is hard to replicate) or development agencies (where technical complexity varies wildly), a well-documented copy process can be taught to junior writers and quality-controlled through review systems. The constraint is voice consistency, not technical skill. Additionally, copy agencies can maintain the founder's personal brand content arm as a separate revenue stream, something that is harder in other agency models.",

@@ -123,15 +123,52 @@
         "Using Upwork or Fiverr for strategy work. Platform rates for content strategists median at $35-65/hr (Upwork 2026 data). Direct client relationships command $75-150/hr. The platforms are for writers, not strategists."
       ],
       "acquisition": "Former employer and colleagues generate 60%+ of first contracts, per Superpath career profiles. The $150K CAD/yr freelance content marketer on Superpath confirmed: 'My ability to build trusted relationships led to word-of-mouth referrals.' LinkedIn thought leadership is the second strongest channel: Devin Reed and Amanda Natividad both built client pipelines through consistent strategic content on LinkedIn. Superpath community for strategist-specific work and referrals. Avoid Upwork/Fiverr for strategy work as the platform dynamics compress rates to writer levels.",
+      "acquisition_actions": [
+        {
+          "text": "Reach out to former employer and colleagues for first contracts",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Post strategic analysis on LinkedIn 3-5x per week",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Audit a brand's content publicly on LinkedIn",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Join Superpath community for strategist-specific referrals",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Content audit (small site): $500-1,500. Editorial calendar build: $1,000-3,000. Full strategy package (audit + strategy + calendar + briefs): $2,500-6,000. Per ZipRecruiter and Glassdoor 2026 data, employed strategists average $93K/yr ($45/hr). Freelance premiums run 1.5-2.5x, putting independent rates at $67-112/hr equivalent. Start project-based, never hourly. Project pricing is what separates strategists from writers.",
       "unit_economics": {
         "unit": "strategy project",
-        "price_range": [500, 6000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          6000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/mo)", "per_year": 12 },
-          { "label": "Part-time (2/mo)", "per_year": 24 },
-          { "label": "Full-time (3/mo)", "per_year": 36 }
+          {
+            "label": "Side hustle (1/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Part-time (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Full-time (3/mo)",
+            "per_year": 36
+          }
         ]
       },
       "unique_to_career": "Unlike copywriters who get hired from a single writing sample, content strategists must prove they can THINK at the system level. The entry barrier is higher but the floor rate is also higher. A content audit is inherently a consulting engagement, not a creative deliverable, which means you compete with consultants from day one, not other writers. Additionally, every company already has content problems you can diagnose on the spot: outdated blog posts, no editorial calendar, inconsistent publishing, missing SEO strategy. This makes cold outreach tangible rather than abstract.",
@@ -275,15 +312,47 @@
         "Taking on too many retainer clients too early. Strategy retainers require deep brand knowledge per client. 3-4 retainer clients at $3-5K/mo each ($9-20K/mo) is a healthier ceiling than 8 clients at $1,500/mo where you cannot go deep enough to deliver strategic value."
       ],
       "acquisition": "Upsell from project clients: the content audit IS the sales pitch for the retainer, making this the highest-converting acquisition channel. Referrals from existing retainer clients are the second strongest channel. Kaleigh Moore confirmed that she 'relies almost entirely on referrals and repeat business.' LinkedIn content demonstrating ongoing strategic thinking. The Superpath $201K/yr consultant said: 'My highest-paying work comes from referrals. Referrals come from your friends/network.'",
+      "acquisition_actions": [
+        {
+          "text": "Propose ongoing retainer to every audit client at delivery",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask existing retainer clients for referrals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Post ongoing strategic thinking content on LinkedIn",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Basic retainer (calendar + 4 briefs + monthly review): $1,500-3,000/mo. Standard retainer (strategy + 6-8 briefs + SEO alignment + performance review): $3,000-5,000/mo. Premium retainer (full content operations + writer management + quarterly strategy refresh): $5,000-10,000/mo. Per GigRadar 2026 retainer pricing benchmarks, strategy-led retainers command 2-3x higher than execution-only retainers. Kaleigh Moore's two retainer clients provided 'a nice security amount of income on a monthly basis' alongside project work.",
       "unit_economics": {
         "unit": "monthly retainer client",
-        "price_range": [1500, 10000],
-        "capacity_range": [3, 4],
+        "price_range": [
+          1500,
+          10000
+        ],
+        "capacity_range": [
+          3,
+          4
+        ],
         "frequency_options": [
-          { "label": "Light (2 clients)", "per_year": 24 },
-          { "label": "Standard (3 clients)", "per_year": 36 },
-          { "label": "Full (4 clients)", "per_year": 48 }
+          {
+            "label": "Light (2 clients)",
+            "per_year": 24
+          },
+          {
+            "label": "Standard (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Full (4 clients)",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Content strategy is one of the EASIEST service careers to convert from project to retainer, because the core deliverable (editorial calendar + briefs + performance review) is inherently monthly work. A copywriter must manufacture a reason for ongoing engagement. A content strategist's audit naturally reveals 6-12 months of implementation work. The retainer sells itself because the audit exposes the gap between where the client's content is and where it needs to be. Additionally, strategy-focused retainers retain clients 18 months on average versus 12 months for execution-only engagements (PitchSite 2026 data).",
@@ -433,15 +502,52 @@
         "Trying to serve both SMB and enterprise with the same productized offering. Enterprise needs custom advisory (Robert Rose model). SMB needs fixed-scope packages. Build two distinct offerings."
       ],
       "acquisition": "Existing retainer clients switching to fixed-scope (highest conversion rate). Inbound from content and LinkedIn thought leadership (fixed pricing removes friction from buying). Partnerships with web development, SEO, and design agencies who need a content strategy partner but do not want to build strategy in-house. The productized format also works well on directories and marketplaces because it has a clear scope and price.",
+      "acquisition_actions": [
+        {
+          "text": "Switch existing retainer clients to fixed-scope packages",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish fixed pricing on your website for inbound conversion",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Partner with web dev, SEO, and design agencies as content partner",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "List on directories and marketplaces with clear scope and price",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Content Strategy Sprint (2-week intensive): $2,500-5,000 fixed. Content Operating System installation: $3,000-7,500. Monthly subscription (SMB): $297-497/mo. Monthly subscription (mid-market): $1,500-3,000/mo. Content Audit + Roadmap package: $3,000-10,000 fixed. Per the 2026 productized service benchmarks, price on outcome value using the formula: Price = 1-3% of annual value the content strategy delivers to the client.",
       "unit_economics": {
         "unit": "productized package",
-        "price_range": [297, 10000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          297,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Sprint focus (2 sprints + 4 subscriptions/mo)", "per_year": 72 },
-          { "label": "Subscription focus (8 monthly clients)", "per_year": 96 },
-          { "label": "Full pipeline (3 sprints + 6 subscriptions/mo)", "per_year": 108 }
+          {
+            "label": "Sprint focus (2 sprints + 4 subscriptions/mo)",
+            "per_year": 72
+          },
+          {
+            "label": "Subscription focus (8 monthly clients)",
+            "per_year": 96
+          },
+          {
+            "label": "Full pipeline (3 sprints + 6 subscriptions/mo)",
+            "per_year": 108
+          }
         ]
       },
       "unique_to_career": "Content strategy productizes more naturally than any other service career because the deliverables (audits, calendars, briefs, governance frameworks) already follow a repeatable structure. A copywriter sells creative output that varies per project. A content strategist sells a system that works the same way every time. The system IS the product. Additionally, content operating systems (Notion/Airtable templates with documented processes) sell at higher prices than creative deliverables because clients are buying infrastructure, not output.",
@@ -578,15 +684,62 @@
         "Ignoring newsletter as owned channel. Social platforms control reach. Newsletter subscribers are yours. Joe Pulizzi's first rule: 'Harvest your audience into a subscriber list you own.' B2B marketing newsletters command $80-200 CPM for sponsorships (2026 data)."
       ],
       "acquisition": "LinkedIn thought leadership is the primary acquisition channel for B2B content strategists. Newsletter with original research and proprietary frameworks. Guest appearances on marketing podcasts (Superpath, MarketingProfs, Marketing Powerups). Annual 'State of Content Strategy' report using anonymised client data, modeled on CMI's annual research report that became the backbone of a ~$10M business. Community building: Jimmy Daly's Superpath proves that content marketing communities can generate $500K+/yr in revenue from memberships, sponsorships, and marketplace fees.",
+      "acquisition_actions": [
+        {
+          "text": "Launch a weekly newsletter with original strategy frameworks",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Publish weekly LinkedIn analysis of real company strategies",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Publish an annual 'State of Content Strategy' research report",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Create a free content strategy tool as a lead magnet",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Start a podcast interviewing marketing leaders",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Accumulate anonymised client data for proprietary benchmarks",
+          "frequency": "monthly",
+          "type": "capture"
+        }
+      ],
       "pricing": "Newsletter sponsorships: B2B marketing niche runs $80-200 CPM. A 5K-subscriber list earns $400-1,000 per sponsored issue. At 10K subscribers, $800-2,000 per issue. Speaking: $2,000-5,000/talk. Community membership: $20-50/mo or $500/yr (Superpath Pro model). Consulting premium: audience-backed strategists command 2-3x their pre-audience rates. Amanda Natividad parlayed her audience into a VP of Marketing role at SparkToro. Devin Reed turned his into advisory engagements.",
       "unit_economics": {
         "unit": "content-driven consulting lead",
-        "price_range": [3000, 10000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          3000,
+          10000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early audience (1 inbound/mo)", "per_year": 12 },
-          { "label": "Growing audience (3 inbound/mo)", "per_year": 36 },
-          { "label": "Established audience (5 inbound/mo)", "per_year": 60 }
+          {
+            "label": "Early audience (1 inbound/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Growing audience (3 inbound/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Established audience (5 inbound/mo)",
+            "per_year": 60
+          }
         ]
       },
       "unique_to_career": "Content strategists have an almost unfair advantage at this rung because building audiences IS their core skill. When they point that skill at themselves, compounding is 2-3x faster than other service careers. A web developer building an audience is learning a new skill. A content strategist building an audience is practicing their profession. Additionally, the proprietary data advantage is unique: no other service career generates as much reusable, anonymisable data from client work. Every audit, every performance review, every strategy refresh produces insights that become content.",
@@ -737,15 +890,57 @@
         "Trying to sell 'knowledge' instead of 'systems you can install.' A content strategist's unique advantage is that deliverables are templatable systems. Sell the system, not the theory."
       ],
       "acquisition": "Your newsletter and LinkedIn audience are the primary channels. Affiliate partnerships with complementary content marketing educators (SEO, copywriting, design). LinkedIn ads targeting 'Head of Content,' 'Content Marketing Manager,' and 'VP Marketing' titles. Guest teaching in related courses and communities. Superpath community for reaching content marketing professionals directly.",
+      "acquisition_actions": [
+        {
+          "text": "Email your newsletter list when launching new products",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up affiliate partnerships with complementary educators",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Run LinkedIn ads targeting content marketing job titles",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Guest teach in related courses and communities",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Post in Superpath community to reach content professionals",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ],
       "pricing": "Template kit (audit + calendar + briefs + governance): $47-197. Ebook or comprehensive guide: $29-99 (Steph Smith model). Self-paced course: $197-497. Cohort-based program: $497-2,000 per cohort. Community membership: $20-50/mo or $500/yr (Superpath model). Certification program: $1,000-3,000 per trainee. Newsletter sponsorship revenue at scale: B2B marketing niche earns $80-200 CPM, so a 10K-subscriber list generates $6,400-16,000/yr from weekly sponsors alone.",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [29, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          29,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Template focus (25 sales/mo)", "per_year": 300 },
-          { "label": "Course + templates (10 course + 20 templates/mo)", "per_year": 360 },
-          { "label": "Full product suite (cohort + course + templates)", "per_year": 480 }
+          {
+            "label": "Template focus (25 sales/mo)",
+            "per_year": 300
+          },
+          {
+            "label": "Course + templates (10 course + 20 templates/mo)",
+            "per_year": 360
+          },
+          {
+            "label": "Full product suite (cohort + course + templates)",
+            "per_year": 480
+          }
         ]
       },
       "unique_to_career": "Content strategist deliverables are inherently TEMPLATABLE. Systems sell at higher prices than skills. A copywriter sells 'how to write' (a skill, easy to replicate). A content strategist sells 'systems you can install' (infrastructure, hard to replicate). Additionally, content strategists understand distribution better than any other service career. They do not just create a product; they know how to get it in front of the right people, which makes their product launches structurally more successful.",
@@ -889,15 +1084,52 @@
         "Scaling headcount before scaling revenue. Contractors are almost always the right first hire: lower commitment, faster onboarding, no payroll overhead. Only convert to full-time employees when a contractor is consistently billed at 80%+ capacity for 6+ months."
       ],
       "acquisition": "Referrals and reputation from personal brand drive 60-70% of boutique agency clients. Inbound from agency website + case studies showing measurable content strategy results. Partnerships with complementary agencies (web development, paid media, design) who need a content strategy partner. Jimmy Daly's Superpath demonstrates that community-driven acquisition works: companies come to the community to hire content talent. Directory listings (Clutch, G2) for content strategy agencies.",
+      "acquisition_actions": [
+        {
+          "text": "Leverage personal brand referrals (60-70% of boutique clients)",
+          "frequency": "weekly",
+          "type": "relationship"
+        },
+        {
+          "text": "Build case studies on agency website with measurable results",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Partner with complementary agencies (web dev, paid media, design)",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "List on Clutch and G2 for content strategy agencies",
+          "frequency": "setup",
+          "type": "channel_setup"
+        }
+      ],
       "pricing": "Boutique content strategy agency (2-5 people): $3,000-8,000/mo per client. Mid-size content agency with execution: $8,000-15,000/mo per client. Enterprise advisory + execution: $15,000-25,000/mo per client. Per the 2026 agency pricing surveys, target $10-20K/mo revenue with 3-5 clients as the foundation. Price at 2-3x multiplier on contractor/delivery cost. Fractional Head of Content engagements: $5,000-10,000/mo for 10-15 hrs/week of strategic leadership.",
       "unit_economics": {
         "unit": "agency retainer client",
-        "price_range": [3000, 25000],
-        "capacity_range": [3, 8],
+        "price_range": [
+          3000,
+          25000
+        ],
+        "capacity_range": [
+          3,
+          8
+        ],
         "frequency_options": [
-          { "label": "Boutique (3 clients)", "per_year": 36 },
-          { "label": "Growing (5 clients)", "per_year": 60 },
-          { "label": "Established (8 clients)", "per_year": 96 }
+          {
+            "label": "Boutique (3 clients)",
+            "per_year": 36
+          },
+          {
+            "label": "Growing (5 clients)",
+            "per_year": 60
+          },
+          {
+            "label": "Established (8 clients)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Content strategy agencies scale more predictably than copywriting or design agencies because the work is SYSTEM-BASED, not TALENT-BASED. The system (audit framework, brief templates, editorial calendar process, governance docs) standardises quality. Junior hires deliver consistently if the system is well-built. Additionally, the content strategist has already been managing an ecosystem of writers, designers, and SEO specialists since rung 2. The agency transition is not learning management; it is formalising coordination you have been doing all along. No other service career has this built-in management muscle from so early in the ladder.",

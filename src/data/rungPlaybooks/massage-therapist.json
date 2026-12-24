@@ -112,12 +112,27 @@
       "pricing": "Spa Employee Take Home: $18-30/hr (35-50% of $50-85 client price, plus tips averaging 15-25%). Independent General: $80-140/hr for 60-minute sessions depending on market. Independent Specialist: $120-200/hr for sports, medical, myofascial, craniosacral. Mobile Outcall: $120-200/hr (20-40% premium over in-office, plus $20-60 travel fee). Medical Massage Insurance: $100-160/hr reimbursement when billing through a physician referral",
       "unit_economics": {
         "unit": "massage session",
-        "price_range": [80, 140],
-        "capacity_range": [1, 1],
+        "price_range": [
+          80,
+          140
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (8/wk)", "per_year": 416 },
-          { "label": "Part-time (15/wk)", "per_year": 780 },
-          { "label": "Full-time (20/wk)", "per_year": 1040 }
+          {
+            "label": "Side hustle (8/wk)",
+            "per_year": 416
+          },
+          {
+            "label": "Part-time (15/wk)",
+            "per_year": 780
+          },
+          {
+            "label": "Full-time (20/wk)",
+            "per_year": 1040
+          }
         ]
       },
       "tools": [
@@ -202,7 +217,49 @@
         "low": 3,
         "mid": 5,
         "high": 8
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Set up Google Business Profile for local search visibility",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post on Nextdoor introducing your massage practice",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Post in 3 local Facebook community groups about your services",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Set up online booking (MassageBook, Vagaro, or Square)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Build referral partnerships with chiropractors and PTs",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Build referral partnerships with local gyms",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Ask every satisfied client for a referral",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Tell your existing spa clients you are going independent",
+          "frequency": "setup",
+          "type": "outreach"
+        }
+      ]
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -277,12 +334,27 @@
       "pricing": "Basic Wellness Package: $500-900 for 6-8 sessions (general wellness, stress management). Clinical Treatment Package: $800-2,000 for 8-12 sessions (chronic pain, injury recovery, post-surgical). Sports Recovery Package: $600-1,500 for 6-10 sessions (pre/post-event, training cycle alignment). Prenatal Series: $800-1,500 for 8-12 sessions (spanning second and third trimesters). Monthly Maintenance Retainer: $150-350/month for 1-2 sessions plus self-care guidance",
       "unit_economics": {
         "unit": "treatment package",
-        "price_range": [800, 2000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          800,
+          2000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (6/mo)", "per_year": 72 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (6/mo)",
+            "per_year": 72
+          }
         ]
       },
       "tools": [
@@ -360,7 +432,29 @@
         "low": 6,
         "mid": 9,
         "high": 14
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Present treatment plan packages to clients after their 3rd session",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Build referral partnerships with chiropractors and ortho doctors",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Partner with CrossFit gyms, running clubs, and sports teams",
+          "frequency": "setup",
+          "type": "relationship"
+        },
+        {
+          "text": "Ask every happy client for a word-of-mouth referral",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ]
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -435,12 +529,27 @@
       "pricing": "Consumer Workshop: $50-150 per person for 2-3 hour workshops, 10-20 attendees. Corporate Chair Massage: $325-1,000 per on-site visit (2-4 hours). Corporate Wellness Contract: $1,500-8,000/month recurring for monthly sessions plus quarterly workshops. Group Wellness Program: $200-500 per participant for 4-6 week programs. Workshop Plus 1On1 Bundle: $300-600 (workshop ticket plus discounted follow-up session)",
       "unit_economics": {
         "unit": "wellness workshop",
-        "price_range": [50, 150],
-        "capacity_range": [10, 20],
+        "price_range": [
+          50,
+          150
+        ],
+        "capacity_range": [
+          10,
+          20
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "tools": [
@@ -525,7 +634,39 @@
         "low": 8,
         "mid": 12,
         "high": 18
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Cold email HR managers and wellness coordinators at local firms",
+          "frequency": "weekly",
+          "type": "outreach"
+        },
+        {
+          "text": "Join a local BNI or chamber of commerce networking group",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Partner with yoga studios and gyms to host workshops",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Partner with running stores and health food stores for events",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Promote workshops on social media with low per-head pricing",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post in local Facebook groups about upcoming workshops",
+          "frequency": "per_event",
+          "type": "content"
+        }
+      ]
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -599,12 +740,27 @@
       "pricing": "Youtube Ad Revenue: $3-8 per 1,000 views for health/wellness content (higher CPM than entertainment). Sponsorships: $500-5,000 per video at 10K-100K subscribers from massage supply companies, health brands, and CE providers. Lead Generation Value: Each email subscriber is worth $1-10/month in future course, membership, and CE sales. Content As Leverage: Content is not the primary revenue at this rung. It is the audience-building engine that makes Rung 5 (membership) and Rung 6 (certification) possible and profitable.",
       "unit_economics": {
         "unit": "youtube video",
-        "price_range": [500, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/wk)", "per_year": 52 },
-          { "label": "Part-time (2/wk)", "per_year": 104 },
-          { "label": "Full-time (3/wk)", "per_year": 156 }
+          {
+            "label": "Side hustle (1/wk)",
+            "per_year": 52
+          },
+          {
+            "label": "Part-time (2/wk)",
+            "per_year": 104
+          },
+          {
+            "label": "Full-time (3/wk)",
+            "per_year": 156
+          }
         ]
       },
       "tools": [
@@ -689,7 +845,29 @@
         "low": 14,
         "mid": 21,
         "high": 30
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Publish YouTube videos answering 'how to fix neck pain' queries",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post self-massage tutorials on Instagram and TikTok",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build an email list with a free self-care lead magnet",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Send weekly value emails to nurture your subscriber list",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -764,12 +942,27 @@
       "pricing": "Self Paced Course: $97-297 one-time (self-care toolkit for consumers or introductory CE for therapists). Consumer Membership: $29-97/month for online self-care library, community, and live sessions. Local Hybrid Membership: $99-149/month for one monthly massage plus online access (retention avg 2.4 years). Ce Course For Therapists: $50-200 per course for NCBTMB-approved continuing education. Revenue At Scale: 100 local members at $99/month = $9,900/month recurring. 200 online members at $47/month = $9,400/month recurring. Combined = $19,300/month.",
       "unit_economics": {
         "unit": "member per month",
-        "price_range": [29, 99],
-        "capacity_range": [1, 1],
+        "price_range": [
+          29,
+          99
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small community (50 members)", "per_year": 600 },
-          { "label": "Growing community (150 members)", "per_year": 1800 },
-          { "label": "Scaled community (300 members)", "per_year": 3600 }
+          {
+            "label": "Small community (50 members)",
+            "per_year": 600
+          },
+          {
+            "label": "Growing community (150 members)",
+            "per_year": 1800
+          },
+          {
+            "label": "Scaled community (300 members)",
+            "per_year": 3600
+          }
         ]
       },
       "tools": [
@@ -855,7 +1048,34 @@
         "low": 20,
         "mid": 30,
         "high": 42
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Email past 1:1 and package clients about the membership offer",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Promote CE courses through ABMP and massage therapy groups",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "List courses in the NCBTMB Approved Provider directory",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Promote on massage therapy podcasts and Facebook groups",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Announce membership at every retreat and workshop closing",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ]
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -930,12 +1150,27 @@
       "pricing": "Individual Certification: $2,000-5,000 per trainee for 40-100 hour training program. Annual Renewal: $200-500/year for continued certification, updated protocols, and community access. Institutional Licensing: $5,000-50,000/year per school or clinic chain for curriculum use. Multi Therapist Practice: $300-500K+ annual revenue at 10-20% net margin for a 3-5 therapist studio. Franchise Ceiling: Massage Envy avg unit $1.21M revenue, ~$182K owner earnings; Hand & Stone avg $1.33M, ~$214K owner earnings",
       "unit_economics": {
         "unit": "certification cohort",
-        "price_range": [2000, 5000],
-        "capacity_range": [8, 15],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          8,
+          15
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/yr)", "per_year": 1 },
-          { "label": "Part-time (2/yr)", "per_year": 2 },
-          { "label": "Full-time (4/yr)", "per_year": 4 }
+          {
+            "label": "Side hustle (1/yr)",
+            "per_year": 1
+          },
+          {
+            "label": "Part-time (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Full-time (4/yr)",
+            "per_year": 4
+          }
         ]
       },
       "tools": [
@@ -1027,7 +1262,39 @@
         "low": 32,
         "mid": 48,
         "high": 66
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Promote certification to your membership community",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend ABMP and AMTA conferences to reach new therapists",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List as NCBTMB Approved Provider for CE discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Pitch curriculum licensing to massage schools",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish in massage therapy publications about your method",
+          "frequency": "monthly",
+          "type": "content"
+        },
+        {
+          "text": "Collect testimonials from certified graduates for marketing",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ]
     }
   },
   "unique_vs_other_careers": "Three things make massage fundamentally different from yoga/PT/tutoring on the same ladder: (1) The body ceiling, 4-6 sessions per day is a hard physical limit, not a scheduling choice. A yoga instructor can teach 4 group classes of 30 people each. A massage therapist treats 4-6 people, period. (2) The licensing barrier, 500-1,000 hours of training plus state exams before you can legally practice. Yoga has no licensing requirement. (3) The mobile/outcall premium, massage can command 20-40% more for house calls because the convenience is real and the equipment is portable. The body ceiling makes ladder climbing not optional but survival-critical for career longevity.",

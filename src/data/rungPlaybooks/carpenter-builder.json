@@ -108,15 +108,82 @@
         "Not documenting builds with photos and video. Every project you complete without documentation is a lost content and portfolio opportunity."
       ],
       "acquisition": "For custom furniture: local craft markets, Facebook Marketplace, Instagram (process videos and finished pieces), and word of mouth. For construction: relationships with general contractors, real estate agents, property managers, and direct outreach to homeowners via neighborhood apps (Nextdoor). Interior designers are the highest-value referral source for furniture makers because they need unique pieces for client projects. For both paths, ask every satisfied customer for a Google review and a referral.",
+      "acquisition_actions": [
+        {
+          "text": "Sell small items at local craft markets",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "List items on Facebook Marketplace",
+          "frequency": "weekly",
+          "type": "channel_setup"
+        },
+        {
+          "text": "List items on Etsy",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post process photos of every build on Instagram",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Network with interior designers for custom work referrals",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Network with architects and general contractors",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "List on Nextdoor for direct homeowner outreach",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Build relationships with real estate agents and property managers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Ask every satisfied customer for a Google review",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Ask every satisfied customer for a referral",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Custom furniture: use 1.5-2x materials cost as the floor, adjust upward for complexity. Small items (cutting boards, shelves): $50-300. Mid-range furniture (coffee tables, desks): $500-2,500. High-end custom (dining tables, built-ins): $2,000-10,000+. Construction carpentry: $50-75/hr plus 15-25% materials markup. First projects should be priced at a slight discount to build portfolio and testimonials, but never below materials cost plus $30/hr for your time.",
       "unit_economics": {
         "unit": "furniture piece",
-        "price_range": [500, 2500],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          2500
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Carpentry is the only service career where the apprenticeship model provides paid training from day one. While interior designers pay for design school and therapists pay for graduate degrees, carpenters earn $18-26/hr during their 4-year apprenticeship. This means zero student debt and four years of on-the-job experience before going freelance. The trade-off is that the work is physically demanding, creating a natural ceiling on billable hours that makes diversifying into content and digital products important for long-term career sustainability.",
@@ -274,15 +341,62 @@
         "Ignoring the designer-to-maker retainer model. Interior designers are the highest-value retainer clients for custom furniture makers, often providing $30,000-80,000/year in commissions per relationship."
       ],
       "acquisition": "Convert your best project clients into retainer clients by showing the cost comparison: ad-hoc emergency rates versus predictable monthly budgets. For property management retainers, attend local property management association meetings. For designer retainers, build relationships with mid-to-high-end interior designers through trade shows, local ASID chapters, and direct outreach with a portfolio of custom work. For GC relationships, deliver exceptional quality and reliability on the first 2-3 subcontract jobs.",
+      "acquisition_actions": [
+        {
+          "text": "Show best project clients the cost comparison: ad-hoc vs retainer",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Attend local property management association meetings",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Build relationships with mid-to-high-end interior designers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Attend trade shows and local ASID chapter events",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Send portfolio and direct outreach to interior designers",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Deliver exceptional quality on first 2-3 GC subcontract jobs",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Property management retainer: $1,000-3,000/mo covering routine repairs and scheduled maintenance. Restaurant/hospitality retainer: $2,000-5,000/mo covering fixture maintenance, seasonal builds, and emergency repairs. Developer retainer: $3,000-8,000/mo covering finish carpentry across multiple active projects. Interior designer retainer: $2,000-5,000/mo guaranteeing priority production capacity for custom furniture commissions. All retainers should include an overage rate (your standard hourly rate) for work beyond the agreed scope.",
       "unit_economics": {
         "unit": "monthly retainer",
-        "price_range": [2000, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "1 retainer client", "per_year": 12 },
-          { "label": "2 retainer clients", "per_year": 24 },
-          { "label": "4 retainer clients", "per_year": 48 }
+          {
+            "label": "1 retainer client",
+            "per_year": 12
+          },
+          {
+            "label": "2 retainer clients",
+            "per_year": 24
+          },
+          {
+            "label": "4 retainer clients",
+            "per_year": 48
+          }
         ]
       },
       "unique_to_career": "Unlike service careers where retainers are purely time-based, carpentry retainers can include materials markup as an additional revenue stream. A property management retainer covering $1,000/month in labor often includes $500-2,000/month in materials purchases at 15-25% markup. The materials margin provides additional profit that does not exist in purely service-based retainer relationships.",
@@ -425,15 +539,62 @@
         "Ignoring the online marketplace opportunity. Etsy sellers specialising in handmade furniture report $2,000-10,000/mo in sales. The marketplace provides discovery that your personal website cannot match initially."
       ],
       "acquisition": "Your Etsy or Shopify storefront provides online discovery for the signature furniture line. Existing retainer and project clients become productized package buyers when they see clear, fixed pricing for common needs. Construction packages sell through real estate agent and property manager referral networks. Instagram and Pinterest drive traffic to furniture listings. The fixed pricing on your website eliminates the quoting friction: clients can see what they will pay before contacting you, which attracts more serious buyers.",
+      "acquisition_actions": [
+        {
+          "text": "Set up Etsy or Shopify storefront for signature furniture line",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Pitch productised packages to existing retainer clients",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Post fixed-price listings on your website",
+          "frequency": "setup",
+          "type": "content"
+        },
+        {
+          "text": "Post finished pieces on Instagram and Pinterest weekly",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Drive traffic from Instagram and Pinterest to furniture listings",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Use referral network of real estate agents and property managers",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Signature furniture line: $500-5,000 per piece depending on size and materials. Kitchen cabinet packages: $8,000-25,000 (by linear footage). Built-in shelving: $2,000-6,000. Deck builds: $5,000-15,000 (by square footage). Custom closet systems: $3,000-8,000. Furniture subscription (hospitality): $1,000-3,000/mo. All prices are fixed with defined scope, materials options, and delivery timeline. Batch production of 3-5 identical items reduces per-unit cost by 20-30%.",
       "unit_economics": {
         "unit": "signature furniture piece",
-        "price_range": [800, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          800,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (3/mo)", "per_year": 36 },
-          { "label": "Part-time (6/mo)", "per_year": 72 },
-          { "label": "Full-time (10/mo)", "per_year": 120 }
+          {
+            "label": "Side hustle (3/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Part-time (6/mo)",
+            "per_year": 72
+          },
+          {
+            "label": "Full-time (10/mo)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "Carpentry is the only service career where the productized offering is a physical product that can be batch produced. While a copywriter productizes by defining scope (6 emails for $2,497), a carpenter productizes by designing a specific table that can be built repeatedly with optimised jigs, templates, and material orders. This batch production efficiency creates a margin advantage that is unique to physical-product service careers.",
@@ -582,15 +743,57 @@
         "Ignoring the sponsorship opportunity. Woodworking tool companies have dedicated creator sponsorship budgets. At 25,000+ views per video, you can command $500-2,000 per sponsored integration."
       ],
       "acquisition": "Content IS the acquisition strategy at this rung. YouTube videos attract subscribers, free plans convert subscribers to email list, and the email list feeds both custom commission inquiries and future digital product sales. The woodworking YouTube audience is massive and engaged: the niche generates billions of views annually. Tool brand sponsorships add revenue while your audience grows. Instagram and TikTok short-form content drives awareness that feeds the YouTube long-form funnel.",
+      "acquisition_actions": [
+        {
+          "text": "Start a YouTube channel with weekly build process videos",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post short-form clips on Instagram Reels and TikTok",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create a free plans lead magnet and mention it in every video",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Build an email list from free plan downloads",
+          "frequency": "weekly",
+          "type": "capture"
+        },
+        {
+          "text": "Pitch tool brands for sponsorships at 10K+ subscribers",
+          "frequency": "monthly",
+          "type": "relationship"
+        }
+      ],
       "pricing": "YouTube ad revenue: $4-12 per 1,000 views (woodworking RPM averages $8.50). At 100K monthly views, that is $850/mo in ad revenue alone. Tool brand sponsorships: $500-3,000 per video at 25K+ views per upload. Affiliate links (tool recommendations): $200-1,000/mo at 50K+ monthly views. The real value of content is not direct monetisation; it is the audience that buys digital products (Rung 5) and commissions custom work at premium rates because they trust your expertise.",
       "unit_economics": {
         "unit": "monthly content revenue",
-        "price_range": [850, 5000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          850,
+          5000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early stage (50K views/mo)", "per_year": 12 },
-          { "label": "Growing (100K views/mo)", "per_year": 12 },
-          { "label": "Established (250K+ views/mo)", "per_year": 12 }
+          {
+            "label": "Early stage (50K views/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Growing (100K views/mo)",
+            "per_year": 12
+          },
+          {
+            "label": "Established (250K+ views/mo)",
+            "per_year": 12
+          }
         ]
       },
       "unique_to_career": "Woodworking content has a structural advantage: the transformation from raw materials to finished product is inherently satisfying and shareable. The sound of hand planing, the reveal of wood grain under finish, the time-lapse of a build from lumber to table: these moments are visceral in a way that copywriting or web development content can never be. Woodworking videos achieve above-average RPMs because viewers watch longer (better ad revenue) and tool companies pay premium sponsorship rates for access to an audience of active buyers.",
@@ -740,15 +943,62 @@
         "Ignoring the Etsy marketplace. Etsy provides built-in discovery for woodworking plans and templates, though with 15% fees. Use Etsy for discovery and your own website for direct sales with higher margins."
       ],
       "acquisition": "Your email list (built from free plans and YouTube subscribers) is the primary sales channel. Etsy provides marketplace discovery for plans and templates. Pinterest drives passive traffic to plan listings (woodworking plans are a popular Pinterest search category). YouTube videos that demonstrate the build from your plans are the highest-converting sales tool: 'Want to build this exact table? Plans are in the description.' Affiliate partnerships with tool companies can cross-promote your plans and courses.",
+      "acquisition_actions": [
+        {
+          "text": "List woodworking plans on Etsy for marketplace discovery",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "List plans on Gumroad for direct sales",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Drive traffic from Pinterest to plan listings",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Add 'Plans in description' CTA to every YouTube video",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Email your list when new plans or courses launch",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up affiliate partnerships with tool companies",
+          "frequency": "setup",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Individual plans: $5-30. Plan bundles (10-20 plans): $29-97. CNC files and templates: $5-50. Self-paced courses: $49-197. Courses with community: $197-497. Premium courses with live access: $297-997. Combined digital product income potential: $1,000-5,000/mo (months 6-12), $3,000-10,000/mo (12+ months with multiple products and an established audience). Top woodworking educators generate 6-figure annual digital product revenue.",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [15, 497],
-        "capacity_range": [1, 1],
+        "price_range": [
+          15,
+          497
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Early (50 sales/mo)", "per_year": 600 },
-          { "label": "Growing (150 sales/mo)", "per_year": 1800 },
-          { "label": "Established (400 sales/mo)", "per_year": 4800 }
+          {
+            "label": "Early (50 sales/mo)",
+            "per_year": 600
+          },
+          {
+            "label": "Growing (150 sales/mo)",
+            "per_year": 1800
+          },
+          {
+            "label": "Established (400 sales/mo)",
+            "per_year": 4800
+          }
         ]
       },
       "unique_to_career": "Woodworking digital products have a unique advantage: every physical build you do generates digital product content. When you build a dining table, you can simultaneously create: a YouTube build video, a downloadable PDF plan, a CNC file for any jig used, and course module content. No other service career generates digital products as a natural byproduct of doing the core work. This means your digital product library grows automatically as you continue building.",
@@ -909,15 +1159,52 @@
         "Not maintaining the content and digital product business alongside the workshop. The content arm generates leads for the workshop, and digital products provide stable income during construction slow seasons."
       ],
       "acquisition": "At crew or workshop scale, inbound from content and professional referral networks are the primary channels. Build relationships with architects, interior designers, and commercial developers for large project referrals. Bid on commercial fit-out contracts through contractor networks. Maintain your YouTube and social media presence to generate inbound custom furniture inquiries. At this scale, your workshop brand and your personal content brand can operate in parallel, reinforcing each other.",
+      "acquisition_actions": [
+        {
+          "text": "Build relationships with architects and commercial developers",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Bid on commercial fit-out contracts through contractor networks",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Maintain YouTube and social media for inbound inquiries",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Introduce new team members to existing referral sources",
+          "frequency": "per_event",
+          "type": "relationship"
+        }
+      ],
       "pricing": "Small crew project minimums: $5,000-15,000. Commercial fit-out contracts: $25,000-100,000+. Custom furniture workshop production: $3,000-15,000 per piece at premium positioning. Monthly retainers: $3,000-10,000 for commercial clients. Profit margins: 20-40% for contracting businesses, 30-50% for custom furniture workshops. At 3-5 crew members with $400K-1M revenue, the owner's take should be 20-30% after all costs if systems are well-managed.",
       "unit_economics": {
         "unit": "project or contract",
-        "price_range": [10000, 100000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          10000,
+          100000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small crew (2 projects/mo)", "per_year": 24 },
-          { "label": "Mid crew (4 projects/mo)", "per_year": 48 },
-          { "label": "Full crew (6+ projects/mo)", "per_year": 72 }
+          {
+            "label": "Small crew (2 projects/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Mid crew (4 projects/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full crew (6+ projects/mo)",
+            "per_year": 72
+          }
         ]
       },
       "unique_to_career": "Carpentry has the most natural apprenticeship scaling model of any service career. The 4-year trade apprenticeship means you can hire learners who earn below journeyman rates ($18-26/hr vs $30-50/hr) while they develop skills, reducing your labor cost while training your future team. No other service career has an equivalent: you cannot hire an 'apprentice copywriter' or 'apprentice therapist' at a discounted rate while they train. This built-in scaling mechanism makes the transition from solo to team smoother and more affordable in carpentry than in any other service career.",

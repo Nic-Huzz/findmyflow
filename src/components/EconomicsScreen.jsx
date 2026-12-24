@@ -50,6 +50,55 @@ const FREQUENCY_OPTIONS = {
   retreat:            { label: 'How many per year?', options: ['2', '4', '6', '12'] },
 }
 
+const INCOME_QUICK_PICKS = {
+  // === Shared ===
+  employed:              [0, 500, 2000, 5000],
+  content:               [0, 100, 500, 2000],
+  digital_product:       [0, 200, 1000, 5000],
+  membership:            [0, 300, 1000, 5000],
+  certification:         [0, 1000, 3000, 10000],
+
+  // === Experience ladder ===
+  per_session:           [0, 300, 1000, 3000],
+  coaching_package:      [0, 500, 2000, 5000],
+  group_program:         [0, 500, 2000, 5000],
+
+  // === Service ladder ===
+  freelance_project:     [0, 500, 2000, 8000],
+  retainer:              [0, 1000, 3000, 10000],
+  productized:           [0, 1000, 5000, 15000],
+  agency:                [0, 5000, 10000, 30000],
+
+  // === Event ladder ===
+  ticket_event:          [0, 300, 1000, 3000],
+  venue_series:          [0, 1000, 3000, 8000],
+
+  // === Ecommerce ladder ===
+  marketplace_seller:    [0, 200, 500, 1500],
+  own_store:             [0, 500, 2000, 5000],
+  wholesale:             [0, 1000, 3000, 8000],
+  production_systemised: [0, 3000, 8000, 15000],
+  multi_channel:         [0, 5000, 15000, 30000],
+  brand_owner:           [0, 10000, 30000, 60000],
+
+  // === Operator ladder ===
+  research:              [0, 0, 0, 0],
+  first_unit:            [0, 3000, 6000, 12000],
+  manager_hired:         [0, 3000, 8000, 15000],
+  second_unit:           [0, 5000, 12000, 25000],
+  multi_unit:            [0, 10000, 25000, 50000],
+  regional:              [0, 25000, 50000, 100000],
+  portfolio:             [0, 50000, 100000, 250000],
+}
+
+const CURRENCIES = [
+  { code: 'USD', symbol: '$', label: 'USD' },
+  { code: 'AUD', symbol: 'A$', label: 'AUD' },
+  { code: 'GBP', symbol: '£', label: 'GBP' },
+  { code: 'EUR', symbol: '€', label: 'EUR' },
+  { code: 'IDR', symbol: 'Rp', label: 'IDR' },
+]
+
 const BARRIER_LABELS = {
   none: 'No qualification needed',
   soft: 'Degree preferred, not required',
@@ -67,11 +116,13 @@ export default function EconomicsScreen({
   careerId,
   onComplete,
 }) {
-  const [step, setStep] = useState(0) // 0=Q1, 1=Q2, 2=Q3, 3=Q4, 4=result
+  const [step, setStep] = useState(0) // 0=Q1, 1=Q2, 2=Q3, 3=Q4, 4=Q5(income), 5=result
   const [pathType, setPathType] = useState(null)
   const [credentialStatus, setCredentialStatus] = useState(null)
   const [businessModel, setBusinessModel] = useState(null)
   const [frequency, setFrequency] = useState(null)
+  const [currentIncome, setCurrentIncome] = useState(null)
+  const [incomeCurrency, setIncomeCurrency] = useState('USD')
   const [expandedCareer, setExpandedCareer] = useState(null)
 
   // Career matches from bridge data
@@ -115,6 +166,9 @@ export default function EconomicsScreen({
     })
   }, [pathType, businessModel, frequency, locationKey, crosswalkNode])
 
+  if (import.meta.env.DEV && businessModel && !FREQUENCY_OPTIONS[businessModel]) {
+    console.warn(`EconomicsScreen: no FREQUENCY_OPTIONS for businessModel "${businessModel}"`)
+  }
   const freqOptions = FREQUENCY_OPTIONS[businessModel] || FREQUENCY_OPTIONS.per_session
 
   // Q1: Path Type
@@ -233,13 +287,75 @@ export default function EconomicsScreen({
     )
   }
 
+  // Q5: Current Income
+  if (step === 4) {
+    const picks = INCOME_QUICK_PICKS[businessModel] || [0, 500, 2000, 5000]
+    const selectedCurrency = CURRENCIES.find(c => c.code === incomeCurrency) || CURRENCIES[0]
+
+    return (
+      <div className="vs-econ">
+        <div className="vs-econ-container">
+          <div className="vs-econ-label">About {questLabel}</div>
+          <h2 className="vs-econ-title">What are you earning from this right now?</h2>
+          <p className="vs-econ-desc">Your real number, not your goal. $0 is a valid answer.</p>
+
+          <div className="vs-econ-income-input">
+            <span className="vs-econ-income-symbol">{selectedCurrency.symbol}</span>
+            <input
+              type="number"
+              inputMode="numeric"
+              className="vs-econ-income-field"
+              placeholder="0"
+              value={currentIncome === null ? '' : currentIncome}
+              onChange={e => {
+                const val = e.target.value === '' ? null : Math.max(0, parseInt(e.target.value) || 0)
+                setCurrentIncome(val)
+              }}
+              autoFocus
+            />
+            <span className="vs-econ-income-period">per month</span>
+            <select
+              className="vs-econ-income-currency"
+              value={incomeCurrency}
+              onChange={e => setIncomeCurrency(e.target.value)}
+            >
+              {CURRENCIES.map(c => (
+                <option key={c.code} value={c.code}>{c.label}</option>
+              ))}
+            </select>
+          </div>
+
+          <div className="vs-econ-income-picks">
+            {picks.map((amount, i) => (
+              <button
+                key={i}
+                className={`vs-econ-option vs-econ-option-compact ${currentIncome === amount ? 'vs-econ-option-selected' : ''}`}
+                onClick={() => setCurrentIncome(amount)}
+              >
+                ${amount.toLocaleString()}
+              </button>
+            ))}
+          </div>
+
+          <button
+            className="vs-econ-btn-primary"
+            disabled={currentIncome === null}
+            onClick={() => setStep(5)}
+          >
+            Continue
+          </button>
+        </div>
+      </div>
+    )
+  }
+
   // Result — fallback to skip if estimate fails
-  if (step === 4 && !estimate) {
-    onComplete({ pathType, credentialStatus, businessModel, deliveryFrequency: frequency, earningEstimateLow: 0, earningEstimateHigh: 0, careerMatches })
+  if (step === 5 && !estimate) {
+    onComplete({ pathType, credentialStatus, businessModel, deliveryFrequency: frequency, earningEstimateLow: 0, earningEstimateHigh: 0, careerMatches, currentIncome, incomeCurrency })
     return null
   }
 
-  if (step === 4 && estimate) {
+  if (step === 5 && estimate) {
     const localLow = convertToLocal(estimate.annualLow, locationKey)
     const localHigh = convertToLocal(estimate.annualHigh, locationKey)
     const localThreshold = estimate.coversLocation
@@ -416,6 +532,8 @@ export default function EconomicsScreen({
                 earningEstimateLow: estimate.annualLow,
                 earningEstimateHigh: estimate.annualHigh,
                 careerMatches,
+                currentIncome,
+                incomeCurrency,
               })}
             >
               Continue

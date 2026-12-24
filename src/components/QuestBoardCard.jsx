@@ -729,6 +729,30 @@ export default function QuestBoardCard({ quest, tasks, experiences = [], userId,
                   earning_estimate_low: data.earningEstimateLow,
                   earning_estimate_high: data.earningEstimateHigh,
                 }).eq('id', quest.id)
+
+                // Save current income to income_self_reports (accumulate per quest)
+                if (data.currentIncome != null && data.currentIncome > 0) {
+                  const now = new Date()
+                  const monthYear = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`
+                  const { data: existing } = await supabase.from('income_self_reports')
+                    .select('amount_cents, source')
+                    .eq('user_id', userId)
+                    .eq('month_year', monthYear)
+                    .maybeSingle()
+                  let sources = []
+                  try { sources = JSON.parse(existing?.source || '[]') } catch { sources = [] }
+                  sources = sources.filter(s => s.quest_id !== quest.id)
+                  sources.push({ quest_id: quest.id, amount: data.currentIncome, currency: data.incomeCurrency || 'USD', type: 'economics_screen' })
+                  const totalCents = sources.reduce((sum, s) => sum + Math.round((s.amount || 0) * 100), 0)
+                  await supabase.from('income_self_reports').upsert({
+                    user_id: userId,
+                    month_year: monthYear,
+                    amount_cents: totalCents,
+                    currency: data.incomeCurrency || 'USD',
+                    source: JSON.stringify(sources),
+                  }, { onConflict: 'user_id,month_year' })
+                }
+
                 onUpdate?.()
               }}
             />

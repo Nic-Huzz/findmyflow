@@ -510,11 +510,11 @@
   pointer-events: auto;
 }
 
-/* Spacer at bottom of scroll */
+/* Spacer at bottom of scroll — clears bottom nav + safe area */
 .game-quests-level-2::after {
   content: '';
   display: block;
-  height: 40px;
+  height: calc(80px + env(safe-area-inset-bottom));
 }
 
 /* ——— Drill header ——— */

@@ -128,15 +128,67 @@
         "Building a course as the first product. Start with a template, checklist, or toolkit. Courses require more trust and larger audiences. Average course revenue is $4,200/month but only after an established audience."
       ],
       "acquisition": "Platform algorithm is your primary acquisition channel. YouTube: SEO-driven discovery (titles, thumbnails, keywords). TikTok: algorithm distributes based on content quality, not audience size. Newsletter: cross-promote from social, use lead magnets, guest on podcasts. Podcast: appear on other podcasts as a guest, cross-promote. The key insight from Ali Abdaal: YouTube is a search engine, so title and thumbnail matter more than the video itself for discovery. Sahil Bloom's growth loop: publish thread on Twitter, tease in newsletter, newsletter subscribers engage on Twitter, new followers discover newsletter. Roberto Blake's system: live streams become evergreen YouTube content, which gets clipped to short-form via Opus Clip, which grows Instagram and LinkedIn without duplicating effort.",
+      "acquisition_actions": [
+        {
+          "text": "Pick ONE platform and post consistently for 6-12 months",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Set up an email list from day one (ConvertKit/Beehiiv free)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create a free lead magnet solving one specific problem",
+          "frequency": "setup",
+          "type": "capture"
+        },
+        {
+          "text": "Optimise YouTube titles and thumbnails for search discovery",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Cross-promote from social to newsletter",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Guest on other podcasts in your niche",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Launch first digital product ($27-97) to your email list",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": "First digital products: $27-97 for templates, toolkits, checklists, and ebooks. First mini-course or workshop: $97-197. First full course: $197-497. Roberto Blake's early products were under $50. The goal at this stage is not revenue maximisation but proof of concept and testimonials. Kajabi data: courses average $4,200/month revenue but only after an established audience. Start small, validate demand, then raise prices with each relaunch.",
       "unit_economics": {
         "unit": "digital product sale",
-        "price_range": [27, 497],
-        "capacity_range": [1, 1],
+        "price_range": [
+          27,
+          497
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (10 sales/mo)", "per_year": 120 },
-          { "label": "Growing (50 sales/mo)", "per_year": 600 },
-          { "label": "Established (200 sales/mo)", "per_year": 2400 }
+          {
+            "label": "Starting (10 sales/mo)",
+            "per_year": 120
+          },
+          {
+            "label": "Growing (50 sales/mo)",
+            "per_year": 600
+          },
+          {
+            "label": "Established (200 sales/mo)",
+            "per_year": 2400
+          }
         ]
       },
       "unique_to_career": "Unlike service careers where you can get paid in week 1, creators work for FREE for 6-18 months building an audience before earning a single dollar. The first dollar requires an existential amount of patience. Jay Clouse earned $29K in his first year and took 4 years to reach six figures. Ali Abdaal posted for 6 months with almost no views. Roberto Blake published 1,000+ videos before hitting consistent income. The Kajabi 2025 report found that platform payouts dropped 33%, affiliate marketing fell 36%, and brand deals declined 52%, while owned digital products grew. This means the content-to-digital-product transition is becoming MORE important, not less, as platform-dependent revenue shrinks.",
@@ -257,11 +309,11 @@
       "hours_per_week": "5-15 hours/week part-time (2-3 posts/week). 20-40 hours/week full-time (daily posting + engagement + strategy). The first 6-12 months are the most time-intensive relative to income because you are building with zero audience leverage. After 12 months with consistent posting, efficiency improves as you develop systems, repurpose content, and understand what works. Ali Abdaal emphasises the 'Part-Time YouTuber' model: 2 videos/week at 5-8 hours each is sustainable alongside a day job.",
       "risk_profile": "HIGH risk, HIGH ceiling, SLOW payoff. The creator ladder has the highest failure rate of any career type: 90%+ of creators quit before reaching 100 posts, and the median creator earns roughly $3,000/year. Financial risk is low (minimal startup costs) but opportunity cost is enormous (6-18 months of unpaid work). The power law is extreme: the top 1% earn millions while the median earns almost nothing. Platform dependency adds systemic risk (algorithm changes can cut reach by 50-80% overnight). However, for the minority who persist and build an email list, the ceiling is effectively unlimited because digital products scale without time constraints. Risk mitigation: keep your day job, build email list from day one, diversify platforms after mastering one, and treat content as a 2-year experiment, not a 2-month trial.",
       "failure_patterns": [
-        "Posted 3 videos a week for 4 months on YouTube, got 50-200 views each. Quit because 'the algorithm doesn't promote small creators.' Later realised I never researched keywords, my thumbnails were screenshots, and my titles were inside jokes nobody searched for. The algorithm worked fine \u2014 my discoverability was zero. (Pattern: invisible-content \u2014 publishing without any discovery strategy)",
-        "Spent $2,400 on a camera, $800 on lighting, and $400 on a mic before posting my first video. Made 12 videos, got discouraged by low views, and quit. The gear sits in my closet. My friend who started the same month with just an iPhone now has 15K subscribers because she posted 3x a week for a year while I was 'getting ready.' (Pattern: gear-before-reps \u2014 investing in equipment instead of publishing volume)",
-        "Built to 2,000 YouTube subscribers over 8 months, then tried to sell a $297 course. Made 2 sales ($594 total). Realised I had subscribers but no email list \u2014 my viewers watched but I had no way to reach them directly. When YouTube stopped recommending my videos, I had nothing. (Pattern: no-owned-audience \u2014 growing platform followers without converting to email)",
-        "Started a podcast, a YouTube channel, a TikTok, a newsletter, and a blog all at once. Burned out in 3 months because I was creating 15+ pieces of content per week across 5 platforms. Each platform grew slowly because none got my full attention. Restarted 6 months later on just one platform and grew faster in 2 months than I had across all 5. (Pattern: platform-scatter \u2014 splitting effort across too many channels simultaneously)",
-        "Wrote a newsletter for 14 months, grew to 800 subscribers, launched a $47 ebook, made $940. Felt like a failure and almost quit. Then a Reddit comment made me realise: 800 subscribers in a niche with $47 is not a failure, it is a pricing and funnel problem. Raised to $97, added a tripwire, and made $4,200 on the next launch. I was one pricing conversation away from quitting a viable business. (Pattern: premature-quit \u2014 interpreting a strategy problem as a viability problem)"
+        "Posted 3 videos a week for 4 months on YouTube, got 50-200 views each. Quit because 'the algorithm doesn't promote small creators.' Later realised I never researched keywords, my thumbnails were screenshots, and my titles were inside jokes nobody searched for. The algorithm worked fine — my discoverability was zero. (Pattern: invisible-content — publishing without any discovery strategy)",
+        "Spent $2,400 on a camera, $800 on lighting, and $400 on a mic before posting my first video. Made 12 videos, got discouraged by low views, and quit. The gear sits in my closet. My friend who started the same month with just an iPhone now has 15K subscribers because she posted 3x a week for a year while I was 'getting ready.' (Pattern: gear-before-reps — investing in equipment instead of publishing volume)",
+        "Built to 2,000 YouTube subscribers over 8 months, then tried to sell a $297 course. Made 2 sales ($594 total). Realised I had subscribers but no email list — my viewers watched but I had no way to reach them directly. When YouTube stopped recommending my videos, I had nothing. (Pattern: no-owned-audience — growing platform followers without converting to email)",
+        "Started a podcast, a YouTube channel, a TikTok, a newsletter, and a blog all at once. Burned out in 3 months because I was creating 15+ pieces of content per week across 5 platforms. Each platform grew slowly because none got my full attention. Restarted 6 months later on just one platform and grew faster in 2 months than I had across all 5. (Pattern: platform-scatter — splitting effort across too many channels simultaneously)",
+        "Wrote a newsletter for 14 months, grew to 800 subscribers, launched a $47 ebook, made $940. Felt like a failure and almost quit. Then a Reddit comment made me realise: 800 subscribers in a niche with $47 is not a failure, it is a pricing and funnel problem. Raised to $97, added a tripwire, and made $4,200 on the next launch. I was one pricing conversation away from quitting a viable business. (Pattern: premature-quit — interpreting a strategy problem as a viability problem)"
       ],
       "cumulative_months": {
         "low": 6,
@@ -348,15 +400,52 @@
         "Not using coaching insights to improve your digital products. Every coaching client reveals what your course or template is missing. The coaching rung is a learning lab, not the core business."
       ],
       "acquisition": "Your email list and digital product buyers are the primary pipeline. After someone buys a $47 template and gets results, offer coaching as the next step. Ali Abdaal: free YouTube content sells $799 course, course buyers upgrade to $4,995 Accelerator. Jay Clouse: newsletter readers buy courses, course grads join The Lab community with coaching access. Roberto Blake's system: live stream viewers become Awesome Creator Academy members, academy members upgrade to coaching packages. The funnel is always: free content builds trust, digital product proves value, coaching delivers personalised transformation.",
+      "acquisition_actions": [
+        {
+          "text": "Offer coaching to digital product buyers who want more",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Create an intake application form to filter coaching clients",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Use coaching insights to build your next digital product",
+          "frequency": "monthly",
+          "type": "capture"
+        },
+        {
+          "text": "Collect detailed testimonials from every coaching client",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ],
       "pricing": "1-on-1 sessions: $200-500/session. Structured 4-session packages: $500-1,500. Structured 8-12 session packages: $1,000-3,000. VIP intensive days: $1,000-2,500. Group coaching cohorts (10-30 people): $500-2,000/person. Ali Abdaal's Accelerator: $4,995 for 12 months (this is a premium outlier backed by a 6.7M subscriber audience). Monthly potential with 5-10 active clients: $3,000-15,000/month. Roberto Blake's coaching contributes $100K+/year to his overall revenue.",
       "unit_economics": {
         "unit": "coaching session or package",
-        "price_range": [200, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          200,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (3 clients/mo)", "per_year": 36 },
-          { "label": "Growing (8 clients/mo)", "per_year": 96 },
-          { "label": "Full (10 clients/mo)", "per_year": 120 }
+          {
+            "label": "Starting (3 clients/mo)",
+            "per_year": 36
+          },
+          {
+            "label": "Growing (8 clients/mo)",
+            "per_year": 96
+          },
+          {
+            "label": "Full (10 clients/mo)",
+            "per_year": 120
+          }
         ]
       },
       "unique_to_career": "For creators, coaching is NOT the core business. It is a learning lab. You are not building a coaching practice, you are extracting the insights needed to build a scalable membership. The coaching phase should last 6-18 months, not forever. Pat Flynn explicitly taught that coaching is the bridge between digital products and recurring revenue. Roberto Blake treats his coaching calls and live office hours as dual-purpose: delivering value to clients while simultaneously creating content and refining his academy curriculum. This dual-use model is unique to creators because they can turn every coaching interaction into public content that attracts more coaching clients.",
@@ -441,14 +530,14 @@
           "note": "Study how other creators package coaching. The packaging (name, structure, deliverables, timeline) matters more than the coaching skill itself."
         }
       ],
-      "startup_costs": "$0-50/month on top of existing content creation costs. Coaching is the cheapest rung to add because you already have the audience, the expertise, and the tools (Zoom, email, Stripe). The main investment is time: 1-2 hours per client per week. Total incremental cost: $100-300/year for scheduling and CRM tools. The real cost is opportunity cost \u2014 every hour coaching is an hour not creating content.",
+      "startup_costs": "$0-50/month on top of existing content creation costs. Coaching is the cheapest rung to add because you already have the audience, the expertise, and the tools (Zoom, email, Stripe). The main investment is time: 1-2 hours per client per week. Total incremental cost: $100-300/year for scheduling and CRM tools. The real cost is opportunity cost — every hour coaching is an hour not creating content.",
       "hours_per_week": "3-10 hours/week for 5-10 active clients (1-hour session + 15-30 min prep/follow-up per client). Add 2-3 hours/week for sales calls and admin when ramping. This is ON TOP of content creation hours, not a replacement. Total creator workload at this rung: 25-45 hours/week if full-time. The VIP day model (one full day per client) can compress coaching into 1-2 days/week, freeing the rest for content.",
       "risk_profile": "LOW risk, MODERATE ceiling, FAST payoff. Coaching is the lowest-risk addition to a creator business because startup costs are near zero, you are selling to people who already trust you (digital product buyers), and revenue starts with the first client. The ceiling is capped by your time (5-10 clients max), which is why this is a bridge rung, not a destination. The risk is burnout: creators who take on 15+ coaching clients while maintaining content output often burn out in 3-6 months. The mitigation is strict client caps and a planned transition to membership within 12-18 months.",
       "failure_patterns": [
-        "Had 5,000 email subscribers and a $97 course that sold well. Launched 'coaching' at $150/session with no structure, no intake form, and no defined outcome. Clients showed up with random questions, sessions felt aimless, and I dreaded the calls. Stopped after 6 weeks. Later learned that packaging (defined transformation, session count, deliverables) is what makes coaching sellable and sustainable, not just offering 'my time.' (Pattern: unpackaged-coaching \u2014 selling time instead of a structured transformation)",
-        "Priced coaching at $50/session because I felt like an impostor charging more. Got 20 clients in 2 months, was doing 20+ hours of coaching per week, earning $4,000/month but completely unable to create content. My audience growth stalled, course sales dropped, and I was making LESS than when I just sold courses. Raised to $300/session, lost 15 clients, kept the best 5, and my total income went up. (Pattern: underpricing-to-overload \u2014 low prices attracting too many clients and destroying content output)",
-        "Launched a group coaching program for 30 people at $500 each ($15K launch). Great revenue but I had no systems: no community platform, no session recordings, no accountability structure. Half the group stopped showing up by week 3. By week 8, only 6 people were active and the rest wanted refunds. Group coaching requires more infrastructure than 1-on-1, not less. (Pattern: group-without-systems \u2014 scaling to group before building the operational infrastructure)",
-        "Offered unlimited Voxer/Slack access as part of my coaching package. Within a month I was answering client messages 12 hours a day, couldn't focus on content, and started resenting my clients. The 'unlimited access' model works for a $5,000+ package with 3 clients, not a $500 package with 10 clients. Boundaries are not optional. (Pattern: boundary-collapse \u2014 unlimited access at scale destroying work-life separation)"
+        "Had 5,000 email subscribers and a $97 course that sold well. Launched 'coaching' at $150/session with no structure, no intake form, and no defined outcome. Clients showed up with random questions, sessions felt aimless, and I dreaded the calls. Stopped after 6 weeks. Later learned that packaging (defined transformation, session count, deliverables) is what makes coaching sellable and sustainable, not just offering 'my time.' (Pattern: unpackaged-coaching — selling time instead of a structured transformation)",
+        "Priced coaching at $50/session because I felt like an impostor charging more. Got 20 clients in 2 months, was doing 20+ hours of coaching per week, earning $4,000/month but completely unable to create content. My audience growth stalled, course sales dropped, and I was making LESS than when I just sold courses. Raised to $300/session, lost 15 clients, kept the best 5, and my total income went up. (Pattern: underpricing-to-overload — low prices attracting too many clients and destroying content output)",
+        "Launched a group coaching program for 30 people at $500 each ($15K launch). Great revenue but I had no systems: no community platform, no session recordings, no accountability structure. Half the group stopped showing up by week 3. By week 8, only 6 people were active and the rest wanted refunds. Group coaching requires more infrastructure than 1-on-1, not less. (Pattern: group-without-systems — scaling to group before building the operational infrastructure)",
+        "Offered unlimited Voxer/Slack access as part of my coaching package. Within a month I was answering client messages 12 hours a day, couldn't focus on content, and started resenting my clients. The 'unlimited access' model works for a $5,000+ package with 3 clients, not a $500 package with 10 clients. Boundaries are not optional. (Pattern: boundary-collapse — unlimited access at scale destroying work-life separation)"
       ],
       "cumulative_months": {
         "low": 9,
@@ -536,15 +625,57 @@
         "Neglecting the community in favor of creating more content. The community IS the product. Your job shifts from content creator to community facilitator. Pat Flynn sold SPI in 2026 partly because his attention had shifted to other projects, proving that community requires sustained commitment."
       ],
       "acquisition": "Your email list, digital product buyers, and coaching alumni are the pipeline. The funnel: free content (awareness) -> email list (trust) -> digital product (proof) -> coaching (transformation) -> membership (belonging). Pat Flynn's SPI Pro community grew from his existing podcast and course audience. Roberto Blake's Awesome Creator Academy converts from his YouTube audience. Jay Clouse converts newsletter readers to course buyers to Lab members. Sahil Bloom's model is different: newsletter sponsorships fund growth, and the audience feeds his agencies and fund, proving there are multiple viable paths at this rung.",
+      "acquisition_actions": [
+        {
+          "text": "Convert coaching alumni to founding membership members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Launch with a founding member cohort at 20-30% discount",
+          "frequency": "setup",
+          "type": "outreach"
+        },
+        {
+          "text": "Set up weekly live calls and async community engagement",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build onboarding that delivers value in first 48 hours",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Do personal outreach to cancel-intent members",
+          "frequency": "per_event",
+          "type": "outreach"
+        }
+      ],
       "pricing": "Monthly: $27-97/month. Annual: $250-2,000/year. Jay Clouse's The Lab: $699/year (Basic access to course library) to $1,999/year (Standard, full community and live sessions). Roberto Blake's Awesome Creator Academy: community membership tier within his product suite. Launch pricing with founding member discount (20-30% off): builds critical mass quickly. First year revenue target: $50K-150K ARR with 100-300 members. Mature: $200K-500K ARR with 300-1,000 members. Patreon reality check: median creator earns under $100/month, so platform memberships without an external audience are brutal.",
       "unit_economics": {
         "unit": "membership subscriber",
-        "price_range": [27, 97],
-        "capacity_range": [1, 1],
+        "price_range": [
+          27,
+          97
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Starting (50 members)", "per_year": 600 },
-          { "label": "Growing (200 members)", "per_year": 2400 },
-          { "label": "Established (500 members)", "per_year": 6000 }
+          {
+            "label": "Starting (50 members)",
+            "per_year": 600
+          },
+          {
+            "label": "Growing (200 members)",
+            "per_year": 2400
+          },
+          {
+            "label": "Established (500 members)",
+            "per_year": 6000
+          }
         ]
       },
       "unique_to_career": "The membership is where creator revenue becomes recurring and sustainable for the first time. Digital products are lumpy (launch-dependent). Coaching is capped by your time. Membership is the first rung where revenue grows while your effort stays roughly flat. But it also requires a mindset shift: you are no longer a content creator, you are a community leader. Pat Flynn sold SPI in April 2026 to Liz Wilcox after 18 years, partly because his attention had shifted to other projects (Deep Pocket Monster). This proves community requires sustained commitment, not just initial setup. Jay Clouse's 2025 year-in-review transparently shared an 8% revenue decline, showing that even successful memberships face retention pressure. The honest lesson: memberships compound when managed, but they decay when neglected.",
@@ -633,11 +764,11 @@
       "hours_per_week": "10-20 hours/week dedicated to the membership (1-2 live calls, community engagement, member onboarding, content creation for members). This is ON TOP of public content creation, though smart creators repurpose: live member calls become podcast episodes, member Q&A becomes social content. Total workload: 30-50 hours/week. The leverage comes at 200+ members when the community becomes self-sustaining and members help each other, reducing your direct involvement to 10-15 hours/week.",
       "risk_profile": "MODERATE risk, HIGH ceiling, RECURRING payoff. The membership rung has moderate risk because it requires sustained effort (unlike a course launch that is one-and-done) and the failure mode is slow churn rather than dramatic collapse. At 5.8% average monthly churn (Skoolgrades 2026), you lose half your members every 12 months if you stop growing. The ceiling is high: $200K-500K ARR with 300-1,000 members is achievable. The real risk is founder fatigue: memberships demand weekly presence indefinitely, and if you lose enthusiasm, the community feels it within 2-3 weeks and churn accelerates. Pat Flynn selling SPI after 18 years is the cautionary tale. Risk mitigation: build community rituals that run without you, hire a community manager by 100 members, and create an annual contract option (reduces monthly churn anxiety).",
       "failure_patterns": [
-        "Launched a membership at $29/month, got 200 members in the first month ($5,800 MRR). Felt amazing. By month 4, I had 80 members left ($2,320 MRR) because I had no onboarding, no weekly rhythm, and new members joined into silence. I was adding content to a library nobody opened instead of building a community people belonged to. Shut it down after 6 months. The content was fine. The community was dead on arrival. (Pattern: content-library-not-community \u2014 building a paywall instead of a belonging system)",
-        "Priced my membership at $9/month because I wanted it to be 'accessible.' Got 500 members, $4,500 MRR. Sounds decent until you realise: at $9/month, members have zero commitment. Monthly churn was 12%. I was running live calls, moderating daily, and creating exclusive content for a room that rotated completely every 8 months. Raised to $49/month, lost 400 members, kept 100 committed ones, and MRR went to $4,900 with 3% churn. Same revenue, 80% less work. (Pattern: low-price-high-churn \u2014 cheap memberships attracting uncommitted members who leave fast)",
-        "Ran a successful membership for 18 months, grew to 300 members and $180K ARR. Then I got bored of the weekly calls, started cancelling or delegating to guests, and engagement dropped. Within 3 months I lost 100 members. The community could feel that I had checked out. A membership is a relationship, and relationships need presence. I should have hired a community manager at month 6, not tried to white-knuckle it alone for 18 months. (Pattern: founder-burnout-decay \u2014 membership quality declining as founder energy depletes without delegation)",
-        "Built a Patreon with 5 tiers ($3, $5, $10, $25, $50). Had 400 patrons but 350 were on the $3 and $5 tiers. Total revenue: $2,100/month. I was creating 5 different tiers of content for $2,100 and burning out. Switched to a single Skool community at $49/month. Lost 90% of patrons but revenue went to $2,450/month with one tier to manage. Patreon's tier model incentivises complexity that kills creators. (Pattern: tier-complexity-trap \u2014 multiple pricing tiers creating unsustainable content obligations)",
-        "Launched without a founding member cohort. Day one had 12 members in a community built for 200. The forum had 3 posts. The welcome thread had 2 replies. It looked dead. New members who joined in week 2 and 3 saw a ghost town and cancelled within days. Should have done a waitlist, launched with 50-100 founding members at a discount, and seeded the community with conversations before opening the doors. (Pattern: empty-room-launch \u2014 opening a community without critical mass, so early members see a ghost town and leave)"
+        "Launched a membership at $29/month, got 200 members in the first month ($5,800 MRR). Felt amazing. By month 4, I had 80 members left ($2,320 MRR) because I had no onboarding, no weekly rhythm, and new members joined into silence. I was adding content to a library nobody opened instead of building a community people belonged to. Shut it down after 6 months. The content was fine. The community was dead on arrival. (Pattern: content-library-not-community — building a paywall instead of a belonging system)",
+        "Priced my membership at $9/month because I wanted it to be 'accessible.' Got 500 members, $4,500 MRR. Sounds decent until you realise: at $9/month, members have zero commitment. Monthly churn was 12%. I was running live calls, moderating daily, and creating exclusive content for a room that rotated completely every 8 months. Raised to $49/month, lost 400 members, kept 100 committed ones, and MRR went to $4,900 with 3% churn. Same revenue, 80% less work. (Pattern: low-price-high-churn — cheap memberships attracting uncommitted members who leave fast)",
+        "Ran a successful membership for 18 months, grew to 300 members and $180K ARR. Then I got bored of the weekly calls, started cancelling or delegating to guests, and engagement dropped. Within 3 months I lost 100 members. The community could feel that I had checked out. A membership is a relationship, and relationships need presence. I should have hired a community manager at month 6, not tried to white-knuckle it alone for 18 months. (Pattern: founder-burnout-decay — membership quality declining as founder energy depletes without delegation)",
+        "Built a Patreon with 5 tiers ($3, $5, $10, $25, $50). Had 400 patrons but 350 were on the $3 and $5 tiers. Total revenue: $2,100/month. I was creating 5 different tiers of content for $2,100 and burning out. Switched to a single Skool community at $49/month. Lost 90% of patrons but revenue went to $2,450/month with one tier to manage. Patreon's tier model incentivises complexity that kills creators. (Pattern: tier-complexity-trap — multiple pricing tiers creating unsustainable content obligations)",
+        "Launched without a founding member cohort. Day one had 12 members in a community built for 200. The forum had 3 posts. The welcome thread had 2 replies. It looked dead. New members who joined in week 2 and 3 saw a ghost town and cancelled within days. Should have done a waitlist, launched with 50-100 founding members at a discount, and seeded the community with conversations before opening the doors. (Pattern: empty-room-launch — opening a community without critical mass, so early members see a ghost town and leave)"
       ],
       "cumulative_months": {
         "low": 12,
@@ -725,15 +856,52 @@
         "Skipping the directory/marketplace. Without a way for certified practitioners to get clients, the certification has no ongoing value and churn is 100%. The directory is what turns a one-time sale into a network effect."
       ],
       "acquisition": "Your membership community is the primary pipeline. Certified practitioners should be your most successful members who want to teach others. Secondary: professionals in adjacent fields who want to add your methodology to their existing practice. Brendon Burchard's certified coaches came from his existing audience of coaches and consultants who wanted a proven framework to add to their practice. The certification sells itself when your method has visible, public results from your digital products, coaching, and community.",
+      "acquisition_actions": [
+        {
+          "text": "Recruit first certification trainees from top members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Attract professionals in adjacent fields to add your method",
+          "frequency": "monthly",
+          "type": "outreach"
+        },
+        {
+          "text": "Build a directory of certified practitioners",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Create annual license renewals ($500-2K/yr per practitioner)",
+          "frequency": "setup",
+          "type": "capture"
+        }
+      ],
       "pricing": "Per trainee: $2,000-6,000. Brendon Burchard's CHPC: $2,000-6,000, thousands certified over his career. First pilot cohort (10-20 trainees): $20,000-100,000 total. Annual revenue from 2-4 cohorts of 20-50 trainees: $100K-500K/year. License renewals: $500-2,000/year per certified practitioner. With 100+ active licensees: $50K-200K/year in pure recurring revenue on top of certification fees. Network effect: each certified practitioner feeds your content, digital product, and membership revenue as they promote the methodology to their own audiences.",
       "unit_economics": {
         "unit": "certification trainee",
-        "price_range": [2000, 6000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          2000,
+          6000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Pilot (10 trainees/yr)", "per_year": 10 },
-          { "label": "Growing (40 trainees/yr)", "per_year": 40 },
-          { "label": "Established (100 trainees/yr)", "per_year": 100 }
+          {
+            "label": "Pilot (10 trainees/yr)",
+            "per_year": 10
+          },
+          {
+            "label": "Growing (40 trainees/yr)",
+            "per_year": 40
+          },
+          {
+            "label": "Established (100 trainees/yr)",
+            "per_year": 100
+          }
         ]
       },
       "unique_to_career": "Certification is the final leverage point: you are no longer trading time for money OR even managing a community day-to-day. You are licensing intellectual property. Every certified practitioner becomes a distribution node for your method. Brendon Burchard's Certified High Performance Coaching program has trained thousands of coaches who each charge $200-500/session using his method. The certification earns upfront ($2-6K per trainee) and compounds as the network grows. Very few creators reach this rung because it requires a genuinely differentiated methodology, years of proof, a large enough audience, and the kind of brand authority that cannot be shortcut. This rung is also the most defensible: once you have hundreds of certified practitioners teaching your method, you have built a network effect that is nearly impossible for competitors to replicate.",
@@ -789,7 +957,7 @@
       ],
       "education": [
         {
-          "name": "Brendon Burchard's Certified High Performance Coaching (CHPC) \u2014 study the model",
+          "name": "Brendon Burchard's Certified High Performance Coaching (CHPC) — study the model",
           "type": "Research / Reverse engineering",
           "cost": "$0 (study the publicly available structure) to $2,000-6,000 (take it yourself)",
           "time": "5-20 hours research, or 4-day intensive + 12 months",
@@ -828,10 +996,10 @@
       "hours_per_week": "20-40 hours/week during curriculum development (3-6 months before launch). 40-60 hours during certification cohort delivery (typically 1-2 weeks intensive). 5-10 hours/week ongoing for practitioner support, quarterly calls, and program updates between cohorts. With 2-4 cohorts per year, the annual rhythm is: 2-3 months building/updating, 1-2 weeks per cohort delivering, rest of the time supporting practitioners and running your other business layers. This is the most 'lumpy' time commitment on the creator ladder.",
       "risk_profile": "MODERATE-HIGH risk, HIGHEST ceiling, COMPOUNDING payoff. The certification rung has the highest upfront risk (time and money invested before any revenue) but also the highest long-term ceiling because of the network effect. The risk is launching too early with an unproven methodology, which damages your brand permanently. If 50% of certified practitioners fail to get results, the certification is worthless and word spreads fast. The mitigation is ruthless quality control: small pilot cohorts, rigorous assessment, and willingness to fail people who do not meet the standard. The compounding payoff: each certified practitioner markets your methodology to their audience, creating a distribution network that grows without your direct involvement. With 100+ active licensees paying $500-2,000/year renewal, this becomes $50K-200K/year in pure recurring revenue on top of certification cohort fees.",
       "failure_patterns": [
-        "Had a successful course and 50K subscribers. Launched a 'certification' that was essentially the same course with a PDF certificate at the end. No assessment, no practice supervision, no quality standards. Certified 200 people in the first year. Within 6 months, certified practitioners were delivering wildly inconsistent results, some were misrepresenting the methodology, and my reputation started taking hits on Twitter. Had to pause the program and rebuild with actual assessment criteria. The certification's value is the STANDARD, not the certificate. (Pattern: certification-without-standards \u2014 repackaging a course as certification without rigorous assessment or quality control)",
-        "Built an amazing 80-hour certification curriculum, spent 6 months developing it, priced it at $5,000. Launched to my 3,000-person email list. Got 2 applications. Realised I had skipped the pipeline: my audience was hobbyists and beginners, not professionals who would pay $5,000 for a credential. Certification requires a feeder system of courses and coaching that graduate people to the point where certification makes sense. I tried to build the top of the pyramid without the base. (Pattern: pyramid-without-base \u2014 launching certification without a pipeline of qualified candidates from lower rungs)",
-        "Certified 30 practitioners in year one but had no practitioner directory, no referral system, and no ongoing support. By year two, only 5 renewed their license. The other 25 either never used the certification or quietly dropped it. Without a way for practitioners to GET CLIENTS using the credential, the certification has no ongoing value. The directory and ongoing support are not nice-to-haves, they are the entire renewal value proposition. (Pattern: no-practitioner-ecosystem \u2014 certifying people without building the support system that makes the credential valuable)",
-        "Priced the certification at $500 to 'make it accessible.' Got 100 trainees in the first cohort. Could not provide quality training to 100 people, assessment was superficial, and the low price attracted people who were not serious. Practitioners who paid $500 did not value the credential enough to maintain standards. Meanwhile, Brendon Burchard charges $2,000-6,000 and has thousands of active certified coaches. The price IS the quality filter. (Pattern: underpriced-overcrowded \u2014 low pricing attracting uncommitted trainees and making quality delivery impossible)"
+        "Had a successful course and 50K subscribers. Launched a 'certification' that was essentially the same course with a PDF certificate at the end. No assessment, no practice supervision, no quality standards. Certified 200 people in the first year. Within 6 months, certified practitioners were delivering wildly inconsistent results, some were misrepresenting the methodology, and my reputation started taking hits on Twitter. Had to pause the program and rebuild with actual assessment criteria. The certification's value is the STANDARD, not the certificate. (Pattern: certification-without-standards — repackaging a course as certification without rigorous assessment or quality control)",
+        "Built an amazing 80-hour certification curriculum, spent 6 months developing it, priced it at $5,000. Launched to my 3,000-person email list. Got 2 applications. Realised I had skipped the pipeline: my audience was hobbyists and beginners, not professionals who would pay $5,000 for a credential. Certification requires a feeder system of courses and coaching that graduate people to the point where certification makes sense. I tried to build the top of the pyramid without the base. (Pattern: pyramid-without-base — launching certification without a pipeline of qualified candidates from lower rungs)",
+        "Certified 30 practitioners in year one but had no practitioner directory, no referral system, and no ongoing support. By year two, only 5 renewed their license. The other 25 either never used the certification or quietly dropped it. Without a way for practitioners to GET CLIENTS using the credential, the certification has no ongoing value. The directory and ongoing support are not nice-to-haves, they are the entire renewal value proposition. (Pattern: no-practitioner-ecosystem — certifying people without building the support system that makes the credential valuable)",
+        "Priced the certification at $500 to 'make it accessible.' Got 100 trainees in the first cohort. Could not provide quality training to 100 people, assessment was superficial, and the low price attracted people who were not serious. Practitioners who paid $500 did not value the credential enough to maintain standards. Meanwhile, Brendon Burchard charges $2,000-6,000 and has thousands of active certified coaches. The price IS the quality filter. (Pattern: underpriced-overcrowded — low pricing attracting uncommitted trainees and making quality delivery impossible)"
       ],
       "cumulative_months": {
         "low": 18,

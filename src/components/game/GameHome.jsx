@@ -1,6 +1,6 @@
 // src/components/game/GameHome.jsx
 // Home tab for the Ambition Game — avatar, gauges, ambition text, equalizer, detail panel
-import { useState, useEffect, useRef } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import { supabase } from '../../lib/supabaseClient'
 import { MILESTONE_CONFIG } from '../../data/ambitionStarters'
 import { fetchTodayCheckins } from '../../lib/branchCheckinService'
@@ -69,6 +69,71 @@ function getFillClass(type, index) {
   }
   const pair = map[type] || ['game-home-fill-pink', 'game-home-fill-pink-dim']
   return pair[index % 2]
+}
+
+const PIPELINE_PHASES = [
+  { id: 'position', label: 'Position', short: 'Pos' },
+  { id: 'offer', label: 'Offer', short: 'Offer' },
+  { id: 'revenue', label: 'Revenue', short: 'Rev' },
+  { id: 'lead_gen', label: 'Leads', short: 'Leads' },
+  { id: 'copy', label: 'Copy', short: 'Copy' },
+]
+
+function BusinessPipeline({ launchOutputs, questId }) {
+  const questOutputs = (launchOutputs || []).filter(lo => lo.quest_id === questId)
+
+  const phaseMap = {}
+  for (const lo of questOutputs) {
+    phaseMap[lo.phase] = lo
+  }
+
+  // Build summary from most advanced phase data
+  const offer = phaseMap.offer?.output
+  const revenue = phaseMap.revenue?.output
+  const leadGen = phaseMap.lead_gen?.output
+
+  const summaryLines = []
+  if (offer?.grand_slam_name) summaryLines.push(offer.grand_slam_name)
+  if (offer?.pricing) summaryLines.push(`$${offer.pricing}`)
+  if (offer?.guarantee) summaryLines.push(offer.guarantee)
+  if (revenue?.attraction?.type) summaryLines.push(`Attraction: ${revenue.attraction.type}`)
+  if (leadGen?.channel) summaryLines.push(`Channel: ${leadGen.channel}`)
+
+  return (
+    <div className="game-home-pipeline">
+      <div className="game-home-pipeline-title">Your Business Pipeline</div>
+      <div className="game-home-pipeline-track">
+        {PIPELINE_PHASES.map((phase, i) => {
+          const data = phaseMap[phase.id]
+          const status = data?.status || 'not_started'
+          return (
+            <React.Fragment key={phase.id}>
+              {i > 0 && <div className="game-home-pipeline-connector" />}
+              <div className={`game-home-pipeline-dot ${status}`} title={phase.label} />
+            </React.Fragment>
+          )
+        })}
+      </div>
+      <div className="game-home-pipeline-labels">
+        {PIPELINE_PHASES.map(phase => (
+          <span key={phase.id} className="game-home-pipeline-label">{phase.short}</span>
+        ))}
+      </div>
+      {summaryLines.length > 0 ? (
+        <div className="game-home-pipeline-summary">
+          {summaryLines.map((line, i) => (
+            <span key={i} className="game-home-pipeline-summary-item">
+              {i > 0 && ' \u00B7 '}{line}
+            </span>
+          ))}
+        </div>
+      ) : (
+        <div className="game-home-pipeline-empty">
+          Start your business pipeline in Claude
+        </div>
+      )}
+    </div>
+  )
 }
 
 export default function GameHome({ ambition, userId }) {
@@ -362,6 +427,12 @@ export default function GameHome({ ambition, userId }) {
           </span>
         )}
       </div>
+
+      {/* ——— Business Pipeline ——— */}
+      <BusinessPipeline
+        launchOutputs={ambition.launchOutputs}
+        questId={ambition.selectedQuestId}
+      />
 
       {/* ——— Equalizer ——— */}
       <div className="game-home-equalizer-wrapper">

@@ -121,12 +121,27 @@
       "pricing": "Day Retreat Workshop: $75-200 per person for half-day or full-day events (no accommodation). Weekend Retreat Budget: $300-800 per person for 2-night local retreats with shared accommodation. Weekend Retreat Mid: $800-1,500 per person for 2-night retreats at dedicated retreat centres. Assistant Facilitator Rate: $200-450 per day for assisting at established retreats. Venue Costs Local: $200-800 for a day workshop venue; $1,500-5,000 for a weekend retreat venue. First Year Revenue: $3,000-15,000 across 2-4 small self-run events",
       "unit_economics": {
         "unit": "day retreat workshop",
-        "price_range": [75, 200],
-        "capacity_range": [8, 12],
+        "price_range": [
+          75,
+          200
+        ],
+        "capacity_range": [
+          8,
+          12
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/yr)", "per_year": 2 },
-          { "label": "Part-time (6/yr)", "per_year": 6 },
-          { "label": "Full-time (12/yr)", "per_year": 12 }
+          {
+            "label": "Side hustle (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Part-time (6/yr)",
+            "per_year": 6
+          },
+          {
+            "label": "Full-time (12/yr)",
+            "per_year": 12
+          }
         ]
       },
       "unique_to_career": "Unlike a yoga instructor who starts by teaching a $20 class with zero upfront cost, a retreat facilitator must invest capital before earning revenue: venue deposit, food, marketing materials, insurance. Even a simple day workshop has $500-1,500 in upfront costs. This capital barrier means the assistant/apprenticeship path is not just educational but financial: it lets you earn while learning, build venue relationships, and test your facilitation skills without risking your own money. The flip side is that even a small 10-person day retreat at $150/head generates $1,500, which exceeds what most yoga instructors earn in a week of daily classes.",
@@ -206,7 +221,44 @@
         "low": 5,
         "mid": 8,
         "high": 10
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Email your existing list about the retreat",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Personally invite your 10 most engaged clients",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List on Retreat Guru (free, 14% commission)",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "List on BookRetreats.com",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post in 3 local Facebook groups in your modality",
+          "frequency": "per_event",
+          "type": "content"
+        },
+        {
+          "text": "Post on Instagram about retreat preparation",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Collect attendee testimonials and photos after each event",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ]
     },
     "1_to_2": {
       "rung_from": "per_session",
@@ -281,12 +333,27 @@
       "pricing": "Vip Retreat Weekend: $2,500-5,000 per person for 2-3 day private or small-group intensive. One On One Retreat Day: $1,500-5,000 for a full-day personalised retreat experience. Premium Group Tier: $3,000-5,000 per person for group retreat + pre/post coaching (vs $1,500 standard). Transformation Journey Bundle: $5,000-10,000 for 6-month package combining VIP retreat + ongoing coaching + group retreat spot. Vip Add On At Group Retreat: $500-1,500 per person add-on for upgraded room, extra 1:1 session, and priority access",
       "unit_economics": {
         "unit": "vip retreat weekend",
-        "price_range": [2500, 5000],
-        "capacity_range": [2, 6],
+        "price_range": [
+          2500,
+          5000
+        ],
+        "capacity_range": [
+          2,
+          6
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/yr)", "per_year": 2 },
-          { "label": "Part-time (4/yr)", "per_year": 4 },
-          { "label": "Full-time (8/yr)", "per_year": 8 }
+          {
+            "label": "Side hustle (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Part-time (4/yr)",
+            "per_year": 4
+          },
+          {
+            "label": "Full-time (8/yr)",
+            "per_year": 8
+          }
         ]
       },
       "unique_to_career": "In yoga or PT, the coaching package is a '12-week program with weekly sessions.' In retreat facilitation, the coaching package IS a retreat: a multi-day immersive experience that delivers in 3 days what 12 weekly sessions might take months to achieve. The compressed, immersive format is the differentiator. This means retreat VIP packages command higher per-event pricing ($2,500-5,000 for a weekend) than yoga coaching packages ($1,500-3,000 for 12 weeks), but you run fewer of them. The key insight: a retreat facilitator running 4 VIP weekends per year at $4,000/person with 3 people each ($48,000) outearns most yoga instructors running 12 weeks of group classes.",
@@ -372,7 +439,34 @@
         "low": 8,
         "mid": 14,
         "high": 16
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Mention VIP and premium offerings at every day retreat",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Follow up with alumni who had powerful experiences",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Ask satisfied VIP clients for referrals to their network",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Build an email list from every event for ongoing nurturing",
+          "frequency": "per_event",
+          "type": "capture"
+        },
+        {
+          "text": "Send regular content about transformation stories to your list",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     },
     "2_to_3": {
       "rung_from": "coaching_package",
@@ -450,12 +544,27 @@
       "pricing": "Domestic Destination 4 5 Nights: $1,500-3,500 per person for in-country destination retreats. International 5 7 Nights Mid: $2,000-5,000 per person for international wellness/transformation retreats. International 5 7 Nights Premium: $5,000-10,000+ per person for luxury or specialised transformation retreats. Gross Revenue Per Retreat: $20,000-75,000 for 10-15 participants at mid-to-premium pricing. Net Profit Margin: 30-50% at 70%+ occupancy (industry benchmark from SquadTrip research). Venue Cost Per Person Per Night: $50-150 budget destinations (Bali, Central America), $150-300 mid (Portugal, Greece), $250-500+ luxury. Support Staff Budget: $1,500-3,000 per retreat for co-facilitator and logistics assistant",
       "unit_economics": {
         "unit": "destination retreat",
-        "price_range": [2000, 5000],
-        "capacity_range": [10, 15],
+        "price_range": [
+          2000,
+          5000
+        ],
+        "capacity_range": [
+          10,
+          15
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/yr)", "per_year": 1 },
-          { "label": "Part-time (3/yr)", "per_year": 3 },
-          { "label": "Full-time (6/yr)", "per_year": 6 }
+          {
+            "label": "Side hustle (1/yr)",
+            "per_year": 1
+          },
+          {
+            "label": "Part-time (3/yr)",
+            "per_year": 3
+          },
+          {
+            "label": "Full-time (6/yr)",
+            "per_year": 6
+          }
         ]
       },
       "unique_to_career": "This is where retreat facilitation diverges most sharply from yoga, PT, and tutoring. No other experience career requires you to orchestrate an entire immersive environment across multiple days in a foreign destination. The complexity is higher (venue contracts, international logistics, dietary accommodations, emergency medical plans), but so is the revenue: a single 5-day retreat with 12 people at $3,500/head ($42,000 gross, $15-20K net) earns what most yoga instructors make in 6+ months. The seasonal and destination dependency is the tradeoff: you are not earning daily like a yoga instructor; you are earning in concentrated bursts. This makes the content rung (4) and membership rung (5) essential for income stability between retreats.",
@@ -548,7 +657,39 @@
         "low": 14,
         "mid": 22,
         "high": 28
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Email your list and past attendees about destination retreats",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "List on Retreat Guru, BookRetreats.com, and Tripaneer",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Post behind-the-scenes content and testimonial videos on Instagram",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Post venue beauty shots on Instagram and TikTok",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Offer referral incentives ($200 off for bringing a friend)",
+          "frequency": "per_event",
+          "type": "relationship"
+        },
+        {
+          "text": "Collect video testimonials from attendees after each retreat",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ]
     },
     "3_to_4": {
       "rung_from": "group_program",
@@ -623,12 +764,27 @@
       "pricing": "Content Production Per Retreat: $500-1,500 for a dedicated retreat content creator or social media correspondent. Youtube Ad Revenue: $3-8 per 1,000 views for wellness and transformation content. Sponsorships: $500-3,000 per video or podcast episode at 10K-50K followers (retreat-adjacent brands: wellness products, yoga gear, travel brands). Lead Generation Value: Each email subscriber is worth $5-20 in future retreat and program sales, significantly higher than most niches due to high ticket prices. Content As Leverage: Content is not the revenue. It is the audience-building engine that fills destination retreats at Rung 3, enables membership at Rung 5, and feeds certification at Rung 6.",
       "unit_economics": {
         "unit": "video or podcast episode",
-        "price_range": [500, 3000],
-        "capacity_range": [1, 1],
+        "price_range": [
+          500,
+          3000
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Side hustle (2/mo)", "per_year": 24 },
-          { "label": "Part-time (4/mo)", "per_year": 48 },
-          { "label": "Full-time (8/mo)", "per_year": 96 }
+          {
+            "label": "Side hustle (2/mo)",
+            "per_year": 24
+          },
+          {
+            "label": "Part-time (4/mo)",
+            "per_year": 48
+          },
+          {
+            "label": "Full-time (8/mo)",
+            "per_year": 96
+          }
         ]
       },
       "unique_to_career": "Retreat content has a structural advantage over yoga or PT content: retreats are inherently cinematic. A yoga instructor filming a pose in their living room competes with millions of similar videos. A retreat facilitator filming a sunrise breathwork circle overlooking a Balinese rice terrace creates aspirational, shareable content that is difficult to replicate. The 'destination as backdrop' makes retreat content more visually compelling and more likely to go viral. Additionally, retreat content serves a dual audience: consumers who want to attend retreats AND facilitators who want to run retreats. This dual audience is unique to the retreat space and sets up the certification pipeline at Rung 6.",
@@ -713,7 +869,29 @@
         "low": 20,
         "mid": 30,
         "high": 40
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Post Instagram Reels and TikToks showing retreat moments",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Publish YouTube transformation story videos",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Send a weekly newsletter sharing your philosophy and methodology",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Create content that serves both participants and aspiring facilitators",
+          "frequency": "weekly",
+          "type": "content"
+        }
+      ]
     },
     "4_to_5": {
       "rung_from": "content",
@@ -788,12 +966,27 @@
       "pricing": "Base Community Membership: $47-97/month for community access, monthly calls, and resource library. Premium Membership Mastermind: $197-497/month for community + weekly group coaching + hot seat sessions + retreat alumni pricing. Annual Membership: $497-997/year for base tier (offer 2 months free for annual commitment). Revenue At Scale: 50 members at $97/month = $4,850/month recurring. 100 members at $147/month = $14,700/month. 150 members at $200/month = $30,000/month (Retreat Leaders Playbook benchmark).. Retreat Alumni Conversion Rate: 30-50% of retreat participants join the membership when offered at the retreat itself; 10-15% when offered via email post-retreat",
       "unit_economics": {
         "unit": "member per month",
-        "price_range": [47, 97],
-        "capacity_range": [1, 1],
+        "price_range": [
+          47,
+          97
+        ],
+        "capacity_range": [
+          1,
+          1
+        ],
         "frequency_options": [
-          { "label": "Small community (50 members)", "per_year": 600 },
-          { "label": "Growing community (100 members)", "per_year": 1200 },
-          { "label": "Scaled community (150 members)", "per_year": 1800 }
+          {
+            "label": "Small community (50 members)",
+            "per_year": 600
+          },
+          {
+            "label": "Growing community (100 members)",
+            "per_year": 1200
+          },
+          {
+            "label": "Scaled community (150 members)",
+            "per_year": 1800
+          }
         ]
       },
       "unique_to_career": "Yoga and PT memberships sell ongoing practice: you join to keep doing yoga or keep training. Retreat alumni memberships sell ongoing transformation and community: you join to maintain the insights, stay connected to people who shared a profound experience, and prepare for the next level. The emotional bond from a multi-day immersive retreat creates stronger community attachment than weekly yoga classes, which means lower churn and higher willingness to pay. Additionally, the membership creates a built-in audience for retreat upsells: members who have been in the community for 6 months are pre-sold on the next retreat. This flywheel (retreat feeds membership, membership fills next retreat) does not exist in yoga or PT.",
@@ -866,7 +1059,29 @@
         "low": 26,
         "mid": 38,
         "high": 52
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Announce membership at every retreat closing ceremony",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Email past retreat attendees with 'stay connected' membership offer",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Drive YouTube viewers and podcast listeners to join community",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Collect membership testimonials from active community members",
+          "frequency": "monthly",
+          "type": "capture"
+        }
+      ]
     },
     "5_to_6": {
       "rung_from": "membership",
@@ -944,12 +1159,27 @@
       "pricing": "Individual Certification: $2,000-5,000 per trainee for comprehensive facilitator training (Catherine Kontos: $3,997). Certification Retreat Format: $3,000-5,000 per trainee for 5-7 day immersive training retreat, 10-15 trainees per cohort. Annual License Renewal: $500-1,500/year for continued certification, updated materials, and directory listing. Revenue Share Model: 5-15% of certified facilitator retreat revenue, or 40% revenue share model (We Breathe Success). Institutional Licensing: $10,000-45,000+ per organisation for Train-the-Trainer license. Certification Cohort Revenue: 12 trainees at $4,000 each = $48,000 per cohort, 2-4 cohorts per year = $96,000-192,000. Scaled Benchmark: Sheri Rosenthal: 25,000+ retreat leaders trained. Catherine Kontos: ICF-recognised global program with $15,000 scholarship fund.",
       "unit_economics": {
         "unit": "certification cohort",
-        "price_range": [3000, 5000],
-        "capacity_range": [10, 15],
+        "price_range": [
+          3000,
+          5000
+        ],
+        "capacity_range": [
+          10,
+          15
+        ],
         "frequency_options": [
-          { "label": "Side hustle (1/yr)", "per_year": 1 },
-          { "label": "Part-time (2/yr)", "per_year": 2 },
-          { "label": "Full-time (4/yr)", "per_year": 4 }
+          {
+            "label": "Side hustle (1/yr)",
+            "per_year": 1
+          },
+          {
+            "label": "Part-time (2/yr)",
+            "per_year": 2
+          },
+          {
+            "label": "Full-time (4/yr)",
+            "per_year": 4
+          }
         ]
       },
       "unique_to_career": "Retreat facilitator certification has a unique structural advantage: the certification itself IS a retreat. Unlike yoga teacher training (which is typically 200+ hours over weeks or months) or PT certification (which is classroom-based), a retreat facilitator certification is naturally delivered as a 5-7 day immersive retreat. This means: (1) the training medium demonstrates the product (trainees experience a retreat while learning to run one), (2) each certification cohort generates retreat revenue at premium pricing, (3) the immersive format creates stronger bonds between trainees, building a loyal alumni network that cross-refers clients. The retreat-to-certification pipeline is the most natural progression in the experience ladder because retreats teach through experience, and the certification teaches through the same medium.",
@@ -1035,7 +1265,34 @@
         "low": 38,
         "mid": 56,
         "high": 76
-      }
+      },
+      "acquisition_actions": [
+        {
+          "text": "Promote certification to membership community members",
+          "frequency": "per_event",
+          "type": "outreach"
+        },
+        {
+          "text": "Publish methodology content attracting aspiring facilitators",
+          "frequency": "weekly",
+          "type": "content"
+        },
+        {
+          "text": "Build a directory of certified facilitators for venue partnerships",
+          "frequency": "setup",
+          "type": "channel_setup"
+        },
+        {
+          "text": "Connect with retreat centres and wellness resorts seeking facilitators",
+          "frequency": "monthly",
+          "type": "relationship"
+        },
+        {
+          "text": "Collect case studies from certified facilitators' retreats",
+          "frequency": "per_event",
+          "type": "capture"
+        }
+      ]
     }
   },
   "unique_vs_other_careers": "Unlike yoga instructors or personal trainers who deliver sessions in a studio, retreat facilitators must orchestrate a complete environment: venue, food, accommodation, activities, guest speakers, and transformational arc across multiple days. This means: (1) much higher upfront costs and cash flow risk, (2) seasonal and destination dependency, (3) the co-facilitation model is standard not optional (you need assistants, guest teachers, and local support), (4) minimum viable group size (8-12) creates a binary outcome: sell enough seats or lose money, (5) the 'experience as transformation' premium means per-person pricing is 5-50x higher than a yoga class ($2-10K vs $20-30). The upside: a single 5-day retreat with 12 people at $3,000/head generates $36,000 gross, which a yoga instructor would need 1,200 classes to match.",
