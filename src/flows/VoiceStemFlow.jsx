@@ -29,6 +29,11 @@ import lookupData from '../data/earningLookup.json'
 import { LIVING_COSTS } from '../data/livingCosts'
 import { PRECURSOR_LEVELS } from '../data/precursorDefaults'
 import './VoiceStemFlow.css'
+import { useMeditationRecorder } from '../hooks/useMeditationRecorder'
+import MeditationScreen from '../components/onboarding/MeditationScreen'
+import FacilitatorPanel from '../components/onboarding/FacilitatorPanel'
+import { processMeditationTranscript } from '../lib/meditationPipeline'
+import { mergeExtractionToGame } from '../lib/meditationToGameData'
 
 const STORAGE_KEY = 'voice_stems_session'
 const MAX_STEM_SECONDS = 30
@@ -1372,6 +1377,11 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
   const [essenceName, setEssenceName] = useState('')
   const [categoryResults, setCategoryResults] = useState(null)
 
+  // ── Meditation (onboarding, between category reveal and path definition) ──
+  const meditation = useMeditationRecorder()
+  const [meditationPhase, setMeditationPhase] = useState(null) // null | 'recording' | 'processing' | 'done'
+  const [meditationResults, setMeditationResults] = useState(null)
+
   // ── Path definition (onboarding) ──────────────────────────────
   const [pathDefQuests, setPathDefQuests] = useState([])
   const [pathDefIndex, setPathDefIndex] = useState(0)
@@ -2208,6 +2218,51 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
     setScreen(isOnboarding ? 'choose_quests' : 'download_app')
   }, [stage6Results, isOnboarding]) // eslint-disable-line react-hooks/exhaustive-deps
 
+  // ── Meditation handlers ────────────────────────────────────────
+
+  async function handleStartMeditation() {
+    const questId = pathDefQuests[pathDefIndex]?.id
+    if (!user?.id || !questId) return
+    setMeditationPhase('recording')
+    await meditation.startMeditation(user.id, questId)
+  }
+
+  async function handleStopMeditation() {
+    setMeditationPhase('processing')
+    const result = await meditation.stopMeditation()
+
+    if (result?.fullTranscript) {
+      try {
+        const questId = pathDefQuests[pathDefIndex]?.id
+        const context = {
+          questLabel: selectedQuestLabel || pathDefQuests[pathDefIndex]?.label || '',
+          primaryArchetype: stage4Results?.primaryArchetype?.name || '',
+          protectiveVoice: stage2Results?.protectiveVoice?.id || stage2Results?.protectivePattern || '',
+          confirmedPrediction: confirmedPrediction || '',
+          questId,
+        }
+        const extractionResults = await processMeditationTranscript(
+          result.recordingId,
+          result.fullTranscript,
+          context
+        )
+        if (questId) {
+          const gameData = await mergeExtractionToGame(user.id, questId, extractionResults)
+          setMeditationResults({ ...extractionResults, gameData })
+        } else {
+          setMeditationResults(extractionResults)
+        }
+      } catch (err) {
+        console.warn('Meditation processing failed:', err)
+        // Non-fatal: interactive block can still proceed
+      }
+    }
+
+    setMeditationPhase('done')
+    // Continue to path definition screen
+    setScreen('path_definition')
+  }
+
   // ── Render ─────────────────────────────────────────────────────
 
   // Show loading while fetching remote session
@@ -2802,9 +2857,64 @@ export default function VoiceStemFlow({ mode = 'workshop' }) {
                   setPathDefIndex(quests.length === 1 ? 0 : -1)
                 }
               }
-              setScreen('path_definition')
+              setScreen('meditation')
             }}
           />
+        )}
+
+        {/* MEDITATION BLOCK (onboarding only, between category reveal and economics) */}
+        {screen === 'meditation' && isOnboarding && (
+          <>
+            {!meditationPhase && (
+              <div className="vs-screen vs-results-screen" style={{ textAlign: 'center' }}>
+                <p className="vs-results-label" style={{ marginBottom: 24 }}>
+                  Now close your eyes. We are going to visit the life you just named.
+                </p>
+                <button className="vs-btn vs-btn-primary" onClick={handleStartMeditation}>
+                  Begin meditation
+                </button>
+                <button
+                  className="vs-btn vs-btn-ghost"
+                  style={{ marginTop: 12 }}
+                  onClick={() => setScreen('path_definition')}
+                >
+                  Skip (no meditation)
+                </button>
+              </div>
+            )}
+
+            {meditationPhase === 'recording' && (
+              <>
+                <MeditationScreen
+                  essenceAvatar={(() => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY))?.avatar_url } catch { return null } })()}
+                  isRecording={meditation.isRecording}
+                  duration={meditation.duration}
+                  audioLevel={meditation.audioLevel}
+                  chunkCount={meditation.chunkCount}
+                />
+                <FacilitatorPanel
+                  audioLevel={meditation.audioLevel}
+                  transcript={meditation.transcript}
+                  duration={meditation.duration}
+                  chunkCount={meditation.chunkCount}
+                  isRecording={meditation.isRecording}
+                />
+                <button
+                  className="vs-btn vs-btn-secondary"
+                  style={{ position: 'fixed', top: 16, right: 16, zIndex: 120 }}
+                  onClick={handleStopMeditation}
+                >
+                  End meditation
+                </button>
+              </>
+            )}
+
+            {meditationPhase === 'processing' && (
+              <div className="vs-screen vs-results-screen" style={{ textAlign: 'center' }}>
+                <div className="vs-processing-label">Processing your meditation...</div>
+              </div>
+            )}
+          </>
         )}
 
         {/* ECONOMICS SCREEN (onboarding only, between category reveal and path definition) */}
