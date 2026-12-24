@@ -326,6 +326,54 @@ The CRM section of the co-pilot adapts based on the user's current rung. Claude 
 | Ascension (value ladder) | `sales_deals` | V3 | Needs deal volume first |
 | Smart Alerts | Multiple | V3 | Nudges in `get_next_step` cover this |
 
+### Event Architecture (verified Dec 24)
+
+Three-layer model — all tables exist:
+
+```
+experience_templates (the PRODUCT — reusable, create once)
+├── name, description, experience_type, duration_minutes
+├── default_ticket_price, modalities[], equipment_needed[]
+├── runsheet JSONB, shift_arc JSONB, setup_notes
+├── times_delivered, avg_attendees (auto-computed)
+│
+└── experiences (each INSTANCE of that product)
+    ├── template_id FK → experience_templates
+    ├── experience_date DATE ← the when
+    ├── venue TEXT ← the where
+    ├── capacity INT ← how many can come
+    ├── ticket_price, early_bird_price, booking_url
+    ├── status (planned/active/completed)
+    │
+    ├── contact_experiences (who's attending)
+    │   ├── contact_id FK → crm_contacts
+    │   ├── attended BOOLEAN
+    │   └── role TEXT
+    │
+    └── monopoly_moves (the courage + business score)
+        ├── experience_id FK → experiences (NEW — migration 20261224300000)
+        ├── pre-scores (remarkability), post-scores (actuals)
+        ├── dimension_values (via groan_challenges)
+        └── revenue_actual, people_actual, trunk_tags
+```
+
+**Product library flow:** User tells Claude "I run breathwork sessions" → Claude creates an `experience_template` (the reusable product). Each time they run one, Claude creates an `experience` from the template (with date, venue, capacity). When they're ready to commit, a `monopoly_move` is created linked to the experience (with courage dimensions). After the event, post-scores + actuals fill in.
+
+**MCP actions for events:**
+```
+{ action: 'create_template', name, experience_type, default_ticket_price, capacity, duration_minutes }
+{ action: 'create_experience', template_id, experience_date, venue, capacity?, ticket_price? }
+{ action: 'log_attendance', experience_id, attendees: [{ name, email?, attended }] }
+```
+
+`log_attendance` creates `crm_contacts` rows (if new) + `contact_experiences` links + updates `experience.total_revenue`. When the linked move is completed, reinforcement fires to increment Get Paid + Master It tier tracks.
+
+**Co-pilot event view data sources:**
+- Upcoming events: `SELECT * FROM experiences WHERE user_id = X AND experience_date >= today AND status != 'completed' ORDER BY experience_date`
+- Spots filled: `SELECT count(*) FROM contact_experiences WHERE experience_id = X`
+- Capacity: `experiences.capacity`
+- Venue/date: `experiences.venue`, `experiences.experience_date`
+
 ### What Each Rung Sees
 
 **Event-based rungs** (per_session, group_program, ticket_event, venue_series):
